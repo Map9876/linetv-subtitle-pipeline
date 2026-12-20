@@ -106,3 +106,30 @@ GET https://api.bilibili.tv/intl/gateway/web/v2/ogv/index/items_v2
 - ⬜ 用 `area_id` 或 style_list 区分日漫/国漫，统计版权归属
 - ⬜ 对每个 season_id 抓字幕轨语言（需 season 详情 API）
 - ⬜ cron 3-6h 重扫更新
+
+## 十、全量采集 + 首播时间 + 封面 + bgm id + cron（2026-12-20）
+**采集器**：`asp/collectors/bglobal_full.py`
+- 按 `index_year` 遍历 2003-2027 抓全量（用 `YEAR_FROM/YEAR_TO` 限范围测试）
+- 每部抓 play 页 SSR → `player_date`(首播)/`player_time`/`origin_name`(日文原名)/`total_episodes`/`cover`/`area_names`
+- 封面下载到 `asp/data/covers/bglobal/{season_id}.webp|jpg`
+- 存 `bglobal_full` 表（含 season_year、bgm_id）
+
+**数据量澄清（用户问「几千部」）**：
+- B-Global **动漫**全量 = 约 **570 部**（2026:52 / 2025:33 / 2024:46 / 2023:51 / 2022:79 / 2021:61 / 2020:49 / 2019:171…）
+- **Short Drama = 2255 部**（非动漫，已排除）
+- 所以「几千部」是短剧，动漫就 570 左右。
+
+**首播时间**：✅ 已验证 2025-2026 的 85 部**全部有 player_date**（TOUGEN ANKI Oct 1 2026 / BLEACH Jul 25 2026 / 第一序列2 Dec 19 2026…）
+**26年10月番剧**：✅ `index_year=[2026,2027)&index_month=10` → 3 部（TOUGEN ANKI 等），可正常获取。
+
+**bgm id 匹配**：`asp/collectors/bgm_match.py`
+- 重下 bangumi-data 2015-2027 全季度（49 文件 / 3271 items 到 /tmp/bd/）
+- 归一化 + 去季号 + 主名精确包含（避免 S1/S2 混淆）
+- 2025-2026 的 85 部匹配到 29 个 bgm id（BLEACH→530725、TOUGEN ANKI→493546）
+- 注：/tmp/bd/ 容器重启会丢，需重下（脚本已支持）
+
+**cron 定时**：`asp/orchestrator/cron_bglobal.py` + `crontab.txt`（3h 一次）
+- 增量扫描：只扫最近年份（2025-2027），补详情/封面/bgm，记 scan_log
+- 依赖本地 SEA 代理 17900（mihomo 可能挂，需重启+切节点）
+
+**GitHub 仓库**：`https://github.com/Map9876/linetv-subtitle-pipeline`（58 文件推送成功）
