@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B-Global 番剧库 · 首播时间</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#fff;color:#111;margin:0;padding:16px}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:#666;font-size:13px;margin-bottom:10px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+input,select{padding:6px 10px;border:1px solid #ccc;border-radius:6px;font-size:14px}
+input{flex:1;min-width:200px}
+.stat{font-size:13px;color:#333;margin-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.card{border:1px solid #e5e5e5;border-radius:8px;overflow:hidden;background:#fff}
+.card img{width:100%;height:200px;object-fit:cover;display:block;background:#f5f5f5}
+.card .b{padding:7px 8px}
+.card .t{font-size:12px;line-height:1.35;height:32px;overflow:hidden}
+.card .d{font-size:11px;color:#888;margin-top:4px}
+.card .m{font-size:10px;color:#aaa;margin-top:2px}
+a{color:#06c;text-decoration:none}
+.year{font-size:16px;font-weight:700;margin:18px 0 8px;border-bottom:2px solid #eee;padding-bottom:4px}
+</style>
+</head>
+<body>
+<h1>B-Global 番剧库</h1>
+<div class="sub">数据来源：bilibili.tv 自建采集 · <span id="total"></span> 部 · 更新 <span id="updated"></span></div>
+<div class="bar">
+  <input id="q" placeholder="搜索标题 / 日文原名 / bgm id">
+  <select id="year"><option value="">全部年份</option></select>
+  <select id="month"><option value="">全部月份</option><option value="10">10月番</option><option value="1">1月番</option><option value="4">4月番</option><option value="7">7月番</option></select>
+</div>
+<div class="stat" id="stat"></div>
+<div id="list"></div>
+<script>
+const MONTHS={Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12};
+let DATA=[];
+fetch('./data.json').then(r=>r.json()).then(d=>{
+  DATA=d.items;
+  document.getElementById('total').textContent=d.total;
+  document.getElementById('updated').textContent=d.updated;
+  const years=[...new Set(DATA.map(x=>x.season_year).filter(Boolean))].sort((a,b)=>b-a);
+  const ys=document.getElementById('year');
+  years.forEach(y=>ys.insertAdjacentHTML('beforeend',`<option value="${y}">${y} 年</option>`));
+  render();
+});
+function render(){
+  const q=document.getElementById('q').value.toLowerCase().trim();
+  const yr=document.getElementById('year').value;
+  const mo=document.getElementById('month').value;
+  let items=DATA.filter(x=>{
+    if(q && !((x.title||'').toLowerCase().includes(q)||(x.origin_name||'').toLowerCase().includes(q)||String(x.bgm_id||'').includes(q))) return false;
+    if(yr && String(x.season_year)!==yr) return false;
+    if(mo){ const m=MONTHS[(x.player_date||'').split(' ')[0]]; if(String(m)!==mo) return false; }
+    return true;
+  });
+  document.getElementById('stat').textContent=`显示 ${items.length} 部`;
+  // 按年份分组
+  const groups={};
+  items.forEach(x=>{const y=x.season_year||'未知';(groups[y]=groups[y]||[]).push(x)});
+  let html='';
+  Object.keys(groups).sort((a,b)=>b-a).forEach(y=>{
+    html+=`<div class="year">${y} 年 (${groups[y].length})</div><div class="grid">`;
+    groups[y].forEach(x=>{
+      const cover=x.cover_file?`covers/${x.cover_file}`:'';
+      const date=x.player_date||'未定';
+      const bgm=x.bgm_id?` · <a href="https://bgm.tv/subject/${x.bgm_id}" target="_blank">bgm ${x.bgm_id}</a>`:'';
+      html+=`<div class="card">${cover?`<img src="${cover}" loading="lazy" onerror="this.style.display='none'">`:''}
+        <div class="b"><div class="t"><a href="https://www.bilibili.tv/en/play/${x.season_id}" target="_blank">${x.title||''}</a></div>
+        <div class="d">📅 ${date}</div><div class="m">${x.origin_name||''}${bgm}</div></div></div>`;
+    });
+    html+='</div>';
+  });
+  document.getElementById('list').innerHTML=html||'<p>无结果</p>';
+}
+document.getElementById('q').oninput=render;
+document.getElementById('year').onchange=render;
+document.getElementById('month').onchange=render;
+</script>
+</body>
+</html>

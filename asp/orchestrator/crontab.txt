@@ -1,0 +1,11 @@
+#!/bin/sh
+# B-Global 定时扫描 cron 配置（每 3 小时）
+# 安装: crontab /workspace/asp/orchestrator/crontab.txt
+#
+# 注意：依赖本地 SEA 代理（17900）。若 mihomo 挂了，先重启：
+#   /workspace/mihomo -d /workspace/tw-proxy -f /workspace/tw-proxy/config_SEA.yaml
+#   然后测活切节点（见 bglobal-列表采集维护.md）
+#
+SHELL=/bin/sh
+PATH=/usr/local/bin:/usr/bin:/bin
+0 */3 * * * cd /workspace/asp && /usr/bin/python3 orchestrator/cron_bglobal.py >> /workspace/asp/cron.log 2>&1
