@@ -118,7 +118,7 @@ def main():
             if year_total is None:
                 year_total = data.get("total", 0)
                 print(f"year {year}: total={year_total}", flush=True)
-            cs = data.get("cards", [])
+            cs = data.get("cards") or []
             for c in cs:
                 sid = c.get("season_id")
                 if sid and str(sid).isdigit() and int(sid) not in seen:
