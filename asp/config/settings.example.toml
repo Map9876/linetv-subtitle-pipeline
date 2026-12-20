@@ -1,0 +1,35 @@
+# ASP 配置示例（复制为 settings.toml 后使用）
+
+[network]
+mihomo_bin = "/workspace/mihomo"
+mihomo_dir = "/workspace/tw-proxy"
+mixed_port = 17895
+controller = "127.0.0.1:9097"
+# 按平台路由地区
+[network.region]
+linetv = "TW"
+catchplay = "TW"
+friday = "TW"
+bahamut = "TW"
+mewatch = "SG"
+
+[linetv]
+app_id = "062097f1b1f34e11e7f82aag22000aee"
+api_host = "https://api.linetv.tw"
+www_host = "https://www.linetv.tw"
+
+[storage]
+sqlite = "/workspace/asp/db/asp.sqlite"
+subtitles_dir = "/workspace/asp/data/subtitles"
+videos_dir = "/workspace/asp/data/videos"
+outputs_dir = "/workspace/asp/data/outputs"
+
+[rate_limit]
+default_qps = 2
+bahamut_qps = 1
+concurrency = 5
+
+[classify]
+# 代理商优先级来源
+sources = ["section", "bahamut", "ani_one", "youranimes"]
+confidence_threshold = 0.6
