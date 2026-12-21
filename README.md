@@ -1,7 +1,17 @@
-# ASP — Anime Subtitle Pipeline
-LINE TV / B-Global（bilibili.tv）动画字幕自动化流水线。
+# ASP — 动画字幕自动化流水线
 
-本项目实现：
+LINE TV / B-Global（bilibili.tv 东南亚版）动画字幕与番剧元数据自动化系统。
+
+## 在线看板（Datahub）
+**https://map9876.github.io/linetv-subtitle-pipeline/**
+
+按年份/月份展示 632 部 B-Global 番剧（封面 + 首播日期 + 日文原名 + bgm 链接），支持标题搜索与月份筛选。数据由本项目自建采集器生成，通过 GitHub Pages 的 `gh-pages` 分支自动发布（无需 Pages API 权限）。
+
+## 仓库
+- **本项目（公开）**：https://github.com/Map9876/linetv-subtitle-pipeline
+- **开发仓库（私密，CNB）**：https://cnb.cool/kfc50/vllm6
+
+## 本项目实现：
 - **LINE TV 字幕预约下载**：cron 驱动的 watchlist + 下载队列 + 跨周递推（+7天）+ bgm id 补偿
 - **B-Global 全量番剧库**：自建 API 抓取（不依赖停更库），按年份/季度/地区分页，含首播时间/日文原名/封面/bgm id
 - **硬字幕 OCR 时间轴**：MagiaTimeline（dtd + speculative）+ PP-OCRv6，繁中识别准确、帧级时间轴
