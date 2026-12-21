@@ -208,3 +208,100 @@ curl -H 'Referer: https://www.bilibili.com/' "https://aisubtitle.hdslb.com/...as
 | `asp/collectors/batch_ep.sh` | 浏览器批量 fetch ep→番剧 |
 | `asp/collectors/bili_subtitle.py` | 字幕抓取（待写） |
 | `asp/collectors/bili_up_to_anime.py` | 视频→番剧转换（curl 版，风控不可用） |
+
+---
+
+## 八、字幕语言实测（2026-12-21 补充）
+
+**语言列表是动态的**，每部番不同：
+- 示例（地下城邂逅 ss273053）：中文、中文（繁體）、English、ภาษาไทย（泰）、Tiếng Việt（越）、Bahasa Melayu（马来）、Bahasa Indonesia（印尼）= **7 种**
+- Goblin：中文、中文（繁體）、English、Bahasa Indonesia = 4 种
+
+**实测下载结果（ss273053 第1集）**：
+| 语言 | 对白数 | 状态 |
+|---|---|---|
+| 中文（繁體）zh-Hant | 318 | ✅ |
+| English | 370 | ✅ |
+| ภาษาไทย th | 318 | ✅ |
+| Tiếng Việt vi | 379 | ✅ |
+| Bahasa Melayu ms | 318 | ✅ |
+| Bahasa Indonesia id | 318 | ✅ |
+| 中文（简体） | - | ⚠️ 缺失（默认语言，点击不触发请求，B站缓存机制） |
+
+**已知限制**：
+1. **默认语言（简体中文）点击不触发请求**——播放器已加载，B站不重复请求。解决需清浏览器缓存/新上下文。
+2. **马来语=印尼语**（B站马来语直接用印尼语字幕，内容相同）
+3. auth_key 2 小时过期
+
+**实用结论**：繁體中文已完整覆盖中文需求（内容相同，仅字形差异），简体缺失可接受。
+
+**脚本**：`asp/collectors/bili_subtitle.py`（动态语言检测 + 每语言重开菜单）
+
+---
+
+## 九、字幕列表 API（2026-12-21 发现，比点击快）
+
+**API**：
+```
+GET https://api.bilibili.com/x/v2/subtitle/web/view
+  ?oid={cid}&pid={aid}
+  &context_ext={"video_type":2,"season_type":1}   # 番剧
+  &type=1&cur_production_type=0&playlist_switch=0&web_location=1315873
+```
+- **返回 protobuf 二进制**（不是 JSON）
+- 一次返回**所有语言**的字幕项
+
+**protobuf 结构**（手写 varint 解析）：
+```
+外层 field 1 (len) = 字幕列表
+  每项:
+    f1/f2 = id (varint)
+    f3 = lang ("zh"/"zh-Hant"/"en"/"th"/"vi"/"ms"/"id")
+    f4 = lang_doc ("中文"/"中文（繁體）"/...)
+    f5 = url ("//subtitle.bilibili.com/{加密路径}?auth_key=...")
+```
+- **实测**：一次拿到 7 语言（zh/zh-Hant/en/th/vi/ms/id）
+
+**加密路径问题**：
+- `subtitle.bilibili.com` 的路径是**加密的**（二进制字节，AES 或自定义），curl/浏览器直接请求都失败
+- 但 `aisubtitle.hdslb.com` 的路径是**明文**（播放器 hook 能抓到）
+- **结论**：API 用于**拿语言列表**（知道有哪些语言），实际下载用**播放器 hook 抓明文 URL**
+
+**优化方案**：
+1. API 拿语言列表（快，一次请求）
+2. 播放器 hook 抓明文 .ass URL（需要点字幕触发）
+3. 或者：直接用 API 返回的 url 字段，但需要解密（未破解）
+
+**当前实用方案**：播放器点字幕（每语言一次），hook 抓明文 URL。
+
+---
+
+## 十、视频数澄清（2026-12-21）
+
+- UP 主总投稿：**35524 个视频**（recArchivesByKeywords total）
+- 第一次只抓了 **3000 个**（限流提前停）
+- 3000 → 2623 个有 redirect（87%），377 个 -404（视频失效）
+- 2623 个 ep → **163 部番**（平均 16 集/部，合理）
+- **要抓全需 35524 个**（约 2 小时，慢速 3s/页）
+
+---
+
+## 十一、全量投稿解析（2026-12-21 进行中）
+
+**全量投稿列表**：
+- 抓完 **27923 个唯一视频**（35524 原始，去重后 27923）
+- 脚本：`asp/collectors/batch_uplist.sh`（浏览器分批，每批 3 页）
+- 数据：`up_videos_full.json`
+
+**解析 bvid → 番剧**：
+- 脚本：`asp/collectors/batch_redirect_full.sh`
+- 每批 50 个 bvid（CDP 30s 超时限制）
+- 509 批，约 1.5 小时
+- 已有 3000 个解析结果（163 部番），新增 25423 个待解析
+
+**预计**：按 2623 ep→163 部比例，27923 视频约解析出 **1000-1500 部番**
+
+**站点数据合并**：
+- `up_anime`(163) + `catalog_all`(3523) = **3685 部**（去重）
+- 来源合并：UP主投稿 = B站官方账号投稿，统一显示「B站」
+- 162 个 UP主封面已下载到本地（原 CDN 防盗链）
