@@ -6,95 +6,103 @@
 <title>番剧库 · 首播时间</title>
 <style>
 *{box-sizing:border-box}
-body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#fff;color:#111;margin:0;padding:16px}
-h1{font-size:22px;margin:0 0 4px}
-.sub{color:#666;font-size:13px;margin-bottom:10px}
-.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
-input,select{padding:6px 10px;border:1px solid #ccc;border-radius:6px;font-size:14px}
-input{flex:1;min-width:180px}
-.stat{font-size:13px;color:#333;margin-bottom:8px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
-.card{border:1px solid #e5e5e5;border-radius:8px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
-.card img{width:100%;height:180px;object-fit:cover;display:block;background:#f5f5f5}
-.card .b{padding:7px 8px;display:flex;flex-direction:column;gap:3px}
-.card .t{font-size:12px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;word-break:break-word}
-.card .d{font-size:11px;color:#888}
-.card .m{font-size:10px;color:#aaa;word-break:break-all}
-.tag{display:inline-block;font-size:9px;padding:1px 4px;border-radius:3px;margin-right:4px}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#fff;color:#111;margin:0;padding:20px}
+h1{font-size:28px;margin:0 0 8px}
+.sub{color:#555;font-size:15px;margin-bottom:14px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+input,select{padding:9px 12px;border:1px solid #ccc;border-radius:8px;font-size:16px}
+input{flex:1;min-width:200px}
+.stat{font-size:16px;color:#222;margin-bottom:10px;font-weight:500}
+.langbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.langbtn{display:inline-flex;align-items:center;gap:5px;padding:6px 12px;border:1px solid #ccc;border-radius:16px;background:#fff;cursor:pointer;font-size:15px;user-select:none}
+.langbtn.on{background:#06c;color:#fff;border-color:#06c}
+.langbtn.on svg{fill:#fff}
+.langbtn svg{width:14px;height:14px;fill:#666}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.card{border:1px solid #e5e5e5;border-radius:10px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.card img{width:100%;height:220px;object-fit:cover;display:block;background:#f5f5f5}
+.card .b{padding:10px 12px;display:flex;flex-direction:column;gap:5px}
+.card .t{font-size:15px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;word-break:break-word}
+.card .d{font-size:14px;color:#555;display:flex;align-items:center;gap:5px}
+.card .m{font-size:13px;color:#777;word-break:break-all}
+.card svg{width:14px;height:14px;fill:#888;flex-shrink:0}
+.tag{display:inline-block;font-size:12px;padding:2px 6px;border-radius:4px;margin-right:5px}
 .tag.bg{background:#e8f0fe;color:#1a73e8}
 .tag.cn{background:#fce8e6;color:#d93025}
+.tag.up{background:#e6f4ea;color:#137333}
 a{color:#06c;text-decoration:none}
-.year{font-size:16px;font-weight:700;margin:18px 0 8px;border-bottom:2px solid #eee;padding-bottom:4px}
+.year{font-size:22px;font-weight:700;margin:26px 0 12px;border-bottom:2px solid #eee;padding-bottom:6px;scroll-margin-top:20px}
+.langicons{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}
+.li{display:inline-flex;align-items:center;gap:3px;font-size:12px;padding:2px 6px;border-radius:4px;background:#eef3ff;color:#3355aa}
+.li svg{width:11px;height:11px;fill:#3355aa}
+#side{position:fixed;right:6px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:5px;z-index:99;max-height:80vh;overflow-y:auto;padding:8px 4px;background:rgba(255,255,255,.94);border-radius:10px;border:1px solid #eee;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+#side a{font-size:13px;color:#555;padding:3px 8px;border-radius:6px;white-space:nowrap;text-align:center;cursor:pointer}
+#side a:hover{background:#06c;color:#fff}
+@media(max-width:760px){#side{display:none}}
 </style>
 </head>
 <body>
 <h1>番剧库 · 首播时间</h1>
-<div class="sub">数据来源：B-Global（bilibili.tv）+ 国内 B站（bilibili.com）· <span id="total"></span> 部 · 更新 <span id="updated"></span></div>
+<div class="sub">数据来源：B-Global + 国内 B站 + UP主投稿 · <span id="total"></span> 部 · 更新 <span id="updated"></span></div>
 <div class="bar">
   <input id="q" placeholder="搜索标题 / 原名 / bgm id">
-  <select id="source"><option value="">全部来源</option><option value="bglobal">B-Global</option><option value="bilibili_cn">国内B站</option></select>
+  <select id="source"><option value="">全部来源</option><option value="bili_up">UP主投稿</option><option value="bglobal">B-Global</option><option value="bilibili_cn">国内B站</option></select>
   <select id="year"><option value="">全部年份</option></select>
   <select id="month"><option value="">全部月份</option><option value="1">1月</option><option value="4">4月</option><option value="7">7月</option><option value="10">10月</option></select>
 </div>
+<div class="langbar" id="langbar"></div>
 <div class="stat" id="stat"></div>
 <div id="list"></div>
+<div id="side"></div>
 <script>
 const MONTHS={Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12};
-function parseDate(p){
-  p=(p||'').trim();
-  let m=p.match(/^(\d{4})-(\d{2})/); if(m) return {year:+m[1],month:+m[2]};
-  m=p.match(/^([A-Z][a-z]{2})\s+\d+,\s*(\d{4})/); if(m) return {year:+m[2],month:MONTHS[m[1]]};
-  return {year:null,month:null};
-}
-let DATA=[];
+const ICON_CAL='<svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zM5 8V6h14v2H5z"/></svg>';
+const ICON_LANG='<svg viewBox="0 0 24 24"><path d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg>';
+function parseDate(p){p=(p||'').trim();let m=p.match(/^(\d{4})-(\d{2})/);if(m)return{year:+m[1],month:+m[2]};m=p.match(/^([A-Z][a-z]{2})\s+\d+,\s*(\d{4})/);if(m)return{year:+m[2],month:MONTHS[m[1]]};return{year:null,month:null};}
+const LANGS=[["中文","中"],["中文（繁體）","繁"],["English","英"],["ภาษาไทย","泰"],["Bahasa Melayu","马"],["Bahasa Indonesia","印尼"],["Tiếng Việt","越"]];
+let DATA=[],activeLangs=new Set();
 fetch('./data.json').then(r=>r.json()).then(d=>{
-  DATA=d.items;
-  document.getElementById('total').textContent=d.total;
-  document.getElementById('updated').textContent=d.updated;
+  DATA=d.items;document.getElementById('total').textContent=d.total;document.getElementById('updated').textContent=d.updated;
   const years=[...new Set(DATA.map(x=>parseDate(x.pub_time).year).filter(Boolean))].sort((a,b)=>b-a);
-  const ys=document.getElementById('year');
-  years.forEach(y=>ys.insertAdjacentHTML('beforeend',`<option value="${y}">${y} 年</option>`));
-  render();
+  const ys=document.getElementById('year');years.forEach(y=>ys.insertAdjacentHTML('beforeend',`<option value="${y}">${y} 年</option>`));
+  renderLangBar();render();
 });
+function renderLangBar(){const bar=document.getElementById('langbar');bar.innerHTML='';LANGS.forEach(([name,icon])=>{const b=document.createElement('span');b.className='langbtn';b.innerHTML=ICON_LANG+`<span>${icon} ${name}</span>`;b.onclick=()=>{if(activeLangs.has(name)){activeLangs.delete(name);b.classList.remove('on');}else{activeLangs.add(name);b.classList.add('on');}render();};bar.appendChild(b);});}
 function render(){
-  const q=document.getElementById('q').value.toLowerCase().trim();
-  const src=document.getElementById('source').value;
-  const yr=document.getElementById('year').value;
-  const mo=document.getElementById('month').value;
+  const q=document.getElementById('q').value.toLowerCase().trim(),src=document.getElementById('source').value,yr=document.getElementById('year').value,mo=document.getElementById('month').value;
   let items=DATA.filter(x=>{
-    if(q && !((x.title||'').toLowerCase().includes(q)||(x.origin_name||'').toLowerCase().includes(q)||String(x.bgm_id||'').includes(q))) return false;
-    if(src && x.source!==src) return false;
+    if(q&&!((x.title||'').toLowerCase().includes(q)||(x.origin_name||'').toLowerCase().includes(q)||String(x.bgm_id||'').includes(q)))return false;
+    if(src&&x.source!==src)return false;
     const d=parseDate(x.pub_time);
-    if(yr && String(d.year)!==yr) return false;
-    if(mo && String(d.month)!==mo) return false;
+    if(yr&&String(d.year)!==yr)return false;
+    if(mo&&String(d.month)!==mo)return false;
+    if(activeLangs.size>0&&!(x.langs||[]).some(l=>activeLangs.has(l)))return false;
     return true;
   });
   document.getElementById('stat').textContent=`显示 ${items.length} 部`;
-  const groups={};
-  items.forEach(x=>{const y=parseDate(x.pub_time).year||'未知';(groups[y]=groups[y]||[]).push(x)});
-  let html='';
+  const groups={};items.forEach(x=>{const y=parseDate(x.pub_time).year||'未知';(groups[y]=groups[y]||[]).push(x)});
+  let html='',sideHtml='';
   Object.keys(groups).sort((a,b)=>b-a).forEach(y=>{
-    html+=`<div class="year">${y} 年 (${groups[y].length})</div><div class="grid">`;
+    sideHtml+=`<a data-y="${y}">${y}</a>`;
+    html+=`<div class="year" id="y-${y}">${y} 年 (${groups[y].length})</div><div class="grid">`;
     groups[y].forEach(x=>{
-      const cover=x.cover_file?`covers/${x.cover_file}`:'';
+      const cover=x.cover_file?`covers/${x.cover_file}`:(x.cover_url||'');
       const date=x.pub_time||'未定';
-      const isBg=x.source==='bglobal';
+      const isBg=x.source==='bglobal',isUp=x.source==='bili_up';
+      const tag=isUp?'<span class="tag up">UP主</span>':(isBg?'<span class="tag bg">B-Global</span>':'<span class="tag cn">国内B站</span>');
       const link=isBg?`https://www.bilibili.tv/en/play/${x.season_id}`:`https://www.bilibili.com/bangumi/play/ss${x.season_id}`;
-      const bgm=x.bgm_id?` · <a href="https://bgm.tv/subject/${x.bgm_id}" target="_blank">bgm ${x.bgm_id}</a>`:'';
-      const follow=x.follow?` · ${(x.follow/10000).toFixed(1)}万追番`:'';
-      html+=`<div class="card">${cover?`<img src="${cover}" loading="lazy" onerror="this.style.display='none'">`:''}
-        <div class="b"><div class="t"><a href="${link}" target="_blank">${x.title||''}</a></div>
-        <div class="d"><span class="tag ${isBg?'bg':'cn'}">${isBg?'B-Global':'国内B站'}</span>📅 ${date}</div>
-        <div class="m">${x.origin_name||''}${follow}${bgm}</div></div></div>`;
+      const follow=(x.follow&&x.follow>0)?` · ${(x.follow/10000).toFixed(1)}万追番`:'';
+      const prog=(x.current_ep!=null&&x.total_ep2)?` · ${x.current_ep}/${x.total_ep2}`:'';
+      const langIcons=(x.langs||[]).map(l=>{const ic=LANGS.find(z=>z[0]===l);return ic?`<span class="li">${ICON_LANG}${ic[1]}</span>`:''}).join('');
+      html+=`<div class="card">${cover?`<img src="${cover}" loading="lazy" onerror="this.style.display='none'">`:''}<div class="b"><div class="t"><a href="${link}" target="_blank">${x.title||''}</a></div><div class="d">${ICON_CAL}<span>${date}${prog}</span></div><div class="m">${tag}${x.origin_name||''}${follow}</div><div class="langicons">${langIcons}</div></div></div>`;
     });
     html+='</div>';
   });
   document.getElementById('list').innerHTML=html||'<p>无结果</p>';
+  const side=document.getElementById('side');side.innerHTML=sideHtml;
+  side.querySelectorAll('a').forEach(a=>{a.onclick=()=>{const el=document.getElementById('y-'+a.dataset.y);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});};});
 }
-document.getElementById('q').oninput=render;
-document.getElementById('source').onchange=render;
-document.getElementById('year').onchange=render;
-document.getElementById('month').onchange=render;
+document.getElementById('q').oninput=render;document.getElementById('source').onchange=render;document.getElementById('year').onchange=render;document.getElementById('month').onchange=render;
 </script>
 </body>
 </html>
