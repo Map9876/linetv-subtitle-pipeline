@@ -14,6 +14,9 @@ input,select{padding:9px 12px;border:1px solid #ccc;border-radius:8px;font-size:
 input{flex:1;min-width:200px}
 .stat{font-size:16px;color:#222;margin-bottom:10px;font-weight:500}
 .langbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.monthbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.mbtn{padding:6px 16px;border:1px solid #ccc;border-radius:16px;background:#fff;cursor:pointer;font-size:15px;user-select:none}
+.mbtn.on{background:#06c;color:#fff;border-color:#06c}
 .langbtn{display:inline-flex;align-items:center;gap:5px;padding:6px 12px;border:1px solid #ccc;border-radius:16px;background:#fff;cursor:pointer;font-size:15px;user-select:none}
 .langbtn.on{background:#06c;color:#fff;border-color:#06c}
 .langbtn.on svg{fill:#fff}
@@ -43,12 +46,18 @@ a{color:#06c;text-decoration:none}
 </head>
 <body>
 <h1>番剧库 · 首播时间</h1>
-<div class="sub">数据来源：B-Global + 国内 B站 + UP主投稿 · <span id="total"></span> 部 · 更新 <span id="updated"></span></div>
+<div class="sub">数据来源：B-Global + B站（官方番剧与投稿） · <span id="total"></span> 部 · 更新 <span id="updated"></span></div>
 <div class="bar">
   <input id="q" placeholder="搜索标题 / 原名 / bgm id">
-  <select id="source"><option value="">全部来源</option><option value="bili_up">UP主投稿</option><option value="bglobal">B-Global</option><option value="bilibili_cn">国内B站</option></select>
+  <select id="source"><option value="">全部来源</option><option value="bilibili">B站（官方+投稿）</option><option value="bglobal">B-Global</option></select>
   <select id="year"><option value="">全部年份</option></select>
-  <select id="month"><option value="">全部月份</option><option value="1">1月</option><option value="4">4月</option><option value="7">7月</option><option value="10">10月</option></select>
+</div>
+<div class="monthbar" id="monthbar">
+  <span class="mbtn on" data-m="">全部</span>
+  <span class="mbtn" data-m="1">1月</span>
+  <span class="mbtn" data-m="4">4月</span>
+  <span class="mbtn" data-m="7">7月</span>
+  <span class="mbtn" data-m="10">10月</span>
 </div>
 <div class="langbar" id="langbar"></div>
 <div class="stat" id="stat"></div>
@@ -60,7 +69,7 @@ const ICON_CAL='<svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1
 const ICON_LANG='<svg viewBox="0 0 24 24"><path d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg>';
 function parseDate(p){p=(p||'').trim();let m=p.match(/^(\d{4})-(\d{2})/);if(m)return{year:+m[1],month:+m[2]};m=p.match(/^([A-Z][a-z]{2})\s+\d+,\s*(\d{4})/);if(m)return{year:+m[2],month:MONTHS[m[1]]};return{year:null,month:null};}
 const LANGS=[["中文","中"],["中文（繁體）","繁"],["English","英"],["ภาษาไทย","泰"],["Bahasa Melayu","马"],["Bahasa Indonesia","印尼"],["Tiếng Việt","越"]];
-let DATA=[],activeLangs=new Set();
+let DATA=[],activeLangs=new Set(),activeMonth='';
 fetch('./data.json').then(r=>r.json()).then(d=>{
   DATA=d.items;document.getElementById('total').textContent=d.total;document.getElementById('updated').textContent=d.updated;
   const years=[...new Set(DATA.map(x=>parseDate(x.pub_time).year).filter(Boolean))].sort((a,b)=>b-a);
@@ -69,10 +78,10 @@ fetch('./data.json').then(r=>r.json()).then(d=>{
 });
 function renderLangBar(){const bar=document.getElementById('langbar');bar.innerHTML='';LANGS.forEach(([name,icon])=>{const b=document.createElement('span');b.className='langbtn';b.innerHTML=ICON_LANG+`<span>${icon} ${name}</span>`;b.onclick=()=>{if(activeLangs.has(name)){activeLangs.delete(name);b.classList.remove('on');}else{activeLangs.add(name);b.classList.add('on');}render();};bar.appendChild(b);});}
 function render(){
-  const q=document.getElementById('q').value.toLowerCase().trim(),src=document.getElementById('source').value,yr=document.getElementById('year').value,mo=document.getElementById('month').value;
+  const q=document.getElementById('q').value.toLowerCase().trim(),src=document.getElementById('source').value,yr=document.getElementById('year').value,mo=activeMonth;
   let items=DATA.filter(x=>{
     if(q&&!((x.title||'').toLowerCase().includes(q)||(x.origin_name||'').toLowerCase().includes(q)||String(x.bgm_id||'').includes(q)))return false;
-    if(src&&x.source!==src)return false;
+    if(src==='bilibili'){if(x.source!=='bili_up'&&x.source!=='bilibili_cn')return false;}else if(src&&x.source!==src)return false;
     const d=parseDate(x.pub_time);
     if(yr&&String(d.year)!==yr)return false;
     if(mo&&String(d.month)!==mo)return false;
@@ -89,7 +98,7 @@ function render(){
       const cover=x.cover_file?`covers/${x.cover_file}`:(x.cover_url||'');
       const date=x.pub_time||'未定';
       const isBg=x.source==='bglobal',isUp=x.source==='bili_up';
-      const tag=isUp?'<span class="tag up">UP主</span>':(isBg?'<span class="tag bg">B-Global</span>':'<span class="tag cn">国内B站</span>');
+      const tag=isBg?'<span class="tag bg">B-Global</span>':'<span class="tag cn">B站</span>';
       const link=isBg?`https://www.bilibili.tv/en/play/${x.season_id}`:`https://www.bilibili.com/bangumi/play/ss${x.season_id}`;
       const follow=(x.follow&&x.follow>0)?` · ${(x.follow/10000).toFixed(1)}万追番`:'';
       const prog=(x.current_ep!=null&&x.total_ep2)?` · ${x.current_ep}/${x.total_ep2}`:'';
@@ -102,7 +111,7 @@ function render(){
   const side=document.getElementById('side');side.innerHTML=sideHtml;
   side.querySelectorAll('a').forEach(a=>{a.onclick=()=>{const el=document.getElementById('y-'+a.dataset.y);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});};});
 }
-document.getElementById('q').oninput=render;document.getElementById('source').onchange=render;document.getElementById('year').onchange=render;document.getElementById('month').onchange=render;
+document.getElementById('q').oninput=render;document.getElementById('source').onchange=render;document.getElementById('year').onchange=render;document.querySelectorAll('.mbtn').forEach(b=>{b.onclick=()=>{document.querySelectorAll('.mbtn').forEach(x=>x.classList.remove('on'));b.classList.add('on');activeMonth=b.dataset.m;render();};});
 </script>
 </body>
 </html>
