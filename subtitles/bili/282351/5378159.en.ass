@@ -1,0 +1,494 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:02.10,0:02:07.60,4-normal,,0,0,0,,{\pos(114,895)\fs70\b1\bord3\shad3\c&HFFFFFF&\3c&H146E96&\4c&H185263&\fad(479,479)}Episode 3: Battle at the Seaside, Seafood BBQ
+Dialogue: 0,0:06:02.88,0:06:06.84,5-normal,,0,0,0,,{\fs70\bord3\b1\3c&H83C0DD&\c&H2B5774&\frz356.6\pos(768,799)}Elrage
+Dialogue: 0,0:07:02.73,0:07:06.53,5-normal,,0,0,0,,{\move(1767,123,1087,120,26,3779)\frz21.03\fs80\b1\bord3\c&HFBFEFF&\3c&H3F74BC&\fad(1100,0)}Item Bag
+Dialogue: 0,0:07:21.75,0:07:23.08,5-normal,,0,0,0,,{\pos(960,718)\fs70\b1\bord3\c&HFFFEFF&\3c&H423A48&\fad(500,0)}Cook
+Dialogue: 0,0:09:05.06,0:09:09.27,5-normal,,0,0,0,,{\fs90\bord3\b1\3c&H5FFFFF&\c&H412CE3&\pos(1678,390)}Aggressive
+Dialogue: 0,0:09:30.80,0:09:35.01,4-normal,,0,0,0,,{\fs75\bord3\b1\3c&HBA7444&\c&HFFFFFF&\pos(202,104)}Suruika Squid, {\fs65\c&HFFFFFF&\3c&HEBCBA3&}Edibility: Highly Delicious. {\fs60}Thick flesh with a crisp texture.\NIt has a rich liver, suitable for raw or cooked dishes. Crisp and chewy when eaten raw.\NTender and sweeter when heated. Not for everyone, has a large liver.
+Dialogue: 0,0:14:12.45,0:14:13.12,5-normal,,0,0,0,,{\fs100\b1\bord2\c&H2632EC&\3c&H3C1D6D&\fad(125,0)\pos(361,816)}Annoyed
+Dialogue: 0,0:16:03.19,0:16:05.94,6-normal,,0,0,0,,{\fs75\bord3\b1\3c&H935037&\c&HFFFFFF&\pos(1808,816)}Baby Purupu, {\fs65\c&HFFFFFF&\3c&HB6917C&}Edibility: Highly Delicious\N{\fs60\c&HFFFFFF&\3c&H67515D&}A juvenile magical creature that inhabits coastal waters.\NHas a horrifying appearance and moderately firm flesh,\Nvery suitable for consumption.\NDestroying the brain between its eyes \Nwill reduce rigor mortis and improve meat quality
+Dialogue: 0,0:16:05.94,0:16:07.11,4-normal,,0,0,0,,{\fs100\bord0\b1\3c&H935037&\c&HFFFFFF&\frz19.15\pos(402,904)}and improve meat quality.
+Dialogue: 0,0:23:35.01,0:23:40.02,5-normal,,0,0,0,,{\pos(960,425)\fs65\b1\bord3\c&H748CEE&\3c&HFFFFFF&}Episode 4
+Dialogue: 0,0:23:35.01,0:23:40.02,5-normal,,0,0,0,,{\pos(960,630)\fs70\b1\bord3\c&H748CEE&\3c&HFFFFFF&}The Food Demon Descends. You Are Tartar Sauce
+Dialogue: 0,0:00:06.81,0:00:09.01,dialogue,,0,0,0,,An unfamiliar ceiling.
+Dialogue: 0,0:00:09.01,0:00:10.14,dialogue,,0,0,0,,Just kidding.
+Dialogue: 0,0:00:10.14,0:00:12.82,dialogue,,0,0,0,,Now I can say I've experienced the classic scene\NI want to try at least once in my life.
+Dialogue: 0,0:00:14.78,0:00:16.28,dialogue,,0,0,0,,This is the second morning
+Dialogue: 0,0:00:16.28,0:00:18.64,dialogue,,0,0,0,,since I was summoned\Nto another world.
+Dialogue: 0,0:00:18.64,0:00:21.92,dialogue,,0,0,0,,And I've already met companions\Nwho are willing to offer me a place to stay.
+Dialogue: 0,0:00:21.92,0:00:23.36,dialogue,,0,0,0,,It feels like a dream.
+Dialogue: 0,0:00:23.78,0:00:26.03,dialogue,,0,0,0,,From today on, I'm also an adventurer.
+Dialogue: 0,0:00:26.03,0:00:29.29,dialogue,,0,0,0,,I have to work hard to repay their trust.
+Dialogue: 0,0:02:02.87,0:02:04.65,dialogue,,0,0,0,,{\an8}Starting today, we'll
+Dialogue: 0,0:02:04.65,0:02:06.65,dialogue,,0,0,0,,{\an8}investigate the surroundings of Elrage.
+Dialogue: 0,0:02:06.65,0:02:09.37,dialogue,,0,0,0,,{\an8}I'd like to begin our patrol at the seaside.
+Dialogue: 0,0:02:09.37,0:02:10.89,dialogue,,0,0,0,,Any other suggestions?
+Dialogue: 0,0:02:11.34,0:02:13.75,dialogue,,0,0,0,,A discussion before taking on a quest
+Dialogue: 0,0:02:13.75,0:02:15.88,dialogue,,0,0,0,,- feels so adventurous.\N- The seaside, huh?
+Dialogue: 0,0:02:16.15,0:02:17.85,dialogue,,0,0,0,,If we're going to the seaside,\Nwe've gotta eat fish.
+Dialogue: 0,0:02:17.85,0:02:20.92,dialogue,,0,0,0,,The Sari clams are big\Nand very delicious at this time of year.
+Dialogue: 0,0:02:21.27,0:02:24.38,dialogue,,0,0,0,,So, today's lunch is a seafood feast.
+Dialogue: 0,0:02:25.20,0:02:26.61,dialogue,,0,0,0,,Then we're going to the seaside.
+Dialogue: 0,0:02:26.61,0:02:27.96,dialogue,,0,0,0,,- Agreed.\N- Agreed.
+Dialogue: 0,0:02:27.96,0:02:30.51,dialogue,,0,0,0,,No… wait a minute.
+Dialogue: 0,0:02:30.51,0:02:32.33,dialogue,,0,0,0,,Is it really okay to decide like this?
+Dialogue: 0,0:02:32.33,0:02:33.80,dialogue,,0,0,0,,Besides,
+Dialogue: 0,0:02:33.80,0:02:36.03,dialogue,,0,0,0,,we just finished breakfast.
+Dialogue: 0,0:02:36.03,0:02:38.26,dialogue,,0,0,0,,Why are we already talking about lunch?
+Dialogue: 0,0:02:38.55,0:02:41.49,dialogue,,0,0,0,,Because the breakfast\NRin made was so delicious,
+Dialogue: 0,0:02:41.91,0:02:43.81,dialogue,,0,0,0,,I'm already looking forward to lunch.
+Dialogue: 0,0:02:43.81,0:02:45.52,dialogue,,0,0,0,,I-is that so?
+Dialogue: 0,0:02:46.60,0:02:49.56,dialogue,,0,0,0,,A visitor this early?
+Dialogue: 0,0:02:50.94,0:02:54.96,dialogue,,0,0,0,,Um… thank you very much for yesterday.
+Dialogue: 0,0:02:55.79,0:02:57.05,dialogue,,0,0,0,,Didn't I tell you yesterday?
+Dialogue: 0,0:02:57.36,0:03:01.93,dialogue,,0,0,0,,We rescued a rookie party\Nbeing attacked by the Fire Bear.
+Dialogue: 0,0:03:03.16,0:03:05.95,dialogue,,0,0,0,,You said they are called\N"Lucky Clover," right?
+Dialogue: 0,0:03:05.95,0:03:07.82,dialogue,,0,0,0,,I wasn't there at the time.
+Dialogue: 0,0:03:07.82,0:03:09.18,dialogue,,0,0,0,,I'm glad you're all safe.
+Dialogue: 0,0:03:09.18,0:03:10.21,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:03:10.21,0:03:12.25,dialogue,,0,0,0,,We were all prepared to be wiped out.
+Dialogue: 0,0:03:12.25,0:03:14.57,dialogue,,0,0,0,,Thanks to the help from Glutton's Table,
+Dialogue: 0,0:03:14.57,0:03:17.69,dialogue,,0,0,0,,we and the teacher made it back safely.
+Dialogue: 0,0:03:17.69,0:03:19.07,dialogue,,0,0,0,,No need to thank us.
+Dialogue: 0,0:03:19.07,0:03:22.21,dialogue,,0,0,0,,It's only natural for veterans\Nto help newcomers.
+Dialogue: 0,0:03:22.21,0:03:23.48,dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:03:23.48,0:03:25.40,dialogue,,0,0,0,,Once you become more experienced,
+Dialogue: 0,0:03:25.40,0:03:27.60,dialogue,,0,0,0,,it'll be your turn to help the newcomers.
+Dialogue: 0,0:03:27.60,0:03:28.77,dialogue,,0,0,0,,Y-yes.
+Dialogue: 0,0:03:30.14,0:03:31.76,dialogue,,0,0,0,,His eyes are suddenly sparkling.
+Dialogue: 0,0:03:31.76,0:03:36.14,dialogue,,0,0,0,,Mr. Ville's team really\Nconsists of top-tier adventurers.
+Dialogue: 0,0:03:36.55,0:03:37.82,dialogue,,0,0,0,,Um, you are…
+Dialogue: 0,0:03:37.82,0:03:38.68,dialogue,,0,0,0,,I'm Rento.
+Dialogue: 0,0:03:38.68,0:03:40.60,dialogue,,0,0,0,,I'm a cat beastman, Rento.
+Dialogue: 0,0:03:40.60,0:03:42.12,dialogue,,0,0,0,,Thank you for introducing yourself.
+Dialogue: 0,0:03:42.63,0:03:43.76,dialogue,,0,0,0,,My name is Rin.
+Dialogue: 0,0:03:43.76,0:03:47.31,dialogue,,0,0,0,,I'm the porter and chef\Nfor Glutton's Table.
+Dialogue: 0,0:03:47.74,0:03:51.33,dialogue,,0,0,0,,Rento, you're already an adventurer\Nat such a young age?
+Dialogue: 0,0:03:51.33,0:03:52.17,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:03:52.17,0:03:55.73,dialogue,,0,0,0,,I grew up in a church orphanage.
+Dialogue: 0,0:03:55.73,0:03:58.29,dialogue,,0,0,0,,To help cover\Nthe church's operating costs,
+Dialogue: 0,0:03:58.29,0:04:02.32,dialogue,,0,0,0,,I formed an adventurer party\Nwith my priest teacher and other friends.
+Dialogue: 0,0:04:02.32,0:04:03.54,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:04:03.94,0:04:06.53,dialogue,,0,0,0,,It's very typical of another world,
+Dialogue: 0,0:04:06.53,0:04:08.87,dialogue,,0,0,0,,but I feel like I shouldn't\Ngive a pitying look.
+Dialogue: 0,0:04:08.87,0:04:10.06,dialogue,,0,0,0,,Oh, right.
+Dialogue: 0,0:04:10.06,0:04:11.55,dialogue,,0,0,0,,Wait here for a second.
+Dialogue: 0,0:04:12.25,0:04:12.63,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:04:15.28,0:04:16.43,dialogue,,0,0,0,,Rento.
+Dialogue: 0,0:04:16.82,0:04:18.15,dialogue,,0,0,0,,If you don't mind, please take these.
+Dialogue: 0,0:04:20.54,0:04:22.50,dialogue,,0,0,0,,They have a sweet smell.
+Dialogue: 0,0:04:22.50,0:04:24.14,dialogue,,0,0,0,,What are these?
+Dialogue: 0,0:04:24.14,0:04:27.00,dialogue,,0,0,0,,These are Ruleberry cookies I made.
+Dialogue: 0,0:04:27.00,0:04:28.85,dialogue,,0,0,0,,They're just simple baked cookies,
+Dialogue: 0,0:04:28.85,0:04:29.85,dialogue,,0,0,0,,but if you don't mind,
+Dialogue: 0,0:04:29.85,0:04:31.77,dialogue,,0,0,0,,take them back to the orphanage\Nand share them with the people there.
+Dialogue: 0,0:04:34.55,0:04:36.32,dialogue,,0,0,0,,These are so tasty.
+Dialogue: 0,0:04:36.89,0:04:38.61,dialogue,,0,0,0,,They're crispy and sweet.
+Dialogue: 0,0:04:38.61,0:04:40.66,dialogue,,0,0,0,,The berries are plump and juicy.
+Dialogue: 0,0:04:40.66,0:04:44.26,dialogue,,0,0,0,,I've never had cookies so delicious.
+Dialogue: 0,0:04:44.26,0:04:46.04,dialogue,,0,0,0,,I can't fight.
+Dialogue: 0,0:04:46.04,0:04:47.83,dialogue,,0,0,0,,So I can only\Nsupport everyone in this way.
+Dialogue: 0,0:04:47.83,0:04:49.33,dialogue,,0,0,0,,Keep up your good work, okay?
+Dialogue: 0,0:04:49.33,0:04:50.07,dialogue,,0,0,0,,Okay.
+Dialogue: 0,0:04:51.48,0:04:53.12,dialogue,,0,0,0,,Thank you, Ms. Rin.
+Dialogue: 0,0:04:55.59,0:04:58.03,dialogue,,0,0,0,,This investigation quest we've taken on
+Dialogue: 0,0:04:58.03,0:05:01.92,dialogue,,0,0,0,,is to help kids like him set out\Non adventures with peace of mind.
+Dialogue: 0,0:05:02.69,0:05:04.43,dialogue,,0,0,0,,- Just what\N- Just what
+Dialogue: 0,0:05:04.43,0:05:05.54,dialogue,,0,0,0,,- are these?\N- are these?
+Dialogue: 0,0:05:05.92,0:05:09.76,dialogue,,0,0,0,,Um… you mean the Ruleberry cookies?
+Dialogue: 0,0:05:09.76,0:05:11.90,dialogue,,0,0,0,,Well, yesterday,
+Dialogue: 0,0:05:11.90,0:05:15.55,dialogue,,0,0,0,,I picked them when I met\NMr. Ed and the others in the forest.
+Dialogue: 0,0:05:15.55,0:05:18.74,dialogue,,0,0,0,,I was planning to use them\Nfor today's snack.
+Dialogue: 0,0:05:18.74,0:05:20.94,dialogue,,0,0,0,,Uh, guys?
+Dialogue: 0,0:05:20.94,0:05:22.65,dialogue,,0,0,0,,Only that kid got them? That's not fair.
+Dialogue: 0,0:05:22.65,0:05:24.36,dialogue,,0,0,0,,Yeah… I want them too.
+Dialogue: 0,0:05:24.36,0:05:25.46,dialogue,,0,0,0,,The dessert I've never seen before
+Dialogue: 0,0:05:25.46,0:05:26.71,dialogue,,0,0,0,,really is quite intriguing.
+Dialogue: 0,0:05:26.71,0:05:28.50,dialogue,,0,0,0,,I don't dislike sweets either.
+Dialogue: 0,0:05:28.50,0:05:30.41,dialogue,,0,0,0,,C-calm down.
+Dialogue: 0,0:05:30.41,0:05:33.13,dialogue,,0,0,0,,I saved some for you guys.
+Dialogue: 0,0:05:33.13,0:05:35.29,dialogue,,0,0,0,,And shouldn't we be\Nheading out on the quest?
+Dialogue: 0,0:05:41.19,0:05:44.68,dialogue,,0,0,0,,Is everyone okay? Feeling carsick?
+Dialogue: 0,0:05:45.08,0:05:46.42,dialogue,,0,0,0,,We're fine.
+Dialogue: 0,0:05:46.77,0:05:48.63,dialogue,,0,0,0,,But looking at it again now,
+Dialogue: 0,0:05:48.63,0:05:50.89,dialogue,,0,0,0,,this skill really is amazing.
+Dialogue: 0,0:05:53.29,0:05:55.87,dialogue,,0,0,0,,Aria is so excited and so cute.
+Dialogue: 0,0:05:55.87,0:05:57.64,dialogue,,0,0,0,,Sorry, they're always noisy.
+Dialogue: 0,0:05:58.08,0:06:01.00,dialogue,,0,0,0,,If we go from the port,\Nwe can reach the seaside in no time.
+Dialogue: 0,0:06:01.00,0:06:02.89,dialogue,,0,0,0,,But we didn't get an entry permit,
+Dialogue: 0,0:06:03.41,0:06:06.98,dialogue,,0,0,0,,so we have to take a long detour like this.
+Dialogue: 0,0:06:06.98,0:06:08.03,dialogue,,0,0,0,,It's okay.
+Dialogue: 0,0:06:08.03,0:06:10.04,dialogue,,0,0,0,,That's what a porter like me is for.
+Dialogue: 0,0:06:10.04,0:06:12.11,dialogue,,0,0,0,,I'll get you to any destination safely.
+Dialogue: 0,0:06:12.11,0:06:15.35,dialogue,,0,0,0,,A porter's job isn't transporting\Ntheir own party members.
+Dialogue: 0,0:06:15.96,0:06:16.96,dialogue,,0,0,0,,It's the sea!
+Dialogue: 0,0:06:16.96,0:06:18.38,dialogue,,0,0,0,,Mr. Ville, we're at the seaside.
+Dialogue: 0,0:06:18.99,0:06:22.29,dialogue,,0,0,0,,It would take almost half a day on foot.
+Dialogue: 0,0:06:27.33,0:06:29.59,dialogue,,0,0,0,,Okay, we'll go investigate the area first.
+Dialogue: 0,0:06:29.86,0:06:32.43,dialogue,,0,0,0,,Okay. I'll have lunch ready\Nand wait here for you.
+Dialogue: 0,0:06:32.43,0:06:34.29,dialogue,,0,0,0,,Take care, everyone.
+Dialogue: 0,0:06:34.69,0:06:36.09,dialogue,,0,0,0,,I'll bring back lots of ingredients.
+Dialogue: 0,0:06:36.09,0:06:37.18,dialogue,,0,0,0,,Leave it to us.
+Dialogue: 0,0:06:37.18,0:06:39.67,dialogue,,0,0,0,,Don't forget to do the investigation.
+Dialogue: 0,0:06:39.67,0:06:40.78,dialogue,,0,0,0,,Alright!
+Dialogue: 0,0:06:40.78,0:06:43.07,dialogue,,0,0,0,,- A seaside date with Aria.\N- They're already forgetting about the quest.
+Dialogue: 0,0:06:43.51,0:06:44.82,dialogue,,0,0,0,,Alright, let's head out.
+Dialogue: 0,0:06:48.46,0:06:49.60,dialogue,,0,0,0,,That's…
+Dialogue: 0,0:06:49.94,0:06:53.50,dialogue,,0,0,0,,Our weapons are custom-made\Nthrough a magical contract.
+Dialogue: 0,0:06:53.89,0:06:56.05,dialogue,,0,0,0,,They can be stored and retrieved freely.
+Dialogue: 0,0:06:56.05,0:06:58.04,dialogue,,0,0,0,,But because they're a bit expensive,
+Dialogue: 0,0:06:58.04,0:07:00.25,dialogue,,0,0,0,,not every adventurer has them.
+Dialogue: 0,0:07:00.25,0:07:01.27,dialogue,,0,0,0,,But they're really convenient.
+Dialogue: 0,0:07:01.27,0:07:02.86,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:07:02.86,0:07:03.80,dialogue,,0,0,0,,There aren't any item bags
+Dialogue: 0,0:07:03.80,0:07:06.44,dialogue,,0,0,0,,commonly found in games.
+Dialogue: 0,0:07:07.61,0:07:10.05,dialogue,,0,0,0,,So that's why they need a porter.
+Dialogue: 0,0:07:19.17,0:07:21.01,dialogue,,0,0,0,,Cook the tomato-like ingredients\Nbought at the market
+Dialogue: 0,0:07:21.01,0:07:22.12,dialogue,,0,0,0,,together with the rice.
+Dialogue: 0,0:07:22.12,0:07:23.07,dialogue,,0,0,0,,together with the rice.
+Dialogue: 0,0:07:23.37,0:07:25.43,dialogue,,0,0,0,,And then, the eggplant-like things…
+Dialogue: 0,0:07:25.43,0:07:27.36,dialogue,,0,0,0,,I'll just call them eggplants.
+Dialogue: 0,0:07:27.64,0:07:31.02,dialogue,,0,0,0,,Mr. Ville and the others\Ndon't like vegetables very much.
+Dialogue: 0,0:07:31.02,0:07:34.46,dialogue,,0,0,0,,I'll show them that vegetables\Ncan also be the main dish.
+Dialogue: 0,0:07:34.46,0:07:36.24,dialogue,,0,0,0,,Huh? Vegetables…
+Dialogue: 0,0:07:36.66,0:07:37.77,dialogue,,0,0,0,,Ms. Aria?
+Dialogue: 0,0:07:37.77,0:07:40.33,dialogue,,0,0,0,,I don't like them very much.
+Dialogue: 0,0:07:41.76,0:07:46.09,dialogue,,0,0,0,,But the vitamins in vegetables\Nhelp heal wounds and boost immunity.
+Dialogue: 0,0:07:46.09,0:07:47.88,dialogue,,0,0,0,,It's better to eat a little.
+Dialogue: 0,0:07:48.99,0:07:50.55,dialogue,,0,0,0,,If you say so...
+Dialogue: 0,0:07:50.84,0:07:53.70,dialogue,,0,0,0,,Also, I caught this. It's a gift for you.
+Dialogue: 0,0:07:53.70,0:07:57.19,dialogue,,0,0,0,,A sea bass? It's huge.
+Dialogue: 0,0:07:57.19,0:07:58.77,dialogue,,0,0,0,,I'm really looking forward\Nto today's fish dish.
+Dialogue: 0,0:07:58.77,0:08:01.00,dialogue,,0,0,0,,The ingredient\Nfor the main dish has arrived.
+Dialogue: 0,0:08:01.52,0:08:03.79,dialogue,,0,0,0,,Sauteed sea bass or pan-seared sea bass\Nwith butter would be great choices,
+Dialogue: 0,0:08:03.79,0:08:05.84,dialogue,,0,0,0,,but this time, I'll fry the skin crispy
+Dialogue: 0,0:08:05.84,0:08:08.66,dialogue,,0,0,0,,and make a French-style\Npan-seared sea bass.
+Dialogue: 0,0:08:08.66,0:08:10.95,dialogue,,0,0,0,,Rin, do you have someone you like?
+Dialogue: 0,0:08:10.95,0:08:12.15,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:08:12.15,0:08:13.42,dialogue,,0,0,0,,Someone I like?
+Dialogue: 0,0:08:14.54,0:08:17.43,dialogue,,0,0,0,,This married woman is way too adorable.
+Dialogue: 0,0:08:17.75,0:08:19.27,dialogue,,0,0,0,,I want to talk with you about love.
+Dialogue: 0,0:08:19.27,0:08:21.33,dialogue,,0,0,0,,I heard it's a main topic\Nat girls' gatherings.
+Dialogue: 0,0:08:21.33,0:08:23.40,dialogue,,0,0,0,,What do you think of Ville?\NDo you dislike him?
+Dialogue: 0,0:08:23.40,0:08:24.78,dialogue,,0,0,0,,Ville…
+Dialogue: 0,0:08:24.78,0:08:27.94,dialogue,,0,0,0,,No… who would dislike someone so amazing?
+Dialogue: 0,0:08:28.66,0:08:29.54,dialogue,,0,0,0,,Is it love?
+Dialogue: 0,0:08:30.50,0:08:32.57,dialogue,,0,0,0,,It's probably more like just "like".
+Dialogue: 0,0:08:32.57,0:08:34.51,dialogue,,0,0,0,,Like, huh.
+Dialogue: 0,0:08:34.85,0:08:35.49,dialogue,,0,0,0,,Let me see.
+Dialogue: 0,0:08:36.66,0:08:38.93,dialogue,,0,0,0,,She's completely unfazed.\NA tough nut to crack.
+Dialogue: 0,0:08:39.71,0:08:41.50,dialogue,,0,0,0,,Enough about me.
+Dialogue: 0,0:08:41.50,0:08:44.77,dialogue,,0,0,0,,Ms. Aria, I'd rather know\Nhow you met Mr. Ed.
+Dialogue: 0,0:08:44.99,0:08:45.87,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:08:47.62,0:08:48.32,dialogue,,0,0,0,,It's nothing special.
+Dialogue: 0,0:08:48.77,0:08:49.77,dialogue,,0,0,0,,So cute.
+Dialogue: 0,0:08:52.05,0:08:53.53,dialogue,,0,0,0,,If I don't hear the answer today,
+Dialogue: 0,0:08:53.53,0:08:55.96,dialogue,,0,0,0,,I might not be able to cook.
+Dialogue: 0,0:08:55.96,0:08:57.38,dialogue,,0,0,0,,That's so unfair.
+Dialogue: 0,0:08:57.38,0:08:59.03,dialogue,,0,0,0,,I'm back.
+Dialogue: 0,0:08:59.03,0:09:00.55,dialogue,,0,0,0,,Huh? Aria?
+Dialogue: 0,0:09:00.55,0:09:02.65,dialogue,,0,0,0,,What's going on with you two?
+Dialogue: 0,0:09:02.65,0:09:05.03,dialogue,,0,0,0,,I was cruelly humiliated by Rin.
+Dialogue: 0,0:09:05.03,0:09:08.12,dialogue,,0,0,0,,Rin, what exactly is going on here?
+Dialogue: 0,0:09:08.12,0:09:09.42,dialogue,,0,0,0,,Th-this is a misunderstanding.
+Dialogue: 0,0:09:09.42,0:09:13.30,dialogue,,0,0,0,,I just asked Ms. Aria\Nhow she met you, Mr. Ed.
+Dialogue: 0,0:09:14.68,0:09:16.86,dialogue,,0,0,0,,What? Is that all?
+Dialogue: 0,0:09:16.86,0:09:19.12,dialogue,,0,0,0,,My wife is so cute when she's embarrassed.
+Dialogue: 0,0:09:20.24,0:09:22.72,dialogue,,0,0,0,,To thank you for letting me see\Nthis side of Aria,
+Dialogue: 0,0:09:22.72,0:09:24.31,dialogue,,0,0,0,,I'll give you this as a gift.
+Dialogue: 0,0:09:25.68,0:09:27.09,dialogue,,0,0,0,,Are these edible?
+Dialogue: 0,0:09:27.09,0:09:28.67,dialogue,,0,0,0,,A cube filled with water?
+Dialogue: 0,0:09:28.67,0:09:30.07,dialogue,,0,0,0,,Is this magic, too?
+Dialogue: 0,0:09:30.07,0:09:30.91,dialogue,,0,0,0,,By the way,
+Dialogue: 0,0:09:30.91,0:09:31.63,dialogue,,0,0,0,,isn't this squid?
+Dialogue: 0,0:09:31.63,0:09:32.20,dialogue,,0,0,0,,isn't this squid?
+Dialogue: 0,0:09:32.20,0:09:32.82,dialogue,,0,0,0,,isn't this squid?
+Dialogue: 0,0:09:32.82,0:09:33.58,dialogue,,0,0,0,,This can be delicious, Mr. Ed.
+Dialogue: 0,0:09:33.58,0:09:34.40,dialogue,,0,0,0,,This can be delicious, Mr. Ed.
+Dialogue: 0,0:09:34.40,0:09:34.99,dialogue,,0,0,0,,This can be delicious, Mr. Ed.
+Dialogue: 0,0:09:34.99,0:09:36.88,dialogue,,0,0,0,,Is this delicious?
+Dialogue: 0,0:09:36.88,0:09:37.69,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:09:37.69,0:09:40.32,dialogue,,0,0,0,,It can be served as a main dish\Nor as a snack with drinks.
+Dialogue: 0,0:09:40.32,0:09:42.90,dialogue,,0,0,0,,Basically, you can do anything with it.
+Dialogue: 0,0:09:43.13,0:09:45.55,dialogue,,0,0,0,,But now, let's have lunch first.
+Dialogue: 0,0:09:46.35,0:09:48.98,dialogue,,0,0,0,,Alright, everyone, dig in.
+Dialogue: 0,0:09:51.13,0:09:53.13,dialogue,,0,0,0,,Rin, this is…
+Dialogue: 0,0:09:53.13,0:09:56.05,dialogue,,0,0,0,,There are a lot of vegetables today.
+Dialogue: 0,0:09:56.05,0:09:57.69,dialogue,,0,0,0,,To make it more filling,
+Dialogue: 0,0:09:57.69,0:09:59.80,dialogue,,0,0,0,,I made it a bit oilier on purpose.
+Dialogue: 0,0:09:59.80,0:10:02.34,dialogue,,0,0,0,,We don't really eat vegetables.
+Dialogue: 0,0:10:02.76,0:10:04.56,dialogue,,0,0,0,,Sorry for making you worry about us.
+Dialogue: 0,0:10:05.70,0:10:07.10,dialogue,,0,0,0,,Vegetables…
+Dialogue: 0,0:10:09.70,0:10:10.85,dialogue,,0,0,0,,It's delicious.
+Dialogue: 0,0:10:11.63,0:10:13.86,dialogue,,0,0,0,,It's vegetables,\Nbut it's really delicious.
+Dialogue: 0,0:10:13.86,0:10:16.30,dialogue,,0,0,0,,The cheese and tomato are so good.
+Dialogue: 0,0:10:16.30,0:10:18.11,dialogue,,0,0,0,,Aria is actually eating vegetables!
+Dialogue: 0,0:10:18.32,0:10:19.14,dialogue,,0,0,0,,Great.
+Dialogue: 0,0:10:19.14,0:10:22.48,dialogue,,0,0,0,,The combination of eggplant,\Ncheese, and tomato is truly unbeatable.
+Dialogue: 0,0:10:26.40,0:10:27.46,dialogue,,0,0,0,,This can't be!
+Dialogue: 0,0:10:27.46,0:10:29.76,dialogue,,0,0,0,,Can vegetables really\Nbe made so delicious?
+Dialogue: 0,0:10:29.76,0:10:31.29,dialogue,,0,0,0,,And this tomato rice, too.
+Dialogue: 0,0:10:31.29,0:10:35.34,dialogue,,0,0,0,,The sourness and the aroma of butter\Nare perfectly combined. It's truly exquisite.
+Dialogue: 0,0:10:35.34,0:10:36.27,dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:10:36.27,0:10:39.33,dialogue,,0,0,0,,Vegetables can enrich\Nthe flavor of a dish.
+Dialogue: 0,0:10:39.33,0:10:40.79,dialogue,,0,0,0,,I'll keep racking my brains
+Dialogue: 0,0:10:40.79,0:10:42.25,dialogue,,0,0,0,,to make vegetable dishes\Nthat you will want to eat.
+Dialogue: 0,0:10:42.25,0:10:45.46,dialogue,,0,0,0,,I won't forget about\Nmeat and fish, of course.
+Dialogue: 0,0:10:48.40,0:10:50.64,dialogue,,0,0,0,,- Thanks for the meal.\N - Thanks for the meal.
+Dialogue: 0,0:10:53.50,0:10:56.70,dialogue,,0,0,0,,Rin… is there anything you want?
+Dialogue: 0,0:10:56.70,0:10:58.00,dialogue,,0,0,0,,If I see it, I'll bring it back.
+Dialogue: 0,0:10:58.70,0:10:59.93,dialogue,,0,0,0,,Your chest is touching me.
+Dialogue: 0,0:10:59.93,0:11:02.04,dialogue,,0,0,0,,Let me think. We already have squid,
+Dialogue: 0,0:11:02.04,0:11:03.79,dialogue,,0,0,0,,but if we had other fish and shellfish,
+Dialogue: 0,0:11:03.79,0:11:06.16,dialogue,,0,0,0,,maybe I could make Bouillabaisse,
+Dialogue: 0,0:11:06.16,0:11:08.43,dialogue,,0,0,0,,with some tomatoes and spices for flavor.
+Dialogue: 0,0:11:08.43,0:11:10.75,dialogue,,0,0,0,,Sounds like a seafood soup\Na fisherman would make.
+Dialogue: 0,0:11:10.75,0:11:12.58,dialogue,,0,0,0,,It must be delicious.
+Dialogue: 0,0:11:13.06,0:11:15.49,dialogue,,0,0,0,,Some crab or shrimp\Nwould be a nice addition, I think?
+Dialogue: 0,0:11:15.49,0:11:18.06,dialogue,,0,0,0,,Then I'll go check the tide pools
+Dialogue: 0,0:11:18.06,0:11:20.40,dialogue,,0,0,0,,for any fish that didn't\Nmanage to swim away.
+Dialogue: 0,0:11:20.40,0:11:23.16,dialogue,,0,0,0,,- Wait, wasn't it just like this in the morning?\N- Then I'll go look for shellfish.
+Dialogue: 0,0:11:23.16,0:11:25.18,dialogue,,0,0,0,,- Our real purpose here\N- I'll go catch small fish in the shallows.
+Dialogue: 0,0:11:25.18,0:11:26.28,dialogue,,0,0,0,,- is to investigate the surroundings.\N- I'll go catch small fish in the shallows.
+Dialogue: 0,0:11:27.91,0:11:29.44,dialogue,,0,0,0,,Hey!
+Dialogue: 0,0:11:33.80,0:11:36.02,dialogue,,0,0,0,,Please, you have to help us.
+Dialogue: 0,0:11:39.44,0:11:41.27,dialogue,,0,0,0,,I followed them without thinking.
+Dialogue: 0,0:11:41.27,0:11:42.69,dialogue,,0,0,0,,But they didn't say anything,
+Dialogue: 0,0:11:42.69,0:11:44.32,dialogue,,0,0,0,,so it should be fine.
+Dialogue: 0,0:11:45.28,0:11:46.07,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:11:46.07,0:11:48.22,dialogue,,0,0,0,,Is that a killer whale?
+Dialogue: 0,0:11:48.22,0:11:50.24,dialogue,,0,0,0,,This is a Prankster.
+Dialogue: 0,0:11:50.24,0:11:52.95,dialogue,,0,0,0,,Some people call it\Nthe "Troublemaker of the Shore."
+Dialogue: 0,0:11:53.86,0:11:55.66,dialogue,,0,0,0,,Young lady over there.
+Dialogue: 0,0:11:55.66,0:11:57.27,dialogue,,0,0,0,,Can you hear me?
+Dialogue: 0,0:11:57.56,0:11:58.21,dialogue,,0,0,0,,I am
+Dialogue: 0,0:11:58.21,0:12:01.37,dialogue,,0,0,0,,speaking directly into your mind.
+Dialogue: 0,0:12:01.37,0:12:02.40,dialogue,,0,0,0,,Its voice
+Dialogue: 0,0:12:02.40,0:12:04.76,dialogue,,0,0,0,,is directly reaching my mind.
+Dialogue: 0,0:12:07.03,0:12:08.67,dialogue,,0,0,0,,It's enormous.
+Dialogue: 0,0:12:09.07,0:12:12.60,dialogue,,0,0,0,,There's an untold story
+Dialogue: 0,0:12:12.60,0:12:15.27,dialogue,,0,0,0,,about why I ended up like this.
+Dialogue: 0,0:12:15.55,0:12:17.50,dialogue,,0,0,0,,An untold story?
+Dialogue: 0,0:12:17.50,0:12:19.72,dialogue,,0,0,0,,Yes. You see,
+Dialogue: 0,0:12:20.12,0:12:23.07,dialogue,,0,0,0,,to startle those adventurers,
+Dialogue: 0,0:12:23.62,0:12:27.39,dialogue,,0,0,0,,I planned to leap out of the sea\Nand attack them.
+Dialogue: 0,0:12:27.39,0:12:29.30,dialogue,,0,0,0,,And as a result,
+Dialogue: 0,0:12:31.08,0:12:32.65,dialogue,,0,0,0,,I ended up in this misery.
+Dialogue: 0,0:12:32.65,0:12:34.20,dialogue,,0,0,0,,Isn't that your own fault?
+Dialogue: 0,0:12:34.20,0:12:35.22,dialogue,,0,0,0,,Tee-hee.
+Dialogue: 0,0:12:35.22,0:12:36.74,dialogue,,0,0,0,,Eek! Its smile is so creepy!
+Dialogue: 0,0:12:36.97,0:12:43.93,dialogue,,0,0,0,,Pranksters love to tease people\Nwith strong telepathic abilities.
+Dialogue: 0,0:12:43.93,0:12:46.43,dialogue,,0,0,0,,Young lady, I like your reaction.
+Dialogue: 0,0:12:46.43,0:12:49.93,dialogue,,0,0,0,,I'll give you a reward. Can you help me?
+Dialogue: 0,0:12:49.93,0:12:53.09,dialogue,,0,0,0,,Wouldn't it be better\Nif we just left it alone?
+Dialogue: 0,0:12:53.09,0:12:54.74,dialogue,,0,0,0,,But it is also known
+Dialogue: 0,0:12:54.74,0:12:57.14,dialogue,,0,0,0,,as a "Lucky Messenger."
+Dialogue: 0,0:12:57.14,0:12:59.17,dialogue,,0,0,0,,That is referring to me.
+Dialogue: 0,0:13:00.43,0:13:02.35,dialogue,,0,0,0,,They love pranks,
+Dialogue: 0,0:13:02.35,0:13:03.63,dialogue,,0,0,0,,but if you agree to its request,
+Dialogue: 0,0:13:03.63,0:13:06.11,dialogue,,0,0,0,,it will give you a corresponding reward.
+Dialogue: 0,0:13:06.11,0:13:08.74,dialogue,,0,0,0,,We can't move it on our own.
+Dialogue: 0,0:13:08.74,0:13:11.45,dialogue,,0,0,0,,We need help from capable people like you.
+Dialogue: 0,0:13:11.45,0:13:13.81,dialogue,,0,0,0,,Please. This is all for the reward.
+Dialogue: 0,0:13:17.54,0:13:19.89,dialogue,,0,0,0,,I won't sleep well if we leave it to die.
+Dialogue: 0,0:13:19.89,0:13:20.67,dialogue,,0,0,0,,Alright.
+Dialogue: 0,0:13:29.06,0:13:30.81,dialogue,,0,0,0,,It's not moving at all.
+Dialogue: 0,0:13:30.81,0:13:33.13,dialogue,,0,0,0,,Well, it's slippery here.
+Dialogue: 0,0:13:34.80,0:13:36.61,dialogue,,0,0,0,,It's so hot.
+Dialogue: 0,0:13:42.62,0:13:43.93,dialogue,,0,0,0,,Mr. Ed.
+Dialogue: 0,0:13:43.93,0:13:45.27,dialogue,,0,0,0,,That water cube you showed me.
+Dialogue: 0,0:13:45.27,0:13:47.16,dialogue,,0,0,0,,Can you make another one?
+Dialogue: 0,0:13:47.16,0:13:48.32,dialogue,,0,0,0,,Sure.
+Dialogue: 0,0:13:48.32,0:13:49.72,dialogue,,0,0,0,,But what are you going to do with it?
+Dialogue: 0,0:13:49.72,0:13:51.20,dialogue,,0,0,0,,The sun is so strong,
+Dialogue: 0,0:13:51.20,0:13:54.77,dialogue,,0,0,0,,I think it's better to sprinkle water\Non it to cool it down.
+Dialogue: 0,0:13:54.77,0:13:57.42,dialogue,,0,0,0,,Okay, I can do that.
+Dialogue: 0,0:14:04.45,0:14:07.58,dialogue,,0,0,0,,Young lady, I'm impressed you noticed.
+Dialogue: 0,0:14:07.58,0:14:11.01,dialogue,,0,0,0,,My delicate skin was almost sunburned.
+Dialogue: 0,0:14:11.01,0:14:12.60,dialogue,,0,0,0,,I'll give you a compliment.
+Dialogue: 0,0:14:13.38,0:14:15.05,dialogue,,0,0,0,,Maybe I should just grill it\Ninto crispy whale meat
+Dialogue: 0,0:14:15.05,0:14:16.66,dialogue,,0,0,0,,with salt, pepper, and olive oil.
+Dialogue: 0,0:14:16.66,0:14:17.59,dialogue,,0,0,0,,Young lady?
+Dialogue: 0,0:14:17.59,0:14:20.26,dialogue,,0,0,0,,Everyone, push harder!
+Dialogue: 0,0:14:21.64,0:14:24.84,dialogue,,0,0,0,,I'm usually in charge of backline support.
+Dialogue: 0,0:14:24.84,0:14:26.63,dialogue,,0,0,0,,Me too.
+Dialogue: 0,0:14:26.63,0:14:29.39,dialogue,,0,0,0,,But I'm going to show Aria my cool side.
+Dialogue: 0,0:14:32.90,0:14:35.41,dialogue,,0,0,0,,The problem is\Nthe height difference, right?
+Dialogue: 0,0:14:35.94,0:14:37.06,dialogue,,0,0,0,,Mr. Ed.
+Dialogue: 0,0:14:37.06,0:14:41.89,dialogue,,0,0,0,,Can you make a large water cube\Nabout the same size as this whale?
+Dialogue: 0,0:14:41.89,0:14:42.98,dialogue,,0,0,0,,Sorry.
+Dialogue: 0,0:14:42.98,0:14:45.11,dialogue,,0,0,0,,Even I can't make one that big.
+Dialogue: 0,0:14:45.67,0:14:47.27,dialogue,,0,0,0,,I thought so.
+Dialogue: 0,0:14:48.45,0:14:52.34,dialogue,,0,0,0,,How about we dig a water channel\Nstraight to the sea?
+Dialogue: 0,0:14:52.34,0:14:53.58,dialogue,,0,0,0,,Good idea.
+Dialogue: 0,0:14:53.58,0:14:56.15,dialogue,,0,0,0,,Ed, can you do something\Nwith your earth magic?
+Dialogue: 0,0:14:56.15,0:14:57.73,dialogue,,0,0,0,,I can do this.
+Dialogue: 0,0:14:57.73,0:15:00.96,dialogue,,0,0,0,,It's finally time for me,\Nthe magical alchemist, to show off my skills.
+Dialogue: 0,0:15:02.71,0:15:03.75,dialogue,,0,0,0,,For a water channel,
+Dialogue: 0,0:15:03.75,0:15:06.78,dialogue,,0,0,0,,earth magic and water magic\Nshould do the trick.
+Dialogue: 0,0:15:09.73,0:15:10.81,dialogue,,0,0,0,,What now?
+Dialogue: 0,0:15:14.68,0:15:15.92,dialogue,,0,0,0,,"Shield."
+Dialogue: 0,0:15:22.15,0:15:23.46,dialogue,,0,0,0,,Is that an octopus?
+Dialogue: 0,0:15:23.46,0:15:25.33,dialogue,,0,0,0,,It's a baby Purupu.
+Dialogue: 0,0:15:25.33,0:15:27.02,dialogue,,0,0,0,,Why is it at a beach?
+Dialogue: 0,0:15:28.30,0:15:33.06,dialogue,,0,0,0,,It must have been attracted\Nby my supple and elastic skin,
+Dialogue: 0,0:15:33.06,0:15:35.26,dialogue,,0,0,0,,and wants to attack me\Nwith those tentacles.
+Dialogue: 0,0:15:36.18,0:15:39.00,dialogue,,0,0,0,,I'm too embarrassed to say the rest.
+Dialogue: 0,0:15:40.02,0:15:41.97,dialogue,,0,0,0,,It does look like it's being targeted,
+Dialogue: 0,0:15:41.97,0:15:44.21,dialogue,,0,0,0,,in terms of predation.
+Dialogue: 0,0:15:44.21,0:15:47.03,dialogue,,0,0,0,,Isn't this whale way too calm about this?
+Dialogue: 0,0:15:49.58,0:15:50.67,dialogue,,0,0,0,,Our Glutton's Table
+Dialogue: 0,0:15:50.67,0:15:52.63,dialogue,,0,0,0,,will handle that baby Purupu.
+Dialogue: 0,0:15:52.63,0:15:54.48,dialogue,,0,0,0,,You keep working to save the Prankster.
+Dialogue: 0,0:15:54.48,0:15:55.23,dialogue,,0,0,0,,Right.
+Dialogue: 0,0:15:55.57,0:15:57.08,dialogue,,0,0,0,,I'll help them.
+Dialogue: 0,0:15:57.08,0:15:58.89,dialogue,,0,0,0,,Rin, you stay here.
+Dialogue: 0,0:15:58.89,0:15:59.92,dialogue,,0,0,0,,Ms. Aria!
+Dialogue: 0,0:16:07.34,0:16:08.21,dialogue,,0,0,0,,Mr. Ville.
+Dialogue: 0,0:16:08.21,0:16:10.14,dialogue,,0,0,0,,Aim for the spot between its eyes.
+Dialogue: 0,0:16:10.14,0:16:12.10,dialogue,,0,0,0,,That thing is pretty tasty.
+Dialogue: 0,0:16:12.10,0:16:14.12,dialogue,,0,0,0,,Between the eyes? Tasty?
+Dialogue: 0,0:16:14.12,0:16:15.99,dialogue,,0,0,0,,I don't really get it, but I'll do that.
+Dialogue: 0,0:16:15.99,0:16:17.98,dialogue,,0,0,0,,Let's dig the channel now.
+Dialogue: 0,0:16:17.98,0:16:20.05,dialogue,,0,0,0,,We're all adventurers.\NEven if we can't use magic,
+Dialogue: 0,0:16:20.05,0:16:21.72,dialogue,,0,0,0,,we can dig it with our own hands.
+Dialogue: 0,0:16:23.73,0:16:27.09,dialogue,,0,0,0,,I'll keep splashing water on you, then.
+Dialogue: 0,0:16:27.09,0:16:29.82,dialogue,,0,0,0,,That's a great mindset, young lady.
+Dialogue: 0,0:16:29.82,0:16:32.46,dialogue,,0,0,0,,Don't think you'll stay\Nyoung and beautiful forever
+Dialogue: 0,0:16:32.46,0:16:35.23,dialogue,,0,0,0,,and neglect your skin care.
+Dialogue: 0,0:16:35.86,0:16:41.17,dialogue,,0,0,0,,Maybe I should just take out\Nmy knife to turn you into fried fish.
+Dialogue: 0,0:16:41.87,0:16:44.63,dialogue,,0,0,0,,Is this thing really edible?
+Dialogue: 0,0:16:44.63,0:16:47.70,dialogue,,0,0,0,,Usually, only street stalls\Nuse it for skewers.
+Dialogue: 0,0:16:47.70,0:16:50.58,dialogue,,0,0,0,,But the meat is tough,\Neven has a fishy smell.
+Dialogue: 0,0:16:54.60,0:16:56.82,dialogue,,0,0,0,,So you have eaten it before.
+Dialogue: 0,0:16:56.82,0:16:58.36,dialogue,,0,0,0,,"Thread Bind."
+Dialogue: 0,0:17:01.19,0:17:04.45,dialogue,,0,0,0,,If Rin says it's delicious,\Nit's definitely delicious.
+Dialogue: 0,0:17:04.45,0:17:07.36,dialogue,,0,0,0,,Rin can even make vegetables delicious.
+Dialogue: 0,0:17:07.36,0:17:08.83,dialogue,,0,0,0,,I can look forward to it.
+Dialogue: 0,0:17:08.83,0:17:09.82,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:17:09.82,0:17:11.97,dialogue,,0,0,0,,Those vegetables were really good.
+Dialogue: 0,0:17:11.97,0:17:14.33,dialogue,,0,0,0,,Then this thing must be delicious, too.
+Dialogue: 0,0:17:17.88,0:17:19.73,dialogue,,0,0,0,,Just a little more. Keep it up.
+Dialogue: 0,0:17:19.73,0:17:21.96,dialogue,,0,0,0,,The reward is waiting for us.
+Dialogue: 0,0:17:21.96,0:17:24.81,dialogue,,0,0,0,,Thanks to the cookies that girl gave us.
+Dialogue: 0,0:17:24.81,0:17:26.79,dialogue,,0,0,0,,I feel my strength surging.
+Dialogue: 0,0:17:28.76,0:17:32.04,dialogue,,0,0,0,,Everyone is working so hard for me.
+Dialogue: 0,0:17:32.04,0:17:34.25,dialogue,,0,0,0,,I am deeply loved by everyone.
+Dialogue: 0,0:17:34.25,0:17:37.18,dialogue,,0,0,0,,No… they're clearly doing it\Nfor the reward.
+Dialogue: 0,0:17:37.18,0:17:41.13,dialogue,,0,0,0,,I am the embodiment of beauty\Ndescended upon this world.
+Dialogue: 0,0:17:41.13,0:17:44.06,dialogue,,0,0,0,,It is only natural\Nthat I receive everyone's affection.
+Dialogue: 0,0:17:44.06,0:17:45.58,dialogue,,0,0,0,,I really should just\Nmake it into fried fish.
+Dialogue: 0,0:17:45.58,0:17:47.35,dialogue,,0,0,0,,That piece of belly meat looks delicious,
+Dialogue: 0,0:17:47.35,0:17:48.25,dialogue,,0,0,0,,can I cut it off?
+Dialogue: 0,0:17:48.25,0:17:49.25,dialogue,,0,0,0,,Young lady?
+Dialogue: 0,0:17:56.01,0:17:57.00,dialogue,,0,0,0,,It's through!
+Dialogue: 0,0:17:57.00,0:18:00.17,dialogue,,0,0,0,,Push it out!
+Dialogue: 0,0:18:00.17,0:18:02.93,dialogue,,0,0,0,,Fried fish!
+Dialogue: 0,0:18:02.93,0:18:04.05,dialogue,,0,0,0,,Young lady, what are you saying?
+Dialogue: 0,0:18:09.23,0:18:11.82,dialogue,,0,0,0,,Just fall and become our food!
+Dialogue: 0,0:18:17.42,0:18:19.80,dialogue,,0,0,0,,Back to freedom.
+Dialogue: 0,0:18:24.03,0:18:27.80,dialogue,,0,0,0,,Thanks, little ones.
+Dialogue: 0,0:18:27.80,0:18:31.59,dialogue,,0,0,0,,This is a blessing\Nfrom the Sea Goddess. Catch it!
+Dialogue: 0,0:18:40.20,0:18:42.09,dialogue,,0,0,0,,This is the reward…
+Dialogue: 0,0:18:42.09,0:18:44.63,dialogue,,0,0,0,,Well, it's quite generous.
+Dialogue: 0,0:18:44.63,0:18:46.53,dialogue,,0,0,0,,In terms of both personality and looks…
+Dialogue: 0,0:18:46.53,0:18:47.38,dialogue,,0,0,0,,Ouch.
+Dialogue: 0,0:18:48.59,0:18:50.04,dialogue,,0,0,0,,What's this?
+Dialogue: 0,0:18:51.66,0:18:52.94,dialogue,,0,0,0,,Young lady,
+Dialogue: 0,0:18:52.94,0:18:57.03,dialogue,,0,0,0,,talking with you was really fun.
+Dialogue: 0,0:18:57.03,0:18:58.73,dialogue,,0,0,0,,See you again if fate allows,
+Dialogue: 0,0:18:58.73,0:19:01.39,dialogue,,0,0,0,,young lady from another world.
+Dialogue: 0,0:19:01.39,0:19:02.97,dialogue,,0,0,0,,Huh? W-wait.
+Dialogue: 0,0:19:06.65,0:19:09.55,dialogue,,0,0,0,,It just comes and goes in a flash.
+Dialogue: 0,0:19:09.55,0:19:11.71,dialogue,,0,0,0,,I got huge shrimps.
+Dialogue: 0,0:19:11.71,0:19:13.56,dialogue,,0,0,0,,The fish is still lively.
+Dialogue: 0,0:19:13.56,0:19:16.40,dialogue,,0,0,0,,I didn't expect to receive\Nthe Sea Goddess's blessing.
+Dialogue: 0,0:19:16.40,0:19:18.21,dialogue,,0,0,0,,Although it differs from my faith,
+Dialogue: 0,0:19:18.21,0:19:19.45,dialogue,,0,0,0,,I am still very grateful.
+Dialogue: 0,0:19:19.45,0:19:22.82,dialogue,,0,0,0,,Wow, this is quite the haul.
+Dialogue: 0,0:19:22.82,0:19:26.37,dialogue,,0,0,0,,Rin, here's the dropped item\Nfrom the baby Purupu, as you requested.
+Dialogue: 0,0:19:26.71,0:19:29.54,dialogue,,0,0,0,,It really is a huge haul.
+Dialogue: 0,0:19:29.54,0:19:32.93,dialogue,,0,0,0,,With so much fresh seafood,
+Dialogue: 0,0:19:32.93,0:19:34.67,dialogue,,0,0,0,,for tonight's dinner, let's have…
+Dialogue: 0,0:19:34.67,0:19:36.12,dialogue,,0,0,0,,- Let's have?\N- Let's have?
+Dialogue: 0,0:19:36.12,0:19:38.33,dialogue,,0,0,0,,Seafood BBQ.
+Dialogue: 0,0:19:38.70,0:19:40.97,dialogue,,0,0,0,,- Alright!\N- Awesome!
+Dialogue: 0,0:19:41.61,0:19:43.28,dialogue,,0,0,0,,So, that's how it is.
+Dialogue: 0,0:19:43.59,0:19:45.57,dialogue,,0,0,0,,Seafood BBQ, coming right up.
+Dialogue: 0,0:19:47.26,0:19:49.48,dialogue,,0,0,0,,Besides seafood barbecue,
+Dialogue: 0,0:19:49.48,0:19:51.14,dialogue,,0,0,0,,we also have a deluxe bouillabaisse,
+Dialogue: 0,0:19:51.14,0:19:54.03,dialogue,,0,0,0,,and super chewy baby Purupu tentacles\Nin garlic and olive oil.
+Dialogue: 0,0:19:54.03,0:19:56.96,dialogue,,0,0,0,,I also used the two Suruika squids\Nthat Mr. Ed caught
+Dialogue: 0,0:19:56.96,0:19:58.42,dialogue,,0,0,0,,to make stir-fried squid\Nwith potato and butter.
+Dialogue: 0,0:19:58.42,0:19:59.60,dialogue,,0,0,0,,Alright, everyone.
+Dialogue: 0,0:19:59.60,0:20:02.62,dialogue,,0,0,0,,Help yourselves to whatever you like.
+Dialogue: 0,0:20:02.62,0:20:03.21,dialogue,,0,0,0,,No.
+Dialogue: 0,0:20:03.85,0:20:05.58,dialogue,,0,0,0,,Before that.
+Dialogue: 0,0:20:05.58,0:20:06.59,dialogue,,0,0,0,,Here I am…
+Dialogue: 0,0:20:06.59,0:20:08.29,dialogue,,0,0,0,,Ville and I are ale beer drinkers.
+Dialogue: 0,0:20:08.65,0:20:10.32,dialogue,,0,0,0,,I always drink red wine.
+Dialogue: 0,0:20:10.32,0:20:12.78,dialogue,,0,0,0,,Aria likes sparkling wine, right?
+Dialogue: 0,0:20:13.79,0:20:15.72,dialogue,,0,0,0,,Rin, what will you drink?
+Dialogue: 0,0:20:15.73,0:20:16.62,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:20:16.62,0:20:19.41,dialogue,,0,0,0,,I still have to drive,\Nso I'll have barley tea.
+Dialogue: 0,0:20:19.41,0:20:20.55,dialogue,,0,0,0,,Okay…
+Dialogue: 0,0:20:22.71,0:20:25.60,dialogue,,0,0,0,,A lot of unexpected things happened,
+Dialogue: 0,0:20:25.60,0:20:28.47,dialogue,,0,0,0,,but we completed the quest today.
+Dialogue: 0,0:20:28.81,0:20:32.47,dialogue,,0,0,0,,This was the first quest\Nfor Rin as an adventurer.
+Dialogue: 0,0:20:33.22,0:20:35.82,dialogue,,0,0,0,,Being able to rescue the Prankster
+Dialogue: 0,0:20:35.82,0:20:37.19,dialogue,,0,0,0,,was also thanks to you, Rin.
+Dialogue: 0,0:20:37.19,0:20:38.09,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:20:38.09,0:20:41.32,dialogue,,0,0,0,,That wasn't me.\NIt was everyone's hard work…
+Dialogue: 0,0:20:41.32,0:20:42.82,dialogue,,0,0,0,,Rin, congratulations.
+Dialogue: 0,0:20:44.43,0:20:46.24,dialogue,,0,0,0,,Thank you, Rin.
+Dialogue: 0,0:20:46.75,0:20:49.01,dialogue,,0,0,0,,I'm so glad we met you.
+Dialogue: 0,0:20:49.01,0:20:50.01,dialogue,,0,0,0,,Mr. Ville.
+Dialogue: 0,0:20:50.28,0:20:54.13,dialogue,,0,0,0,,Your imagination and skills\Nhave really helped us a lot.
+Dialogue: 0,0:20:54.13,0:20:56.75,dialogue,,0,0,0,,It's the first time\NI've completed a quest so easily.
+Dialogue: 0,0:20:57.21,0:20:59.36,dialogue,,0,0,0,,Mr. Ed, Mr. Senon.
+Dialogue: 0,0:21:00.05,0:21:03.72,dialogue,,0,0,0,,Most importantly, getting to eat\Nso many delicious meals makes me really happy.
+Dialogue: 0,0:21:04.24,0:21:05.84,dialogue,,0,0,0,,That's all thanks to you, Rin.
+Dialogue: 0,0:21:06.81,0:21:10.92,dialogue,,0,0,0,,Wait, my mind is a mess right now.
+Dialogue: 0,0:21:10.92,0:21:12.64,dialogue,,0,0,0,,Thank you, Rin.
+Dialogue: 0,0:21:12.64,0:21:13.69,dialogue,,0,0,0,,Thanks.
+Dialogue: 0,0:21:13.69,0:21:14.69,dialogue,,0,0,0,,Thank you.
+Dialogue: 0,0:21:14.93,0:21:16.86,dialogue,,0,0,0,,Rin, thank you.
+Dialogue: 0,0:21:16.86,0:21:18.74,dialogue,,0,0,0,,So, with Rin here,
+Dialogue: 0,0:21:18.74,0:21:20.94,dialogue,,0,0,0,,this is the new Glutton's Table.
+Dialogue: 0,0:21:20.94,0:21:23.23,dialogue,,0,0,0,,A toast to our new companion.
+Dialogue: 0,0:21:23.23,0:21:25.00,dialogue,,0,0,0,,- Cheers.\N- Cheers.
+Dialogue: 0,0:21:26.22,0:21:28.35,dialogue,,0,0,0,,Thank you, guys.
+Dialogue: 0,0:21:28.68,0:21:29.76,dialogue,,0,0,0,,Alright, everyone.
+Dialogue: 0,0:21:29.76,0:21:31.18,dialogue,,0,0,0,,Just dig in.
+Dialogue: 0,0:21:31.18,0:21:33.85,dialogue,,0,0,0,,- What's this soup with so many ingredients?\N- No way.
+Dialogue: 0,0:21:33.85,0:21:35.65,dialogue,,0,0,0,,- What's this soup with so many ingredients?\N- This is the meat from that baby Purupu?
+Dialogue: 0,0:21:35.65,0:21:38.21,dialogue,,0,0,0,,- It's super chewy and delicious.\N- The heat is controlled perfectly, Rin.
+Dialogue: 0,0:21:38.21,0:21:40.10,dialogue,,0,0,0,,- The squid is so good.\N- The heat is controlled perfectly, Rin.
+Dialogue: 0,0:21:40.10,0:21:42.84,dialogue,,0,0,0,,Even though it has vegetables in it,\Nit's still delicious.

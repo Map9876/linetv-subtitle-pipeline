@@ -1,0 +1,514 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.69,0:00:11.61,5-normal,,0,0,0,,{\pos(960,108)\fs100\b1\bord0}Kosong...
+Dialogue: 0,0:00:54.86,0:00:58.32,5-normal,,0,0,0,,{\pos(187,76)\fs100\b1\bord3\c&H851F4F&\3c&HFFFFFF&}Bingung
+Dialogue: 0,0:00:58.45,0:01:00.41,5-normal,,0,0,0,,{\fs100\b1\bord6\c&HA02CF7&\3c&H54474D&\fad(0,330)\pos(1796.4,166.8)}Bam!
+Dialogue: 0,0:01:07.63,0:01:08.50,5-normal,,0,0,0,,{\pos(1320,99)\fs100\b1\bord0\c&H4F33BA&}Seram!
+Dialogue: 0,0:01:23.68,0:01:25.35,5-normal,,0,0,0,,{\pos(1347,688)\fs100\b1\bord7.5\c&H955DEF&\3c&H955DEF&\fad(0,150)}Hanaori Meteor
+Dialogue: 0,0:01:23.68,0:01:25.35,5-normal,,0,0,0,,{\pos(1347,688)\fs100\b1\bord6\c&H955DEF&\3c&HE4D7FA&\fad(0,150)}Hanaori Meteor
+Dialogue: 0,0:01:23.68,0:01:27.10,5-normal,,0,0,0,,{\pos(1523,52)\fs80\b1\bord4\c&HACF7F9&\3c&HB992F5&}Reinkarnasi Pahlawan
+Dialogue: 0,0:02:38.76,0:02:42.01,5-normal,,0,0,0,,{\pos(387,114)\fs85\b1\bord4\c&H874EE3&\3c&H581F43&\4c&H541E43&}Episode 1
+Dialogue: 0,0:02:38.76,0:02:42.01,5-normal,,0,0,0,,{\pos(960,750)\fs150\b1\bord4\c&H874EE3&\3c&H581F43&\4c&H541E43&}Pertanda Cinta
+Dialogue: 0,0:02:42.01,0:02:43.76,5-normal,,0,0,0,,{\pos(1056,265)\frz347\fax-0.1\fs100\b1\bord0\c&H48302B&\fad(0,574)}\h\h\hMantan pahlawan dan mantan raja iblis\h\h\h
+Dialogue: 0,0:03:22.97,0:03:28.56,5-normal,,0,0,0,,{\pos(951,193)\fs80\b1\bord0\c&H2D2B50&}Gosip
+Dialogue: 0,0:03:36.27,0:03:38.28,5-normal,,0,0,0,,{\pos(343,373)\fs100\b1\bord4\c&H5B535A&\3c&HD7C8CE&}Haa
+Dialogue: 0,0:03:38.28,0:03:45.24,5-normal,,0,0,0,,{\pos(1809,660)\fs100\b1\bord4\c&HCDC5CB&\3c&HF7FAF8&}Haa
+Dialogue: 0,0:04:03.26,0:04:03.97,5-normal,,0,0,0,,{\pos(1249,224)\frz336.7\fs100\b1\c&HD8FFFB&\3c&HFBF593&}Menang
+Dialogue: 0,0:04:04.22,0:04:04.93,5-normal,,0,0,0,,{\pos(738,208)\frz18.69\fs100\b1\c&HD8FFFB&\3c&HFBF593&}Menang
+Dialogue: 0,0:04:05.14,0:04:05.89,5-normal,,0,0,0,,{\pos(999,103)\fs100\b1\c&HD8FFFB&\3c&HFBF593&}Menang
+Dialogue: 0,0:04:08.39,0:04:10.48,5-normal,,0,0,0,,{\pos(960,323)\fad(0,125)\fs100\b1\bord5\c&H8D95FF&\3c&HFAFAF9&}Penantang Mendekat!
+Dialogue: 0,0:04:11.14,0:04:13.60,5-normal,,0,0,0,,{\frz19.67\fax-0.33\fs80\b1\bord9\shad4\c&HB891F4&\3c&HB891F4&\4c&H222027&\fad(476,482)\pos(1397.8,227.2)}\h\h\hOrang aneh bergabung dalam pertempuran!\h\h\h
+Dialogue: 0,0:04:11.14,0:04:13.60,5-normal,,0,0,0,,{\frz19.67\fax-0.33\fs80\b1\bord3\c&HA22CEB&\3c&HFFF3FF&\fad(476,482)\pos(1397.8,227.2)}\h\h\hOrang aneh bergabung dalam pertempuran!\h\h\h
+Dialogue: 0,0:04:43.97,0:04:47.47,5-normal,,0,0,0,,{\pos(984,797)\fs90\b1\bord0\shad4\c&H33271F&\4c&HFFFFFF&}Jurus rahasia: Pura-pura tidak kenal
+Dialogue: 0,0:04:50.22,0:04:52.85,5-normal,,0,0,0,,{\frz27.91\fs85\b1\bord0\shad4\c&HD8D2D8&\4c&H433942&\fad(210,0)\pos(206.6,158.4)}Kaku
+Dialogue: 0,0:04:59.98,0:05:04.61,5-normal,,0,0,0,,{\frz22.56\fs100\b1\bord0\shad4\c&HDBD8DA&\4c&H433942&\fad(210,0)\pos(229.4,151.4)}Kaku
+Dialogue: 0,0:05:04.61,0:05:10.03,5-normal,,0,0,0,,{\pos(960,62)\fs100\b1\bord6\c&HF6F4F6&\3c&H675B5A&}Buk
+Dialogue: 0,0:05:46.07,0:05:47.74,5-normal,,0,0,0,,{\frz0\fad(150,0)\fs100\b1\bord5\c&H523F33&\3c&HFEFFFF&\pos(390.4,104.2)}Haaah
+Dialogue: 0,0:06:14.10,0:06:15.27,5-normal,,0,0,0,,{\pos(172,99)\fs100\b1\bord0\c&H5A5258&\fad(0,479)}Bam!
+Dialogue: 0,0:06:55.85,0:06:59.44,5-normal,,0,0,0,,{\pos(644,486)\fs80\bord3\b1\c&H342EE9&\3c&H383196&\fad(400,0)}Sombong
+Dialogue: 0,0:08:42.91,0:08:44.79,5-normal,,0,0,0,,{\pos(960,735)\fs100\b1\bord4\c&HFCFCFC&\3c&H201E1E&}Pahlawan itu tertawa terbahak-bahak
+Dialogue: 0,0:08:44.79,0:08:50.76,5-normal,,0,0,0,,{\pos(1312,69)\fs80\b1\bord4\3c&H3E4346&\fad(0,0)}Ahahaha
+Dialogue: 0,0:09:36.84,0:09:39.55,5-normal,,0,0,0,,{\pos(1600,128)\frz342.1\fs90\b1\bord6\c&HCCFECC&\3c&HA94119&\fad(185,0)}Pweh
+Dialogue: 0,0:09:39.55,0:09:40.89,5-normal,,0,0,0,,{\pos(960,82)\fs100\b1\bord6\c&HF6F4F6&\3c&H5D545C&}Buk
+Dialogue: 0,0:10:13.05,0:10:16.22,4-normal,,0,0,0,,{\fs85\b1\bord0\shad3\c&H544014&\4c&HF0DAA4&\fad(900,0)\pos(287,202.8)}Beberapa hari\Nkemudian
+Dialogue: 0,0:11:34.67,0:11:38.92,5-normal,,0,0,0,,{\move(1068,136,232,136,24,4237)\frz352.6\fax0.12\fs100\b1\bord0\c&H923B14&}\h\h\hGuru baru kelas 2–1\h\h\h
+Dialogue: 0,0:11:39.05,0:11:42.22,4-normal,,0,0,0,,{\pos(1309,617)\fs100\b1\bord0\shad5\c&H322849&\4c&HD0C1C7&\fad(450,700)}Satsuki Mako\NEkskul Lari
+Dialogue: 0,0:11:45.26,0:11:47.10,5-normal,,0,0,0,,{\pos(1563,94)\fs90\b1\bord5\c&H0291FF&\3c&H524F56&\fad(150,600)}Hmph
+Dialogue: 0,0:11:49.14,0:11:51.48,5-normal,,0,0,0,,{\pos(431,321)\frz15.82\fs90\b1\bord5\c&H0291FF&\3c&H524F56&\fad(150,660)}Hmph
+Dialogue: 0,0:12:06.28,0:12:09.24,5-normal,,0,0,0,,{\pos(1217,126)\fs65\b1\bord0\c&HF2F8F1&\fad(330,0)}Narukami Ryusei
+Dialogue: 0,0:12:17.71,0:12:22.05,5-normal,,0,0,0,,{\fs80\bord2.5\b1\c&HD74175&\3c&H862A47&\fad(180,600)\pos(1068.667,143)}Meh
+Dialogue: 0,0:12:27.30,0:12:28.64,5-normal,,0,0,0,,{\pos(988,224)\frz10.67\fax-0.21\fs100\b1\bord0\c&H4A131F&\fad(0,309)}\h\h\hKembali ke masa kini\h\h\h
+Dialogue: 0,0:13:13.98,0:13:16.60,5-normal,,0,0,0,,{\move(1330,532,2206,543,22,2607)\frz17.64\fax-0.321\fs100\b1\bord0\c&HD7BD99&\fad(0,100)}\h\h\hRuang staf, tempat aman\h\h\h
+Dialogue: 0,0:13:13.98,0:13:16.60,5-normal,,0,0,0,,{\move(1334,528,2210,539,22,2607)\frz17.64\fax-0.321\fs100\b1\bord0\c&H432501&\fad(0,100)}\h\h\hRuang staf, tempat aman\h\h\h
+Dialogue: 0,0:13:32.45,0:13:36.42,4-normal,,0,0,0,,{\pos(63,656)\fs100\b1\bord0\shad5\c&H1C1D89&\4c&HF5EDFE&\fad(360,728)}Wali Kelas 2-2\NRokudo Sakura
+Dialogue: 0,0:13:32.54,0:13:35.75,5-normal,,0,0,0,,{\fs100\b1\bord4\c&HC872F9&\3c&H8F34DF&\fad(210,570)\pos(1613,419.2)}Pwah
+Dialogue: 0,0:13:44.26,0:13:45.76,5-normal,,0,0,0,,{\pos(558,87)\fs100\b1\bord6\c&H5C5A63&\3c&HF0F0F0&\fad(0,753)}Berkedut
+Dialogue: 0,0:13:50.35,0:13:54.31,6-normal,,0,0,0,,{\fs90\b1\bord0\c&HE8E8E6&\fad(1100,0)\pos(1598.2,164.6)}Mengganggu pelajaran
+Dialogue: 0,0:14:03.48,0:14:10.41,5-normal,,0,0,0,,{\fs80\b1\bord4\c&H270B22&\3c&HE0CEE1&\fad(0,394)\pos(996,52)}Tatap
+Dialogue: 0,0:14:03.48,0:14:10.41,5-normal,,0,0,0,,{\pos(1618,130)\fs80\b1\bord4\c&H270B22&\3c&HE0CEE1&\fad(0,394)}Tatap
+Dialogue: 0,0:14:20.92,0:14:24.38,5-normal,,0,0,0,,{\fax-0.05\fs90\b1\bord0\c&H633732&\fad(0,726)\pos(1537.8,452.2)\frz2.982}\h\h\hKetua kelas datang\h\h\h
+Dialogue: 0,0:14:26.88,0:14:29.59,6-normal,,0,0,0,,{\pos(1869,649)\fs100\b1\bord0\shad5\c&H1B3B58&\4c&HEEDDD4&\fad(210,0)}Nagamori Matsurika\NKetua Kelas
+Dialogue: 0,0:14:41.86,0:14:46.57,5-normal,,0,0,0,,{\fs100\b1\bord0\c&HBF5C45&\fad(1100,0)\pos(1000.2,135.2)}Tidak ada komentar
+Dialogue: 0,0:14:46.57,0:14:48.45,5-normal,,0,0,0,,{\pos(475,354)\frz354.3\fax0.07\fad(0,1500)\fs100\b1\bord0\c&H46220A&}\h\h\hMata berbinar\h\h\h
+Dialogue: 0,0:15:09.93,0:15:10.68,5-normal,,0,0,0,,{\pos(985,223)\frz350.1\fax0.13\fs100\b1\bord0\c&H3B0822&}\h\h\hRahasia kita berdua\h\h\h
+Dialogue: 0,0:16:33.84,0:16:37.30,5-normal,,0,0,0,,{\pos(1524,65)\fs80\b1\bord3\c&H1B091A&\3c&HD7B1B9&}Grrrr
+Dialogue: 0,0:16:40.56,0:16:42.81,5-normal,,0,0,0,,{\pos(953,92)\fs100\b1\bord6\c&HE51B74&\3c&H3F0C1C&}Grrrrr
+Dialogue: 0,0:16:42.94,0:16:46.52,5-normal,,0,0,0,,{\fs100\b1\bord6\c&HE51B74&\3c&H3F0C1C&\pos(1721,611)}Grrrr
+Dialogue: 0,0:16:46.52,0:16:47.19,5-normal,,0,0,0,,{\pos(984,192)\frz10\fax-0.17\fs100\b1\bord0\c&H4D0B18&}\h\h\hDatanglah ke gedung belakang sekolah\h\h\h
+Dialogue: 0,0:16:51.03,0:16:52.57,5-normal,,0,0,0,,{\frz354.6\fs100\b1\bord3\c&HF4B955&\3c&HA67049&\fad(189,700)\pos(1605,766)}Pweh
+Dialogue: 0,0:16:51.03,0:16:52.57,5-normal,,0,0,0,,{\frz354.6\fs100\b1\bord0\c&H4C1405&\fad(189,700)\pos(1609,763)}Pweh
+Dialogue: 0,0:17:35.49,0:17:36.78,5-normal,,0,0,0,,{\move(939,305,939,-82,23,1274)\fs100\b1\bord0\c&H6A8CAB&}Ada yang memperhatikan...
+Dialogue: 0,0:17:35.49,0:17:36.78,5-normal,,0,0,0,,{\move(937,309,937,-77,23,1274)\fs100\b1\bord0\c&H021733&}Ada yang memperhatikan...
+Dialogue: 0,0:17:46.58,0:17:51.04,5-normal,,0,0,0,,{\pos(785,662)\fs100\b1\shad2\c&H1A181A&\3c&HE7EAE9&\4c&HE7EAE9&\fad(450,0)}Mengancam
+Dialogue: 0,0:17:59.59,0:18:02.56,5-normal,,0,0,0,,{\pos(1691,236)\fs80\b1\shad2\c&H000000&\3c&HD4C8C9&\4c&HD4C8C9&}Hmph
+Dialogue: 0,0:17:59.59,0:18:02.56,5-normal,,0,0,0,,{\pos(1462,839)\fs80\b1\shad2\c&H000000&\3c&HD4C8C9&\4c&HD4C8C9&}Hmph
+Dialogue: 0,0:17:59.59,0:18:02.56,5-normal,,0,0,0,,{\pos(288,410)\fs80\b1\shad2\c&H000000&\3c&HD4C8C9&\4c&HD4C8C9&}Hmph
+Dialogue: 0,0:18:06.56,0:18:08.02,5-normal,,0,0,0,,{\pos(1646,152)\frz339\fs100\b1\bord0\c&HCBC7CA&\fad(270,0)}Grrr
+Dialogue: 0,0:18:27.16,0:18:29.62,6-normal,,0,0,0,,{\fs100\b1\bord0\c&H542E19&\pos(1220,329)}Kekuatan gelap
+Dialogue: 0,0:18:34.30,0:18:36.26,5-normal,,0,0,0,,{\move(1399,331,1444,221,22,1940)\frz332.5\fs85\b1\bord0\c&HFBF9F9&\fad(270,0)}Huuuuu
+Dialogue: 0,0:18:36.80,0:18:38.26,5-normal,,0,0,0,,{\pos(1646,152)\frz339\fs100\b1\bord0\c&HCBC7CA&\fad(270,360)}Grrr
+Dialogue: 0,0:18:47.77,0:18:49.90,5-normal,,0,0,0,,{\move(1249,277,2285,277,23,2109)\fs100\b1\bord0\c&H473029&}Cemburu
+Dialogue: 0,0:19:24.89,0:19:27.85,5-normal,,0,0,0,,{\move(-681,113,975,113,24,2943)\frz356.3\fs100\b1\bord0\c&H582C25&}Pertemuan di kantin
+Dialogue: 0,0:19:29.68,0:19:31.27,5-normal,,0,0,0,,{\fs100\b1\bord2.5\c&H605C65&\3c&H3A3840&\fad(180,475)\pos(212.444,99.444)\frz13.5}Aduh...
+Dialogue: 0,0:20:01.30,0:20:05.05,5-normal,,0,0,0,,{\move(1316,398,1315,1200,1000,3737)\frz350.7\fax0.07\fs100\b1\bord0\shad6\c&HF9F9F9&\4c&H655748&}\h\h\hFantasinya\h\h\h
+Dialogue: 0,0:20:32.58,0:20:36.00,5-normal,,0,0,0,,{\pos(384,158)\fs100\b1\bord3\c&HDF97D2&\3c&HE8FFFA&}Berbinar
+Dialogue: 0,0:22:05.97,0:22:10.93,5-normal,,0,0,0,,{\move(972,273,972,1299,563,4943)\fs100\b1\bord0\shad2\c&H8851AF&\4c&H2E262A&}Kekuatan pahlawan dan {\c&H421DAB&}kekuatan raja iblis
+Dialogue: 0,0:23:20.46,0:23:21.92,5-normal,,0,0,0,,{\fs100\b1\bord0\c&HD1DAD0&\pos(1687.2,303.2)}Kuraishi\NMana
+Dialogue: 0,0:23:21.92,0:23:23.63,5-normal,,0,0,0,,{\pos(170,426)\fs100\b1\bord0\c&HD9DFD9&}Minto
+Dialogue: 0,0:23:25.96,0:23:27.46,5-normal,,0,0,0,,{\pos(960,102)\fs100\b1\bord5\c&HFAFAFA&\3c&H752DAD&}Episode Selanjutnya
+Dialogue: 0,0:23:27.46,0:23:28.59,5-normal,,0,0,0,,{\pos(960,102)\fs100\b1\bord5\c&HFAFAFA&\3c&H8E4B2C&}Episode Selanjutnya
+Dialogue: 0,0:23:28.59,0:23:29.92,5-normal,,0,0,0,,{\pos(960,102)\fs100\b1\bord5\c&HFAFAFA&\3c&H2CB736&}Episode Selanjutnya
+Dialogue: 0,0:23:29.92,0:23:31.22,5-normal,,0,0,0,,{\pos(960,102)\fs100\b1\bord5\c&HFAFAFA&\3c&H9EB21B&}Episode Selanjutnya
+Dialogue: 0,0:23:31.22,0:23:32.39,5-normal,,0,0,0,,{\pos(960,102)\fs100\b1\bord5\c&HFAFAFA&\3c&H4353CF&}Episode Selanjutnya
+Dialogue: 0,0:23:32.39,0:23:33.55,5-normal,,0,0,0,,{\pos(960,102)\fs100\b1\bord5\c&HFAFAFA&\3c&H5B39BE&}Episode Selanjutnya
+Dialogue: 0,0:23:33.55,0:23:34.14,5-normal,,0,0,0,,{\pos(960,102)\fs100\b1\bord5\c&HFAFAFA&\3c&HA83858&}Episode Selanjutnya
+Dialogue: 0,0:23:34.14,0:23:34.64,5-normal,,0,0,0,,{\pos(960,102)\fs100\b1\bord5\c&HFAFAFA&\3c&H5F38A9&}Episode Selanjutnya
+Dialogue: 0,0:23:34.64,0:23:36.01,5-normal,,0,0,0,,{\pos(960,102)\fs100\b1\bord5\c&HFAFAFA&\3c&H3F8024&}Episode Selanjutnya
+Dialogue: 0,0:23:38.60,0:23:40.98,5-normal,,0,0,0,,{\pos(960,401)\fs100\b1\bord4\c&H741422&\3c&HFFFFF9&}Episode 2: Penyihir Oz
+Dialogue: 0,0:23:40.98,0:23:50.99,4-normal,,0,0,0,,{\pos(87,945)\fs65\b1\bord2.5\shad2\3c&H363232&\4c&H363232&}Ilustrasi: Okuda Yosuke
+Dialogue: 0,0:18:32.05,0:18:34.38,Default,,0,0,0,,Mereka takut kekuatan raja iblisku.
+Dialogue: 0,0:13:49.81,0:13:52.19,Default,,0,0,0,,Raja iblis Scarlet Eyes,
+Dialogue: 0,0:00:09.70,0:00:11.62,Default,,0,0,0,,Kosong.
+Dialogue: 0,0:00:12.28,0:00:15.95,Default,,0,0,0,,Namaku Narukami Ryusei,\Nseorang NEET.
+Dialogue: 0,0:00:15.95,0:00:19.08,Default,,0,0,0,,Orang yang sudah patah semangat\Ntanpa tujuan hidup.
+Dialogue: 0,0:00:19.69,0:00:23.33,Default,,0,0,0,,Pemberontak yang melawan arus,\Ndan kamar ini adalah bentengku.
+Dialogue: 0,0:00:23.33,0:00:27.23,Default,,0,0,0,,Kakak Sampah, ada tamu!
+Dialogue: 0,0:00:27.23,0:00:30.30,Default,,0,0,0,,Belakangan ini,\Nadikku pun jadi kasar padaku.
+Dialogue: 0,0:00:30.30,0:00:33.43,Default,,0,0,0,,Ada tamu?\NMemangnya aku punya kenalan?
+Dialogue: 0,0:00:42.23,0:00:45.94,Default,,0,0,0,,Akhirnya ketemu, Raja Iblis Scarlet Eyes!
+Dialogue: 0,0:00:47.44,0:00:50.97,Default,,0,0,0,,Aku tidak menyangka kamu juga\Nbereinkarnasi ke dunia ini.
+Dialogue: 0,0:00:51.53,0:00:54.87,Default,,0,0,0,,Jangan bilang kamu sudah melupakanku!
+Dialogue: 0,0:00:54.87,0:00:56.87,Default,,0,0,0,,Eng, kamu siapa?
+Dialogue: 0,0:00:56.87,0:00:58.33,Default,,0,0,0,,Eh?
+Dialogue: 0,0:00:58.33,0:01:00.50,Default,,0,0,0,,Hanaori Meteor.
+Dialogue: 0,0:01:00.50,0:01:04.46,Default,,0,0,0,,Kaya, cantik, dan populer.
+Dialogue: 0,0:01:05.17,0:01:07.55,Default,,0,0,0,,Lalu aku datang untuk membunuhmu!
+Dialogue: 0,0:01:07.55,0:01:08.51,Default,,0,0,0,,Seram!
+Dialogue: 0,0:01:08.51,0:01:10.05,Default,,0,0,0,,Bu, telepon polisi!
+Dialogue: 0,0:01:10.05,0:01:11.97,Default,,0,0,0,,Jangan!
+Dialogue: 0,0:02:44.85,0:02:50.33,Default,,0,0,0,,Benar, aku, Narukami Ryusei,\Ndulunya Raja Iblis dari dunia lain.
+Dialogue: 0,0:02:50.94,0:02:54.82,Default,,0,0,0,,Gadis ini adalah pahlawan\Nyang mengalahkanku!
+Dialogue: 0,0:02:54.82,0:02:56.95,Default,,0,0,0,,Ternyata dia bereinkarnasi juga.
+Dialogue: 0,0:02:56.95,0:03:00.66,Default,,0,0,0,,Ada apa?\NTerlalu takut untuk berbicara?
+Dialogue: 0,0:03:00.66,0:03:03.70,Default,,0,0,0,,Kita sedang hidup di zaman damai,\Nkamu lagi melantur, ya?
+Dialogue: 0,0:03:04.62,0:03:07.17,Default,,0,0,0,,Apa yang membuatnya senang?
+Dialogue: 0,0:03:07.17,0:03:09.59,Default,,0,0,0,,Karena aku sekarang seorang NEET?
+Dialogue: 0,0:03:11.59,0:03:16.01,Default,,0,0,0,,Izinkan aku menjelaskan gaya hidup\NNEET bernama Narukami Ryusei.
+Dialogue: 0,0:03:16.47,0:03:17.97,Default,,0,0,0,,Bangun langsung buka internet.
+Dialogue: 0,0:03:18.47,0:03:19.97,Default,,0,0,0,,Bermain gim sampai malam.
+Dialogue: 0,0:03:20.47,0:03:22.97,Default,,0,0,0,,Kadang-kadang aku menonton film,\Nacara TV, dan anime.
+Dialogue: 0,0:03:22.97,0:03:25.85,Default,,0,0,0,,Karena tidak sanggup jadi bahan gosip,
+Dialogue: 0,0:03:25.85,0:03:28.56,Default,,0,0,0,,aku mengunci diri di kamarku.
+Dialogue: 0,0:03:28.56,0:03:32.02,Default,,0,0,0,,Bahkan adikku yang tadinya imut...
+Dialogue: 0,0:03:32.02,0:03:34.15,Default,,0,0,0,,Cari kerja sana, Sampah.
+Dialogue: 0,0:03:34.86,0:03:36.28,Default,,0,0,0,,Jadi begitu.
+Dialogue: 0,0:03:37.07,0:03:38.28,Default,,0,0,0,,Terlalu berat.
+Dialogue: 0,0:03:38.75,0:03:41.53,Default,,0,0,0,,Apa ini yang namanya kehidupan?
+Dialogue: 0,0:03:41.53,0:03:45.25,Default,,0,0,0,,Rasanya lebih mirip mayat hidup.
+Dialogue: 0,0:03:46.25,0:03:48.92,Default,,0,0,0,,Tapi aku cukup pandai dalam gim video.
+Dialogue: 0,0:03:48.92,0:03:50.99,Default,,0,0,0,,Lebih ke hanya bisa itu.
+Dialogue: 0,0:03:50.99,0:03:54.42,Default,,0,0,0,,Main gim sepuluh jam sehari\Nbenar-benar bikin pegal.
+Dialogue: 0,0:03:55.51,0:03:57.34,Default,,0,0,0,,Membenamkan diri dalam gim PVP
+Dialogue: 0,0:03:57.34,0:04:00.09,Default,,0,0,0,,membuatku melupakan rasa bersalahku.
+Dialogue: 0,0:04:00.93,0:04:02.05,Default,,0,0,0,,Menjadi pemain profesional.
+Dialogue: 0,0:04:02.56,0:04:05.18,Default,,0,0,0,,Itu satu-satunya tujuan hidupku.
+Dialogue: 0,0:04:06.35,0:04:08.39,Default,,0,0,0,,Siapa yang siap bertarung?
+Dialogue: 0,0:04:14.19,0:04:18.91,Default,,0,0,0,,Tenang saja, di mata masyarakat,\Naku tidak berbahaya.
+Dialogue: 0,0:04:18.91,0:04:20.62,Default,,0,0,0,,Apa yang kamu bicarakan?
+Dialogue: 0,0:04:20.62,0:04:24.32,Default,,0,0,0,,Meski begitu, aku tidak bisa\Nmengabaikan Raja Iblis.
+Dialogue: 0,0:04:24.32,0:04:27.08,Default,,0,0,0,,Aku harus memberimu pelajaran.
+Dialogue: 0,0:04:27.08,0:04:29.75,Default,,0,0,0,,Merepotkan sekali dia ini.
+Dialogue: 0,0:04:29.75,0:04:31.04,Default,,0,0,0,,Sungguh mengejutkan.
+Dialogue: 0,0:04:31.04,0:04:33.44,Default,,0,0,0,,Setelah mengikuti jejak sihirmu,
+Dialogue: 0,0:04:33.44,0:04:36.30,Default,,0,0,0,,ternyata Raja Iblis-nya\Nlagi mengurung diri.
+Dialogue: 0,0:04:36.76,0:04:38.63,Default,,0,0,0,,Sungguh sebuah kejatuhan!
+Dialogue: 0,0:04:39.24,0:04:41.59,Default,,0,0,0,,Ada yang sedang bersenang-senang.
+Dialogue: 0,0:04:41.59,0:04:43.76,Default,,0,0,0,,Bagaimana cara mengatasi situasi ini, ya?
+Dialogue: 0,0:04:43.76,0:04:47.52,Default Above,,0,0,0,,Jadi, sebenarnya ada perlu apa?
+Dialogue: 0,0:04:47.52,0:04:50.10,Default,,0,0,0,,Tunggu!\NJangan berpura-pura, dong!
+Dialogue: 0,0:04:50.19,0:04:51.52,Default,,0,0,0,,Siapa yang berpura-pura?
+Dialogue: 0,0:04:51.52,0:04:52.86,Default,,0,0,0,,Kamu!
+Dialogue: 0,0:04:52.86,0:04:56.11,Default,,0,0,0,,Kalau kamu tidak mengakui\Nsemua yang kukatakan,
+Dialogue: 0,0:04:56.11,0:04:59.86,Default,,0,0,0,,aku akan terdengar\Nseperti orang gila!
+Dialogue: 0,0:04:59.95,0:05:03.37,Default,,0,0,0,,Terdengar seperti orang gila?
+Dialogue: 0,0:05:03.37,0:05:04.62,Default,,0,0,0,,Bukannya memang gila?
+Dialogue: 0,0:05:04.62,0:05:06.33,Default,,0,0,0,,Kamu!
+Dialogue: 0,0:05:06.33,0:05:07.70,Default,,0,0,0,,Sacred Knuckle!
+Dialogue: 0,0:05:07.70,0:05:10.04,Default,,0,0,0,,- Aduh, aduh, aduh!\N- Rasakan Justice Fist dan matilah!
+Dialogue: 0,0:05:14.25,0:05:16.46,Default,,0,0,0,,A-Anggap saja rumah sendiri.
+Dialogue: 0,0:05:19.97,0:05:22.30,Default,,0,0,0,,Adikmu imut.
+Dialogue: 0,0:05:22.30,0:05:23.39,Default,,0,0,0,,Iya.
+Dialogue: 0,0:05:27.31,0:05:31.31,Default,,0,0,0,,Sifat cerobohmu itu masih sama\Nseperti sebelum reinkarnasi.
+Dialogue: 0,0:05:32.65,0:05:36.15,Default,,0,0,0,,Lama tidak bertemu, musuh bebuyutanku.
+Dialogue: 0,0:05:41.53,0:05:43.03,Default,,0,0,0,,Apa kamu baik-baik saja?
+Dialogue: 0,0:05:44.32,0:05:46.03,Default,,0,0,0,,Pahlawan Gadis Bokong.
+Dialogue: 0,0:05:46.03,0:05:47.74,Default,,0,0,0,,Yang benar Pahlawan Meteor!
+Dialogue: 0,0:05:48.41,0:05:51.08,Default,,0,0,0,,Ingat pakaian minim dan rok pendekmu?
+Dialogue: 0,0:05:51.08,0:05:53.00,Default,,0,0,0,,Berhenti! Jangan ingatkan aku!
+Dialogue: 0,0:05:53.00,0:05:54.46,Default,,0,0,0,,Itu cara berpakaianmu sendiri.
+Dialogue: 0,0:05:54.46,0:05:56.88,Default,,0,0,0,,Itu pelecehan seksual!
+Dialogue: 0,0:05:56.88,0:06:00.55,Default,,0,0,0,,Aku harus menyerap energi roh\Nlangsung melalui kulitku!
+Dialogue: 0,0:06:00.55,0:06:02.43,Default,,0,0,0,,Makanya zirahku minimalis
+Dialogue: 0,0:06:02.43,0:06:05.18,Default,,0,0,0,,untuk memperkuat diriku\Ndengan energi roh!
+Dialogue: 0,0:06:05.18,0:06:06.76,Default,,0,0,0,,Selain itu...
+Dialogue: 0,0:06:06.76,0:06:08.22,Default,,0,0,0,,Matilah!
+Dialogue: 0,0:06:08.22,0:06:09.93,Default,,0,0,0,,Kosakatamu jelek.
+Dialogue: 0,0:06:09.93,0:06:11.64,Default,,0,0,0,,Kamu sudah pernah membunuhku, kan?
+Dialogue: 0,0:06:11.64,0:06:13.27,Default,,0,0,0,,Kalau begitu, mati lagi!
+Dialogue: 0,0:06:13.27,0:06:14.52,Default,,0,0,0,,Salahmu sendiri meninggalkan jejak sihir!
+Dialogue: 0,0:06:14.52,0:06:16.81,Default,,0,0,0,,Salahmu sendiri meninggalkan jejak sihir!
+Dialogue: 0,0:06:16.81,0:06:19.32,Default,,0,0,0,,Kalau tidak, mana mungkin\Naku akan melacakmu!
+Dialogue: 0,0:06:19.32,0:06:21.78,Default,,0,0,0,,Kamu pasti sedang merencanakan hal jahat!
+Dialogue: 0,0:06:21.78,0:06:23.74,Default,,0,0,0,,Ayo, ungkapkan rahasiamu!
+Dialogue: 0,0:06:24.57,0:06:26.82,Default,,0,0,0,,Aku hanya menggunakan sihir\Nuntuk mencari seseorang.
+Dialogue: 0,0:06:26.82,0:06:30.87,Default,,0,0,0,,Maksudnya kamu sempat mencariku?\NKamu rindu musuh bebuyutanmu?
+Dialogue: 0,0:06:30.87,0:06:32.25,Default,,0,0,0,,Bukan kamu.
+Dialogue: 0,0:06:32.25,0:06:34.25,Default,,0,0,0,,Jangan bilang mau balas dendam?\NSeram.
+Dialogue: 0,0:06:34.25,0:06:35.79,Default,,0,0,0,,Dengarkan aku dulu.
+Dialogue: 0,0:06:37.04,0:06:38.92,Default,,0,0,0,,Kamu masih saja menyebalkan.
+Dialogue: 0,0:06:38.92,0:06:40.38,Default,,0,0,0,,Jangan sebut aku begitu!
+Dialogue: 0,0:06:40.80,0:06:43.05,Default,,0,0,0,,Aku hanya pengurung diri,\Nbukan Raja Iblis lagi.
+Dialogue: 0,0:06:43.05,0:06:44.59,Default,,0,0,0,,Seolah-olah itu lebih baik.
+Dialogue: 0,0:06:44.59,0:06:48.89,Default,,0,0,0,,Mantan Raja Iblis introver yang mengurung diri,\Npasti akan jahat lagi!
+Dialogue: 0,0:06:48.89,0:06:50.60,Default,,0,0,0,,Meteor juga bilang begitu.
+Dialogue: 0,0:06:50.60,0:06:52.48,Default,,0,0,0,,Terus kamu siapa?
+Dialogue: 0,0:06:52.48,0:06:54.64,Default,,0,0,0,,Introver adalah dark side.
+Dialogue: 0,0:06:54.64,0:06:55.77,Default,,0,0,0,,Bahasa Inggris?
+Dialogue: 0,0:06:55.77,0:06:58.02,Default Above,,0,0,0,,Aku bisa berbicara bahasa Inggris!
+Dialogue: 0,0:06:58.02,0:06:59.44,Default Above,,0,0,0,,Kamu bodoh, ya?
+Dialogue: 0,0:06:59.44,0:07:04.03,Default,,0,0,0,,Meski sudah bereinkarnasi, memangnya\Nsegampang itu berhenti jadi Raja Iblis?
+Dialogue: 0,0:07:04.03,0:07:06.03,Default,,0,0,0,,Bukannya perlu penyucian diri dulu?
+Dialogue: 0,0:07:06.03,0:07:08.12,Default,,0,0,0,,Misalnya berkontribusi pada masyarakat.
+Dialogue: 0,0:07:08.12,0:07:09.41,Default,,0,0,0,,Tidak mau.
+Dialogue: 0,0:07:09.41,0:07:12.08,Default,,0,0,0,,Minimal memulung sampah\Natau jadi sukarelawan.
+Dialogue: 0,0:07:12.08,0:07:13.25,Default,,0,0,0,,Ogah.
+Dialogue: 0,0:07:14.75,0:07:16.54,Default,,0,0,0,,Kalau begitu, lakukan kejahatan
+Dialogue: 0,0:07:16.54,0:07:18.17,Default,,0,0,0,,lalu dikalahkan olehku lagi.
+Dialogue: 0,0:07:18.17,0:07:19.79,Default,,0,0,0,,Jadi itu tujuan aslimu!
+Dialogue: 0,0:07:19.79,0:07:23.96,Default,,0,0,0,,Aku hanya ingin menghabiskan hidup\Ntanpa mengganggu siapa pun.
+Dialogue: 0,0:07:23.96,0:07:26.30,Default,,0,0,0,,Kamu pikir aku akan percaya?
+Dialogue: 0,0:07:27.72,0:07:31.31,Default,,0,0,0,,Itu adalah kisah balas dendam\NRaja Iblis Kematian.
+Dialogue: 0,0:07:31.31,0:07:34.35,Default,,0,0,0,,Penyihir istana\Nyang kerajaannya dihancurkan
+Dialogue: 0,0:07:34.35,0:07:38.44,Default,,0,0,0,,menjadi sosok abadi melalui kekuatan terlarang\Ndemi membalas dendam.
+Dialogue: 0,0:07:39.40,0:07:42.15,Default,,0,0,0,,Dia menciptakan pasukan mayat hidup,
+Dialogue: 0,0:07:42.15,0:07:45.36,Default,,0,0,0,,meluluhlantakkan semua negeri musuhnya,
+Dialogue: 0,0:07:45.36,0:07:49.12,Default,,0,0,0,,dan mengubah benua ini menjadi\Nneraka berisi lautan darah
+Dialogue: 0,0:07:49.12,0:07:50.99,Default,,0,0,0,,dan gunungan mayat.
+Dialogue: 0,0:07:51.70,0:07:56.96,Default,,0,0,0,,Penguasa negeri orang mati, musuh bagi\Nseluruh makhluk hidup di benua ini.
+Dialogue: 0,0:07:57.37,0:08:00.76,Default,,0,0,0,,Raja Iblis bermata merah darah\Nyang berlumur maut dan api.
+Dialogue: 0,0:08:00.76,0:08:03.08,Default,,0,0,0,,Kamu pikir sosok seperti itu\Nakan hidup tenang
+Dialogue: 0,0:08:03.08,0:08:05.16,Default,,0,0,0,,hanya karena bereinkarnasi?
+Dialogue: 0,0:08:05.16,0:08:07.97,Default,,0,0,0,,Aku hanya ingin membalaskan\Ndendam Tuan Putri.
+Dialogue: 0,0:08:07.97,0:08:10.01,Default,,0,0,0,,Kemudian dikalahkan olehmu.
+Dialogue: 0,0:08:10.62,0:08:12.93,Default,,0,0,0,,Raja Iblis itu sudah tidak ada lagi.
+Dialogue: 0,0:08:13.43,0:08:16.64,Default,,0,0,0,,Jadi, orang yang kamu cari itu...
+Dialogue: 0,0:08:17.50,0:08:20.10,Default,,0,0,0,,Benar, jiwa Tuan Putri.
+Dialogue: 0,0:08:22.06,0:08:26.69,Default,,0,0,0,,Kemungkinannya ada,\Njadi aku sangat ingin mencarinya.
+Dialogue: 0,0:08:27.39,0:08:31.77,Default,,0,0,0,,Tapi, jejak jiwanya sama sekali\Ntidak ketemu di dunia ini.
+Dialogue: 0,0:08:32.28,0:08:36.40,Default,,0,0,0,,Kamu sampai membuang kemanusiaanmu\Nuntuk membalaskan dendamnya.
+Dialogue: 0,0:08:36.40,0:08:38.79,Default,,0,0,0,,Dia pasti sangat berarti bagimu.
+Dialogue: 0,0:08:40.71,0:08:42.50,Default,,0,0,0,,Bwahahaha!
+Dialogue: 0,0:08:42.50,0:08:44.80,Default Above,,0,0,0,,Dasar cengeng!
+Dialogue: 0,0:08:46.42,0:08:50.76,Default,,0,0,0,,Jadi itu alasanmu mengurung diri?\NPayah banget!
+Dialogue: 0,0:08:52.76,0:08:54.61,Default,,0,0,0,,Maaf soal tadi.
+Dialogue: 0,0:08:54.61,0:08:55.93,Default,,0,0,0,,Tidak apa-apa.
+Dialogue: 0,0:08:56.43,0:08:59.64,Default,,0,0,0,,Raja Iblis malah berlagak manusia.
+Dialogue: 0,0:08:59.64,0:09:01.85,Default,,0,0,0,,Kamu tidak menyimak, ya?\NAwalnya aku manusia juga.
+Dialogue: 0,0:09:01.85,0:09:03.48,Default,,0,0,0,,Aku tidak sepertimu.
+Dialogue: 0,0:09:04.32,0:09:05.94,Default,,0,0,0,,Aku adalah pahlawan.
+Dialogue: 0,0:09:06.40,0:09:09.70,Default,,0,0,0,,Senjata yang dibuat\Nuntuk menghancurkan Raja Iblis.
+Dialogue: 0,0:09:10.49,0:09:11.45,Default,,0,0,0,,Jadi...
+Dialogue: 0,0:09:11.99,0:09:14.28,Default,,0,0,0,,Kamu harus tanggung jawab!
+Dialogue: 0,0:09:14.28,0:09:15.20,Default,,0,0,0,,Hah?
+Dialogue: 0,0:09:15.74,0:09:19.79,Default,,0,0,0,,Aku tidak akan terlahir\Nkalau bukan karenamu.
+Dialogue: 0,0:09:19.79,0:09:21.67,Default,,0,0,0,,Kamu harus bertanggung jawab.
+Dialogue: 0,0:09:21.67,0:09:23.88,Default,,0,0,0,,Dia sudah seperti gadis posesif!
+Dialogue: 0,0:09:24.75,0:09:27.63,Default,,0,0,0,,A-Aku tidak bermaksud aneh-aneh!
+Dialogue: 0,0:09:27.63,0:09:29.38,Default,,0,0,0,,Maksudku bukan begitu!
+Dialogue: 0,0:09:29.38,0:09:30.22,Default,,0,0,0,,Tenang dulu.
+Dialogue: 0,0:09:30.22,0:09:33.18,Default,,0,0,0,,Jadi, ada yang harus kamu katakan padaku!
+Dialogue: 0,0:09:35.93,0:09:36.85,Default,,0,0,0,,Aku...
+Dialogue: 0,0:09:36.85,0:09:38.60,Default,,0,0,0,,Mohon maaf yang sebesar-besarnya.
+Dialogue: 0,0:09:38.60,0:09:39.56,Default,,0,0,0,,Kamu!
+Dialogue: 0,0:09:39.56,0:09:41.52,Default,,0,0,0,,Matilah! Aura Knuckle!
+Dialogue: 0,0:09:42.35,0:09:43.31,Default,,0,0,0,,Awas!
+Dialogue: 0,0:09:47.27,0:09:48.48,Default,,0,0,0,,Mesum.
+Dialogue: 0,0:09:51.03,0:09:52.32,Default,,0,0,0,,Aku ingin menghilang.
+Dialogue: 0,0:09:52.32,0:09:53.49,Default,,0,0,0,,Jangan dipikirkan.
+Dialogue: 0,0:09:54.16,0:09:55.24,Default,,0,0,0,,Aku mau pulang.
+Dialogue: 0,0:09:55.24,0:09:57.12,Default,,0,0,0,,I-Iya.
+Dialogue: 0,0:09:57.60,0:10:00.96,Default,,0,0,0,,Dengar, ya, kamu harus berubah.
+Dialogue: 0,0:10:00.96,0:10:03.79,Default,,0,0,0,,Aku bisa memaafkanmu,\Ntapi Meteor tidak!
+Dialogue: 0,0:10:03.79,0:10:05.58,Default,,0,0,0,,Memangnya kamu siapa?
+Dialogue: 0,0:10:07.88,0:10:12.17,Default,,0,0,0,,Aku tidak ingin melihatnya lagi.\NAku mau cari kerja saja, deh.
+Dialogue: 0,0:10:14.13,0:10:16.22,Default,,0,0,0,,Kamu dapat pekerjaan?
+Dialogue: 0,0:10:16.22,0:10:18.18,Default,,0,0,0,,Kiamat sudah dekat!
+Dialogue: 0,0:10:18.18,0:10:20.44,Default,,0,0,0,,Ini hari pertamaku.
+Dialogue: 0,0:10:20.44,0:10:23.37,Default,,0,0,0,,Aku beruntung mendapatkan pekerjaan\Nsebagai guru di sekolah putri.
+Dialogue: 0,0:10:23.37,0:10:25.60,Default,,0,0,0,,Apa motivasimu?
+Dialogue: 0,0:10:25.60,0:10:29.15,Default,,0,0,0,,Aku tidak ingin\Nterus merepotkanmu dan Ibu.
+Dialogue: 0,0:10:29.15,0:10:30.86,Default,,0,0,0,,Karena gadis itu, kan?
+Dialogue: 0,0:10:30.86,0:10:35.07,Default,,0,0,0,,Glek!\NAku tidak bisa membantah...
+Dialogue: 0,0:10:39.73,0:10:43.46,Default,,0,0,0,,Dia mungkin tidak bisa melepas\Nmasa lalunya sebagai pahlawan.
+Dialogue: 0,0:10:43.87,0:10:47.38,Default,,0,0,0,,Tapi aku juga sama seperti dia.
+Dialogue: 0,0:10:49.17,0:10:53.05,Default,,0,0,0,,Mungkin dia masih membutuhkan\NRaja Iblis dalam hidupnya.
+Dialogue: 0,0:10:53.97,0:10:55.55,Default,,0,0,0,,Ada apa dengan Raja Iblis?
+Dialogue: 0,0:10:56.59,0:10:58.76,Default,,0,0,0,,Itu cerita dari dunia yang sangat jauh.
+Dialogue: 0,0:10:59.68,0:11:04.48,Default,,0,0,0,,Sekarang kita hidup di dunia yang damai\Ntanpa pedang dan sihir.
+Dialogue: 0,0:11:05.56,0:11:08.23,Default,,0,0,0,,Hanya saja,\Nada satu masalah tidak terduga...
+Dialogue: 0,0:11:09.73,0:11:11.69,Default,,0,0,0,,Apa ini?
+Dialogue: 0,0:11:11.69,0:11:13.65,Default,,0,0,0,,Ini disebut kabedon.
+Dialogue: 0,0:11:16.99,0:11:19.99,Default,,0,0,0,,Aku mengajar di kelas si pahlawan!
+Dialogue: 0,0:11:34.67,0:11:36.97,Default,,0,0,0,,Bagaimana menurutmu tentang guru baru?
+Dialogue: 0,0:11:36.97,0:11:38.22,Default,,0,0,0,,Dia tampan, kan?
+Dialogue: 0,0:11:38.22,0:11:39.47,Default,,0,0,0,,Wah!
+Dialogue: 0,0:11:39.47,0:11:42.26,Default Above,,0,0,0,,Semua orang membicarakan guru baru.
+Dialogue: 0,0:11:42.26,0:11:44.52,Default Above,,0,0,0,,Apa pendapatmu tentang Narukami-sensei?
+Dialogue: 0,0:11:45.02,0:11:47.31,Default,,0,0,0,,Tidak peduli.
+Dialogue: 0,0:11:47.31,0:11:48.85,Default,,0,0,0,,Kenapa wajahmu begitu?
+Dialogue: 0,0:11:49.10,0:11:51.73,Default,,0,0,0,,Kita akan kembali ke Zaman Kegelapan.
+Dialogue: 0,0:11:52.36,0:11:54.11,Default,,0,0,0,,Apa yang terjadi?
+Dialogue: 0,0:11:54.11,0:11:57.70,Default,,0,0,0,,Kamu sebegitu penasarannya\Ndengan guru baru?
+Dialogue: 0,0:11:57.70,0:11:58.95,Default,,0,0,0,,Tentu saja.
+Dialogue: 0,0:11:58.95,0:12:01.95,Default,,0,0,0,,Bahkan kelas lain pun membicarakannya.
+Dialogue: 0,0:12:01.95,0:12:04.54,Default,,0,0,0,,Kedengarannya seperti\Nseluruh sekolah menyukainya.
+Dialogue: 0,0:12:04.54,0:12:06.25,Default,,0,0,0,,Dih...
+Dialogue: 0,0:12:06.83,0:12:09.25,Default,,0,0,0,,Apa yang mereka lihat darinya?
+Dialogue: 0,0:12:09.25,0:12:11.75,Default,,0,0,0,,Ada aura gelap dan misterius padanya.
+Dialogue: 0,0:12:11.75,0:12:13.38,Default,,0,0,0,,Soalnya dia Raja Iblis.
+Dialogue: 0,0:12:13.38,0:12:15.59,Default,,0,0,0,,Selain itu, dia tenang dan dewasa.
+Dialogue: 0,0:12:15.59,0:12:17.05,Default,,0,0,0,,Hanya introver.
+Dialogue: 0,0:12:17.47,0:12:22.51,Default,,0,0,0,,Hati-hati, dia itu iblis yang menyamar.
+Dialogue: 0,0:12:22.51,0:12:24.01,Default,,0,0,0,,Meteor mengatakan hal yang sama.
+Dialogue: 0,0:12:24.01,0:12:26.48,Default,,0,0,0,,Sejak kapan kamu jadi ibuku?
+Dialogue: 0,0:12:29.06,0:12:30.31,Default,,0,0,0,,Ini disebut kabedon.
+Dialogue: 0,0:12:30.31,0:12:31.81,Default,,0,0,0,,Apa?
+Dialogue: 0,0:12:31.81,0:12:35.78,Default,,0,0,0,,Apa yang kamu lakukan di sekolah?\NSebagai guru pula.
+Dialogue: 0,0:12:35.78,0:12:38.24,Default,,0,0,0,,Bukannya kamu yang menyuruhku bekerja?
+Dialogue: 0,0:12:38.24,0:12:42.12,Default,,0,0,0,,Bukan berarti aku memintamu\Njadi wali kelasku!
+Dialogue: 0,0:12:42.12,0:12:45.20,Default,,0,0,0,,Jangan bilang mau mengambil alih sekolah?
+Dialogue: 0,0:12:45.20,0:12:48.12,Default,,0,0,0,,Kenapa aku harus repot-repot\Nmelakukan itu?
+Dialogue: 0,0:12:48.12,0:12:51.33,Default,,0,0,0,,Para gadis yang memujamu\Npasti membuatmu besar kepala.
+Dialogue: 0,0:12:51.33,0:12:54.00,Default,,0,0,0,,Aku tidak mengerti yang kamu bicarakan.
+Dialogue: 0,0:12:54.00,0:12:57.97,Default,,0,0,0,,Keterlaluan, kehidupan sekolahku\Nsudah berakhir di sini.
+Dialogue: 0,0:12:57.97,0:13:01.97,Default,,0,0,0,,Terserah kamu saja, tapi bisa berhenti\Nmemojokkanku ke dinding?
+Dialogue: 0,0:13:01.97,0:13:02.85,Default,,0,0,0,,Apa?
+Dialogue: 0,0:13:02.85,0:13:06.06,Default,,0,0,0,,Kamu ingin membicarakan sesuatu, kan?
+Dialogue: 0,0:13:06.06,0:13:09.31,Default,,0,0,0,,Aku hampir lupa!\NAku akan...
+Dialogue: 0,0:13:10.19,0:13:11.77,Default,,0,0,0,,Kita lanjutkan nanti.
+Dialogue: 0,0:13:11.77,0:13:13.98,Default,,0,0,0,,Kamu kenapa, sih?
+Dialogue: 0,0:13:16.94,0:13:18.69,Default,,0,0,0,,Melelahkan...
+Dialogue: 0,0:13:18.69,0:13:22.82,Default,,0,0,0,,Siapa sangka aku akan menjadi\Ngurunya pahlawan itu.
+Dialogue: 0,0:13:22.82,0:13:25.20,Default,,0,0,0,,Kamu baik-baik saja, Narukami-sensei?
+Dialogue: 0,0:13:25.20,0:13:26.83,Default,,0,0,0,,Kamu kelihatan lelah.
+Dialogue: 0,0:13:26.83,0:13:32.67,Default,,0,0,0,,Iya, aku menganggur cukup lama,\Njadi susah berbaur dengan murid.
+Dialogue: 0,0:13:32.67,0:13:33.96,Default Above,,0,0,0,,Begitu, ya?
+Dialogue: 0,0:13:33.96,0:13:36.09,Default Above,,0,0,0,,Apalagi ini sekolah putri.
+Dialogue: 0,0:13:36.09,0:13:39.92,Default Above,,0,0,0,,Guru laki-laki\Npasti menarik perhatian para siswi.
+Dialogue: 0,0:13:39.92,0:13:41.93,Default,,0,0,0,,Tidak perlu terburu-buru membiasakan diri.
+Dialogue: 0,0:13:41.93,0:13:44.26,Default,,0,0,0,,Iya, aku akan berusaha.
+Dialogue: 0,0:13:52.19,0:13:54.31,Default,,0,0,0,,menjadi guru kikuk.
+Dialogue: 0,0:13:54.31,0:13:58.61,Default,,0,0,0,,Kamu pasti menyesal datang ke sini.
+Dialogue: 0,0:13:58.61,0:14:01.53,Default,,0,0,0,,Aku akan mengungkap semua rencana jahatmu.
+Dialogue: 0,0:14:01.53,0:14:03.49,Default,,0,0,0,,Brave Aura!
+Dialogue: 0,0:14:03.91,0:14:05.91,Default,,0,0,0,,Aura kepahlawananku
+Dialogue: 0,0:14:05.91,0:14:08.12,Default,,0,0,0,,pasti membuatmu sangat kerepotan!
+Dialogue: 0,0:14:10.20,0:14:11.96,Default,,0,0,0,,Eh? Apa?
+Dialogue: 0,0:14:13.83,0:14:16.71,Default,,0,0,0,,Dia malah menarik perhatiannya\Ndengan tatapan menggoda.
+Dialogue: 0,0:14:18.13,0:14:19.51,Default,,0,0,0,,Suram...
+Dialogue: 0,0:14:20.92,0:14:22.97,Default,,0,0,0,,Hari ini kamu aneh.
+Dialogue: 0,0:14:22.97,0:14:24.68,Default,,0,0,0,,Kamu baik-baik saja, Hanaori-kun?
+Dialogue: 0,0:14:24.68,0:14:26.14,Default,,0,0,0,,Ada masalah?
+Dialogue: 0,0:14:26.60,0:14:29.60,Default Above,,0,0,0,,Oh, Matsurika... Bukan apa-apa.
+Dialogue: 0,0:14:29.60,0:14:33.73,Default,,0,0,0,,Dengar, deh, Meteor bertingkah aneh\Nsejak guru baru kita tiba.
+Dialogue: 0,0:14:33.73,0:14:34.39,Default,,0,0,0,,Oh.
+Dialogue: 0,0:14:34.39,0:14:35.65,Default,,0,0,0,,Bukan begitu!
+Dialogue: 0,0:14:35.65,0:14:38.15,Default,,0,0,0,,Bagaimana pendapatmu tentang\NNarukami-sensei?
+Dialogue: 0,0:14:42.28,0:14:44.78,Default,,0,0,0,,Aku lupa dia tidak suka laki-laki.
+Dialogue: 0,0:14:44.78,0:14:46.57,Default,,0,0,0,,Menggemaskan sekali.
+Dialogue: 0,0:14:47.78,0:14:50.54,Default,,0,0,0,,Hei, Meteor, mau saran?
+Dialogue: 0,0:14:50.54,0:14:51.70,Default,,0,0,0,,Apa?
+Dialogue: 0,0:14:51.70,0:14:54.75,Default,,0,0,0,,Jangan melihat guru kita dengan\Ntatapan menggoda.
+Dialogue: 0,0:14:55.25,0:14:57.67,Default,,0,0,0,,Maaf, tebakanku benar, ya?
+Dialogue: 0,0:15:01.67,0:15:04.38,Default,,0,0,0,,Aku tidak bisa memahami\Napa yang kamu katakan.
+Dialogue: 0,0:15:04.38,0:15:07.22,Default,,0,0,0,,Kamu salah paham!
+Dialogue: 0,0:15:07.68,0:15:08.97,Default,,0,0,0,,Ih, jorok!
+Dialogue: 0,0:15:11.81,0:15:13.35,Default,,0,0,0,,Ini lagi?
+Dialogue: 0,0:15:13.35,0:15:16.44,Default,,0,0,0,,Supaya jelas, kita adalah musuh.
+Dialogue: 0,0:15:16.44,0:15:17.81,Default,,0,0,0,,Maksudmu guru dan murid.
+Dialogue: 0,0:15:17.81,0:15:21.57,Default,,0,0,0,,Tidak ada yang bisa kupelajari\Ndari Raja Iblis!
+Dialogue: 0,0:15:21.57,0:15:23.90,Default,,0,0,0,,Bahkan temanku sampai salah paham!
+Dialogue: 0,0:15:23.90,0:15:27.49,Default,,0,0,0,,Kita bukan teman, hubungan kita\Ncuma soal bunuh atau dibunuh!
+Dialogue: 0,0:15:27.49,0:15:30.83,Default,,0,0,0,,Bicara apa dia di dunia sedamai ini?
+Dialogue: 0,0:15:30.83,0:15:35.87,Default,,0,0,0,,Dengar baik-baik!\NHubungan ini hanya rahasia kita berdua!
+Dialogue: 0,0:15:35.87,0:15:37.42,Default,,0,0,0,,Ya ampun!
+Dialogue: 0,0:15:38.17,0:15:40.13,Default,,0,0,0,,Sejoli muda!
+Dialogue: 0,0:15:40.13,0:15:43.34,Default,,0,0,0,,Maaf, tapi jadi rahasia kita bertiga!
+Dialogue: 0,0:15:47.76,0:15:50.76,Default,,0,0,0,,Apa yang kuucapkan tadi?
+Dialogue: 0,0:15:50.76,0:15:54.56,Default,,0,0,0,,"Hubungan kita cuma soal\Nbunuh atau dibunuh."
+Dialogue: 0,0:15:55.93,0:15:59.65,Default,,0,0,0,,Tenang saja,\NRokudo-sensei pasti sudah terbiasa,
+Dialogue: 0,0:15:59.65,0:16:01.77,Default,,0,0,0,,dan tahu ini hanya salah paham.
+Dialogue: 0,0:16:01.77,0:16:03.94,Default,,0,0,0,,Benar juga.
+Dialogue: 0,0:16:03.94,0:16:06.82,Default,,0,0,0,,Omong-omong,\Nitu jadi rahasia kita berempat.
+Dialogue: 0,0:16:06.82,0:16:09.53,Default,,0,0,0,,Maaf, jadi lima orang.
+Dialogue: 0,0:16:09.53,0:16:12.49,Default,,0,0,0,,Lima orang tambah seekor kucing!
+Dialogue: 0,0:16:17.46,0:16:20.08,Default,,0,0,0,,Namaku Narukami Ryusei.
+Dialogue: 0,0:16:20.08,0:16:23.67,Default,,0,0,0,,Raja Iblis dari dunia lain\Nyang bereinkarnasi ke Jepang modern.
+Dialogue: 0,0:16:23.67,0:16:26.88,Default,,0,0,0,,Saat ini aku mengajar di sekolah putri.
+Dialogue: 0,0:16:26.88,0:16:29.89,Default,,0,0,0,,Aku hidup damai di dunia
+Dialogue: 0,0:16:29.89,0:16:31.26,Default,,0,0,0,,tanpa pedang dan sihir.
+Dialogue: 0,0:16:31.76,0:16:33.35,Default,,0,0,0,,Seharusnya begitu.
+Dialogue: 0,0:16:33.85,0:16:37.31,Default,,0,0,0,,Seandainya tidak ada mantan pahlawan ini.
+Dialogue: 0,0:16:37.31,0:16:40.56,Default,,0,0,0,,Hanaori-san, kamu memahami bagian ini?
+Dialogue: 0,0:16:41.81,0:16:42.81,Default,,0,0,0,,Dia mengabaikanku!
+Dialogue: 0,0:16:43.32,0:16:45.61,Default,,0,0,0,,Tatapannya tajam banget! Seram!
+Dialogue: 0,0:16:47.32,0:16:49.86,Default,,0,0,0,,Jangan mengabaikan gurumu di kelas.
+Dialogue: 0,0:16:49.86,0:16:51.03,Default,,0,0,0,,Maaf.
+Dialogue: 0,0:16:51.03,0:16:52.82,Default,,0,0,0,,Soalnya aku pahlawan.
+Dialogue: 0,0:16:52.82,0:16:55.41,Default,,0,0,0,,Jadi hanya bisa membasmi\Norang-orang jahat.
+Dialogue: 0,0:16:55.41,0:16:56.75,Default,,0,0,0,,Kamu ini bicara apa?
+Dialogue: 0,0:16:57.29,0:17:00.87,Default,,0,0,0,,Tapi kurasa tidak ada bangsawan korup
+Dialogue: 0,0:17:00.87,0:17:04.12,Default,,0,0,0,,atau petualang sombong\Nuntuk kamu hajar di sini.
+Dialogue: 0,0:17:04.12,0:17:06.46,Default,,0,0,0,,Jadi tidak punya cara mengisi\Nenergi kepahlawananmu.
+Dialogue: 0,0:17:06.46,0:17:09.17,Default,,0,0,0,,Bentar, kamu pikir pahlawan itu apa?
+Dialogue: 0,0:17:09.63,0:17:11.01,Default,,0,0,0,,Karena itu...
+Dialogue: 0,0:17:11.43,0:17:14.64,Default,,0,0,0,,Aku menantangmu, Raja Iblis!
+Dialogue: 0,0:17:16.31,0:17:18.60,Default,,0,0,0,,Kamu hanya ingin melampiaskannya, kan?
+Dialogue: 0,0:17:18.60,0:17:19.85,Default,,0,0,0,,Bukan!
+Dialogue: 0,0:17:20.31,0:17:24.80,Default,,0,0,0,,Kekuatanku ada\Nsemata-mata untuk mengalahkanmu.
+Dialogue: 0,0:17:26.26,0:17:27.48,Default,,0,0,0,,Kalau begitu...
+Dialogue: 0,0:17:27.48,0:17:29.24,Default,,0,0,0,,Coba dapatkan nilai bagus.
+Dialogue: 0,0:17:31.11,0:17:34.12,Default,,0,0,0,,Ah... Itu...\NAku harus pergi.
+Dialogue: 0,0:17:34.12,0:17:35.49,Default,,0,0,0,,Tunggu dulu.
+Dialogue: 0,0:17:40.08,0:17:41.96,Default,,0,0,0,,Seorang siswi menatapku!
+Dialogue: 0,0:17:41.96,0:17:43.88,Default,,0,0,0,,Seingatku namanya Nagamori Matsurika.
+Dialogue: 0,0:17:43.88,0:17:46.65,Default,,0,0,0,,Dia sangat menonjol sebagai ketua kelas!
+Dialogue: 0,0:17:47.24,0:17:51.05,Default Above,,0,0,0,,Aku tidak menyangka akan dipelototi\Noleh siswi selain Meteor.
+Dialogue: 0,0:17:51.05,0:17:53.59,Default,,0,0,0,,Hai, Sensei, ada apa?
+Dialogue: 0,0:17:53.59,0:17:55.89,Default,,0,0,0,,Kebetulan sekali, Satsuki.
+Dialogue: 0,0:17:55.89,0:17:58.39,Default,,0,0,0,,Apa aku berbuat salah?
+Dialogue: 0,0:17:58.39,0:17:59.60,Default,,0,0,0,,Ini tentang Meteor?
+Dialogue: 0,0:17:59.60,0:18:01.69,Default,,0,0,0,,Bukan, tapi Nagamori-kun.
+Dialogue: 0,0:18:01.69,0:18:02.56,Default,,0,0,0,,Oh, dia.
+Dialogue: 0,0:18:02.56,0:18:06.57,Default,,0,0,0,,Maaf, ya, Matsurika tidak suka\Ndengan laki-laki.
+Dialogue: 0,0:18:09.23,0:18:10.78,Default,,0,0,0,,Oh, syukurlah.
+Dialogue: 0,0:18:10.78,0:18:11.99,Default,,0,0,0,,Kok bersyukur?
+Dialogue: 0,0:18:11.99,0:18:13.74,Default,,0,0,0,,Aku akan mencoba melambai padanya.
+Dialogue: 0,0:18:13.74,0:18:14.74,Default,,0,0,0,,Halo!
+Dialogue: 0,0:18:15.37,0:18:16.45,Default,,0,0,0,,Seperti menyapa kucing.
+Dialogue: 0,0:18:17.65,0:18:19.62,Default,,0,0,0,,Aku mendengarnya!
+Dialogue: 0,0:18:19.62,0:18:21.25,Default,,0,0,0,,Malah muncul gadis merepotkan.
+Dialogue: 0,0:18:22.41,0:18:24.71,Default,,0,0,0,,Sepertinya aku memenangkan yang ini!
+Dialogue: 0,0:18:24.71,0:18:26.71,Default,,0,0,0,,Memangnya lagi bersaing soal apa?
+Dialogue: 0,0:18:34.38,0:18:36.26,Default,,0,0,0,,Sedih.
+Dialogue: 0,0:18:43.23,0:18:45.06,Default,,0,0,0,,Hai, Sensei!
+Dialogue: 0,0:18:45.06,0:18:47.23,Default,,0,0,0,,Dia baik!
+Dialogue: 0,0:18:51.23,0:18:56.20,Default,,0,0,0,,Kamu akrab sekali dengan dia...\NMaksudku guru kita.
+Dialogue: 0,0:18:56.20,0:18:57.91,Default,,0,0,0,,Iya, begitulah.
+Dialogue: 0,0:18:57.91,0:18:59.74,Default,,0,0,0,,Aku ingin mengobrol lebih banyak.
+Dialogue: 0,0:18:59.74,0:19:01.91,Default,,0,0,0,,Mungkin aku harus\Nmeminta pelajaran tambahan?
+Dialogue: 0,0:19:01.91,0:19:04.79,Default,,0,0,0,,Kalian sudah sedekat itu?
+Dialogue: 0,0:19:04.79,0:19:08.38,Default,,0,0,0,,Sebaiknya jangan dilanjutkan,\Ndia pasti pria berbahaya!
+Dialogue: 0,0:19:08.38,0:19:10.30,Default,,0,0,0,,Meteor mengatakan hal yang sama!
+Dialogue: 0,0:19:10.30,0:19:11.59,Default,,0,0,0,,Itu katamu sendiri.
+Dialogue: 0,0:19:11.59,0:19:14.76,Default,,0,0,0,,Ada yang cemburu, nih!
+Dialogue: 0,0:19:14.76,0:19:15.76,Default,,0,0,0,,Tidak!
+Dialogue: 0,0:19:15.76,0:19:18.47,Default,,0,0,0,,Dia jelas cemburu.
+Dialogue: 0,0:19:18.47,0:19:19.39,Default,,0,0,0,,Benar, kan?
+Dialogue: 0,0:19:19.39,0:19:20.43,Default,,0,0,0,,Kok kamu ikutan juga!
+Dialogue: 0,0:19:20.43,0:19:23.23,Default,,0,0,0,,Ada yang cemburu!\NCemburu!
+Dialogue: 0,0:19:23.23,0:19:24.89,Default,,0,0,0,,- Hentikan!\N- Cemburu!
+Dialogue: 0,0:19:27.85,0:19:29.56,Default,,0,0,0,,Ra— Maksudku, Sensei!
+Dialogue: 0,0:19:30.40,0:19:32.53,Default,,0,0,0,,Hanaori-kun...
+Dialogue: 0,0:19:37.20,0:19:39.24,Default,,0,0,0,,Izin duduk di sini.
+Dialogue: 0,0:19:39.24,0:19:40.62,Default,,0,0,0,,Silakan.
+Dialogue: 0,0:19:41.83,0:19:43.83,Default,,0,0,0,,Mau lihat siapa yang bisa\Nmakan lebih banyak?
+Dialogue: 0,0:19:43.83,0:19:44.83,Default,,0,0,0,,Tidak, terima kasih.
+Dialogue: 0,0:19:44.83,0:19:46.42,Default,,0,0,0,,Kamu makan apa?
+Dialogue: 0,0:19:46.42,0:19:47.67,Default,,0,0,0,,Set makan siang Jepang.
+Dialogue: 0,0:19:47.67,0:19:48.29,Default,,0,0,0,,Membosankan.
+Dialogue: 0,0:19:48.29,0:19:49.75,Default,,0,0,0,,Kamu?
+Dialogue: 0,0:19:49.75,0:19:50.75,Default,,0,0,0,,Spageti bolognese.
+Dialogue: 0,0:19:50.75,0:19:53.46,Default,,0,0,0,,Jangan sampai mengotori seragammu, ya.
+Dialogue: 0,0:19:54.84,0:19:57.97,Default,,0,0,0,,Sihir itu bisa mencegah noda saus, lo.
+Dialogue: 0,0:19:57.97,0:20:00.85,Default,,0,0,0,,Kamu semangat banget kalau soal makanan.
+Dialogue: 0,0:20:01.30,0:20:03.52,Default,,0,0,0,,Namaku Rokudo Sakura.
+Dialogue: 0,0:20:03.52,0:20:05.60,Default,,0,0,0,,Wali kelas 2-2.
+Dialogue: 0,0:20:05.60,0:20:09.60,Default,,0,0,0,,Aku senang melihat guru laki-laki\Ndigoda oleh para gadis!
+Dialogue: 0,0:20:10.27,0:20:11.86,Default,,0,0,0,,Kamu tampak kelelahan.
+Dialogue: 0,0:20:11.86,0:20:12.73,Default,,0,0,0,,Benar.
+Dialogue: 0,0:20:12.73,0:20:14.53,Default,,0,0,0,,Sepertinya ada masalah cinta!
+Dialogue: 0,0:20:14.53,0:20:16.70,Default,,0,0,0,,Ini tentang siswi yang satu itu?
+Dialogue: 0,0:20:16.70,0:20:20.91,Default,,0,0,0,,Tidak, semuanya tentang diriku sendiri.
+Dialogue: 0,0:20:20.91,0:20:22.45,Default,,0,0,0,,Pasti karena cinta, kan?
+Dialogue: 0,0:20:22.45,0:20:25.50,Default,,0,0,0,,Aku tidak begitu mengerti,\Ntapi aku berasumsi begitu!
+Dialogue: 0,0:20:25.91,0:20:30.42,Default,,0,0,0,,Jangan menderita dalam diam.\NBicarakan saja.
+Dialogue: 0,0:20:30.42,0:20:32.59,Default,,0,0,0,,Mengungkapkan perasaan\Nadalah hal yang penting.
+Dialogue: 0,0:20:32.59,0:20:35.13,Default,,0,0,0,,Aku suka komedi romantis!
+Dialogue: 0,0:22:06.64,0:22:08.89,Default,,0,0,0,,Maaf memanggilmu sepulang sekolah.
+Dialogue: 0,0:22:08.89,0:22:10.93,Default,,0,0,0,,Apa yang kamu inginkan?
+Dialogue: 0,0:22:10.93,0:22:13.35,Default,,0,0,0,,Kamu bertingkah aneh.
+Dialogue: 0,0:22:13.35,0:22:16.34,Default,,0,0,0,,Dimusuhi Matsurika membuatmu tertekan?
+Dialogue: 0,0:22:16.34,0:22:20.32,Default,,0,0,0,,Kamu pernah merasakan kekuatanku\Ndi area sekolah?
+Dialogue: 0,0:22:20.32,0:22:21.90,Default,,0,0,0,,Tidak, memangnya kenapa?
+Dialogue: 0,0:22:21.90,0:22:23.15,Default,,0,0,0,,Begitu, ya.
+Dialogue: 0,0:22:24.03,0:22:28.24,Default,,0,0,0,,Aku takut itu berdampak pada para murid.
+Dialogue: 0,0:22:28.79,0:22:34.01,Default,,0,0,0,,Maksudmu, tentang ilmu hitam\Nberdampak negatif terhadap kehidupan?
+Dialogue: 0,0:22:34.01,0:22:37.79,Default,,0,0,0,,Itu hanya propaganda Gereja Besar.
+Dialogue: 0,0:22:37.79,0:22:41.51,Default,,0,0,0,,Dia mengkhawatirkan hal itu?
+Dialogue: 0,0:22:42.34,0:22:46.35,Default,,0,0,0,,Entah seberapa besar kekuatan asli\NMeteor yang masih tersisa.
+Dialogue: 0,0:22:47.01,0:22:49.76,Default,,0,0,0,,Itu pasti terlalu membebani\Nbagi kehidupan warga sipil.
+Dialogue: 0,0:22:50.47,0:22:52.10,Default,,0,0,0,,Dia pasti ketakutan.
+Dialogue: 0,0:22:52.10,0:22:54.52,Default,,0,0,0,,Berhentilah menatap\Nsebelum aku membunuhmu.
+Dialogue: 0,0:22:54.52,0:22:55.56,Default,,0,0,0,,Seram!
+Dialogue: 0,0:22:55.56,0:22:58.19,Default,,0,0,0,,Jangan gunakan kekuatanmu\Ntanpa alasan yang jelas.
+Dialogue: 0,0:22:58.19,0:23:00.04,Default,,0,0,0,,Jangan memerintahku.
+Dialogue: 0,0:23:00.04,0:23:04.15,Default,,0,0,0,,Takutnya ada yang melacakmu\Nseperti kamu melacakku.
+Dialogue: 0,0:23:05.16,0:23:06.36,Default,,0,0,0,,Maksudmu...
+Dialogue: 0,0:23:09.33,0:23:12.12,Default,,0,0,0,,Mereka bisa teman atau musuh...
+Dialogue: 0,0:23:12.79,0:23:17.00,Default,,0,0,0,,Izinkan aku\Nmemperkenalkan siswi baru kita.
+Dialogue: 0,0:23:17.00,0:23:20.46,Default,,0,0,0,,Beri salam kepada Kuraishi Mana-san\Ndan Takigawa Minto-san.
+Dialogue: 0,0:23:23.72,0:23:25.13,Default,,0,0,0,,Kita musuh.
+Dialogue: 0,0:23:26.74,0:23:29.93,Default,,0,0,0,,Kami siswi cantik baru misterius,\NTakigawa Minto...
+Dialogue: 0,0:23:29.93,0:23:31.22,Default,,0,0,0,,dan Kuraishi Mana.
+Dialogue: 0,0:23:31.64,0:23:33.56,Default,,0,0,0,,Aku merasakan sesuatu yang manis.
+Dialogue: 0,0:23:33.56,0:23:36.02,Default,,0,0,0,,Aku perlu tahu apa itu!
+Dialogue: 0,0:23:36.02,0:23:38.27,Default,,0,0,0,,Kamu cuma rakus.
+Dialogue: 0,0:23:38.27,0:23:40.98,Default,,0,0,0,,Tetot! Kamu salah!

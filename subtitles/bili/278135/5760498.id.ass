@@ -1,0 +1,403 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0,0,0,1
+Style: tanda - v2,Noto Sans,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: judul utama,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00EAB628,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0,0,0,1
+Style: judul ep,Noto Sans,80,&H00DADADA,&H000000FF,&H00EAB628,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:29.30,0:00:34.28,tanda,,0,0,0,,{\fad(780,780)\an5\fs60\blur0.6\c&HF7F7F7&\pos(950,474)}Diadaptasi dari komik berjudul "The Ravages of Time"
+Dialogue: 0,0:02:48.24,0:02:56.04,tanda,,0,0,0,,{\fad(780,780)\an8\fs60\blur0.6\c&HC3C3C3&\pos(944,31.6)}Beberapa hal di zaman kuno dan modern adalah lelucon.
+Dialogue: 10,0:02:48.71,0:02:55.70,dialog,,0,0,0,,Beberapa hal di zaman kuno dan modern\Nadalah lelucon.
+Dialogue: 10,0:03:14.76,0:03:15.79,dialog,,0,0,0,,Jenderal Zheng.
+Dialogue: 10,0:03:16.84,0:03:18.23,dialog,,0,0,0,,Pernahkah terpikir tentang...
+Dialogue: 10,0:03:19.29,0:03:21.31,dialog,,0,0,0,,makna hidup?
+Dialogue: 0,0:03:19.46,0:03:21.88,judul ep,,0,0,0,,{\fad(380,380)\fs100\an5\blur0.6\pos(960,260)}Apa itu hidup?
+Dialogue: 10,0:03:22.88,0:03:24.83,dialog,,0,0,0,,Menjadi tua, sakit, dan mati, 'kan?
+Dialogue: 10,0:03:28.43,0:03:30.54,dialog,,0,0,0,,Yang kutanyakan adalah\Ntentang kehidupan Jenderal.
+Dialogue: 10,0:03:31.00,0:03:34.51,dialog,,0,0,0,,Ayahku sebelum meninggal, dia berkata,\N"Lima belas dari tentara pergi berekspedisi."
+Dialogue: 10,0:03:34.64,0:03:36.69,dialog,,0,0,0,,"Lalu 80 tahun, baru dia kembali."
+Dialogue: 10,0:03:37.14,0:03:38.63,dialog,,0,0,0,,Kembali?
+Dialogue: 10,0:03:38.88,0:03:41.11,dialog,,0,0,0,,Itu sepertinya mati di medan perang.
+Dialogue: 10,0:03:42.44,0:03:43.83,dialog,,0,0,0,,Sebagai seorang Jenderal,
+Dialogue: 10,0:03:44.04,0:03:44.98,dialog,,0,0,0,,kemenangan
+Dialogue: 10,0:03:45.36,0:03:47.90,dialog,,0,0,0,,dan pertarungan yang tak kunjung usai\Nsedang menanti.
+Dialogue: 10,0:03:48.24,0:03:49.10,dialog,,0,0,0,,Jika kalah
+Dialogue: 10,0:03:49.22,0:03:51.25,dialog,,0,0,0,,keluarga korban akan mengutukmu.
+Dialogue: 10,0:03:51.37,0:03:52.95,dialog,,0,0,0,,Kau akan diadili di pengadilan.
+Dialogue: 10,0:03:54.12,0:03:55.70,dialog,,0,0,0,,Jika kau mundur dari pertempuran,
+Dialogue: 10,0:03:55.82,0:03:58.03,dialog,,0,0,0,,buku-buku sejarah\Nakan merendahkan namamu.
+Dialogue: 10,0:03:58.28,0:04:01.15,dialog,,0,0,0,,Keturunanmu tak akan bisa\Nmenegakkan kepalanya seumur hidupnya.
+Dialogue: 10,0:04:06.76,0:04:07.95,dialog,,0,0,0,,Jika kau beruntung,
+Dialogue: 10,0:04:08.07,0:04:09.43,dialog,,0,0,0,,hidup sampai usia 80 tahun.
+Dialogue: 10,0:04:10.18,0:04:12.82,dialog,,0,0,0,,Namun, untuk melihat anak-anak muda\Nbertempur di medan perang
+Dialogue: 10,0:04:12.94,0:04:15.15,dialog,,0,0,0,,dan diri sendiri\Ntak bisa berbuat apa-apa.
+Dialogue: 10,0:04:17.00,0:04:18.22,dialog,,0,0,0,,Saat itu...
+Dialogue: 10,0:04:18.56,0:04:20.83,dialog,,0,0,0,,Hal itu lebih buruk daripada kematian.
+Dialogue: 10,0:04:23.48,0:04:24.89,dialog,,0,0,0,,Kehidupan Jenderal itu
+Dialogue: 10,0:04:25.01,0:04:27.31,dialog,,0,0,0,,sangat tidak ada harapan\Ndan menggelikan.
+Dialogue: 10,0:04:28.08,0:04:30.31,dialog,,0,0,0,,Setelah memilih jalan ini...
+Dialogue: 10,0:04:30.56,0:04:32.50,dialog,,0,0,0,,apakah kau menyesalinya?
+Dialogue: 0,0:05:00.94,0:05:05.76,tanda,,0,0,0,,{\fad(380,380)\fs80\an5\blur0.6\pos(960,440)\c&HD5D5D5&}Episode 14: Mati, pada akhirnya akan mati.
+Dialogue: 10,0:05:12.12,0:05:13.48,dialog,,0,0,0,,Terima kasih atas sarannya.
+Dialogue: 10,0:05:13.61,0:05:14.31,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:05:14.44,0:05:15.83,dialog,,0,0,0,,Sudah mulai jelas.
+Dialogue: 10,0:05:20.28,0:05:20.90,dialog,,0,0,0,,Hari ini,
+Dialogue: 10,0:05:21.02,0:05:23.15,dialog,,0,0,0,,perjalanan kita sebagai Jenderal\Nakan berakhir.
+Dialogue: 10,0:05:23.45,0:05:26.75,dialog,,0,0,0,,Maka selesaikan saja semua itu\Ntanpa penyesalan yang tertinggal.
+Dialogue: 10,0:05:32.22,0:05:33.90,dialog,,0,0,0,,Ini barisan terdepan Yuan Shao.
+Dialogue: 10,0:05:34.02,0:05:35.55,dialog,,0,0,0,,Yang memimpin Zheng Jie.
+Dialogue: 10,0:05:35.87,0:05:36.78,dialog,,0,0,0,,Itu orangnya.
+Dialogue: 10,0:05:39.36,0:05:40.78,dialog,,0,0,0,,Biarkan mereka lewat.
+Dialogue: 10,0:05:41.44,0:05:42.63,dialog,,0,0,0,,Bagus, bagus.
+Dialogue: 10,0:05:42.75,0:05:44.86,dialog,,0,0,0,,Masih ada yang ingat namaku.
+Dialogue: 10,0:05:45.44,0:05:46.55,dialog,,0,0,0,,Bagus, bagus.
+Dialogue: 10,0:05:46.67,0:05:48.82,dialog,,0,0,0,,Untuk dimakamkan\Ndi pemakaman yang megah.
+Dialogue: 10,0:05:49.20,0:05:50.07,dialog,,0,0,0,,Sekarang
+Dialogue: 10,0:05:50.19,0:05:52.90,dialog,,0,0,0,,hanya tinggal satu yang kuat,\Nlalu mati.
+Dialogue: 10,0:05:58.66,0:06:00.07,dialog,,0,0,0,,Itu barisan terdepan Yuan Shao.
+Dialogue: 10,0:06:00.40,0:06:01.99,dialog,,0,0,0,,Bala bantuan Guandong telah tiba.
+Dialogue: 10,0:06:05.52,0:06:06.75,dialog,,0,0,0,,Tuan Wen Chou.
+Dialogue: 10,0:06:07.40,0:06:09.34,dialog,,0,0,0,,Masih hidup?
+Dialogue: 10,0:06:12.60,0:06:13.35,dialog,,0,0,0,,Tuan Wen Chou.
+Dialogue: 10,0:06:13.47,0:06:15.62,dialog,,0,0,0,,Kami diperintahkan Tuan\Nuntuk datang membantu Anda.
+Dialogue: 10,0:06:20.48,0:06:21.63,dialog,,0,0,0,,Lu Bu.
+Dialogue: 10,0:06:22.00,0:06:24.38,dialog,,0,0,0,,Apakah kau tahu\Napa yang sedang kupikirkan?
+Dialogue: 10,0:06:27.44,0:06:28.95,dialog,,0,0,0,,Tangan Tuan Wen Chou.
+Dialogue: 10,0:06:29.42,0:06:30.51,dialog,,0,0,0,,Gemetar.
+Dialogue: 10,0:07:11.48,0:07:12.47,dialog,,0,0,0,,Orang ini.
+Dialogue: 10,0:07:12.68,0:07:13.78,dialog,,0,0,0,,Mungkinkah...?
+Dialogue: 10,0:07:14.24,0:07:16.63,dialog,,0,0,0,,Lawan yang bisa membuat Tuan\Nsangat tegang.
+Dialogue: 10,0:07:16.98,0:07:18.27,dialog,,0,0,0,,Kelihatannya dia...
+Dialogue: 10,0:07:20.96,0:07:23.27,dialog,,0,0,0,,Ada lagi tiga orang yang datang\Nmengantarkan nyawanya.
+Dialogue: 10,0:07:24.88,0:07:25.71,dialog,,0,0,0,,Wang Jun.
+Dialogue: 10,0:07:25.84,0:07:26.71,dialog,,0,0,0,,Kau yang pimpin.
+Dialogue: 10,0:07:26.83,0:07:28.19,dialog,,0,0,0,,Periksa kekuatan lawan.
+Dialogue: 10,0:07:28.76,0:07:29.95,dialog,,0,0,0,,Itu juga yang kumau.
+Dialogue: 10,0:07:33.50,0:07:35.30,dialog,,0,0,0,,Tangan Tuan Wen Chou gemetar.
+Dialogue: 10,0:07:35.42,0:07:37.12,dialog,,0,0,0,,Hanya karena aku seorang Jenderal.
+Dialogue: 10,0:07:37.24,0:07:40.11,dialog,,0,0,0,,Tidak bisa mengambil\Nkeputusan antara hidup dan mati.
+Dialogue: 10,0:07:40.88,0:07:42.75,dialog,,0,0,0,,Tidak seperti kami\Nyang merupakan pelopor.
+Dialogue: 10,0:07:42.87,0:07:43.95,dialog,,0,0,0,,Dari awal sudah bertekad
+Dialogue: 10,0:07:44.07,0:07:44.99,dialog,,0,0,0,,untuk mati.
+Dialogue: 10,0:07:45.11,0:07:46.79,dialog,,0,0,0,,Justru, tidak perlu memikirkannya.
+Dialogue: 10,0:07:47.79,0:07:49.74,dialog,,0,0,0,,Musuh, sebutkan namamu.
+Dialogue: 10,0:07:50.82,0:07:52.27,dialog,,0,0,0,,Lu Bu.
+Dialogue: 10,0:07:53.02,0:07:54.38,dialog,,0,0,0,,Tetaplah Lu Bu.
+Dialogue: 10,0:08:09.28,0:08:11.55,dialog,,0,0,0,,Setelah memilih jalan ini...
+Dialogue: 10,0:08:11.95,0:08:14.07,dialog,,0,0,0,,apakah kau menyesalinya?
+Dialogue: 10,0:08:16.12,0:08:16.70,dialog,,0,0,0,,Hari ini,
+Dialogue: 10,0:08:16.82,0:08:19.03,dialog,,0,0,0,,perjalanan kita sebagai Jenderal\Nakan berakhir.
+Dialogue: 10,0:08:19.15,0:08:22.71,dialog,,0,0,0,,Maka selesaikan saja semua itu\Ntanpa penyesalan yang tertinggal.
+Dialogue: 10,0:08:25.52,0:08:27.47,dialog,,0,0,0,,Lu Bu, Dewa Perang.
+Dialogue: 10,0:08:27.96,0:08:29.50,dialog,,0,0,0,,Julukan yang sepadan dengannya.
+Dialogue: 10,0:08:30.40,0:08:33.03,dialog,,0,0,0,,Bisa mati oleh tombak Dewa Perang.
+Dialogue: 10,0:08:33.68,0:08:36.83,dialog,,0,0,0,,Aku mati dengan baik.
+Dialogue: 10,0:08:38.40,0:08:41.26,dialog,,0,0,0,,Baru 20 tahun, gugur dalam pertempuran.
+Dialogue: 10,0:08:41.92,0:08:45.42,dialog,,0,0,0,,Sebagai seorang Jenderal, bisa bertarung\Ndengan Lu Bu yang tak tertandingi di dunia.
+Dialogue: 10,0:08:45.54,0:08:47.06,dialog,,0,0,0,,Dia memang pantas mati.
+Dialogue: 10,0:08:50.24,0:08:50.99,dialog,,0,0,0,,Saudara Zheng.
+Dialogue: 10,0:08:51.11,0:08:52.32,dialog,,0,0,0,,Menghadapi musuh yang kuat,
+Dialogue: 10,0:08:52.44,0:08:53.94,dialog,,0,0,0,,kau punya waktu untuk mengasihani?
+Dialogue: 10,0:08:55.27,0:08:55.99,dialog,,0,0,0,,Ma Hong.
+Dialogue: 10,0:08:56.11,0:08:57.46,dialog,,0,0,0,,Tanganku juga mulai gemetar.
+Dialogue: 10,0:08:59.48,0:09:00.90,dialog,,0,0,0,,Bukan karena takut.
+Dialogue: 10,0:09:01.02,0:09:03.23,dialog,,0,0,0,,Karena aku tahu, akan mati hari ini.
+Dialogue: 10,0:09:03.48,0:09:04.86,dialog,,0,0,0,,Bisa gemetar karena
+Dialogue: 10,0:09:04.98,0:09:07.03,dialog,,0,0,0,,aku sangat bersemangat.
+Dialogue: 10,0:09:08.30,0:09:09.55,dialog,,0,0,0,,Ini adalah semangat perang.
+Dialogue: 10,0:09:09.67,0:09:10.83,dialog,,0,0,0,,Sebagai seorang Jenderal.
+Dialogue: 10,0:09:10.95,0:09:12.87,dialog,,0,0,0,,Berhadapan dengan Dewa Perang.
+Dialogue: 10,0:09:13.16,0:09:14.70,dialog,,0,0,0,,Hanya soal bertarung.
+Dialogue: 10,0:09:15.24,0:09:17.64,dialog,,0,0,0,,Ini bukan tentang hidup dan mati,\Naku hanya ingin bertarung.
+Dialogue: 10,0:09:17.76,0:09:20.98,dialog,,0,0,0,,Barisan terdepan Yuan Shao,\NMa Hong ada di sini.
+Dialogue: 10,0:09:21.40,0:09:23.94,dialog,,0,0,0,,Barisan terdepan Yuan Shao,\NZheng Jie ada di sini.
+Dialogue: 10,0:09:25.69,0:09:28.66,dialog,,0,0,0,,Bisa melawan Jenderal terhebat di dunia.
+Dialogue: 10,0:09:29.08,0:09:30.72,dialog,,0,0,0,,Bahkan jika mati hari ini,
+Dialogue: 10,0:09:30.84,0:09:32.27,dialog,,0,0,0,,juga tidak ada penyesalan.
+Dialogue: 10,0:09:39.74,0:09:41.86,dialog,,0,0,0,,Pasukan Yuan Shao\Nbenar-benar pemberani.
+Dialogue: 10,0:09:45.00,0:09:46.11,dialog,,0,0,0,,Xiao Meng.
+Dialogue: 10,0:09:46.24,0:09:48.39,dialog,,0,0,0,,Mereka berdua bersama melawannya,\Napakah ada harapan?
+Dialogue: 10,0:10:02.14,0:10:03.72,dialog,,0,0,0,,Apa yang Wen Chou tunggu?
+Dialogue: 10,0:10:03.84,0:10:04.83,dialog,,0,0,0,,Seranglah bersama.
+Dialogue: 10,0:10:04.95,0:10:06.22,dialog,,0,0,0,,Diam!
+Dialogue: 10,0:10:06.34,0:10:06.99,dialog,,0,0,0,,Menyenangkan.
+Dialogue: 10,0:10:07.11,0:10:08.46,dialog,,0,0,0,,Sangat menyenangkan.
+Dialogue: 10,0:10:08.58,0:10:09.23,dialog,,0,0,0,,Lu Bu.
+Dialogue: 10,0:10:09.36,0:10:10.93,dialog,,0,0,0,,Tangkap aku.
+Dialogue: 10,0:10:11.05,0:10:12.02,dialog,,0,0,0,,Aku paham.
+Dialogue: 10,0:10:12.48,0:10:13.46,dialog,,0,0,0,,Perasaan ini.
+Dialogue: 10,0:10:13.58,0:10:15.26,dialog,,0,0,0,,Inilah cara melupakan diri.
+Dialogue: 10,0:10:15.38,0:10:16.86,dialog,,0,0,0,,Tanpa takut dengan risikonya.
+Dialogue: 10,0:10:16.98,0:10:19.04,dialog,,0,0,0,,Seolah-olah seperti tidak terkalahkan.
+Dialogue: 10,0:10:19.16,0:10:21.59,dialog,,0,0,0,,Hanya kesenangan sesaat yang sia-sia.
+Dialogue: 10,0:10:22.58,0:10:25.79,dialog,,0,0,0,,Namun, aku sudah kehilangan\Nketenangan dalam pertempuran.
+Dialogue: 10,0:10:33.16,0:10:34.10,dialog,,0,0,0,,Tuan Wen Chou.
+Dialogue: 10,0:10:34.48,0:10:36.02,dialog,,0,0,0,,Akhirnya dia membuat keputusan.
+Dialogue: 10,0:10:36.80,0:10:37.54,dialog,,0,0,0,,Wen Chou.
+Dialogue: 10,0:10:38.16,0:10:40.15,dialog,,0,0,0,,Kali ini, mau melepaskan\Nberapa banyak serangan?
+Dialogue: 10,0:10:45.48,0:10:47.00,dialog,,0,0,0,,Kami bertiga.
+Dialogue: 10,0:10:47.12,0:10:48.58,dialog,,0,0,0,,Lepaskan 30 serangan.
+Dialogue: 10,0:10:48.70,0:10:50.56,dialog,,0,0,0,,Tuan Wen Chou.
+Dialogue: 10,0:10:51.36,0:10:53.03,dialog,,0,0,0,,Rasakan baik-baik.
+Dialogue: 10,0:10:53.24,0:10:56.55,dialog,,0,0,0,,Teror Lu Bu tidak hanya terletak\Npada kekuatannya saja.
+Dialogue: 10,0:10:59.48,0:11:00.55,dialog,,0,0,0,,Lu Bu.
+Dialogue: 10,0:11:00.67,0:11:03.07,dialog,,0,0,0,,Kau tahu apa yang sedang kupikirkan?
+Dialogue: 10,0:11:09.00,0:11:09.94,dialog,,0,0,0,,Lindungi Tuan.
+Dialogue: 10,0:11:10.06,0:11:11.14,dialog,,0,0,0,,Bunuh di sekelilingnya.
+Dialogue: 10,0:11:11.26,0:11:13.74,dialog,,0,0,0,,Aku akan mati hari ini\Ndemi melindungi Tuan.
+Dialogue: 10,0:11:13.86,0:11:16.07,dialog,,0,0,0,,Yang paling ribut itu milikku.
+Dialogue: 10,0:11:26.60,0:11:27.74,dialog,,0,0,0,,Dong Zhuo ada di sini.
+Dialogue: 10,0:11:28.80,0:11:29.62,dialog,,0,0,0,,Hua Xiong.
+Dialogue: 10,0:11:30.55,0:11:31.71,dialog,,0,0,0,,Hadir.
+Dialogue: 10,0:11:32.80,0:11:34.02,dialog,,0,0,0,,Kita turun.
+Dialogue: 10,0:11:34.14,0:11:36.02,dialog,,0,0,0,,Akhirnya tiba juga.
+Dialogue: 10,0:11:43.96,0:11:44.87,dialog,,0,0,0,,Yuan Shao.
+Dialogue: 10,0:11:44.99,0:11:47.51,dialog,,0,0,0,,Sudah lama sekali\Nkita tidak bertemu satu sama lain.
+Dialogue: 10,0:11:48.72,0:11:51.70,dialog,,0,0,0,,Tak disangka, bahwa beberapa tahun yang lalu\Nseorang gubernur Xiliang
+Dialogue: 10,0:11:51.82,0:11:53.21,dialog,,0,0,0,,dan sekarang telah berubah.
+Dialogue: 10,0:11:53.33,0:11:55.55,dialog,,0,0,0,,Menjadi pencuri jahat\Nyang menyandera Putra Langit.
+Dialogue: 10,0:11:59.96,0:12:02.46,dialog,,0,0,0,,Laju perubahan tidak bisa dihentikan.
+Dialogue: 10,0:12:09.97,0:12:12.74,dialog,,0,0,0,,Berhati-hatilah agar tidak terjatuh\Njika kau berjalan terlalu cepat.
+Dialogue: 10,0:12:12.86,0:12:14.78,dialog,,0,0,0,,Pasang surut kehidupan\Ntidak bisa diprediksi.
+Dialogue: 10,0:12:14.90,0:12:17.70,dialog,,0,0,0,,Hari ini, Yang Mulia yang akan jatuh.
+Dialogue: 10,0:12:18.04,0:12:20.19,dialog,,0,0,0,,18 penguasa itu jatuh satu per satu.
+Dialogue: 10,0:12:20.31,0:12:21.62,dialog,,0,0,0,,Masih ada 17 orang.
+Dialogue: 10,0:12:21.74,0:12:23.77,dialog,,0,0,0,,Sayangnya tidak ada kepala kawanan.
+Dialogue: 10,0:12:23.89,0:12:26.27,dialog,,0,0,0,,Di masa depan,\Nmereka hanya akan saling membunuh.
+Dialogue: 10,0:12:27.36,0:12:29.82,dialog,,0,0,0,,Kau membuatnya terlalu mudah bagi mereka.
+Dialogue: 10,0:12:29.97,0:12:30.47,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:12:30.60,0:12:32.17,dialog,,0,0,0,,Sifat manusia tidak pernah sederhana.
+Dialogue: 10,0:12:32.29,0:12:34.38,dialog,,0,0,0,,Seperti halnya ambisi Yang Mulia.
+Dialogue: 10,0:12:34.84,0:12:37.14,dialog,,0,0,0,,Di hatiku hanya ada Putra Langit.
+Dialogue: 10,0:12:37.26,0:12:38.82,dialog,,0,0,0,,Apa itu Putra Langit?
+Dialogue: 10,0:12:39.16,0:12:40.29,dialog,,0,0,0,,Jiwa suatu bangsa.
+Dialogue: 10,0:12:40.41,0:12:42.58,dialog,,0,0,0,,Bagaimana bisa ada negara\Ntanpa ada Putra Langit?
+Dialogue: 10,0:12:42.71,0:12:44.58,dialog,,0,0,0,,Lalu dari mana Putra Langit itu berasal?
+Dialogue: 10,0:12:45.28,0:12:48.06,dialog,,0,0,0,,Orang-orang di dunia datang ke langit.
+Dialogue: 10,0:12:52.08,0:12:52.90,dialog,,0,0,0,,Yuan Shao.
+Dialogue: 10,0:12:53.02,0:12:55.72,dialog,,0,0,0,,Apakah rakyat masih mencintai Kaisar?
+Dialogue: 10,0:12:55.84,0:12:56.71,dialog,,0,0,0,,Omong kosong!
+Dialogue: 10,0:12:57.86,0:13:00.58,dialog,,0,0,0,,Hanya satu orang yang membawa malapetaka\Nbagi rakyat yang kubenci.
+Dialogue: 10,0:13:06.68,0:13:08.33,dialog,,0,0,0,,Orang-orang di dunia mencintainya.
+Dialogue: 10,0:13:08.45,0:13:10.55,dialog,,0,0,0,,Lalu dari mana asal-muasal Serban Kuning?
+Dialogue: 10,0:13:11.26,0:13:13.50,dialog,,0,0,0,,Dunia sedang kelaparan dan rakyat sekarat.
+Dialogue: 10,0:13:13.62,0:13:17.26,dialog,,0,0,0,,Mengapa para penguasa\Ndimanjakan dan dibutakan?
+Dialogue: 10,0:13:17.38,0:13:19.33,dialog,,0,0,0,,Dong Zhuo, kau juga sama.
+Dialogue: 10,0:13:19.45,0:13:20.54,dialog,,0,0,0,,Tidak berhak mengatai aku.
+Dialogue: 10,0:13:21.12,0:13:22.18,dialog,,0,0,0,,Apa yang pernah kulakukan?
+Dialogue: 10,0:13:22.30,0:13:24.54,dialog,,0,0,0,,Apa yang pernah kau lakukan?
+Dialogue: 10,0:13:24.66,0:13:27.14,dialog,,0,0,0,,Kau menyandera Putra Langit\Nuntuk memiliki kekuatan raja.
+Dialogue: 10,0:13:27.26,0:13:30.04,dialog,,0,0,0,,Aku akan mengumpulkan\Nsemua relawan untuk melawan para bandit.
+Dialogue: 10,0:13:30.16,0:13:31.10,dialog,,0,0,0,,Tutup mulutmu.
+Dialogue: 10,0:13:32.10,0:13:34.75,dialog,,0,0,0,,Kita bertempur melawan Qiang Hu\Nbeberapa dekade.
+Dialogue: 10,0:13:35.26,0:13:36.84,dialog,,0,0,0,,Lebih dari seratus pertempuran.
+Dialogue: 10,0:13:36.96,0:13:38.34,dialog,,0,0,0,,Bertarung untuk negaranya.
+Dialogue: 10,0:13:38.72,0:13:39.55,dialog,,0,0,0,,Kalian ini.
+Dialogue: 10,0:13:39.67,0:13:42.14,dialog,,0,0,0,,Hidup damai di wilayah dataran tengah\Njustru merusak negara.
+Dialogue: 10,0:13:42.26,0:13:44.10,dialog,,0,0,0,,Rakyat tidak senang.\NPencuri dari mana saja.
+Dialogue: 10,0:13:44.66,0:13:46.10,dialog,,0,0,0,,Siapkah yang bicara tentang Tuanku?
+Dialogue: 10,0:13:47.38,0:13:48.71,dialog,,0,0,0,,Lucu.
+Dialogue: 10,0:13:48.92,0:13:50.90,dialog,,0,0,0,,Kau memiliki hati untuk melindungi negara.
+Dialogue: 10,0:13:51.02,0:13:53.81,dialog,,0,0,0,,Namun, mengganggu pemerintah\Ndengan menempatkan pasukan di Ibu Kota.
+Dialogue: 10,0:13:53.93,0:13:55.62,dialog,,0,0,0,,Itu bertolak belakang.
+Dialogue: 10,0:13:55.74,0:13:57.54,dialog,,0,0,0,,Pemberontak Serban Kuning.
+Dialogue: 10,0:13:57.66,0:14:00.28,dialog,,0,0,0,,Kaisar muda naik takhta,\Ntapi tidak ada yang membantunya.
+Dialogue: 10,0:14:00.40,0:14:03.82,dialog,,0,0,0,,Para pengikut ambil kesempatan\Ndan menangkan pemberontakan.
+Dialogue: 10,0:14:03.95,0:14:06.14,dialog,,0,0,0,,Satu per satu dari mereka\Nmemiliki pasukannya sendiri.
+Dialogue: 10,0:14:06.26,0:14:07.45,dialog,,0,0,0,,Mode militer.
+Dialogue: 10,0:14:07.57,0:14:09.40,dialog,,0,0,0,,Perselisihan antarsipil adalah hasil pasti.
+Dialogue: 10,0:14:09.52,0:14:12.12,dialog,,0,0,0,,Masa kekacauan yang tidak pernah terjadi\Nakan segera tiba.
+Dialogue: 10,0:14:12.24,0:14:15.38,dialog,,0,0,0,,Orang-orang di dunia akan hidup\Nseperti di neraka.
+Dialogue: 10,0:14:15.50,0:14:17.10,dialog,,0,0,0,,Tidak tahu kapan itu akan berakhir.
+Dialogue: 10,0:14:18.18,0:14:20.49,dialog,,0,0,0,,Aku coba untuk menyelamatkannya\Ndari bahaya.
+Dialogue: 10,0:14:20.61,0:14:24.88,dialog,,0,0,0,,Menentang dunia dan membantu Kaisar\Nuntuk menghabisi para pembangkang.
+Dialogue: 10,0:14:25.00,0:14:26.62,dialog,,0,0,0,,Apakah aku salah?
+Dialogue: 10,0:14:26.74,0:14:29.54,dialog,,0,0,0,,Akankah ada perdamaian setelah\Nmenghilangkan perbedaan pendapat?
+Dialogue: 10,0:14:29.66,0:14:30.74,dialog,,0,0,0,,Dong Zhuo.
+Dialogue: 10,0:14:30.86,0:14:33.42,dialog,,0,0,0,,Menguasai dunia tidak sesederhana itu.
+Dialogue: 10,0:14:33.54,0:14:35.02,dialog,,0,0,0,,Kaisar datang diutus oleh Dewa.
+Dialogue: 10,0:14:35.14,0:14:38.90,dialog,,0,0,0,,Itu hanya alasanmu\Nuntuk memenuhi ambisimu.
+Dialogue: 10,0:14:39.02,0:14:42.07,dialog,,0,0,0,,Siapa yang pernah melihat langit\Ndan mendengar kehendak surga?
+Dialogue: 10,0:14:42.62,0:14:46.18,dialog,,0,0,0,,Yuan Shao, Dewa sudah mati.
+Dialogue: 10,0:14:46.84,0:14:50.58,dialog,,0,0,0,,Kau memiliki pemikiran\Nyang sama jahatnya dengan Serban Kuning.
+Dialogue: 10,0:14:50.70,0:14:52.43,dialog,,0,0,0,,Jahat? Apa itu jahat?
+Dialogue: 10,0:14:52.55,0:14:55.82,dialog,,0,0,0,,Yuan Shao, Dong justru berusaha\Nmenghilangkan setiap orang sepertimu.
+Dialogue: 10,0:14:55.94,0:14:58.54,dialog,,0,0,0,,Pencuri di tempat-tempat yang tinggi.
+Dialogue: 10,0:14:58.66,0:15:01.95,dialog,,0,0,0,,Mengembalikan dunia menjadi bersih.
+Dialogue: 10,0:15:05.20,0:15:07.74,dialog,,0,0,0,,Bersihkan lumpur dan darah\Nyang menciptakan kekacauan.
+Dialogue: 10,0:15:07.86,0:15:10.27,dialog,,0,0,0,,Orang baru tahu apa itu yang berharga.
+Dialogue: 10,0:15:10.60,0:15:12.35,dialog,,0,0,0,,Maling teriak maling.
+Dialogue: 10,0:15:12.70,0:15:14.38,dialog,,0,0,0,,Tidak masuk akal sekali.
+Dialogue: 10,0:15:14.50,0:15:17.42,dialog,,0,0,0,,Generasi para pejabat tinggi\Nyang penuh kebencian itu,
+Dialogue: 10,0:15:17.54,0:15:19.04,dialog,,0,0,0,,bagiku mereka semua sudah mati.
+Dialogue: 10,0:15:27.26,0:15:30.03,dialog,,0,0,0,,Dewa sungguh telah mati.
+Dialogue: 10,0:15:30.58,0:15:31.27,dialog,,0,0,0,,Dong Zhuo.
+Dialogue: 10,0:15:31.48,0:15:33.90,dialog,,0,0,0,,Pikiranmu untuk menguasai dunia ini.
+Dialogue: 10,0:15:38.48,0:15:41.15,dialog,,0,0,0,,Itu membuat takdir hidupmu\Nseperti hidupku.
+Dialogue: 10,0:15:41.27,0:15:42.78,dialog,,0,0,0,,Sekejap mata.
+Dialogue: 10,0:15:43.64,0:15:46.54,dialog,,0,0,0,,Melawan arus hanya akan\Nmenghasilkan satu hasil.
+Dialogue: 10,0:15:47.36,0:15:48.23,dialog,,0,0,0,,Dong Zhuo.
+Dialogue: 10,0:15:48.35,0:15:50.30,dialog,,0,0,0,,Akhir hidupmu sudah dekat.
+Dialogue: 10,0:15:55.72,0:15:57.31,dialog,,0,0,0,,Yuan Shao sudah mati.
+Dialogue: 10,0:16:01.54,0:16:03.79,dialog,,0,0,0,,Itulah yang disebut sebagai tatanan alami.
+Dialogue: 10,0:16:12.96,0:16:15.99,dialog,,0,0,0,,Turun dan ambil kepala Yuan Shao!
+Dialogue: 10,0:16:16.24,0:16:18.43,dialog,,0,0,0,,Kirim itu ke Kota Kerajaan.
+Dialogue: 10,0:16:21.88,0:16:24.86,dialog,,0,0,0,,Jenderal Lu! Jenderal Lu!
+Dialogue: 10,0:16:24.98,0:16:27.89,dialog,,0,0,0,,Jenderal Lu! Jenderal Lu!
+Dialogue: 10,0:16:28.01,0:16:30.63,dialog,,0,0,0,,Jenderal Lu! Jenderal Lu!
+Dialogue: 10,0:16:30.75,0:16:33.51,dialog,,0,0,0,,Jenderal Lu! Jenderal Lu!
+Dialogue: 10,0:16:33.64,0:16:34.91,dialog,,0,0,0,,Apa yang terjadi?
+Dialogue: 10,0:16:35.96,0:16:36.95,dialog,,0,0,0,,Hua Xiong.
+Dialogue: 10,0:16:37.24,0:16:40.38,dialog,,0,0,0,,Sepertinya Lu Bu lebih populer dariku.
+Dialogue: 10,0:16:40.50,0:16:42.30,dialog,,0,0,0,,Dong... Dong Zhuo sudah tiba di sini.
+Dialogue: 10,0:16:42.42,0:16:44.11,dialog,,0,0,0,,Mungkinkah Tuan Yuan Shao.
+Dialogue: 10,0:16:56.02,0:16:57.05,dialog,,0,0,0,,Kemampuan yang baik.
+Dialogue: 10,0:16:57.17,0:16:57.95,dialog,,0,0,0,,Sudah lihat, 'kan?
+Dialogue: 10,0:16:58.07,0:16:59.54,dialog,,0,0,0,,Itu adalah teknik pisau tarik.
+Dialogue: 10,0:16:59.66,0:17:02.22,dialog,,0,0,0,,Jenderal Lu! Jenderal Lu!
+Dialogue: 10,0:17:02.34,0:17:05.21,dialog,,0,0,0,,Jenderal Lu! Jenderal Lu!
+Dialogue: 10,0:17:08.02,0:17:10.27,dialog,,0,0,0,,Itu kemampuan membalik badan\Nyang luar biasa.
+Dialogue: 10,0:17:10.76,0:17:11.64,dialog,,0,0,0,,Kelihatannya
+Dialogue: 10,0:17:11.76,0:17:14.42,dialog,,0,0,0,,semuanya telah melupakan\Ntujuan untuk bertemu di bawah kota.
+Dialogue: 10,0:17:14.54,0:17:16.20,dialog,,0,0,0,,Kata Paman...
+Dialogue: 10,0:17:16.92,0:17:18.63,dialog,,0,0,0,,Satu lawan tiga.
+Dialogue: 10,0:17:18.96,0:17:20.47,dialog,,0,0,0,,Bagus, bagus.
+Dialogue: 10,0:17:21.76,0:17:23.06,dialog,,0,0,0,,Melepaskan puluhan gerakan.
+Dialogue: 10,0:17:23.18,0:17:24.21,dialog,,0,0,0,,Sekuat Wen Chou.
+Dialogue: 10,0:17:24.33,0:17:25.94,dialog,,0,0,0,,Juga dipermainkan di telapak tanganmu.
+Dialogue: 10,0:17:26.64,0:17:27.58,dialog,,0,0,0,,Hua Xiong.
+Dialogue: 10,0:17:27.70,0:17:30.50,dialog,,0,0,0,,Menurutmu apa yang kulihat?
+Dialogue: 10,0:17:31.40,0:17:34.58,dialog,,0,0,0,,Menurutku, ini adalah upaya untuk pamer.
+Dialogue: 10,0:17:35.76,0:17:36.82,dialog,,0,0,0,,Aku lihat.
+Dialogue: 10,0:17:37.20,0:17:40.66,dialog,,0,0,0,,Lu Bu sedang membangun gengsinya.
+Dialogue: 10,0:17:44.72,0:17:48.15,dialog,,0,0,0,,Ini akan menjadi kekacauan yang panjang\Ndi masa yang akan datang.
+Dialogue: 10,0:17:48.96,0:17:50.29,dialog,,0,0,0,,Aku sudah tua.
+Dialogue: 10,0:17:50.41,0:17:51.93,dialog,,0,0,0,,Keinginan untuk mendominasi dunia,
+Dialogue: 10,0:17:52.05,0:17:54.91,dialog,,0,0,0,,mungkin tidak akan terwujud\Ndalam hidupku.
+Dialogue: 10,0:17:56.36,0:17:57.62,dialog,,0,0,0,,Untuk kelanjutannya...
+Dialogue: 10,0:17:58.90,0:18:01.75,dialog,,0,0,0,,Bisakah kau menyelesaikannya\Nalih-alih Paman?
+Dialogue: 10,0:18:02.80,0:18:03.83,dialog,,0,0,0,,Paman.
+Dialogue: 10,0:18:05.24,0:18:07.90,dialog,,0,0,0,,Pamor Lu Bu makin meroket.
+Dialogue: 10,0:18:08.02,0:18:09.22,dialog,,0,0,0,,Lebih dari dirimu.
+Dialogue: 10,0:18:09.56,0:18:11.10,dialog,,0,0,0,,Jika aku sudah mati,
+Dialogue: 10,0:18:11.22,0:18:13.67,dialog,,0,0,0,,apakah kau bisa menangani Lu Bu?
+Dialogue: 10,0:18:13.88,0:18:16.47,dialog,,0,0,0,,Atau Lu Bu yang akan mengendalikanmu?
+Dialogue: 10,0:18:17.43,0:18:18.35,dialog,,0,0,0,,Paman.
+Dialogue: 10,0:18:18.48,0:18:21.71,dialog,,0,0,0,,Maksudmu Lu Bu akan menggantikannya?
+Dialogue: 10,0:18:22.14,0:18:24.87,dialog,,0,0,0,,Tidak ada yang tahu,\Napa yang ada di benak Lu Bu.
+Dialogue: 10,0:18:25.16,0:18:27.02,dialog,,0,0,0,,Meski Tuan dan dia\Npunya peraturan yang mirip.
+Dialogue: 10,0:18:27.14,0:18:28.98,dialog,,0,0,0,,Faktanya, tiada bedanya\Ndengan ayah dan anak.
+Dialogue: 10,0:18:29.10,0:18:32.74,dialog,,0,0,0,,Namun, pria ini pernah membunuh ayahnya sendiri\Ndemi ketenaran dan kekayaan, Ding Yuan.
+Dialogue: 10,0:18:33.16,0:18:36.03,dialog,,0,0,0,,Aku pikir, ini sama saja\Ndengan Tuan mengundang masalah.
+Dialogue: 10,0:18:38.00,0:18:39.75,dialog,,0,0,0,,Nasionalisme seperti menunggangi harimau.
+Dialogue: 10,0:18:39.87,0:18:41.26,dialog,,0,0,0,,Begitu juga dengan orang.
+Dialogue: 10,0:18:41.68,0:18:44.17,dialog,,0,0,0,,Jika seseorang bisa\Nmemanfaatkan harimau,
+Dialogue: 10,0:18:44.29,0:18:46.74,dialog,,0,0,0,,tidak ada hal yang tidak bisa\Ndia selesaikan di dunia ini.
+Dialogue: 10,0:18:48.16,0:18:50.00,dialog,,0,0,0,,Aku tak punya kemampuan berkuda\Nseperti Paman.
+Dialogue: 10,0:18:50.40,0:18:51.30,dialog,,0,0,0,,Lalu...
+Dialogue: 10,0:18:51.42,0:18:53.85,dialog,,0,0,0,,Setelah Lu Bu bunuh ketiganya.
+Dialogue: 10,0:18:53.97,0:18:56.14,dialog,,0,0,0,,Hasilnya tidak bisa diubah lagi.
+Dialogue: 10,0:18:56.68,0:19:00.99,dialog,,0,0,0,,Setelah aku mati,\NLu Bu akan menggantikanmu.
+Dialogue: 10,0:19:06.70,0:19:08.47,dialog,,0,0,0,,Serangan ke-30 akan datang.
+Dialogue: 10,0:19:25.00,0:19:26.11,dialog,,0,0,0,,Senjata tidak ada mata.
+Dialogue: 10,0:19:26.23,0:19:27.39,dialog,,0,0,0,,Kenapa kau kemari?
+Dialogue: 10,0:19:28.57,0:19:29.43,dialog,,0,0,0,,Wen Chou.
+Dialogue: 10,0:19:29.56,0:19:31.34,dialog,,0,0,0,,Tuanmu, Yuan Shao, sudah mati.
+Dialogue: 10,0:19:32.66,0:19:34.62,dialog,,0,0,0,,Mengapa kau tidak menyerah saja?
+Dialogue: 10,0:19:39.68,0:19:41.78,dialog,,0,0,0,,Yuan Shao sudah mati,\Nmenyerahlah sekarang.
+Dialogue: 10,0:19:41.90,0:19:44.30,dialog,,0,0,0,,Yuan Shao sudah mati,\Nmenyerahlah sekarang!
+Dialogue: 10,0:19:44.64,0:19:46.47,dialog,,0,0,0,,Pangeran hanya menakuti mereka.
+Dialogue: 10,0:19:47.72,0:19:49.59,dialog,,0,0,0,,Ini tidak seperti yang kuinginkan, bukan?
+Dialogue: 10,0:19:51.26,0:19:53.83,dialog,,0,0,0,,Aku katakan sekali lagi, menyerahlah.
+Dialogue: 10,0:19:56.68,0:19:58.46,dialog,,0,0,0,,Hanya ada Jenderal buntung di sini.
+Dialogue: 10,0:19:58.58,0:20:00.62,dialog,,0,0,0,,Tidak ada Jenderal yang menyerah\Nterhadap musuh.
+Dialogue: 10,0:20:06.62,0:20:09.70,dialog,,0,0,0,,Aku mendapatkan tombaknya, cepat!
+Dialogue: 10,0:20:10.90,0:20:11.84,dialog,,0,0,0,,Baik.
+Dialogue: 10,0:20:11.96,0:20:13.42,dialog,,0,0,0,,Satu nyawa ganti satu nyawa.
+Dialogue: 10,0:20:17.82,0:20:18.78,dialog,,0,0,0,,Menyedihkan.
+Dialogue: 10,0:20:18.90,0:20:20.18,dialog,,0,0,0,,Hidupmu
+Dialogue: 10,0:20:20.30,0:20:21.35,dialog,,0,0,0,,tidak layak.
+Dialogue: 10,0:20:31.52,0:20:32.50,dialog,,0,0,0,,Wen Chou.
+Dialogue: 10,0:20:33.76,0:20:36.06,dialog,,0,0,0,,Tiga puluh serangan sudah selesai.
+Dialogue: 10,0:20:36.90,0:20:38.91,dialog,,0,0,0,,Apa yang kami pikirkan?
+Dialogue: 10,0:20:40.68,0:20:42.55,dialog,,0,0,0,,Apakah dia bisa tembus melihat hatiku?
+Dialogue: 10,0:20:43.68,0:20:44.64,dialog,,0,0,0,,Perang atau tidak.
+Dialogue: 10,0:20:44.76,0:20:45.75,dialog,,0,0,0,,Jatuh atau tidak.
+Dialogue: 10,0:20:47.20,0:20:48.19,dialog,,0,0,0,,Huang.
+Dialogue: 10,0:20:48.40,0:20:50.42,dialog,,0,0,0,,Apakah akhirnya kau turun tangan?
+Dialogue: 10,0:20:51.00,0:20:52.56,dialog,,0,0,0,,Sekarang Yuan Shao sudah mati.
+Dialogue: 10,0:20:52.68,0:20:54.36,dialog,,0,0,0,,Tentara Guandong kalah dalam jumlah.
+Dialogue: 10,0:20:54.48,0:20:55.42,dialog,,0,0,0,,Ini akan kacau.
+Dialogue: 10,0:20:55.54,0:20:57.54,dialog,,0,0,0,,Burung yang baik\Nakan memilih sarang di pohon.
+Dialogue: 10,0:20:57.66,0:21:00.18,dialog,,0,0,0,,Wen Chou, kau ingin pergi lagi dari sini?
+Dialogue: 10,0:21:00.84,0:21:02.47,dialog,,0,0,0,,Aku bukan orang yang seperti Lu Bu.
+Dialogue: 10,0:21:02.59,0:21:04.62,dialog,,0,0,0,,Wen Chou masih ada rasa kesetiaan.
+Dialogue: 10,0:21:05.86,0:21:06.67,dialog,,0,0,0,,Kesetiaan?
+Dialogue: 10,0:21:06.80,0:21:08.20,dialog,,0,0,0,,Seluruh negeri dalam kekacauan.
+Dialogue: 10,0:21:08.32,0:21:10.34,dialog,,0,0,0,,Itu karena ada banyak orang\Nseperti Yuan Shao.
+Dialogue: 10,0:21:10.46,0:21:11.94,dialog,,0,0,0,,Lu Bu berbeda denganmu.
+Dialogue: 10,0:21:12.06,0:21:15.23,dialog,,0,0,0,,Dia tahu yang mana yang benar dan salah,\Nitulah mengapa dia memilih kami.
+Dialogue: 10,0:21:15.92,0:21:16.95,dialog,,0,0,0,,Karena dia tahu.
+Dialogue: 10,0:21:17.07,0:21:20.02,dialog,,0,0,0,,Yang bisa memecahkan masalah dunia ini\Nadalah keluarga Dong.
+Dialogue: 10,0:21:20.14,0:21:22.91,dialog,,0,0,0,,Itu sebabnya dia rela dicemooh\Noleh dunia.
+Dialogue: 10,0:21:23.03,0:21:26.15,dialog,,0,0,0,,Aku akan terus setia kepada keluarga Dong\Nsampai maut memisahkan.
+Dialogue: 10,0:21:26.92,0:21:28.02,dialog,,0,0,0,,Pangeran benar.
+Dialogue: 10,0:21:28.14,0:21:29.68,dialog,,0,0,0,,Jenderal Lu setia pada keluarga Dong.
+Dialogue: 10,0:21:29.80,0:21:30.50,dialog,,0,0,0,,Lalu jadi baik.
+Dialogue: 10,0:21:30.62,0:21:32.98,dialog,,0,0,0,,Ini jauh berbeda\Ndengan kesetiaanmu yang bodoh itu.
+Dialogue: 10,0:21:33.10,0:21:34.79,dialog,,0,0,0,,Wen Chou, menyerahlah!
+Dialogue: 10,0:21:35.54,0:21:37.28,dialog,,0,0,0,,Lihatlah keberanian sang Pangeran.
+Dialogue: 10,0:21:37.40,0:21:38.78,dialog,,0,0,0,,Dia sangat mirip dengan Tuanku.
+Dialogue: 10,0:21:38.90,0:21:42.65,dialog,,0,0,0,,Anak yang baik bisa mengingatkan pasukannya\Nuntuk menyerah.
+Dialogue: 10,0:21:42.77,0:21:44.67,dialog,,0,0,0,,Lu Bu adalah orang yang tidak adil.
+Dialogue: 10,0:21:44.96,0:21:47.50,dialog,,0,0,0,,Kemudian memuji Lu Bu atas nama kesetiaan.
+Dialogue: 10,0:21:47.62,0:21:49.10,dialog,,0,0,0,,Membuat dia makin bersemangat.
+Dialogue: 10,0:21:49.22,0:21:51.22,dialog,,0,0,0,,Itu sama melempar dua burung\Ndengan satu batu.
+Dialogue: 10,0:21:51.60,0:21:55.14,dialog,,0,0,0,,Bahkan jika Lu Bu ingin memberontak,\Ndia tak akan memenangkan hati rakyat.
+Dialogue: 10,0:21:55.26,0:21:58.75,dialog,,0,0,0,,Posisi Pangeran menjadi tak tergoyahkan.
+Dialogue: 10,0:22:00.12,0:22:02.90,dialog,,0,0,0,,Huang, kau sudah besar.
+Dialogue: 10,0:22:25.62,0:22:28.06,dialog,,0,0,0,,Bersumpah untuk berjuang sampai mati!
+Dialogue: 10,0:22:28.18,0:22:30.99,dialog,,0,0,0,,Dong Zhuo, kembalikan nyawa Tuanku!
+Dialogue: 10,0:22:31.58,0:22:32.82,dialog,,0,0,0,,Halangi dia.
+Dialogue: 10,0:22:33.44,0:22:34.82,dialog,,0,0,0,,Hal yang sia-sia.
+Dialogue: 10,0:22:42.50,0:22:43.77,dialog,,0,0,0,,Orang ini hebat sekali.
+Dialogue: 10,0:22:43.89,0:22:44.73,dialog,,0,0,0,,Tidak bisa dihalangi.
+Dialogue: 10,0:22:45.30,0:22:47.26,dialog,,0,0,0,,Apa yang kau takutkan?!
+Dialogue: 10,0:22:47.38,0:22:48.39,dialog,,0,0,0,,Biar aku saja.
+Dialogue: 10,0:22:48.74,0:22:52.42,dialog,,0,0,0,,Seluruh pasukan Xiliang selain Lu Bu\Nadalah sampah.
+Dialogue: 10,0:22:52.54,0:22:54.12,dialog,,0,0,0,,Siapa yang menghalangi aku, akan mati.
+Dialogue: 10,0:22:54.24,0:22:56.03,dialog,,0,0,0,,Wen Chou, aku datang untuk meladenimu.
+Dialogue: 10,0:23:13.30,0:23:14.99,dialog,,0,0,0,,Aku memang sedang menunggumu.
+Dialogue: 10,0:23:15.46,0:23:16.67,dialog,,0,0,0,,Maksudnya?
+Dialogue: 10,0:23:17.12,0:23:18.42,dialog,,0,0,0,,Kau bodoh.
+Dialogue: 10,0:23:18.54,0:23:20.11,dialog,,0,0,0,,Tak disangka, aku tinggalkan Tuan.
+Dialogue: 10,0:23:22.20,0:23:23.26,dialog,,0,0,0,,Apa maksudmu?
+Dialogue: 10,0:23:24.68,0:23:26.02,dialog,,0,0,0,,Tidak, tidak mungkin.
+Dialogue: 10,0:23:27.62,0:23:30.79,dialog,,0,0,0,,Itu kepala Tuan Yuan Shao.
+Dialogue: 10,0:23:36.10,0:23:38.22,dialog,,0,0,0,,Mati dengan tidak baik.
+Dialogue: 10,0:23:43.68,0:23:47.30,dialog,,0,0,0,,Lu Bu pernah membunuh ayah demi\Nketenaran dan kekayaan, Ding Yuan.
+Dialogue: 10,0:23:47.85,0:23:49.69,dialog,,0,0,0,,Aku melihat Tuan
+Dialogue: 10,0:23:49.82,0:23:51.99,dialog,,0,0,0,,sedang memelihara masalah.
+Dialogue: 10,0:24:12.74,0:24:14.71,dialog,,0,0,0,,Orang ini...
+Dialogue: 10,0:24:14.92,0:24:17.14,dialog,,0,0,0,,Memang seharusnya mati.
+Dialogue: 10,0:24:17.26,0:24:20.29,dialog,,0,0,0,,Pertama, dia bunuh Yuan Shao\Ndengan berpura-pura jadi salah satu dari kita.
+Dialogue: 10,0:24:20.41,0:24:22.65,dialog,,0,0,0,,Lalu mengirim kepala palsu Yuan Shao.
+Dialogue: 10,0:24:22.77,0:24:24.30,dialog,,0,0,0,,Jika aku tidak berhati-hati,
+Dialogue: 10,0:24:24.42,0:24:27.11,dialog,,0,0,0,,orang ini akan mengambil\Nkesempatan dan menyanderaku.
+Dialogue: 10,0:24:28.62,0:24:32.83,dialog,,0,0,0,,Yuan Shao akan memenangkan\Npertarungan ini.
+Dialogue: 10,0:24:32.95,0:24:34.76,dialog,,0,0,0,,Pria yang strategis seperti itu
+Dialogue: 10,0:24:34.88,0:24:37.38,dialog,,0,0,0,,di tengah-tengah pertempuran\Nyang tak menguntungkan.
+Dialogue: 10,0:24:37.52,0:24:41.35,dialog,,0,0,0,,Pastilah Yuan Fang yang terkenal itu.

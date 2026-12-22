@@ -1,0 +1,418 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:17.22,0:01:21.22,5-normal,,0,0,0,,{\pos(960,842)\fs75\b1\bord3}The Kingdom of Hagl's Special Operations Force,\NCentral Control Room
+Dialogue: 0,0:02:31.54,0:02:35.80,5-normal,,0,0,0,,{\pos(960,847)\shad3\fs75\b1\bord0\4c&H1A1A1A&}Kingdom of Randall,\NBorder
+Dialogue: 0,0:03:03.99,0:03:11.71,5-normal,,0,0,0,,{\pos(1652,544)\fs70\b1\bord0\shad3\fad(150,0)\4c&H192F3C&}Kingdom of Hagl
+Dialogue: 0,0:03:05.49,0:03:11.71,5-normal,,0,0,0,,{\pos(1172,250)\fs70\b1\bord0\shad3\fad(150,0)\4c&H1A3139&}Kingdom of Randall
+Dialogue: 0,0:03:07.58,0:03:11.71,5-normal,,0,0,0,,{\pos(560,574)\fs70\b1\bord0\shad3\fad(150,0)\4c&H1A3139&}Kingdom of Ashbury
+Dialogue: 0,0:03:11.71,0:03:14.96,5-normal,,0,0,0,,{\pos(960,852)\shad3\fs75\b1\bord0\4c&H1A1A1A&}Kingdom of Ashbury,\NBorder
+Dialogue: 0,0:03:25.10,0:03:30.77,5-normal,,0,0,0,,{\pos(960,852)\shad3\fs75\b1\bord0\4c&H1A1A1A&\fad(2000,0)}Kingdom of Ashbury,\NRoyal Capital
+Dialogue: 0,0:03:54.71,0:04:02.97,5-normal,,0,0,0,,{\fs95\bord3\b1\fad(600,0)\3c&HFCFBFD&\pos(960,62)\c&H0D0048&}Victoria of Many {\c&HF9F5FD&\3c&H3E00DC&}Faces
+Dialogue: 0,0:04:12.48,0:04:19.11,5-normal,,0,0,0,,{\fs95\bord3\fad(210,226)\b1\3c&HF5EEF6&\pos(960,52)\c&H0D0048&}Victoria of Many {\c&HF9F5FD&\3c&H3E00DC&}Faces
+Dialogue: 0,0:05:32.97,0:05:37.06,5-normal,,0,0,0,,{\pos(465,755)\fs70\b1\bord0\shad3\fad(0,660)}Episode 1:\NFree from Any Restraint
+Dialogue: 0,0:21:24.09,0:21:27.84,5-normal,,0,0,0,,{\pos(960,815)\shad3\fs75\b1\bord0\4c&H1A1A1A&}Two Weeks Later
+Dialogue: 0,0:00:01.96,0:00:03.66,dialogue,,0,0,0,,I once thought
+Dialogue: 0,0:00:03.66,0:00:06.80,dialogue,,0,0,0,,I would never be able to obtain it,\Njust like I can never touch that sunlight
+Dialogue: 0,0:00:06.80,0:00:09.35,dialogue,,0,0,0,,no matter how far I reach out.
+Dialogue: 0,0:00:10.30,0:00:11.30,dialogue,,0,0,0,,In fact,
+Dialogue: 0,0:00:11.30,0:00:13.90,dialogue,,0,0,0,,I never even tried to obtain
+Dialogue: 0,0:00:14.45,0:00:16.85,dialogue,,0,0,0,,the so-called ordinary happiness.
+Dialogue: 0,0:00:18.45,0:00:21.50,dialogue,,0,0,0,,After all, it wasn't necessary for me.
+Dialogue: 0,0:00:21.50,0:00:26.39,dialogue,,0,0,0,,I once believed that I would\Nstay on this path I had chosen.
+Dialogue: 0,0:00:27.24,0:00:29.35,dialogue,,0,0,0,,But thoughts can change.
+Dialogue: 0,0:00:29.35,0:00:32.50,dialogue,,0,0,0,,Today, as usual, I opened this door
+Dialogue: 0,0:00:32.50,0:00:33.90,dialogue,,0,0,0,,and walked out of my room,
+Dialogue: 0,0:00:35.15,0:00:37.25,dialogue,,0,0,0,,seeking the spring sun.
+Dialogue: 0,0:00:40.20,0:00:42.65,dialogue,,0,0,0,,Miss, the weather is great today.
+Dialogue: 0,0:00:42.65,0:00:45.20,dialogue,,0,0,0,,Be sure to get home before it gets dark.
+Dialogue: 0,0:00:51.05,0:00:53.25,dialogue,,0,0,0,,I'm bidding farewell\Nto this beloved cliff,
+Dialogue: 0,0:00:53.25,0:00:55.90,dialogue,,0,0,0,,and to the life I've lived so far.
+Dialogue: 0,0:01:10.70,0:01:12.90,dialogue,,0,0,0,,I will never return\Nto the organization again.
+Dialogue: 0,0:01:16.46,0:01:17.70,dialogue,,0,0,0,,Director Lancome.
+Dialogue: 0,0:01:17.70,0:01:19.69,dialogue,,0,0,0,,{\an8}Someone reported seeing Chloe
+Dialogue: 0,0:01:19.70,0:01:21.23,dialogue,,0,0,0,,{\an8}at the Matool cliffs
+Dialogue: 0,0:01:21.23,0:01:22.59,dialogue,,0,0,0,,during the day.
+Dialogue: 0,0:01:22.59,0:01:23.85,dialogue,,0,0,0,,Go check it out.
+Dialogue: 0,0:01:23.85,0:01:26.30,dialogue,,0,0,0,,After dawn,\Nsearch the cliff's base as well.
+Dialogue: 0,0:01:26.30,0:01:28.24,dialogue,,0,0,0,,Make sure you search the entire area.
+Dialogue: 0,0:01:28.25,0:01:29.05,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:01:30.50,0:01:31.70,dialogue,,0,0,0,,Lancome.
+Dialogue: 0,0:01:31.70,0:01:34.30,dialogue,,0,0,0,,Chloe often went to that cliff.
+Dialogue: 0,0:01:34.30,0:01:35.11,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:01:35.55,0:01:39.50,dialogue,,0,0,0,,I've warned her many times\Nthat it's dangerous with no fence.
+Dialogue: 0,0:01:40.25,0:01:42.36,dialogue,,0,0,0,,Did something happen to Chloe?
+Dialogue: 0,0:01:42.76,0:01:47.19,dialogue,,0,0,0,,She seems to have taken a hit\Nbecause of our marriage.
+Dialogue: 0,0:01:47.20,0:01:48.26,dialogue,,0,0,0,,Say no more.
+Dialogue: 0,0:01:48.26,0:01:50.40,dialogue,,0,0,0,,We don't know\Nif something really happened.
+Dialogue: 0,0:01:51.10,0:01:52.04,dialogue,,0,0,0,,But…
+Dialogue: 0,0:01:52.04,0:01:53.10,dialogue,,0,0,0,,It's okay.
+Dialogue: 0,0:01:53.10,0:01:54.69,dialogue,,0,0,0,,It's probably just a mistake.
+Dialogue: 0,0:01:56.10,0:01:58.20,dialogue,,0,0,0,,Chloe is a strong person.
+Dialogue: 0,0:02:00.90,0:02:03.70,dialogue,,0,0,0,,I was separated from my family\Nat the age of eight,
+Dialogue: 0,0:02:03.70,0:02:06.48,dialogue,,0,0,0,,and was taken in by Lancome.
+Dialogue: 0,0:02:07.10,0:02:09.70,dialogue,,0,0,0,,Until I was twenty-seven,
+Dialogue: 0,0:02:09.70,0:02:12.97,dialogue,,0,0,0,,I was an agent of the Kingdom of Hagl.
+Dialogue: 0,0:02:18.69,0:02:20.20,dialogue,,0,0,0,,Is that distilled liquor?
+Dialogue: 0,0:02:20.20,0:02:21.10,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:02:21.10,0:02:22.45,dialogue,,0,0,0,,It's a long journey.
+Dialogue: 0,0:02:22.45,0:02:24.06,dialogue,,0,0,0,,Would you all like some?
+Dialogue: 0,0:02:27.00,0:02:27.99,dialogue,,0,0,0,,This way,
+Dialogue: 0,0:02:28.00,0:02:30.30,dialogue,,0,0,0,,they'll only remember my makeup, my mole,
+Dialogue: 0,0:02:30.30,0:02:32.70,dialogue,,0,0,0,,{\an8}and my red hair.
+Dialogue: 0,0:02:33.40,0:02:35.78,dialogue,,0,0,0,,{\an8}Ah, maybe my chest as well.
+Dialogue: 0,0:02:37.99,0:02:41.15,dialogue,,0,0,0,,I worked to provide money to my family.
+Dialogue: 0,0:02:41.15,0:02:43.45,dialogue,,0,0,0,,I used to admire Lancome\Nlike an older brother,
+Dialogue: 0,0:02:43.45,0:02:45.55,dialogue,,0,0,0,,and respect him as a superior,
+Dialogue: 0,0:02:46.00,0:02:48.65,dialogue,,0,0,0,,until I discovered his betrayal.
+Dialogue: 0,0:02:50.49,0:02:52.09,dialogue,,0,0,0,,So I chose
+Dialogue: 0,0:02:52.10,0:02:55.00,dialogue,,0,0,0,,to abandon my life as an agent.
+Dialogue: 0,0:03:04.14,0:03:05.95,dialogue,,0,0,0,,Victoria Sellars
+Dialogue: 0,0:03:05.95,0:03:08.65,dialogue,,0,0,0,,is a real person in the Kingdom of Randall.
+Dialogue: 0,0:03:08.65,0:03:10.15,dialogue,,0,0,0,,But she has gone missing.
+Dialogue: 0,0:03:10.70,0:03:11.90,dialogue,,0,0,0,,We are of the same age,
+Dialogue: 0,0:03:11.90,0:03:14.59,dialogue,,0,0,0,,{\an8}with similar looks and no distinctive features.
+Dialogue: 0,0:03:14.59,0:03:16.89,dialogue,,0,0,0,,Because she has been missing for years,
+Dialogue: 0,0:03:16.89,0:03:18.20,dialogue,,0,0,0,,she has no relatives.
+Dialogue: 0,0:03:18.85,0:03:20.84,dialogue,,0,0,0,,If I cross two borders,
+Dialogue: 0,0:03:20.84,0:03:22.76,dialogue,,0,0,0,,they won't be able to track me.
+Dialogue: 0,0:03:39.34,0:03:42.15,dialogue,,0,0,0,,I will live as Victoria Sellars,
+Dialogue: 0,0:03:42.15,0:03:43.90,dialogue,,0,0,0,,all on my own,
+Dialogue: 0,0:03:44.69,0:03:47.11,dialogue,,0,0,0,,free from any restraint.
+Dialogue: 0,0:03:48.45,0:03:49.75,dialogue,,0,0,0,,It'll be okay.
+Dialogue: 0,0:03:50.20,0:03:52.55,dialogue,,0,0,0,,Because I am
+Dialogue: 0,0:03:52.55,0:03:54.05,dialogue,,0,0,0,,a woman of many faces.
+Dialogue: 0,0:05:34.09,0:05:35.70,dialogue,,0,0,0,,{\pos(1288,1001.667)}Thank you for your visit.
+Dialogue: 0,0:05:41.00,0:05:43.29,dialogue,,0,0,0,,If we don't hurry, they'll be gone.
+Dialogue: 0,0:06:03.80,0:06:04.76,dialogue,,0,0,0,,Eh?
+Dialogue: 0,0:06:05.29,0:06:06.89,dialogue,,0,0,0,,That child is still there…
+Dialogue: 0,0:06:07.95,0:06:10.45,dialogue,,0,0,0,,What if she gets taken by some criminal?
+Dialogue: 0,0:06:11.55,0:06:12.74,dialogue,,0,0,0,,What's wrong?
+Dialogue: 0,0:06:13.79,0:06:15.25,dialogue,,0,0,0,,Are you lost?
+Dialogue: 0,0:06:15.25,0:06:16.45,dialogue,,0,0,0,,No.
+Dialogue: 0,0:06:17.75,0:06:19.30,dialogue,,0,0,0,,I'm not lost.
+Dialogue: 0,0:06:19.70,0:06:21.19,dialogue,,0,0,0,,What's your name?
+Dialogue: 0,0:06:21.19,0:06:22.29,dialogue,,0,0,0,,Nonna.
+Dialogue: 0,0:06:22.29,0:06:24.30,dialogue,,0,0,0,,Nonna, where is your family?
+Dialogue: 0,0:06:25.40,0:06:28.40,dialogue,,0,0,0,,My mom told me to wait for her here.
+Dialogue: 0,0:06:28.40,0:06:31.40,dialogue,,0,0,0,,Do you remember what time that was?
+Dialogue: 0,0:06:31.40,0:06:33.61,dialogue,,0,0,0,,Before the bells rang ten times.
+Dialogue: 0,0:06:34.40,0:06:36.30,dialogue,,0,0,0,,It's been four hours already.
+Dialogue: 0,0:06:37.54,0:06:39.04,dialogue,,0,0,0,,Are you hungry?
+Dialogue: 0,0:06:39.04,0:06:41.30,dialogue,,0,0,0,,Would you like to eat with me?
+Dialogue: 0,0:06:41.30,0:06:42.95,dialogue,,0,0,0,,We can eat while we wait for your mom.
+Dialogue: 0,0:06:46.65,0:06:48.05,dialogue,,0,0,0,,Thank you.
+Dialogue: 0,0:06:48.05,0:06:50.30,dialogue,,0,0,0,,Chew slowly.
+Dialogue: 0,0:06:50.30,0:06:51.20,dialogue,,0,0,0,,Okay.
+Dialogue: 0,0:06:55.80,0:06:57.54,dialogue,,0,0,0,,Nonna, how old are you?
+Dialogue: 0,0:06:57.54,0:06:58.85,dialogue,,0,0,0,,Six.
+Dialogue: 0,0:07:03.40,0:07:06.10,dialogue,,0,0,0,,She's been waiting here all alone.
+Dialogue: 0,0:07:06.10,0:07:07.20,dialogue,,0,0,0,,Poor child.
+Dialogue: 0,0:07:10.34,0:07:12.65,dialogue,,0,0,0,,Seems like she's been abandoned.
+Dialogue: 0,0:07:12.65,0:07:15.65,dialogue,,0,0,0,,There should be a place\Nto leave children in care.
+Dialogue: 0,0:07:21.80,0:07:22.90,dialogue,,0,0,0,,Move!
+Dialogue: 0,0:07:22.90,0:07:23.85,dialogue,,0,0,0,,That's dangerous.
+Dialogue: 0,0:07:23.86,0:07:24.80,dialogue,,0,0,0,,We must dodge.
+Dialogue: 0,0:07:25.84,0:07:26.85,dialogue,,0,0,0,,Get out of the way!
+Dialogue: 0,0:07:33.89,0:07:34.60,dialogue,,0,0,0,,Ouch!
+Dialogue: 0,0:07:34.60,0:07:35.69,dialogue,,0,0,0,,Stop right there!
+Dialogue: 0,0:07:38.75,0:07:39.90,dialogue,,0,0,0,,Do not resist!
+Dialogue: 0,0:07:49.90,0:07:51.50,dialogue,,0,0,0,,Miss, are you hurt?
+Dialogue: 0,0:07:51.50,0:07:52.70,dialogue,,0,0,0,,No.
+Dialogue: 0,0:07:52.70,0:07:54.00,dialogue,,0,0,0,,Thank you for your help.
+Dialogue: 0,0:07:56.05,0:07:57.15,dialogue,,0,0,0,,Alright, get up.
+Dialogue: 0,0:07:57.15,0:08:01.15,dialogue,,0,0,0,,Will you be taking him to the guards?
+Dialogue: 0,0:08:01.15,0:08:02.50,dialogue,,0,0,0,,If so,
+Dialogue: 0,0:08:02.50,0:08:04.29,dialogue,,0,0,0,,may I come along?
+Dialogue: 0,0:08:05.44,0:08:06.75,dialogue,,0,0,0,,You want to come as well?
+Dialogue: 0,0:08:09.20,0:08:11.70,dialogue,,0,0,0,,I caught the robber and brought him here.
+Dialogue: 0,0:08:12.56,0:08:14.09,dialogue,,0,0,0,,Thank you for your work, Captain.
+Dialogue: 0,0:08:14.09,0:08:15.20,dialogue,,0,0,0,,Captain?
+Dialogue: 0,0:08:16.65,0:08:18.15,dialogue,,0,0,0,,Who is that woman over there?
+Dialogue: 0,0:08:18.54,0:08:20.80,dialogue,,0,0,0,,She's protecting an abandoned child.
+Dialogue: 0,0:08:20.80,0:08:22.20,dialogue,,0,0,0,,I'll leave the rest to you.
+Dialogue: 0,0:08:24.75,0:08:26.15,dialogue,,0,0,0,,Thank you for your assistance.
+Dialogue: 0,0:08:28.80,0:08:31.10,dialogue,,0,0,0,,What will happen to that child tonight?
+Dialogue: 0,0:08:31.54,0:08:33.55,dialogue,,0,0,0,,She will stay here for the night.
+Dialogue: 0,0:08:34.15,0:08:36.20,dialogue,,0,0,0,,We've contacted a facility for children,
+Dialogue: 0,0:08:36.20,0:08:39.25,dialogue,,0,0,0,,but the person in charge\Nwon't be able to come here until tomorrow.
+Dialogue: 0,0:08:40.10,0:08:41.20,dialogue,,0,0,0,,Tomorrow…
+Dialogue: 0,0:08:46.10,0:08:48.39,dialogue,,0,0,0,,Then, for tonight,
+Dialogue: 0,0:08:48.39,0:08:51.76,dialogue,,0,0,0,,may I take her back to my hotel?
+Dialogue: 0,0:08:52.25,0:08:54.70,dialogue,,0,0,0,,I know I've just arrived in this country
+Dialogue: 0,0:08:54.70,0:08:56.95,dialogue,,0,0,0,,and have no one to vouch for me,
+Dialogue: 0,0:08:56.95,0:08:59.20,dialogue,,0,0,0,,but I've spent several hours with her
+Dialogue: 0,0:08:59.20,0:09:01.40,dialogue,,0,0,0,,and I can't bear\Nto just leave her like this.
+Dialogue: 0,0:09:02.06,0:09:04.65,dialogue,,0,0,0,,You have no one to vouch for you?
+Dialogue: 0,0:09:04.65,0:09:10.50,dialogue,,0,0,0,,Then what if you're not actually\Nstaying at a hotel…
+Dialogue: 0,0:09:10.50,0:09:15.30,dialogue,,0,0,0,,I can confirm\Nwhether she really is staying at a hotel.
+Dialogue: 0,0:09:16.05,0:09:21.09,dialogue,,0,0,0,,The thought of leaving a child in a filthy\Nholding room, and how anxious she would be
+Dialogue: 0,0:09:21.10,0:09:22.80,dialogue,,0,0,0,,breaks my heart as well.
+Dialogue: 0,0:09:26.45,0:09:28.10,dialogue,,0,0,0,,Thank you for your help.
+Dialogue: 0,0:09:28.10,0:09:31.87,dialogue,,0,0,0,,I didn't mean to trouble\Nthe Captain of the Second Order of the Knights.
+Dialogue: 0,0:09:32.50,0:09:33.70,dialogue,,0,0,0,,Not at all.
+Dialogue: 0,0:09:33.70,0:09:36.80,dialogue,,0,0,0,,I'm grateful\Nthat you helped catch the robber.
+Dialogue: 0,0:09:37.26,0:09:39.19,dialogue,,0,0,0,,Miss, where are you from?
+Dialogue: 0,0:09:39.19,0:09:41.80,dialogue,,0,0,0,,I'm from the neighboring\NKingdom of Randall.
+Dialogue: 0,0:09:41.80,0:09:42.90,dialogue,,0,0,0,,How long will you be staying here?
+Dialogue: 0,0:09:45.25,0:09:47.90,dialogue,,0,0,0,,My family all died in a fire.
+Dialogue: 0,0:09:49.19,0:09:52.20,dialogue,,0,0,0,,I came to this country to change my mood.
+Dialogue: 0,0:09:52.99,0:09:55.04,dialogue,,0,0,0,,That's the excuse I prepared in advance.
+Dialogue: 0,0:09:55.05,0:09:57.15,dialogue,,0,0,0,,I wanted to avoid lying\Nas much as possible.
+Dialogue: 0,0:09:57.15,0:10:00.24,dialogue,,0,0,0,,This is easy to remember\Nand won't give me away.
+Dialogue: 0,0:10:00.24,0:10:01.56,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:10:02.09,0:10:03.90,dialogue,,0,0,0,,You speak our language very well.
+Dialogue: 0,0:10:03.90,0:10:05.50,dialogue,,0,0,0,,Thank you for the compliment.
+Dialogue: 0,0:10:09.90,0:10:11.99,dialogue,,0,0,0,,It has been confirmed\Nthat you are staying here.
+Dialogue: 0,0:10:11.99,0:10:13.74,dialogue,,0,0,0,,Thank you very much.
+Dialogue: 0,0:10:13.74,0:10:14.95,dialogue,,0,0,0,,You helped catch the criminal,
+Dialogue: 0,0:10:14.95,0:10:16.50,dialogue,,0,0,0,,and also protected that child.
+Dialogue: 0,0:10:18.55,0:10:20.05,dialogue,,0,0,0,,Now, please get some rest.
+Dialogue: 0,0:10:20.45,0:10:21.67,dialogue,,0,0,0,,You too, Captain.
+Dialogue: 0,0:10:30.84,0:10:33.25,dialogue,,0,0,0,,My first day of living\Nas Victoria Sellars.
+Dialogue: 0,0:10:33.25,0:10:35.34,dialogue,,0,0,0,,A lot has happened indeed.
+Dialogue: 0,0:10:36.90,0:10:38.70,dialogue,,0,0,0,,Nonna, good night.
+Dialogue: 0,0:10:45.65,0:10:47.74,dialogue,,0,0,0,,Good morning, big sister.
+Dialogue: 0,0:10:50.29,0:10:52.80,dialogue,,0,0,0,,I bought it on the way back yesterday.
+Dialogue: 0,0:10:52.80,0:10:54.00,dialogue,,0,0,0,,It fits perfectly.
+Dialogue: 0,0:10:56.30,0:10:57.70,dialogue,,0,0,0,,Where's my mom?
+Dialogue: 0,0:10:58.29,0:11:00.00,dialogue,,0,0,0,,She hasn't shown up.
+Dialogue: 0,0:11:01.05,0:11:02.85,dialogue,,0,0,0,,Here, please eat.
+Dialogue: 0,0:11:04.84,0:11:07.25,dialogue,,0,0,0,,What kind of work does your mom do?
+Dialogue: 0,0:11:07.65,0:11:08.75,dialogue,,0,0,0,,I don't know.
+Dialogue: 0,0:11:09.45,0:11:11.64,dialogue,,0,0,0,,What do you do when you're alone?
+Dialogue: 0,0:11:11.64,0:11:13.50,dialogue,,0,0,0,,I stay quiet.
+Dialogue: 0,0:11:13.50,0:11:14.41,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:11:14.85,0:11:18.65,dialogue,,0,0,0,,She doesn't show much expression.
+Dialogue: 0,0:11:19.90,0:11:21.64,dialogue,,0,0,0,,What about when you're with your mom?
+Dialogue: 0,0:11:21.64,0:11:23.35,dialogue,,0,0,0,,I stay quiet.
+Dialogue: 0,0:11:23.74,0:11:26.34,dialogue,,0,0,0,,Does your mom tell you to be quiet?
+Dialogue: 0,0:11:26.34,0:11:26.82,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:11:28.00,0:11:31.15,dialogue,,0,0,0,,I'm afraid her mother\Nwill probably never come back.
+Dialogue: 0,0:11:31.15,0:11:32.75,dialogue,,0,0,0,,Even if she does,
+Dialogue: 0,0:11:32.75,0:11:34.60,dialogue,,0,0,0,,someone who once abandoned her child
+Dialogue: 0,0:11:34.60,0:11:36.90,dialogue,,0,0,0,,probably won't take good care of her.
+Dialogue: 0,0:11:38.85,0:11:40.64,dialogue,,0,0,0,,But I shouldn't pry any further.
+Dialogue: 0,0:11:41.35,0:11:43.75,dialogue,,0,0,0,,I can't take care of a child.
+Dialogue: 0,0:11:52.00,0:11:53.20,dialogue,,0,0,0,,Wait a moment.
+Dialogue: 0,0:11:56.05,0:11:59.80,dialogue,,0,0,0,,A blue ribbon\Nsuits your beautiful blonde hair.
+Dialogue: 0,0:12:02.95,0:12:05.05,dialogue,,0,0,0,,This is the most I can do.
+Dialogue: 0,0:12:06.55,0:12:07.59,dialogue,,0,0,0,,You're finally here.
+Dialogue: 0,0:12:08.40,0:12:11.29,dialogue,,0,0,0,,I'm the director\Nof the southern district protection facility.
+Dialogue: 0,0:12:11.29,0:12:14.64,dialogue,,0,0,0,,Thank you for taking care\Nof the child last night.
+Dialogue: 0,0:12:14.64,0:12:15.55,dialogue,,0,0,0,,Not at all.
+Dialogue: 0,0:12:17.19,0:12:19.20,dialogue,,0,0,0,,Come on, let's go.
+Dialogue: 0,0:12:31.76,0:12:33.05,dialogue,,0,0,0,,Big sister.
+Dialogue: 0,0:12:33.79,0:12:35.00,dialogue,,0,0,0,,Thank you.
+Dialogue: 0,0:12:44.44,0:12:45.31,dialogue,,0,0,0,,Wait.
+Dialogue: 0,0:12:45.64,0:12:46.85,dialogue,,0,0,0,,Please wait.
+Dialogue: 0,0:12:49.70,0:12:50.80,dialogue,,0,0,0,,Yes?
+Dialogue: 0,0:12:50.80,0:12:51.70,dialogue,,0,0,0,,Um…
+Dialogue: 0,0:12:53.30,0:12:56.60,dialogue,,0,0,0,,May I adopt this girl?
+Dialogue: 0,0:13:04.70,0:13:06.49,dialogue,,0,0,0,,Thank you very much.
+Dialogue: 0,0:13:06.49,0:13:08.60,dialogue,,0,0,0,,I'm sorry for interrupting your work
+Dialogue: 0,0:13:08.60,0:13:10.96,dialogue,,0,0,0,,and even asking you to vouch for me.
+Dialogue: 0,0:13:11.45,0:13:12.54,dialogue,,0,0,0,,Not at all.
+Dialogue: 0,0:13:12.55,0:13:15.60,dialogue,,0,0,0,,That child is also a precious citizen\Nof the Kingdom of Ashbury.
+Dialogue: 0,0:13:16.40,0:13:18.30,dialogue,,0,0,0,,But why do you want to adopt her?
+Dialogue: 0,0:13:19.25,0:13:22.41,dialogue,,0,0,0,,Her look seemed to be pleading for help.
+Dialogue: 0,0:13:22.99,0:13:24.30,dialogue,,0,0,0,,A long time ago,
+Dialogue: 0,0:13:24.30,0:13:26.80,dialogue,,0,0,0,,there was a girl with the same look.
+Dialogue: 0,0:13:26.80,0:13:29.20,dialogue,,0,0,0,,When I thought of\Ntheir similar circumstances,
+Dialogue: 0,0:13:29.20,0:13:31.71,dialogue,,0,0,0,,I couldn't help but reach out.
+Dialogue: 0,0:13:32.55,0:13:33.95,dialogue,,0,0,0,,Actually, after I went back last night,
+Dialogue: 0,0:13:33.95,0:13:35.79,dialogue,,0,0,0,,I was also reflecting on it.
+Dialogue: 0,0:13:37.70,0:13:40.55,dialogue,,0,0,0,,You two probably\Nhadn't had dinner last night.
+Dialogue: 0,0:13:40.83,0:13:41.28,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:13:42.75,0:13:46.75,dialogue,,0,0,0,,But you wouldn't have left her alone\Nto go eat by yourself, would you?
+Dialogue: 0,0:13:47.10,0:13:50.50,dialogue,,0,0,0,,You might have gone to bed\Nwith an empty stomach.
+Dialogue: 0,0:13:50.50,0:13:53.70,dialogue,,0,0,0,,I should have at least\Nsent some food over.
+Dialogue: 0,0:13:55.30,0:13:57.01,dialogue,,0,0,0,,You guessed it all.
+Dialogue: 0,0:13:57.79,0:14:00.95,dialogue,,0,0,0,,But Captain, you shouldn't\Nfeel bad about that.
+Dialogue: 0,0:14:00.95,0:14:04.10,dialogue,,0,0,0,,Then, to ease my guilty conscience,
+Dialogue: 0,0:14:04.10,0:14:06.99,dialogue,,0,0,0,,may I treat you to dinner tonight?
+Dialogue: 0,0:14:09.80,0:14:11.69,dialogue,,0,0,0,,If Nonna can come along.
+Dialogue: 0,0:14:14.60,0:14:15.60,dialogue,,0,0,0,,Nonna.
+Dialogue: 0,0:14:15.60,0:14:18.49,dialogue,,0,0,0,,Let's find a house\Nwhere we can live together.
+Dialogue: 0,0:14:18.94,0:14:21.20,dialogue,,0,0,0,,If we can rent a house with a kitchen,
+Dialogue: 0,0:14:21.20,0:14:23.85,dialogue,,0,0,0,,I can cook for you.
+Dialogue: 0,0:14:23.85,0:14:24.85,dialogue,,0,0,0,,Cook?
+Dialogue: 0,0:14:24.85,0:14:25.85,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:14:26.35,0:14:28.45,dialogue,,0,0,0,,Nonna, what do you like to eat?
+Dialogue: 0,0:14:29.05,0:14:29.95,dialogue,,0,0,0,,Bread.
+Dialogue: 0,0:14:30.90,0:14:32.04,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:14:32.45,0:14:34.85,dialogue,,0,0,0,,Then let's discover more delicious food.
+Dialogue: 0,0:14:35.55,0:14:38.65,dialogue,,0,0,0,,We'll eat lots of delicious food\Nevery day.
+Dialogue: 0,0:14:39.05,0:14:40.50,dialogue,,0,0,0,,I'll cook for you.
+Dialogue: 0,0:14:41.55,0:14:43.60,dialogue,,0,0,0,,Thank you, big sister.
+Dialogue: 0,0:14:49.60,0:14:53.50,dialogue,,0,0,0,,From now on, Nonna and I are family.
+Dialogue: 0,0:14:54.39,0:14:56.70,dialogue,,0,0,0,,Call me Victoria.
+Dialogue: 0,0:14:57.10,0:14:58.70,dialogue,,0,0,0,,You can also call me Vicky.
+Dialogue: 0,0:15:02.29,0:15:03.89,dialogue,,0,0,0,,I'm very pleased to meet you, Nonna.
+Dialogue: 0,0:15:04.50,0:15:07.39,dialogue,,0,0,0,,Then let's check out houses together.
+Dialogue: 0,0:15:12.99,0:15:17.29,dialogue,,0,0,0,,Just because I have a child,\NI was turned away at the door.
+Dialogue: 0,0:15:17.29,0:15:19.80,dialogue,,0,0,0,,Everyone was a child once.
+Dialogue: 0,0:15:20.44,0:15:25.15,dialogue,,0,0,0,,I hope that landlord steps in dog poop\Nwhen he goes out.
+Dialogue: 0,0:15:26.34,0:15:27.40,dialogue,,0,0,0,,Nonna.
+Dialogue: 0,0:15:27.40,0:15:28.60,dialogue,,0,0,0,,It's too late.
+Dialogue: 0,0:15:28.60,0:15:31.10,dialogue,,0,0,0,,I'll check out houses by myself later.
+Dialogue: 0,0:15:31.10,0:15:32.74,dialogue,,0,0,0,,If you wake up and I'm not here,
+Dialogue: 0,0:15:32.74,0:15:35.20,dialogue,,0,0,0,,don't worry.
+Dialogue: 0,0:15:36.55,0:15:38.15,dialogue,,0,0,0,,I want to go with you.
+Dialogue: 0,0:15:38.15,0:15:39.89,dialogue,,0,0,0,,It might go very late.
+Dialogue: 0,0:15:39.89,0:15:42.10,dialogue,,0,0,0,,It's dangerous to have a child around.
+Dialogue: 0,0:15:45.55,0:15:47.45,dialogue,,0,0,0,,I don't want to be left alone.
+Dialogue: 0,0:15:52.15,0:15:53.25,dialogue,,0,0,0,,Well, Nonna,
+Dialogue: 0,0:15:53.25,0:15:55.65,dialogue,,0,0,0,,you have to promise me.
+Dialogue: 0,0:15:56.20,0:15:58.14,dialogue,,0,0,0,,When I tell you to be quiet,
+Dialogue: 0,0:15:58.14,0:16:00.35,dialogue,,0,0,0,,no matter what happens,\Nyou must not make a sound.
+Dialogue: 0,0:16:00.35,0:16:01.35,dialogue,,0,0,0,,I understand.
+Dialogue: 0,0:16:01.35,0:16:02.44,dialogue,,0,0,0,,If I tell you to run,
+Dialogue: 0,0:16:02.45,0:16:04.55,dialogue,,0,0,0,,run as fast as you can\Nand find a place to hide.
+Dialogue: 0,0:16:04.55,0:16:05.44,dialogue,,0,0,0,,I will run.
+Dialogue: 0,0:16:05.44,0:16:06.70,dialogue,,0,0,0,,If I tell you to shout,
+Dialogue: 0,0:16:06.70,0:16:07.85,dialogue,,0,0,0,,shout out as loud as you can.
+Dialogue: 0,0:16:07.85,0:16:08.99,dialogue,,0,0,0,,I will shout.
+Dialogue: 0,0:16:08.99,0:16:10.15,dialogue,,0,0,0,,If I tell you to be still,
+Dialogue: 0,0:16:10.15,0:16:11.61,dialogue,,0,0,0,,don't move a muscle.
+Dialogue: 0,0:16:12.00,0:16:13.11,dialogue,,0,0,0,,I won't move.
+Dialogue: 0,0:16:14.60,0:16:16.31,dialogue,,0,0,0,,She doesn't complain at all.
+Dialogue: 0,0:16:16.80,0:16:18.30,dialogue,,0,0,0,,Her behavior isn't typical for a child.
+Dialogue: 0,0:16:18.30,0:16:20.89,dialogue,,0,0,0,,It is probably because her environment\Nnever allowed her to be a child.
+Dialogue: 0,0:16:22.00,0:16:25.60,dialogue,,0,0,0,,I'll teach you\Nsome self-defense techniques later.
+Dialogue: 0,0:16:25.60,0:16:27.19,dialogue,,0,0,0,,Self-defense?
+Dialogue: 0,0:16:27.19,0:16:28.05,dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:16:28.05,0:16:30.26,dialogue,,0,0,0,,Moves that can protect yourself.
+Dialogue: 0,0:16:30.26,0:16:31.65,dialogue,,0,0,0,,When something scary happens,
+Dialogue: 0,0:16:31.65,0:16:34.99,dialogue,,0,0,0,,you can't just stand there and cry.
+Dialogue: 0,0:16:34.99,0:16:37.10,dialogue,,0,0,0,,You have to be able to protect yourself.
+Dialogue: 0,0:16:37.66,0:16:38.65,dialogue,,0,0,0,,I understand.
+Dialogue: 0,0:16:39.30,0:16:40.15,dialogue,,0,0,0,,Come on.
+Dialogue: 0,0:16:40.15,0:16:41.95,dialogue,,0,0,0,,Let's get ready to go out.
+Dialogue: 0,0:16:41.95,0:16:42.96,dialogue,,0,0,0,,We'll get changed.
+Dialogue: 0,0:16:44.54,0:16:46.65,dialogue,,0,0,0,,Big sister, you're so pretty.
+Dialogue: 0,0:16:46.66,0:16:47.76,dialogue,,0,0,0,,Thank you.
+Dialogue: 0,0:16:48.19,0:16:49.36,dialogue,,0,0,0,,You're very pretty too.
+Dialogue: 0,0:16:57.49,0:16:59.00,dialogue,,0,0,0,,Do you want to wear that ribbon?
+Dialogue: 0,0:16:59.30,0:16:59.91,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:17:00.29,0:17:03.11,dialogue,,0,0,0,,This is the first time\Nsomeone bought me a ribbon.
+Dialogue: 0,0:17:07.76,0:17:09.56,dialogue,,0,0,0,,Yes? Who is it?
+Dialogue: 0,0:17:09.56,0:17:11.90,dialogue,,0,0,0,,It's me, Jeffrey Asher.
+Dialogue: 0,0:17:12.30,0:17:13.41,dialogue,,0,0,0,,I'll open the door right away.
+Dialogue: 0,0:17:15.00,0:17:16.80,dialogue,,0,0,0,,Good evening, Captain.
+Dialogue: 0,0:17:18.90,0:17:21.10,dialogue,,0,0,0,,Oh my, you both look beautiful.
+Dialogue: 0,0:17:23.29,0:17:25.70,dialogue,,0,0,0,,This is a restaurant I visit often.
+Dialogue: 0,0:17:25.70,0:17:26.95,dialogue,,0,0,0,,I can vouch for it.
+Dialogue: 0,0:17:26.95,0:17:28.25,dialogue,,0,0,0,,I can't wait to taste it.
+Dialogue: 0,0:17:31.24,0:17:34.60,dialogue,,0,0,0,,Is it okay that you brought us?
+Dialogue: 0,0:17:34.60,0:17:36.00,dialogue,,0,0,0,,No problem at all.
+Dialogue: 0,0:17:36.40,0:17:38.19,dialogue,,0,0,0,,I'm a free bachelor.
+Dialogue: 0,0:17:38.19,0:17:39.65,dialogue,,0,0,0,,That's a relief.
+Dialogue: 0,0:17:39.65,0:17:43.35,dialogue,,0,0,0,,I wouldn't want to be resented\Nby your admirers.
+Dialogue: 0,0:17:44.80,0:17:46.75,dialogue,,0,0,0,,There's no admirer.
+Dialogue: 0,0:17:47.20,0:17:48.64,dialogue,,0,0,0,,No, there definitely is.
+Dialogue: 0,0:17:48.64,0:17:50.24,dialogue,,0,0,0,,Lots of them.
+Dialogue: 0,0:17:51.00,0:17:52.50,dialogue,,0,0,0,,What meat is this?
+Dialogue: 0,0:17:52.50,0:17:55.11,dialogue,,0,0,0,,It's herb-roasted lamb.
+Dialogue: 0,0:17:58.60,0:17:59.50,dialogue,,0,0,0,,Is it tasty?
+Dialogue: 0,0:17:59.50,0:17:59.91,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:18:00.79,0:18:03.66,dialogue,,0,0,0,,You had to wait until I finished work.
+Dialogue: 0,0:18:03.66,0:18:05.55,dialogue,,0,0,0,,Nonna, are you feeling sleepy?
+Dialogue: 0,0:18:05.55,0:18:08.19,dialogue,,0,0,0,,It's fine. We're going to\Ncheck out houses later anyway.
+Dialogue: 0,0:18:09.00,0:18:10.50,dialogue,,0,0,0,,Are you renting a house?
+Dialogue: 0,0:18:10.50,0:18:12.40,dialogue,,0,0,0,,It's dangerous to bring a child at night.
+Dialogue: 0,0:18:12.40,0:18:13.89,dialogue,,0,0,0,,That's true.
+Dialogue: 0,0:18:13.89,0:18:17.15,dialogue,,0,0,0,,But if we rent one\Nwithout seeing how it feels at night,
+Dialogue: 0,0:18:17.15,0:18:19.50,dialogue,,0,0,0,,we might get a house of poor quality.
+Dialogue: 0,0:18:19.50,0:18:21.20,dialogue,,0,0,0,,Then I'll go with you.
+Dialogue: 0,0:18:21.75,0:18:22.95,dialogue,,0,0,0,,I don't mean to be a bother,
+Dialogue: 0,0:18:22.95,0:18:25.10,dialogue,,0,0,0,,but as your guarantor, I can't back down.
+Dialogue: 0,0:18:26.20,0:18:30.39,dialogue,,0,0,0,,If he comes along, I might not be able to\Ncheck out the house's surroundings.
+Dialogue: 0,0:18:30.39,0:18:31.90,dialogue,,0,0,0,,How could it be a bother?
+Dialogue: 0,0:18:31.91,0:18:33.40,dialogue,,0,0,0,,It would make us feel safe.
+Dialogue: 0,0:18:34.65,0:18:38.20,dialogue,,0,0,0,,I revealed my residence so easily.
+Dialogue: 0,0:18:38.60,0:18:43.10,dialogue,,0,0,0,,Would an ordinary woman be on guard?
+Dialogue: 0,0:18:43.90,0:18:46.60,dialogue,,0,0,0,,Even if Asher is an agent,
+Dialogue: 0,0:18:46.60,0:18:48.85,dialogue,,0,0,0,,I don't think he would\Nforce his way into the room
+Dialogue: 0,0:18:48.85,0:18:51.10,dialogue,,0,0,0,,and kill us.
+Dialogue: 0,0:18:53.35,0:18:54.60,dialogue,,0,0,0,,Sorry.
+Dialogue: 0,0:18:54.60,0:18:57.25,dialogue,,0,0,0,,I didn't want to take up your time.
+Dialogue: 0,0:18:58.05,0:18:59.06,dialogue,,0,0,0,,Not at all.
+Dialogue: 0,0:18:59.06,0:19:01.20,dialogue,,0,0,0,,You're new to this country.
+Dialogue: 0,0:19:01.20,0:19:03.86,dialogue,,0,0,0,,I don't know how things are in Randall.
+Dialogue: 0,0:19:03.86,0:19:04.99,dialogue,,0,0,0,,But in this country,
+Dialogue: 0,0:19:04.99,0:19:07.60,dialogue,,0,0,0,,it is not exactly safe for a woman to walk
+Dialogue: 0,0:19:07.60,0:19:09.39,dialogue,,0,0,0,,with a child at night.
+Dialogue: 0,0:19:09.39,0:19:10.90,dialogue,,0,0,0,,Thank you very much.
+Dialogue: 0,0:19:12.95,0:19:14.36,dialogue,,0,0,0,,By the way,
+Dialogue: 0,0:19:14.36,0:19:16.75,dialogue,,0,0,0,,you speak Ashburian very well.
+Dialogue: 0,0:19:17.25,0:19:19.00,dialogue,,0,0,0,,What kind of work did you do in Randall?
+Dialogue: 0,0:19:23.30,0:19:24.60,dialogue,,0,0,0,,I've done various kinds of work.
+Dialogue: 0,0:19:25.09,0:19:27.60,dialogue,,0,0,0,,If we have the chance to meet again,
+Dialogue: 0,0:19:27.60,0:19:29.10,dialogue,,0,0,0,,we'll talk about those memories then.
+Dialogue: 0,0:19:31.95,0:19:35.15,dialogue,,0,0,0,,Then I'll look forward\Nto the day we meet again.
+Dialogue: 0,0:19:36.85,0:19:39.79,dialogue,,0,0,0,,It was a wonderful evening, Captain.
+Dialogue: 0,0:19:39.79,0:19:42.30,dialogue,,0,0,0,,I think so too. Good night.
+Dialogue: 0,0:19:42.30,0:19:43.60,dialogue,,0,0,0,,Good night.
+Dialogue: 0,0:19:50.70,0:19:52.20,dialogue,,0,0,0,,No footprints.
+Dialogue: 0,0:19:55.59,0:19:57.60,dialogue,,0,0,0,,No signs of it being opened.
+Dialogue: 0,0:19:58.46,0:20:00.30,dialogue,,0,0,0,,Right, normally there wouldn't be.
+Dialogue: 0,0:20:12.26,0:20:14.45,dialogue,,0,0,0,,Sorry, did I wake you?
+Dialogue: 0,0:20:15.50,0:20:18.45,dialogue,,0,0,0,,The lamb was delicious.
+Dialogue: 0,0:20:18.45,0:20:21.35,dialogue,,0,0,0,,Yes, I'll make it for you next time.
+Dialogue: 0,0:20:21.35,0:20:22.80,dialogue,,0,0,0,,Really?
+Dialogue: 0,0:20:22.80,0:20:24.00,dialogue,,0,0,0,,Of course.
+Dialogue: 0,0:20:24.75,0:20:27.69,dialogue,,0,0,0,,I want to cook too.
+Dialogue: 0,0:20:28.40,0:20:29.40,dialogue,,0,0,0,,You can.
+Dialogue: 0,0:20:29.40,0:20:30.70,dialogue,,0,0,0,,I'll teach you.
+Dialogue: 0,0:20:31.49,0:20:34.80,dialogue,,0,0,0,,I can teach you everything I know.
+Dialogue: 0,0:20:38.54,0:20:39.65,dialogue,,0,0,0,,Um…
+Dialogue: 0,0:20:41.85,0:20:44.10,dialogue,,0,0,0,,Thank you, Vicky.
+Dialogue: 0,0:20:50.55,0:20:51.59,dialogue,,0,0,0,,Nonna.
+Dialogue: 0,0:20:51.59,0:20:54.20,dialogue,,0,0,0,,Our life will be full of laughter.
+Dialogue: 0,0:20:54.85,0:20:56.04,dialogue,,0,0,0,,Laughter?
+Dialogue: 0,0:20:56.85,0:21:00.06,dialogue,,0,0,0,,Yes, like this.
+Dialogue: 0,0:21:01.54,0:21:04.90,dialogue,,0,0,0,,That tickles, Vicky.
+Dialogue: 0,0:21:08.20,0:21:12.50,dialogue,,0,0,0,,I'll teach this child everything I know.
+Dialogue: 0,0:21:14.75,0:21:16.46,dialogue,,0,0,0,,After all, for a child,
+Dialogue: 0,0:21:17.07,0:21:19.45,dialogue,,0,0,0,,it's good to have many faces, right?
+Dialogue: 0,0:21:25.60,0:21:28.60,dialogue,,0,0,0,,Does Miss Victoria still live here?
+Dialogue: 0,0:21:28.60,0:21:29.60,dialogue,,0,0,0,,No.
+Dialogue: 0,0:21:30.00,0:21:32.29,dialogue,,0,0,0,,But she left you a letter.
+Dialogue: 0,0:21:35.29,0:21:38.20,dialogue,,0,0,0,,Jeffrey Asher, Captain of\Nthe Second Order of the Knights.
+Dialogue: 0,0:21:38.60,0:21:41.00,dialogue,,0,0,0,,Thank you for all your help.
+Dialogue: 0,0:21:41.00,0:21:42.74,dialogue,,0,0,0,,I have found a job
+Dialogue: 0,0:21:42.74,0:21:44.95,dialogue,,0,0,0,,and have also rented a house.
+Dialogue: 0,0:21:45.35,0:21:50.90,dialogue,,0,0,0,,Since I have an obligation\Nto report to my guarantor every month,
+Dialogue: 0,0:21:50.90,0:21:52.09,dialogue,,0,0,0,,in one month,
+Dialogue: 0,0:21:52.09,0:21:54.80,dialogue,,0,0,0,,I will submit another report to the Order.
+Dialogue: 0,0:21:55.20,0:21:56.57,dialogue,,0,0,0,,Sincerely, Victoria Sellars.
+Dialogue: 0,0:21:57.35,0:21:59.25,dialogue,,0,0,0,,She's very businesslike.
+Dialogue: 0,0:22:01.10,0:22:02.15,dialogue,,0,0,0,,Oh well.
+Dialogue: 0,0:22:02.55,0:22:03.85,dialogue,,0,0,0,,If fate allows,
+Dialogue: 0,0:22:03.85,0:22:05.35,dialogue,,0,0,0,,we'll meet again somewhere.

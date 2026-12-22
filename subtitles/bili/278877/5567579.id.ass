@@ -1,0 +1,510 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.73,0:00:08.98,tanda-5,signs,0,0,0,,{\move(1741,542,750,542,27,2237)\fs70\b1\bord3\c&H38EAFB&\3c&H1F1D66&}Tujuh Hari Menjelang {\bord3\c&HFFFDFF&\3c&H974FE1&}Festival Asunaro
+Dialogue: 0,0:00:11.03,0:00:12.86,tanda-5,signs,0,0,0,,{\fs70\b1\bord0\c&HF6F8F9&\fad(210,0)\pos(350,185)\frz18.04}Kelas 1-3
+Dialogue: 0,0:00:10.86,0:00:12.86,tanda-5,signs,0,0,0,,{\fad(210,0)\fs90\blur0\bord3.5\shad0\c&H6F6E58&\pos(878,424)\3c&HBB4EAA&}Kafe Angker
+Dialogue: 0,0:00:11.36,0:00:15.37,tanda-6,signs,0,0,0,,{\pos(1823,908)\fs70\b1\bord0\shad3\c&H8914E0&\4c&HFFFFFF&\fad(400,450)}Penyihir Pemula dan Roh-Roh Pendampingnya
+Dialogue: 0,0:03:20.68,0:03:23.30,tanda-5,signs,0,0,0,,{\fs90\blur0\bord0\shad0\c&H0A0C19&\frz357.6\move(1017.2,-70,1017.2,208,20,2606)}Festival Asunaro
+Dialogue: 0,0:03:18.34,0:03:23.30,tanda-5,signs,0,0,0,,{\fs60\blur0\fad(150,0)\bord0\shad0\c&H30383B&\frz357.6\move(900,-40,900,488,25,4946)}Dicari, Siswa yang Ingin Tampil\Ndi Panggung Seni Hiburan!
+Dialogue: 0,0:06:05.42,0:06:06.55,tanda-5,signs,0,0,0,,{\blur0\bord3\fs80\shad0\pos(1732,550)\c&H000000&\3c&HFFFFFF&}Hari Ke-2
+Dialogue: 0,0:06:08.68,0:06:09.68,tanda-5,signs,0,0,0,,{\blur0\bord3\fs80\shad0\pos(1732,550)\c&H000000&\3c&HFFFFFF&}Hari Ke-3
+Dialogue: 0,0:06:13.06,0:06:13.81,tanda-5,signs,0,0,0,,{\blur0\bord3\fs80\shad0\pos(1732,550)\c&H000000&\3c&HFFFFFF&}Hari Ke-4
+Dialogue: 0,0:08:39.87,0:08:42.62,tanda-5,signs,0,0,0,,{\fs70\blur0\bord0\shad0\frz18.83\c&H000000&\b1\move(1306,734,1326,759)}Tidak Boleh Aku boleh improvisasi, tidak?
+Dialogue: 0,0:08:45.88,0:08:48.38,tanda-5,signs,0,0,0,,{\fs80\blur0\bord3\shad0\3c&HE9C588&\4c&H664690&\move(1380,152,878,152,20,2481)}Selamat Datang!\N{\fs100\bord3\shad1\3c&H664690&}Festival Asunaro
+Dialogue: 0,0:08:48.38,0:08:51.13,tanda-4,signs,0,0,0,,{\blur0\bord4\fs70\shad0\c&H6C4EDE&\3c&HFFFFFF&\move(-15,345,645,345,23,2734)}Permen Kapas
+Dialogue: 0,0:08:48.38,0:08:51.13,tanda-5,signs,0,0,0,,{\blur0\fs60\bord2.5\shad0\c&HA2F7F8&\3c&HC59369&\move(925,63,1595,63,23,2734)}Festival {\c&HA86AFA&}Asunaro
+Dialogue: 0,0:08:51.13,0:08:53.88,tanda-5,signs,0,0,0,,{\blur0\bord2.5\fs75\shad0\3c&H684B5E&\frz18.75\move(415,268.571,37,268.571,26,2737)}Kelas 1-3
+Dialogue: 0,0:08:51.13,0:08:53.88,tanda-5,signs,0,0,0,,{\fs90\blur0\bord4.5\shad0\c&H735AD3&\frz2.248\3c&H3C4049&\move(932.096,359,555.143,359,26,2737)}Kafe Angker
+Dialogue: 0,0:08:51.13,0:08:53.88,tanda-5,signs,0,0,0,,{\fs90\blur0\bord2.5\shad0\c&H735AD3&\frz2.248\3c&H65EDE8&\move(932.096,359,555.143,359,26,2737)}Kafe Angker
+Dialogue: 0,0:08:53.97,0:08:55.63,tanda-5,signs,0,0,0,,{\blur0\fad(150,0)\bord3\fs65\shad0\pos(1608,540)\c&H00040C&\3c&HB3E0E8&}Waktu Antre, {\c&H4240AE&}30 menit
+Dialogue: 0,0:09:35.26,0:09:41.14,tanda-5,signs,0,0,0,,{\blur0\fs60\bord3\shad0\pos(688,680)\c&H3D3F41&\3c&HC4C4C4&}Festival Seni Hiburan Asunaro
+Dialogue: 0,0:09:45.39,0:09:48.90,tanda-5,signs,0,0,0,,{\blur0\fax0.1\fs100\bord0\shad0\c&H6F7278&\frz353.5\move(1426,366,385,366,28,3490)}\h\h\hPanggung Seni Hiburan Asunaro\h\h\h
+Dialogue: 0,0:09:54.28,0:09:55.15,tanda-5,signs,0,0,0,,{\fs80\blur0\bord3\shad0\pos(960,90)\c&H566D77&\3c&HD1EDF3&}Pertunjukan Hari Ini
+Dialogue: 0,0:09:55.15,0:10:00.12,tanda-5,signs,0,0,0,,{\fs65\blur0\bord3\shad0\c&H658390&\3c&HD1EDF3&\pos(960,70)}Black Darkness In the Abyss of The Universe
+Dialogue: 0,0:10:00.12,0:10:05.62,tanda-5,signs,0,0,0,,{\fs80\blur0\bord3\shad0\c&H2D3E50&\3c&HA6D0E9&\pos(1015,68)}Black Darkness In the Abyss of The Universe
+Dialogue: 0,0:13:09.85,0:13:12.35,tanda-4,signs,0,0,0,,{\blur0\fs80\bord0\shad0\c&H171A25&\frz350.2\move(536,167,493.2,135.6,22,2483)}Tindak Kriminal Menggunakan Sihir\NAkan Dilakukan di Hari Kedua Festival Asunaro.
+Dialogue: 0,0:13:35.62,0:13:40.38,tanda-4,signs,0,0,0,,{\blur0\fs75\bord0\shad0\c&H171A25&\frz349.1\move(528,136,497,107,28,4741)}Tindak Kriminal Menggunakan Sihir\NAkan Dilakukan di Hari Kedua Festival Asunaro.
+Dialogue: 0,0:14:58.25,0:15:00.75,tanda-5,signs,0,0,0,,{\fs80\blur0\bord3\shad0\3c&HE9C588&\4c&H664690&\move(1300,152,800,152,22,2483)}Selamat Datang!\N{\fs100\bord3\shad1\3c&H664690&}Festival Asunaro {\fs80\c&H29D5F8&}Hari ke-2
+Dialogue: 0,0:15:00.75,0:15:03.25,tanda-4,signs,0,0,0,,{\blur0\bord4\fs70\shad0\c&H6C4EDE&\3c&HFFFFFF&\move(-20,345,590,345,25,2486)}Permen Kapas
+Dialogue: 0,0:15:00.75,0:15:03.25,tanda-5,signs,0,0,0,,{\blur0\fs60\bord2.5\shad0\c&HA2F7F8&\3c&HC59369&\move(920,63,1525,63,25,2486)}Festival {\c&HA86AFA&}Asunaro
+Dialogue: 0,0:16:40.27,0:16:41.14,tanda-5,signs,0,0,0,,{\fs80\blur0\fad(150,0)\bord0\shad0\c&HFEFFFF&\frz8.716\pos(918.667,480.571)}Kanshi
+Dialogue: 0,0:20:44.09,0:20:45.76,tanda-5,signs,0,0,0,,{\blur0\fad(210,0)\bord3\fs80\shad0\pos(976,216)\c&H435B7E&\3c&HF2F8FB&}Festival Asunaro
+Dialogue: 0,0:22:22.11,0:22:26.65,tanda-5,signs,0,0,0,,{\fad(900,550)\fax-0.3\blur0\fs100\bord0\shad0\pos(1000,712)\c&H000000&\b0}\h\hBersambung\h\h
+Dialogue: 10,0:00:10.15,0:00:12.86,dialog - atas,,0,0,0,,Ya. Kafe Angker!
+Dialogue: 10,0:00:15.49,0:00:18.22,dialog,,0,0,0,,Itu tempat kalian\Nmenikmati momen tidak biasa
+Dialogue: 10,0:00:18.22,0:00:20.38,dialog,,0,0,0,,dengan pelayan hantu yang melayang,
+Dialogue: 10,0:00:20.38,0:00:22.25,dialog,,0,0,0,,menembus tembok, dan alat makan
+Dialogue: 10,0:00:22.25,0:00:24.25,dialog,,0,0,0,,yang terbang saat diantar ke meja!
+Dialogue: 10,0:00:24.25,0:00:26.37,dialog,,0,0,0,,Itulah "Kafe Angker"!
+Dialogue: 10,0:00:26.37,0:00:27.95,dialog,,0,0,0,,Konsepnya bagus juga.
+Dialogue: 10,0:00:27.95,0:00:30.23,dialog,,0,0,0,,Aku cerita ke Kara\Nkalau Keigo berisik banget
+Dialogue: 10,0:00:30.23,0:00:33.01,dialog,,0,0,0,,saat nonton film horor di ruang tengah.
+Dialogue: 10,0:00:33.01,0:00:35.35,dialog,,0,0,0,,Terus, aku dapat ilham dari cerita itu!
+Dialogue: 10,0:00:35.35,0:00:38.31,dialog,,0,0,0,,Kalau ini, semua bisa seru-seruan\Ndengan bantuan sihir Nico, 'kan?
+Dialogue: 10,0:00:38.31,0:00:39.50,dialog,,0,0,0,,Bantuan yang bagaimana?
+Dialogue: 10,0:00:45.21,0:00:46.86,dialog,,0,0,0,,Ya. Bagaimana, ya?
+Dialogue: 10,0:00:46.87,0:00:48.02,dialog,,0,0,0,,Lah? Belum terbayang juga?!
+Dialogue: 10,0:00:48.35,0:00:49.29,dialog,,0,0,0,,Ampun, dah.
+Dialogue: 10,0:00:50.10,0:00:53.03,dialog,,0,0,0,,Nico kepikiran ide yang lumayan cocok!
+Dialogue: 10,0:00:58.41,0:01:00.58,dialog,,0,0,0,,Pertama-tama, Sayap Terbang!
+Dialogue: 10,0:01:04.05,0:01:08.03,dialog,,0,0,0,,Ditambah, Luncur Mulus!
+Dialogue: 10,0:01:09.31,0:01:11.69,dialog,,0,0,0,,Luncur Mulus itu\Nsihir untuk menembus tembok.
+Dialogue: 10,0:01:11.73,0:01:15.01,dialog,,0,0,0,,Sekarang, kalian bisa melayang\Ndan menembus tembok.
+Dialogue: 10,0:01:16.55,0:01:19.18,dialog,,0,0,0,,Kalian hanya bisa menembus tembok\Nsaat menahan napas,
+Dialogue: 10,0:01:19.44,0:01:21.77,dialog,,0,0,0,,kalau tidak, nanti malah menabrak tembok.
+Dialogue: 10,0:01:20.85,0:01:21.80,dialog - atas,,0,0,0,,Aduh!
+Dialogue: 10,0:01:21.80,0:01:23.06,dialog,,0,0,0,,Susah juga, ya.
+Dialogue: 10,0:01:23.98,0:01:25.04,dialog,,0,0,0,,Wah, jago banget.
+Dialogue: 10,0:01:25.04,0:01:27.06,dialog,,0,0,0,,Komeran cocok banget jadi hantu.
+Dialogue: 10,0:01:27.28,0:01:28.73,dialog,,0,0,0,,Menahan napas, ya.
+Dialogue: 10,0:01:29.95,0:01:32.19,dialog,,0,0,0,,Eh, kalau menahan napas terlalu lama...
+Dialogue: 10,0:01:32.57,0:01:35.19,dialog,,0,0,0,,Kamu akan tenggelam karena sihirnya\Nmengira lantai juga tembok.
+Dialogue: 10,0:01:35.51,0:01:36.70,dialog,,0,0,0,,Bilang dari tadi, dong!
+Dialogue: 10,0:01:37.01,0:01:40.38,dialog,,0,0,0,,Kamu yakin mau izinkan Nico\Npakai sihirnya yang nyentrik itu?
+Dialogue: 10,0:01:40.38,0:01:41.08,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:01:41.51,0:01:45.91,dialog,,0,0,0,,Saat Nico bekerja di belakang layar,\Nia bisa menciptakan suasana ajaib
+Dialogue: 10,0:01:45.91,0:01:48.83,dialog,,0,0,0,,dan membantu para pelayan dapat\Nsuatu bakat sementara dengan sihir.
+Dialogue: 10,0:01:49.40,0:01:53.10,dialog,,0,0,0,,Dengan begitu, anak-anak\Nyang tidak tertarik akan ikut termotivasi.
+Dialogue: 10,0:01:53.45,0:01:55.61,dialog,,0,0,0,,Kamu benar. Ini bukan ide yang buruk.
+Dialogue: 10,0:01:57.14,0:01:57.89,dialog,,0,0,0,,Kujo.
+Dialogue: 10,0:01:58.15,0:01:59.93,dialog,,0,0,0,,Pada akhirnya, kalian hanya mengakali anak
+Dialogue: 10,0:01:59.93,0:02:01.85,dialog,,0,0,0,,yang tidak bisa apa-apa\Nsupaya terlihat keren.
+Dialogue: 10,0:02:02.34,0:02:05.45,dialog,,0,0,0,,Bagiku, ini kelihatan seperti\Nsikap superior orang berbakat.
+Dialogue: 10,0:02:05.45,0:02:08.53,dialog,,0,0,0,,Semoga saja tidak ada yang membencinya\Nkarena dipuja banyak orang.
+Dialogue: 10,0:02:08.95,0:02:09.72,dialog,,0,0,0,,Kamu benar.
+Dialogue: 10,0:02:11.35,0:02:14.05,dialog,,0,0,0,,Tapi jika ada orang yang bermaksud\Nmenyakiti Nico,
+Dialogue: 10,0:02:14.05,0:02:15.87,dialog,,0,0,0,,aku tidak akan menahan diri.
+Dialogue: 10,0:02:19.18,0:02:20.41,dialog,,0,0,0,,Wah, keren banget!
+Dialogue: 10,0:02:21.14,0:02:24.37,dialog,,0,0,0,,Sugiura dan Hajime\Ndari panitia festival kebudayaan.
+Dialogue: 10,0:02:24.74,0:02:28.83,dialog,,0,0,0,,Wakatsuki, apa kamu bisa pakai sihir itu\Ndi upacara penutupan festival nanti?
+Dialogue: 10,0:02:30.08,0:02:33.85,dialog,,0,0,0,,Menurutku, ini sihir yang sempurna untuk\Nmemeriahkan penutupan Festival Asunaro.
+Dialogue: 10,0:02:33.94,0:02:35.18,dialog,,0,0,0,,Ya, 'kan? Hajime.
+Dialogue: 10,0:02:35.18,0:02:36.07,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:02:36.34,0:02:38.56,dialog,,0,0,0,,Awalnya, kami sudah coba rencanakan sendiri,
+Dialogue: 10,0:02:38.59,0:02:41.76,dialog,,0,0,0,,tapi ide Hajime itu lurus-lurus saja,\Nhambar, dan bikin miris. Yey!
+Dialogue: 10,0:02:41.76,0:02:43.28,dialog,,0,0,0,,Kalimatnya jadi kayak lirik rap, lo.
+Dialogue: 10,0:02:43.34,0:02:45.40,dialog,,0,0,0,,Aku bisa minta tolong padamu, 'kan?
+Dialogue: 10,0:02:46.62,0:02:47.89,dialog,,0,0,0,,Dengan senang hati!
+Dialogue: 10,0:02:48.14,0:02:49.05,dialog,,0,0,0,,Kita sepakat, ya.
+Dialogue: 10,0:02:49.05,0:02:50.91,dialog,,0,0,0,,Oke. Kita diskusi dulu sebentar, yuk!
+Dialogue: 10,0:02:50.91,0:02:52.65,dialog,,0,0,0,,Nico populer banget, ya.
+Dialogue: 10,0:02:53.18,0:02:57.03,dialog,,0,0,0,,Awalnya, aku sempat cemas dia bisa\Nakrab dengan yang lain atau tidak.
+Dialogue: 10,0:02:57.60,0:02:59.78,dialog,,0,0,0,,Sekarang, orang-orang menerima sihirnya
+Dialogue: 10,0:02:59.78,0:03:02.28,dialog,,0,0,0,,dan menikmati kehidupan SMA\Nseperti yang lain.
+Dialogue: 10,0:03:02.85,0:03:04.78,dialog,,0,0,0,,Sebagai pengawalnya, aku senang.
+Dialogue: 10,0:03:05.06,0:03:07.57,dialog,,0,0,0,,Tsk. Membosankan.
+Dialogue: 10,0:03:09.78,0:03:13.77,dialog,,0,0,0,,Kudengar, kelas kalian sudah sepakat\Ningin lakukan apa di festival nanti.
+Dialogue: 10,0:03:13.87,0:03:14.76,dialog,,0,0,0,,Begitulah.
+Dialogue: 10,0:03:14.80,0:03:16.05,dialog,,0,0,0,,Kalau kelas Kan?
+Dialogue: 10,0:03:16.05,0:03:17.76,dialog,,0,0,0,,Kalau kelasku...
+Dialogue: 10,0:03:18.75,0:03:23.30,dialog,,0,0,0,,Oh, ya. Aku dapat tawaran untuk melawak\Ndi panggung seni hiburan nanti!
+Dialogue: 10,0:03:23.46,0:03:25.53,dialog,,0,0,0,,Morihito, mau bareng, tidak?
+Dialogue: 10,0:03:25.54,0:03:26.79,dialog,,0,0,0,,Kedengarannya bakal seru.
+Dialogue: 10,0:03:26.80,0:03:29.14,dialog,,0,0,0,,Kak Morihito senang\Nmenonton pelawak, sih, ya.
+Dialogue: 10,0:03:29.40,0:03:32.32,dialog,,0,0,0,,Eh, kita melawak bareng, yuk!\NKumohon, Mori...
+Dialogue: 10,0:03:32.32,0:03:33.69,dialog,,0,0,0,,Jangan remehkan pelawak!
+Dialogue: 10,0:03:35.58,0:03:38.23,dialog,,0,0,0,,Melawak itu bukan perkara gampang, tahu!
+Dialogue: 10,0:03:38.67,0:03:41.51,dialog,,0,0,0,,Manzai buatan orang awam itu\Ngaring banget, tahu.
+Dialogue: 10,0:03:41.51,0:03:43.34,dialog,,0,0,0,,Jangan coba-coba kalau tidak mau serius!
+Dialogue: 10,0:03:43.35,0:03:45.64,dialog,,0,0,0,,Kak Kanshi sudah injak ranjau\Npenggemar komedi?!
+Dialogue: 10,0:03:45.90,0:03:48.73,dialog,,0,0,0,,Kamu mau mulai dengan,\N"Halo semua," terus lirik-lirik wajah rekan
+Dialogue: 10,0:03:48.73,0:03:49.92,dialog,,0,0,0,,sambil menahan malu,\Nbisik-bisik, cengar-cengir,
+Dialogue: 10,0:03:49.92,0:03:52.29,dialog,,0,0,0,,pakai naskah pelawak populer, 'kan?
+Dialogue: 10,0:03:52.54,0:03:56.02,dialog,,0,0,0,,Kamu salah besar kalau mengira orang awam\Nbisa mengoceh seperti profesional!
+Dialogue: 10,0:03:56.02,0:03:58.30,dialog,,0,0,0,,Lah? Bukannya kamu\Nsedang lakukan itu sekarang?!
+Dialogue: 10,0:03:58.98,0:04:02.23,dialog,,0,0,0,,Tapi Nico sudah sibuk\Npersiapan upacara penutupan.
+Dialogue: 10,0:04:02.25,0:04:03.28,dialog,,0,0,0,,Maaf, ya.
+Dialogue: 10,0:04:03.43,0:04:05.41,dialog,,0,0,0,,Ya sudah, deh. Tidak jadi.
+Dialogue: 10,0:04:05.45,0:04:07.05,dialog,,0,0,0,,Kak Kanshi.
+Dialogue: 10,0:04:07.31,0:04:12.31,dialog,,0,0,0,,Ada satu orang yang sejak tadi memasang\Nwajah "aku, sih, mau saja asal kamu ajak".
+Dialogue: 10,0:04:12.31,0:04:16.19,dialog,,0,0,0,,Hm... Tapi Keigo bukan orang yang humoris.
+Dialogue: 10,0:04:16.19,0:04:18.35,dialog,,0,0,0,,Aku juga berusaha jadi orang yang humoris!
+Dialogue: 10,0:04:18.35,0:04:19.94,dialog,,0,0,0,,Oke, oke. Jangan nangis, dong!
+Dialogue: 10,0:04:20.37,0:04:22.93,dialog,,0,0,0,,Halo, kami Tengu-Serigala.
+Dialogue: 10,0:04:23.41,0:04:27.80,dialog,,0,0,0,,Aku ingin coba kerja paruh waktu\Ndan sedang pertimbangkan kerja di restoran.
+Dialogue: 10,0:04:27.81,0:04:29.39,dialog,,0,0,0,,Lumayan, tuh.
+Dialogue: 10,0:04:29.42,0:04:31.10,dialog,,0,0,0,,Oke, kita coba latihan saja sekarang.
+Dialogue: 10,0:04:31.15,0:04:32.63,dialog,,0,0,0,,Aku akan jadi tamunya.
+Dialogue: 10,0:04:33.61,0:04:36.05,dialog,,0,0,0,,Selamat datang, meja untuk jomblo, ya.
+Dialogue: 10,0:04:36.05,0:04:38.31,dialog,,0,0,0,,Sembarangan.\NSeharusnya, "Meja untuk satu orang?"!
+Dialogue: 10,0:04:38.31,0:04:42.78,dialog,,0,0,0,,Silakan. Sudah tahu ingin pesan apa?\NBuku menunya saya ambil, ya.
+Dialogue: 10,0:04:42.78,0:04:44.73,dialog,,0,0,0,,Astaga, tidak usah buru-buru begitu!
+Dialogue: 10,0:04:45.68,0:04:46.85,dialog,,0,0,0,,Sudahlah!
+Dialogue: 10,0:04:46.85,0:04:48.58,dialog,,0,0,0,,Ada menu makan siang, tidak?
+Dialogue: 10,0:04:48.58,0:04:50.96,dialog,,0,0,0,,Ada, kok. Tapi lebih banyak\N"makan orang" di internet.
+Dialogue: 10,0:04:50.97,0:04:52.26,dialog,,0,0,0,,Kok malah menghujat orang, sih?!
+Dialogue: 10,0:04:52.61,0:04:54.54,dialog,,0,0,0,,Kami menyediakan tiga tipe menu makan siang.
+Dialogue: 10,0:04:54.54,0:04:57.29,dialog,,0,0,0,,Set A, Set Kelas B, dan Set Bersegel.
+Dialogue: 10,0:04:57.29,0:04:58.46,dialog,,0,0,0,,Sudah jelas aku pilih A.
+Dialogue: 10,0:04:58.75,0:05:00.02,dialog,,0,0,0,,Mohon maaf.
+Dialogue: 10,0:05:00.04,0:05:04.33,dialog,,0,0,0,,Set A sudah habis karena itu\Nset terbatas yang hanya ada satu.
+Dialogue: 10,0:05:04.33,0:05:05.78,dialog,,0,0,0,,Jumlahnya sedikit banget, dah!
+Dialogue: 10,0:05:05.78,0:05:07.45,dialog,,0,0,0,,Barusan, aku yang makan menu itu.
+Dialogue: 10,0:05:07.45,0:05:08.91,dialog,,0,0,0,,Lah, ternyata kamu yang makan.
+Dialogue: 10,0:05:08.99,0:05:11.55,dialog,,0,0,0,,Sekian. Terima kasih banyak.
+Dialogue: 10,0:05:13.62,0:05:14.57,dialog,,0,0,0,,Lumayan lucu.
+Dialogue: 10,0:05:14.62,0:05:15.75,dialog,,0,0,0,,Hore!
+Dialogue: 10,0:05:16.15,0:05:19.59,dialog,,0,0,0,,Sesuai dugaanku, komentar pakai\Ndialek kansai Kanshi bagus banget,
+Dialogue: 10,0:05:19.89,0:05:21.58,dialog,,0,0,0,,kombinasi ekstrover dan introvernya pas.
+Dialogue: 10,0:05:21.64,0:05:22.42,dialog,,0,0,0,,Mantap!
+Dialogue: 10,0:05:22.44,0:05:26.35,dialog,,0,0,0,,Keigo, kamu sebaiknya pakai\Nkepribadian sok keren yang rese itu.
+Dialogue: 10,0:05:26.42,0:05:28.80,dialog,,0,0,0,,Kalian akan makin lucu\Nkalau punya ciri khas.
+Dialogue: 10,0:05:28.80,0:05:31.26,dialog,,0,0,0,,Dia bilang aku rese, sih,\Ntapi terima kasih masukannya!
+Dialogue: 10,0:05:31.26,0:05:35.57,dialog,,0,0,0,,Aku ingin tingkatkan tempo kalian saat ini\Ndengan menambahkan beberapa komentar asbun.
+Dialogue: 10,0:05:35.57,0:05:37.90,dialog,,0,0,0,,Ada beberapa topik yang harus kalian ubah
+Dialogue: 10,0:05:38.21,0:05:39.81,dialog,,0,0,0,,supaya lawakannya lebih menarik lagi.
+Dialogue: 10,0:05:39.81,0:05:42.71,dialog,,0,0,0,,Aku punya beberapa ide,\Nmari pikirkan bersama.
+Dialogue: 10,0:05:42.71,0:05:43.53,dialog,,0,0,0,,Terima kasih!
+Dialogue: 10,0:05:43.53,0:05:45.85,dialog,,0,0,0,,Tentu saja, kalian akan sering tampil.
+Dialogue: 10,0:05:45.85,0:05:46.71,dialog,,0,0,0,,Siap!
+Dialogue: 10,0:05:46.71,0:05:49.96,dialog,,0,0,0,,Pantas saja dia selalu memerankan produser.
+Dialogue: 10,0:05:51.21,0:05:55.06,dialog,,0,0,0,,Lalu, Tengu-Serigala pun\Nmulai melakukan manzai di taman.
+Dialogue: 10,0:05:55.06,0:05:57.58,dialog,,0,0,0,,Halo semua. Kami Tengu-Serigala.
+Dialogue: 10,0:05:57.58,0:05:59.78,dialog,,0,0,0,,Setidaknya, aku ingin kamu diingat penonton.
+Dialogue: 10,0:05:59.78,0:06:00.79,dialog,,0,0,0,,Yang benar itu nama kita!
+Dialogue: 10,0:06:01.17,0:06:03.39,dialog,,0,0,0,,Aku ingin mencoba kerja paruh waktu...
+Dialogue: 10,0:06:03.40,0:06:05.42,dialog,,0,0,0,,Wah, ide bagus, tuh.
+Dialogue: 10,0:06:05.42,0:06:06.55,dialog,,0,0,0,,Kenapa, sih?!
+Dialogue: 10,0:06:08.68,0:06:09.68,dialog,,0,0,0,,Kenapa, sih?!
+Dialogue: 10,0:06:13.31,0:06:15.06,dialog,,0,0,0,,Kenapa, sih?
+Dialogue: 10,0:06:20.31,0:06:22.41,dialog,,0,0,0,,Hari ini, respons Kanshi\Nsering keluar topik.
+Dialogue: 10,0:06:22.41,0:06:24.19,dialog,,0,0,0,,Cobalah untuk lebih mengikuti isi naskah.
+Dialogue: 10,0:06:24.19,0:06:27.10,dialog,,0,0,0,,Keigo, kamu mulai menunjukkan\Ntanda-tanda terbiasa dalam artian buruk.
+Dialogue: 10,0:06:27.10,0:06:29.15,dialog,,0,0,0,,Orang masih tertawa, kok,\Nberarti bukan masalah.
+Dialogue: 10,0:06:29.15,0:06:33.34,dialog,,0,0,0,,Kita sudah hebat karena bisa\Nmembuat orang sebanyak itu tertawa, lo.
+Dialogue: 10,0:06:33.35,0:06:36.08,dialog,,0,0,0,,Kalau congkak sudah jadi tabiat,\Ntidak akan ada obatnya lagi.
+Dialogue: 10,0:06:36.14,0:06:36.75,dialog,,0,0,0,,Hah?
+Dialogue: 10,0:06:36.75,0:06:39.37,dialog,,0,0,0,,"Kalian akan jadi bahan tertawaan\Nsaat meremehkan komedi".
+Dialogue: 10,0:06:39.42,0:06:40.76,dialog,,0,0,0,,Ingat itu baik-baik.
+Dialogue: 10,0:06:44.38,0:06:47.51,dialog,,0,0,0,,Kalian duo manzai yang tadi, ya?
+Dialogue: 10,0:06:47.51,0:06:49.78,dialog,,0,0,0,,Lawakan kalian lucu banget, lo.
+Dialogue: 10,0:06:49.78,0:06:53.67,dialog,,0,0,0,,Kalian akan menampilkan itu\Ndi Festival Asunaro, 'kan?
+Dialogue: 10,0:06:53.67,0:06:55.25,dialog,,0,0,0,,- Oh...\N- Begitulah.
+Dialogue: 10,0:06:55.36,0:06:57.61,dialog,,0,0,0,,Naskah kalian benar-benar menarik!
+Dialogue: 10,0:06:57.62,0:06:59.05,dialog,,0,0,0,,Kalian dapat inspirasi dari mana?
+Dialogue: 10,0:06:59.07,0:07:01.38,dialog,,0,0,0,,Orang keren yang tadi\Njuga anggota grup kalian?
+Dialogue: 10,0:07:01.38,0:07:03.37,dialog,,0,0,0,,- Eh?\N- Soal itu...
+Dialogue: 10,0:07:03.37,0:07:05.91,dialog,,0,0,0,,Bukan, kami hanya berdua saja.
+Dialogue: 10,0:07:05.91,0:07:06.67,dialog,,0,0,0,,Ya, 'kan?
+Dialogue: 10,0:07:07.91,0:07:09.65,dialog,,0,0,0,,Kalau pembuatan naskah...
+Dialogue: 10,0:07:10.11,0:07:13.14,dialog,,0,0,0,,Kami buat secara spontan,\Nberdiri di depan umum,
+Dialogue: 10,0:07:13.14,0:07:15.61,dialog,,0,0,0,,dan berbicara mengikuti alur saat itu.
+Dialogue: 10,0:07:15.61,0:07:16.37,dialog,,0,0,0,,Ya, benar.
+Dialogue: 10,0:07:16.58,0:07:18.96,dialog,,0,0,0,,Dari sana, kami lakukan seperti\Nsesi main musik bareng.
+Dialogue: 10,0:07:18.96,0:07:19.94,dialog,,0,0,0,,Dia benar.
+Dialogue: 10,0:07:19.94,0:07:21.74,dialog,,0,0,0,,Kami selalu pakai metode seperti itu.
+Dialogue: 10,0:07:21.74,0:07:24.82,dialog,,0,0,0,,Eh, tapi lebih tepatnya kami hanya\Nbisa melawak pakai cara itu.
+Dialogue: 10,0:07:24.95,0:07:25.63,dialog,,0,0,0,,Begitulah.
+Dialogue: 10,0:07:25.95,0:07:27.26,dialog,,0,0,0,,Keren banget!
+Dialogue: 10,0:07:27.58,0:07:29.78,dialog,,0,0,0,,Festival kebudayaannya besok, 'kan?
+Dialogue: 10,0:07:29.78,0:07:31.29,dialog,,0,0,0,,Kami pasti akan pergi menonton!
+Dialogue: 10,0:07:31.30,0:07:33.10,dialog,,0,0,0,,Semangat, ya!
+Dialogue: 10,0:07:33.10,0:07:34.27,dialog,,0,0,0,,Sampai nanti!
+Dialogue: 10,0:07:37.49,0:07:38.44,dialog,,0,0,0,,Kau tahu?
+Dialogue: 10,0:07:38.55,0:07:41.60,dialog,,0,0,0,,Aku sebenarnya agak maniak soal komedi.
+Dialogue: 10,0:07:41.78,0:07:45.21,dialog,,0,0,0,,Daripada pelawak populer,\Naku lebih suka yang kurang dikenal.
+Dialogue: 10,0:07:45.21,0:07:47.44,dialog,,0,0,0,,Wah, aku paham perasaanmu.
+Dialogue: 10,0:07:47.44,0:07:49.78,dialog,,0,0,0,,Aku juga suka pelawak\Nyang tidak dikenal banyak orang.
+Dialogue: 10,0:07:50.17,0:07:52.41,dialog,,0,0,0,,Orang baru suka kalau itu nyentrik.
+Dialogue: 10,0:07:52.41,0:07:55.91,dialog,,0,0,0,,Kalau temanya spesifik banget,\Nberarti yang suka juga sedikit.
+Dialogue: 10,0:07:55.91,0:07:59.12,dialog,,0,0,0,,Sebaliknya, topik yang lebih umum itu\Nmemang mudah terima,
+Dialogue: 10,0:07:59.13,0:08:00.62,dialog,,0,0,0,,tapi artinya kurang nyentrik.
+Dialogue: 10,0:08:01.49,0:08:02.97,dialog,,0,0,0,,Aku, sih, ingin jadi pelawak nyentrik.
+Dialogue: 10,0:08:04.55,0:08:06.80,dialog,,0,0,0,,Wah, kedengarannya keren, tuh!
+Dialogue: 10,0:08:06.82,0:08:10.35,dialog,,0,0,0,,Aku sudah berpikir lawakan kita\Ntidak menarik kalau banyak yang tertawa.
+Dialogue: 10,0:08:10.36,0:08:11.25,dialog,,0,0,0,,Betul itu.
+Dialogue: 10,0:08:11.25,0:08:14.26,dialog,,0,0,0,,Terkadang, selama ada satu teman\Nyang tertawa terbahak-bahak,
+Dialogue: 10,0:08:14.26,0:08:16.18,dialog,,0,0,0,,respons orang lain tidak penting lagi.
+Dialogue: 10,0:08:16.40,0:08:17.56,dialog,,0,0,0,,Karena itu...
+Dialogue: 10,0:08:17.91,0:08:20.45,dialog,,0,0,0,,Yang penting itu bukan naskahnya.
+Dialogue: 10,0:08:20.45,0:08:21.31,dialog,,0,0,0,,Setuju.
+Dialogue: 10,0:08:21.65,0:08:24.04,dialog,,0,0,0,,Naskah itu sudah termasuk karangan,
+Dialogue: 10,0:08:24.04,0:08:27.66,dialog,,0,0,0,,menurutku kita bukan pelawak sungguhan\Nkalau hanya akting mengikuti naskah.
+Dialogue: 10,0:08:27.66,0:08:28.69,dialog,,0,0,0,,Setuju banget.
+Dialogue: 10,0:08:29.11,0:08:32.23,dialog,,0,0,0,,Senjata terkuat kita adalah\Nobrolan sehari-hari.
+Dialogue: 10,0:08:32.39,0:08:35.31,dialog,,0,0,0,,Kita hanya perlu tampil, pegang mikrofon,
+Dialogue: 10,0:08:35.31,0:08:37.18,dialog,,0,0,0,,dan itu saja sudah cukup\Nuntuk lakukan manzai.
+Dialogue: 10,0:08:37.18,0:08:38.03,dialog,,0,0,0,,Kamu benar.
+Dialogue: 10,0:08:38.03,0:08:40.80,dialog,,0,0,0,,Sudahlah, kita buang saja naskah itu.
+Dialogue: 10,0:09:01.71,0:09:04.35,dialog,,0,0,0,,Kafe Angker-nya sukses besar!
+Dialogue: 10,0:09:04.58,0:09:06.36,dialog,,0,0,0,,Semuanya berkat Nico!
+Dialogue: 10,0:09:07.78,0:09:10.61,dialog,,0,0,0,,Moi dan yang lain sukses, tidak, ya?
+Dialogue: 10,0:09:10.61,0:09:12.61,dialog,,0,0,0,,Eh? Moi dipecat?!
+Dialogue: 10,0:09:12.61,0:09:14.45,dialog,,0,0,0,,Ada apa? Kalian bertengkar?
+Dialogue: 10,0:09:14.45,0:09:15.19,dialog,,0,0,0,,Mana kutahu!
+Dialogue: 10,0:09:15.19,0:09:17.56,dialog,,0,0,0,,Mereka tiba-tiba bilang\Ntidak butuh lagi. Masa bodoh!
+Dialogue: 10,0:09:17.57,0:09:20.15,dialog,,0,0,0,,Aku yakin mereka jadi belagu\Nkarena dipuji perempuan,
+Dialogue: 10,0:09:20.15,0:09:23.61,dialog,,0,0,0,,dan tidak suka fakta\Nlawakan mereka lucu karena bantuanku.
+Dialogue: 10,0:09:23.61,0:09:26.02,dialog,,0,0,0,,Aku kurang paham, sih,\Ntapi aku yakin dugaanmu benar.
+Dialogue: 10,0:09:26.18,0:09:27.05,dialog,,0,0,0,,Ada-ada saja.
+Dialogue: 10,0:09:28.65,0:09:31.30,dialog,,0,0,0,,Kombinasi orang kansai yang terlalu\Npercaya diri dengan lawakannya
+Dialogue: 10,0:09:31.30,0:09:33.18,dialog,,0,0,0,,dan maniak subkultur jalur busuk
+Dialogue: 10,0:09:33.18,0:09:35.24,dialog,,0,0,0,,yang petantang-petenteng itu\Nhanya akan bawa bencana.
+Dialogue: 10,0:09:35.77,0:09:39.16,dialog,,0,0,0,,Semua pasti kacau kalau tidak ada\Nyang tampar mereka pakai kenyataan.
+Dialogue: 10,0:09:39.65,0:09:41.14,dialog,,0,0,0,,Nico.
+Dialogue: 10,0:09:42.64,0:09:44.84,dialog,,0,0,0,,Nemu, kamu datang, ya?
+Dialogue: 10,0:09:45.71,0:09:49.30,dialog,,0,0,0,,Nah, panggung seni hiburan\NFestival Asunaro dimulai!
+Dialogue: 10,0:09:49.43,0:09:51.46,dialog,,0,0,0,,Penampilan pertama, manzai.
+Dialogue: 10,0:09:51.46,0:09:53.33,dialog,,0,0,0,,Su-Sudah mulai.
+Dialogue: 10,0:09:54.55,0:09:58.75,dialog,,0,0,0,,Kelompok pertama, Black Darkness\NIn The Abyss of The Universe. Silakan!
+Dialogue: 10,0:09:58.75,0:10:00.12,dialog,,0,0,0,,Kenapa namanya jadi itu?!
+Dialogue: 10,0:10:00.40,0:10:02.36,dialog,,0,0,0,,Eh? Dia bilang apa tadi? Artinya?
+Dialogue: 10,0:10:02.40,0:10:05.62,dialog,,0,0,0,,Kegelapan Hitam... di Jurang Semesta.
+Dialogue: 10,0:10:05.79,0:10:07.35,dialog,,0,0,0,,Hah? Maksudnya?
+Dialogue: 10,0:10:07.35,0:10:09.76,dialog,,0,0,0,,Mana kutahu! Mereka sudah melenceng jauh.
+Dialogue: 10,0:10:10.97,0:10:12.33,dialog,,0,0,0,,Lagu pembukanya keren banget!
+Dialogue: 10,0:10:14.11,0:10:15.95,dialog,,0,0,0,,Halo semua.
+Dialogue: 10,0:10:15.99,0:10:19.18,dialog,,0,0,0,,Black Darkness In The Abyss of The Universe.
+Dialogue: 10,0:10:19.95,0:10:22.93,dialog,,0,0,0,,Baiklah, eng...
+Dialogue: 10,0:10:25.71,0:10:27.51,dialog,,0,0,0,,Kita mulai dari mana, ya?
+Dialogue: 10,0:10:27.51,0:10:28.06,dialog,,0,0,0,,Lo?
+Dialogue: 10,0:10:28.51,0:10:31.38,dialog,,0,0,0,,Tidak bawa naskah? Mau langsung improvisasi?
+Dialogue: 10,0:10:31.59,0:10:34.38,dialog,,0,0,0,,Waw, penonton kita banyak banget, lo.
+Dialogue: 10,0:10:34.39,0:10:36.38,dialog,,0,0,0,,Kita hibur mereka pakai cara apa, ya?
+Dialogue: 10,0:10:36.38,0:10:39.82,dialog,,0,0,0,,Inilah akibatnya kalau orang awam sok-sokan\Nbertingkah seperti profesional.
+Dialogue: 10,0:10:40.07,0:10:43.64,dialog,,0,0,0,,Eh, Kak Keigo.\NKok ngomongnya tidak jelas, sih?
+Dialogue: 10,0:10:43.65,0:10:45.14,dialog,,0,0,0,,Ayo, yang serius, dong.
+Dialogue: 10,0:10:46.78,0:10:49.19,dialog,,0,0,0,,Eh, Moi. Kayaknya ini gawat, deh.
+Dialogue: 10,0:10:51.28,0:10:52.65,dialog,,0,0,0,,Matanya hitam banget!
+Dialogue: 10,0:10:52.66,0:10:54.61,dialog,,0,0,0,,Wajahnya jadi mirip aktor Kabuki!
+Dialogue: 10,0:10:54.61,0:10:58.09,dialog,,0,0,0,,Mata Moi pasti berubah jadi hitam kelam\Nsaat melihat hal yang tidak lucu.
+Dialogue: 10,0:10:58.09,0:11:00.09,dialog,,0,0,0,,Pemandangan di sini juga sama gawatnya!
+Dialogue: 10,0:11:00.40,0:11:06.10,dialog,,0,0,0,,Kami tinggal serumah, 'kan, ya? Tapi asli,\Ndengkuran Kanshi itu berisik banget.
+Dialogue: 10,0:11:06.10,0:11:08.88,dialog,,0,0,0,,Hei! Kamu ini... Benar-benar, deh.
+Dialogue: 10,0:11:08.89,0:11:10.38,dialog,,0,0,0,,Jangan bahas soal itu, lah.
+Dialogue: 10,0:11:10.38,0:11:13.40,dialog,,0,0,0,,Asli, orang ini parah banget.
+Dialogue: 10,0:11:15.78,0:11:17.86,dialog,,0,0,0,,Eng... Beberapa waktu lalu,
+Dialogue: 10,0:11:17.86,0:11:20.70,dialog,,0,0,0,,aku pergi kencan buta\Ndengan tante-tante yang mirip ayam.
+Dialogue: 10,0:11:20.70,0:11:22.04,dialog,,0,0,0,,Dia sudah mulai panik, dong!
+Dialogue: 10,0:11:22.05,0:11:24.99,dialog,,0,0,0,,- Kalian tahu kencan buta, 'kan?\N- Dia frustrasi dan banting setir ke topik lain.
+Dialogue: 10,0:11:25.11,0:11:28.55,dialog,,0,0,0,,Tempat duduknya... Tempat duduk\Ndi pujaseranya sudah diisi semua.
+Dialogue: 10,0:11:28.55,0:11:31.12,dialog,,0,0,0,,Jadi, aku terpaksa duduk di depannya\Nseperti sudah janjian.
+Dialogue: 10,0:11:31.13,0:11:32.81,dialog - atas,,0,0,0,,Ya... Kayak sudah janjian.
+Dialogue: 10,0:11:32.17,0:11:35.44,dialog,,0,0,0,,Itu tidak mengubah keadaan karena dia\Ntidak pikirkan alurnya dulu!
+Dialogue: 10,0:11:32.81,0:11:35.31,dialog - atas,,0,0,0,,Setelah itu, tante itu...
+Dialogue: 10,0:11:35.79,0:11:37.77,dialog,,0,0,0,,Keigo juga tidak bisa\Nbantu dan diam saja, dong!
+Dialogue: 10,0:11:37.61,0:11:39.57,dialog - atas,,0,0,0,,Ya, tante itu...!
+Dialogue: 10,0:11:37.78,0:11:39.38,dialog,,0,0,0,,Percuma saja mereka tampil berdua!
+Dialogue: 10,0:11:42.75,0:11:46.64,dialog,,0,0,0,,Keigo, ayolah.\NKa-Kamu juga bicara suseatu, dong.
+Dialogue: 10,0:11:48.78,0:11:52.08,dialog,,0,0,0,,Barusan kamu salah ngomong, ya?\NLidahmu terpeleset, 'kan?
+Dialogue: 10,0:11:52.10,0:11:53.69,dialog,,0,0,0,,Ini bukan waktunya membahas itu.
+Dialogue: 10,0:11:55.27,0:11:56.90,dialog,,0,0,0,,Apaan, sih?
+Dialogue: 10,0:11:57.13,0:11:58.13,dialog,,0,0,0,,Oh, Kanshi!
+Dialogue: 10,0:11:58.14,0:12:00.55,dialog,,0,0,0,,Kamu pernah bilang bisa\Nmeniru Pak Minechi, 'kan?
+Dialogue: 10,0:12:00.55,0:12:01.70,dialog,,0,0,0,,Nah, silakan!
+Dialogue: 10,0:12:02.67,0:12:05.85,dialog,,0,0,0,,Ka... Kamu jangan aneh-aneh, dong!
+Dialogue: 10,0:12:05.86,0:12:06.91,dialog,,0,0,0,,Sakit, tahu.
+Dialogue: 10,0:12:07.05,0:12:08.70,dialog,,0,0,0,,Bukannya kamu yang suruh aku bicara tadi?
+Dialogue: 10,0:12:09.47,0:12:11.12,dialog,,0,0,0,,Kenapa tidak tentukan dulu kita mau apa?
+Dialogue: 10,0:12:11.12,0:12:12.95,dialog,,0,0,0,,Bukankah kita sepakat ingin improvisasi?
+Dialogue: 10,0:12:13.15,0:12:14.01,dialog,,0,0,0,,Ini apaan, sih?
+Dialogue: 10,0:12:14.01,0:12:15.71,dialog,,0,0,0,,Hei. Kalian berdua garing banget!
+Dialogue: 10,0:12:15.86,0:12:17.98,dialog,,0,0,0,,Enak banget, ya? Ngomong begitu.
+Dialogue: 10,0:12:17.98,0:12:19.08,dialog,,0,0,0,,Kamu yang garing banget!
+Dialogue: 10,0:12:19.09,0:12:20.50,dialog,,0,0,0,,Eh, itu...
+Dialogue: 10,0:12:20.50,0:12:22.74,dialog,,0,0,0,,Kami akan lakukan atraksi singkat.
+Dialogue: 10,0:12:22.74,0:12:23.52,dialog,,0,0,0,,Hah?
+Dialogue: 10,0:12:23.66,0:12:25.76,dialog,,0,0,0,,Kucing luar angkasa.
+Dialogue: 10,0:12:27.75,0:12:28.81,dialog,,0,0,0,,Aku akan meniru sesuatu.
+Dialogue: 10,0:12:28.82,0:12:33.23,dialog,,0,0,0,,Hari itu, Morihito melihat\Nkegelapan alam semesta.
+Dialogue: 10,0:12:30.20,0:12:31.19,dialog - atas,,0,0,0,,Kucing luar angkasa.
+Dialogue: 10,0:12:33.40,0:12:34.51,dialog,,0,0,0,,Meong.
+Dialogue: 10,0:12:36.15,0:12:37.66,dialog,,0,0,0,,Oke, kita mulai, ya.
+Dialogue: 10,0:12:37.66,0:12:39.52,dialog,,0,0,0,,Luncur Mulus!
+Dialogue: 10,0:12:43.36,0:12:45.30,dialog,,0,0,0,,Bagus, Nico.
+Dialogue: 10,0:12:45.90,0:12:47.14,dialog,,0,0,0,,Aduh, duh.
+Dialogue: 10,0:12:47.15,0:12:49.71,dialog,,0,0,0,,Kelinci, wajahnya tolong lebih ke atas.
+Dialogue: 10,0:12:49.71,0:12:52.12,dialog,,0,0,0,,Monyet masuk jendela yang di tengah itu.
+Dialogue: 10,0:12:52.12,0:12:54.86,dialog,,0,0,0,,Sip. Semua, sekarang coba berputar.
+Dialogue: 10,0:12:55.40,0:12:56.99,dialog - atas,,0,0,0,,Kelinci, lebih ke atas.
+Dialogue: 10,0:12:55.78,0:12:57.84,dialog,,0,0,0,,Sepertinya semua sudah siap untuk besok.
+Dialogue: 10,0:12:57.90,0:13:00.13,dialog,,0,0,0,,Ya, semua berjalan dengan lancar.
+Dialogue: 10,0:13:00.81,0:13:01.96,dialog,,0,0,0,,Kesempatan!
+Dialogue: 10,0:13:02.27,0:13:03.86,dialog,,0,0,0,,Kebetulan banget kita bertemu di sini.
+Dialogue: 10,0:13:03.87,0:13:05.58,dialog,,0,0,0,,Jelas-jelas kamu menungguku di sana!
+Dialogue: 10,0:13:05.85,0:13:07.71,dialog,,0,0,0,,Ada yang mengirimkan ini ke pihak OSIS.
+Dialogue: 10,0:13:09.25,0:13:12.35,dialog,,0,0,0,,Apa ini?
+Dialogue: 10,0:13:13.85,0:13:14.91,dialog,,0,0,0,,Ini ulah penyihir hitam?
+Dialogue: 10,0:13:14.91,0:13:17.79,dialog,,0,0,0,,Bukan, penyihir hitam\Ntidak mungkin repot-repot
+Dialogue: 10,0:13:17.79,0:13:18.73,dialog,,0,0,0,,kirim surat mencurigakan seperti ini.
+Dialogue: 10,0:13:19.14,0:13:21.58,dialog,,0,0,0,,Pelaku berniat menghentikan\Nfestival kebudayaan
+Dialogue: 10,0:13:21.58,0:13:23.70,dialog,,0,0,0,,dan membuat Nico bertanggung jawab.
+Dialogue: 10,0:13:23.70,0:13:24.86,dialog,,0,0,0,,Walau tidak bisa dihentikan,
+Dialogue: 10,0:13:24.86,0:13:29.34,dialog,,0,0,0,,mungkin dia ingin menunjukkan bahaya sihir\Nsaat digunakan untuk kejahatan.
+Dialogue: 10,0:13:29.34,0:13:31.37,dialog,,0,0,0,,Aku sudah patroli selepas sekolah,
+Dialogue: 10,0:13:31.65,0:13:34.50,dialog,,0,0,0,,tapi tidak menemukan orang\Natau barang mencurigakan.
+Dialogue: 10,0:13:34.91,0:13:35.62,dialog,,0,0,0,,Namun...
+Dialogue: 10,0:13:35.91,0:13:38.20,dialog,,0,0,0,,Pelaku jelas-jelas menulis "hari kedua".
+Dialogue: 10,0:13:38.20,0:13:40.38,dialog,,0,0,0,,Ia pasti melakukan sesuatu besok.
+Dialogue: 10,0:13:40.70,0:13:42.00,dialog,,0,0,0,,Aku ingin melarang Nico
+Dialogue: 10,0:13:42.35,0:13:44.74,dialog,,0,0,0,,menggunakan sihir\Nselama festival kebudayaan...
+Dialogue: 10,0:13:44.74,0:13:46.90,dialog,,0,0,0,,Tunggu sebentar, aku tidak setuju!
+Dialogue: 10,0:13:47.91,0:13:49.73,dialog,,0,0,0,,Nico sudah menjadi\Npusat perhatian kelas kita
+Dialogue: 10,0:13:49.73,0:13:52.31,dialog,,0,0,0,,dan bekerja keras\Nuntuk membantu panitia festival.
+Dialogue: 10,0:13:52.53,0:13:54.49,dialog,,0,0,0,,Prioritas utama kita adalah keamanannya.
+Dialogue: 10,0:13:55.04,0:13:59.18,dialog,,0,0,0,,Kita tidak tahu pelaku akan\Nmelakukan tindak kriminal seperti apa,
+Dialogue: 10,0:13:59.27,0:13:59.91,dialog,,0,0,0,,ini satu-satunya...
+Dialogue: 10,0:13:59.91,0:14:01.22,dialog,,0,0,0,,Kau tidak berhak memutuskan itu!
+Dialogue: 10,0:14:02.05,0:14:06.86,dialog,,0,0,0,,Aku bergabung karena berutang budi pada\Nkalian yang sudah menyembuhkan ibuku.
+Dialogue: 10,0:14:07.38,0:14:09.91,dialog,,0,0,0,,Menurutku, keinginan Nico\Nadalah prioritas utama.
+Dialogue: 10,0:14:09.91,0:14:11.51,dialog,,0,0,0,,Aku juga sama!
+Dialogue: 10,0:14:11.51,0:14:13.29,dialog,,0,0,0,,Kalian berdua, tenang dulu.
+Dialogue: 10,0:14:13.72,0:14:15.01,dialog,,0,0,0,,Aku paham, kok.
+Dialogue: 10,0:14:15.01,0:14:17.94,dialog,,0,0,0,,Morihito mencemaskan keamanan Nico\Nlebih dari siapa pun.
+Dialogue: 10,0:14:17.94,0:14:20.90,dialog,,0,0,0,,Tapi aku setuju\Nsoal kita tidak bisa asal memutuskan.
+Dialogue: 10,0:14:21.31,0:14:23.77,dialog,,0,0,0,,Karena Nico penyihir yang sedang berlatih.
+Dialogue: 10,0:14:23.80,0:14:26.00,dialog,,0,0,0,,Kita ini roh pendampingnya, lo.
+Dialogue: 10,0:14:26.00,0:14:28.26,dialog,,0,0,0,,Kita tidak berhak\Nmengganggu perkembangannya.
+Dialogue: 10,0:14:30.81,0:14:32.41,dialog,,0,0,0,,Terus, aku harus apa?
+Dialogue: 10,0:14:32.41,0:14:35.39,dialog,,0,0,0,,Bagaimana kalau Kak Morihito\Nlebih percaya pada kami?
+Dialogue: 10,0:14:35.65,0:14:37.50,dialog,,0,0,0,,Kita berempat, lo.
+Dialogue: 10,0:14:37.50,0:14:40.15,dialog,,0,0,0,,Memang repot, sih, tapi aku juga akan bantu.
+Dialogue: 10,0:14:40.57,0:14:41.51,dialog,,0,0,0,,Miharu.
+Dialogue: 10,0:14:41.51,0:14:42.27,dialog,,0,0,0,,Dia benar.
+Dialogue: 10,0:14:42.27,0:14:44.05,dialog,,0,0,0,,Jika kita berempat bekerja sama,
+Dialogue: 10,0:14:44.05,0:14:45.53,dialog,,0,0,0,,semua pasti akan baik-baik saja!
+Dialogue: 10,0:14:45.53,0:14:48.20,dialog,,0,0,0,,Mari lindungi Nico secara diam-diam.
+Dialogue: 10,0:14:48.20,0:14:50.61,dialog,,0,0,0,,Kita berempat.
+Dialogue: 10,0:14:52.99,0:14:54.32,dialog,,0,0,0,,- Sip!\N- Oke!
+Dialogue: 10,0:15:11.78,0:15:12.97,dialog,,0,0,0,,Wakatsuki Nico.
+Dialogue: 10,0:15:13.61,0:15:15.71,dialog,,0,0,0,,Siapa peduli dengan sihir\Nmacam cheat-mu itu!
+Dialogue: 10,0:15:15.71,0:15:17.91,dialog,,0,0,0,,Sial. Ternyata bakat memang segalanya.
+Dialogue: 10,0:15:17.91,0:15:21.15,dialog,,0,0,0,,Lihat saja nanti. Kalau ada\Nyang gunakan sihir untuk tindak kriminal,
+Dialogue: 10,0:15:21.16,0:15:23.75,dialog,,0,0,0,,kau pasti tidak akan bisa pakai sihir lagi!
+Dialogue: 10,0:15:23.75,0:15:24.86,dialog,,0,0,0,,Moi.
+Dialogue: 10,0:15:25.30,0:15:26.42,dialog,,0,0,0,,Semua aman, 'kan?
+Dialogue: 10,0:15:26.42,0:15:29.86,dialog,,0,0,0,,Ya. Aku sudah berikan sihir\Npada staf kafe di kelas kita.
+Dialogue: 10,0:15:30.20,0:15:34.05,dialog,,0,0,0,,Tapi sihir itu hanya aktif selama satu jam,\Njadi aku harus ke sana lagi nanti.
+Dialogue: 10,0:15:34.05,0:15:35.16,dialog,,0,0,0,,Kamu sibuk banget, ya.
+Dialogue: 10,0:15:35.59,0:15:39.68,dialog,,0,0,0,,Asli! Nico sampai repot\Nkarena semua mengandalkan sihir.
+Dialogue: 10,0:15:41.25,0:15:42.29,dialog,,0,0,0,,Apa kamu bersenang-senang?
+Dialogue: 10,0:15:43.91,0:15:44.79,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:15:46.78,0:15:47.70,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:15:47.70,0:15:51.18,dialog,,0,0,0,,Wakatsuki, kami bisa minta sihirmu lagi?
+Dialogue: 10,0:15:51.18,0:15:52.20,dialog,,0,0,0,,Oke.
+Dialogue: 10,0:15:52.40,0:15:55.18,dialog,,0,0,0,,Moi, nanti kita memutari\Nfestival sama-sama, ya!
+Dialogue: 10,0:15:59.05,0:16:00.18,dialog,,0,0,0,,Ini hanya dugaanku saja.
+Dialogue: 10,0:16:00.60,0:16:04.94,dialog,,0,0,0,,Pelaku mengincar upacara penutupan, karena\Ndi sanalah sihir Nico paling mencolok.
+Dialogue: 10,0:16:05.40,0:16:08.80,dialog,,0,0,0,,Dia lakukan itu untuk menjebak Nico\Ndi depan banyak orang.
+Dialogue: 10,0:16:10.18,0:16:11.95,dialog,,0,0,0,,Miharu, kamu patroli di gedung sisi timur.
+Dialogue: 10,0:16:12.35,0:16:15.07,dialog,,0,0,0,,Keigo akan menjadi Wolf\Ndan mengawal di area barat.
+Dialogue: 10,0:16:15.50,0:16:18.53,dialog,,0,0,0,,Kanshi, gunakan gagak\Nuntuk memerhatikan sekeliling.
+Dialogue: 10,0:16:19.29,0:16:21.24,dialog,,0,0,0,,Luncur Mulus!
+Dialogue: 10,0:16:22.11,0:16:24.86,dialog,,0,0,0,,Oke. Semuanya,\Nbersiap di tempat masing-masing, ya.
+Dialogue: 10,0:16:26.51,0:16:28.35,dialog,,0,0,0,,Omong-omong, Hajime ke mana?
+Dialogue: 10,0:16:28.35,0:16:30.84,dialog,,0,0,0,,Dia akan menyusul setelah\Nselesaikan urusannya.
+Dialogue: 10,0:16:36.98,0:16:40.27,dialog,,0,0,0,,Ada orang mencurigakan di kelas kosong\Ndi sisi barat bangunan sekolah!
+Dialogue: 10,0:16:41.35,0:16:42.85,dialog,,0,0,0,,Ada gagak yang menemukan sesuatu.
+Dialogue: 10,0:16:42.85,0:16:44.01,dialog,,0,0,0,,Di lantai dua gedung barat!
+Dialogue: 10,0:16:44.01,0:16:45.19,dialog,,0,0,0,,Wolf, tangkap dia!
+Dialogue: 10,0:16:45.19,0:16:46.61,dialog,,0,0,0,,Aku sudah melihatnya!
+Dialogue: 10,0:16:46.94,0:16:49.15,dialog,,0,0,0,,Tapi dia bisa menembus tembok.
+Dialogue: 10,0:16:49.38,0:16:50.50,dialog,,0,0,0,,Pakai Luncur Mulus, ya.
+Dialogue: 10,0:16:50.50,0:16:52.50,dialog,,0,0,0,,Dia sudah mencuri sihir Nico, ya.
+Dialogue: 10,0:16:52.58,0:16:55.21,dialog,,0,0,0,,Dia berniat membuat kekacauan\Ndengan sihir itu.
+Dialogue: 10,0:16:55.21,0:16:56.78,dialog,,0,0,0,,Tunggu!
+Dialogue: 10,0:16:57.91,0:16:59.41,dialog,,0,0,0,,Tertangkap!
+Dialogue: 10,0:17:01.41,0:17:03.50,dialog,,0,0,0,,Wolf...?
+Dialogue: 10,0:17:03.72,0:17:04.65,dialog,,0,0,0,,Nemu?
+Dialogue: 10,0:17:05.04,0:17:06.25,dialog,,0,0,0,,Rupanya kamu ke sini.
+Dialogue: 10,0:17:06.57,0:17:08.99,dialog,,0,0,0,,Kamu lihat siswa\Nyang pakai topeng beruang, tidak?
+Dialogue: 10,0:17:08.99,0:17:11.17,dialog,,0,0,0,,Ya, dia berlari ke arah sana.
+Dialogue: 10,0:17:11.17,0:17:11.91,dialog,,0,0,0,,Sip.
+Dialogue: 10,0:17:12.48,0:17:13.31,dialog,,0,0,0,,Tunggu.
+Dialogue: 10,0:17:13.31,0:17:14.01,dialog,,0,0,0,,Hah?
+Dialogue: 10,0:17:14.31,0:17:16.76,dialog,,0,0,0,,Be-Begini...
+Dialogue: 10,0:17:17.58,0:17:18.96,dialog,,0,0,0,,Manzai yang kemarin...
+Dialogue: 10,0:17:19.85,0:17:22.02,dialog,,0,0,0,,Aku lumayan suka, kok.
+Dialogue: 10,0:17:23.85,0:17:26.00,dialog,,0,0,0,,Aku akan kasih tahu dia nanti.
+Dialogue: 10,0:17:29.98,0:17:31.15,dialog,,0,0,0,,Hei, tunggu!
+Dialogue: 10,0:17:38.51,0:17:40.74,dialog,,0,0,0,,Gudang Ekskul Orkes Tiup?
+Dialogue: 10,0:17:48.95,0:17:49.79,dialog,,0,0,0,,Tidak akan kubiarkan!
+Dialogue: 10,0:17:51.65,0:17:53.08,dialog,,0,0,0,,Dia menembus lantai!
+Dialogue: 10,0:17:53.08,0:17:54.69,dialog,,0,0,0,,Mirip kucing-kucingan tiga dimensi.
+Dialogue: 10,0:17:55.78,0:17:57.05,dialog,,0,0,0,,Miharu, dia ke gedung timur!
+Dialogue: 10,0:17:57.49,0:18:00.05,dialog,,0,0,0,,Aku bisa dengar, kok. Kak Serigala.
+Dialogue: 10,0:18:05.65,0:18:07.13,dialog,,0,0,0,,Kreasi balon?
+Dialogue: 10,0:18:07.91,0:18:13.65,dialog,,0,0,0,,Kalau aku mengayunkan pedang\Ndan hancurkan kerja keras siswa lain...
+Dialogue: 10,0:18:13.94,0:18:15.53,dialog,,0,0,0,,Tentu saja, tidak akan kulakukan!
+Dialogue: 10,0:18:18.11,0:18:20.00,dialog,,0,0,0,,Dia menyerang dari celah seperti itu?!
+Dialogue: 10,0:18:22.41,0:18:26.20,dialog,,0,0,0,,Kau jadi mirip pria cabul kalau berlari\Ndengan pakaian seperti itu.
+Dialogue: 10,0:18:31.50,0:18:32.50,dialog,,0,0,0,,Tunggu!
+Dialogue: 10,0:18:33.63,0:18:35.32,dialog,,0,0,0,,Dia ke atap gedung timur!
+Dialogue: 10,0:18:35.32,0:18:35.99,dialog,,0,0,0,,Sip!
+Dialogue: 10,0:18:47.15,0:18:49.90,dialog,,0,0,0,,Enak saja istirahat di sana!
+Dialogue: 10,0:18:55.08,0:18:55.68,dialog,,0,0,0,,Maaf!
+Dialogue: 10,0:19:01.11,0:19:02.63,dialog,,0,0,0,,Siapa sebenarnya mereka semua?!
+Dialogue: 10,0:19:02.63,0:19:03.80,dialog,,0,0,0,,Hampir saja.
+Dialogue: 10,0:19:05.14,0:19:07.01,dialog,,0,0,0,,Kanshi, kirim gagakmu ke utara.
+Dialogue: 10,0:19:07.01,0:19:09.37,dialog,,0,0,0,,Pojokkan dia ke gedung\Nkelas khusus yang sepi!
+Dialogue: 10,0:19:09.37,0:19:10.45,dialog,,0,0,0,,Siap!
+Dialogue: 10,0:19:20.77,0:19:23.35,dialog,,0,0,0,,Cukup sampai di sana, Pencuri Sihir!
+Dialogue: 10,0:19:24.81,0:19:26.10,dialog,,0,0,0,,Kita di lantai empat,
+Dialogue: 10,0:19:26.58,0:19:28.65,dialog,,0,0,0,,temanku sudah menunggu di bawah.
+Dialogue: 10,0:19:28.65,0:19:30.35,dialog,,0,0,0,,Tidak ada ruangan di balik tembok itu.
+Dialogue: 10,0:19:30.71,0:19:33.48,dialog,,0,0,0,,Sepertinya kerja sama kami\Nsudah mengunggulimu.
+Dialogue: 10,0:19:35.55,0:19:37.86,dialog,,0,0,0,,Lepaskan topeng itu, Kujo!
+Dialogue: 10,0:19:38.34,0:19:39.86,dialog,,0,0,0,,Kamu cari aku?
+Dialogue: 10,0:19:40.21,0:19:40.98,dialog,,0,0,0,,Kujo?
+Dialogue: 10,0:19:40.98,0:19:42.31,dialog,,0,0,0,,Orang ini bukan kamu?
+Dialogue: 10,0:19:42.31,0:19:43.66,dialog,,0,0,0,,Maksudmu?!
+Dialogue: 10,0:19:45.87,0:19:49.33,dialog,,0,0,0,,Hentikan. Kita ada di lantai empat!
+Dialogue: 10,0:19:50.25,0:19:52.00,dialog,,0,0,0,,Dia kabur ke kolam renang, ya?
+Dialogue: 10,0:19:54.55,0:19:55.25,dialog,,0,0,0,,Oke.
+Dialogue: 10,0:19:55.28,0:19:56.81,dialog,,0,0,0,,Mereka tidak tahu identitasku.
+Dialogue: 10,0:19:56.81,0:19:59.13,dialog,,0,0,0,,Aku bisa kabur kalau pergi ke luar.
+Dialogue: 10,0:20:00.31,0:20:02.97,dialog,,0,0,0,,Kenapa ini? Kakiku menembus tanah!
+Dialogue: 10,0:20:02.97,0:20:05.35,dialog,,0,0,0,,Benar juga. Aku menahan napas terlalu lama.
+Dialogue: 10,0:20:05.53,0:20:06.57,dialog,,0,0,0,,Aku bisa tenggelam!
+Dialogue: 10,0:20:06.57,0:20:07.59,dialog,,0,0,0,,Aku harus bernapas...
+Dialogue: 10,0:20:08.71,0:20:10.18,dialog,,0,0,0,,Tidak, tidak bisa!
+Dialogue: 10,0:20:10.18,0:20:12.93,dialog,,0,0,0,,Celaka. Ini gawat, ini gawat!
+Dialogue: 10,0:20:13.90,0:20:16.01,dialog,,0,0,0,,Aku bisa mati...
+Dialogue: 10,0:20:21.61,0:20:22.86,dialog,,0,0,0,,Morihito!
+Dialogue: 10,0:20:25.12,0:20:27.62,dialog,,0,0,0,,Dia sebenarnya siapa, sih?
+Dialogue: 10,0:20:30.51,0:20:33.12,dialog,,0,0,0,,Panitia festival, Hajime?
+Dialogue: 10,0:20:35.25,0:20:39.50,dialog,,0,0,0,,Upacara penutupan Festival Asunaro dimulai!
+Dialogue: 10,0:20:49.05,0:20:53.51,dialog,,0,0,0,,Dia tidak suka rencananya ditolak\Nkarena sihir Nico, ya.
+Dialogue: 10,0:20:53.51,0:20:56.18,dialog,,0,0,0,,Konon, dia juga menaksir Sugiura.
+Dialogue: 10,0:20:56.18,0:20:58.69,dialog,,0,0,0,,Pantas saja dia dendam ke Kak Nico.
+Dialogue: 10,0:20:58.69,0:21:00.30,dialog,,0,0,0,,Lakukan sepuluh putaran lagi!
+Dialogue: 10,0:21:01.46,0:21:03.82,dialog,,0,0,0,,Sihir adalah salah satu bakat\Nyang paling menonjol.
+Dialogue: 10,0:21:04.17,0:21:05.77,dialog,,0,0,0,,Namun, orang dengan bakat itu
+Dialogue: 10,0:21:05.77,0:21:08.40,dialog,,0,0,0,,harus mengemban kewajiban dan kesulitan\Nyang sama besarnya.
+Dialogue: 10,0:21:08.85,0:21:09.91,dialog,,0,0,0,,Aku ingin
+Dialogue: 10,0:21:15.58,0:21:18.59,dialog,,0,0,0,,melindungi Nico yang hidup\Ndengan menerima takdirnya.
+Dialogue: 10,0:21:18.90,0:21:21.31,dialog,,0,0,0,,Kali ini, Nico mendapatkan\Npengalaman yang bagus,
+Dialogue: 10,0:21:21.31,0:21:22.84,dialog,,0,0,0,,aku juga sudah belajar banyak.
+Dialogue: 10,0:21:23.34,0:21:25.59,dialog,,0,0,0,,Semuanya, terima kasih.
+Dialogue: 10,0:21:25.73,0:21:28.24,dialog,,0,0,0,,Nico masih perlu belajar sebagai penyihir.
+Dialogue: 10,0:21:28.59,0:21:30.09,dialog,,0,0,0,,Jadi, kita bukan hanya melindunginya.
+Dialogue: 10,0:21:30.37,0:21:33.48,dialog,,0,0,0,,Kita bukan guard, atau pelindung,
+Dialogue: 10,0:21:34.01,0:21:35.53,dialog,,0,0,0,,tapi orang-orang yang mengawasinya.
+Dialogue: 10,0:21:36.51,0:21:37.52,dialog,,0,0,0,,Seorang "watch".
+Dialogue: 10,0:21:43.34,0:21:44.26,dialog,,0,0,0,,Nico.
+Dialogue: 10,0:21:44.98,0:21:46.26,dialog,,0,0,0,,Moi!
+Dialogue: 10,0:21:47.51,0:21:48.66,dialog,,0,0,0,,Kerja bagus.
+Dialogue: 10,0:21:49.01,0:21:50.08,dialog,,0,0,0,,Kamu sudah berusaha keras.
+Dialogue: 10,0:21:50.31,0:21:50.93,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:21:51.85,0:21:55.25,dialog,,0,0,0,,Nico ikut senang melihat\Nsemua bersenang-senang.
+Dialogue: 10,0:21:56.77,0:21:57.37,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:22:10.07,0:22:10.75,dialog,,0,0,0,,Ayo pergi.
+Dialogue: 10,0:22:12.76,0:22:13.83,dialog,,0,0,0,,Oke.

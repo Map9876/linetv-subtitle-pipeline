@@ -1,0 +1,469 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0,0,0,1
+Style: judul ep,Noto Sans,70,&H00DB2734,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,4,0,3,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.63,0:00:08.50,tanda,,0,0,0,,{\fad(500,0)\an5\bord8\fs100\blur0\pos(958,46)\c&HF6C9C1&\3c&HFFFFFF&}Attack Families
+Dialogue: 0,0:00:05.63,0:00:08.50,tanda,,0,0,0,,{\fad(500,0)\an5\bord4\fs100\blur0\pos(958,46)\c&HF6C9C1&}Attack Families
+Dialogue: 0,0:01:09.29,0:01:13.21,judul ep,,0,0,0,,{\fad(500,0)\an1\blur0\b1\pos(838,792.8)}Sebuah Gim dengan Bagian Pengumpulan Informasi\Nyang Tak Membosankan Adalah Sebuah Mahakarya
+Dialogue: 0,0:01:35.36,0:01:37.36,tanda,,0,0,0,,{\an5\fs75\fax0.1\bord3\c&H594B44&\frz353.7\move(820,386.314,820,453.457,27,1987)\3c&HD9CCC4&}\h\hRuang Praktik 2\h\h
+Dialogue: 0,0:10:04.04,0:10:10.21,tanda,,0,0,0,,{\an5\blur0\fs60\bord2\c&HE8EAEA&\b1\3c&H2F211A&\pos(484.8,38.4)}Konno Erika
+Dialogue: 0,0:10:04.10,0:10:05.48,tanda,,0,0,0,,{\an5\blur0\fs60\bord2\c&HE8EAEA&\b1\3c&H2F211A&\pos(248,915.2)}Tomozaki Fumiya
+Dialogue: 0,0:10:05.48,0:10:06.73,tanda,,0,0,0,,{\an5\blur0\bord1\fs65\pos(960,891)\b1\c&HD5D6D7&\3c&H2A2A2A&}Konno Erika telah muncul!
+Dialogue: 0,0:10:07.48,0:10:08.73,tanda,,0,0,0,,{\an5\blur0\bord1\fs65\pos(960,891)\b1\c&HD5D6D7&\3c&H2A2A2A&}Tomozaki Fumiya hari ini
+Dialogue: 0,0:10:08.98,0:10:10.21,tanda,,0,0,0,,{\an5\bord1\fs65\pos(960,891)\b1\c&HD5D6D7&\3c&H2A2A2A&}tidak bisa langsung melakukannya!
+Dialogue: 0,0:10:11.90,0:10:12.65,tanda,,0,0,0,,{\an5\bord1\fs65\pos(960,891)\b1\c&HD5D6D7&\3c&H2A2A2A&}Tomozaki Fumiya: Izumi, ada waktu sebentar?
+Dialogue: 0,0:10:13.02,0:10:13.78,tanda,,0,0,0,,{\an5\bord1\fs65\pos(960,891)\b1\c&HD5D6D7&\3c&H2A2A2A&}Izumi: Hm? Ada apa?
+Dialogue: 0,0:14:02.21,0:14:03.71,tanda,,0,0,0,,{\an5\bord1\fs65\pos(960,891)\b1\c&HD5D6D7&\3c&H2A2A2A&}Kikuchi Fuuka: Maaf sudah menunggu, Tomozaki.
+Dialogue: 0,0:18:15.07,0:18:17.57,tanda,,0,0,0,,{\an5\blur0\fs80\c&H5C5858&\pos(564,304)}Siswa
+Dialogue: 0,0:18:15.07,0:18:17.57,tanda,,0,0,0,,{\an5\blur0\fs80\c&H5C5858&\pos(562,526)}Bola Basket
+Dialogue: 0,0:18:15.07,0:18:17.57,tanda,,0,0,0,,{\an5\blur0\fs80\c&H5C5858&\pos(1328,308)}Siswi
+Dialogue: 0,0:18:15.07,0:18:17.57,tanda,,0,0,0,,{\an5\blur0\fs80\c&H5C5858&\pos(1358,544)}Sofbol
+Dialogue: 10,0:00:04.65,0:00:06.28,dialog,,0,0,0,,Attack Families!
+Dialogue: 10,0:00:15.37,0:00:16.29,dialog,,0,0,0,,Found!
+Dialogue: 10,0:00:16.29,0:00:17.24,dialog,,0,0,0,,OK.
+Dialogue: 10,0:00:17.24,0:00:19.74,dialog,,0,0,0,,Aku Tomozaki Fumiya.
+Dialogue: 10,0:00:20.14,0:00:23.54,dialog,,0,0,0,,Karena gim video bernama Attack Families,
+Dialogue: 10,0:00:23.96,0:00:27.75,dialog,,0,0,0,,aku berkenalan dengan Hinami Aoi,\Nprotagonis wanita di sekolahku.
+Dialogue: 10,0:00:27.75,0:00:29.38,dialog,,0,0,0,,Selagi menerima pelatihan darinya,
+Dialogue: 10,0:00:29.84,0:00:33.22,dialog,,0,0,0,,aku memutuskan untuk melalui jalan\Nyang bisa mengeluarkanku dari karakter lemah.
+Dialogue: 10,0:00:34.22,0:00:35.84,dialog,,0,0,0,,Menganggap kehidupan sebagai gim,
+Dialogue: 10,0:00:36.12,0:00:39.10,dialog,,0,0,0,,dengan diriku sendiri yang menjadi karakternya\Nmembuatnya berkembang.
+Dialogue: 10,0:00:40.68,0:00:42.60,dialog,,0,0,0,,Arahan dari Hinami sangat keras.
+Dialogue: 10,0:00:42.60,0:00:45.52,dialog,,0,0,0,,Terkadang kami berbeda pendapat,
+Dialogue: 10,0:00:45.77,0:00:46.98,dialog,,0,0,0,,tapi sedikit demi sedikit
+Dialogue: 10,0:00:47.57,0:00:50.83,dialog,,0,0,0,,aku mengerti daya tarik dari gim\Nyang disebut kehidupan.
+Dialogue: 10,0:00:55.82,0:00:57.82,dialog,,0,0,0,,Kejadian banyak hal\Ndi libur musim panas berakhir.
+Dialogue: 10,0:01:00.70,0:01:01.95,dialog,,0,0,0,,Sekali lagi!
+Dialogue: 10,0:01:04.41,0:01:05.96,dialog,,0,0,0,,Sip, maju sini!
+Dialogue: 10,0:01:06.27,0:01:08.96,dialog,,0,0,0,,Besok hari pertama semester kedua.
+Dialogue: 10,0:01:18.51,0:01:19.85,dialog,,0,0,0,,Sip.
+Dialogue: 10,0:01:25.09,0:01:27.02,dialog,,0,0,0,,Kau terlihat lebih baik, ya.
+Dialogue: 10,0:01:27.02,0:01:28.23,dialog,,0,0,0,,Walaupun masih belum seberapa.
+Dialogue: 10,0:01:28.76,0:01:29.81,dialog,,0,0,0,,Ya...
+Dialogue: 10,0:01:35.36,0:01:36.72,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:01:36.72,0:01:39.61,dialog,,0,0,0,,Karena hari ini hari pertama semester kedua,\Nuntuk pertama-tama...
+Dialogue: 10,0:01:41.49,0:01:45.00,dialog,,0,0,0,,Mari kita pastikan beberapa hal\Nsebelum memutuskan kegiatan selanjutnya.
+Dialogue: 10,0:01:45.22,0:01:47.00,dialog,,0,0,0,,Ya, majulah!
+Dialogue: 10,0:01:47.30,0:01:49.25,dialog,,0,0,0,,Tujuan terakhirmu adalah
+Dialogue: 10,0:01:49.48,0:01:52.32,dialog,,0,0,0,,menjadi orang dari kehidupan nyata sepertiku.
+Dialogue: 10,0:01:52.32,0:01:55.21,dialog,,0,0,0,,Sampai bisa mencapai itu,\Nada tujuan level menengah yaitu
+Dialogue: 10,0:01:55.21,0:01:58.26,dialog,,0,0,0,,memiliki pacar sebelum menjadi kelas tiga.
+Dialogue: 10,0:01:58.26,0:01:59.78,dialog,,0,0,0,,Apa kau mengerti?
+Dialogue: 10,0:01:59.78,0:02:03.21,dialog,,0,0,0,,Ya, selama aku tidak berbohong\Nkepada seseorang
+Dialogue: 10,0:02:03.21,0:02:09.27,dialog,,0,0,0,,atau mengatakan perkataan dangkal\Nhanya demi mencapai tujuan itu...
+Dialogue: 10,0:02:10.30,0:02:12.02,dialog,,0,0,0,,aku sama sekali tidak masalah.
+Dialogue: 10,0:02:12.02,0:02:14.78,dialog,,0,0,0,,Bagus.\NKalau begitu, untuk pertama...
+Dialogue: 10,0:02:16.51,0:02:17.39,dialog,,0,0,0,,Ini, ya.
+Dialogue: 10,0:02:18.28,0:02:21.78,dialog,,0,0,0,,Kau akan memulai dengan mengamati\Nhubungan interpersonal di dalam kelas.
+Dialogue: 10,0:02:22.17,0:02:23.82,dialog,,0,0,0,,Membaca situasi dan kondisi di sana,
+Dialogue: 10,0:02:23.82,0:02:27.79,dialog,,0,0,0,,hal itu akan berguna saat kau menghadapi\Nsituasi yang canggung nanti.
+Dialogue: 10,0:02:28.11,0:02:30.67,dialog,,0,0,0,,Biar kukatakan,\Nhal yang paling penting adalah...
+Dialogue: 10,0:02:30.67,0:02:32.67,dialog,,0,0,0,,Tidak apa-apa, aku mengerti.
+Dialogue: 10,0:02:33.47,0:02:37.26,dialog,,0,0,0,,Jika aku menemukan situasi di mana bisa dapatkan\NEXP dengan merasakannya langsung,
+Dialogue: 10,0:02:37.88,0:02:40.22,dialog,,0,0,0,,aku harus bertindak agresif, bukan?
+Dialogue: 10,0:02:42.14,0:02:43.51,dialog,,0,0,0,,Super betul!
+Dialogue: 10,0:02:43.51,0:02:45.57,dialog,,0,0,0,,Keluar juga, super betul.
+Dialogue: 10,0:02:48.48,0:02:49.89,dialog,,0,0,0,,Pagi, Fumiya.
+Dialogue: 10,0:02:51.37,0:02:52.90,dialog,,0,0,0,,Selamat pagi, Mizusawa.
+Dialogue: 10,0:02:53.23,0:02:54.76,dialog,,0,0,0,,Hei, apa kau tahu?
+Dialogue: 10,0:02:55.46,0:02:56.28,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:02:57.85,0:02:58.78,dialog,,0,0,0,,Tentang...
+Dialogue: 10,0:03:01.78,0:03:02.74,dialog,,0,0,0,,Eh?!
+Dialogue: 10,0:03:02.74,0:03:04.24,dialog,,0,0,0,,Nakamura dan Izumi?!
+Dialogue: 10,0:03:05.31,0:03:07.50,dialog,,0,0,0,,Mereka masih merahasiakannya\Ndari yang lain.
+Dialogue: 10,0:03:07.92,0:03:10.87,dialog,,0,0,0,,Begini, Erika itu tertarik dengan Shuuji.
+Dialogue: 10,0:03:11.56,0:03:12.88,dialog,,0,0,0,,Kau tahu, 'kan?
+Dialogue: 10,0:03:13.44,0:03:17.24,dialog,,0,0,0,,Jika ketahuan,\Nposisi Izumi di grup Konno akan rumit.
+Dialogue: 10,0:03:18.32,0:03:19.13,dialog,,0,0,0,,Ya...
+Dialogue: 10,0:03:21.52,0:03:22.50,dialog,,0,0,0,,Pagi.
+Dialogue: 10,0:03:22.50,0:03:24.36,dialog,,0,0,0,,Hei, Takahiro, Guguk.
+Dialogue: 10,0:03:24.36,0:03:24.89,dialog,,0,0,0,,Pagi.
+Dialogue: 10,0:03:25.48,0:03:26.14,dialog,,0,0,0,,Pagi.
+Dialogue: 10,0:03:27.50,0:03:28.51,dialog,,0,0,0,,Pagi...
+Dialogue: 10,0:03:28.51,0:03:30.31,dialog,,0,0,0,,Brain!
+Dialogue: 10,0:03:30.31,0:03:32.01,dialog,,0,0,0,,Lama tidak jumpa!
+Dialogue: 10,0:03:32.01,0:03:34.06,dialog,,0,0,0,,Hei, coba lihat ini.
+Dialogue: 10,0:03:34.06,0:03:37.07,dialog,,0,0,0,,Boneka yang sebelumnya\Nkuberikan sebagai hadiah.
+Dialogue: 10,0:03:37.07,0:03:39.56,dialog,,0,0,0,,Dengan kata lain,\Nbukti dari persahabatan kita!
+Dialogue: 10,0:03:39.56,0:03:41.41,dialog,,0,0,0,,Semua memasangnya di tas.
+Dialogue: 10,0:03:41.41,0:03:43.29,dialog,,0,0,0,,Kompak sekali, 'kan?
+Dialogue: 10,0:03:43.29,0:03:46.00,dialog,,0,0,0,,Ayo!\NCoba pasang di tasmu juga, deh, Brain.
+Dialogue: 10,0:03:46.00,0:03:48.58,dialog,,0,0,0,,Kau bisa kompak dengan kami, lo.
+Dialogue: 10,0:03:48.58,0:03:50.83,dialog,,0,0,0,,Tidak, aku akan menahan diri untuk itu.
+Dialogue: 10,0:03:52.53,0:03:53.83,dialog,,0,0,0,,Aku ditolak.
+Dialogue: 10,0:03:53.83,0:03:55.98,dialog,,0,0,0,,Tama! Aku terkejut.
+Dialogue: 10,0:03:55.98,0:03:57.59,dialog,,0,0,0,,Hei, Minmi!
+Dialogue: 10,0:03:57.59,0:03:59.47,dialog,,0,0,0,,Jangan seenaknya memeluk orang!
+Dialogue: 10,0:03:59.47,0:04:02.09,dialog,,0,0,0,,Hibur aku yang menyedihkan ini.
+Dialogue: 10,0:04:02.09,0:04:04.60,dialog,,0,0,0,,Jangan mencium bau tubuh orang lain!
+Dialogue: 10,0:04:08.77,0:04:10.86,dialog,,0,0,0,,Pagi, Kikuchi.
+Dialogue: 10,0:04:10.86,0:04:13.60,dialog,,0,0,0,,Selama pagi, Tomozaki.
+Dialogue: 10,0:04:16.59,0:04:18.19,dialog,,0,0,0,,Pagi, Tomozaki.
+Dialogue: 10,0:04:19.23,0:04:21.23,dialog,,0,0,0,,Oh, Izumi, lama tidak bertemu.
+Dialogue: 10,0:04:21.23,0:04:22.11,dialog,,0,0,0,,Betul.
+Dialogue: 10,0:04:22.11,0:04:24.00,dialog,,0,0,0,,Katanya semuanya berjalan lancar, ya?
+Dialogue: 10,0:04:24.00,0:04:24.99,dialog,,0,0,0,,Dengan Nakamura.
+Dialogue: 10,0:04:24.99,0:04:25.80,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:04:25.80,0:04:28.59,dialog,,0,0,0,,Yah, begitulah...
+Dialogue: 10,0:04:34.90,0:04:35.88,dialog,,0,0,0,,Hari ini...
+Dialogue: 10,0:04:35.88,0:04:41.07,dialog,,0,0,0,,Aku ingin memutuskan satu siswi dan satu siswa\Nsebagai kapten untuk turnamen olahraga bola.
+Dialogue: 10,0:04:41.07,0:04:44.63,dialog,,0,0,0,,Setelah itu pilih satu cabang\Nberdasarkan gender.
+Dialogue: 10,0:04:44.63,0:04:49.26,dialog,,0,0,0,,Tugas kapten adalah memutuskan\Nmau mengikuti cabang apa.
+Dialogue: 10,0:04:49.73,0:04:52.02,dialog,,0,0,0,,Apakah ada yang ingin mengajukan diri?
+Dialogue: 10,0:04:52.02,0:04:54.29,dialog,,0,0,0,,Saya ingin!
+Dialogue: 10,0:04:54.29,0:04:57.01,dialog,,0,0,0,,Apa tidak apa-apa jika itu Takei?
+Dialogue: 10,0:04:57.01,0:04:59.42,dialog,,0,0,0,,Apa kau bisa memikirkan strategi\Ndan semacamnya?
+Dialogue: 10,0:04:59.42,0:05:00.86,dialog,,0,0,0,,Jangan khawatir!
+Dialogue: 10,0:05:00.86,0:05:02.36,dialog,,0,0,0,,Cabang olahraganya sepak bola, ya?
+Dialogue: 10,0:05:02.37,0:05:05.53,dialog,,0,0,0,,Karena aku anggota Klub Sepak Bola,\Npembagian tugas dan lain-lain sudah mantap!
+Dialogue: 10,0:05:05.53,0:05:06.42,dialog,,0,0,0,,Takei!
+Dialogue: 10,0:05:07.64,0:05:11.79,dialog,,0,0,0,,Tahun lalu, kau menjadi kapten Klub Sepak Bola\Ndan langsung kalah, bukan?
+Dialogue: 10,0:05:12.57,0:05:14.71,dialog,,0,0,0,,Kau mengingatnya, ya, Shuuji!
+Dialogue: 10,0:05:18.46,0:05:22.09,dialog,,0,0,0,,Baiklah, untuk siswa diwakilkan\Noleh Takei, ya.
+Dialogue: 10,0:05:22.36,0:05:23.68,dialog,,0,0,0,,Bagaimana dengan pihak siswi?
+Dialogue: 10,0:05:24.18,0:05:25.64,dialog,,0,0,0,,Adakah yang ingin mengajukan diri?
+Dialogue: 10,0:05:25.64,0:05:28.17,dialog,,0,0,0,,Aoi, apa kau tidak mau?
+Dialogue: 10,0:05:29.53,0:05:33.31,dialog,,0,0,0,,Aku punya tugas sebagai ketua OSIS,\Njadi mustahil.
+Dialogue: 10,0:05:33.31,0:05:35.04,dialog,,0,0,0,,Serius, nih?
+Dialogue: 10,0:05:35.04,0:05:35.95,dialog,,0,0,0,,Tak usah dipikirkan.
+Dialogue: 10,0:05:36.75,0:05:39.05,dialog,,0,0,0,,Semuanya tidak mau mengajukan diri\Nkalau denganmu.
+Dialogue: 10,0:05:39.05,0:05:39.84,dialog,,0,0,0,,Eh?!
+Dialogue: 10,0:05:39.84,0:05:41.23,dialog,,0,0,0,,Apa benar seperti itu?!
+Dialogue: 10,0:05:42.74,0:05:44.27,dialog,,0,0,0,,Kasihan sekali!
+Dialogue: 10,0:05:45.12,0:05:46.74,dialog,,0,0,0,,Yuzu saja tidak apa-apa, 'kan?
+Dialogue: 10,0:05:46.74,0:05:48.86,dialog,,0,0,0,,Eh? Aku?
+Dialogue: 10,0:05:48.86,0:05:51.58,dialog,,0,0,0,,Kau jadi kapten\Nsaat kelas satu dulu, bukan?
+Dialogue: 10,0:05:51.58,0:05:53.62,dialog,,0,0,0,,Ah, eng...
+Dialogue: 10,0:05:53.62,0:05:55.20,dialog,,0,0,0,,Tetapi aku...
+Dialogue: 10,0:05:58.53,0:06:01.46,dialog,,0,0,0,,Untuk tahun ini, agak...
+Dialogue: 10,0:06:05.97,0:06:07.47,dialog,,0,0,0,,Ya, terserah, sih.
+Dialogue: 10,0:06:11.55,0:06:13.47,dialog,,0,0,0,,Kalau begitu,
+Dialogue: 10,0:06:13.47,0:06:15.34,dialog,,0,0,0,,bagaimana kalau Hirabayashi saja?
+Dialogue: 10,0:06:15.34,0:06:16.02,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:06:16.02,0:06:18.12,dialog,,0,0,0,,Kau sangat pintar\Nuntuk mempersiapkan sesuatu, 'kan?
+Dialogue: 10,0:06:18.12,0:06:20.35,dialog,,0,0,0,,Memang benar kau seperti persiapan.
+Dialogue: 10,0:06:21.44,0:06:22.86,dialog,,0,0,0,,"Seperti persiapan" itu apa?
+Dialogue: 10,0:06:23.16,0:06:26.61,dialog,,0,0,0,,Kami sangat terbantu\Njika kau mau melakukan peran kapten,
+Dialogue: 10,0:06:26.61,0:06:28.61,dialog,,0,0,0,,Hirabayashi.
+Dialogue: 10,0:06:32.97,0:06:37.15,dialog,,0,0,0,,Aku yang sekarang, tidak punya kekuatan\Nuntuk melakukan sesuatu terhadap situasi ini.
+Dialogue: 10,0:06:37.56,0:06:39.25,dialog,,0,0,0,,Jika aku asal berbicara,
+Dialogue: 10,0:06:39.25,0:06:43.63,dialog,,0,0,0,,mungkin saja bakal membuat posisi Hirabayashi\Nke dalam posisi yang lebih merepotkan.
+Dialogue: 10,0:06:43.63,0:06:45.25,dialog,,0,0,0,,Bagaimana jadinya,
+Dialogue: 10,0:06:45.25,0:06:46.69,dialog,,0,0,0,,Hirabayashi?
+Dialogue: 10,0:06:48.45,0:06:50.76,dialog,,0,0,0,,Kalau begitu...
+Dialogue: 10,0:06:51.78,0:06:53.76,dialog,,0,0,0,,Aku akan melakukannya...
+Dialogue: 10,0:06:53.76,0:06:59.24,dialog,,0,0,0,,Hirabayashi, ini bukan sesuatu\Nyang harus dilakukan secara terpaksa, lo.
+Dialogue: 10,0:06:59.48,0:07:02.82,dialog,,0,0,0,,Eng, ya. Saya tidak masalah.
+Dialogue: 10,0:07:03.68,0:07:04.90,dialog,,0,0,0,,Apa begitu?
+Dialogue: 10,0:07:04.90,0:07:08.18,dialog,,0,0,0,,Permasalahan kelompok memang sulit.
+Dialogue: 10,0:07:08.18,0:07:11.53,dialog,,0,0,0,,Setelah ini Izumi murung seharian.
+Dialogue: 10,0:07:11.82,0:07:17.10,dialog,,0,0,0,,Mungkin dia merasa bersalah karena\Nsudah menolak menjadi kapten
+Dialogue: 10,0:07:17.10,0:07:18.99,dialog,,0,0,0,,dan Hirabayashi yang menjadi korbannya.
+Dialogue: 10,0:07:29.76,0:07:32.74,dialog,,0,0,0,,Hari pertama semester kedua\Nbanyak sekali hal terjadi.
+Dialogue: 10,0:07:33.22,0:07:36.60,dialog,,0,0,0,,Pagi hari, aku rapat rahasia\Ndengan protagonis wanita di sekolah.
+Dialogue: 10,0:07:36.60,0:07:40.35,dialog,,0,0,0,,Saat di kelas, aku mengobrol biasa\Ndengan para teman perempuan.
+Dialogue: 10,0:07:40.99,0:07:44.22,dialog,,0,0,0,,Setelah pulang sekolah, aku bermain\Ndengan teman laki-laki dari kehidupan nyata
+Dialogue: 10,0:07:44.22,0:07:46.11,dialog,,0,0,0,,saling jail satu sama lain.
+Dialogue: 10,0:07:48.74,0:07:53.32,dialog,,0,0,0,,Perubahan yang tidak pernah terbayangkan\Ndariku beberapa bulan lalu.
+Dialogue: 10,0:07:53.70,0:07:58.05,dialog,,0,0,0,,Tetapi semua itu bukan karena aku\Nterlahir kembali atau menggunakan cheat.
+Dialogue: 10,0:07:58.05,0:08:03.46,dialog,,0,0,0,,Aku hanya berusaha berjalan\Nsatu langkah ke depan setiap hari.
+Dialogue: 10,0:08:04.22,0:08:04.96,dialog,,0,0,0,,Tetapi...
+Dialogue: 10,0:08:05.60,0:08:06.84,dialog,,0,0,0,,Jika seperti itu,
+Dialogue: 10,0:08:07.39,0:08:08.34,dialog,,0,0,0,,dia...
+Dialogue: 10,0:08:08.34,0:08:14.34,dialog,,0,0,0,,Sejak kapan dan sekeras apa Hinami Aoi\Nsudah berusaha, ya?
+Dialogue: 10,0:08:15.07,0:08:17.38,dialog,,0,0,0,,Dia sama seperti aku yang hanya
+Dialogue: 10,0:08:17.38,0:08:21.35,dialog,,0,0,0,,berusaha keras terus-menerus sampai bisa\Ndi posisi yang sekarang.
+Dialogue: 10,0:08:21.85,0:08:27.36,dialog,,0,0,0,,Namun, aku dan Hinami memiliki satu hal besar\Nyang menurutku berbeda.
+Dialogue: 10,0:08:27.96,0:08:30.36,dialog,,0,0,0,,Aku memiliki proses yang menyenangkan
+Dialogue: 10,0:08:30.69,0:08:33.11,dialog,,0,0,0,,dan menjalaninya dengan gembira.
+Dialogue: 10,0:08:33.49,0:08:38.03,dialog,,0,0,0,,Tetapi dia, seperti hanya memikirkan\Nbagaimana untuk melangkah ke depan.
+Dialogue: 10,0:08:38.03,0:08:42.41,dialog,,0,0,0,,Tatapannya tertuju jauh di depan\Ndan hanya berusaha berjalan ke tujuan.
+Dialogue: 10,0:08:43.62,0:08:47.84,dialog,,0,0,0,,Entah mengapa dia berusaha\Nmelangkah maju terus seperti itu.
+Dialogue: 10,0:08:51.29,0:08:55.13,dialog,,0,0,0,,Suasana adalah standar benar atau salahnya\Ndalam suatu kelompok.
+Dialogue: 10,0:08:55.84,0:09:01.35,dialog,,0,0,0,,Konno Erika menggunakan suasana\N"bersikap polos adalah kejahatan".
+Dialogue: 10,0:09:01.35,0:09:04.35,dialog,,0,0,0,,Memasang label rendah kepada Hirabayashi
+Dialogue: 10,0:09:05.15,0:09:08.36,dialog,,0,0,0,,dan membuatnya mengerjakan\Npekerjaan yang menyusahkan, ya?
+Dialogue: 10,0:09:08.36,0:09:09.55,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:09:09.55,0:09:12.36,dialog,,0,0,0,,Mengendalikan suasana\Ndalam kelompok seperti itu...
+Dialogue: 10,0:09:13.49,0:09:16.61,dialog,,0,0,0,,skill yang diperlukan untuk mencapai\Nkehidupan orang nyata.
+Dialogue: 10,0:09:16.61,0:09:19.37,dialog,,0,0,0,,Dari situ, tujuan kecil untukmu\Nkali ini adalah
+Dialogue: 10,0:09:19.69,0:09:23.12,dialog,,0,0,0,,membuat Konno Erika antusias\Ndalam turnamen olahraga bola kali ini!
+Dialogue: 10,0:09:24.06,0:09:25.36,dialog,,0,0,0,,Tunggu sebentar.
+Dialogue: 10,0:09:25.36,0:09:27.83,dialog,,0,0,0,,Membuat dia antusias itu mustahil, bukan?
+Dialogue: 10,0:09:28.04,0:09:31.36,dialog,,0,0,0,,Maka dari itu diperlukan percobaan.
+Dialogue: 10,0:09:31.36,0:09:36.59,dialog,,0,0,0,,Ini merupakan kesempatan untuk\Nmelatih skill interpersonalmu.
+Dialogue: 10,0:09:37.32,0:09:38.88,dialog,,0,0,0,,Dari banyak tugas yang kuberikan
+Dialogue: 10,0:09:38.88,0:09:41.10,dialog,,0,0,0,,mungkin tugas ini yang paling mirip\Nseperti dalam gim.
+Dialogue: 10,0:09:41.10,0:09:43.10,dialog,,0,0,0,,Seperti dalam gim?
+Dialogue: 10,0:09:44.89,0:09:46.48,dialog,,0,0,0,,Begitu, ya.
+Dialogue: 10,0:09:46.48,0:09:48.10,dialog,,0,0,0,,Tugas kali ini adalah...
+Dialogue: 10,0:09:48.38,0:09:50.36,dialog,,0,0,0,,RPG, ya.
+Dialogue: 10,0:09:51.86,0:09:53.74,dialog,,0,0,0,,Seperti yang diharapkan dari nanashi.
+Dialogue: 10,0:09:57.71,0:10:00.45,dialog,,0,0,0,,Hal yang perlu dilakukan\Npertama kali di RPG adalah
+Dialogue: 10,0:10:00.45,0:10:03.20,dialog,,0,0,0,,mengumpulkan informasi di kota.
+Dialogue: 10,0:10:03.97,0:10:05.00,dialog,,0,0,0,,{\an2\pos(960,845)}Dengan kata lain,
+Dialogue: 10,0:10:05.00,0:10:08.09,dialog,,0,0,0,,{\an2\pos(960,845)}jika Konno Erika adalah bos dungeon,
+Dialogue: 10,0:10:08.09,0:10:12.36,dialog,,0,0,0,,{\an2\pos(960,845)}aku harus mencari tahu dari orang-orang\Ntentang kelemahan dan cara mengalahkannya.
+Dialogue: 10,0:10:14.42,0:10:17.23,dialog,,0,0,0,,Tiba-tiba hal yang seperti dalam gim\Nkeluar banyak.
+Dialogue: 10,0:10:19.53,0:10:22.17,dialog,,0,0,0,,Erika benar-benar tidak antusias, ya.
+Dialogue: 10,0:10:22.17,0:10:23.39,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:10:23.39,0:10:26.09,dialog,,0,0,0,,Hirabayashi juga sepertinya kesusahan,
+Dialogue: 10,0:10:26.09,0:10:28.64,dialog,,0,0,0,,dia tidak terlihat pintar\Nmenjadi seorang kapten juga, sih.
+Dialogue: 10,0:10:28.83,0:10:31.64,dialog,,0,0,0,,Menurutmu bagaimana cara\Nmembuat Konno menjadi antusias?
+Dialogue: 10,0:10:31.64,0:10:34.08,dialog,,0,0,0,,Seperti itu sulit.
+Dialogue: 10,0:10:34.08,0:10:36.53,dialog,,0,0,0,,Omong-omong,\Nkenapa kau bertanya seperti itu?
+Dialogue: 10,0:10:36.53,0:10:38.12,dialog,,0,0,0,,Ah, tidak.
+Dialogue: 10,0:10:38.12,0:10:41.89,dialog,,0,0,0,,Aku hanya berpikir\Nuntuk sedikit membantu Hirabayashi.
+Dialogue: 10,0:10:42.33,0:10:45.32,dialog,,0,0,0,,Kalau bisa, aku ingin kita bersenang-senang\Ndi turnamen olahraga bola.
+Dialogue: 10,0:10:46.54,0:10:47.66,dialog,,0,0,0,,Aku mengerti!
+Dialogue: 10,0:10:47.66,0:10:50.71,dialog,,0,0,0,,Aku juga orang yang mau menikmati\Nsekuat tenaga saat turnamen olahraga bola
+Dialogue: 10,0:10:50.71,0:10:52.97,dialog,,0,0,0,,atau seperti saat festival budaya\Ndan lainnya.
+Dialogue: 10,0:10:52.97,0:10:55.38,dialog,,0,0,0,,Maka dari itu, aku sempat berpikir
+Dialogue: 10,0:10:55.38,0:10:57.89,dialog,,0,0,0,,bagaimana caranya\Nuntuk mengubah sikap dingin Erika.
+Dialogue: 10,0:10:57.89,0:11:00.86,dialog,,0,0,0,,Aku memang akrab dengan Erika,
+Dialogue: 10,0:11:00.86,0:11:05.93,dialog,,0,0,0,,tapi Shuuji sama sekali tidak bisa memberikan\Nnasihat untuk hal semacam ini.
+Dialogue: 10,0:11:05.93,0:11:08.43,dialog,,0,0,0,,Ah, begitu, ya?
+Dialogue: 10,0:11:10.44,0:11:13.44,dialog,,0,0,0,,Cara untuk membuat Erika antusias, ya?
+Dialogue: 10,0:11:13.73,0:11:16.05,dialog,,0,0,0,,Karena dia sangat bawel\Ndengan pakaian dan mode,
+Dialogue: 10,0:11:16.05,0:11:19.95,dialog,,0,0,0,,jika menang bisa mendapatkan kosmetik mahal,\Nmungkin dia akan antusias...
+Dialogue: 10,0:11:19.95,0:11:22.57,dialog,,0,0,0,,Yah, kalau itu mungkin tidak bisa...
+Dialogue: 10,0:11:23.11,0:11:25.77,dialog,,0,0,0,,Jika turnamennya adalah sofbol,\Nmungkin dia akan sedikit antusias.
+Dialogue: 10,0:11:25.77,0:11:28.75,dialog,,0,0,0,,Karena waktu SD dulu,\NErika seorang penggila bisbol.
+Dialogue: 10,0:11:30.27,0:11:32.46,dialog,,0,0,0,,Konno seorang penggila bisbol?
+Dialogue: 10,0:11:33.10,0:11:34.46,dialog,,0,0,0,,Begitu rupanya.
+Dialogue: 10,0:11:48.13,0:11:50.85,dialog,,0,0,0,,Tomozaki, terima kasih atas kerja kerasnya.
+Dialogue: 10,0:11:51.25,0:11:53.10,dialog,,0,0,0,,Apa Narita juga sedang istirahat?
+Dialogue: 10,0:11:54.20,0:11:56.21,dialog,,0,0,0,,Kau bisa panggil aku "Gumi" saja.
+Dialogue: 10,0:11:56.21,0:11:58.11,dialog,,0,0,0,,Hup.
+Dialogue: 10,0:11:58.11,0:12:00.04,dialog,,0,0,0,,Dia adalah Narita Tsugumi.
+Dialogue: 10,0:12:00.04,0:12:01.56,dialog,,0,0,0,,Dia satu tahun lebih muda dariku,
+Dialogue: 10,0:12:01.56,0:12:03.87,dialog,,0,0,0,,tapi di tempat kerja paruh waktu ini,\Ndia adalah seniorku.
+Dialogue: 10,0:12:03.87,0:12:06.63,dialog,,0,0,0,,Aku baru saja selesai dan merasa lelah,
+Dialogue: 10,0:12:06.63,0:12:10.50,dialog,,0,0,0,,mau istirahat sebentar dulu.
+Dialogue: 10,0:12:11.48,0:12:14.25,dialog,,0,0,0,,Kau selalu terlihat kelelahan, ya.
+Dialogue: 10,0:12:14.49,0:12:16.26,dialog,,0,0,0,,Kau benar.
+Dialogue: 10,0:12:16.26,0:12:19.69,dialog,,0,0,0,,Karena tidak suka kalau kelelahan,\Nsebisa mungkin aku tidak ingin bergerak.
+Dialogue: 10,0:12:19.69,0:12:21.26,dialog,,0,0,0,,Itu yang kupikirkan.
+Dialogue: 10,0:12:21.26,0:12:23.50,dialog,,0,0,0,,Tidak, karena ini kerja paruh waktu,\Nkau harus bekerja!
+Dialogue: 10,0:12:23.50,0:12:24.91,dialog,,0,0,0,,Eh...
+Dialogue: 10,0:12:24.91,0:12:28.61,dialog,,0,0,0,,Apa kau tidak pernah berpikir ingin\Nmendapatkan uang tapi dengan senang-senang?
+Dialogue: 10,0:12:28.61,0:12:31.55,dialog,,0,0,0,,Tidak perlu berusaha, tidak perlu berjalan,\Ntidak perlu kelelahan,
+Dialogue: 10,0:12:31.55,0:12:33.31,dialog,,0,0,0,,selalu beristirahat.
+Dialogue: 10,0:12:33.31,0:12:37.02,dialog,,0,0,0,,Itu adalah kepercayaanku.
+Dialogue: 10,0:12:37.02,0:12:42.28,dialog,,0,0,0,,Namaku Gumi seorang alien pemalas\Nyang datang dari planet malas, salam kenal.
+Dialogue: 10,0:12:43.81,0:12:45.93,dialog,,0,0,0,,Dengan kata lain...
+Dialogue: 10,0:12:45.93,0:12:48.70,dialog,,0,0,0,,Dalam turnamen olahraga bola pun,\Nkau akan malas-malasan?
+Dialogue: 10,0:12:48.70,0:12:50.95,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:12:50.95,0:12:52.71,dialog,,0,0,0,,Begitu, ya.
+Dialogue: 10,0:12:53.47,0:12:58.29,dialog,,0,0,0,,Dengan kata lain, dia adalah orang yang memiliki\Natribut yang hampir sama dengan Konno Erika.
+Dialogue: 10,0:12:58.91,0:13:01.92,dialog,,0,0,0,,Begini, ada sesuatu\Nyang ingin kudiskusikan denganmu.
+Dialogue: 10,0:13:03.15,0:13:05.63,dialog,,0,0,0,,Itu merupakan hal yang menyulitkan, ya.
+Dialogue: 10,0:13:05.63,0:13:09.55,dialog,,0,0,0,,Orang bernama Hirabayashi itu\Nsudah ditandai oleh Erika.
+Dialogue: 10,0:13:09.55,0:13:11.31,dialog,,0,0,0,,Jadi memang seperti itu, ya.
+Dialogue: 10,0:13:11.52,0:13:15.49,dialog,,0,0,0,,Di saat Hirabayashi ditetapkan\Nmenjadi kapten,
+Dialogue: 10,0:13:15.49,0:13:18.20,dialog,,0,0,0,,Erika sudah berniat\Ntidak ingin ikut terlibat dengan hal itu.
+Dialogue: 10,0:13:18.20,0:13:20.07,dialog,,0,0,0,,Selama tak ada hal\Nyang membuat dia terdesak.
+Dialogue: 10,0:13:20.44,0:13:22.68,dialog,,0,0,0,,Contohnya seperti apa?
+Dialogue: 10,0:13:22.68,0:13:24.32,dialog,,0,0,0,,Ini berlaku sama untukku juga.
+Dialogue: 10,0:13:24.32,0:13:26.72,dialog,,0,0,0,,Yang paling penting itu\Nadalah kinerja biaya.
+Dialogue: 10,0:13:26.72,0:13:28.66,dialog,,0,0,0,,Kinerja biaya dalam berusaha.
+Dialogue: 10,0:13:28.66,0:13:30.29,dialog,,0,0,0,,Begitu.
+Dialogue: 10,0:13:30.29,0:13:32.91,dialog,,0,0,0,,Dengan begitu Konno Erika juga sama...
+Dialogue: 10,0:13:32.91,0:13:34.49,dialog,,0,0,0,,Betul, betul.
+Dialogue: 10,0:13:34.49,0:13:38.42,dialog,,0,0,0,,Kinerja biaya yang bagus. Jika keinginan bisa\Ndipenuhi, dia akan mulai berniat lakukan sesuatu.
+Dialogue: 10,0:13:38.42,0:13:42.42,dialog,,0,0,0,,Itu adalah ekologi dari alien pemalas.
+Dialogue: 10,0:13:42.42,0:13:45.42,dialog,,0,0,0,,Kinerja biaya dalam berusaha, ya?
+Dialogue: 10,0:13:50.27,0:13:52.93,dialog,,0,0,0,,Orang selanjutnya yang harus kuajak bicara
+Dialogue: 10,0:13:53.33,0:13:54.51,dialog,,0,0,0,,adalah Kikuchi.
+Dialogue: 10,0:13:55.68,0:14:00.78,dialog,,0,0,0,,Dia orang yang tidak mencolok di kelas,\Ntapi dia bisa menulis novelnya sendiri.
+Dialogue: 10,0:14:00.78,0:14:03.69,dialog,,0,0,0,,{\an2\pos(960,845)}Kurasa dia punya kemampuan yang hebat\Ndalam memperhatikan orang lain.
+Dialogue: 10,0:14:04.14,0:14:05.77,dialog,,0,0,0,,Maaf.
+Dialogue: 10,0:14:05.77,0:14:07.47,dialog,,0,0,0,,Sudah tiba-tiba menghubungimu.
+Dialogue: 10,0:14:07.47,0:14:08.59,dialog,,0,0,0,,Ah, tidak.
+Dialogue: 10,0:14:08.59,0:14:11.58,dialog,,0,0,0,,Aku juga kebetulan baru selesai\Ndengan pekerjaan paruh waktuku.
+Dialogue: 10,0:14:11.84,0:14:14.33,dialog,,0,0,0,,Aku senang kau sudah mengajakku bertemu.
+Dialogue: 10,0:14:20.37,0:14:22.14,dialog,,0,0,0,,Konno, ya?
+Dialogue: 10,0:14:22.14,0:14:22.84,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:14:23.08,0:14:26.09,dialog,,0,0,0,,Dari sudut pandangmu,\Ndia itu orang seperti apa?
+Dialogue: 10,0:14:26.09,0:14:29.61,dialog,,0,0,0,,Orang seperti apa itu... sedikit sulit, ya.
+Dialogue: 10,0:14:29.61,0:14:31.84,dialog,,0,0,0,,Ah, bagaimana, ya?
+Dialogue: 10,0:14:31.84,0:14:34.72,dialog,,0,0,0,,Ini berhubungan\Ndengan turnamen olahraga bola,
+Dialogue: 10,0:14:34.72,0:14:37.15,dialog,,0,0,0,,apa kau tidak merasa\Ndia sama sekali tidak antusias?
+Dialogue: 10,0:14:37.15,0:14:41.36,dialog,,0,0,0,,Lalu waktu Konno memutuskan untuk berusaha itu\Ndi waktu seperti apa?
+Dialogue: 10,0:14:41.36,0:14:44.10,dialog,,0,0,0,,Alasan Konno untuk berusaha...
+Dialogue: 10,0:14:46.91,0:14:51.62,dialog,,0,0,0,,Mungkin cara bicaraku sekarang\Nakan terdengar sedikit tidak indah.
+Dialogue: 10,0:14:52.19,0:14:57.58,dialog,,0,0,0,,Kupikir alasan dia berusaha itu\Nuntuk tidak dilihat lebih rendah oleh orang lain.
+Dialogue: 10,0:14:57.58,0:15:00.33,dialog,,0,0,0,,Tidak ingin dilihat lebih rendah, ya?
+Dialogue: 10,0:15:01.30,0:15:02.33,dialog,,0,0,0,,Ya...
+Dialogue: 10,0:15:04.40,0:15:05.71,dialog,,0,0,0,,Tetapi kalau begitu...
+Dialogue: 10,0:15:05.71,0:15:08.67,dialog,,0,0,0,,Kenapa dia tidak berusaha\Ndalam turnamen olahraga bola?
+Dialogue: 10,0:15:08.67,0:15:13.85,dialog,,0,0,0,,Itu karena jika meremehkan terlebih dahulu\Ntentang turnamen olahraga bola,
+Dialogue: 10,0:15:14.19,0:15:17.10,dialog,,0,0,0,,kalah atau menang tidak akan\Ndipandang rendah oleh orang lain,
+Dialogue: 10,0:15:17.10,0:15:19.10,dialog,,0,0,0,,kupikir seperti itu.
+Dialogue: 10,0:15:19.45,0:15:20.73,dialog,,0,0,0,,Begitu rupanya.
+Dialogue: 10,0:15:24.08,0:15:25.61,dialog,,0,0,0,,Ah, tapi...
+Dialogue: 10,0:15:26.10,0:15:31.40,dialog,,0,0,0,,Kupikir Konno memiliki sisi yang\Nmenghargai temannya dan memiliki sisi jujur,
+Dialogue: 10,0:15:31.40,0:15:33.58,dialog,,0,0,0,,karenanya aku tidak berpikir\Ndia orang sejahat itu.
+Dialogue: 10,0:15:34.11,0:15:34.62,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:15:36.49,0:15:39.93,dialog,,0,0,0,,Jika aku menyimpulkan informasi\Nyang sudah kukumpulkan, seperti ini.
+Dialogue: 10,0:15:39.93,0:15:43.54,dialog,,0,0,0,,Untuk membuat Konno Erika antusias,\Npertama-tama...
+Dialogue: 10,0:15:44.38,0:15:46.38,dialog,,0,0,0,,Cabang olahraga siswi harus sofbol.
+Dialogue: 10,0:15:46.93,0:15:47.71,dialog,,0,0,0,,Kemudian,
+Dialogue: 10,0:15:48.63,0:15:52.26,dialog,,0,0,0,,dengan bentuk kinerja biayanya\Nyang harus bagus.
+Dialogue: 10,0:15:52.26,0:15:56.51,dialog,,0,0,0,,Merangsang keinginan\Nuntuk tidak dipandang rendah.
+Dialogue: 10,0:15:56.51,0:15:59.27,dialog,,0,0,0,,Kemudian yang akan kubutuhkan\Nselanjutnya adalah
+Dialogue: 10,0:15:59.27,0:16:03.02,dialog,,0,0,0,,mencari "key item" yang bisa\Nmengeksploitasi kelemahan itu.
+Dialogue: 10,0:16:04.16,0:16:04.90,dialog,,0,0,0,,Kalau begitu
+Dialogue: 10,0:16:05.22,0:16:08.50,dialog,,0,0,0,,pilihan pertama para siswa\Njatuh kepada basket!
+Dialogue: 10,0:16:08.50,0:16:11.61,dialog,,0,0,0,,Padahal mending sepak bola,\Ntapi apa boleh buat.
+Dialogue: 10,0:16:11.61,0:16:12.86,dialog,,0,0,0,,Takei!
+Dialogue: 10,0:16:13.22,0:16:15.37,dialog,,0,0,0,,Apa kau bisa melakukan\Npembagian tugas basket?
+Dialogue: 10,0:16:15.37,0:16:18.20,dialog,,0,0,0,,Jangan khawatir!\NKarena aku sudah mempelajarinya lewat komik!
+Dialogue: 10,0:16:19.20,0:16:20.70,dialog,,0,0,0,,Itu, sih, bikin khawatir!
+Dialogue: 10,0:16:22.60,0:16:24.85,dialog,,0,0,0,,Baik, selanjutnya tim siswi.
+Dialogue: 10,0:16:25.44,0:16:27.34,dialog,,0,0,0,,Ah, eng...
+Dialogue: 10,0:16:27.68,0:16:29.46,dialog,,0,0,0,,Kalau begitu,
+Dialogue: 10,0:16:29.78,0:16:32.97,dialog,,0,0,0,,aku ingin memutuskan\Npilihan cabang olahraga siswi.
+Dialogue: 10,0:16:33.44,0:16:33.97,dialog,,0,0,0,,Baik!
+Dialogue: 10,0:16:34.19,0:16:36.52,dialog,,0,0,0,,Aku ingin memilih basket.
+Dialogue: 10,0:16:36.52,0:16:39.47,dialog,,0,0,0,,Jika ada aku dan Aoi\Nsudah dijamin akan menjadi juara!
+Dialogue: 10,0:16:39.86,0:16:41.10,dialog,,0,0,0,,Benar?
+Dialogue: 10,0:16:41.49,0:16:43.16,dialog,,0,0,0,,Basket, ya.
+Dialogue: 10,0:16:43.54,0:16:45.35,dialog,,0,0,0,,Apakah ada yang mempunyai pilihan lain?
+Dialogue: 10,0:16:45.35,0:16:46.99,dialog,,0,0,0,,Gawat.
+Dialogue: 10,0:16:46.99,0:16:49.58,dialog,,0,0,0,,Jika terus begini, tidak akan jadi sofbol.
+Dialogue: 10,0:16:51.40,0:16:52.11,dialog,,0,0,0,,Baik!
+Dialogue: 10,0:16:53.57,0:16:55.57,dialog,,0,0,0,,Aku ingin main voli.
+Dialogue: 10,0:16:57.07,0:16:58.33,dialog,,0,0,0,,Voli, ya.
+Dialogue: 10,0:16:58.89,0:17:01.33,dialog,,0,0,0,,Yang mana yang harus kita jadikan\Npilihan utama?
+Dialogue: 10,0:17:02.56,0:17:05.83,dialog,,0,0,0,,Kalau aku ingin sofbol...
+Dialogue: 10,0:17:06.25,0:17:07.83,dialog,,0,0,0,,Sofbol, ya.
+Dialogue: 10,0:17:08.10,0:17:10.84,dialog,,0,0,0,,Apakah kalian memiliki alasan\Nkenapa ingin melakukannya?
+Dialogue: 10,0:17:11.07,0:17:12.71,dialog,,0,0,0,,Baik! Karena aku ingin melakukannya!
+Dialogue: 10,0:17:18.99,0:17:20.11,dialog,,0,0,0,,Tama!
+Dialogue: 10,0:17:20.11,0:17:22.72,dialog,,0,0,0,,Kalau itu terlalu simpel!
+Dialogue: 10,0:17:26.33,0:17:27.82,dialog,,0,0,0,,Kalau begitu, selanjutnya.
+Dialogue: 10,0:17:27.82,0:17:29.23,dialog,,0,0,0,,Lagi pula,
+Dialogue: 10,0:17:29.52,0:17:31.73,dialog,,0,0,0,,kau hanya perlu menentukan\Ndari suara mayoritas saja.
+Dialogue: 10,0:17:33.29,0:17:35.11,dialog,,0,0,0,,Benar juga, ya.
+Dialogue: 10,0:17:38.50,0:17:40.68,dialog,,0,0,0,,Jangan berkata seperti itu, Konno.
+Dialogue: 10,0:17:40.68,0:17:44.54,dialog,,0,0,0,,Aku juga kurang setuju dengan\Ncara mengambil suara mayoritas.
+Dialogue: 10,0:17:45.28,0:17:48.29,dialog,,0,0,0,,Aku ingin mencoba\Nmenentukannya lewat diskusi.
+Dialogue: 10,0:17:49.31,0:17:51.80,dialog,,0,0,0,,Baiklah, dari sini\Nbiarkan aku yang bertanya.
+Dialogue: 10,0:17:52.17,0:17:53.56,dialog,,0,0,0,,Kalian masing-masing
+Dialogue: 10,0:17:53.56,0:17:56.50,dialog,,0,0,0,,harus menjelaskan alasan di depan kelas\Ndan meyakinkan mereka.
+Dialogue: 10,0:17:58.96,0:18:01.06,dialog,,0,0,0,,Baik, berdasarkan dari hasil pembicaraan,
+Dialogue: 10,0:18:01.06,0:18:04.56,dialog,,0,0,0,,cabang olahraga pilihan utama\Nuntuk para siswi jatuh ke sofbol.
+Dialogue: 10,0:18:04.85,0:18:07.02,dialog,,0,0,0,,Saat istirahat makan siang nanti\Nhasilnya akan keluar,
+Dialogue: 10,0:18:07.02,0:18:09.06,dialog,,0,0,0,,kalian harus mengeceknya nanti.
+Dialogue: 10,0:18:18.75,0:18:21.58,dialog,,0,0,0,,Cara untuk membuat Erika antusias, ya.
+Dialogue: 10,0:18:22.22,0:18:25.33,dialog,,0,0,0,,Jika tetap seperti ini,\Nkupikir akan sulit.
+Dialogue: 10,0:18:25.79,0:18:27.98,dialog,,0,0,0,,Jika tetap seperti ini... dengan kata lain?
+Dialogue: 10,0:18:29.32,0:18:32.92,dialog,,0,0,0,,Selama Hirabayashi menjadi kaptennya...
+Dialogue: 10,0:18:32.92,0:18:34.51,dialog,,0,0,0,,Begitu, ya.
+Dialogue: 10,0:18:34.51,0:18:36.92,dialog,,0,0,0,,Jadi memang seperti itu.
+Dialogue: 10,0:18:41.02,0:18:42.43,dialog,,0,0,0,,Sudah kuputuskan.
+Dialogue: 10,0:18:43.29,0:18:46.60,dialog,,0,0,0,,Aku akan menggantikan Hirabayashi\Ndan menjadi kapten!
+Dialogue: 10,0:18:46.93,0:18:47.60,dialog,,0,0,0,,Eh?!
+Dialogue: 10,0:18:47.60,0:18:50.23,dialog,,0,0,0,,Karena Hirabayashi terlihat kesulitan.
+Dialogue: 10,0:18:50.23,0:18:52.48,dialog,,0,0,0,,Namun, apa tidak apa-apa?
+Dialogue: 10,0:18:53.17,0:18:55.26,dialog,,0,0,0,,Aku ragu.
+Dialogue: 10,0:18:55.26,0:18:57.86,dialog,,0,0,0,,Apa aku harus\Nmenolong Hirabayashi atau tidak.
+Dialogue: 10,0:18:58.29,0:19:00.42,dialog,,0,0,0,,Tetapi jika aku menjadi kapten,
+Dialogue: 10,0:19:00.42,0:19:03.68,dialog,,0,0,0,,aku hanya akan seolah melakukan\Nhal yang dibilang oleh Erika.
+Dialogue: 10,0:19:03.68,0:19:07.47,dialog,,0,0,0,,Aku akan menjadi pribadi yang paling kubenci\Nyaitu orang yang dibawa arus suasana.
+Dialogue: 10,0:19:07.47,0:19:09.69,dialog,,0,0,0,,Tetapi sesuatu seperti itu\Ntidak ada hubungannya lagi.
+Dialogue: 10,0:19:09.69,0:19:12.75,dialog,,0,0,0,,Karena aku ingin membantu Hirabayashi,\Njadi aku akan membantunya.
+Dialogue: 10,0:19:13.49,0:19:15.08,dialog,,0,0,0,,Tidak masalah jika seperti itu, bukan?
+Dialogue: 10,0:19:15.08,0:19:17.60,dialog,,0,0,0,,Karena itu adalah hal yang ingin kulakukan!
+Dialogue: 10,0:19:17.60,0:19:22.39,dialog,,0,0,0,,Aku pun berpikir jika aku menjadi kapten,\NErika juga mungkin akan sedikit lebih antusias!
+Dialogue: 10,0:19:22.64,0:19:24.02,dialog,,0,0,0,,Namun, Yuzu...
+Dialogue: 10,0:19:24.74,0:19:26.21,dialog,,0,0,0,,Apa benar tidak apa-apa?
+Dialogue: 10,0:19:26.21,0:19:27.00,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:19:27.00,0:19:28.39,dialog,,0,0,0,,Aku akan berusaha!
+Dialogue: 10,0:19:28.97,0:19:30.39,dialog,,0,0,0,,Begitu, ya.
+Dialogue: 10,0:19:30.39,0:19:32.91,dialog,,0,0,0,,Keputusan Izumi
+Dialogue: 10,0:19:32.91,0:19:36.99,dialog,,0,0,0,,yang bukan karena dibawa arus suasana,\Nbukan juga karena dipaksa orang lain.
+Dialogue: 10,0:19:37.65,0:19:39.98,dialog,,0,0,0,,Senyumnya yang terlihat lega.
+Dialogue: 10,0:19:39.98,0:19:41.66,dialog,,0,0,0,,Dia merupakan karakter kuat, ya.
+Dialogue: 10,0:19:42.82,0:19:46.58,dialog,,0,0,0,,Kemudian aku teringat dengan rencana\Nyang ada di kepalaku.
+Dialogue: 10,0:19:46.58,0:19:50.66,dialog,,0,0,0,,Dengan begini mungkin saja,\Naku bisa membuat Konno menjadi antusias.
+Dialogue: 10,0:19:52.72,0:19:55.09,dialog,,0,0,0,,Untuk sekarang item yang kubutuhkan...
+Dialogue: 10,0:19:56.84,0:19:58.84,dialog,,0,0,0,,Apa yang kau ingin bicarakan, Brain?
+Dialogue: 10,0:19:59.79,0:20:02.03,dialog,,0,0,0,,Apa mungkin konsultasi cinta?!
+Dialogue: 10,0:20:02.03,0:20:03.23,dialog,,0,0,0,,Tidak, bukan!
+Dialogue: 10,0:20:03.62,0:20:06.93,dialog,,0,0,0,,Sebenarnya ini tentang Konno.
+Dialogue: 10,0:20:06.93,0:20:08.81,dialog,,0,0,0,,Tentang Erika?
+Dialogue: 10,0:20:08.81,0:20:13.52,dialog,,0,0,0,,Konno itu lumayan menganggap\NHinami sebagai rival, 'kan?
+Dialogue: 10,0:20:14.50,0:20:16.35,dialog,,0,0,0,,Kurasa begitu.
+Dialogue: 10,0:20:16.35,0:20:17.90,dialog,,0,0,0,,Kenapa tiba-tiba?
+Dialogue: 10,0:20:18.12,0:20:21.28,dialog,,0,0,0,,Tidak, ada sesuatu yang sedang kupikirkan.
+Dialogue: 10,0:20:29.16,0:20:32.16,dialog,,0,0,0,,Item selanjutnya yang kubutuhkan adalah...
+Dialogue: 10,0:20:32.48,0:20:33.78,dialog,,0,0,0,,Omong-omong...
+Dialogue: 10,0:20:34.59,0:20:35.65,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:20:35.65,0:20:38.55,dialog,,0,0,0,,Konno yang berkata\Nkalau dia menyukai Nakamura itu
+Dialogue: 10,0:20:38.55,0:20:40.42,dialog,,0,0,0,,apa sungguhan?
+Dialogue: 10,0:20:40.42,0:20:41.32,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:20:41.32,0:20:44.05,dialog,,0,0,0,,Walaupun dia merasa orang lain\Ntidak mengetahuinya.
+Dialogue: 10,0:20:44.05,0:20:46.05,dialog,,0,0,0,,Ada apa dengan itu?
+Dialogue: 10,0:20:49.82,0:20:52.51,dialog,,0,0,0,,Dengan ini, rencanaku sudah siap.
+Dialogue: 10,0:20:54.18,0:20:55.19,dialog,,0,0,0,,Hei.
+Dialogue: 10,0:20:55.39,0:20:58.19,dialog,,0,0,0,,Aku ingin mengonfirmasi tentang tugasku.
+Dialogue: 10,0:20:58.90,0:20:59.86,dialog,,0,0,0,,Konfirmasi?
+Dialogue: 10,0:20:59.86,0:21:02.86,dialog,,0,0,0,,Bukan hanya menggunakan kekuatanku saja.
+Dialogue: 10,0:21:03.31,0:21:06.48,dialog,,0,0,0,,Meminjam kekuatan orang lain\Npun tidak masalah, bukan?
+Dialogue: 10,0:21:06.48,0:21:07.82,dialog,,0,0,0,,Benar juga.
+Dialogue: 10,0:21:07.82,0:21:09.70,dialog,,0,0,0,,Untuk melawan Konno Erika,
+Dialogue: 10,0:21:09.70,0:21:13.37,dialog,,0,0,0,,mungkin skill diri sendiri saja\Nbisa tidak cukup.
+Dialogue: 10,0:21:13.37,0:21:14.91,dialog,,0,0,0,,Jika begitu...
+Dialogue: 10,0:21:16.37,0:21:19.57,dialog,,0,0,0,,Jika meminjam kekuatanmu itu\Napakah boleh?
+Dialogue: 10,0:21:20.35,0:21:22.38,dialog,,0,0,0,,Meminjam kekuatan?
+Dialogue: 10,0:21:22.75,0:21:26.59,dialog,,0,0,0,,Yah, aku bukan mengharapkan kau mengatakan\N"apa yang harus aku lakukan?"
+Dialogue: 10,0:21:26.59,0:21:29.06,dialog,,0,0,0,,Aku hanya berharap kau bertingkah\Nseperti yang kuharapkan.
+Dialogue: 10,0:21:29.06,0:21:33.14,dialog,,0,0,0,,Apakah kau bisa bertingkah\Nsesuai dengan rencanaku...
+Dialogue: 10,0:21:33.78,0:21:34.76,dialog,,0,0,0,,Dengan kata lain,
+Dialogue: 10,0:21:34.76,0:21:37.17,dialog,,0,0,0,,aku yang memegang stik kendalinya
+Dialogue: 10,0:21:37.17,0:21:40.67,dialog,,0,0,0,,dan menggunakanmu sebagai karakter\Nyang kupakai, bagaimana?
+Dialogue: 10,0:21:40.67,0:21:42.36,dialog,,0,0,0,,Begitu rupanya.
+Dialogue: 10,0:21:42.36,0:21:44.11,dialog,,0,0,0,,Boleh saja jika seperti itu.
+Dialogue: 10,0:21:44.11,0:21:45.39,dialog,,0,0,0,,Sip!
+Dialogue: 10,0:21:45.39,0:21:46.44,dialog,,0,0,0,,Akan tetapi...
+Dialogue: 10,0:21:47.00,0:21:49.68,dialog,,0,0,0,,Meski sudah dengar rencanamu\Ndan berpikir itu tak akan berhasil,
+Dialogue: 10,0:21:49.68,0:21:51.74,dialog,,0,0,0,,aku tak akan ikut campur.
+Dialogue: 10,0:21:51.74,0:21:52.74,dialog,,0,0,0,,Dan juga,
+Dialogue: 10,0:21:53.70,0:21:57.96,dialog,,0,0,0,,Aku akan menolaknya\Njika itu bisa membuatku terluka.
+Dialogue: 10,0:21:57.96,0:22:00.13,dialog,,0,0,0,,Ya, tidak apa-apa.
+Dialogue: 10,0:22:00.13,0:22:02.96,dialog,,0,0,0,,Sip, kalau begitu mengenai rencanaku...
+Dialogue: 10,0:22:03.45,0:22:04.42,dialog,,0,0,0,,Ini.
+Dialogue: 10,0:22:04.96,0:22:05.97,dialog,,0,0,0,,Ini?
+Dialogue: 10,0:22:07.33,0:22:09.24,dialog,,0,0,0,,Tiga anak panah.
+Comment: 0,0:01:09.27,0:01:13.21,judul ep,,0,0,0,,{\fad(500,0)\an3\blur0.5\pos(1814,788)}Sebuah Gim dengan Bagian Pengumpulan Informasi\Nyang Tak Membosankan Adalah Sebuah Mahakarya
+Comment: 0,0:00:05.63,0:00:08.50,tanda,,0,0,0,,{\fad(500,0)\an8\bord8\fs100\blur0.5\pos(958,-6)\c&HF6C9C1&\3c&HFFFFFF&}Attack Families
+Comment: 0,0:00:05.63,0:00:08.50,tanda,,0,0,0,,{\fad(500,0)\an8\bord4\fs100\blur0.5\pos(958,-6)\c&HF6C9C1&}Attack Families
+Comment: 0,0:01:35.36,0:01:37.36,tanda,,0,0,0,,{\an5\fs80\fax0.1\blur0.5\c&H594B44&\frz353.7\move(804.8,385.6,798.4,457.6,27,1987)}Ruang Praktik 2
+Comment: 0,0:10:04.10,0:10:10.21,tanda,,0,0,0,,{\an5\blur0.5\bord2\c&HE8EAEA&\b0\3c&H2F211A&\pos(484.8,38.4)}Konno Erika
+Comment: 0,0:10:04.10,0:10:05.48,tanda,,0,0,0,,{\an5\blur0.5\bord2\c&HE8EAEA&\b0\3c&H2F211A&\pos(248,915.2)}Tomozaki Fumiya
+Comment: 0,0:10:05.48,0:10:06.73,tanda,,0,0,0,,{\an5\blur0.5\pos(960,891)\b0\c&HF1F0EC&}Konno Erika telah muncul!
+Comment: 0,0:10:07.48,0:10:08.73,tanda,,0,0,0,,{\an5\blur0.5\pos(960,891)\b0\c&HF1F0EC&}Tomozaki Fumiya hari ini
+Comment: 0,0:10:08.98,0:10:10.21,tanda,,0,0,0,,{\an5\blur0.5\pos(960,891)\b0\c&HF1F0EC&}tidak bisa langsung melakukannya!
+Comment: 0,0:10:11.90,0:10:12.65,tanda,,0,0,0,,{\an5\blur0.5\pos(960,891)\b0\c&HF1F0EC&}Tomozaki Fumiya: Izumi, ada waktu sebentar?
+Comment: 0,0:10:13.02,0:10:13.78,tanda,,0,0,0,,{\an5\blur0.5\pos(960,891)\b0\c&HF1F0EC&}Izumi: Hm? Ada apa?
+Comment: 0,0:14:02.21,0:14:03.71,tanda,,0,0,0,,{\an5\blur0.5\pos(960,891)\b0\c&HF1F0EC&}Kikuchi Fuuka: Maaf sudah menunggu, Tomozaki.
+Comment: 0,0:18:15.07,0:18:17.57,tanda,,0,0,0,,{\an5\blur0.5\fs80\c&H646665&\pos(554,304)}Siswa
+Comment: 0,0:18:15.07,0:18:17.57,tanda,,0,0,0,,{\an5\blur0.5\fs80\c&H646665&\pos(562,526)}Bola Basket
+Comment: 0,0:18:15.07,0:18:17.57,tanda,,0,0,0,,{\an5\blur0.5\fs80\c&H646665&\pos(1310,308)}Siswi
+Comment: 0,0:18:15.07,0:18:17.57,tanda,,0,0,0,,{\an5\blur0.5\fs80\c&H646665&\pos(1358,544)}Sofbol

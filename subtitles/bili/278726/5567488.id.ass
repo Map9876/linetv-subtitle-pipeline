@@ -1,0 +1,448 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: judul ep,Noto Sans,80,&H00A4A4A4,&H000000FF,&H00EAB628,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,0,0,80,1
+Style: judul utama,Noto Sans,60,&H006C1A33,&H000000FF,&H00EAB628,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0,0,80,1
+Style: tanda,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:06:03.88,0:06:08.30,judul utama,Sign,0,0,0,,{\fad(0,976)\an5\fs75\blur0\bord0\pos(960,25)}Makeine: Too Many Losing Heroines!
+Dialogue: 0,0:06:10.26,0:06:11.97,tanda,Sign,0,0,0,,{\an5\blur0\bord3\fs65\c&HD9F0E1&\3c&H42553A&\frz20.51\pos(713,254)}Surat Tanda Registrasi
+Dialogue: 0,0:06:10.26,0:06:11.97,tanda,Sign,0,0,0,,{\an5\fs60\blur0\bord3\c&H154337&\3c&H4AFFF2&\frz20.51\pos(774,400.222)}Parkir Sepeda SMA Tsuwabuki
+Dialogue: 0,0:06:51.89,0:06:53.85,tanda,Sign,0,0,0,,{\an5\blur0\fs60\bord0\c&H9FA19B&\pos(908,48)}Pelajaran ke-4 Sejarah Dunia akan dimulai terlambat 10 menit. Belajar mandiri sampai saat itu!
+Dialogue: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an5\fs55\blur0\bord0\c&H333422&\pos(1398,300)\frz303.6}Setruk Pembayaran
+Dialogue: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an5\fs50\blur0\bord0\c&H333422&\frz299.8\pos(1228,212)}Menu
+Dialogue: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an6\fs50\blur0\bord2\c&H333422&\frz302.1\3c&HA1A48F&\pos(1132,198)}Minuman
+Dialogue: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an6\fs50\blur0\bord2\c&H333422&\frz302.1\3c&HA1A48F&\pos(1088,221.429)}Kentang goreng
+Dialogue: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an6\fs50\blur0\bord2\c&H333422&\frz302.1\3c&HA1A48F&\pos(1046,244)}Set steik
+Dialogue: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an6\fs50\blur0\bord2\c&H333422&\3c&HA1A48F&\pos(1009,267)\frz301.7}Set hamburger
+Dialogue: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an6\fs50\blur0\bord2\c&H333422&\frz302.1\3c&HA1A48F&\pos(963.778,282)}Salad
+Dialogue: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an6\fs50\blur0\bord2\c&H333422&\frz302.1\3c&HA1A48F&\pos(917,295)}Sup
+Dialogue: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an6\fs50\blur0\bord2\c&H333422&\3c&HA1A48F&\pos(867,311)\frz301.2}Panekuk semangka
+Dialogue: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an6\fs50\blur0\bord2\c&H333422&\3c&HA1A48F&\frz298.3\pos(777,331)}Subtotal
+Dialogue: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an6\fs60\blur0\bord2\c&H303121&\3c&HA1A48F&\frz291.1\pos(690,353)}Total
+Comment: 0,0:12:33.92,0:12:36.06,tanda,Sign,0,0,0,,{\fad(150,0)\an5\fs20\blur0.5\bord1\c&H3D4C47&\3c&H94AAA7&\pos(1566,330)}Jangan lewatkan tenggat
+Dialogue: 0,0:12:49.49,0:12:50.49,tanda,Sign,0,0,0,,{\an5\blur0\fs70\fad(350,0)\bord2.5\c&H1F2322&\3c&H5E7568&\pos(974,248)}Raja Astras
+Dialogue: 0,0:12:59.71,0:13:00.53,tanda,Sign,0,0,0,,{\fad(0,200)\an5\fs65\blur0\bord0\c&H050303&\pos(1050,456)\frz47}Kau adalah pena
+Dialogue: 0,0:13:21.34,0:13:22.07,tanda,Sign,0,0,0,,{\fad(100,0)\an5\fs40\fax-0.12\blur0\bord2\pos(988,772)\c&H566554&\frz351.9\3c&H1F271D&}\h\hGadis Sekolah\h\h
+Dialogue: 0,0:16:06.69,0:16:09.11,tanda,Sign,0,0,0,,{\an5\fs100\blur\bord3\pos(960,802)\c&HF2F0D4&}Sisa utang: 3.267 yen
+Dialogue: 0,0:18:58.65,0:19:01.62,tanda,Sign,0,0,0,,{\an5\blur0\bord0\fs45\c&H222025&\b0\frz9.716\pos(804,297.943)}Utang
+Dialogue: 0,0:18:58.65,0:19:01.62,tanda,Sign,0,0,0,,{\an5\blur0\bord0\fs40\c&H424044&\frz7.473\b0\pos(866.333,346.667)}3617 yen
+Dialogue: 0,0:18:58.65,0:19:01.62,tanda,Sign,0,0,0,,{\an5\blur0\bord0\fs40\c&H424044&\b0\pos(952,386.844)\frz7.278}Sandwich ayam
+Dialogue: 0,0:18:58.65,0:19:01.62,tanda,Sign,0,0,0,,{\an5\blur0\bord0\fs40\c&H424044&\frz7.473\b0\pos(1093.222,344.444)}350 yen
+Dialogue: 0,0:18:58.65,0:19:01.62,tanda,Sign,0,0,0,,{\an5\blur0\bord0\fs40\c&H424044&\b0\frz8.034\pos(912.6,437.6)}400 yen
+Dialogue: 0,0:18:58.65,0:19:01.62,tanda,Sign,0,0,0,,{\an5\blur0\bord0\fs40\c&H424044&\b0\frz8.219\pos(951.8,517.8)}2867 yen
+Dialogue: 0,0:18:58.65,0:19:01.62,tanda,Sign,0,0,0,,{\an5\blur0\bord0\fs40\c&H424044&\b0\pos(764,408)\frz7.8}3267 yen
+Dialogue: 0,0:18:58.65,0:19:01.62,tanda,Sign,0,0,0,,{\an5\blur0\bord0\fs40\c&H424044&\frz7.473\b0\pos(750.666,485.333)}Nasi
+Dialogue: 0,0:18:58.65,0:19:01.62,tanda,Sign,0,0,0,,{\an5\blur0\bord0\fs40\c&H424044&\b0\pos(788,566)\frz6.469}Sisa utang
+Dialogue: 0,0:22:17.98,0:22:21.98,judul ep,Sign,0,0,0,,{\an5\blur0\bord0\pos(960,228)\b1\c&HB7B7B7&}Episode 1
+Dialogue: 0,0:22:17.98,0:22:21.98,judul ep,Sign,0,0,0,,{\an5\blur0\bord0\pos(960,746)\b1\c&HB7B7B7&}Kekalahan Teman Masa Kecil Profesional Yanami Anna
+Dialogue: 10,0:00:09.73,0:00:11.18,dialog,Nukumizu,0,0,0,,Ada rumor yang mengatakan,
+Dialogue: 10,0:00:11.70,0:00:14.35,dialog,Nukumizu,0,0,0,,tujuh puluh persen pasangan siswa SMA\Nputus dalam satu tahun.
+Dialogue: 10,0:00:15.52,0:00:19.67,dialog,Nukumizu,0,0,0,,Terlepas dari kenyataan bahwa\Nsebagian besar putus setelah lulus,
+Dialogue: 10,0:00:20.22,0:00:22.39,dialog,Nukumizu,0,0,0,,semua orang masih terjebak\Ndalam percintaan,
+Dialogue: 10,0:00:23.16,0:00:25.37,dialog,Nukumizu,0,0,0,,menangis dan tertawa.
+Dialogue: 10,0:00:27.03,0:00:29.96,dialog,Nukumizu,0,0,0,,Aku tidak terlalu berharap\Npada kenyataan atau diriku sendiri
+Dialogue: 10,0:00:30.59,0:00:34.32,dialog,Nukumizu,0,0,0,,untuk bisa terombang-ambing\Ndalam hubungan sementara seperti itu.
+Dialogue: 10,0:00:36.17,0:00:39.14,dialog,Nukumizu,0,0,0,,Namun, kadang-kadang aku berpikir,
+Dialogue: 10,0:00:40.58,0:00:44.02,dialog,Nukumizu,0,0,0,,jika aku memiliki pengalaman\Nmasa muda seperti itu...
+Dialogue: 10,0:00:44.99,0:00:47.68,dialog,Nukumizu,0,0,0,,Jika aku berhadapan\Ndengan seorang heroine yang menangis...
+Dialogue: 10,0:00:49.78,0:00:51.74,dialog,Nukumizu,0,0,0,,Jika aku adalah protagonis\Ndari sebuah novel ringan...
+Dialogue: 10,0:00:52.90,0:00:53.77,dialog,Nukumizu,0,0,0,,Hal apa...
+Dialogue: 10,0:00:55.54,0:00:57.17,dialog,Nukumizu,0,0,0,,yang akan terlintas\Ndalam pikiranku saat itu?
+Dialogue: 10,0:01:02.77,0:01:04.86,dialog,Kurumi,0,0,0,,Kakak sudah bekerja keras.
+Dialogue: 10,0:01:04.86,0:01:06.07,dialog,Kurumi,0,0,0,,Itu pasti sulit, 'kan?
+Dialogue: 10,0:01:07.07,0:01:10.39,dialog,Kurumi,0,0,0,,Aku tahu betapa kerasnya kakak bekerja,
+Dialogue: 10,0:01:10.76,0:01:14.17,dialog,Nukumizu,0,0,0,,jadi tolong biarkan Kurumi\Nmemanjakanmu sebanyak yang kamu mau.
+Dialogue: 10,0:01:20.66,0:01:24.61,dialog,Nukumizu,0,0,0,,Sudah kuduga bakal seru.\NSebentar lagi akan masuk klimaks.
+Dialogue: 10,0:01:25.01,0:01:28.00,dialog,Nukumizu,0,0,0,,Adegan memanjakan\Nselama 20 halaman dalam seri ini...
+Dialogue: 10,0:01:28.00,0:01:29.06,dialog,Anna,0,0,0,,Tidak boleh begitu, Sosuke!
+Dialogue: 10,0:01:29.60,0:01:32.56,dialog,Anna,0,0,0,,Ini bukan saatnya\Nuntuk membuang-buang waktu di sini!
+Dialogue: 10,0:01:32.56,0:01:32.98,dialog,Sosuke,0,0,0,,Tapi...
+Dialogue: 10,0:01:33.49,0:01:36.87,dialog,Nukumizu,0,0,0,,Yanami Anna dan Hakamada Sosuke\Nyang sekelas denganku...
+Dialogue: 10,0:01:38.24,0:01:40.68,dialog,Nukumizu,0,0,0,,Kenapa mereka bertengkar\Ndi tempat seperti ini?
+Dialogue: 10,0:01:40.77,0:01:44.50,dialog,Anna,0,0,0,,Jika kamu tidak cepat pergi,\NKaren akan pergi ke Inggris.
+Dialogue: 10,0:01:44.50,0:01:46.06,dialog,Anna,0,0,0,,Kamu yakin mau membiarkannya?
+Dialogue: 10,0:01:46.07,0:01:48.83,dialog,Nukumizu,0,0,0,,Karen itu yang baru pindah ke sini\Nbeberapa waktu lalu...
+Dialogue: 10,0:01:50.02,0:01:52.13,dialog,Karen,0,0,0,,Kamu pria mesum yang waktu itu.
+Dialogue: 10,0:01:52.47,0:01:54.72,dialog,Nukumizu,0,0,0,,Dia sudah pindah lagi?\NKe Inggris?
+Dialogue: 10,0:01:54.72,0:01:56.67,dialog,Nukumizu,0,0,0,,Bukankah ini terlalu cepat?
+Dialogue: 10,0:01:57.39,0:02:00.81,dialog,Sosuke,0,0,0,,Tapi Karen mengucapkan\Nselamat tinggal padaku...
+Dialogue: 10,0:02:00.81,0:02:03.83,dialog,Anna,0,0,0,,Sudah jelas dia ingin\Nkamu pergi mengejarnya!
+Dialogue: 10,0:02:04.25,0:02:05.20,dialog,Sosuke,0,0,0,,Kenapa kamu...
+Dialogue: 10,0:02:05.20,0:02:06.12,dialog,Anna,0,0,0,,Aku tahu.
+Dialogue: 10,0:02:06.89,0:02:11.06,dialog,Anna,0,0,0,,Karena aku juga selalu... soal Sosuke...
+Dialogue: 10,0:02:13.10,0:02:15.80,dialog,Sosuke,0,0,0,,Anna, aku...
+Dialogue: 10,0:02:18.96,0:02:21.75,dialog,Anna,0,0,0,,Pergilah ke tempatnya.\NKaren pasti sedang menunggu.
+Dialogue: 10,0:02:30.71,0:02:31.23,dialog,Sosuke,0,0,0,,Maaf!
+Dialogue: 10,0:02:36.86,0:02:39.10,dialog,Anna,0,0,0,,Jangan minta maaf. Bodoh.
+Dialogue: 10,0:02:40.83,0:02:43.08,dialog,Nukumizu,0,0,0,,Aku harus pura-pura tidak melihat apa-apa.
+Dialogue: 10,0:02:49.50,0:02:51.82,dialog,Nukumizu,0,0,0,,Tidak mungkin!\NApa dia akan melakukan itu?
+Dialogue: 10,0:02:56.99,0:03:00.90,dialog,Nukumizu,0,0,0,,Hentikan! Jangan lakukan sesuatu\Nyang begitu menyedihkan!
+Dialogue: 10,0:03:22.39,0:03:23.44,dialog,Pelayan,0,0,0,,No-Nona?
+Dialogue: 10,0:03:23.57,0:03:24.55,dialog,Pelayan,0,0,0,,Apa kamu baik-baik saja?
+Dialogue: 10,0:03:24.55,0:03:26.16,dialog,Nukumizu,0,0,0,,Aku tidak melihat apa-apa.
+Dialogue: 10,0:03:34.01,0:03:34.33,dialog,Nukumizu,0,0,0,,Eh?
+Dialogue: 10,0:03:35.12,0:03:38.62,dialog,Anna,0,0,0,,Sosuke itu adalah teman masa kecilku.
+Dialogue: 10,0:03:39.48,0:03:45.04,dialog,Anna,0,0,0,,Dia memasangkan cincin semanggi\Ndi jariku dan berjanji untuk menikahiku.
+Dialogue: 10,0:03:46.96,0:03:47.68,dialog,Anna,0,0,0,,Menikah...
+Dialogue: 10,0:03:50.95,0:03:53.06,dialog,Nukumizu,0,0,0,,Yanami, kamu baik-baik saja?
+Dialogue: 10,0:03:56.19,0:03:58.89,dialog,Nukumizu,0,0,0,,Sementara, minumlah ini\Ndan tenangkan dirimu.
+Dialogue: 10,0:03:59.12,0:04:00.41,dialog,Anna,0,0,0,,Terima kasih.
+Dialogue: 10,0:04:00.41,0:04:04.25,dialog,Anna,0,0,0,,Kamu Nukumizu\Nyang sekelas denganku... 'kan?
+Dialogue: 10,0:04:04.73,0:04:05.99,dialog,Nukumizu,0,0,0,,Kamu baru menanyakan itu sekarang?
+Dialogue: 10,0:04:06.36,0:04:08.10,dialog,Anna,0,0,0,,Ini enak.
+Dialogue: 10,0:04:08.77,0:04:10.13,dialog,Nukumizu,0,0,0,,Itu teh rosehip.
+Dialogue: 10,0:04:10.13,0:04:12.24,dialog,Nukumizu,0,0,0,,Katanya bagus untuk kulit.
+Dialogue: 10,0:04:13.37,0:04:14.52,dialog,Anna,0,0,0,,Bagus untuk kulit...
+Dialogue: 10,0:04:15.70,0:04:17.90,dialog,Anna,0,0,0,,Tapi aku tidak punya siapa pun\Nuntuk menunjukkannya.
+Dialogue: 10,0:04:18.00,0:04:19.33,dialog,Nukumizu,0,0,0,,Jangan terlalu blak-blakan.
+Dialogue: 10,0:04:20.06,0:04:21.84,dialog,Pelayan,0,0,0,,Kentang goreng segunung telah tiba.
+Dialogue: 10,0:04:21.85,0:04:22.71,dialog,Anna,0,0,0,,Ya.
+Dialogue: 10,0:04:23.24,0:04:24.70,dialog,Nukumizu,0,0,0,,Tapi aku tidak memesan ini.
+Dialogue: 10,0:04:24.91,0:04:28.08,dialog,Anna,0,0,0,,Apakah enak dengan saus honey mustard\Ndan mayo mentaiko?
+Dialogue: 10,0:04:28.38,0:04:29.74,dialog,Nukumizu,0,0,0,,Yanami, kamu yang memesan ini?
+Dialogue: 10,0:04:31.09,0:04:33.14,dialog,Anna,0,0,0,,Karen adalah temanku yang berharga.
+Dialogue: 10,0:04:33.48,0:04:37.92,dialog,Anna,0,0,0,,Namun, meski begitu,\Ndia baru pindah ke sini pada bulan Mei.
+Dialogue: 10,0:04:38.32,0:04:41.84,dialog,Anna,0,0,0,,Apa arti dari hubunganku dengan Sosuke\Nselama 12 tahun?
+Dialogue: 10,0:04:42.08,0:04:46.16,dialog,Nukumizu,0,0,0,,Aku tanya sekali lagi,\Napa kamu yang memesan kentang ini?
+Dialogue: 10,0:04:46.16,0:04:50.49,dialog,Anna,0,0,0,,Sosuke juga berjanji untuk menikahiku,\Nbukankah itu kejam?
+Dialogue: 10,0:04:50.50,0:04:51.72,dialog,Anna,0,0,0,,Dia pembohong.
+Dialogue: 10,0:04:52.30,0:04:54.96,dialog,Nukumizu,0,0,0,,Berapa umurnya saat dia berjanji\Nakan menikahimu?
+Dialogue: 10,0:04:56.00,0:04:58.04,dialog,Anna,0,0,0,,Sebelum kami mulai SD.
+Dialogue: 10,0:04:58.04,0:04:59.69,dialog,Anna,0,0,0,,Jadi, sekitar 4 atau 5 tahun.
+Dialogue: 10,0:04:59.69,0:05:00.66,dialog,Nukumizu,0,0,0,,Itu tidak dihitung, tahu.
+Dialogue: 10,0:05:01.36,0:05:03.04,dialog,Anna,0,0,0,,Ini termasuk selingkuh, tidak, sih?
+Dialogue: 10,0:05:03.29,0:05:05.45,dialog,Kurumi,0,0,0,,Apakah kamu dan Sosuke berpacaran, Yanami?
+Dialogue: 10,0:05:05.45,0:05:07.86,dialog,Anna,0,0,0,,Astaga. Apakah kami terlihat seperti itu?
+Dialogue: 10,0:05:09.61,0:05:11.05,dialog,Nukumizu,0,0,0,,Kalian tidak berpacaran?
+Dialogue: 10,0:05:11.05,0:05:13.12,dialog,Nukumizu,0,0,0,,Maka itu bukan selingkuh atau semacamnya.
+Dialogue: 10,0:05:13.44,0:05:16.34,dialog,Anna,0,0,0,,Maksudku, kami setengah berpacaran.
+Dialogue: 10,0:05:16.58,0:05:20.94,dialog,Anna,0,0,0,,Jika sapi itu tidak muncul,\Nsemuanya akan berjalan baik sekarang.
+Dialogue: 10,0:05:21.48,0:05:23.44,dialog,Nukumizu,0,0,0,,Katanya tadi dia teman berhargamu?
+Dialogue: 10,0:05:24.14,0:05:25.37,dialog,Anna,0,0,0,,Aku tahu.
+Dialogue: 10,0:05:25.89,0:05:30.65,dialog,Anna,0,0,0,,Jika aku lebih cepat memberanikan diri,\Nmungkin hasilnya akan berbeda.
+Dialogue: 10,0:05:30.78,0:05:32.08,dialog,Nukumizu,0,0,0,,Ka-Kamu benar.
+Dialogue: 10,0:05:33.07,0:05:35.00,dialog,Anna,0,0,0,,Maaf telah kehilangan kendali.
+Dialogue: 10,0:05:35.01,0:05:36.73,dialog,Nukumizu,0,0,0,,Tidak, itu tidak apa-apa.
+Dialogue: 10,0:05:36.86,0:05:38.67,dialog,Nukumizu,0,0,0,,Itu bukan poin yang membuatmu\Nharus minta maaf.
+Dialogue: 10,0:05:38.89,0:05:43.49,dialog,Anna,0,0,0,,Aku baik-baik saja dengan itu,\Nselama Sosuke tersenyum...
+Dialogue: 10,0:05:44.54,0:05:46.62,dialog,Anna,0,0,0,,Aku... baik-baik saja.
+Dialogue: 10,0:05:47.42,0:05:50.48,dialog,Nukumizu,0,0,0,,Apa-apaan penolakan yang dramatis ini?
+Dialogue: 10,0:05:51.98,0:05:56.37,dialog,Nukumizu,0,0,0,,Omong-omong,\Nada istilah untuk gadis seperti dia.
+Dialogue: 10,0:05:57.26,0:05:59.01,dialog,Nukumizu,0,0,0,,Yanami Anna, benar.
+Dialogue: 10,0:05:59.64,0:06:02.04,dialog,Nukumizu,0,0,0,,Dia adalah... "Heroine yang kalah".
+Dialogue: 10,0:06:16.93,0:06:20.36,dialog,Nukumizu,0,0,0,,Hanya sedikit orang yang mengetahui\Nperbedaan rasa dari keran yang berbeda.
+Dialogue: 10,0:06:21.17,0:06:23.52,dialog,Nukumizu,0,0,0,,Aku adalah salah satu dari orang tersebut.
+Dialogue: 10,0:06:24.48,0:06:27.55,dialog,Nukumizu,0,0,0,,Di pagi hari, air dari keran ini\Nmemanglah yang terbaik.
+Dialogue: 10,0:06:29.12,0:06:32.53,dialog,Nukumizu,0,0,0,,Letaknya paling jauh\Ndari tangki air di atap
+Dialogue: 10,0:06:32.53,0:06:34.49,dialog,Nukumizu,0,0,0,,dan memiliki\Nkandungan klorin paling sedikit.
+Dialogue: 10,0:06:35.03,0:06:36.62,dialog,Nukumizu,0,0,0,,Setelah minum banyak air,
+Dialogue: 10,0:06:36.62,0:06:40.00,dialog,Nukumizu,0,0,0,,aku menghitung waktu dan jarak\Nyang tersisa saat aku kembali ke kelas.
+Dialogue: 10,0:06:40.64,0:06:42.01,dialog,Nukumizu,0,0,0,,Jika aku datang terlalu awal,
+Dialogue: 10,0:06:42.01,0:06:45.97,dialog,Nukumizu,0,0,0,,akan muncul situasi merepotkan\Nkarena seseorang mungkin duduk di kursiku.
+Dialogue: 10,0:06:47.11,0:06:47.67,dialog,Nukumizu,0,0,0,,Ini sempurna.
+Dialogue: 10,0:06:48.17,0:06:48.93,dialog,Nukumizu,0,0,0,,Apa?
+Dialogue: 10,0:06:49.57,0:06:50.50,dialog,Nukumizu,0,0,0,,Kursiku...
+Dialogue: 10,0:06:52.19,0:06:54.59,dialog,Nukumizu,0,0,0,,Sial! Jadi begitu...
+Dialogue: 10,0:07:01.19,0:07:04.62,dialog,Nukumizu,0,0,0,,Klub Panahan rupanya lolos\Nke tingkat nasional tiga tahun beruntun.
+Dialogue: 10,0:07:04.63,0:07:06.13,dialog,Karen,0,0,0,,Mengesankan.
+Dialogue: 10,0:07:07.26,0:07:08.83,dialog,Anna,0,0,0,,Aku tidak ikut.
+Dialogue: 10,0:07:09.19,0:07:13.15,dialog,Anna,0,0,0,,Sosuke juga, kamu harus\Nlebih memperhatikan Karen.
+Dialogue: 10,0:07:13.93,0:07:18.12,dialog,Karen,0,0,0,,Anna, kamu benar-benar sahabat terbaikku.
+Dialogue: 10,0:07:18.64,0:07:21.86,dialog,Nukumizu,0,0,0,,Anak itu sudah menyebutmu "sapi", lo.
+Dialogue: 10,0:07:22.52,0:07:25.32,dialog,Nukumizu,0,0,0,,Yah, kalau dia sudah menerimanya, maka...
+Dialogue: 10,0:07:26.21,0:07:28.61,dialog,Nukumizu,0,0,0,,Wah, dia belum menerimanya sama sekali.
+Dialogue: 10,0:07:31.48,0:07:33.82,dialog,Anna,0,0,0,,Dadanya menyentuhku,\Ndada besarnya menyentuhku...
+Dialogue: 10,0:07:35.20,0:07:38.77,dialog,Nukumizu,0,0,0,,Itu... Yanami, kamu piket hari ini, 'kan?
+Dialogue: 10,0:07:39.39,0:07:42.41,dialog,Nukumizu,0,0,0,,Bu Amanatsu memintamu untuk\Nmembantu di ruang percetakan.
+Dialogue: 10,0:07:42.62,0:07:45.08,dialog,Anna,0,0,0,,Oh, begitu. Aku akan segera ke sana.
+Dialogue: 10,0:07:47.47,0:07:50.55,dialog,Anna,0,0,0,,Nukumizu. Apa kamu baru saja membantuku?
+Dialogue: 10,0:07:50.72,0:07:52.25,dialog,Nukumizu,0,0,0,,Yah, semacam itu...
+Dialogue: 10,0:07:53.19,0:07:57.82,dialog,Anna,0,0,0,,Terima kasih, aku hampir\Nmencengkeram dada Karen.
+Dialogue: 10,0:07:57.96,0:08:00.14,dialog,Nukumizu,0,0,0,,Apa yang orang ini bicarakan\Ndengan wajah datar seperti itu?
+Dialogue: 10,0:08:00.31,0:08:03.51,dialog,Nukumizu,0,0,0,,Omong-omong, tentang uang\Nyang kupinjamkan padamu pada hari Jumat...
+Dialogue: 10,0:08:03.51,0:08:05.69,dialog,Anna,0,0,0,,Oh, itu. Terima kasih, ya.
+Dialogue: 10,0:08:07.26,0:08:09.01,dialog,Anna,0,0,0,,Aku tidak membawa dompetku saat ini,
+Dialogue: 10,0:08:09.01,0:08:11.65,dialog,Anna,0,0,0,,jadi bisakah kamu datang\Nke tangga darurat saat makan siang?
+Dialogue: 10,0:08:12.41,0:08:12.73,dialog,Nukumizu,0,0,0,,Eh?
+Dialogue: 10,0:08:13.36,0:08:15.18,dialog,Anna,0,0,0,,Tangga darurat, di gedung sekolah lama.
+Dialogue: 10,0:08:17.38,0:08:18.94,dialog,Nukumizu,0,0,0,,Jika kamu mau membayarku kembali, baiklah.
+Dialogue: 10,0:08:21.20,0:08:23.20,dialog,Anna,0,0,0,,Mereka berdua mulai berpacaran.
+Dialogue: 10,0:08:23.68,0:08:27.08,dialog,Anna,0,0,0,,Tapi kenapa mereka malah\Nmengajakku makan siang bersama?
+Dialogue: 10,0:08:27.09,0:08:31.59,dialog,Anna,0,0,0,,Kupikir dia sahabatku,\Napa dia mencoba menghancurkan hatiku?
+Dialogue: 10,0:08:32.24,0:08:34.32,dialog,Nukumizu,0,0,0,,Kalian itu benar-benar sahabat, bukan, sih?
+Dialogue: 10,0:08:35.76,0:08:38.00,dialog,Amanatsu,0,0,0,,Ada apa?\NKelas sudah dimulai...
+Dialogue: 10,0:08:39.84,0:08:42.05,dialog,Anna,0,0,0,,Bu Amanatsu, kamu baik-baik saja?
+Dialogue: 10,0:08:42.05,0:08:43.65,dialog,Amanatsu,0,0,0,,Aduh, duh. Maaf.
+Dialogue: 10,0:08:43.88,0:08:47.78,dialog,Nukumizu,0,0,0,,Bu Amanatsu,\Nbukankah ini di luar kurikulum?
+Dialogue: 10,0:08:48.10,0:08:51.33,dialog,Amanatsu,0,0,0,,Hei, siapa pun kamu, sadarlah.
+Dialogue: 10,0:08:51.34,0:08:53.88,dialog,Amanatsu,0,0,0,,Siswa kelas dua\Nada di Kekaisaran Bizantium!
+Dialogue: 10,0:08:53.88,0:08:56.07,dialog,Amanatsu,0,0,0,,Viva, Byzantine!
+Dialogue: 10,0:08:56.07,0:08:59.04,dialog,Anna,0,0,0,,Guru, sekarang pelajaran untuk kelas 1-C.
+Dialogue: 10,0:08:59.04,0:09:00.17,dialog,Amanatsu,0,0,0,,Apa?
+Dialogue: 10,0:09:00.90,0:09:04.02,dialog,Nukumizu,0,0,0,,Aku adalah salah satu muridmu.
+Dialogue: 10,0:09:04.03,0:09:05.72,dialog,Amanatsu,0,0,0,,- Bizantium!\N- Tidak ada Bizantium!
+Dialogue: 10,0:09:20.72,0:09:22.25,dialog,Anna,0,0,0,,Tolong bantu aku.
+Dialogue: 10,0:09:22.63,0:09:26.76,dialog,Anna,0,0,0,,Karen mengajak kami bertiga\Npergi karaoke sepulang sekolah.
+Dialogue: 10,0:09:27.52,0:09:28.56,dialog,Nukumizu,0,0,0,,Kalau begitu, pergilah.
+Dialogue: 10,0:09:28.80,0:09:31.89,dialog,Anna,0,0,0,,Nanti aku harus mendengarkan\Nduet mereka berdua, tahu.
+Dialogue: 10,0:09:32.10,0:09:35.10,dialog,Anna,0,0,0,,Nukumizu, apa kamu\Nsedang menyuruhku untuk mati?
+Dialogue: 10,0:09:35.20,0:09:38.57,dialog,Nukumizu,0,0,0,,Yah, semoga beruntung...
+Dialogue: 10,0:09:39.24,0:09:41.52,dialog,Nukumizu,0,0,0,,Jadi, tentang uang yang kupinjamkan.
+Dialogue: 10,0:09:41.52,0:09:45.22,dialog,Anna,0,0,0,,Malam itu, kakaknya Sosuke\Nmengirimiku pesan.
+Dialogue: 10,0:09:45.51,0:09:49.90,dialog,Anna,0,0,0,,Bertanya apakah dia bersamaku\Nkarena dia tidak bisa menghubunginya.
+Dialogue: 10,0:09:50.27,0:09:52.75,dialog,Anna,0,0,0,,Aku penasaran apa yang mereka lakukan\Nhingga tidak bisa dihubungi.
+Dialogue: 10,0:09:52.76,0:09:54.06,dialog,Nukumizu,0,0,0,,Tolong aku.
+Dialogue: 10,0:09:54.27,0:09:55.15,dialog,Anna,0,0,0,,Apa, ya?
+Dialogue: 10,0:09:55.75,0:09:56.38,dialog,Anna,0,0,0,,Apa, ya?!
+Dialogue: 10,0:09:59.62,0:10:04.15,dialog,Anna,0,0,0,,Maaf, ya. Aku tak bisa membicarakan hal ini\Ndengan teman atau orang yang kukenal.
+Dialogue: 10,0:10:04.36,0:10:07.06,dialog,Nukumizu,0,0,0,,Rupanya aku bukan orang yang dia kenal.
+Dialogue: 10,0:10:08.99,0:10:12.15,dialog,Nukumizu,0,0,0,,Jadi, bisakah aku mendapatkan\Nuangku kembali sekarang?
+Dialogue: 10,0:10:12.15,0:10:14.16,dialog,Nukumizu,0,0,0,,Ini, setruk dari kemarin.
+Dialogue: 10,0:10:14.17,0:10:16.51,dialog,Anna,0,0,0,,Ya, terima kasih untuk itu.
+Dialogue: 10,0:10:16.51,0:10:18.28,dialog,Anna,0,0,0,,Kamu sangat membantu...
+Dialogue: 10,0:10:19.50,0:10:22.04,dialog,Anna,0,0,0,,Tunggu sebentar,\Nbukankah jumlahnya bertambah?
+Dialogue: 10,0:10:22.08,0:10:25.17,dialog,Nukumizu,0,0,0,,Yanami, kamu memesan\Npanekuk semangka, 'kan?
+Dialogue: 10,0:10:25.48,0:10:25.80,dialog,Anna,0,0,0,,Oh.
+Dialogue: 10,0:10:26.09,0:10:28.57,dialog,Nukumizu,0,0,0,,Lalu, udon salad shabu-shabu babi\Nsebagai penutup.
+Dialogue: 10,0:10:28.73,0:10:30.47,dialog,Anna,0,0,0,,Karena salad tidak akan membuatku gemuk.
+Dialogue: 10,0:10:30.74,0:10:32.60,dialog,Nukumizu,0,0,0,,Kamu sangat percaya dengan salad, ya.
+Dialogue: 10,0:10:32.60,0:10:33.53,dialog,Nukumizu,0,0,0,,Aku tidak benci itu.
+Dialogue: 10,0:10:34.78,0:10:39.60,dialog,Anna,0,0,0,,Bagaimana kalau daripada uang,\Naku memberimu sesuatu yang lain?
+Dialogue: 10,0:10:39.84,0:10:40.96,dialog,Nukumizu,0,0,0,,Sesuatu yang lain?
+Dialogue: 10,0:10:43.72,0:10:46.20,dialog,Anna,0,0,0,,Aku tidak pandai dalam hal itu,
+Dialogue: 10,0:10:46.20,0:10:48.84,dialog,Anna,0,0,0,,jadi aku tidak tahu\Napakah kamu akan puas...
+Dialogue: 10,0:10:49.34,0:10:52.90,dialog,Anna,0,0,0,,Tapi Sosuke dulu menikmatinya.
+Dialogue: 10,0:10:53.09,0:10:56.31,dialog,Nukumizu,0,0,0,,Eh? Tidak mungkin.\NMaksudmu hal semacam itu?
+Dialogue: 10,0:10:56.58,0:10:58.90,dialog,Nukumizu,0,0,0,,Tidak, tidak, tidak.\NIni buruk. Kita di sekolah!
+Dialogue: 10,0:11:00.42,0:11:01.05,dialog,Anna,0,0,0,,Aku...
+Dialogue: 10,0:11:01.76,0:11:02.30,dialog,Nukumizu,0,0,0,,Maaf...
+Dialogue: 10,0:11:02.32,0:11:05.62,dialog,Anna,0,0,0,,tidak pandai memasak,\Ntapi aku bisa membuat bekal makan siang!
+Dialogue: 10,0:11:07.22,0:11:07.88,dialog,Nukumizu,0,0,0,,Bekal?
+Dialogue: 10,0:11:08.56,0:11:09.26,dialog,Anna,0,0,0,,Apa ada yang salah?
+Dialogue: 10,0:11:09.52,0:11:11.87,dialog,Nukumizu,0,0,0,,Ah, bekal, ya.
+Dialogue: 10,0:11:11.87,0:11:14.29,dialog,Nukumizu,0,0,0,,Tapi jumlah yang ada di setruk...
+Dialogue: 10,0:11:14.29,0:11:18.53,dialog,Anna,0,0,0,,Jadi, aku akan buatkan makan siang untukmu\Ntiap hari hingga jumlahnya sesuai.
+Dialogue: 10,0:11:18.62,0:11:19.85,dialog,Nukumizu,0,0,0,,Eh, tapi itu...
+Dialogue: 10,0:11:19.86,0:11:22.14,dialog,Anna,0,0,0,,Kalau begitu, aku akan\Nmenunggu di sini mulai besok.
+Dialogue: 10,0:11:36.79,0:11:37.87,dialog,Komari,0,0,0,,Ah, um...
+Dialogue: 10,0:11:37.87,0:11:39.53,dialog,Komari,0,0,0,,Kamu Nukumizu, 'kan?
+Dialogue: 10,0:11:40.39,0:11:43.42,dialog,Komari,0,0,0,,A-Aku, siswi kelas satu\Ndari Ekskul Sastra...
+Dialogue: 10,0:11:46.89,0:11:49.59,dialog,Nukumizu,0,0,0,,Eh? Siapa? Dari mana?
+Dialogue: 10,0:11:51.60,0:11:53.29,dialog,Komari,0,0,0,,Anu, namaku Komari.
+Dialogue: 10,0:11:53.29,0:11:55.62,dialog,Komari,0,0,0,,Dari Ekskul Sastra, Komari Chika...
+Dialogue: 10,0:11:56.28,0:12:00.00,dialog,Komari,0,0,0,,Pokoknya! Tentang kegiatan ekskul,\Naku perlu bicara denganmu.
+Dialogue: 10,0:12:00.05,0:12:03.11,dialog,Nukumizu,0,0,0,,Kepadaku?\NKenapa seseorang dari Ekskul Sastra?
+Dialogue: 10,0:12:05.24,0:12:06.74,dialog,Komari,0,0,0,,I-Itu karena...
+Dialogue: 10,0:12:10.66,0:12:12.56,dialog,Komari,0,0,0,,Nukumizu, kamu anggota Ekskul Sastra, 'kan?
+Dialogue: 10,0:12:13.30,0:12:13.61,dialog,Nukumizu,0,0,0,,Hah?
+Dialogue: 10,0:12:14.97,0:12:15.25,dialog,Komari,0,0,0,,Eh?
+Dialogue: 10,0:12:16.48,0:12:19.43,dialog,Nukumizu,0,0,0,,Kalau diingat lagi,\Nsaat pertama masuk sekolah,
+Dialogue: 10,0:12:19.43,0:12:23.00,dialog,Nukumizu,0,0,0,,aku menurut saja saat mereka menyuruhku\Nmenulis nama di Ekskul Sastra.
+Dialogue: 10,0:12:24.52,0:12:29.91,dialog,Nukumizu,0,0,0,,OSIS memperingatkan tentang anggota\Nyang hanya nama saja tanpa berpartisipasi...
+Dialogue: 10,0:12:30.83,0:12:32.53,dialog,Koto,0,0,0,,Nukumizu, ya?
+Dialogue: 10,0:12:32.53,0:12:33.90,dialog,Koto,0,0,0,,Lama tidak bertemu.
+Dialogue: 10,0:12:34.23,0:12:36.60,dialog,Nukumizu,0,0,0,,Maaf, aku sudah menjadi anggota gaib.
+Dialogue: 10,0:12:37.04,0:12:39.13,dialog,Koto,0,0,0,,Datang saja sudah membantu.
+Dialogue: 10,0:12:39.45,0:12:43.23,dialog,Koto,0,0,0,,Aku wakil ketua, Tsukinoki Koto.\NKelas tiga. Ingat aku?
+Dialogue: 10,0:12:43.43,0:12:45.22,dialog,Nukumizu,0,0,0,,Ah, ya, tentu saja.
+Dialogue: 10,0:12:46.02,0:12:47.61,dialog,Nukumizu,0,0,0,,Tentu saja, aku bohong.
+Dialogue: 10,0:12:49.80,0:12:51.88,dialog,Nukumizu,0,0,0,,Hm, boleh juga.
+Dialogue: 10,0:12:52.43,0:12:57.35,dialog,Koto,0,0,0,,Kamu bisa meminjam apa saja,\Ntapi jangan sentuh Dazai dan Mishima.
+Dialogue: 10,0:12:58.54,0:13:01.19,dialog,Koto,0,0,0,,Akhir-akhir ini, OSIS mengawasi kami,
+Dialogue: 10,0:13:01.74,0:13:05.44,dialog,Koto,0,0,0,,jadi kamu harus tinggal di Ekskul Sastra\Nuntuk sementara. Sampai jumpa.
+Dialogue: 10,0:13:07.19,0:13:10.54,dialog,Koto,0,0,0,,Jangan sentuh Dazai dan Mishima.
+Dialogue: 10,0:13:25.28,0:13:26.50,dialog,Nukumizu,0,0,0,,Terlepas dari buku BL,
+Dialogue: 10,0:13:26.50,0:13:29.45,dialog,Nukumizu,0,0,0,,aku senang mereka punya banyak\Nseri populer yang belum kubaca.
+Dialogue: 10,0:13:30.14,0:13:33.50,dialog,Nukumizu,0,0,0,,Aku bisa menghemat uang\Nmakan siang untuk sementara
+Dialogue: 10,0:13:33.50,0:13:36.87,dialog,Nukumizu,0,0,0,,dan fokus mendapatkan seri\Nyang tidak dimiliki Ekskul Sastra.
+Dialogue: 10,0:13:37.76,0:13:40.55,dialog,Kaju,0,0,0,,Kamu tidak boleh melewatkan\N"Kau adalah Ratu Kegelapan yang Lugu".
+Dialogue: 10,0:13:41.26,0:13:42.74,dialog,Kaju,0,0,0,,Beli dulu sampai volume 5 yang isinya
+Dialogue: 10,0:13:42.74,0:13:44.58,dialog,Kaju,0,0,0,,sampai karakter favorit Kaju\Njatuh ke kegelapan...
+Dialogue: 10,0:13:44.58,0:13:45.56,dialog,Nukumizu,0,0,0,,Kaju.
+Dialogue: 10,0:13:46.28,0:13:47.66,dialog,Nukumizu,0,0,0,,Kenapa kamu ada di kamarku?
+Dialogue: 10,0:13:47.67,0:13:50.58,dialog,Kaju,0,0,0,,Kakak mungkin tidak tahu,\Ntapi aku biasanya di sini.
+Dialogue: 10,0:13:50.58,0:13:52.10,dialog,Nukumizu,0,0,0,,Jangan katakan hal-hal\Nseram seperti itu.
+Dialogue: 10,0:13:52.10,0:13:55.19,dialog,Kaju,0,0,0,,Kakak, apakah kamu sudah\Npunya teman di sekolah?
+Dialogue: 10,0:13:57.12,0:13:58.76,dialog,Kaju,0,0,0,,Jangan khawatir, Kakak.
+Dialogue: 10,0:13:59.44,0:14:03.31,dialog,Kaju,0,0,0,,Kaju pasti akan membantumu\Nmencari teman.
+Dialogue: 10,0:14:03.70,0:14:05.55,dialog,Kaju,0,0,0,,Pertama, kamu perlu membuat bekal karakter.
+Dialogue: 10,0:14:05.99,0:14:06.74,dialog,Nukumizu,0,0,0,,Bekal karakter?
+Dialogue: 10,0:14:07.01,0:14:10.32,dialog,Kaju,0,0,0,,Ya. Kamu menangkap hati semua orang
+Dialogue: 10,0:14:10.32,0:14:12.23,dialog,Kaju,0,0,0,,dengan bekal karakter\Ndan memulai percakapan.
+Dialogue: 10,0:14:12.56,0:14:14.12,dialog,Nukumizu,0,0,0,,Tapi soal bekal...
+Dialogue: 10,0:14:14.12,0:14:17.79,dialog,Nukumizu,0,0,0,,Sudah ada seseorang yang membuatnya\Nuntuk sementara waktu.
+Dialogue: 10,0:14:20.75,0:14:23.88,dialog,Kaju,0,0,0,,Oh, Kakak. Apakah kamu punya pacar?
+Dialogue: 10,0:14:24.54,0:14:28.68,dialog,Kaju,0,0,0,,Tentu saja, seorang kakak yang bahkan\Ntidak punya teman pasti tidak punya pacar!
+Dialogue: 10,0:14:29.09,0:14:33.98,dialog,Kaju,0,0,0,,Tapi biasanya, apa seseorang yang bukan\Nteman atau pacar, membuatkanmu bekal?
+Dialogue: 10,0:14:34.05,0:14:37.27,dialog,Nukumizu,0,0,0,,Soal itu, aku membayarnya dengan benar.
+Dialogue: 10,0:14:37.33,0:14:39.19,dialog,Kaju,0,0,0,,Oh, seorang profesional?
+Dialogue: 10,0:14:39.19,0:14:42.25,dialog,Kaju,0,0,0,,Seperti kostum bento, ya.
+Dialogue: 10,0:14:42.25,0:14:44.54,dialog,Kaju,0,0,0,,Aku pernah mendengar tentang itu\Ndari temanku.
+Dialogue: 10,0:14:45.56,0:14:46.20,dialog,Nukumizu,0,0,0,,Kaju.
+Dialogue: 10,0:14:46.63,0:14:47.44,dialog,Kaju,0,0,0,,Apa?
+Dialogue: 10,0:14:48.75,0:14:50.92,dialog,Nukumizu,0,0,0,,Pilih temanmu dengan bijak.
+Dialogue: 10,0:14:52.53,0:14:53.56,dialog,Anna,0,0,0,,Bukankah itu jahat?
+Dialogue: 10,0:14:54.33,0:14:55.18,dialog,Nukumizu,0,0,0,,Soal apa?
+Dialogue: 10,0:14:56.03,0:14:59.52,dialog,Anna,0,0,0,,Soal kemarin, aku meminta bantuanmu, 'kan?
+Dialogue: 10,0:14:59.60,0:15:01.42,dialog,Anna,0,0,0,,Apakah kamu pernah bayangkan
+Dialogue: 10,0:15:01.42,0:15:05.16,dialog,Anna,0,0,0,,rasanya mendengarkan duet oleh pasangan\Nyang baru saja berkencan?
+Dialogue: 10,0:15:06.45,0:15:08.66,dialog,Nukumizu,0,0,0,,Lebih penting lagi, di mana bekalku?
+Dialogue: 10,0:15:09.75,0:15:11.17,dialog,Anna,0,0,0,,Ini, silakan.
+Dialogue: 10,0:15:12.12,0:15:13.90,dialog,Nukumizu,0,0,0,,Um, ini...
+Dialogue: 10,0:15:14.77,0:15:17.47,dialog,Anna,0,0,0,,Saat aku menyiapkan dua bekal pagi ini,
+Dialogue: 10,0:15:17.47,0:15:21.74,dialog,Anna,0,0,0,,Ibu berkata Sosuke pasti akan senang...
+Dialogue: 10,0:15:22.54,0:15:24.35,dialog,Nukumizu,0,0,0,,Ini bukannya dari minimarket?
+Dialogue: 10,0:15:24.53,0:15:27.44,dialog,Anna,0,0,0,,Makanya aku tidak bisa\Nmenyiapkan dua bekal!
+Dialogue: 10,0:15:27.47,0:15:29.37,dialog,Nukumizu,0,0,0,,Meskipun bagian luarnya\Nbuatan sendiri, tapi...
+Dialogue: 10,0:15:30.68,0:15:33.47,dialog,Nukumizu,0,0,0,,Eng, 268 yen.
+Dialogue: 10,0:15:33.64,0:15:34.16,dialog,Anna,0,0,0,,Murah.
+Dialogue: 10,0:15:34.33,0:15:36.07,dialog,Nukumizu,0,0,0,,Memang itu yang tertulis di bungkusnya.
+Dialogue: 10,0:15:38.73,0:15:40.09,dialog,Nukumizu,0,0,0,,Kalau begitu, 300 yen.
+Dialogue: 10,0:15:41.80,0:15:46.53,dialog,Nukumizu,0,0,0,,Daripada itu, sebaiknya kamu\Nmenjauh dari mereka.
+Dialogue: 10,0:15:47.46,0:15:50.72,dialog,Anna,0,0,0,,Di kelas, mereka sangat memperhatikanku.
+Dialogue: 10,0:15:51.54,0:15:55.15,dialog,Anna,0,0,0,,Habisnya Sosuke dan aku selalu bersama,
+Dialogue: 10,0:15:55.16,0:15:59.49,dialog,Anna,0,0,0,,nanti orang-orang berpikir,\N"Oh, Yanami ditolak?"
+Dialogue: 10,0:16:00.24,0:16:01.74,dialog,Nukumizu,0,0,0,,Eng...
+Dialogue: 10,0:16:01.74,0:16:03.68,dialog,Nukumizu,0,0,0,,Apa yang harus kukatakan?
+Dialogue: 10,0:16:05.01,0:16:06.67,dialog,Nukumizu,0,0,0,,350 yen.
+Dialogue: 10,0:16:10.90,0:16:12.90,dialog,Ayano,0,0,0,,Nukumizu, kudengar kamu\Nbergabung dengan Ekskul Sastra?
+Dialogue: 10,0:16:13.28,0:16:16.80,dialog,Ayano,0,0,0,,Guru bilang mereka punya\Nkoleksi lengkap Abe Kobo.
+Dialogue: 10,0:16:16.81,0:16:18.32,dialog,Ayano,0,0,0,,Boleh aku meminjamnya suatu waktu?
+Dialogue: 10,0:16:19.12,0:16:21.79,dialog,Nukumizu,0,0,0,,Uh... seharusnya tidak apa-apa.
+Dialogue: 10,0:16:21.79,0:16:23.39,dialog,Nukumizu,0,0,0,,Aku akan menanyakannya ke kakak kelas.
+Dialogue: 10,0:16:23.63,0:16:24.11,dialog,Ayano,0,0,0,,Terima kasih.
+Dialogue: 10,0:16:24.91,0:16:30.25,dialog,Lemon,0,0,0,,Mitsuki! Aku tidak ada ekskul hari ini,\Nmau pergi makan bersama?
+Dialogue: 10,0:16:30.50,0:16:32.75,dialog,Ayano,0,0,0,,Maaf, aku ada bimbel hari ini.
+Dialogue: 10,0:16:32.83,0:16:34.98,dialog,Lemon,0,0,0,,Eh? Kamu baru kelas satu.
+Dialogue: 10,0:16:34.98,0:16:38.00,dialog,Lemon,0,0,0,,Jika kamu hanya belajar,\Nkamu akan jadi bodoh.
+Dialogue: 10,0:16:38.43,0:16:41.44,dialog,Ayano,0,0,0,,Kamu perlu belajar lebih banyak\Nkalau kamu tidak ingin mengulang kelas.
+Dialogue: 10,0:16:42.24,0:16:45.97,dialog,Chihaya,0,0,0,,Mitsuki! Jika kita tidak pergi sekarang,\Nkita akan terlambat ke bimbel.
+Dialogue: 10,0:16:46.31,0:16:48.95,dialog,Ayano,0,0,0,,Ah, Chihaya!\NAku akan segera ke sana.
+Dialogue: 10,0:16:48.95,0:16:50.06,dialog,Ayano,0,0,0,,Sampai jumpa, Lemon.
+Dialogue: 10,0:16:50.37,0:16:52.98,dialog,Lemon,0,0,0,,Eh, ya... Dadah.
+Dialogue: 10,0:16:54.83,0:16:58.00,dialog,Lemon,0,0,0,,Hei, Nukumizu, apakah kamu berteman\Ndengan Mitsuki?
+Dialogue: 10,0:16:58.38,0:17:00.83,dialog,Nukumizu,0,0,0,,Eh... tidak juga.
+Dialogue: 10,0:17:00.83,0:17:03.06,dialog,Nukumizu,0,0,0,,Kami pergi ke tempat bimbel\Nyang sama, jadi...
+Dialogue: 10,0:17:03.08,0:17:04.86,dialog,Lemon,0,0,0,,Kalau begitu, apa kamu kenal\Ngadis yang tadi?
+Dialogue: 10,0:17:05.35,0:17:08.60,dialog,Nukumizu,0,0,0,,Um... Asagumo, ya?
+Dialogue: 10,0:17:08.60,0:17:10.81,dialog,Nukumizu,0,0,0,,Dia mengikuti kursus lanjutan\Nbersama Ayano.
+Dialogue: 10,0:17:10.98,0:17:12.76,dialog,Lemon,0,0,0,,Kursus lanjutan...
+Dialogue: 10,0:17:13.46,0:17:17.60,dialog,Lemon,0,0,0,,Kurasa Mitsuki\Nmenyukai gadis yang pintar, ya.
+Dialogue: 10,0:17:17.70,0:17:20.34,dialog,Anna,0,0,0,,Lemon, apa hubunganmu dengannya?
+Dialogue: 10,0:17:20.74,0:17:25.11,dialog,Lemon,0,0,0,,Bu-bukan apa-apa, kami hanya\Nselalu sekelas sepanjang SD...
+Dialogue: 10,0:17:25.11,0:17:27.29,dialog,Anna,0,0,0,,Seperti teman masa kecil, ya.
+Dialogue: 10,0:17:27.29,0:17:29.37,dialog,Anna,0,0,0,,Yang berarti...
+Dialogue: 10,0:17:29.59,0:17:31.83,dialog,Anna,0,0,0,,Gadis di sana itu adalah pelakor.
+Dialogue: 10,0:17:32.38,0:17:33.77,dialog,Nukumizu,0,0,0,,Pelakor?
+Dialogue: 10,0:17:34.34,0:17:36.07,dialog,Anna,0,0,0,,Dengar, Nukumizu.
+Dialogue: 10,0:17:36.08,0:17:38.92,dialog,Anna,0,0,0,,Perempuan itu bisa dibagi\Nmenjadi dua kategori.
+Dialogue: 10,0:17:38.92,0:17:41.30,dialog,Anna,0,0,0,,Teman masa kecil dan pelakor.
+Dialogue: 10,0:17:41.32,0:17:43.39,dialog,Nukumizu,0,0,0,,Aku mengerti.\NKlasifikasi yang lancang.
+Dialogue: 10,0:17:44.08,0:17:46.68,dialog,Lemon,0,0,0,,Hei, menurut kalian\Nbagaimana hubungan mereka?
+Dialogue: 10,0:17:47.19,0:17:51.14,dialog,Anna,0,0,0,,Mereka terlihat akrab,\Ntapi mereka baru bertemu, 'kan?
+Dialogue: 10,0:17:53.16,0:17:54.86,dialog,Anna,0,0,0,,Mereka pasti hanya berteman.
+Dialogue: 10,0:17:55.45,0:17:58.50,dialog,Lemon,0,0,0,,Benar, mereka pasti hanya berteman.
+Dialogue: 10,0:17:58.50,0:18:01.48,dialog,Lemon,0,0,0,,Yana, kamu benar-benar mengerti diriku.
+Dialogue: 10,0:18:01.48,0:18:05.16,dialog,Anna,0,0,0,,Lemon, entah kenapa\Naku merasa tidak asing denganmu.
+Dialogue: 10,0:18:05.16,0:18:06.38,dialog,Anna,0,0,0,,Aku akan mendukungmu!
+Dialogue: 10,0:18:09.60,0:18:12.27,dialog,Anna,0,0,0,,Hari ini, mereka mengundangku lagi.
+Dialogue: 10,0:18:12.28,0:18:14.90,dialog,Anna,0,0,0,,Mereka bertanya apakah aku\Nmau belajar di rumah Karen.
+Dialogue: 10,0:18:15.30,0:18:16.44,dialog,Nukumizu,0,0,0,,Kamu bisa saja menolaknya.
+Dialogue: 10,0:18:16.72,0:18:19.83,dialog,Anna,0,0,0,,Tapi jika aku tidak pergi,\Nmereka akan berduaan.
+Dialogue: 10,0:18:20.09,0:18:22.27,dialog,Nukumizu,0,0,0,,Omong-omong, bagaimana dengan bekalku?
+Dialogue: 10,0:18:22.78,0:18:26.62,dialog,Anna,0,0,0,,Nukumizu, mungkin ini sebabnya\Nkamu tidak punya teman.
+Dialogue: 10,0:18:26.71,0:18:27.73,dialog,Nukumizu,0,0,0,,Bukan urusanmu.
+Dialogue: 10,0:18:28.41,0:18:29.52,dialog,Anna,0,0,0,,Tolong pegang tutupnya.
+Dialogue: 10,0:18:31.96,0:18:34.09,dialog,Anna,0,0,0,,Aku hanya bisa\Nmenggunakan satu kotak makan,
+Dialogue: 10,0:18:34.31,0:18:38.00,dialog,Anna,0,0,0,,jadi aku mengisi dua porsi ke dalam satu.
+Dialogue: 10,0:18:38.35,0:18:39.90,dialog,Anna,0,0,0,,Baiklah, mari makan.
+Dialogue: 10,0:18:41.83,0:18:44.09,dialog,Anna,0,0,0,,Menurutmu berapa harganya, Nukumizu?
+Dialogue: 10,0:18:45.32,0:18:47.22,dialog,Nukumizu,0,0,0,,Eng, bisa kukatakan 400 yen.
+Dialogue: 10,0:18:47.44,0:18:49.00,dialog,Anna,0,0,0,,Baiklah, tidak buruk.
+Dialogue: 10,0:18:49.00,0:18:52.41,dialog,Anna,0,0,0,,Kalau terus begini, aku mungkin bisa\Nmelunasinya sebelum liburan musim panas.
+Dialogue: 10,0:19:54.13,0:19:56.24,dialog,Anna,0,0,0,,Kamu bisa melihat lapangan dari sini.
+Dialogue: 10,0:19:56.50,0:19:57.70,dialog,Nukumizu,0,0,0,,Oh, ya.
+Dialogue: 10,0:19:58.27,0:20:00.42,dialog,Anna,0,0,0,,Yang di sana itu Lemon, 'kan?
+Dialogue: 10,0:20:02.45,0:20:05.21,dialog,Anna,0,0,0,,Lemon benar-benar cepat, ya.
+Dialogue: 10,0:20:05.40,0:20:07.43,dialog,Nukumizu,0,0,0,,Dia memenangkan turnamen prefektur, 'kan?
+Dialogue: 10,0:20:07.97,0:20:08.90,dialog,Anna,0,0,0,,Kamu tahu banyak.
+Dialogue: 10,0:20:09.51,0:20:11.89,dialog,Nukumizu,0,0,0,,Serahkan padaku untuk membaca\Npapan buletin dengan teliti.
+Dialogue: 10,0:20:14.18,0:20:16.50,dialog,Anna,0,0,0,,Lemon hebat, ya.
+Dialogue: 10,0:20:35.25,0:20:38.40,dialog,Anna,0,0,0,,Aku... sudah ditolak, ya.
+Dialogue: 10,0:20:39.81,0:20:45.43,dialog,Anna,0,0,0,,Otakku tahu, tapi kurasa\Ntubuhku tidak mengerti.
+Dialogue: 10,0:20:47.11,0:20:50.68,dialog,Anna,0,0,0,,Aku melihat Lemon berlari,
+Dialogue: 10,0:20:50.68,0:20:54.32,dialog,Anna,0,0,0,,dan aku berpikir,\N"Aku sudah ditolak, ya?"
+Dialogue: 10,0:20:56.10,0:21:00.48,dialog,Anna,0,0,0,,Mungkin Nukumizu akan mengerti\Njika kamu pernah ditolak sekali.
+Dialogue: 10,0:21:00.94,0:21:02.39,dialog,Nukumizu,0,0,0,,Apa iya?
+Dialogue: 10,0:21:02.81,0:21:05.48,dialog,Anna,0,0,0,,Tidak ada yang berubah\Nketika kamu ditolak,
+Dialogue: 10,0:21:05.48,0:21:07.29,dialog,Anna,0,0,0,,dan tidak melegakan pikiranmu juga.
+Dialogue: 10,0:21:07.87,0:21:11.65,dialog,Anna,0,0,0,,Tapi karena semua\Nyang di sekitarmu bergerak maju,
+Dialogue: 10,0:21:11.65,0:21:14.17,dialog,Anna,0,0,0,,kamu tidak punya pilihan\Nselain bergerak maju juga.
+Dialogue: 10,0:21:14.86,0:21:17.97,dialog,Nukumizu,0,0,0,,Aku belum pernah ditolak,\Njadi aku benar-benar tidak tahu.
+Dialogue: 10,0:21:19.28,0:21:20.55,dialog,Anna,0,0,0,,Itu kalimat yang populer, ya.
+Dialogue: 10,0:21:26.29,0:21:27.87,dialog,Nukumizu,0,0,0,,Ada rumor yang mengatakan,
+Dialogue: 10,0:21:28.41,0:21:30.91,dialog,Nukumizu,0,0,0,,tujuh puluh persen pasangan siswa SMA\Nputus dalam satu tahun.
+Dialogue: 10,0:21:32.00,0:21:36.00,dialog,Nukumizu,0,0,0,,Terlepas dari kenyataan bahwa\Nsebagian besar putus setelah lulus,
+Dialogue: 10,0:21:36.71,0:21:38.89,dialog,Nukumizu,0,0,0,,semua orang masih terjebak\Ndalam percintaan,
+Dialogue: 10,0:21:39.74,0:21:41.74,dialog,Nukumizu,0,0,0,,menangis dan tertawa.
+Dialogue: 10,0:21:43.58,0:21:46.44,dialog,Nukumizu,0,0,0,,Aku tidak terlalu berharap\Npada kenyataan atau diriku sendiri
+Dialogue: 10,0:21:47.38,0:21:51.22,dialog,Nukumizu,0,0,0,,untuk bisa terombang-ambing\Ndalam hubungan sementara seperti itu.
+Dialogue: 10,0:21:52.87,0:21:55.47,dialog,Nukumizu,0,0,0,,Namun, kadang-kadang aku berpikir,
+Dialogue: 10,0:21:56.74,0:21:59.66,dialog,Nukumizu,0,0,0,,jika aku memiliki pengalaman\Nmasa muda seperti itu...
+Dialogue: 10,0:22:00.47,0:22:04.07,dialog,Nukumizu,0,0,0,,Jika aku berhadapan\Ndengan seorang heroine yang menangis...
+Dialogue: 10,0:22:05.49,0:22:08.64,dialog,Nukumizu,0,0,0,,Jika aku adalah protagonis\Ndari sebuah novel ringan...
+Dialogue: 10,0:22:10.80,0:22:11.91,dialog,Nukumizu,0,0,0,,Hal apa...
+Dialogue: 10,0:22:18.38,0:22:20.28,dialog,Nukumizu,0,0,0,,yang akan terlintas\Ndalam pikiranku saat itu?
+Dialogue: 10,0:01:33.87,0:01:35.67,dialog - atas,Anna,0,0,0,,Kamu mungkin tidak akan\Nbertemu dengannya lagi!
+Dialogue: 10,0:01:52.16,0:01:52.82,dialog - atas,Sosuke,0,0,0,,Apa?
+Dialogue: 10,0:03:39.09,0:03:40.37,dialog - atas,Nukumizu,0,0,0,,Um...
+Dialogue: 10,0:03:50.51,0:03:53.38,dialog - atas,Anna,0,0,0,,Aku tidak bisa menikah.
+Dialogue: 10,0:07:04.63,0:07:07.22,dialog - atas,Karen,0,0,0,,Kalau begitu, ayo kita\Nbertiga makan siang bersama.
+Dialogue: 10,0:07:32.24,0:07:33.75,dialog - atas,Nukumizu,0,0,0,,Hei, Yanami.
+Dialogue: 10,0:08:33.35,0:08:35.32,dialog - atas,Amanatsu,0,0,0,,Hei, Yanami!
+Dialogue: 10,0:11:26.89,0:11:29.84,dialog,Nukumizu,0,0,0,,Baiklah. Aku menantikannya...
+Dialogue: 10,0:14:23.92,0:14:25.28,dialog - atas,Nukumizu,0,0,0,,Tidak, tidak, aku tidak punya!
+Comment: 0,0:22:17.98,0:22:21.98,judul ep,Sign,0,0,0,,{\an5\blur0.5\bord0\pos(960,228)}Episode 1
+Comment: 0,0:22:17.98,0:22:21.98,judul ep,Sign,0,0,0,,{\an5\blur0.5\bord0\pos(960,746)}Kekalahan Teman Masa Kecil Profesional Yanami Anna
+Comment: 0,0:06:03.88,0:06:08.26,judul utama,Sign,0,0,0,,{\fad(0,976)\an5\blur0.5\bord0\pos(960,25)}Makeine: Too Many Losing Heroines!
+Comment: 0,0:06:10.26,0:06:11.97,tanda,Sign,0,0,0,,{\an5\blur0.5\bord3\c&HDFF1DC&\3c&H577560&\frz20.51\pos(716,264)}Surat Tanda Registrasi
+Comment: 0,0:06:10.26,0:06:11.97,tanda,Sign,0,0,0,,{\an5\fs40\blur0.5\bord3\c&H0E6353&\3c&H46FFF3&\frz20.51\pos(774,402)}Parkir Sepeda SMA Tsuwabuki
+Comment: 0,0:06:51.89,0:06:53.85,tanda,Sign,0,0,0,,{\an5\blur0.5\bord0\c&H9FA19B&\pos(988,48)}Pelajaran ke-4 Sejarah Dunia akan dimulai terlambat 10 menit. Belajar mandiri sampai saat itu!
+Comment: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an5\fs30\blur0.5\bord0\frz302.5\c&H474937&\pos(1398,300)}Setruk Pembayaran
+Comment: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an5\fs30\blur0.5\bord0\c&H474937&\pos(1220,214)\frz302.1}Menu
+Comment: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an5\fs30\blur0.5\bord2\c&H474937&\frz302.1\pos(1100,164)\3c&HA1A48F&}Minuman
+Comment: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an5\fs30\blur0.5\bord2\c&H474937&\frz302.1\3c&HA1A48F&\pos(1040,154)}Kentang goreng
+Comment: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an5\fs30\blur0.5\bord2\c&H474937&\frz302.1\3c&HA1A48F&\pos(1022,210)}Set steik
+Comment: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an5\fs30\blur0.5\bord2\c&H474937&\frz302.1\3c&HA1A48F&\pos(964,202)}Set hamburger
+Comment: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an5\fs30\blur0.5\bord2\c&H474937&\frz302.1\3c&HA1A48F&\pos(954,258)}Salad
+Comment: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an5\fs30\blur0.5\bord2\c&H474937&\frz302.1\3c&HA1A48F&\pos(904,274)}Sup
+Comment: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an5\fs30\blur0.5\bord2\c&H474937&\frz302.1\3c&HA1A48F&\pos(814,212)}Panekuk semangka
+Comment: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an5\fs30\blur0.5\bord2\c&H474937&\3c&HA1A48F&\pos(748,294)\frz298.3}Subtotal
+Comment: 0,0:11:27.66,0:11:31.00,tanda,Sign,0,0,0,,{\an5\fs50\blur0.5\bord2\c&H474937&\3c&HA1A48F&\frz295.2\pos(668,322)}Total
+Comment: 0,0:12:33.92,0:12:36.06,tanda,Sign,0,0,0,,{\fad(150,0)\an5\fs20\blur0.5\bord1\c&H3D4C47&\3c&H94AAA7&\pos(1566,330)}Jangan lewatkan tenggat
+Comment: 0,0:12:49.37,0:12:50.49,tanda,Sign,0,0,0,,{\an8\blur0.5\bord2)\c&H243530&\3c&HD4EBE0&}Raja Astras
+Comment: 0,0:12:59.71,0:13:00.53,tanda,Sign,0,0,0,,{\fad(0,200)\an5\fs40\blur0.5\bord0\frz312.3\pos(1032,132)\c&H050303&}Kau adalah pena
+Comment: 0,0:13:21.34,0:13:22.07,tanda,Sign,0,0,0,,{\fad(150,0)\an5\fs30\blur0.5\bord2\frz350.4\pos(988,772)\c&H4D5B4B&}Gadis Sekolah
+Comment: 0,0:16:06.69,0:16:09.11,tanda,Sign,0,0,0,,{\an2\fs100\blur2\bord3\pos(960,852)\c&HF2F0D4&}Sisa utang: 3.267 yen
+Comment: 0,0:18:58.65,0:19:01.62,tanda,Sign,0,0,0,,{\an5\blur0.5\bord0\fs30\c&H222025&\frz7.473\b0\pos(728,281.143)}Utang
+Comment: 0,0:18:58.65,0:19:01.62,tanda,Sign,0,0,0,,{\an5\blur0.5\bord0\fs30\c&H222025&\frz7.473\b0\pos(833.333,350.667)}yen
+Comment: 0,0:18:58.65,0:19:01.62,tanda,Sign,0,0,0,,{\an5\blur0.5\bord0\fs30\c&H222025&\frz7.473\b0\pos(796,405.333)}Sandwich ayam
+Comment: 0,0:18:58.65,0:19:01.62,tanda,Sign,0,0,0,,{\an5\blur0.5\bord0\fs30\c&H222025&\frz7.473\b0\pos(1065.333,348)}yen
+Comment: 0,0:18:58.65,0:19:01.62,tanda,Sign,0,0,0,,{\an5\blur0.5\bord0\fs30\c&H222025&\frz7.473\b0\pos(884.8,438.4)}yen
+Comment: 0,0:18:58.65,0:19:01.62,tanda,Sign,0,0,0,,{\an5\blur0.5\bord0\fs30\c&H222025&\frz7.473\b0\pos(918,522)}yen
+Comment: 0,0:18:58.65,0:19:01.62,tanda,Sign,0,0,0,,{\an5\blur0.5\bord0\fs30\c&H222025&\frz7.473\b0\pos(841.6,422.4)}yen
+Comment: 0,0:18:58.65,0:19:01.62,tanda,Sign,0,0,0,,{\an5\blur0.5\bord0\fs30\c&H222025&\frz7.473\b0\pos(750.666,485.333)}Nasi
+Comment: 0,0:18:58.65,0:19:01.62,tanda,Sign,0,0,0,,{\an5\blur0.5\bord0\fs30\c&H222025&\frz7.473\b0\pos(788,566)}Sisa utang
