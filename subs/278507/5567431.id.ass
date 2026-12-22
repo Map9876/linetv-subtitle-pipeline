@@ -1,0 +1,478 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0,0,0,1
+Style: judul ep,Noto Sans,70,&H00DB2734,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,4,0,3,0,0,0,1
+Style: dialog NOFIX,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,4,3,1,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.98,tanda,,0,0,0,,{\an5\fax-0.1\fs70\blur0\bord3\c&H324288&\frz6.479\move(1171,340,1171,402.4,0,1960)\3c&H84AED4&}\h\hRuang Audio Visual\h\h
+Dialogue: 0,0:03:18.28,0:03:21.86,judul ep,,0,0,0,,{\fad(500,0)\an4\blur0\c&HFE70B2&\pos(136,762)\b1}Pertarungan Akan Lebih Stabil Bila Ada Karakter yang Keahlian Khususnya Terbalik
+Dialogue: 0,0:04:41.67,0:04:43.63,tanda,,0,0,0,,{\fad(300,0)\fs45\an5\blur0\bord3\c&H6D5243&\b1\frz359.8\3c&HBAA996&\move(623.667,251.905,715,251.505,28,1947)}Ruang Praktik 2
+Dialogue: 0,0:05:48.03,0:05:50.03,tanda,,0,0,0,,{\fs50\an5\blur0\bord3\c&H3B4F80&\b1\frz359.8)\3c&H86A2C6&\move(1259.667,362.667,1158.571,362.667,26,1986)}Ruang Audio Visual
+Dialogue: 0,0:08:45.98,0:08:47.96,tanda,,0,0,0,,{\an5\fax-0.1\fs70\blur0\bord3\c&H324288&\frz6.479\move(1171,340,1171,402.4,0,1960)\3c&H84AED4&}\h\hRuang Audio Visual\h\h
+Dialogue: 10,0:00:01.12,0:00:04.94,dialog,,0,0,0,,Jadi, bagaimana caramu\Nmengubah diri sendiri, Tomozaki?
+Dialogue: 10,0:00:04.94,0:00:05.61,dialog,,0,0,0,,Aku?
+Dialogue: 10,0:00:05.86,0:00:08.23,dialog,,0,0,0,,Aku tak tahu bagaimana\Nberhubungan baik dengan yang lain,
+Dialogue: 10,0:00:08.23,0:00:10.11,dialog,,0,0,0,,karena tak pandai dalam hal itu.
+Dialogue: 10,0:00:11.57,0:00:13.32,dialog,,0,0,0,,Dalam kasusku...
+Dialogue: 10,0:00:14.00,0:00:15.11,dialog,,0,0,0,,Oh, iya.
+Dialogue: 10,0:00:15.11,0:00:16.74,dialog,,0,0,0,,Tunggu sebentar.
+Dialogue: 10,0:00:17.46,0:00:18.74,dialog,,0,0,0,,Kenapa?
+Dialogue: 10,0:00:18.74,0:00:20.25,dialog,,0,0,0,,Bukan apa-apa.
+Dialogue: 10,0:00:20.72,0:00:26.25,dialog,,0,0,0,,Jadi, dalam kasusku, yang sudah kulatih\Nadalah raut wajah, postur, dan cara berbicara.
+Dialogue: 10,0:00:27.23,0:00:29.71,dialog,,0,0,0,,Raut wajahku dari awal\Nsudah seperti orang mati.
+Dialogue: 10,0:00:30.06,0:00:31.60,dialog,,0,0,0,,Posturku juga tidak lurus.
+Dialogue: 10,0:00:31.60,0:00:33.72,dialog,,0,0,0,,Cara berbicaraku bergumam.
+Dialogue: 10,0:00:34.12,0:00:36.47,dialog,,0,0,0,,Sudah seperti panutan karakter suram.
+Dialogue: 10,0:00:36.67,0:00:39.57,dialog,,0,0,0,,Namun, cara bicaramu\Nsekarang terlihat ceria,
+Dialogue: 10,0:00:39.57,0:00:41.47,dialog,,0,0,0,,dan auramu sudah berubah.
+Dialogue: 10,0:00:42.33,0:00:44.73,dialog,,0,0,0,,Be-Benarkah?
+Dialogue: 10,0:00:45.30,0:00:47.13,dialog,,0,0,0,,Caramu tersipu malu masih aneh!
+Dialogue: 10,0:00:47.13,0:00:49.94,dialog,,0,0,0,,Tidak, hal itu akan kuubah mulai sekarang.
+Dialogue: 10,0:00:50.46,0:00:53.32,dialog,,0,0,0,,Lebih penting dari itu,\Nhal yang harus pertama kau lakukan
+Dialogue: 10,0:00:53.32,0:00:55.82,dialog,,0,0,0,,adalah mengerti dengan\Nkeadaan dirimu sekarang.
+Dialogue: 10,0:00:56.05,0:00:57.54,dialog,,0,0,0,,Keadaan diriku?
+Dialogue: 10,0:00:58.16,0:00:59.33,dialog,,0,0,0,,Apa maksudnya?
+Dialogue: 10,0:01:00.76,0:01:01.95,dialog,,0,0,0,,Itu...
+Dialogue: 10,0:01:02.57,0:01:04.93,dialog,,0,0,0,,Caramu tertawa pun\Nentah mengapa menjijikkan.
+Dialogue: 10,0:01:05.23,0:01:06.96,dialog,,0,0,0,,Aku juga berpikir seperti itu.
+Dialogue: 10,0:01:07.33,0:01:09.46,dialog,,0,0,0,,Sip. Apa sudah cukup, ya?
+Dialogue: 10,0:01:09.77,0:01:11.46,dialog,,0,0,0,,Caramu tersipu malu masih aneh!
+Dialogue: 10,0:01:11.46,0:01:13.72,dialog,,0,0,0,,Tidak, hal itu akan kuubah mulai sekarang.
+Dialogue: 10,0:01:14.13,0:01:14.72,dialog,,0,0,0,,Hei!
+Dialogue: 10,0:01:14.72,0:01:15.59,dialog,,0,0,0,,Merekam tanpa izin!
+Dialogue: 10,0:01:15.59,0:01:17.88,dialog,,0,0,0,,Tidak, dengarkan dahulu.
+Dialogue: 10,0:01:17.88,0:01:19.10,dialog,,0,0,0,,Coba dengar perkataanmu.
+Dialogue: 10,0:01:19.34,0:01:20.89,dialog,,0,0,0,,Keadaan diriku?
+Dialogue: 10,0:01:20.89,0:01:21.78,dialog,,0,0,0,,Apa maksudnya?
+Dialogue: 10,0:01:23.22,0:01:24.57,dialog,,0,0,0,,Itu...
+Dialogue: 10,0:01:24.57,0:01:27.35,dialog,,0,0,0,,Caramu tertawa pun\Nentah mengapa menjijikkan.
+Dialogue: 10,0:01:27.66,0:01:28.66,dialog,,0,0,0,,Bagaimana?
+Dialogue: 10,0:01:28.98,0:01:31.13,dialog,,0,0,0,,Mulutku kotor, ya?
+Dialogue: 10,0:01:31.13,0:01:32.02,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:01:32.02,0:01:33.23,dialog,,0,0,0,,Cara kita berbicara itu
+Dialogue: 10,0:01:33.23,0:01:36.19,dialog,,0,0,0,,terkadang berbeda\Ndengan apa yang kita bayangkan.
+Dialogue: 10,0:01:37.11,0:01:39.95,dialog,,0,0,0,,Jika kita tahu\Nseperti apa cara kita berbicara,
+Dialogue: 10,0:01:39.95,0:01:42.89,dialog,,0,0,0,,mungkin kita akan tahu\Nkita harus berubah seperti apa, 'kan?
+Dialogue: 10,0:01:42.89,0:01:43.75,dialog,,0,0,0,,Mungkin saja.
+Dialogue: 10,0:01:44.41,0:01:45.66,dialog,,0,0,0,,Aku mengerti!
+Dialogue: 10,0:01:46.01,0:01:48.00,dialog,,0,0,0,,Aku akan berusaha mencobanya!
+Dialogue: 10,0:03:23.85,0:03:26.47,dialog,,0,0,0,,Selanjutnya coba latihan berbicara\Ndengan suara ibu.
+Dialogue: 10,0:03:28.98,0:03:30.27,dialog,,0,0,0,,Oke.
+Dialogue: 10,0:03:30.27,0:03:31.79,dialog,,0,0,0,,Apa kau sudah terbiasa?
+Dialogue: 10,0:03:31.79,0:03:32.48,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:03:32.48,0:03:33.93,dialog,,0,0,0,,Kau cepat mengingat, ya.
+Dialogue: 10,0:03:33.93,0:03:35.23,dialog,,0,0,0,,Tama memang hebat.
+Dialogue: 10,0:03:35.58,0:03:36.82,dialog,,0,0,0,,Hore!
+Dialogue: 10,0:03:37.32,0:03:39.32,dialog,,0,0,0,,Apa kau bisa berlatih walaupun sendiri?
+Dialogue: 10,0:03:39.82,0:03:41.20,dialog,,0,0,0,,Ya!
+Dialogue: 10,0:03:41.38,0:03:43.42,dialog,,0,0,0,,Bagus sekali.
+Dialogue: 10,0:03:43.42,0:03:45.41,dialog,,0,0,0,,Dia bahkan lebih hebat dariku.
+Dialogue: 10,0:03:45.41,0:03:46.26,dialog,,0,0,0,,Eh?!
+Dialogue: 10,0:03:46.26,0:03:47.98,dialog,,0,0,0,,Sudah boleh dapat sertifikat kelulusan.
+Dialogue: 10,0:03:47.98,0:03:48.59,dialog,,0,0,0,,Hei!
+Dialogue: 10,0:03:48.59,0:03:50.33,dialog,,0,0,0,,Aku belum belajar apa pun!
+Dialogue: 10,0:03:50.33,0:03:54.58,dialog,,0,0,0,,Kekuatan dasarmu jauh lebih tinggi dariku.
+Dialogue: 10,0:03:54.58,0:03:57.10,dialog,,0,0,0,,Alasanmu tidak bisa berbaur di dalam kelas,
+Dialogue: 10,0:03:57.10,0:04:00.06,dialog,,0,0,0,,kupikir bukan karena cara berbicara\Natau raut wajah.
+Dialogue: 10,0:04:00.06,0:04:02.84,dialog,,0,0,0,,Lalu, apa masalah yang kumiliki?
+Dialogue: 10,0:04:04.20,0:04:09.81,dialog,,0,0,0,,Untuk sekarang, kupikir kau harus berhenti\Nuntuk berdebat dengan Konno.
+Dialogue: 10,0:04:11.48,0:04:13.60,dialog,,0,0,0,,Baik, aku mengerti.
+Dialogue: 10,0:04:14.50,0:04:15.61,dialog,,0,0,0,,Tama!
+Dialogue: 10,0:04:15.61,0:04:17.32,dialog,,0,0,0,,Maaf membuatmu menunggu.
+Dialogue: 10,0:04:17.79,0:04:18.36,dialog,,0,0,0,,Eh...
+Dialogue: 10,0:04:18.36,0:04:19.96,dialog,,0,0,0,,Ada Tomozaki juga?
+Dialogue: 10,0:04:19.96,0:04:20.80,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:04:20.80,0:04:22.01,dialog,,0,0,0,,Kenapa?
+Dialogue: 10,0:04:22.01,0:04:24.61,dialog,,0,0,0,,Yah, itu... ceritanya panjang.
+Dialogue: 10,0:04:24.61,0:04:26.37,dialog,,0,0,0,,Aoi tidak bersamamu?
+Dialogue: 10,0:04:26.65,0:04:30.12,dialog,,0,0,0,,Dia sepertinya akan sibuk dengan\Ntugas ketua OSIS-nya untuk beberapa waktu.
+Dialogue: 10,0:04:30.12,0:04:31.62,dialog,,0,0,0,,Jadi, Brain,
+Dialogue: 10,0:04:31.62,0:04:34.21,dialog,,0,0,0,,jelaskan ada apa dengan situasi ini?
+Dialogue: 10,0:04:34.21,0:04:35.88,dialog,,0,0,0,,Ah, itu...
+Dialogue: 10,0:04:35.88,0:04:37.88,dialog,,0,0,0,,Jadi, bagaimanapun itu...
+Dialogue: 10,0:04:43.20,0:04:46.64,dialog,,0,0,0,,Kau menentang Tama untuk berubah, ya?
+Dialogue: 10,0:04:47.22,0:04:48.54,dialog,,0,0,0,,Bukankah aku sudah bilang?
+Dialogue: 10,0:04:48.54,0:04:50.25,dialog,,0,0,0,,Hanabi itu tidak salah.
+Dialogue: 10,0:04:50.25,0:04:52.45,dialog,,0,0,0,,Karena itu, dia tidak boleh berubah.
+Dialogue: 10,0:04:53.08,0:04:55.77,dialog,,0,0,0,,Walaupun Tama yang menginginkan hal itu?
+Dialogue: 10,0:04:57.28,0:04:59.04,dialog,,0,0,0,,Tama berkata padaku.
+Dialogue: 10,0:04:59.04,0:05:03.40,dialog,,0,0,0,,Karena keadaan ini membuat Mimimi sedih,\Njadi, dia ingin mengubah dirinya.
+Dialogue: 10,0:05:03.77,0:05:06.36,dialog,,0,0,0,,Dengan keinginannya sendiri.
+Dialogue: 10,0:05:07.86,0:05:08.74,dialog,,0,0,0,,Begitu.
+Dialogue: 10,0:05:08.74,0:05:12.29,dialog,,0,0,0,,Aku ingin kau membantu sebisa mungkin.
+Dialogue: 10,0:05:13.05,0:05:14.41,dialog,,0,0,0,,Jika Hanabi berubah,
+Dialogue: 10,0:05:15.25,0:05:16.92,dialog,,0,0,0,,semuanya tidak ada artinya lagi.
+Dialogue: 10,0:05:18.52,0:05:20.42,dialog,,0,0,0,,Hinami...
+Dialogue: 10,0:05:21.33,0:05:22.42,dialog,,0,0,0,,Hari itu,
+Dialogue: 10,0:05:22.42,0:05:25.30,dialog,,0,0,0,,suasana di dalam kelas sedikit berubah.
+Dialogue: 10,0:05:28.50,0:05:30.30,dialog,,0,0,0,,Jika sebelumnya, saat seperti ini
+Dialogue: 10,0:05:30.30,0:05:32.56,dialog,,0,0,0,,Konno dan Tama mulai berdebat.
+Dialogue: 10,0:05:33.56,0:05:36.56,dialog,,0,0,0,,Suasana di dalam kelas\Nmenjadi buruk, tapi...
+Dialogue: 10,0:05:43.46,0:05:44.49,dialog,,0,0,0,,Sip!
+Dialogue: 10,0:05:49.29,0:05:51.18,dialog,,0,0,0,,Hebat sekali, Tama.
+Dialogue: 10,0:05:51.18,0:05:52.96,dialog,,0,0,0,,Kau bisa menahan diri saat itu.
+Dialogue: 10,0:05:52.96,0:05:54.54,dialog,,0,0,0,,Ya, meski aku agak kesal,
+Dialogue: 10,0:05:54.89,0:05:57.54,dialog,,0,0,0,,tapi karena aku punya sesuatu\Nyang lebih penting.
+Dialogue: 10,0:05:57.54,0:06:01.40,dialog,,0,0,0,,Namun, kalau tetap seperti ini,\Nmeski bisa mencegah situasi menjadi buruk,
+Dialogue: 10,0:06:01.40,0:06:04.53,dialog,,0,0,0,,tidak bisa membuat situasi\Njadi membaik juga.
+Dialogue: 10,0:06:04.53,0:06:06.30,dialog,,0,0,0,,Benar juga, ya.
+Dialogue: 10,0:06:06.30,0:06:08.93,dialog,,0,0,0,,Jadi, hal yang harus dilakukan sekarang,
+Dialogue: 10,0:06:08.93,0:06:14.43,dialog,,0,0,0,,membuat teman-teman di dalam kelas\Nmenjadikan keadaan seperti berpihak kepada Tama.
+Dialogue: 10,0:06:16.45,0:06:19.94,dialog,,0,0,0,,Apa yang dipikirkan oleh teman-teman\Ndi kelas itu sulit diketahui, ya.
+Dialogue: 10,0:06:20.48,0:06:24.25,dialog,,0,0,0,,Walaupun aku bisa sedikit tahu\Napa yang seseorang sedang pikirkan.
+Dialogue: 10,0:06:24.25,0:06:27.57,dialog,,0,0,0,,Jika itu semua teman di kelas,\Naku sama sekali tidak tahu.
+Dialogue: 10,0:06:27.57,0:06:29.40,dialog,,0,0,0,,Benar juga.
+Dialogue: 10,0:06:29.40,0:06:32.72,dialog,,0,0,0,,Membaca situasi dan arus itu\Nsangat sulit, ya.
+Dialogue: 10,0:06:32.72,0:06:33.94,dialog,,0,0,0,,Tomozaki juga?
+Dialogue: 10,0:06:33.94,0:06:37.38,dialog,,0,0,0,,Walaupun akhir-akhir ini\Naku jadi sedikit mengerti,
+Dialogue: 10,0:06:37.38,0:06:40.21,dialog,,0,0,0,,butuh waktu lima bulan\Nuntuk bisa sampai ke sini.
+Dialogue: 10,0:06:40.21,0:06:43.84,dialog,,0,0,0,,Jika seperti itu, mungkin akan lama, ya.
+Dialogue: 10,0:06:44.18,0:06:45.22,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:06:45.22,0:06:51.58,dialog,,0,0,0,,Maka dari itu, kita butuh cara yang bisa\Nmengubah semuanya terbalik dengan cepat.
+Dialogue: 10,0:06:51.96,0:06:53.60,dialog,,0,0,0,,Jika kita berdua saja...
+Dialogue: 10,0:06:56.10,0:06:58.00,dialog,,0,0,0,,Hai, kalian berdua.
+Dialogue: 10,0:06:58.00,0:06:59.73,dialog,,0,0,0,,Sepertinya kalian sedang kesulitan, ya?
+Dialogue: 10,0:06:59.73,0:07:01.21,dialog,,0,0,0,,Mizusawa?
+Dialogue: 10,0:07:04.05,0:07:04.97,dialog,,0,0,0,,Yah...
+Dialogue: 10,0:07:04.98,0:07:06.98,dialog,,0,0,0,,Sudah kuduga, Fumiya itu
+Dialogue: 10,0:07:06.98,0:07:09.95,dialog,,0,0,0,,pada dasarnya sering melakukan sesuatu\Ndi belakang layar, ya?
+Dialogue: 10,0:07:10.18,0:07:11.90,dialog,,0,0,0,,Apa maksudnya itu?
+Dialogue: 10,0:07:11.90,0:07:14.51,dialog,,0,0,0,,Karena kalian sepertinya\Nsedang melakukan sesuatu,
+Dialogue: 10,0:07:14.51,0:07:16.14,dialog,,0,0,0,,jadi aku menandai kalian.
+Dialogue: 10,0:07:16.14,0:07:18.64,dialog,,0,0,0,,Mungkin tentang cara\Nmengatasi Erika, bukan?
+Dialogue: 10,0:07:18.64,0:07:21.73,dialog,,0,0,0,,Jadi... sampai sejauh itu diketahui, ya?
+Dialogue: 10,0:07:21.73,0:07:23.56,dialog,,0,0,0,,Ternyata dugaanku benar?
+Dialogue: 10,0:07:24.71,0:07:27.21,dialog,,0,0,0,,Apa akhir-akhir ini kau baik-baik saja?
+Dialogue: 10,0:07:27.50,0:07:29.09,dialog,,0,0,0,,Aku baik-baik saja.
+Dialogue: 10,0:07:30.72,0:07:32.89,dialog,,0,0,0,,Apa lebih baik aku tidak ada di sini?
+Dialogue: 10,0:07:32.89,0:07:34.77,dialog,,0,0,0,,Tidak, bukan begitu.
+Dialogue: 10,0:07:35.41,0:07:38.81,dialog,,0,0,0,,Kau sengaja datang melihat keadaan kami?
+Dialogue: 10,0:07:38.81,0:07:40.52,dialog,,0,0,0,,Begitulah.
+Dialogue: 10,0:07:40.52,0:07:46.32,dialog,,0,0,0,,Jika untuk melawan Erika,\Nbukankah lebih baik ada orang licik sepertiku?
+Dialogue: 10,0:07:48.94,0:07:49.82,dialog,,0,0,0,,Kau ini...
+Dialogue: 10,0:07:49.82,0:07:51.70,dialog,,0,0,0,,Apa kalian tidak akur?
+Dialogue: 10,0:07:51.70,0:07:54.32,dialog,,0,0,0,,Tama, Mizusawa, dan Nakamura...
+Dialogue: 10,0:07:54.32,0:07:56.08,dialog,,0,0,0,,Kau berbicara seperti itu lagi.
+Dialogue: 10,0:07:56.08,0:07:58.95,dialog,,0,0,0,,Tapi karena itu memang sepertimu,\Njadi tak apa-apa. Lihat.
+Dialogue: 10,0:07:59.44,0:08:02.50,dialog,,0,0,0,,Tama itu tidak bisa mengalah\Nkepada hal yang diyakini, bukan?
+Dialogue: 10,0:08:02.50,0:08:05.14,dialog,,0,0,0,,Shuuji dan Erika juga\Nmemiliki perangai seorang bos.
+Dialogue: 10,0:08:05.14,0:08:07.36,dialog,,0,0,0,,Seperti air dan minyak.
+Dialogue: 10,0:08:07.36,0:08:10.34,dialog,,0,0,0,,Lagi pula, dengan Shuuji pun\Npernah bertengkar hebat.
+Dialogue: 10,0:08:10.34,0:08:12.70,dialog,,0,0,0,,Aku dan Takei ikut terlibat.
+Dialogue: 10,0:08:12.70,0:08:15.58,dialog,,0,0,0,,Saat sesuatu terjadi,\Naku pasti ada di pihak Shuuji.
+Dialogue: 10,0:08:15.58,0:08:18.22,dialog,,0,0,0,,Jadi tidak akan berefek apa-apa\Njika kesanku makin buruk.
+Dialogue: 10,0:08:20.41,0:08:21.52,dialog,,0,0,0,,Maka dari itu,
+Dialogue: 10,0:08:21.52,0:08:23.77,dialog,,0,0,0,,jika kalian sedang ada kesulitan,
+Dialogue: 10,0:08:23.77,0:08:26.04,dialog,,0,0,0,,kalian bisa konsultasi kepadaku.
+Dialogue: 10,0:08:26.04,0:08:26.94,dialog,,0,0,0,,Aku duluan.
+Dialogue: 10,0:08:29.82,0:08:31.57,dialog,,0,0,0,,Mizusawa, tunggu sebentar!
+Dialogue: 10,0:08:32.95,0:08:34.04,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:08:34.04,0:08:35.70,dialog,,0,0,0,,Apa yang harus dilakukan pertama-tama...
+Dialogue: 10,0:08:36.13,0:08:38.20,dialog,,0,0,0,,Tugas Tama mulai dari hari ini adalah
+Dialogue: 10,0:08:38.61,0:08:41.70,dialog,,0,0,0,,menjadi akrab dengan Mizusawa!
+Dialogue: 10,0:08:46.45,0:08:47.96,dialog,,0,0,0,,Jadi begitu.
+Dialogue: 10,0:08:47.96,0:08:51.16,dialog,,0,0,0,,Latihan untuk bisa akrab\Ndengan teman-teman di kelas, ya?
+Dialogue: 10,0:08:51.16,0:08:54.36,dialog,,0,0,0,,Terus aku dijadikan untuk percobaan, ya?
+Dialogue: 10,0:08:54.36,0:08:55.09,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:08:55.09,0:08:58.28,dialog,,0,0,0,,Salah satu alasan Tama\Ntidak bisa berbaur dengan yang lain adalah
+Dialogue: 10,0:08:58.28,0:09:02.60,dialog,,0,0,0,,karena hatinya yang tak terbuka\Ndan tak bisa mengalah dengan apa yang ia yakini.
+Dialogue: 10,0:09:02.60,0:09:04.97,dialog,,0,0,0,,Makanya, menghancurkan itu adalah
+Dialogue: 10,0:09:04.97,0:09:07.34,dialog,,0,0,0,,salah satu langkah yang penting.\NAku pikir begitu.
+Dialogue: 10,0:09:07.34,0:09:08.44,dialog,,0,0,0,,Oke.
+Dialogue: 10,0:09:08.44,0:09:11.44,dialog,,0,0,0,,Jika kau yang bilang, aku akan membantu,
+Dialogue: 10,0:09:11.44,0:09:13.10,dialog,,0,0,0,,tapi selebihnya Tama yang memutuskan.
+Dialogue: 10,0:09:15.99,0:09:18.74,dialog,,0,0,0,,Aku ingin coba melakukannya!
+Dialogue: 10,0:09:21.81,0:09:24.98,dialog,,0,0,0,,Ini pertama kalinya\Nkita bisa berbicara seperti ini, ya.
+Dialogue: 10,0:09:24.98,0:09:26.42,dialog,,0,0,0,,Benar juga.
+Dialogue: 10,0:09:26.42,0:09:29.25,dialog,,0,0,0,,Apa kau tidak suka berurusan denganku\Nsama seperti dengan Shuuji?
+Dialogue: 10,0:09:29.25,0:09:30.94,dialog,,0,0,0,,Aku berpikir kau ada di balik Nakamura,
+Dialogue: 10,0:09:30.94,0:09:33.76,dialog,,0,0,0,,mengatakan banyak hal kepadanya\Ndan bersikap buruk.
+Dialogue: 10,0:09:35.49,0:09:37.89,dialog,,0,0,0,,Begitu. Bersikap buruk, ya?
+Dialogue: 10,0:09:37.89,0:09:40.89,dialog,,0,0,0,,Karena aku benci hal seperti itu,\Njadi aku menghindarinya.
+Dialogue: 10,0:09:40.89,0:09:42.60,dialog,,0,0,0,,Menghindar...
+Dialogue: 10,0:09:45.01,0:09:46.01,dialog,,0,0,0,,Hei, Fumiya.
+Dialogue: 10,0:09:46.01,0:09:48.18,dialog,,0,0,0,,Dia berbicara seenaknya melebihimu.
+Dialogue: 10,0:09:48.18,0:09:50.23,dialog,,0,0,0,,Ini masih sebatas perkenalan, lo.
+Dialogue: 10,0:09:50.23,0:09:51.60,dialog,,0,0,0,,Kau serius?
+Dialogue: 10,0:09:52.14,0:09:55.49,dialog,,0,0,0,,Tapi memang sepertinya\Ndia tidak suka denganku.
+Dialogue: 10,0:09:55.49,0:09:56.95,dialog,,0,0,0,,Dibilang tidak suka...
+Dialogue: 10,0:09:56.95,0:09:59.74,dialog,,0,0,0,,Kau harus coba bicara dengannya\Nsupaya tahu dia orang seperti apa.
+Dialogue: 10,0:10:01.17,0:10:03.25,dialog,,0,0,0,,Jika memang karena tidak tahu,
+Dialogue: 10,0:10:03.25,0:10:05.25,dialog,,0,0,0,,apa ada sesuatu\Nyang ingin ditanyakan kepadaku?
+Dialogue: 10,0:10:05.67,0:10:07.08,dialog,,0,0,0,,Untuk saat ini tidak ada.
+Dialogue: 10,0:10:08.80,0:10:10.13,dialog,,0,0,0,,Aku juga merasa begitu.
+Dialogue: 10,0:10:10.97,0:10:13.46,dialog,,0,0,0,,Tapi ada satu hal\Nyang membuatku penasaran.
+Dialogue: 10,0:10:14.10,0:10:14.84,dialog,,0,0,0,,Apa itu?
+Dialogue: 10,0:10:14.84,0:10:17.34,dialog,,0,0,0,,Apa Mizusawa menyukai Aoi?
+Dialogue: 10,0:10:17.66,0:10:18.97,dialog,,0,0,0,,Tama?!
+Dialogue: 10,0:10:18.97,0:10:24.60,dialog,,0,0,0,,Aku penasaran dengan gosip ini\Nkarena Aoi punya banyak rahasia.
+Dialogue: 10,0:10:32.32,0:10:33.61,dialog,,0,0,0,,Ya, aku menyukainya.
+Dialogue: 10,0:10:34.86,0:10:36.86,dialog,,0,0,0,,Jadi memang seperti itu?
+Dialogue: 10,0:10:36.86,0:10:39.20,dialog,,0,0,0,,Sebagai teman, ya.
+Dialogue: 10,0:10:39.20,0:10:40.46,dialog,,0,0,0,,Begitu, ya.
+Dialogue: 10,0:10:40.46,0:10:44.58,dialog,,0,0,0,,Aku tidak menyangka Tama tertarik\Ndengan urusan percintaan, ya.
+Dialogue: 10,0:10:44.58,0:10:46.83,dialog,,0,0,0,,Bukan seperti itu!
+Dialogue: 10,0:10:47.26,0:10:49.25,dialog,,0,0,0,,Sekarang tidak ada orang\Nyang kau sukai, Tama?
+Dialogue: 10,0:10:49.25,0:10:50.32,dialog,,0,0,0,,Tidak ada!
+Dialogue: 10,0:10:50.32,0:10:51.82,dialog,,0,0,0,,Tidak mungkin ada!
+Dialogue: 10,0:10:51.82,0:10:53.64,dialog,,0,0,0,,Jadi ada, ya?
+Dialogue: 10,0:10:53.64,0:10:54.56,dialog,,0,0,0,,Siapa itu?
+Dialogue: 10,0:10:55.06,0:10:55.84,dialog,,0,0,0,,Hei!
+Dialogue: 10,0:10:55.84,0:10:58.09,dialog,,0,0,0,,Jangan seenaknya memutuskan ada!
+Dialogue: 10,0:11:00.34,0:11:03.35,dialog,,0,0,0,,Rapat strategi sepulang sekolah\Nberdua saja...
+Dialogue: 10,0:11:03.60,0:11:05.35,dialog,,0,0,0,,Mencurigakan sekali.
+Dialogue: 10,0:11:05.60,0:11:06.72,dialog,,0,0,0,,Jelas tidak seperti itu!
+Dialogue: 10,0:11:06.72,0:11:08.97,dialog,,0,0,0,,Tidak mungkin untuk Tomozaki!
+Dialogue: 10,0:11:08.97,0:11:13.61,dialog,,0,0,0,,Jika kau menyangkal sekeras itu...
+Dialogue: 10,0:11:13.61,0:11:15.18,dialog,,0,0,0,,Ah, maafkan aku.
+Dialogue: 10,0:11:16.42,0:11:19.66,dialog,,0,0,0,,Kalian memang menarik.
+Dialogue: 10,0:11:21.01,0:11:22.36,dialog,,0,0,0,,Tama.
+Dialogue: 10,0:11:22.36,0:11:24.24,dialog,,0,0,0,,Maaf membuatmu menunggu.
+Dialogue: 10,0:11:24.58,0:11:25.12,dialog,,0,0,0,,Eh...
+Dialogue: 10,0:11:25.45,0:11:27.14,dialog,,0,0,0,,Hari ini ada Takahiro juga?
+Dialogue: 10,0:11:27.14,0:11:28.12,dialog,,0,0,0,,Yo!
+Dialogue: 10,0:11:28.12,0:11:29.28,dialog,,0,0,0,,Kenapa?
+Dialogue: 10,0:11:29.28,0:11:30.87,dialog,,0,0,0,,Situasi macam apa ini?
+Dialogue: 10,0:11:32.36,0:11:33.38,dialog,,0,0,0,,Oh...
+Dialogue: 10,0:11:33.38,0:11:34.93,dialog,,0,0,0,,Jadi seperti itu.
+Dialogue: 10,0:11:34.93,0:11:36.38,dialog,,0,0,0,,Dilindungi oleh dua orang.
+Dialogue: 10,0:11:36.38,0:11:39.06,dialog,,0,0,0,,Tama tidak boleh diremehkan.
+Dialogue: 10,0:11:39.06,0:11:40.88,dialog,,0,0,0,,Ada dua bunga di kedua tangannya, ya.
+Dialogue: 10,0:11:40.88,0:11:43.89,dialog,,0,0,0,,Masih tetap dibilang bunga\Nwalaupun laki-laki, ya?
+Dialogue: 10,0:11:43.89,0:11:45.14,dialog,,0,0,0,,Seharusnya tidak, bukan?
+Dialogue: 10,0:11:45.14,0:11:47.18,dialog,,0,0,0,,Eh? Apa benar?
+Dialogue: 10,0:11:47.18,0:11:48.14,dialog,,0,0,0,,Terus apa?
+Dialogue: 10,0:11:48.14,0:11:51.05,dialog,,0,0,0,,Bukankah jadi semacam kesatria\Ndi kedua tangan?
+Dialogue: 10,0:11:51.05,0:11:53.34,dialog,,0,0,0,,Tidak, meski itu cocok untuk Mizusawa,
+Dialogue: 10,0:11:53.34,0:11:56.40,dialog,,0,0,0,,tapi untukku bunga atau kesatria\Ntidak cocok.
+Dialogue: 10,0:11:56.70,0:11:59.65,dialog,,0,0,0,,Tomozaki, kau lagi-lagi\Nberkata hal seperti itu.
+Dialogue: 10,0:11:59.65,0:12:01.92,dialog,,0,0,0,,Padahal kau juga memiliki sisi keren.
+Dialogue: 10,0:12:01.92,0:12:04.78,dialog,,0,0,0,,Milikilah sedikit kepercayaan diri!
+Dialogue: 10,0:12:04.78,0:12:06.28,dialog,,0,0,0,,Ya...
+Dialogue: 10,0:12:06.28,0:12:08.38,dialog,,0,0,0,,Kakak jadi sedih.
+Dialogue: 10,0:12:08.38,0:12:10.29,dialog,,0,0,0,,Melihat dirimu yang selalu\Nmerendahkan diri.
+Dialogue: 10,0:12:10.29,0:12:12.79,dialog,,0,0,0,,Aku juga berpikir seperti itu.
+Dialogue: 10,0:12:12.79,0:12:16.14,dialog,,0,0,0,,Benar, Fumiya memang\Nmemiliki sisi seperti itu, ya.
+Dialogue: 10,0:12:16.14,0:12:18.05,dialog,,0,0,0,,Apa benar?
+Dialogue: 10,0:12:18.05,0:12:19.92,dialog,,0,0,0,,Maka dari itu, Brain!
+Dialogue: 10,0:12:19.92,0:12:22.05,dialog,,0,0,0,,Nanami Minami berharap banyak kepadamu!
+Dialogue: 10,0:12:22.05,0:12:24.28,dialog,,0,0,0,,Aku akan berusaha.
+Dialogue: 10,0:12:24.28,0:12:26.43,dialog,,0,0,0,,Kenapa jadi membicarakanku?
+Dialogue: 10,0:12:30.44,0:12:31.18,dialog,,0,0,0,,Kalau begitu,
+Dialogue: 10,0:12:31.18,0:12:33.04,dialog,,0,0,0,,kami pulang, ya.
+Dialogue: 10,0:12:33.04,0:12:34.60,dialog,,0,0,0,,Kalian tidak pulang?
+Dialogue: 10,0:12:34.60,0:12:36.68,dialog,,0,0,0,,Karena kami setelah ini\Nada kerja paruh waktu.
+Dialogue: 10,0:12:36.68,0:12:38.69,dialog,,0,0,0,,Kami akan menghabiskan waktu di sini.
+Dialogue: 10,0:12:38.69,0:12:40.44,dialog,,0,0,0,,Terima kasih untuk hari ini.
+Dialogue: 10,0:12:40.82,0:12:41.34,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:12:41.34,0:12:42.57,dialog,,0,0,0,,Sampai jumpa besok.
+Dialogue: 10,0:12:43.60,0:12:44.91,dialog,,0,0,0,,Untuk sekarang
+Dialogue: 10,0:12:44.91,0:12:48.41,dialog,,0,0,0,,pilihan untuk tidak meladeni Erika itu\Nadalah pilihan yang tepat.
+Dialogue: 10,0:12:48.41,0:12:50.33,dialog,,0,0,0,,Jika tetap seperti itu,
+Dialogue: 10,0:12:50.33,0:12:54.67,dialog,,0,0,0,,ini memberi pemikiran kepada anak-anak kelas\Nbahwa melawan itu tidak apa-apa.
+Dialogue: 10,0:12:54.67,0:12:56.68,dialog,,0,0,0,,Jika pemikiran itu tercipta,
+Dialogue: 10,0:12:56.68,0:12:59.78,dialog,,0,0,0,,bukannya serangan,\Nmalah akan menjadi penghakiman.
+Dialogue: 10,0:12:59.78,0:13:02.17,dialog,,0,0,0,,Itu adalah hal yang sering terjadi\Ndi dunia internet.
+Dialogue: 10,0:13:02.44,0:13:04.53,dialog,,0,0,0,,Jadi, apa yang akan kau lakukan\Ndari sekarang?
+Dialogue: 10,0:13:04.53,0:13:06.48,dialog,,0,0,0,,Karena pembuatan karakter sudah berjalan,
+Dialogue: 10,0:13:06.48,0:13:11.05,dialog,,0,0,0,,selanjutnya bagaimana untuk menghancurkan tembok\Nyang ada di teman-teman kelas.
+Dialogue: 10,0:13:11.05,0:13:12.93,dialog,,0,0,0,,Apa kau sedang memikirkan caranya?
+Dialogue: 10,0:13:14.06,0:13:18.62,dialog,,0,0,0,,"Jika begini, akan berjalan lancar"\Ntak salah kalau aku berpikir begitu, tapi...
+Dialogue: 10,0:13:18.62,0:13:24.45,dialog,,0,0,0,,Yang paling penting adalah meski gagal,\Ntapi bisa mencoba melakukannya berkali-kali.
+Dialogue: 10,0:13:24.45,0:13:25.93,dialog,,0,0,0,,Benar sekali.
+Dialogue: 10,0:13:25.93,0:13:29.20,dialog,,0,0,0,,Adanya asuransi saat kita gagal itu penting.
+Dialogue: 10,0:13:29.20,0:13:31.95,dialog,,0,0,0,,Kalau begitu, selanjutnya,\Napa kita coba panggil Takei juga?
+Dialogue: 10,0:13:32.46,0:13:33.49,dialog,,0,0,0,,Takei?
+Dialogue: 10,0:13:33.49,0:13:36.46,dialog,,0,0,0,,Kalau itu dia, tidak akan masalah\Nmeski berakhir gagal, 'kan?
+Dialogue: 10,0:13:37.14,0:13:38.46,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:13:38.46,0:13:40.34,dialog,,0,0,0,,Biarkan aku yang memberitahunya.
+Dialogue: 10,0:13:40.34,0:13:43.94,dialog,,0,0,0,,Hanya saja, Takei itu tidak pandai\Ndengan pembicaraan yang rumit.
+Dialogue: 10,0:13:43.94,0:13:47.36,dialog,,0,0,0,,Jadi aku akan menyampaikan kepadanya\Nuntuk membuat Tama ceria lagi.
+Dialogue: 10,0:13:47.36,0:13:49.60,dialog,,0,0,0,,Lalu menyuruhnya\Nuntuk merahasiakannya dari Shuuji.
+Dialogue: 10,0:13:49.92,0:13:50.76,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:13:50.76,0:13:54.89,dialog,,0,0,0,,Tama dan Shuuji itu\Nentah mengapa terlihat seperti bermusuhan.
+Dialogue: 10,0:13:55.29,0:13:59.29,dialog,,0,0,0,,Kita lebih baik tidak menunjukkan\Nkalau kita sedang berpihak kepada Tama.
+Dialogue: 10,0:14:00.46,0:14:01.89,dialog,,0,0,0,,Masuk akal.
+Dialogue: 10,0:14:01.89,0:14:07.28,dialog,,0,0,0,,Karena itu, aku yang datang membantu pun adalah\Nbuah dari aku yang sudah bergerak agresif.
+Dialogue: 10,0:14:07.65,0:14:10.41,dialog,,0,0,0,,Mizusawa hebat juga, ya.
+Dialogue: 10,0:14:10.41,0:14:11.78,dialog,,0,0,0,,Ada apa tiba-tiba?
+Dialogue: 10,0:14:11.78,0:14:13.01,dialog,,0,0,0,,Tidak...
+Dialogue: 10,0:14:13.01,0:14:18.04,dialog,,0,0,0,,Padahal kau bisa melakukan apa pun,\Ntapi tidak pendendam, kau orang baik.
+Dialogue: 10,0:14:19.00,0:14:20.54,dialog,,0,0,0,,Aku tidak seperti itu.
+Dialogue: 10,0:14:20.98,0:14:23.92,dialog,,0,0,0,,Aku ada hati yang licik\Njauh dari perkiraanmu.
+Dialogue: 10,0:14:24.28,0:14:25.84,dialog,,0,0,0,,Apa benar?
+Dialogue: 10,0:14:25.84,0:14:28.84,dialog,,0,0,0,,Saat melihat keadaan kalian tadi pun,
+Dialogue: 10,0:14:29.29,0:14:32.60,dialog,,0,0,0,,aku berpikir mungkin saja ada Aoi juga.
+Dialogue: 10,0:14:33.76,0:14:39.53,dialog,,0,0,0,,Maka dari itu, aku juga\Nhanya melakukan hal yang ingin kulakukan.
+Dialogue: 10,0:14:39.53,0:14:43.08,dialog,,0,0,0,,Karena aku belajar dari seseorang\Nuntuk melakukannya seperti itu.
+Dialogue: 10,0:14:44.82,0:14:47.53,dialog,,0,0,0,,Begitu, ya.
+Dialogue: 10,0:14:49.25,0:14:50.03,dialog,,0,0,0,,Yah...
+Dialogue: 10,0:14:50.03,0:14:51.91,dialog,,0,0,0,,Apa yang sedang kau lakukan,
+Dialogue: 10,0:14:51.91,0:14:54.66,dialog,,0,0,0,,meski itu bertentangan\Ndengan kebijakan yang kupunya,
+Dialogue: 10,0:14:54.66,0:14:56.91,dialog,,0,0,0,,aku tak punya hak untuk menghentikanmu.
+Dialogue: 10,0:14:57.45,0:15:01.54,dialog,,0,0,0,,Tentang berusaha mengubah Tama juga, ya?
+Dialogue: 10,0:15:01.54,0:15:06.30,dialog,,0,0,0,,Jika Hanabi sendiri yang menginginkan hal itu,\Naku tak punya apa pun untuk dikatakan.
+Dialogue: 10,0:15:06.30,0:15:10.30,dialog,,0,0,0,,Yang bisa kulakukan hanya melakukan hal\Ndengan cara yang ingin kulakukan saja.
+Dialogue: 10,0:15:12.30,0:15:15.31,dialog,,0,0,0,,Kita lebih baik\Nmenghentikan sementara rapat kita.
+Dialogue: 10,0:15:15.62,0:15:18.81,dialog,,0,0,0,,Kita akan melakukannya lagi\Npada saat situasi sudah membaik.
+Dialogue: 10,0:15:25.19,0:15:28.82,dialog,,0,0,0,,Hari itu pun,\Nkejahilan Konno tetap berlanjut.
+Dialogue: 10,0:15:29.68,0:15:31.89,dialog,,0,0,0,,Menabrak meja Tama.
+Dialogue: 10,0:15:32.95,0:15:36.70,dialog,,0,0,0,,Bersama gerombolannya berbicara buruk\Ntentang Tama dengan suara keras.
+Dialogue: 10,0:15:38.66,0:15:41.80,dialog,,0,0,0,,Tama tetap menahan dirinya.
+Dialogue: 10,0:15:41.80,0:15:46.80,dialog,,0,0,0,,Lalu situasi di kelas\Nmenjadi simpati kepada Tama.
+Dialogue: 10,0:15:47.24,0:15:49.67,dialog,,0,0,0,,Namun, yang membuatku lebih penasaran\Ndaripada hal itu
+Dialogue: 10,0:15:49.67,0:15:52.18,dialog,,0,0,0,,adalah pergerakan dari Hinami.
+Dialogue: 10,0:15:52.82,0:15:54.43,dialog,,0,0,0,,Setiap jam istirahat,
+Dialogue: 10,0:15:54.66,0:15:59.73,dialog,,0,0,0,,dia mengajak bicara Kamimae Mao\Ndari grup Konno.
+Dialogue: 10,0:16:03.12,0:16:06.65,dialog,,0,0,0,,Takei berkata akan menyusul\Nsaat latihan sepak bolanya selesai.
+Dialogue: 10,0:16:06.65,0:16:10.61,dialog,,0,0,0,,Karena dia itu bodoh,\Nkau tidak perlu tegang.
+Dialogue: 10,0:16:10.61,0:16:13.32,dialog,,0,0,0,,Dia juga ada sisi\Nyang sedikit mirip denganmu.
+Dialogue: 10,0:16:13.32,0:16:15.29,dialog,,0,0,0,,Apa maksudmu? Tidak mirip!
+Dialogue: 10,0:16:15.29,0:16:17.62,dialog,,0,0,0,,Tidak, aku pikir kau mirip.
+Dialogue: 10,0:16:17.62,0:16:19.48,dialog,,0,0,0,,Tomozaki juga?!
+Dialogue: 10,0:16:19.48,0:16:22.36,dialog,,0,0,0,,Seperti mengatakan sesuatu\Nyang dipikirkan apa adanya.
+Dialogue: 10,0:16:22.36,0:16:24.00,dialog,,0,0,0,,Walaupun itu sama juga denganku.
+Dialogue: 10,0:16:25.78,0:16:26.72,dialog,,0,0,0,,Tapi...
+Dialogue: 10,0:16:27.21,0:16:30.33,dialog,,0,0,0,,Takei itu dari awal\Nmenjadi pusat dari kelas.
+Dialogue: 10,0:16:30.33,0:16:32.97,dialog,,0,0,0,,Entah apa yang berbeda dariku dan Tama.
+Dialogue: 10,0:16:32.97,0:16:34.88,dialog,,0,0,0,,Mungkin ada banyak hal,
+Dialogue: 10,0:16:34.88,0:16:38.47,dialog,,0,0,0,,tapi yang paling besar\Nkupikir adalah kedalaman karakternya.
+Dialogue: 10,0:16:38.88,0:16:40.60,dialog,,0,0,0,,Kedalaman karakternya?
+Dialogue: 10,0:16:40.60,0:16:43.92,dialog,,0,0,0,,Saat memutuskan cabang olahraga\Nturnamen pertandingan bola pun,
+Dialogue: 10,0:16:43.92,0:16:46.10,dialog,,0,0,0,,Takei bersikeras ingin bermain sepak bola.
+Dialogue: 10,0:16:46.57,0:16:48.34,dialog,,0,0,0,,Terus anak-anak di kelas menganggap
+Dialogue: 10,0:16:48.34,0:16:52.32,dialog,,0,0,0,,dia seorang yang bodoh\Ndan kemudian menerimanya begitu saja.
+Dialogue: 10,0:16:52.32,0:16:54.91,dialog,,0,0,0,,Namun, saat Tama...
+Dialogue: 10,0:16:57.33,0:17:00.36,dialog,,0,0,0,,Padahal sama-sama mengatakan\Nhal yang ingin dilakukan,
+Dialogue: 10,0:17:00.36,0:17:02.79,dialog,,0,0,0,,tapi situasi sedikit menjadi aneh, ya.
+Dialogue: 10,0:17:03.09,0:17:07.01,dialog,,0,0,0,,Ya, terus Minmi membantuku.
+Dialogue: 10,0:17:08.13,0:17:11.32,dialog,,0,0,0,,Mungkin saja dari Takei ada sisi imutnya?
+Dialogue: 10,0:17:11.32,0:17:14.45,dialog,,0,0,0,,Hal itu membuat karakternya menjadi dalam.
+Dialogue: 10,0:17:14.45,0:17:19.39,dialog,,0,0,0,,Namun, untuk Tama agak terasa pengap\Ndan tidak terlihat sisi imutnya.
+Dialogue: 10,0:17:20.02,0:17:23.64,dialog,,0,0,0,,Tapi aku tak punya kepercayaan diri\Ndalam melakukan hal seperti itu.
+Dialogue: 10,0:17:23.64,0:17:25.64,dialog,,0,0,0,,Apa yang harus kulakukan?
+Dialogue: 10,0:17:27.53,0:17:30.20,dialog,,0,0,0,,Jadi bersikap imut itu,
+Dialogue: 10,0:17:30.20,0:17:32.90,dialog,,0,0,0,,itu berarti ada kesenjangan\Ndalam sesuatu yang sering kau lakukan.
+Dialogue: 10,0:17:32.90,0:17:35.01,dialog,,0,0,0,,Kesenjangan dalam sesuatu yang kulakukan?
+Dialogue: 10,0:17:35.01,0:17:37.16,dialog,,0,0,0,,Contohnya... Apa, ya?
+Dialogue: 10,0:17:37.54,0:17:40.41,dialog,,0,0,0,,Seperti aku terlalu menyukai keju.
+Dialogue: 10,0:17:40.58,0:17:41.62,dialog,,0,0,0,,Ah, jadi begitu.
+Dialogue: 10,0:17:41.92,0:17:43.37,dialog,,0,0,0,,Tentang Aoi?
+Dialogue: 10,0:17:43.37,0:17:51.13,dialog,,0,0,0,,Kalau tentang keju, dengan polosnya dia\Nmenunjukkan keinginannya secara berlebihan.
+Dialogue: 10,0:17:51.13,0:17:56.68,dialog,,0,0,0,,Hal itu dari sekitar\Ndianggap imut "seperti biasa".
+Dialogue: 10,0:17:56.68,0:17:57.88,dialog,,0,0,0,,Jadi begitu.
+Dialogue: 10,0:17:57.88,0:18:01.26,dialog,,0,0,0,,Apakah Aoi mengerti akan hal itu\Ndan melakukannya?
+Dialogue: 10,0:18:01.56,0:18:03.00,dialog,,0,0,0,,Siapa tahu?
+Dialogue: 10,0:18:03.00,0:18:06.22,dialog,,0,0,0,,Namun, entah itu seperti apa,\Nhal ini bisa jadi referensi buatmu, 'kan?
+Dialogue: 10,0:18:06.22,0:18:07.52,dialog,,0,0,0,,Maaf.
+Dialogue: 10,0:18:07.52,0:18:09.52,dialog,,0,0,0,,Aku terlambat...
+Dialogue: 10,0:18:13.13,0:18:15.78,dialog,,0,0,0,,Tuh, 'kan?\NKeimutannya terbuka, 'kan?
+Dialogue: 10,0:18:16.77,0:18:18.66,dialog,,0,0,0,,Tama, maaf, ya.
+Dialogue: 10,0:18:18.66,0:18:21.01,dialog,,0,0,0,,Aku tidak bisa melakukan apa pun.
+Dialogue: 10,0:18:21.01,0:18:23.22,dialog,,0,0,0,,Terima kasih sudah peduli kepadaku.
+Dialogue: 10,0:18:23.22,0:18:25.66,dialog,,0,0,0,,Aku ingin menolongmu,\Ntapi keberanianku tidak muncul.
+Dialogue: 10,0:18:26.12,0:18:26.96,dialog,,0,0,0,,Aku mengerti.
+Dialogue: 10,0:18:26.96,0:18:28.37,dialog,,0,0,0,,Karena Konno sangat menakutkan, ya.
+Dialogue: 10,0:18:28.37,0:18:30.21,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:18:30.21,0:18:30.92,dialog,,0,0,0,,Tapi aku...
+Dialogue: 10,0:18:30.92,0:18:33.42,dialog,,0,0,0,,Kupikir Tama tidak salah.
+Dialogue: 10,0:18:33.42,0:18:35.42,dialog,,0,0,0,,Benarkah? Terima kasih.
+Dialogue: 10,0:18:35.42,0:18:39.18,dialog,,0,0,0,,Bukan terima kasih,\Naku yang ingin meminta maaf.
+Dialogue: 10,0:18:39.88,0:18:41.18,dialog,,0,0,0,,Sudah kubilang aku mengerti.
+Dialogue: 10,0:18:41.18,0:18:44.81,dialog,,0,0,0,,Tapi bukan berarti\Nkau tidak memiliki teman, ya, Tama!
+Dialogue: 10,0:18:44.81,0:18:46.81,dialog,,0,0,0,,Seperti aku, Yuko juga.
+Dialogue: 10,0:18:46.81,0:18:48.44,dialog,,0,0,0,,Sakura pun mencemaskanmu.
+Dialogue: 10,0:18:48.82,0:18:49.85,dialog,,0,0,0,,Yuko?
+Dialogue: 10,0:18:49.85,0:18:50.94,dialog,,0,0,0,,Sakura?
+Dialogue: 10,0:18:50.94,0:18:53.94,dialog,,0,0,0,,Ueda Yuko dan Kashiwazaki Sakura.
+Dialogue: 10,0:18:53.94,0:18:58.95,dialog,,0,0,0,,Ditambah tadi Mao berkata\Nkalau Erika terlalu berlebihan.
+Dialogue: 10,0:18:58.95,0:19:01.95,dialog,,0,0,0,,Eng, Mao itu siapa?
+Dialogue: 10,0:19:01.95,0:19:03.28,dialog,,0,0,0,,Mao, lo!
+Dialogue: 10,0:19:03.28,0:19:05.58,dialog,,0,0,0,,Kamimae Mao yang akrab dengan Erika.
+Dialogue: 10,0:19:05.58,0:19:07.01,dialog,,0,0,0,,Eh, apa benar?
+Dialogue: 10,0:19:07.01,0:19:08.58,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:19:08.58,0:19:10.96,dialog,,0,0,0,,Tama, ke sini sebentar.
+Dialogue: 10,0:19:10.96,0:19:11.58,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:19:11.84,0:19:15.34,dialog,,0,0,0,,Tama, kau itu tidak tertarik\Ndengan teman-teman sekelasmu, ya?
+Dialogue: 10,0:19:16.84,0:19:20.84,dialog,,0,0,0,,Barusan kau sama sekali\Ntidak mengetahui nama-nama teman kelasmu, ya?
+Dialogue: 10,0:19:20.96,0:19:22.48,dialog,,0,0,0,,Aku juga sama.
+Dialogue: 10,0:19:22.48,0:19:25.72,dialog,,0,0,0,,Aku pun berpikir peduli amat\Ndengan teman-teman yang ada di kelas.
+Dialogue: 10,0:19:25.72,0:19:28.29,dialog,,0,0,0,,Namun, setelah berbicara\Ndengan berbagai orang,
+Dialogue: 10,0:19:28.29,0:19:31.98,dialog,,0,0,0,,mereka memiliki berbagai pemikiran\Ndan masalahnya sendiri.
+Dialogue: 10,0:19:32.34,0:19:35.38,dialog,,0,0,0,,Lalu akan mulai tumbuh rasa ingin tahu\Ntentang orang selain dirimu.
+Dialogue: 10,0:19:35.38,0:19:36.32,dialog,,0,0,0,,Pemikiran seperti,
+Dialogue: 10,0:19:36.32,0:19:39.24,dialog,,0,0,0,,"Aku ingin tahu bagian dari orang ini,"\Npun akan muncul.
+Dialogue: 10,0:19:39.50,0:19:42.17,dialog,,0,0,0,,Kemudian jika kau mengeluarkan\Nhal itu melalui mulutmu,
+Dialogue: 10,0:19:42.17,0:19:44.99,dialog,,0,0,0,,kau akan sadar hal itu secara natural\Nbakal menjadi bahan pembicaraan.
+Dialogue: 10,0:19:44.99,0:19:46.29,dialog,,0,0,0,,Maka dari itu...
+Dialogue: 10,0:19:46.29,0:19:50.12,dialog,,0,0,0,,Memang berlatih cara berbicara\Ndengan ceria pun penting.
+Dialogue: 10,0:19:50.53,0:19:52.25,dialog,,0,0,0,,Namun, lebih dari itu...
+Dialogue: 10,0:19:52.25,0:19:54.57,dialog,,0,0,0,,Memunculkan rasa ingin tahu dari dirimu,
+Dialogue: 10,0:19:54.57,0:19:58.13,dialog,,0,0,0,,dan aku pikir menerima semua orang\Nadalah hal yang penting.
+Dialogue: 10,0:19:58.73,0:19:59.77,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:19:59.77,0:20:03.66,dialog,,0,0,0,,Jika yang lain berpikir bahwa aku sama sekali\Ntidak tertarik kepada mereka...
+Dialogue: 10,0:20:03.66,0:20:05.89,dialog,,0,0,0,,Aku tidak akan bisa akrab\Ndengan mereka, 'kan?
+Dialogue: 10,0:20:08.56,0:20:11.52,dialog,,0,0,0,,Ya! Bagus sekali.
+Dialogue: 10,0:20:11.52,0:20:12.82,dialog,,0,0,0,,Guguk!
+Dialogue: 10,0:20:12.82,0:20:14.52,dialog,,0,0,0,,Tomozaki!
+Dialogue: 10,0:20:15.33,0:20:16.52,dialog,,0,0,0,,Tama!
+Dialogue: 10,0:20:16.52,0:20:18.22,dialog,,0,0,0,,Maaf membuatmu menunggu.
+Dialogue: 10,0:20:18.70,0:20:19.28,dialog,,0,0,0,,Eh...
+Dialogue: 10,0:20:19.28,0:20:21.72,dialog,,0,0,0,,Hari ini bertambah Takei?
+Dialogue: 10,0:20:21.72,0:20:23.20,dialog,,0,0,0,,Tentu saja.
+Dialogue: 10,0:20:23.88,0:20:26.20,dialog,,0,0,0,,Eh? Perkumpulan apa ini?
+Dialogue: 10,0:20:26.70,0:20:28.42,dialog,,0,0,0,,Keadaan Tama sekarang,
+Dialogue: 10,0:20:28.42,0:20:31.71,dialog,,0,0,0,,kami tim Tomozaki,\Nmerasa harus melakukan sesuatu.
+Dialogue: 10,0:20:31.71,0:20:34.71,dialog,,0,0,0,,Tunggu. Ini timku?
+Dialogue: 10,0:20:34.71,0:20:36.73,dialog,,0,0,0,,Kau promotornya, 'kan, Fumiya?
+Dialogue: 10,0:20:36.73,0:20:38.50,dialog,,0,0,0,,Kami mengandalkanmu, Ketua.
+Dialogue: 10,0:20:38.50,0:20:40.21,dialog,,0,0,0,,"Ketua", kau bilang...
+Dialogue: 10,0:20:40.21,0:20:41.92,dialog,,0,0,0,,Seperti yang diharapkan dari Tomozaki!
+Dialogue: 10,0:20:41.92,0:20:43.72,dialog,,0,0,0,,Brain dan Ketua juga.
+Dialogue: 10,0:20:43.72,0:20:47.22,dialog,,0,0,0,,Tidak, jangan menambah julukanku...
+Dialogue: 10,0:20:48.12,0:20:51.10,dialog,,0,0,0,,Apakah Hanabi berpikir\Ningin mengubah dirimu?
+Dialogue: 10,0:20:52.05,0:20:53.60,dialog,,0,0,0,,Aoi, kau kenapa?
+Dialogue: 10,0:20:53.60,0:20:55.20,dialog,,0,0,0,,Ah, maaf.
+Dialogue: 10,0:20:55.20,0:20:56.61,dialog,,0,0,0,,Aku hanya sedikit penasaran.
+Dialogue: 10,0:20:56.92,0:21:00.84,dialog,,0,0,0,,Ya, aku berpikir ingin mengubah diriku.
+Dialogue: 10,0:21:01.25,0:21:02.61,dialog,,0,0,0,,Begitu, ya.
+Dialogue: 10,0:21:03.17,0:21:06.24,dialog,,0,0,0,,Apakah Aoi berpikir\Naku lebih baik tidak berubah?
+Dialogue: 10,0:21:06.61,0:21:09.87,dialog,,0,0,0,,Aku ingin kau tetap tidak berubah.
+Dialogue: 10,0:21:11.24,0:21:13.77,dialog,,0,0,0,,Aku pikir karena kau benar\Nberhak untuk melawan,
+Dialogue: 10,0:21:13.77,0:21:17.63,dialog,,0,0,0,,aku tidak ingin berpikir\Nkalau kau itu salah.
+Dialogue: 10,0:21:18.29,0:21:19.63,dialog,,0,0,0,,Hinami?
+Dialogue: 10,0:21:19.63,0:21:23.26,dialog,,0,0,0,,Ya, walaupun aku tidak punya hak\Nuntuk memutuskan itu.
+Dialogue: 10,0:21:23.26,0:21:25.38,dialog,,0,0,0,,Itu hanyalah harapanku.
+Dialogue: 10,0:21:26.00,0:21:29.89,dialog,,0,0,0,,Terima kasih sudah mengkhawatirkanku, Aoi.
+Dialogue: 10,0:21:30.22,0:21:33.30,dialog,,0,0,0,,Namun, Tomozaki dan yang lainnya\Njuga mendukungku,
+Dialogue: 10,0:21:33.30,0:21:35.64,dialog,,0,0,0,,aku berpikir untuk mencobanya.
+Dialogue: 10,0:21:36.10,0:21:39.42,dialog,,0,0,0,,Karena itu aku akan mengandalkanmu,\Nsedikit saja!
+Dialogue: 10,0:21:39.42,0:21:41.60,dialog,,0,0,0,,Sudah kubilang kau terlalu jujur.
+Dialogue: 10,0:21:43.80,0:21:44.88,dialog,,0,0,0,,Begitu, ya.
+Dialogue: 10,0:21:44.88,0:21:47.16,dialog,,0,0,0,,Karena kalian mirip\Nsatu sama yang lain, ya.
+Dialogue: 10,0:21:49.08,0:21:50.91,dialog,,0,0,0,,Aku juga mendukungmu.
+Dialogue: 10,0:21:50.91,0:21:53.37,dialog,,0,0,0,,Ya. Terima kasih, Aoi.
+Dialogue: 10,0:21:53.78,0:21:57.57,dialog,,0,0,0,,Sambil melihat Hinami\Nyang selalu sempurna kembali,
+Dialogue: 10,0:21:57.57,0:22:00.50,dialog,,0,0,0,,aku berpikir sesuatu seperti ini.
+Dialogue: 10,0:22:00.85,0:22:05.41,dialog,,0,0,0,,Ekspresi Hinami yang berasal\Ndari balik topeng,
+Dialogue: 10,0:22:05.41,0:22:09.06,dialog,,0,0,0,,apakah masih merupakan topeng lain?
+Dialogue: 10,0:03:18.93,0:03:19.97,dialog - atas,,0,0,0,,Baiklah.
+Dialogue: 10,0:03:19.97,0:03:21.84,dialog - atas,,0,0,0,,Kalau begitu, coba tersenyum.
+Comment: 0,0:03:18.28,0:03:21.86,judul ep,,0,0,0,,{\fad(500,0)\an1\blur0.5\c&HCF4983&\pos(136,792)}Pertarungan Akan Lebih Stabil Bila Ada Karakter yang Keahlian Khususnya Terbalik
+Comment: 0,0:00:00.01,0:00:01.98,tanda,,0,0,0,,{\an5\fax-0.1\fs70\blur0.5\bord0\c&H2D4989&\frz6.479\move(1166,340,1164.4,402.4,0,1960)}Ruang Audio Visual
+Comment: 0,0:04:41.78,0:04:43.63,tanda,,0,0,0,,{\fad(700,0)\fs25\an5\blur0.5\bord0\c&H564636&\b0\frz359.8\move(637.6,265.905,720,265.105,1,1837)}Ruang Praktik 2
+Comment: 0,0:05:48.03,0:05:50.03,tanda,,0,0,0,,{\fs20\an5\blur0.5\bord0\c&H1D263E&\b0\frz359.8)\move(1257,380,1165.571,380,26,1986)}Ruang Audio Visual
+Comment: 0,0:08:45.98,0:08:47.96,tanda,,0,0,0,,{\an5\fax-0.1\fs70\blur0.5\bord0\c&H2D4989&\frz6.479\move(1166,340,1164.4,402.4,0,1960)}Ruang Audio Visual

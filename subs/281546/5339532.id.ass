@@ -1,0 +1,355 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:43.48,0:00:50.78,5-normal,,0,0,0,,{\move(350,85,426,167,24,3069)\fs80\b1\bord8\c&HFBFBFB&\3c&HFBFBFB&}Welcome to {\c&H85EAE5&}Demon School! \N{\c&H7C0FDD&}Iruma{\c&HDBE1F1&}-kun
+Comment: 0,0:00:43.48,0:00:50.78,5-normal,,0,0,0,,{\move(350,85,426,167,24,3069)\fs80\b1\bord5\c&H58B80F&\3c&H030101&}Welcome to {\c&H85EAE5&}Demon School! \N{\c&H7C0FDD&}Iruma{\c&HDBE1F1&}-kun
+Comment: 0,0:00:45.99,0:00:50.78,5-normal,,0,0,0,,{\pos(428,278)\fs80\b1\bord8\c&HF7FAF6&\3c&HF7FAF6&\fad(726,1)}Season 4
+Comment: 0,0:00:45.99,0:00:50.78,5-normal,,0,0,0,,{\pos(428,278)\fs80\b1\bord5\c&HF7FAF6&\3c&H7F0FF1&\fad(726,1)}Season {\c&H02F4FD&}4
+Dialogue: 0,0:02:04.97,0:02:09.48,5-normal,,0,0,0,,{\pos(960,670)\fs90\b1\bord3\c&H791064&\3c&HFEF9FF&}Hari Festival Musik!!
+Dialogue: 0,0:02:09.48,0:02:12.48,5-normal,,0,0,0,,{\fs90\fad(360,0)\bord4\b1\c&HBD72E5&\3c&H301C18&\pos(940.667,41.333)}Hari Festival Musik
+Dialogue: 0,0:02:24.62,0:02:28.25,5-normal,,0,0,0,,{\fs85\fad(210,0)\bord5\b1\c&H2714FF&\3c&HFFFFFF&\pos(1106,240)}Seharusnya
+Dialogue: 0,0:03:31.14,0:03:37.57,5-normal,,0,0,0,,{\fs85\bord3\fad(150,150)\b1\c&HBC0DFE&\3c&HFFFFFF&\pos(960,552)}Romansa Rahasia
+Dialogue: 0,0:03:35.98,0:03:37.44,5-normal,,0,0,0,,{\fs70\bord4\b1\c&H3B780B&\3c&HE5EEF4&\pos(1575,1039.333)}*Imajinasi Pribadi
+Dialogue: 0,0:04:30.29,0:04:34.25,5-normal,,0,0,0,,{\fs100\bord4\fad(150,0)\b1\c&H090707&\3c&HF9FFFD&\pos(1578,236.4)}Daleth (4)
+Dialogue: 0,0:08:58.05,0:09:01.81,5-normal,,0,0,0,,{\fs85\bord3.5\fad(300,0)\b1\c&H0CFFFC&\3c&HFF3044&\pos(495,60)}Pertandingan Suara
+Dialogue: 0,0:10:21.14,0:10:25.14,5-normal,,0,0,0,,{\fs90\bord2\shad4\b1\c&HF1F4F4&\3c&H1B0B0B&\pos(960,40)\4c&H1B0B0B&}Penampilan Kelas A: ~Bangkitnya Pangeran Roh~
+Dialogue: 0,0:12:54.21,0:12:55.46,5-normal,,0,0,0,,{\fs80\bord3\fad(150,0)\b1\c&HFAFFFF&\3c&H1A46A6&\pos(1049.333,452)}Penggemar Berat!!
+Dialogue: 0,0:14:31.30,0:14:33.81,5-normal,,0,0,0,,{\fs100\bord4\fad(150,0)\b1\c&H930148&\3c&HF1F6F4&\pos(1250.4,298.8)}Penampilan Kelas C\N~Ansambel Chaos~
+Dialogue: 0,0:14:45.98,0:14:51.07,5-normal,,0,0,0,,{\fs80\move(982.2,105.4,982.2,145.4)\fad(75,480)\bord3\b1\c&H4A302E&\3c&HF0F6F8&}Akur
+Dialogue: 0,0:16:02.35,0:16:05.86,5-normal,,0,0,0,,{\fs80\bord3\b1\c&H3F262A&\3c&HCBDBD9&\move(1655,555,2085,555,28,3490)}Festival Musik
+Dialogue: 0,0:16:52.24,0:16:57.24,5-normal,,0,0,0,,{\fs80\bord3\b1\c&H3F262A&\3c&HCBDBD9&\move(1640,475,2145,475,21,4985)\frz357.8}Festival Musik
+Dialogue: 0,0:19:38.69,0:19:41.70,5-normal,,0,0,0,,{\pos(677,497)\fs90\b1\bord3\c&H2A0984&\3c&HFFFFFF&}Penampilan Kelas B\N~Tragedi Pernikahan Darah~
+Dialogue: 0,0:24:05.00,0:24:08.21,5-normal,,0,0,0,,{\pos(970,478)\fad(1400,180)\fs100\b1\bord4\c&H4B123C&\3c&HFFFCFF&}Tambahan
+Dialogue: 0,0:24:29.98,0:24:55.01,5-normal,,0,0,0,,{\pos(1481,66)\fs80\b1\bord3.5\c&HFFFFFF&\3c&H000000&}Cuplikan
+Dialogue: 0,0:00:00.98,0:00:04.44,Default,,0,0,0,,Beri tahu aku\Ntentang kelas abnormal itu, dong!
+Dialogue: 0,0:00:04.44,0:00:06.15,Default,,0,0,0,,Kamu jadi wali kelasnya?
+Dialogue: 0,0:00:06.15,0:00:07.49,Default,,0,0,0,,I-Iya!
+Dialogue: 0,0:00:07.49,0:00:09.16,Default,,0,0,0,,Siapa Iruma?
+Dialogue: 0,0:00:10.78,0:00:13.41,Default,,0,0,0,,Iruma itu cucu Pak Kepala Sekolah.
+Dialogue: 0,0:00:13.41,0:00:14.66,Default,,0,0,0,,Eh?
+Dialogue: 0,0:00:16.66,0:00:19.92,Default,,0,0,0,,Dialah orang yang membuka Royal One.
+Dialogue: 0,0:00:24.92,0:00:26.63,Default,,0,0,0,,Kupu-kupu.
+Dialogue: 0,0:00:26.63,0:00:28.51,Default,,0,0,0,,Terbang-terbang.
+Dialogue: 0,0:00:28.51,0:00:30.68,Default,,0,0,0,,Wah.
+Dialogue: 0,0:00:30.68,0:00:35.01,Default,,0,0,0,,- Apa aku bisa makan semuanya, ya?\N- Iruma, ya?
+Dialogue: 0,0:02:05.73,0:02:08.07,Default,,0,0,0,,"Hari Festival Musik!"
+Dialogue: 0,0:02:12.93,0:02:15.11,Default,,0,0,0,,Anu...
+Dialogue: 0,0:02:17.99,0:02:20.50,Default,,0,0,0,,Iruma tidak apa-apa, kan?
+Dialogue: 0,0:02:20.50,0:02:22.12,Default,,0,0,0,,Te-Tentu saja!
+Dialogue: 0,0:02:22.12,0:02:26.63,Default,,0,0,0,,Menurut Opera, Tuan Iruma seharusnya\Nnormal lagi dalam waktu satu jam...
+Dialogue: 0,0:02:26.63,0:02:27.92,Default,,0,0,0,,Seharusnya?
+Dialogue: 0,0:02:28.54,0:02:30.80,Default,,0,0,0,,Yah, tak ada gunanya\Nmemaksa dia bangun.
+Dialogue: 0,0:02:30.80,0:02:32.51,Default,,0,0,0,,Biarkan dia istirahat sampai waktunya—
+Dialogue: 0,0:02:35.01,0:02:38.76,Default,,0,0,0,,Halo, Poro ada di sini!
+Dialogue: 0,0:02:42.56,0:02:46.27,Default,,0,0,0,,Aku jadi kangen dengan kelas Royal One!
+Dialogue: 0,0:02:46.27,0:02:49.82,Default,,0,0,0,,Aku juga ingat banyak kenangan bersama Del.
+Dialogue: 0,0:02:49.82,0:02:51.44,Default,,0,0,0,,Hentikan, Tuan Amdus—
+Dialogue: 0,0:02:51.44,0:02:53.49,Default,,0,0,0,,- Poro.\N- Tuan Poro.
+Dialogue: 0,0:02:53.49,0:02:54.86,Default,,0,0,0,,Festivalnya sebentar lagi—
+Dialogue: 0,0:02:54.86,0:02:57.78,Default,,0,0,0,,Bukan masalah, aku cuma ingin...
+Dialogue: 0,0:02:59.03,0:03:01.70,Default,,0,0,0,,Apa yang kalian lakukan,\Nbocah ingusan?
+Dialogue: 0,0:03:01.70,0:03:03.37,Default,,0,0,0,,Serangga apa ini?
+Dialogue: 0,0:03:03.37,0:03:07.46,Default,,0,0,0,,Jangan kotori singgasana Del!
+Dialogue: 0,0:03:07.92,0:03:11.96,Default,,0,0,0,,Ini singgasana Del!\NKejam sekali!
+Dialogue: 0,0:03:11.96,0:03:14.26,Default,,0,0,0,,Pak, beliau itu...
+Dialogue: 0,0:03:14.26,0:03:15.59,Default,,0,0,0,,Orang asing?
+Dialogue: 0,0:03:15.59,0:03:17.18,Default,,0,0,0,,Tidak.
+Dialogue: 0,0:03:17.18,0:03:21.39,Default,,0,0,0,,Beliau salah satu juri festival kali ini,\NTuan Amduscias.
+Dialogue: 0,0:03:21.39,0:03:23.35,Default,,0,0,0,,Mantan anggota 13 Mahkota itu?
+Dialogue: 0,0:03:23.35,0:03:26.35,Default,,0,0,0,,Betul, aku datang ke sini untuk melihatnya!
+Dialogue: 0,0:03:26.35,0:03:30.86,Default,,0,0,0,,Melihat sosok pria yang merebut\Nruang kelas Tuan Delkira tercintaku!
+Dialogue: 0,0:03:30.86,0:03:36.78,Default Above,,0,0,0,,Royal One adalah sarang cinta\Npenuh kenangan diriku dan Tuan Delkira!
+Dialogue: 0,0:03:37.24,0:03:41.37,Default Above,,0,0,0,,Mustahil aku memberikannya begitu saja\Nuntuk bocah nakal!
+Dialogue: 0,0:03:41.37,0:03:43.91,Default,,0,0,0,,Nah, tunjukkan dirimu, Iruma!
+Dialogue: 0,0:03:43.91,0:03:48.39,Default,,0,0,0,,Aku akan putuskan apakah dirimu\Nlayak untuk kelas ini—
+Dialogue: 0,0:03:48.39,0:03:49.13,Default,,0,0,0,,Dia orangnya.
+Dialogue: 0,0:03:49.13,0:03:51.13,Default,,0,0,0,,Tunggu, ini bohong, kan?
+Dialogue: 0,0:04:07.27,0:04:10.98,Default,,0,0,0,,Dia sangat lemah\Ndan jauh dari bayanganku!
+Dialogue: 0,0:04:10.98,0:04:13.48,Default,,0,0,0,,Perubahan emosinya cepat sekali, ya.
+Dialogue: 0,0:04:13.48,0:04:18.24,Default,,0,0,0,,Kenapa si lemah itu memakai kelas Del?
+Dialogue: 0,0:04:18.24,0:04:21.24,Default,,0,0,0,,Aku jadi seperti orang bodoh\Nkarena datang untuk menyatakan perang!
+Dialogue: 0,0:04:21.24,0:04:23.24,Default,,0,0,0,,- Menyatakan perang?\N- Menyatakan perang?
+Dialogue: 0,0:04:24.12,0:04:27.08,Default,,0,0,0,,Aku tahu tentang tugas kalian.
+Dialogue: 0,0:04:27.50,0:04:31.46,Default,,0,0,0,,Kalau kalian semua tidak naik\Nke Daleth di festival musik,
+Dialogue: 0,0:04:31.46,0:04:34.25,Default,,0,0,0,,kalian akan diusir dari kelas ini, kan?
+Dialogue: 0,0:04:34.25,0:04:39.22,Default,,0,0,0,,Lalu, jurinya adalah aku\Nyang tak ingin menyerahkan Royal One.
+Dialogue: 0,0:04:39.22,0:04:41.89,Default,,0,0,0,,Waduh, sama sekali tidak ada harapan!
+Dialogue: 0,0:04:41.89,0:04:44.01,Default,,0,0,0,,Mohon maaf, ya.
+Dialogue: 0,0:04:47.52,0:04:51.06,Default,,0,0,0,,Tuanku, terlalu cepat memutuskan hal itu.
+Dialogue: 0,0:04:51.06,0:04:54.15,Default,,0,0,0,,Terus terang memang tidak salah,
+Dialogue: 0,0:04:54.15,0:04:58.15,Default,,0,0,0,,tapi bukankah salah jika langsung\Nmenyimpulkan begitu saja?
+Dialogue: 0,0:04:59.20,0:05:00.78,Default,,0,0,0,,Kamu...
+Dialogue: 0,0:05:00.78,0:05:02.91,Default,,0,0,0,,Pria tampan!
+Dialogue: 0,0:05:02.91,0:05:03.91,Default,,0,0,0,,Hah?
+Dialogue: 0,0:05:03.91,0:05:06.20,Default,,0,0,0,,Ah! Sabro bakal dimakan!
+Dialogue: 0,0:05:06.20,0:05:07.70,Default,,0,0,0,,Belum akan kumakan, kok!
+Dialogue: 0,0:05:07.70,0:05:08.66,Default,,0,0,0,,Belum?
+Dialogue: 0,0:05:15.42,0:05:17.21,Default,,0,0,0,,"Suara Kecemasan".
+Dialogue: 0,0:05:19.01,0:05:21.93,Default,,0,0,0,,Daripada gugup, kalian lebih cemas.
+Dialogue: 0,0:05:23.18,0:05:25.68,Default,,0,0,0,,Kalian tidak punya apa yang kalian inginkan.
+Dialogue: 0,0:05:25.68,0:05:28.18,Default,,0,0,0,,Suara seperti itu yang kudengar.
+Dialogue: 0,0:05:29.73,0:05:31.31,Default,,0,0,0,,Kalian...
+Dialogue: 0,0:05:31.31,0:05:33.81,Default,,0,0,0,,Belum sepenuhnya siap, kan?
+Dialogue: 0,0:05:34.52,0:05:38.57,Default,,0,0,0,,Entah kalian kekurangan apa,\Ntapi dengan kondisi berantakan begini...
+Dialogue: 0,0:05:38.57,0:05:43.82,Default,,0,0,0,,Bagaimana cara kalian menciptakan\Nsuara yang dapat memuaskanku?
+Dialogue: 0,0:05:43.82,0:05:46.58,Default,,0,0,0,,Purson pasti akan datang.
+Dialogue: 0,0:05:46.58,0:05:47.58,Default,,0,0,0,,Eh?
+Dialogue: 0,0:05:47.58,0:05:49.58,Default,,0,0,0,,Kamu bilang apa, sih?
+Dialogue: 0,0:05:54.17,0:05:55.96,Default,,0,0,0,,Suaranya berubah.
+Dialogue: 0,0:06:01.59,0:06:05.60,Default,,0,0,0,,Tuan Amduscias,\Nkami hargai peringatan Anda.
+Dialogue: 0,0:06:05.60,0:06:09.10,Default,,0,0,0,,Tapi, Anda tak perlu khawatir.
+Dialogue: 0,0:06:14.06,0:06:19.78,Default,,0,0,0,,Kami pasti akan menusuk Anda\Ndengan suara terbaik.
+Dialogue: 0,0:06:28.83,0:06:30.33,Default,,0,0,0,,Oh?
+Dialogue: 0,0:06:30.33,0:06:33.83,Default,,0,0,0,,Kuterima tantangan kalian!
+Dialogue: 0,0:06:35.58,0:06:39.50,Default,,0,0,0,,Kalau merasa bisa merayuku,\Nsilakan coba saja.
+Dialogue: 0,0:06:54.85,0:06:58.27,Default,,0,0,0,,Itu kalau kalian memang bisa,\Ndasar bocah tengik.
+Dialogue: 0,0:06:58.27,0:07:00.40,Default,,0,0,0,,Kenapa aku digendong lagi?
+Dialogue: 0,0:07:02.90,0:07:05.03,Default,,0,0,0,,Masih belum?
+Dialogue: 0,0:07:05.03,0:07:08.03,Default,,0,0,0,,Iblis harusnya bisa cepat!
+Dialogue: 0,0:07:08.03,0:07:11.04,Default,,0,0,0,,Buruan, sialan!
+Dialogue: 0,0:07:12.58,0:07:14.16,Default,,0,0,0,,Kasar sekali.
+Dialogue: 0,0:07:14.16,0:07:16.33,Default,,0,0,0,,Kalian jangan jadi iblis seperti itu.
+Dialogue: 0,0:07:16.33,0:07:18.71,Default,,0,0,0,,- Buruan, sialan!\N- Buruan, sialan!
+Dialogue: 0,0:07:24.17,0:07:29.22,Default,,0,0,0,,Iruma, kejutan apa yang kali ini\Nakan kamu tunjukkan padaku?
+Dialogue: 0,0:07:29.97,0:07:33.14,Default,,0,0,0,,Kira-kira penampilan seperti apa\Nyang akan kamu tampilkan?
+Dialogue: 0,0:07:34.39,0:07:35.69,Default,,0,0,0,,Seperti ini?
+Dialogue: 0,0:07:35.69,0:07:37.10,Default,,0,0,0,,Begini?
+Dialogue: 0,0:07:37.10,0:07:38.56,Default,,0,0,0,,Atau...
+Dialogue: 0,0:07:38.56,0:07:40.36,Default,,0,0,0,,Ini...
+Dialogue: 0,0:07:40.36,0:07:44.28,Default,,0,0,0,,Eh, kok jadi wajahku semua?
+Dialogue: 0,0:07:44.28,0:07:45.65,Default,,0,0,0,,Kenapa aku jadi naga?
+Dialogue: 0,0:07:45.65,0:07:50.62,Default,,0,0,0,,Aku ogah jadi naga, tapi Iruma jadi\Npahlawan itu memang yang terbaik!
+Dialogue: 0,0:07:51.24,0:07:52.74,Default,,0,0,0,,Sudah hampir waktunya, ya.
+Dialogue: 0,0:07:52.74,0:07:53.99,Default,,0,0,0,,Jadi tidak sabar.
+Dialogue: 0,0:08:05.59,0:08:08.88,Default,,0,0,0,,Ah, devi, devi.\NOke, oke.
+Dialogue: 0,0:08:08.88,0:08:09.76,Default,,0,0,0,,Kalau begitu,
+Dialogue: 0,0:08:10.18,0:08:12.22,Default,,0,0,0,,mari mulai festival musiknya!
+Dialogue: 0,0:08:12.22,0:08:15.43,Default,,0,0,0,,Keenam kelas satu\Nbebas menampilkan apa saja!
+Dialogue: 0,0:08:15.43,0:08:17.64,Default,,0,0,0,,Para penonton juga boleh bersorak, lo!
+Dialogue: 0,0:08:20.15,0:08:24.32,Default,,0,0,0,,Menurut hasil undian,\Nurutannya mulai dari kelas A,
+Dialogue: 0,0:08:24.32,0:08:28.53,Default,,0,0,0,,kelas C, kelas B, kelas E, kelas D,
+Dialogue: 0,0:08:28.53,0:08:31.53,Default,,0,0,0,,lalu kelas abnormal.
+Dialogue: 0,0:08:31.99,0:08:34.62,Default,,0,0,0,,- Tiap juri memiliki enam poin\N- Kamu habis dari mana?
+Dialogue: 0,0:08:34.62,0:08:37.29,Default,,0,0,0,,- untuk memberikan evaluasi yang ketat!\N- Rahasia.
+Dialogue: 0,0:08:37.29,0:08:38.29,Default,,0,0,0,,Kalau begitu...
+Dialogue: 0,0:08:38.29,0:08:39.96,Default,,0,0,0,,Penampilan pertama!
+Dialogue: 0,0:08:39.96,0:08:42.79,Default,,0,0,0,,Dimulai dari kelas A\Ndengan puisi musikalnya!
+Dialogue: 0,0:08:48.80,0:08:52.05,Default,,0,0,0,,Duh, mereka tampil terakhir.
+Dialogue: 0,0:08:52.05,0:08:54.85,Default,,0,0,0,,Kelas abnormal, ya?
+Dialogue: 0,0:08:55.85,0:08:59.69,Default,,0,0,0,,Yah, ini pertandingan suara\Npara murid tercinta.
+Dialogue: 0,0:08:59.69,0:09:01.81,Default,,0,0,0,,Mari kita perhatikan dengan baik.
+Dialogue: 0,0:09:48.19,0:09:51.53,Default,,0,0,0,,Ini adalah kisah kuno dari dunia iblis.
+Dialogue: 0,0:09:52.57,0:09:58.08,Default,,0,0,0,,Kebaikan seorang pangeran dikhianati\Nhingga dia diusir dari takhtanya.
+Dialogue: 0,0:09:58.95,0:10:01.96,Default,,0,0,0,,Dirinya pun berakhir di Dunia Roh.
+Dialogue: 0,0:10:03.04,0:10:07.29,Default,,0,0,0,,Pangeran itu penakut, pemalu,\Nkecil, dan rapuh.
+Dialogue: 0,0:10:08.50,0:10:11.97,Default,,0,0,0,,Tapi, para roh mendekapnya.
+Dialogue: 0,0:10:11.97,0:10:13.83,Default,,0,0,0,,"Dengarlah perkataan kami.
+Dialogue: 0,0:10:13.83,0:10:16.10,Default,,0,0,0,,Jikalau ingin mencapai puncak,
+Dialogue: 0,0:10:18.14,0:10:21.14,Default,,0,0,0,,dirimu harus lebih rakus lagi!"
+Dialogue: 0,0:10:28.36,0:10:30.94,Default,,0,0,0,,Para roh berkata pada sang pangeran.
+Dialogue: 0,0:10:32.40,0:10:36.82,Default,,0,0,0,,"Kami akan mengajarimu\Ncara balas dendam."
+Dialogue: 0,0:10:41.41,0:10:46.79,Default,,0,0,0,,Membuang rasa malu, rakus akan kekuatan,\Nrakus akan pengetahuan.
+Dialogue: 0,0:10:46.79,0:10:49.50,Default,,0,0,0,,Mereka yang memandang rendah dirimu...
+Dialogue: 0,0:10:50.75,0:10:53.01,Default,,0,0,0,,Tunjukkan taringmu pada mereka!
+Dialogue: 0,0:10:54.01,0:10:58.22,Default,,0,0,0,,♪ Dirimu kuat ♪
+Dialogue: 0,0:10:58.22,0:11:03.02,Default,,0,0,0,,♪ Dirimu mulia ♪
+Dialogue: 0,0:11:03.02,0:11:08.69,Default,,0,0,0,,♪ Rakuslah, wahai pemuda ♪
+Dialogue: 0,0:11:08.69,0:11:14.24,Default,,0,0,0,,♪ Nah, menjeritlah ♪
+Dialogue: 0,0:11:15.20,0:11:18.87,Default,,0,0,0,,Berikan segalanya padaku!
+Dialogue: 0,0:11:25.54,0:11:27.75,Default,,0,0,0,,Dia pun menjadi penguasa.
+Dialogue: 0,0:11:29.13,0:11:34.47,Default,,0,0,0,,Dia membangun negeri bersama para roh\Nyang mengajarkan kekuatan padanya.
+Dialogue: 0,0:11:35.13,0:11:38.47,Default,,0,0,0,,Mereka pun menjalani hidup\Ndengan sepenuh hati.
+Dialogue: 0,0:11:39.01,0:11:40.26,Default,,0,0,0,,Mengesankan!
+Dialogue: 0,0:11:40.26,0:11:42.01,Default,,0,0,0,,Aku jadi merinding!
+Dialogue: 0,0:11:42.01,0:11:43.06,Default,,0,0,0,,Luar biasa!
+Dialogue: 0,0:11:43.06,0:11:44.14,Default,,0,0,0,,Siapa murid kelas satu itu?
+Dialogue: 0,0:11:44.14,0:11:45.02,Default,,0,0,0,,Itu Orobas!
+Dialogue: 0,0:11:45.02,0:11:47.52,Default,,0,0,0,,Suaranya sungguh luar biasa!
+Dialogue: 0,0:11:47.52,0:11:49.90,Default,,0,0,0,,Meriah sekali, ya.
+Dialogue: 0,0:11:49.90,0:11:52.73,Default,,0,0,0,,Serasa sudah kalah sejak awal.
+Dialogue: 0,0:11:52.73,0:11:54.61,Default,,0,0,0,,Mereka memang luar biasa, sih.
+Dialogue: 0,0:11:54.61,0:11:56.90,Default,,0,0,0,,Kita mungkin dalam bahaya.
+Dialogue: 0,0:11:56.90,0:11:59.66,Default,,0,0,0,,Hebat!
+Dialogue: 0,0:11:59.66,0:12:01.49,Default,,0,0,0,,Iruma, kamu sudah bangun?
+Dialogue: 0,0:12:01.49,0:12:02.12,Default,,0,0,0,,Tuan Iruma!
+Dialogue: 0,0:12:02.12,0:12:03.91,Default,,0,0,0,,Saking luar biasanya,
+Dialogue: 0,0:12:03.91,0:12:05.91,Default,,0,0,0,,jadi kelihatan hebat banget!
+Dialogue: 0,0:12:06.41,0:12:09.67,Default,,0,0,0,,Semua murid dari kelas lain juga\Nmemikirkan idenya sendiri,
+Dialogue: 0,0:12:09.67,0:12:14.42,Default,,0,0,0,,berlatih keras, menampilkannya,\Ndan membuat semuanya bersorak meriah.
+Dialogue: 0,0:12:14.42,0:12:17.42,Default,,0,0,0,,Membuat semuanya\Nberpikir mereka luar biasa.
+Dialogue: 0,0:12:17.42,0:12:20.93,Default,,0,0,0,,Festival musik mengasyikkan, ya!
+Dialogue: 0,0:12:23.93,0:12:27.10,Default,,0,0,0,,- Tapi, kita yang akan menang!\N- Serunya meledak-ledak! Duar!
+Dialogue: 0,0:12:27.10,0:12:27.77,Default,,0,0,0,,- Ya!\N- Bergemerlap! Blar!
+Dialogue: 0,0:12:27.77,0:12:30.06,Default,,0,0,0,,- Jadi makin semangat, ya!\N- Bergemerlap! Blar!
+Dialogue: 0,0:12:30.06,0:12:33.23,Default,,0,0,0,,- Tidak seru kalau lawannya tidak kuat, ya!\N- Bergemerlap! Blar!
+Dialogue: 0,0:12:33.23,0:12:37.44,Default,,0,0,0,,Nah, mari kita lihat\Npenilaian dari para juri!
+Dialogue: 0,0:12:37.44,0:12:42.70,Default,,0,0,0,,Para juri, silakan penilaiannya!
+Dialogue: 0,0:12:44.70,0:12:46.79,Default,,0,0,0,,Lima dari enam poin!
+Dialogue: 0,0:12:46.79,0:12:49.46,Default,,0,0,0,,Nona Kyupa langsung\Nmemberi nilai tinggi!
+Dialogue: 0,0:12:49.46,0:12:52.92,Default,,0,0,0,,Sungguh penampilan yang memukau!
+Dialogue: 0,0:12:52.92,0:12:54.59,Default,,0,0,0,,Sangat berharga!
+Dialogue: 0,0:12:55.46,0:12:59.38,Default,,0,0,0,,Oh! Nona Mei Mei\Nmemberi empat poin!
+Dialogue: 0,0:12:59.38,0:13:01.97,Default,,0,0,0,,Apakah kita sudah bisa tahu\Ncalon juaranya di awal?
+Dialogue: 0,0:13:02.72,0:13:06.72,Default,,0,0,0,,Eh? Tuan Amduscias\Nmemberi ti-tiga poin?
+Dialogue: 0,0:13:06.72,0:13:08.89,Default,,0,0,0,,Bukankah itu terlalu berlebihan?
+Dialogue: 0,0:13:08.89,0:13:11.35,Default,,0,0,0,,Tidak, ini penilaian yang adil, kok.
+Dialogue: 0,0:13:11.81,0:13:14.23,Default,,0,0,0,,Baris kedua, ketiga dari kanan.
+Dialogue: 0,0:13:14.94,0:13:18.24,Default,,0,0,0,,Lirik yang kamu nyanyikan\Nsalah sedikit, kan?
+Dialogue: 0,0:13:18.24,0:13:21.03,Default,,0,0,0,,Orang di sebelahnya juga telat bernyanyi.
+Dialogue: 0,0:13:21.03,0:13:24.99,Default,,0,0,0,,Penampilan kamu yang di situ\Nberantakan sekali, ya.
+Dialogue: 0,0:13:25.41,0:13:28.50,Default,,0,0,0,,Ada beberapa anak yang suaranya serak.
+Dialogue: 0,0:13:28.50,0:13:32.42,Default,,0,0,0,,Pemeran utama, Mas Kuda,\Nsuaranya memang bagus,
+Dialogue: 0,0:13:32.42,0:13:34.08,Default,,0,0,0,,tapi terlalu banyak gerak.
+Dialogue: 0,0:13:34.08,0:13:38.76,Default,,0,0,0,,Aku bukannya tidak suka kalau kamu egois,\Ntapi bukankah sepi kalau main sendiri?
+Dialogue: 0,0:13:38.76,0:13:41.30,Default,,0,0,0,,Suaramu masih muda.
+Dialogue: 0,0:13:41.30,0:13:44.26,Default,,0,0,0,,Tapi kamu punya potensi,\Njadi rajinlah berlatih.
+Dialogue: 0,0:13:45.30,0:13:46.51,Default,,0,0,0,,Baik!
+Dialogue: 0,0:13:46.51,0:13:48.68,Default,,0,0,0,,Lalu, kalian yang ada\Ndi baris kedua sebelah kanan!
+Dialogue: 0,0:13:48.68,0:13:50.14,Default,,0,0,0,,Berikan kontak kalian!
+Dialogue: 0,0:13:50.14,0:13:51.14,Default,,0,0,0,,Eh?
+Dialogue: 0,0:13:51.14,0:13:54.06,Default,,0,0,0,,Mantan anggota 13 Mahkota\Nmemang keras, ya.
+Dialogue: 0,0:13:54.06,0:13:55.44,Default,,0,0,0,,Dia cuma kasih tiga poin.
+Dialogue: 0,0:13:55.44,0:13:57.90,Default,,0,0,0,,Semangat, Tuan Iruma!
+Dialogue: 0,0:13:57.90,0:13:58.82,Default,,0,0,0,,Iya.
+Dialogue: 0,0:13:59.78,0:14:01.32,Default,,0,0,0,,Orang itu...
+Dialogue: 0,0:14:01.32,0:14:04.28,Default,,0,0,0,,Sepertinya ketat pada aturan, ya.
+Dialogue: 0,0:14:06.74,0:14:10.12,Default,,0,0,0,,Kamu tadi menantangnya.
+Dialogue: 0,0:14:10.12,0:14:11.04,Default,,0,0,0,,Eh?
+Dialogue: 0,0:14:11.54,0:14:16.71,Default,,0,0,0,,Berikutnya kelas C, Ansambel Chaos,\Nmusik rock versus musik klasik!
+Dialogue: 0,0:14:16.71,0:14:20.80,Default,,0,0,0,,Tapi, yang level tinggi\Nlangsung muncul di awal, ya.
+Dialogue: 0,0:14:20.80,0:14:23.72,Default,,0,0,0,,Kelas yang sebelumnya\Nmungkin penampilan terbaik, lo.
+Dialogue: 0,0:14:23.72,0:14:26.18,Default,,0,0,0,,Artinya, kelas selanjutnya...
+Dialogue: 0,0:14:26.18,0:14:28.72,Default,,0,0,0,,Mungkin kurang enak dipandang, ya.
+Dialogue: 0,0:14:41.61,0:14:44.86,Default,,0,0,0,,Setelah mendengar saran\Ndari Kak Ronove,
+Dialogue: 0,0:14:46.57,0:14:50.41,Default,,0,0,0,,kami jadi lebih banyak berkompromi\Ndan saling mengobrol.
+Dialogue: 0,0:14:51.16,0:14:53.66,Default,,0,0,0,,Mengenali kemampuan rekanmu.
+Dialogue: 0,0:14:54.67,0:14:57.33,Default,,0,0,0,,Mengobrol dan tertawa bersama.
+Dialogue: 0,0:14:58.46,0:15:02.01,Default,,0,0,0,,- Lalu, kesimpulan yang kami dapat...\N- Lalu, kesimpulan yang kami dapat...
+Dialogue: 0,0:15:02.71,0:15:06.09,Default,,0,0,0,,- Musikku memang lebih baik!\N- Musik diriku memang lebih baik!
+Dialogue: 0,0:15:06.09,0:15:10.97,Default,,0,0,0,,Ya! Semua ini terjadi karena kami\Nbenar-benar mengenal lawan kami!
+Dialogue: 0,0:15:11.93,0:15:13.89,Default,,0,0,0,,Ini adalah pertarungan!
+Dialogue: 0,0:15:15.02,0:15:17.86,Default,,0,0,0,,Tak ada musik yang membakar jiwa\Nselain musik rock!
+Dialogue: 0,0:15:17.86,0:15:19.52,Default,,0,0,0,,Musik rock!
+Dialogue: 0,0:15:20.27,0:15:22.82,Default,,0,0,0,,Tidak ada musik yang menggetarkan hati\Nselain musik klasik!
+Dialogue: 0,0:15:22.82,0:15:24.78,Default,,0,0,0,,Jangan remehkan tradisi!
+Dialogue: 0,0:15:24.78,0:15:27.28,Default,,0,0,0,,Rock and roll!
+Dialogue: 0,0:15:35.54,0:15:38.75,Default,,0,0,0,,Mereka serasa saling adu jotos.
+Dialogue: 0,0:16:30.59,0:16:32.14,Default,,0,0,0,,Kamu di sini, ya.
+Dialogue: 0,0:16:36.06,0:16:37.48,Default,,0,0,0,,Ibu.
+Dialogue: 0,0:16:39.56,0:16:40.98,Default,,0,0,0,,Ibu di sini.
+Dialogue: 0,0:16:41.86,0:16:46.40,Default,,0,0,0,,Ibu di sini sejak kamu mondar-mandir\Ndi depan gerbang 30 menit lalu.
+Dialogue: 0,0:16:46.40,0:16:49.74,Default,,0,0,0,,Berarti dari awal, dong.
+Dialogue: 0,0:16:52.24,0:16:55.29,Default,,0,0,0,,Ibu hanya penasaran kamu sedang apa.
+Dialogue: 0,0:16:57.75,0:16:59.92,Default,,0,0,0,,Ibu senang kamu baik-baik saja.
+Dialogue: 0,0:17:01.29,0:17:04.42,Default,,0,0,0,,Maaf aku membuat Ibu khawatir.
+Dialogue: 0,0:17:05.84,0:17:07.51,Default,,0,0,0,,Bagaimana dengan Ayah?
+Dialogue: 0,0:17:07.51,0:17:09.26,Default,,0,0,0,,Dia menunggumu.
+Dialogue: 0,0:17:10.05,0:17:12.22,Default,,0,0,0,,Sebagai ganti kakakmu yang menghilang,
+Dialogue: 0,0:17:12.22,0:17:15.51,Default,,0,0,0,,hanya kamulah yang bisa\Nmemimpin keluarga Purson.
+Dialogue: 0,0:17:15.93,0:17:19.85,Default,,0,0,0,,Kamu pasti bisa menjadi pemimpin\Nyang ditakuti setiap iblis.
+Dialogue: 0,0:17:19.85,0:17:22.44,Default,,0,0,0,,Itulah kenapa dia ingin kamu pulang.
+Dialogue: 0,0:17:23.77,0:17:26.36,Default,,0,0,0,,Apa yang ayahmu katakan itu benar.
+Dialogue: 0,0:17:26.90,0:17:29.32,Default,,0,0,0,,Kamu punya bakat.
+Dialogue: 0,0:17:29.32,0:17:31.78,Default,,0,0,0,,Aku juga ingin kamu pulang.
+Dialogue: 0,0:17:32.24,0:17:33.49,Default,,0,0,0,,Jadi...
+Dialogue: 0,0:17:35.24,0:17:38.83,Default,,0,0,0,,Kalau ingin memilih,\Npilihlah dengan yakin, Soi.
+Dialogue: 0,0:17:42.08,0:17:44.46,Default,,0,0,0,,Semua ada risikonya.
+Dialogue: 0,0:17:48.13,0:17:50.72,Default,,0,0,0,,Meski begitu,\Nkalau kamu tetap memilih musik,
+Dialogue: 0,0:17:52.18,0:17:53.80,Default,,0,0,0,,Ibu akan mendukungmu.
+Dialogue: 0,0:17:53.80,0:17:55.93,Default,,0,0,0,,Tapi aturan keluarga kita...
+Dialogue: 0,0:17:56.56,0:17:58.64,Default,,0,0,0,,Soi, menurut Ibu...
+Dialogue: 0,0:17:59.31,0:18:03.06,Default,,0,0,0,,Jujur saja, aturan itu\Nmenjengkelkan banget.
+Dialogue: 0,0:18:04.06,0:18:05.06,Default,,0,0,0,,Eh?
+Dialogue: 0,0:18:05.56,0:18:08.82,Default,,0,0,0,,Soalnya, netral itu subjektif, kan?
+Dialogue: 0,0:18:08.82,0:18:12.07,Default,,0,0,0,,Meski seseorang berpikir\Ndia sudah berada di tengah,
+Dialogue: 0,0:18:12.07,0:18:15.95,Default,,0,0,0,,bagi orang lain, mungkin\Norang lain itulah yang ada di tengah.
+Dialogue: 0,0:18:18.41,0:18:19.70,Default,,0,0,0,,Omong-omong...
+Dialogue: 0,0:18:19.70,0:18:23.75,Default,,0,0,0,,Kalau kamu penasaran\Nkenapa Ibu memihak ayahmu.
+Dialogue: 0,0:18:24.75,0:18:27.46,Default,,0,0,0,,Itu karena Ibu sangat cinta\Npada ayahmu.
+Dialogue: 0,0:18:29.96,0:18:31.34,Default,,0,0,0,,Dia memang payah dalam berbicara.
+Dialogue: 0,0:18:31.34,0:18:32.63,Default,,0,0,0,,Dia sering bingung harus bilang apa.
+Dialogue: 0,0:18:32.63,0:18:33.93,Default,,0,0,0,,Ekspresinya saat terdiam itu, lo.
+Dialogue: 0,0:18:33.93,0:18:36.68,Default,,0,0,0,,Dia bilang tidak bisa makan\Ntanpa Ibu karena kesepian.
+Dialogue: 0,0:18:36.68,0:18:38.22,Default,,0,0,0,,Imut, kan?\NIbu akhirnya masak yang banyak.
+Dialogue: 0,0:18:38.22,0:18:39.35,Default,,0,0,0,,- Dia tertidur sambil memegang\N- Tu-Tunggu dulu...
+Dialogue: 0,0:18:39.35,0:18:41.02,Default,,0,0,0,,- dagunya saat kelelahan, lo.\N- Tu-Tunggu dulu...
+Dialogue: 0,0:18:41.02,0:18:41.77,Default,,0,0,0,,- Dia sangat jantan\N- I-Ibu...
+Dialogue: 0,0:18:41.77,0:18:42.98,Default,,0,0,0,,- dan membuat hati Ibu berdebar-debar.\N- I-Ibu...
+Dialogue: 0,0:18:42.98,0:18:45.65,Default,,0,0,0,,Dia keras kepala, ceroboh,\Ndan tak bisa lompat tali.
+Dialogue: 0,0:18:45.65,0:18:46.98,Default,,0,0,0,,Ibu!
+Dialogue: 0,0:18:46.98,0:18:48.77,Default,,0,0,0,,Tolong ampuni aku.
+Dialogue: 0,0:18:48.77,0:18:52.15,Default,,0,0,0,,Aku tidak tahan orang tuaku\Npamer kemesraan di gerbang sekolah.
+Dialogue: 0,0:18:52.15,0:18:53.74,Default,,0,0,0,,Emosiku jadi mati.
+Dialogue: 0,0:18:53.74,0:18:54.99,Default,,0,0,0,,Ah, maafkan Ibu.
+Dialogue: 0,0:18:55.57,0:18:56.91,Default,,0,0,0,,Dengan kata lain...
+Dialogue: 0,0:18:57.49,0:19:01.20,Default,,0,0,0,,Kamu boleh memilih "tengahmu" sendiri.
+Dialogue: 0,0:19:06.46,0:19:07.63,Default,,0,0,0,,Soi.
+Dialogue: 0,0:19:15.05,0:19:18.39,Default,,0,0,0,,Apa yang kamu inginkan?
+Dialogue: 0,0:19:21.01,0:19:22.56,Default,,0,0,0,,Keinginanku...
+Dialogue: 0,0:19:26.02,0:19:30.19,Default,,0,0,0,,Keinginanku adalah bisa bersama denganmu.
+Dialogue: 0,0:19:30.73,0:19:34.32,Default,,0,0,0,,Kalau itu bisa terwujud,\Naku tak butuh apa-apa lagi.
+Dialogue: 0,0:19:41.70,0:19:47.87,Default,,0,0,0,,Aku yang terperangkap di kastel ini,\Ntanpa rumah, keluarga, dan harta benda...
+Dialogue: 0,0:19:48.54,0:19:52.96,Default,,0,0,0,,Akankah kamu memilihku\Ndan membuang segalanya?
+Dialogue: 0,0:19:52.96,0:19:57.34,Default,,0,0,0,,Masa hidupku sangat panjang\Nhingga bisa dianggap abadi.
+Dialogue: 0,0:19:57.34,0:19:59.72,Default,,0,0,0,,Kamu pasti akan menyesal.
+Dialogue: 0,0:20:00.22,0:20:01.47,Default,,0,0,0,,Ketemu!
+Dialogue: 0,0:20:01.47,0:20:05.23,Default,,0,0,0,,Naga yang terkutuk!\NPersiapkan dirimu!
+Dialogue: 0,0:20:05.23,0:20:06.56,Default,,0,0,0,,Tenang saja.
+Dialogue: 0,0:20:07.23,0:20:09.98,Default,,0,0,0,,Aku tidak akan menyesal!
+Dialogue: 0,0:20:09.98,0:20:11.73,Default,,0,0,0,,Itu pasti!
+Dialogue: 0,0:20:16.24,0:20:17.90,Default,,0,0,0,,Chercille.
+Dialogue: 0,0:20:22.28,0:20:26.66,Default,,0,0,0,,Kita akan selalu bersama selamanya!
+Dialogue: 0,0:20:35.63,0:20:38.47,Default,,0,0,0,,Kita akan bersama selamanya.
+Dialogue: 0,0:20:38.93,0:20:41.55,Default,,0,0,0,,Kita akan selalu bersama.
+Dialogue: 0,0:20:44.89,0:20:48.69,Default,,0,0,0,,- Aku percaya pada cinta yang abadi.\N- Aku percaya pada cinta yang abadi.
+Dialogue: 0,0:20:54.82,0:20:56.57,Default,,0,0,0,,Kamulah...
+Dialogue: 0,0:21:00.45,0:21:02.87,Default,,0,0,0,,Duniaku.
+Dialogue: 0,0:21:24.64,0:21:27.60,Default,,0,0,0,,Wah! Tuan Amduscias\Nmemberi empat poin!
+Dialogue: 0,0:21:27.60,0:21:30.14,Default,,0,0,0,,Ini poin tertinggi dari beliau!
+Dialogue: 0,0:21:31.39,0:21:33.65,Default,,0,0,0,,Wah!
+Dialogue: 0,0:21:33.65,0:21:36.27,Default,,0,0,0,,Aku benar-benar tersentuh.
+Dialogue: 0,0:21:36.27,0:21:39.28,Default,,0,0,0,,Benar-benar luar biasa.
+Dialogue: 0,0:21:39.28,0:21:43.32,Default,,0,0,0,,Berikutnya, kelas E, kelas D,\Nlalu kelas abnormal.
+Dialogue: 0,0:21:43.32,0:21:46.41,Default,,0,0,0,,Kelas yang akan tampil di paruh akhir,\Nmohon segera berpindah.
+Dialogue: 0,0:21:48.95,0:21:50.46,Default,,0,0,0,,Sudah waktunya.
+Dialogue: 0,0:21:52.42,0:21:53.92,Default,,0,0,0,,Berdiri.
+Dialogue: 0,0:21:58.21,0:21:59.51,Default,,0,0,0,,Akhirnya, ya.
+Dialogue: 0,0:21:59.51,0:22:00.80,Default,,0,0,0,,Sudah paruh akhir.
+Dialogue: 0,0:22:00.80,0:22:03.22,Default,,0,0,0,,Kelas abnormal akan menampilkan apa?
+Dialogue: 0,0:22:03.22,0:22:04.59,Default,,0,0,0,,Kakak!
+Dialogue: 0,0:22:04.59,0:22:07.39,Default,,0,0,0,,Semuanya, berjuanglah!
+Dialogue: 0,0:22:08.72,0:22:12.39,Default,,0,0,0,,Iruma, raihlah kemenangan!
+Dialogue: 0,0:22:13.10,0:22:18.94,Default,,0,0,0,,Kuulangi lagi, kelas yang akan tampil\Ndi paruh akhir, mohon segera bersiap.
+Dialogue: 0,0:24:04.38,0:24:08.47,Default,,0,0,0,,Tambahan!
+Dialogue: 0,0:24:09.72,0:24:11.51,Default,,0,0,0,,Irumachi, bangun!
+Dialogue: 0,0:24:11.51,0:24:14.10,Default,,0,0,0,,Festival musiknya sudah mau mulai!
+Dialogue: 0,0:24:14.77,0:24:16.68,Default,,0,0,0,,- Tidak berhasil, ya.\N- Tidak berhasil, ya.
+Dialogue: 0,0:24:16.68,0:24:17.98,Default,,0,0,0,,- Tapi...\N- Tapi...
+Dialogue: 0,0:24:19.73,0:24:22.73,Default,,0,0,0,,- Beliau imut kalau begini, jadi biarlah.\N- Dia imut kalau begini, jadi biarlah.
+Dialogue: 0,0:24:23.15,0:24:26.03,Default,,0,0,0,,Aku yang akan menggendong\NTuan Iruma!
+Dialogue: 0,0:24:26.03,0:24:28.41,Default,,0,0,0,,Irumachi itu punyaku!
+Dialogue: 0,0:24:29.99,0:24:33.12,Default,,0,0,0,,Penampilan kelas lain sangat luar biasa, ya.
+Dialogue: 0,0:24:33.12,0:24:36.49,Default,,0,0,0,,Tapi, kita juga tidak boleh kalah.\NKita sudah banyak latihan.
+Dialogue: 0,0:24:36.49,0:24:39.12,Default,,0,0,0,,Kita tidak akan biarkan tangisan\Ndan keringat terbuang sia-sia.
+Dialogue: 0,0:24:39.12,0:24:42.71,Default,,0,0,0,,Pasti akan baik-baik saja!\NKita akan buat lebih meriah lagi!
+Dialogue: 0,0:24:42.71,0:24:44.88,Default,,0,0,0,,Selanjutnya, Selamat Datang\Ndi Sekolah Iblis, Iruma.
+Dialogue: 0,0:24:44.88,0:24:46.13,Default,,0,0,0,,"Karpet Lilith".
+Dialogue: 0,0:24:46.13,0:24:47.38,Default,,0,0,0,,Nah, ayo!
+Dialogue: 0,0:24:47.38,0:24:52.05,Default,,0,0,0,,Mari kita satukan kekuatan,\Nbermain musik, bernyanyi, dan menari.
+Dialogue: 0,0:24:52.05,0:24:55.01,Default,,0,0,0,,Selain itu, kita juga punya Purson.

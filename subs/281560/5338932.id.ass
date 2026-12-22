@@ -1,0 +1,376 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:24.29,0:00:28.50,tanda-5,signs,0,0,0,,{\fad(700,700)\pos(960,821)\c&HCBB9B3&\fs80\blur0.5\bord0\shad0}Ibu Kota Kekaisaran Sebelum Fajar, Januari, Taisho 13 1924
+Comment: 0,0:01:31.71,0:01:35.17,tanda-5,signs,0,0,0,,{\blur0.5\fs100\bord0\shad0\c&H301C89&\pos(960,106)}Mao
+Dialogue: 0,0:03:00.03,0:03:04.03,5-normal,,0,0,0,,{\fad(1235,0)\fs100\blur0\bord0\shad0\c&HF1EEEE&\3c&HFFFFFF&\b1\pos(1162.4,56.6)}Topeng Besi
+Dialogue: 0,0:03:13.75,0:03:16.75,5-normal,,0,0,0,,{\pos(1519,705)\bord3\fs80\b1\c&H030008&\3c&HDCDCDC&\fad(210,480)}Mao
+Dialogue: 0,0:03:17.26,0:03:20.26,5-normal,,0,0,0,,{\pos(975,750)\bord3\fs80\b1\c&H030008&\3c&HE8E8E8&\fad(210,480)}Otoya
+Dialogue: 0,0:03:38.73,0:03:41.74,5-normal,,0,0,0,,{\pos(985,730)\bord3\fs80\b1\c&H030008&\3c&HF2F2F2&\fad(210,480)}Kiba Nanoka
+Dialogue: 0,0:05:31.89,0:05:34.85,5-normal,,0,0,0,,{\pos(767,621)\bord3\fs80\b1\c&H030008&\3c&HDCDCDC&\fad(210,0)}Hakubi
+Dialogue: 0,0:05:35.39,0:05:38.40,5-normal,,0,0,0,,{\pos(953,750)\bord3\fs80\b1\c&H030008&\3c&HDCDCDC&\fad(210,480)}Yurako
+Dialogue: 0,0:05:47.86,0:05:50.87,5-normal,,0,0,0,,{\pos(960,720)\bord3\fs80\b1\c&H030008&\3c&HDCDCDC&\fad(210,480)}Kamon
+Comment: 0,0:13:35.56,0:13:39.00,tanda-5,signs,0,0,0,,{\blur0.5\fs100\bord0\shad0\c&H301C89&\pos(960,106)}Mao
+Dialogue: 0,0:14:24.46,0:14:26.47,5-normal,,0,0,0,,{\frz2.829\fax-0.05\fs80\b1\bord0\c&H6AA3C5&\3c&H2B4860&\pos(634.6,685.2)}\h\h\hMilk Hall\h\h\h
+Dialogue: 0,0:14:26.51,0:14:29.13,5-normal,,0,0,0,,{\bord3\fs80\b1\c&H030008&\3c&HDCDCDC&\fad(210,480)\pos(953.333,781)}Hyakka
+Dialogue: 0,0:15:00.37,0:15:03.09,5-normal,,0,0,0,,{\pos(472,765)\bord3\fs80\b1\c&H030008&\3c&HC9C9C9&\fad(210,480)}Tenko
+Dialogue: 0,0:20:07.68,0:20:12.06,tanda-5,signs,0,0,0,,{\fad(200,0)\bord3\fs80\shad0\c&H2A433B&\3c&HE6F5F9&\pos(607.667,61.333)}Kayu
+Dialogue: 0,0:20:07.68,0:20:12.06,tanda-5,signs,0,0,0,,{\fad(200,0)\bord3\fs80\shad0\c&H2A433B&\3c&HE6F5F9&\pos(954.666,338.666)}Api
+Dialogue: 0,0:20:07.68,0:20:12.06,tanda-5,signs,0,0,0,,{\fad(200,0)\bord3\fs80\shad0\c&H2A433B&\3c&HE6F5F9&\pos(818.667,730.667)}Tanah
+Dialogue: 0,0:20:07.68,0:20:12.06,tanda-5,signs,0,0,0,,{\fad(200,0)\bord3\fs80\shad0\c&H2A433B&\3c&HE6F5F9&\pos(384,712)}Logam
+Dialogue: 0,0:20:07.68,0:20:12.06,tanda-5,signs,0,0,0,,{\fad(200,0)\bord3\fs80\shad0\c&H2A433B&\3c&HE6F5F9&\pos(245.333,328)}Air
+Dialogue: 0,0:22:16.73,0:22:18.98,5-normal,,0,0,0,,{\pos(989,732)\bord3\fs80\b1\c&H030008&\3c&HC9C9C9&\fad(210,0)}Shiranui
+Dialogue: 0,0:24:49.00,0:24:50.51,tanda-5,signs,0,0,0,,{\pos(1000,126)\fs100\b1\bord0}Selanjutnya
+Dialogue: 10,0:00:38.33,0:00:39.37,dialog,,0,0,0,,Berhenti!
+Dialogue: 10,0:00:40.79,0:00:41.70,dialog,,0,0,0,,Ada seseorang di sana.
+Dialogue: 10,0:00:42.04,0:00:43.08,dialog,,0,0,0,,Pak, apa yang harus kita lakukan?
+Dialogue: 10,0:00:43.75,0:00:45.33,dialog,,0,0,0,,Kita harus membunuhnya.
+Dialogue: 10,0:00:45.50,0:00:47.21,dialog,,0,0,0,,Namun, Pak...
+Dialogue: 10,0:00:47.58,0:00:49.04,dialog,,0,0,0,,Dia sudah melihat kita.
+Dialogue: 10,0:00:52.92,0:00:54.01,dialog,,0,0,0,,Kita tidak punya pilihan!
+Dialogue: 10,0:01:00.47,0:01:02.43,dialog,,0,0,0,,Apa? Dia juga tentara?
+Dialogue: 10,0:03:05.18,0:03:08.39,dialog,,0,0,0,,Pada hari itu,\Narea itu dilaporkan dipenuhi darah,
+Dialogue: 10,0:03:08.56,0:03:10.73,dialog,,0,0,0,,seragam militer, dan bayonet,
+Dialogue: 10,0:03:11.31,0:03:15.07,dialog - atas,,0,0,0,,bersama dengan banyak bongkahan perak\Nyang tersebar di antara mereka.
+Dialogue: 10,0:03:16.07,0:03:16.90,dialog - atas,,0,0,0,,Bongkahan perak?
+Dialogue: 10,0:03:17.65,0:03:20.65,dialog - atas,,0,0,0,,Sepertinya truk militer mengambil semuanya.
+Dialogue: 10,0:03:21.32,0:03:23.49,dialog,,0,0,0,,Apa? Aku penasaran apa itu?
+Dialogue: 10,0:03:28.08,0:03:29.16,dialog,,0,0,0,,Ini mengkhawatirkan.
+Dialogue: 10,0:03:39.05,0:03:41.09,dialog - atas,,0,0,0,,Jimat kutukannya hancur berkeping-keping!
+Dialogue: 10,0:03:42.72,0:03:44.47,dialog,,0,0,0,,Jejak mantra Onmyodo yang tertinggal.
+Dialogue: 10,0:03:45.26,0:03:46.35,dialog,,0,0,0,,Aku punya firasat buruk
+Dialogue: 10,0:03:46.85,0:03:48.52,dialog,,0,0,0,,tentang energi Logam ini.
+Dialogue: 10,0:03:49.02,0:03:49.98,dialog,,0,0,0,,Logam?
+Dialogue: 10,0:03:56.40,0:03:58.40,dialog,,0,0,0,,Tampaknya seorang perwira muda pemarah
+Dialogue: 10,0:03:58.48,0:04:01.45,dialog,,0,0,0,,yang tidak senang dengan kebijakan\Npengurangan militer baru-baru ini
+Dialogue: 10,0:04:01.53,0:04:04.16,dialog,,0,0,0,,mencoba melakukan kudeta.
+Dialogue: 10,0:04:04.41,0:04:07.37,dialog,,0,0,0,,Kudengar seluruh peletonnya\Nmenghilang tanpa jejak.
+Dialogue: 10,0:04:07.99,0:04:10.25,dialog,,0,0,0,,Menurutmu mereka semua kabur?
+Dialogue: 10,0:04:10.83,0:04:12.04,dialog,,0,0,0,,Tidak, tampaknya,
+Dialogue: 10,0:04:12.71,0:04:14.71,dialog,,0,0,0,,Kapten Shirasu diam-diam
+Dialogue: 10,0:04:14.79,0:04:16.75,dialog,,0,0,0,,mengurus mereka di balik layar.
+Dialogue: 10,0:04:28.06,0:04:29.72,dialog,,0,0,0,,Apa? Topeng besi?
+Dialogue: 10,0:04:29.97,0:04:31.43,dialog,,0,0,0,,Itu Kapten Shirasu.
+Dialogue: 10,0:04:31.77,0:04:34.19,dialog,,0,0,0,,Kudengar dia memakainya sejak terluka parah
+Dialogue: 10,0:04:34.27,0:04:35.40,dialog,,0,0,0,,dalam perang dengan Rusia.
+Dialogue: 10,0:04:35.69,0:04:38.19,dialog,,0,0,0,,Aku mendengar rumor tentang dia.
+Dialogue: 10,0:04:40.57,0:04:43.03,dialog,,0,0,0,,Astaga, Kapten Shirasu!
+Dialogue: 10,0:04:43.15,0:04:44.86,dialog,,0,0,0,,Senang sekali kau bergabung dengan kami!
+Dialogue: 10,0:04:45.49,0:04:47.45,dialog,,0,0,0,,Ini bukan tempat kesukaanku.
+Dialogue: 10,0:04:48.03,0:04:50.08,dialog,,0,0,0,,Salon untuk elite politik dan keuangan.
+Dialogue: 10,0:04:50.54,0:04:51.50,dialog,,0,0,0,,Sama sekali tidak.
+Dialogue: 10,0:04:51.58,0:04:54.37,dialog,,0,0,0,,Alasan kami mengundangmu hari ini\Nadalah atas permintaan tulus
+Dialogue: 10,0:04:54.46,0:04:56.12,dialog,,0,0,0,,seorang wanita muda\Ndari keluarga aristokrat.
+Dialogue: 10,0:04:56.29,0:04:58.71,dialog,,0,0,0,,Dia bilang sudah lama mengagumi
+Dialogue: 10,0:04:58.79,0:05:01.17,dialog,,0,0,0,,Kapten Shirasu yang legendaris.
+Dialogue: 10,0:05:03.55,0:05:05.18,dialog,,0,0,0,,Kapten Shirasu!
+Dialogue: 10,0:05:11.68,0:05:13.81,dialog,,0,0,0,,Kudengar kau ditugaskan ke benua.
+Dialogue: 10,0:05:14.35,0:05:15.94,dialog,,0,0,0,,Aku senang akhirnya bertemu denganmu.
+Dialogue: 10,0:05:17.73,0:05:18.86,dialog,,0,0,0,,Kapten Shirasu.
+Dialogue: 10,0:05:19.52,0:05:20.48,dialog,,0,0,0,,Atau
+Dialogue: 10,0:05:21.32,0:05:24.78,dialog,,0,0,0,,haruskah aku memanggilmu Hakubi?
+Dialogue: 10,0:05:27.32,0:05:29.66,dialog,,0,0,0,,Kau di Kyoto bertahun-tahun,
+Dialogue: 10,0:05:29.74,0:05:31.58,dialog,,0,0,0,,tapi kini kau di Ibu Kota Kekaisaran.
+Dialogue: 10,0:05:32.45,0:05:34.54,dialog - atas,,0,0,0,,Apa yang kau rencanakan,
+Dialogue: 10,0:05:35.46,0:05:36.58,dialog - atas,,0,0,0,,Nona Yurako?
+Dialogue: 10,0:05:38.13,0:05:40.34,dialog,,0,0,0,,Wanita itu akhirnya mulai muncul
+Dialogue: 10,0:05:40.42,0:05:44.46,dialog,,0,0,0,,di salon yang sering dikunjungi\Noleh elite politik dan keuangan.
+Dialogue: 10,0:05:45.67,0:05:47.76,dialog,,0,0,0,,Dia mengaku sebagai bangsawan,
+Dialogue: 10,0:05:48.43,0:05:50.80,dialog - atas,,0,0,0,,tapi ada yang tidak beres dengannya.
+Dialogue: 10,0:05:51.35,0:05:54.68,dialog,,0,0,0,,Apa maksudmu, Kamon?
+Dialogue: 10,0:05:55.23,0:05:56.69,dialog,,0,0,0,,Dia mulai lagi.
+Dialogue: 10,0:05:57.98,0:05:59.73,dialog,,0,0,0,,Keluarga wanita itu...
+Dialogue: 10,0:06:00.02,0:06:03.40,dialog,,0,0,0,,Viscount Arimiya dan istrinya\Nterjebak dalam kebakaran
+Dialogue: 10,0:06:03.65,0:06:05.99,dialog,,0,0,0,,setelah gempa bumi besar itu dan tewas.
+Dialogue: 10,0:06:06.45,0:06:08.95,dialog,,0,0,0,,Putra tunggal mereka\Nadalah pewaris properti itu.
+Dialogue: 10,0:06:09.49,0:06:10.45,dialog,,0,0,0,,Pewaris?
+Dialogue: 10,0:06:11.07,0:06:13.66,dialog,,0,0,0,,Namun, yang mengelola properti itu sekarang
+Dialogue: 10,0:06:13.95,0:06:16.04,dialog,,0,0,0,,adalah pasangan yang mengaku\Nsebagai kerabat.
+Dialogue: 10,0:06:16.62,0:06:19.58,dialog,,0,0,0,,Tidak ada yang tahu siapa\Nyang menjadi pewaris sah properti itu.
+Dialogue: 10,0:06:20.21,0:06:23.42,dialog,,0,0,0,,Aku juga tahu kasus serupa.
+Dialogue: 10,0:06:24.34,0:06:25.71,dialog,,0,0,0,,Putra keluarga bangsawan
+Dialogue: 10,0:06:25.92,0:06:28.22,dialog,,0,0,0,,yang rumahnya diambil alih\Noleh orang asing.
+Dialogue: 10,0:06:29.38,0:06:31.26,dialog,,0,0,0,,Lalu seorang wanita yang mengaku\Nsebagai kerabat
+Dialogue: 10,0:06:31.39,0:06:34.35,dialog,,0,0,0,,muncul di rumah mantan dokter\Nyang merawatnya.
+Dialogue: 10,0:06:35.64,0:06:37.31,dialog,,0,0,0,,Begitu rupanya.
+Dialogue: 10,0:06:38.73,0:06:42.36,dialog,,0,0,0,,Sedang apa wanita itu di salon itu?
+Dialogue: 10,0:06:42.94,0:06:43.90,dialog,,0,0,0,,Begini.
+Dialogue: 10,0:06:44.36,0:06:47.78,dialog,,0,0,0,,Ada rumor yang beredar\Ndi kalangan orang kaya.
+Dialogue: 10,0:06:48.61,0:06:51.28,dialog,,0,0,0,,Kabarnya, onmyoji Klan Goko
+Dialogue: 10,0:06:51.45,0:06:53.70,dialog,,0,0,0,,yang bisa memperpanjang umur\Nakan datang ke Ibu Kota.
+Dialogue: 10,0:06:56.79,0:06:58.12,dialog,,0,0,0,,Apakah itu Shiranui?
+Dialogue: 10,0:06:59.71,0:07:00.79,dialog,,0,0,0,,Apa itu artinya
+Dialogue: 10,0:07:01.00,0:07:03.21,dialog,,0,0,0,,Mao akan diserang lagi?
+Dialogue: 10,0:07:04.38,0:07:06.76,dialog,,0,0,0,,Rumor tentang Klan Goko mulai menyebar
+Dialogue: 10,0:07:07.38,0:07:10.55,dialog,,0,0,0,,di sekitar waktu wanita itu\Nmulai muncul di salon-salon itu.
+Dialogue: 10,0:07:11.43,0:07:12.43,dialog,,0,0,0,,Kurasa
+Dialogue: 10,0:07:13.14,0:07:15.89,dialog,,0,0,0,,dia bekerja untuk Shiranui.
+Dialogue: 10,0:07:18.98,0:07:20.06,dialog,,0,0,0,,Bagaimana menurutmu, Mao?
+Dialogue: 10,0:07:20.48,0:07:21.94,dialog,,0,0,0,,Mau menemui wanita itu?
+Dialogue: 10,0:07:22.77,0:07:23.81,dialog,,0,0,0,,Aku tertarik.
+Dialogue: 10,0:07:25.07,0:07:27.36,dialog,,0,0,0,,Energi Logam muncul, dan sekarang
+Dialogue: 10,0:07:27.73,0:07:29.53,dialog,,0,0,0,,kita kembali ke Shiranui, Penyihir Air.
+Dialogue: 10,0:07:40.12,0:07:41.75,dialog,,0,0,0,,Terima kasih sudah datang!
+Dialogue: 10,0:07:42.04,0:07:44.92,dialog,,0,0,0,,Kau pasti Pak Kuchinawa dan temanmu...
+Dialogue: 10,0:07:46.09,0:07:48.05,dialog,,0,0,0,,Dokter Nekomata.
+Dialogue: 10,0:07:48.30,0:07:49.76,dialog,,0,0,0,,Kami merasa terhormat kau di sini!
+Dialogue: 10,0:07:50.38,0:07:51.55,dialog,,0,0,0,,Nekomata?
+Dialogue: 10,0:07:52.01,0:07:53.26,dialog,,0,0,0,,Nama samaran yang buruk.
+Dialogue: 10,0:07:55.30,0:07:56.43,dialog,,0,0,0,,Omong-omong,
+Dialogue: 10,0:07:58.39,0:08:01.10,dialog,,0,0,0,,Nanoka dan Otoya,\Nsilakan tunggu di ruangan lain.
+Dialogue: 10,0:08:01.56,0:08:03.73,dialog,,0,0,0,,Apa? Kenapa?
+Dialogue: 10,0:08:04.35,0:08:06.82,dialog,,0,0,0,,Pelayan yang menemani\Ntak diperbolehkan masuk.
+Dialogue: 10,0:08:07.15,0:08:08.61,dialog,,0,0,0,,Pelayan?
+Dialogue: 10,0:08:09.03,0:08:10.44,dialog,,0,0,0,,Di salon ini,
+Dialogue: 10,0:08:10.53,0:08:14.36,dialog,,0,0,0,,orang berkuasa datang\Nuntuk membahas topik rumit.
+Dialogue: 10,0:08:15.12,0:08:16.58,dialog,,0,0,0,,Ini bukan pesta dansa.
+Dialogue: 10,0:08:21.50,0:08:24.00,dialog,,0,0,0,,Kukira aku bisa memakai gaun.
+Dialogue: 10,0:08:24.67,0:08:26.54,dialog,,0,0,0,,Kau tampak manis, Nona Nanoka.
+Dialogue: 10,0:08:28.55,0:08:29.55,dialog,,0,0,0,,Terima kasih.
+Dialogue: 10,0:08:33.93,0:08:35.26,dialog,,0,0,0,,Kau sudah dengar rumornya?
+Dialogue: 10,0:08:35.84,0:08:39.01,dialog,,0,0,0,,Tentang pembawa pesan onmyoji\Nyang bisa memperpanjang umur orang?
+Dialogue: 10,0:08:39.47,0:08:41.73,dialog,,0,0,0,,Kudengar mereka akan muncul malam ini.
+Dialogue: 10,0:08:42.56,0:08:44.81,dialog,,0,0,0,,Rumornya menyebar dengan cepat.
+Dialogue: 10,0:08:45.02,0:08:45.98,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:08:46.36,0:08:49.36,dialog,,0,0,0,,Jadi, wanita yang bekerja\Nsebagai pembawa pesan untuk Shiranui
+Dialogue: 10,0:08:50.11,0:08:52.57,dialog,,0,0,0,,memakai pertemuan seperti ini\Nuntuk mencari klien
+Dialogue: 10,0:08:53.03,0:08:54.36,dialog,,0,0,0,,yang ingin memperpanjang umur mereka.
+Dialogue: 10,0:08:55.11,0:08:56.11,dialog,,0,0,0,,Begitu cara kerjanya?
+Dialogue: 10,0:08:57.16,0:09:00.24,dialog,,0,0,0,,Ya, tapi sepertinya mereka\Ndi tahap menerima pemesanan.
+Dialogue: 10,0:09:00.99,0:09:01.95,dialog,,0,0,0,,Lagi pula,
+Dialogue: 10,0:09:02.70,0:09:05.92,dialog,,0,0,0,,mantra perpanjangan umur Shiranui\Nsangat kasar.
+Dialogue: 10,0:09:06.75,0:09:08.84,dialog,,0,0,0,,Aku terkejut dia bisa tetap berbisnis
+Dialogue: 10,0:09:08.92,0:09:10.75,dialog,,0,0,0,,selama ini di Kyoto tanpa ketahuan.
+Dialogue: 10,0:09:11.59,0:09:13.92,dialog,,0,0,0,,Tujuan Shiranui datang\Nke Ibu Kota Kekaisaran,
+Dialogue: 10,0:09:14.76,0:09:17.14,dialog,,0,0,0,,pasti seni rahasia Taizanfukun.
+Dialogue: 10,0:09:17.97,0:09:18.89,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:09:19.93,0:09:24.10,dialog,,0,0,0,,Mao, katamu kau menyatu\Ndengan tubuh Byoki itu,
+Dialogue: 10,0:09:25.35,0:09:26.85,dialog,,0,0,0,,tapi apa yang terjadi pada kepalanya?
+Dialogue: 10,0:09:28.27,0:09:29.98,dialog,,0,0,0,,Kepala Byoki itu melarikan diri.
+Dialogue: 10,0:09:33.53,0:09:35.86,dialog,,0,0,0,,Seni rahasia Taizanfukun
+Dialogue: 10,0:09:36.24,0:09:39.41,dialog,,0,0,0,,ada di dalam kepala Byoki itu\Nyang memakan gulungan rahasia.
+Dialogue: 10,0:09:40.87,0:09:43.54,dialog,,0,0,0,,Aku tidak tahu mantranya.
+Dialogue: 10,0:09:44.75,0:09:47.92,dialog,,0,0,0,,Namun, Shiranui tidak tahu itu
+Dialogue: 10,0:09:48.25,0:09:50.21,dialog,,0,0,0,,dan dia mengejarmu.
+Dialogue: 10,0:09:59.93,0:10:01.18,dialog,,0,0,0,,Astaga!
+Dialogue: 10,0:10:01.56,0:10:04.06,dialog,,0,0,0,,Kami merasa terhormat dengan kehadiranmu,\NNona Yurako.
+Dialogue: 10,0:10:05.27,0:10:06.31,dialog,,0,0,0,,Salam sejahtera.
+Dialogue: 10,0:10:07.77,0:10:08.73,dialog,,0,0,0,,Yurako.
+Dialogue: 10,0:10:11.57,0:10:15.07,dialog,,0,0,0,,Wajahnya tertutup, tapi dia pasti cantik.
+Dialogue: 10,0:10:16.28,0:10:17.15,dialog,,0,0,0,,Kamon!
+Dialogue: 10,0:10:17.86,0:10:19.32,dialog,,0,0,0,,Sudah lama sekali.
+Dialogue: 10,0:10:19.49,0:10:20.66,dialog,,0,0,0,,Ya, benar.
+Dialogue: 10,0:10:20.87,0:10:21.99,dialog,,0,0,0,,Selamat malam.
+Dialogue: 10,0:10:22.66,0:10:24.83,dialog,,0,0,0,,Kau siapa?
+Dialogue: 10,0:10:25.33,0:10:27.83,dialog,,0,0,0,,Senang bertemu denganmu lagi.\NAku Kuchinawa.
+Dialogue: 10,0:10:30.79,0:10:33.25,dialog,,0,0,0,,Tentu saja. Kuchinawa.
+Dialogue: 10,0:10:33.67,0:10:34.88,dialog,,0,0,0,,Apa kabar?
+Dialogue: 10,0:10:35.71,0:10:36.80,dialog,,0,0,0,,Baik, terima kasih.
+Dialogue: 10,0:10:37.30,0:10:38.22,dialog,,0,0,0,,Kamon.
+Dialogue: 10,0:10:40.14,0:10:41.93,dialog,,0,0,0,,Pak Kuchinawa.
+Dialogue: 10,0:10:43.01,0:10:45.10,dialog,,0,0,0,,Selamat malam, Nona Yurako.
+Dialogue: 10,0:10:45.60,0:10:48.23,dialog,,0,0,0,,Rupanya dia tahu tentang kami.
+Dialogue: 10,0:10:48.94,0:10:49.85,dialog,,0,0,0,,Aku harus bagaimana sekarang?
+Dialogue: 10,0:10:51.40,0:10:52.86,dialog,,0,0,0,,Jadi, Pak Kuchinawa,
+Dialogue: 10,0:10:52.94,0:10:54.61,dialog,,0,0,0,,apa yang membuatmu sibuk belakangan ini?
+Dialogue: 10,0:10:54.73,0:10:56.90,dialog,,0,0,0,,Begini. Aku mengawasi kota.
+Dialogue: 10,0:10:57.99,0:10:58.95,dialog,,0,0,0,,Mao!
+Dialogue: 10,0:11:00.16,0:11:01.95,dialog,,0,0,0,,Aku...
+Dialogue: 10,0:11:04.20,0:11:05.83,dialog,,0,0,0,,Aku permisi untuk malam ini!
+Dialogue: 10,0:11:08.33,0:11:09.29,dialog,,0,0,0,,Nona Yurako?
+Dialogue: 10,0:11:10.46,0:11:12.17,dialog,,0,0,0,,- Ayo ikuti dia, Mao.\N- Baik.
+Dialogue: 10,0:11:16.13,0:11:17.13,dialog,,0,0,0,,Kita tidak bisa mengejarnya.
+Dialogue: 10,0:11:17.76,0:11:19.38,dialog,,0,0,0,,Menurutmu dia memasang penghalang?
+Dialogue: 10,0:11:20.38,0:11:21.39,dialog,,0,0,0,,Apa dia penyihir?
+Dialogue: 10,0:11:22.43,0:11:23.68,dialog,,0,0,0,,Siapa wanita ini?
+Dialogue: 10,0:11:25.60,0:11:27.89,dialog,,0,0,0,,Kita harus kembali, Nona Nanoka.
+Dialogue: 10,0:11:28.52,0:11:31.60,dialog,,0,0,0,,Rupanya seperti ini taman orang kaya.
+Dialogue: 10,0:11:32.40,0:11:34.48,dialog,,0,0,0,,- Nanoka!\N- Apa? Mao?
+Dialogue: 10,0:11:34.77,0:11:36.73,dialog,,0,0,0,,Hentikan dia, Nanoka!
+Dialogue: 10,0:11:41.03,0:11:43.32,dialog,,0,0,0,,Diakah yang bekerja untuk Shiranui?
+Dialogue: 10,0:11:45.58,0:11:47.20,dialog,,0,0,0,,Jangan halangi aku!
+Dialogue: 10,0:11:58.84,0:12:01.05,dialog,,0,0,0,,Suara apa itu?
+Dialogue: 10,0:12:01.88,0:12:05.51,dialog,,0,0,0,,Kedengarannya seperti\Nbanyak suara berbicara bersamaan!
+Dialogue: 10,0:12:44.26,0:12:46.43,dialog,,0,0,0,,Nona Sana.
+Dialogue: 10,0:12:48.47,0:12:49.64,dialog,,0,0,0,,Nona Sana?
+Dialogue: 10,0:12:52.52,0:12:53.48,dialog,,0,0,0,,Mao.
+Dialogue: 10,0:12:54.48,0:12:56.65,dialog,,0,0,0,,Aku tidak ingin bertemu seperti ini.
+Dialogue: 10,0:13:16.46,0:13:18.79,dialog,,0,0,0,,Itu cukup mengejutkan.
+Dialogue: 10,0:13:19.63,0:13:21.96,dialog,,0,0,0,,Itu Nona Sana?
+Dialogue: 10,0:13:28.18,0:13:29.43,dialog,,0,0,0,,Nona Sana
+Dialogue: 10,0:13:31.43,0:13:32.43,dialog,,0,0,0,,masih hidup?
+Dialogue: 10,0:13:41.36,0:13:43.24,dialog,,0,0,0,,Mao bekerja sama dengan Byoki itu\Ndan melarikan diri!
+Dialogue: 10,0:13:43.69,0:13:44.74,dialog,,0,0,0,,Guru!
+Dialogue: 10,0:13:44.82,0:13:46.03,dialog,,0,0,0,,Guru dibunuh!
+Dialogue: 10,0:13:48.12,0:13:49.16,dialog,,0,0,0,,Nona Sana.
+Dialogue: 10,0:13:51.62,0:13:52.66,dialog,,0,0,0,,Nona Sana.
+Dialogue: 10,0:13:53.33,0:13:54.33,dialog,,0,0,0,,Nona Sana juga.
+Dialogue: 10,0:13:55.29,0:13:56.21,dialog,,0,0,0,,Astaga.
+Dialogue: 10,0:13:56.29,0:13:58.13,dialog,,0,0,0,,Jantungnya dicabut dari dadanya.
+Dialogue: 10,0:13:58.21,0:13:59.33,dialog,,0,0,0,,Mao membunuhnya!
+Dialogue: 10,0:14:02.30,0:14:03.13,dialog,,0,0,0,,Hyakka.
+Dialogue: 10,0:14:04.09,0:14:05.01,dialog,,0,0,0,,Kau baik-baik saja?
+Dialogue: 10,0:14:05.34,0:14:06.34,dialog,,0,0,0,,Kamon.
+Dialogue: 10,0:14:07.18,0:14:08.39,dialog,,0,0,0,,Mao membunuh Nona Sana.
+Dialogue: 10,0:14:08.93,0:14:09.85,dialog,,0,0,0,,Kenapa?
+Dialogue: 10,0:14:10.14,0:14:11.93,dialog,,0,0,0,,Tenang, Hyakka.
+Dialogue: 10,0:14:12.89,0:14:14.68,dialog,,0,0,0,,Banyak orang melihatnya.
+Dialogue: 10,0:14:17.69,0:14:18.73,dialog,,0,0,0,,Aku juga melihatnya.
+Dialogue: 10,0:14:20.73,0:14:21.90,dialog,,0,0,0,,Hakubi.
+Dialogue: 10,0:14:26.95,0:14:29.03,dialog - atas,,0,0,0,,Aku melihat jasad Nona Sana
+Dialogue: 10,0:14:29.11,0:14:29.95,dialog - atas,,0,0,0,,dengan mataku sendiri.
+Dialogue: 10,0:14:30.66,0:14:32.28,dialog,,0,0,0,,Kau juga melihatnya, Kamon.
+Dialogue: 10,0:14:32.70,0:14:33.54,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:14:33.62,0:14:35.87,dialog,,0,0,0,,Sampai saat jasadnya dikubur.
+Dialogue: 10,0:14:36.50,0:14:39.17,dialog,,0,0,0,,Namun, aku yakin itu Nona Sana.
+Dialogue: 10,0:14:40.42,0:14:42.04,dialog,,0,0,0,,Meski dia menyebut dirinya Yurako.
+Dialogue: 10,0:14:44.17,0:14:46.59,dialog,,0,0,0,,Dan dia bekerja untuk Shiranui.
+Dialogue: 10,0:14:47.59,0:14:48.51,dialog,,0,0,0,,Kenapa?
+Dialogue: 10,0:14:49.80,0:14:52.26,dialog,,0,0,0,,Mungkin dia bangkit dari kubur?
+Dialogue: 10,0:14:52.89,0:14:54.47,dialog,,0,0,0,,Itu mustahil!
+Dialogue: 10,0:14:55.14,0:14:56.85,dialog,,0,0,0,,Kau dari semua orang mengatakan itu?
+Dialogue: 10,0:14:57.89,0:15:00.19,dialog,,0,0,0,,Maaf mengganggumu setelah tutup,\NNona Tenko.
+Dialogue: 10,0:15:00.69,0:15:01.56,dialog - atas,,0,0,0,,Tidak.
+Dialogue: 10,0:15:01.65,0:15:04.11,dialog - atas,,0,0,0,,Entah kenapa,\Npemiliknya senang menampung kami.
+Dialogue: 10,0:15:05.23,0:15:06.32,dialog,,0,0,0,,Silakan, Pak.
+Dialogue: 10,0:15:06.69,0:15:08.15,dialog,,0,0,0,,Dengan senang hati.
+Dialogue: 10,0:15:09.24,0:15:12.78,dialog,,0,0,0,,Namun, jika wanita itu masih hidup,
+Dialogue: 10,0:15:13.28,0:15:16.75,dialog,,0,0,0,,berarti cerita tentang Dokter Mao membunuhnya\Nadalah bohong?
+Dialogue: 10,0:15:17.25,0:15:18.16,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:15:18.29,0:15:21.08,dialog,,0,0,0,,Tuduhan itu sangat membebani Tuan Mao.
+Dialogue: 10,0:15:22.08,0:15:24.55,dialog,,0,0,0,,Namun, meski tahu wanita itu masih hidup,
+Dialogue: 10,0:15:24.80,0:15:26.34,dialog,,0,0,0,,dia tidak tampak senang.
+Dialogue: 10,0:15:31.30,0:15:32.59,dialog,,0,0,0,,Itu Nona Sana?
+Dialogue: 10,0:15:33.64,0:15:36.35,dialog,,0,0,0,,Dia tidak seperti yang kubayangkan.
+Dialogue: 10,0:15:37.27,0:15:38.85,dialog,,0,0,0,,Jangan halangi aku!
+Dialogue: 10,0:15:39.69,0:15:40.73,dialog,,0,0,0,,Suara itu...
+Dialogue: 10,0:15:41.31,0:15:43.11,dialog,,0,0,0,,Tidak mungkin aku berkhayal.
+Dialogue: 10,0:15:44.65,0:15:46.61,dialog,,0,0,0,,Haruskah kuberi tahu Mao soal itu?
+Dialogue: 10,0:15:47.57,0:15:48.82,dialog,,0,0,0,,Jadi, Mao,
+Dialogue: 10,0:15:49.95,0:15:54.24,dialog,,0,0,0,,jika terpaksa, kau siap melawan Nona Sana?
+Dialogue: 10,0:15:57.62,0:15:59.12,dialog,,0,0,0,,Apa pun yang terjadi sebelumnya,
+Dialogue: 10,0:15:59.29,0:16:00.50,dialog,,0,0,0,,Nona Sana
+Dialogue: 10,0:16:01.17,0:16:03.21,dialog,,0,0,0,,bekerja untuk Shiranui sekarang.
+Dialogue: 10,0:16:03.88,0:16:04.75,dialog,,0,0,0,,Dia musuh.
+Dialogue: 10,0:16:06.17,0:16:07.96,dialog,,0,0,0,,Memperlakukan Nona Sana sebagai musuh...
+Dialogue: 10,0:16:09.26,0:16:10.42,dialog,,0,0,0,,Aku tidak bisa!
+Dialogue: 10,0:16:10.84,0:16:12.26,dialog,,0,0,0,,Hei, diamlah.
+Dialogue: 10,0:16:13.39,0:16:14.85,dialog,,0,0,0,,Meskipun itu sudah lama sekali,
+Dialogue: 10,0:16:14.97,0:16:17.56,dialog,,0,0,0,,dia pernah menjadi wanita\Nyang berjanji akan kau nikahi, bukan?
+Dialogue: 10,0:16:18.81,0:16:20.52,dialog,,0,0,0,,Aku tidak akan menyebutnya janji.
+Dialogue: 10,0:16:22.23,0:16:25.27,dialog,,0,0,0,,Jika kau mewarisi semua gulungan rahasia...
+Dialogue: 10,0:16:26.44,0:16:29.11,dialog,,0,0,0,,Mao, itu artinya kau akan menjadi suamiku.
+Dialogue: 10,0:16:30.53,0:16:33.57,dialog,,0,0,0,,Aku akan mematuhi keinginan ayahku.
+Dialogue: 10,0:16:36.37,0:16:39.12,dialog,,0,0,0,,Nona Sana mencintai orang lain.
+Dialogue: 10,0:16:39.75,0:16:41.08,dialog,,0,0,0,,- Apa?\N- Apa?
+Dialogue: 10,0:16:41.33,0:16:42.79,dialog,,0,0,0,,Ya, aku tahu.
+Dialogue: 10,0:16:43.83,0:16:46.00,dialog,,0,0,0,,Nona Sana hanya tertarik
+Dialogue: 10,0:16:47.34,0:16:48.38,dialog,,0,0,0,,kepadanya.
+Dialogue: 10,0:16:50.63,0:16:52.59,dialog,,0,0,0,,Jika tak ada perebutan jabatan,
+Dialogue: 10,0:16:53.38,0:16:55.97,dialog,,0,0,0,,Nona Sana akan menghabiskan\Nhidupnya bersamanya
+Dialogue: 10,0:16:56.55,0:16:57.64,dialog,,0,0,0,,dan menemukan kebahagiaan.
+Dialogue: 10,0:17:00.18,0:17:01.10,dialog,,0,0,0,,Aku ingin menyelamatkannya.
+Dialogue: 10,0:17:07.36,0:17:09.07,dialog,,0,0,0,,Rupanya itu cinta tak berbalas.
+Dialogue: 10,0:17:10.36,0:17:13.15,dialog,,0,0,0,,Namun, tetap saja,\Nrasanya dia tidak pernah melupakannya.
+Dialogue: 10,0:17:14.32,0:17:15.36,dialog,,0,0,0,,Mao.
+Dialogue: 10,0:17:16.37,0:17:18.49,dialog,,0,0,0,,Aku tidak ingin bertemu seperti ini.
+Dialogue: 10,0:17:22.70,0:17:25.25,dialog,,0,0,0,,Lalu apa maksudnya itu?
+Dialogue: 10,0:17:26.25,0:17:27.71,dialog,,0,0,0,,Jangan halangi aku!
+Dialogue: 10,0:17:28.46,0:17:30.46,dialog,,0,0,0,,Itu bukan suara manusia.
+Dialogue: 10,0:17:32.05,0:17:33.72,dialog,,0,0,0,,Aku akan memberi tahu Mao.
+Dialogue: 10,0:17:34.42,0:17:35.34,dialog,,0,0,0,,Mao...
+Dialogue: 10,0:17:35.51,0:17:36.39,dialog,,0,0,0,,Shh!
+Dialogue: 10,0:17:42.77,0:17:44.23,dialog,,0,0,0,,Ada yang datang.
+Dialogue: 10,0:18:16.84,0:18:17.72,dialog,,0,0,0,,Ini...
+Dialogue: 10,0:18:25.89,0:18:27.31,dialog,,0,0,0,,Apa itu?
+Dialogue: 10,0:18:27.90,0:18:29.06,dialog,,0,0,0,,Terlihat seperti shikigami.
+Dialogue: 10,0:18:29.23,0:18:30.94,dialog,,0,0,0,,Shikigami, makhluk itu?
+Dialogue: 10,0:18:31.44,0:18:33.11,dialog,,0,0,0,,Energi Logam ini.
+Dialogue: 10,0:18:33.32,0:18:36.11,dialog,,0,0,0,,Ini sama dengan yang ada\Ndi insiden militer itu.
+Dialogue: 10,0:18:36.74,0:18:38.24,dialog,,0,0,0,,Apa dia datang untukku?
+Dialogue: 10,0:18:41.78,0:18:45.20,dialog,,0,0,0,,Dahulu, aku berteman\Ndengan pedagang Kansai yang kaya
+Dialogue: 10,0:18:45.87,0:18:49.04,dialog,,0,0,0,,dan dia mengizinkanku\Nnaik kapal menuju Edo.
+Dialogue: 10,0:18:50.25,0:18:53.75,dialog,,0,0,0,,Meski langit cerah\Ndan pelayarannya tampak lancar,
+Dialogue: 10,0:18:54.21,0:18:56.80,dialog,,0,0,0,,kapal itu tiba-tiba terbalik\Ndan kami hampir mati.
+Dialogue: 10,0:18:58.22,0:19:00.55,dialog,,0,0,0,,Kukira kami menabrak paus,
+Dialogue: 10,0:19:01.14,0:19:04.43,dialog,,0,0,0,,tapi aku melihat sesuatu yang mirip\Nonmyoji raksasa berenang menjauh.
+Dialogue: 10,0:19:05.18,0:19:07.10,dialog,,0,0,0,,Kukira mataku menipuku.
+Dialogue: 10,0:19:08.56,0:19:09.77,dialog,,0,0,0,,Namun, setelah kupikirkan,
+Dialogue: 10,0:19:09.90,0:19:12.27,dialog,,0,0,0,,apa itu perbuatan Shiranui juga?
+Dialogue: 10,0:19:12.73,0:19:13.57,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:19:13.86,0:19:15.78,dialog,,0,0,0,,Itu pasti Mokuzu,
+Dialogue: 10,0:19:17.15,0:19:18.57,dialog,,0,0,0,,salah satu bawahan Shiranui.
+Dialogue: 10,0:19:19.78,0:19:21.57,dialog,,0,0,0,,Kau juga diincar, Hyakka?
+Dialogue: 10,0:19:22.70,0:19:23.74,dialog,,0,0,0,,Matamu...
+Dialogue: 10,0:19:24.12,0:19:24.99,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:19:25.24,0:19:29.25,dialog,,0,0,0,,Ya. Itu sekitar waktu perang dengan Rusia.
+Dialogue: 10,0:19:31.33,0:19:32.33,dialog,,0,0,0,,Apa ini...
+Dialogue: 10,0:19:32.71,0:19:33.75,dialog,,0,0,0,,Energi Logam?
+Dialogue: 10,0:19:41.43,0:19:43.55,dialog,,0,0,0,,Nanoka, bawa Otoya bersamamu dan lari.
+Dialogue: 10,0:19:44.05,0:19:45.14,dialog,,0,0,0,,Apa? Namun...
+Dialogue: 10,0:19:45.35,0:19:46.64,dialog,,0,0,0,,Akulah yang diincarnya.
+Dialogue: 10,0:20:02.95,0:20:05.12,dialog,,0,0,0,,- Berhasil?\N- Ya.
+Dialogue: 10,0:20:05.41,0:20:07.16,dialog,,0,0,0,,Itu shikigami Logam.
+Dialogue: 10,0:20:08.16,0:20:09.71,dialog,,0,0,0,,Api melelehkan Logam.
+Dialogue: 10,0:20:10.16,0:20:11.75,dialog,,0,0,0,,Api mengalahkan Logam.
+Dialogue: 10,0:20:12.42,0:20:15.17,dialog,,0,0,0,,Itu sebabnya Tuan Mao\Nmenggunakan katashiro Api.
+Dialogue: 10,0:20:21.97,0:20:22.84,dialog,,0,0,0,,Aku menghentikannya?
+Dialogue: 10,0:20:32.60,0:20:33.56,dialog,,0,0,0,,- Mao!\N- Tuan Mao!
+Dialogue: 10,0:20:43.61,0:20:44.53,dialog,,0,0,0,,Dia hilang.
+Dialogue: 10,0:20:44.99,0:20:45.91,dialog,,0,0,0,,Nanoka!
+Dialogue: 10,0:20:46.03,0:20:47.24,dialog,,0,0,0,,Nanoka, apa yang terjadi?
+Dialogue: 10,0:20:47.78,0:20:48.79,dialog,,0,0,0,,Mao...
+Dialogue: 10,0:20:50.20,0:20:51.25,dialog,,0,0,0,,Dia diculik?
+Dialogue: 10,0:20:51.54,0:20:53.62,dialog,,0,0,0,,Ya. Sepertinya makhluk itu\Nmenggunakan semacam penghalang.
+Dialogue: 10,0:20:54.33,0:20:55.38,dialog,,0,0,0,,Apa-apaan ini?
+Dialogue: 10,0:20:55.92,0:20:57.46,dialog,,0,0,0,,Kupikir hanya Shiranui
+Dialogue: 10,0:20:57.54,0:20:59.00,dialog,,0,0,0,,yang mencoba menangkap Mao hidup-hidup?
+Dialogue: 10,0:20:59.55,0:21:01.84,dialog,,0,0,0,,Itu shikigami Logam mekanis.
+Dialogue: 10,0:21:02.72,0:21:03.88,dialog,,0,0,0,,Dia tertembak.
+Dialogue: 10,0:21:04.84,0:21:06.14,dialog,,0,0,0,,Kita harus menolongnya!
+Dialogue: 10,0:21:17.44,0:21:18.77,dialog,,0,0,0,,Pedang Hagunsei...
+Dialogue: 10,0:21:19.44,0:21:21.40,dialog,,0,0,0,,Pedang itu berusaha kembali ke Tuan Mao.
+Dialogue: 10,0:21:24.66,0:21:26.62,dialog,,0,0,0,,Kumohon! Bawa aku ke Mao!
+Dialogue: 10,0:21:44.13,0:21:45.13,dialog,,0,0,0,,Apa ini?
+Dialogue: 10,0:21:45.30,0:21:46.68,dialog,,0,0,0,,Ini jejak energi Logam.
+Dialogue: 10,0:21:47.18,0:21:48.01,dialog,,0,0,0,,Mari kita ikuti.
+Dialogue: 10,0:21:48.22,0:21:49.18,dialog,,0,0,0,,Baik!
+Dialogue: 10,0:21:59.82,0:22:00.73,dialog,,0,0,0,,Di mana aku?
+Dialogue: 10,0:22:02.65,0:22:03.69,dialog,,0,0,0,,Air...
+Dialogue: 10,0:22:20.54,0:22:22.46,dialog,,0,0,0,,Shiranui...
+Dialogue: 10,0:22:36.94,0:22:38.06,dialog,,0,0,0,,Ah...
+Dialogue: 10,0:22:38.52,0:22:40.40,dialog,,0,0,0,,Ini benar-benar kau, Mao.
+Dialogue: 10,0:22:41.52,0:22:42.77,dialog,,0,0,0,,Sejak hari itu,
+Dialogue: 10,0:22:43.19,0:22:45.65,dialog,,0,0,0,,tak sehari pun berlalu tanpa aku mengingat
+Dialogue: 10,0:22:45.82,0:22:47.70,dialog,,0,0,0,,betapa aku membencimu.
+Dialogue: 10,0:22:48.82,0:22:50.62,dialog,,0,0,0,,Membenciku?
+Dialogue: 10,0:24:49.07,0:24:53.70,dialog,,0,0,0,,Gua Tulang Putih adalah labirin alami
+Dialogue: 10,0:24:53.78,0:24:55.16,dialog,,0,0,0,,dengan banyak terowongan bercabang.
+Dialogue: 10,0:24:55.57,0:24:57.20,dialog,,0,0,0,,Kau hanya perlu keluar hidup-hidup.
+Dialogue: 10,0:24:57.28,0:24:59.29,dialog,,0,0,0,,Kau membunuhnya, bukan?
+Dialogue: 10,0:24:59.75,0:25:02.50,dialog,,0,0,0,,- Karena itu...\N- Jawab aku, Shiranui.
+Dialogue: 10,0:25:02.83,0:25:06.38,dialog,,0,0,0,,Kenapa Nona Sana masih hidup dan bersamamu?
+Dialogue: 10,0:25:06.75,0:25:08.17,dialog,,0,0,0,,Bagaimana dia bisa hidup?
+Dialogue: 10,0:25:08.34,0:25:10.38,dialog,,0,0,0,,Seperti apa Nona Sana?
+Dialogue: 10,0:25:10.46,0:25:12.30,dialog,,0,0,0,,Berita!
+Dialogue: 10,0:25:12.42,0:25:15.05,dialog,,0,0,0,,Pembantaian misterius di Desa Hitokabe!
+Dialogue: 10,0:25:15.30,0:25:17.05,dialog,,0,0,0,,Selanjutnya, "Shiranui".

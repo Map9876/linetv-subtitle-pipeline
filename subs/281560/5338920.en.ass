@@ -1,0 +1,401 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:42.64,0:00:45.65,tanda-5,signs,0,0,0,,{\bord3\fs80\b1\c&H030008&\3c&HD2D2D2&\fad(210,480)\pos(1283.6,710.6)}Nanoka Kiba
+Dialogue: 0,0:00:47.94,0:00:50.94,tanda-5,signs,0,0,0,,{\bord3\fs80\b1\c&H030008&\3c&HD2D2D2&\fad(210,480)\pos(976.2,736)}Otoya
+Dialogue: 0,0:01:10.42,0:01:12.38,tanda-5,signs,0,0,0,,{\bord3\fs80\b1\c&H030008&\3c&HD2D2D2&\fad(210,0)\pos(595.333,696.667)}Mao
+Dialogue: 0,0:01:40.95,0:01:43.79,tanda-5,signs,0,0,0,,{\bord3\fs80\b1\c&H030008&\3c&HD2D2D2&\fad(210,0)\pos(960,760)}Yoriko
+Dialogue: 0,0:01:43.83,0:01:46.83,tanda-5,signs,0,0,0,,{\bord3\fs80\b1\c&H030008&\3c&HD2D2D2&\fad(210,480)\pos(960,745)}Shoko
+Dialogue: 0,0:01:56.42,0:01:59.39,tanda-5,signs,0,0,0,,{\bord3\fs80\b1\c&H030008&\3c&HD2D2D2&\fad(210,480)\pos(806.667,738.667)}Sogen
+Dialogue: 0,0:04:21.99,0:04:25.99,tanda-5,signs,0,0,0,,{\fs100\fad(1300,0)\blur0\bord3\shad0\c&HE4E1E3&\3c&H111113&\pos(960,45)}The Shorinkyo Incident
+Dialogue: 0,0:07:04.61,0:07:06.61,tanda-5,signs,0,0,0,,{\bord3\fs85\shad0\frz2.5\c&H5C85B2&\3c&H2F4C75&\pos(1029,525)}Milk Hall
+Dialogue: 0,0:07:11.28,0:07:14.28,tanda-5,signs,0,0,0,,{\bord3\fs80\b1\c&H030008&\3c&HD2D2D2&\fad(210,480)\pos(1240,746)}Tenko
+Dialogue: 0,0:18:56.32,0:18:58.82,tanda-4,signs,0,0,0,,{\bord4\fs86\shad0\c&H242326&\3c&H6491AE&\move(1158.4,1102,1158.4,104.4,24,2484)}Shorinkyo
+Dialogue: 0,0:19:38.24,0:19:40.24,tanda-5,signs,0,0,0,,{\bord3\fs85\shad0\frz2.5\c&HFDFEFA&\3c&H92CAE5&\pos(1029,525)}Milk Hall
+Dialogue: 0,0:21:59.25,0:22:01.17,tanda-4,signs,0,0,0,,{\bord3\fad(150,0)\fs75\shad0\c&H7B8AD4&\3c&HD5EEF6&\pos(1151.429,554.953)}Fifth Street Shopping St.
+Dialogue: 0,0:23:07.53,0:23:12.03,tanda-5,signs,0,0,0,,{\fs73\bord0\shad0\c&H6A6967&\pos(818,440)\frz16}May 8, 1923
+Dialogue: 0,0:24:49.00,0:24:50.51,5-normal,,0,0,0,,{\pos(1020,126)\fs100\b1\bord0}Next Time
+Dialogue: 0,0:24:50.51,0:24:52.42,6-normal,,0,0,0,,{\move(1068,267,1086,256,21,1898)\bord3\fs85\shad0\c&H19121A&\4c&HBEC3D0&\3c&HC4C9D4&\frz19.4\b1}Great Kanto Earthquake\NFifth Street Mysteries
+Dialogue: 0,0:00:20.58,0:00:23.09,Default,,0,0,0,,So that's Priestess Shoko.
+Dialogue: 0,0:00:29.13,0:00:32.51,Default,,0,0,0,,Why is she trembling?
+Dialogue: 0,0:00:32.51,0:00:33.43,Default,,0,0,0,,Yoriko.
+Dialogue: 0,0:00:33.43,0:00:34.93,Default,,0,0,0,,Come with me.
+Dialogue: 0,0:00:34.93,0:00:37.06,Default,,0,0,0,,Yes, Master Sogen.
+Dialogue: 0,0:00:37.06,0:00:40.94,Default,,0,0,0,,She's the daughter of the man\Nwho was cursed to death?
+Dialogue: 0,0:00:42.69,0:00:44.61,Default Above,,0,0,0,,I need to look into this...
+Dialogue: 0,0:00:44.61,0:00:46.15,Default Above,,0,0,0,,I agree.
+Dialogue: 0,0:00:46.57,0:00:47.82,Default,,0,0,0,,Otoya?!
+Dialogue: 0,0:00:47.82,0:00:49.49,Default Above,,0,0,0,,Master Mao was worried
+Dialogue: 0,0:00:49.49,0:00:51.70,Default Above,,0,0,0,,about you handling this alone.
+Dialogue: 0,0:00:52.12,0:00:54.62,Default,,0,0,0,,Oh! I'm so glad you came!
+Dialogue: 0,0:00:55.12,0:00:57.62,Default,,0,0,0,,So what's he up to?
+Dialogue: 0,0:00:58.79,0:01:03.17,Default,,0,0,0,,We found a cursed doll buried\Nby the gate of the man who died,
+Dialogue: 0,0:01:03.17,0:01:05.80,Default,,0,0,0,,so he's performing some sort of ritual.
+Dialogue: 0,0:01:19.14,0:01:21.56,Default,,0,0,0,,Binding all demons!
+Dialogue: 0,0:01:28.15,0:01:31.61,Default,,0,0,0,,Priestess Shoko,\NI have brought Yoriko.
+Dialogue: 0,0:01:32.07,0:01:33.32,Default,,0,0,0,,Yoriko...
+Dialogue: 0,0:01:33.32,0:01:35.41,Default,,0,0,0,,Why are you trembling?
+Dialogue: 0,0:01:35.41,0:01:37.12,Default,,0,0,0,,I... Uh...
+Dialogue: 0,0:01:37.54,0:01:40.83,Default,,0,0,0,,Are you afraid of me, Yoriko?
+Dialogue: 0,0:01:41.41,0:01:43.79,Default Above,,0,0,0,,No, not at all...I would never...
+Dialogue: 0,0:01:45.54,0:01:48.80,Default Above,,0,0,0,,I merely had a vision...
+Dialogue: 0,0:01:49.30,0:01:52.30,Default,,0,0,0,,...of how much time\Nyour father had left.
+Dialogue: 0,0:01:52.72,0:01:56.30,Default,,0,0,0,,Live with us here at the Order, Yoriko.
+Dialogue: 0,0:01:56.89,0:01:59.43,Default Above,,0,0,0,,There is nothing to worry about.
+Dialogue: 0,0:02:00.06,0:02:02.85,Default,,0,0,0,,Thank you very much.
+Dialogue: 0,0:02:03.81,0:02:06.56,Default,,0,0,0,,Apparently, this isn't the first time\Nthis has happened.
+Dialogue: 0,0:02:06.98,0:02:09.44,Default,,0,0,0,,Do you mean about\Na follower's parent dying?
+Dialogue: 0,0:02:09.44,0:02:13.24,Default,,0,0,0,,Yes. After losing their only family,
+Dialogue: 0,0:02:13.24,0:02:17.08,Default,,0,0,0,,they donate the property\Nthey inherited to the Order.
+Dialogue: 0,0:02:17.08,0:02:20.12,Default,,0,0,0,,Isn't that a land grab?
+Dialogue: 0,0:02:20.12,0:02:21.83,Default,,0,0,0,,To put it bluntly, yes.
+Dialogue: 0,0:02:22.83,0:02:26.17,Default,,0,0,0,,Yoriko, you should rest.
+Dialogue: 0,0:02:26.17,0:02:28.46,Default,,0,0,0,,Thank you very much, Master Sogen.
+Dialogue: 0,0:02:28.46,0:02:31.15,Default,,0,0,0,,Tomorrow, we'll carry out\Nthe formal procedures
+Dialogue: 0,0:02:31.15,0:02:34.72,Default,,0,0,0,,to transfer the rights of your\Nfather's dojo to the Order.
+Dialogue: 0,0:02:34.72,0:02:36.05,Default,,0,0,0,,Understood?
+Dialogue: 0,0:02:36.05,0:02:36.97,Default,,0,0,0,,Yes.
+Dialogue: 0,0:04:28.92,0:04:30.46,Default,,0,0,0,,I find it strange...
+Dialogue: 0,0:04:31.25,0:04:33.71,Default,,0,0,0,,When I asked the demon god,
+Dialogue: 0,0:04:34.59,0:04:39.47,Default,,0,0,0,,it told me that it didn't curse\Nyour father to death.
+Dialogue: 0,0:04:39.47,0:04:41.30,Default,,0,0,0,,W-Who are you?!
+Dialogue: 0,0:04:41.30,0:04:42.64,Default,,0,0,0,,What do you want?
+Dialogue: 0,0:04:42.64,0:04:46.47,Default,,0,0,0,,Your father called Priestess Shoko\Na fraud, didn't he?
+Dialogue: 0,0:04:46.47,0:04:48.39,Default,,0,0,0,,Yes, he did.
+Dialogue: 0,0:04:48.39,0:04:50.44,Default,,0,0,0,,That's why he got divine retribution.
+Dialogue: 0,0:04:50.98,0:04:54.52,Default,,0,0,0,,I did everything I could\Nto convince my father.
+Dialogue: 0,0:04:54.52,0:04:56.86,Default,,0,0,0,,I wanted to save his life!
+Dialogue: 0,0:04:56.86,0:04:58.82,Default,,0,0,0,,You wanted to save him...
+Dialogue: 0,0:04:58.82,0:05:01.86,Default,,0,0,0,,From the prophecy of death?
+Dialogue: 0,0:05:02.27,0:05:03.99,Default,,0,0,0,,So, what exactly happened?
+Dialogue: 0,0:05:03.99,0:05:05.12,Default,,0,0,0,,Huh?
+Dialogue: 0,0:05:08.41,0:05:10.13,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:05:13.38,0:05:14.25,Default,,0,0,0,,Halt!
+Dialogue: 0,0:05:14.25,0:05:15.63,Default,,0,0,0,,Stop them.
+Dialogue: 0,0:05:18.63,0:05:21.79,Default,,0,0,0,,Master Sogen,\Nwhat was that demon?
+Dialogue: 0,0:05:22.64,0:05:24.89,Default,,0,0,0,,Nothing!\NIt's just some sort of illusion!
+Dialogue: 0,0:05:25.47,0:05:28.63,Default,,0,0,0,,I'm more worried about Yoriko.\NWe have a problem.
+Dialogue: 0,0:05:29.14,0:05:31.64,Default,,0,0,0,,A moment, Miss Nanoka.
+Dialogue: 0,0:05:32.14,0:05:35.57,Default,,0,0,0,,What is that thing, Otoya?
+Dialogue: 0,0:05:35.57,0:05:38.36,Default,,0,0,0,,Master Mao commanded it to assist us.
+Dialogue: 0,0:05:38.36,0:05:43.03,Default,,0,0,0,,It's a fragment of the demon god\Nthat was sealed in the cursed doll.
+Dialogue: 0,0:05:43.03,0:05:44.78,Default,,0,0,0,,So it's like a cordless handset?
+Dialogue: 0,0:05:46.49,0:05:50.00,Default,,0,0,0,,The fact that a demon god emerged\Nmeans the curse is real.
+Dialogue: 0,0:05:50.59,0:05:53.37,Default,,0,0,0,,It's not the work\Nof some amateur copycat.
+Dialogue: 0,0:05:53.37,0:05:55.29,Default,,0,0,0,,I wonder what the source\Nof the spell is.
+Dialogue: 0,0:05:57.50,0:05:58.80,Default,,0,0,0,,What is this?
+Dialogue: 0,0:06:03.59,0:06:06.18,Default,,0,0,0,,A secret cellar?
+Dialogue: 0,0:06:18.90,0:06:20.48,Default,,0,0,0,,What is that?
+Dialogue: 0,0:06:20.48,0:06:21.82,Default,,0,0,0,,I'm guessing...
+Dialogue: 0,0:06:22.28,0:06:24.36,Default,,0,0,0,,A hand-copied manuscript.
+Dialogue: 0,0:06:24.95,0:06:28.12,Default,,0,0,0,,There are a lot of spells in here.
+Dialogue: 0,0:06:28.12,0:06:33.33,Default,,0,0,0,,So Priestess Shoko cast the curse\Nby using this book?
+Dialogue: 0,0:06:33.33,0:06:36.50,Default,,0,0,0,,Well, it does look like\Nshe was following it exactly.
+Dialogue: 0,0:06:36.50,0:06:38.63,Default,,0,0,0,,Wait, lifespans!
+Dialogue: 0,0:06:38.63,0:06:43.09,Default,,0,0,0,,They said Priestess Shoko can\Nmanipulate lifespans at will.
+Dialogue: 0,0:06:43.09,0:06:45.26,Default,,0,0,0,,Does it say anything about\Nmanipulating lifespans?
+Dialogue: 0,0:06:45.71,0:06:49.59,Default,,0,0,0,,I don't see that here.\NI only see spells.
+Dialogue: 0,0:06:58.39,0:06:59.98,Default,,0,0,0,,We've been locked in!
+Dialogue: 0,0:07:07.20,0:07:09.49,Default,,0,0,0,,Sorry for barging in, Tenko.
+Dialogue: 0,0:07:09.49,0:07:10.62,Default,,0,0,0,,It's alright.
+Dialogue: 0,0:07:11.13,0:07:14.16,Default Above,,0,0,0,,But may I ask who she is, Dr. Mao?
+Dialogue: 0,0:07:14.16,0:07:16.62,Default Above,,0,0,0,,She's the daughter of the man\Nwho was cursed to death.
+Dialogue: 0,0:07:16.62,0:07:18.29,Default,,0,0,0,,Her name is Yoriko.
+Dialogue: 0,0:07:20.16,0:07:22.76,Default,,0,0,0,,Please keep her safe.
+Dialogue: 0,0:07:22.76,0:07:23.95,Default,,0,0,0,,Of course.
+Dialogue: 0,0:07:31.95,0:07:33.52,Default,,0,0,0,,That medicine...
+Dialogue: 0,0:07:34.25,0:07:39.94,Default,,0,0,0,,He said it would exorcise the evil\Nfrom my father and repel the curse.
+Dialogue: 0,0:07:40.88,0:07:43.40,Default,,0,0,0,,So when I returned home,
+Dialogue: 0,0:07:43.98,0:07:47.99,Default,,0,0,0,,I mixed it in with Father's sake\Nand had him drink it.
+Dialogue: 0,0:07:48.74,0:07:52.52,Default,,0,0,0,,But it still didn't save him.
+Dialogue: 0,0:08:01.25,0:08:02.67,Default,,0,0,0,,Open this door!
+Dialogue: 0,0:08:03.71,0:08:05.92,Default,,0,0,0,,Why are you doing this?!
+Dialogue: 0,0:08:07.28,0:08:09.14,Default,,0,0,0,,Open it right now!
+Dialogue: 0,0:08:09.14,0:08:10.93,Default,,0,0,0,,Come on!
+Dialogue: 0,0:08:10.93,0:08:12.68,Default,,0,0,0,,It's no use, it's too heavy.
+Dialogue: 0,0:08:12.68,0:08:15.18,Default,,0,0,0,,Otoya, is there any other way out?
+Dialogue: 0,0:08:15.18,0:08:17.94,Default,,0,0,0,,Miss Nanoka, look at this.
+Dialogue: 0,0:08:19.08,0:08:20.65,Default,,0,0,0,,Another door?
+Dialogue: 0,0:08:20.65,0:08:21.90,Default,,0,0,0,,Yes.
+Dialogue: 0,0:08:21.90,0:08:23.65,Default,,0,0,0,,Leading even further down?
+Dialogue: 0,0:08:26.90,0:08:29.66,Default,,0,0,0,,I hope it leads somewhere.
+Dialogue: 0,0:08:29.66,0:08:30.41,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:08:32.99,0:08:34.41,Default,,0,0,0,,Is that dirt?
+Dialogue: 0,0:08:35.12,0:08:37.41,Default,,0,0,0,,What is that foul smell?
+Dialogue: 0,0:08:40.17,0:08:41.59,Default,,0,0,0,,You're going down there?!
+Dialogue: 0,0:08:43.92,0:08:45.17,Default,,0,0,0,,I'll borrow this.
+Dialogue: 0,0:08:49.22,0:08:51.05,Default,,0,0,0,,Why is there a shovel?
+Dialogue: 0,0:08:54.73,0:08:58.06,Default,,0,0,0,,I found this, Nanoka.
+Dialogue: 0,0:08:58.52,0:09:00.48,Default,,0,0,0,,A human skull?!
+Dialogue: 0,0:09:00.48,0:09:02.44,Default,,0,0,0,,What's going on here?!
+Dialogue: 0,0:09:02.98,0:09:04.69,Default,,0,0,0,,Bring Yoriko back!
+Dialogue: 0,0:09:05.19,0:09:07.49,Default,,0,0,0,,Post some men at the dojo!
+Dialogue: 0,0:09:07.49,0:09:09.99,Default,,0,0,0,,Search this area with\Na fine-toothed comb!
+Dialogue: 0,0:09:09.99,0:09:11.93,Default,,0,0,0,,Yes, Master Sogen.
+Dialogue: 0,0:09:11.93,0:09:13.66,Default,,0,0,0,,Sogen...
+Dialogue: 0,0:09:15.16,0:09:17.20,Default,,0,0,0,,What happened to Yoriko?
+Dialogue: 0,0:09:17.20,0:09:19.08,Default,,0,0,0,,Priestess Shoko...
+Dialogue: 0,0:09:19.08,0:09:21.00,Default,,0,0,0,,There is nothing to worry about.
+Dialogue: 0,0:09:21.00,0:09:22.83,Default,,0,0,0,,Please return to your room.
+Dialogue: 0,0:09:23.83,0:09:26.63,Default,,0,0,0,,You won't tell me anything, will you?
+Dialogue: 0,0:09:28.84,0:09:33.92,Default,,0,0,0,,When I was a child,\NI could see so much more clearly.
+Dialogue: 0,0:09:34.60,0:09:37.35,Default,,0,0,0,,Where a lost purse was,
+Dialogue: 0,0:09:37.35,0:09:40.48,Default,,0,0,0,,the tragic end of a chronic drunkard,
+Dialogue: 0,0:09:40.48,0:09:43.27,Default,,0,0,0,,the whereabouts of a young girl\Nwho ran away with a lover.
+Dialogue: 0,0:09:44.10,0:09:47.61,Default,,0,0,0,,We started as a small\Nfortune-telling practice.
+Dialogue: 0,0:09:48.17,0:09:50.61,Default,,0,0,0,,Priestess Shoko,\Nshe comes seeking guidance.
+Dialogue: 0,0:09:50.61,0:09:51.86,Default,,0,0,0,,Then...
+Dialogue: 0,0:09:51.86,0:09:55.81,Default,,0,0,0,,As I grew older, the visions stopped.
+Dialogue: 0,0:09:55.81,0:10:00.97,Default,,0,0,0,,But our followers increased\Nand the Order grew.
+Dialogue: 0,0:10:02.57,0:10:06.25,Default,,0,0,0,,Now, the only thing I can see is...
+Dialogue: 0,0:10:07.43,0:10:09.68,Default,,0,0,0,,...the end of the world.
+Dialogue: 0,0:10:23.53,0:10:25.98,Default,,0,0,0,,Under the storehouse, you say?
+Dialogue: 0,0:10:33.82,0:10:35.57,Default,,0,0,0,,It's finally open!
+Dialogue: 0,0:10:37.12,0:10:38.77,Default,,0,0,0,,Noisy, aren't you?
+Dialogue: 0,0:10:40.16,0:10:41.37,Default,,0,0,0,,Master Mao.
+Dialogue: 0,0:10:41.37,0:10:44.00,Default,,0,0,0,,The demon god led me here.
+Dialogue: 0,0:10:44.48,0:10:46.88,Default,,0,0,0,,Should I have come sooner?
+Dialogue: 0,0:10:46.88,0:10:49.46,Default,,0,0,0,,Darn right! You're late!
+Dialogue: 0,0:10:50.92,0:10:53.22,Default,,0,0,0,,Something's off about this cult.
+Dialogue: 0,0:10:53.22,0:10:55.72,Default,,0,0,0,,We found the remains\Nof at least three people.
+Dialogue: 0,0:10:55.72,0:10:57.60,Default,,0,0,0,,I dug them up.
+Dialogue: 0,0:10:57.60,0:11:00.43,Default,,0,0,0,,I'll be right back, Master Mao.
+Dialogue: 0,0:11:02.56,0:11:06.27,Default,,0,0,0,,In the cellar,\NI also found this manuscript.
+Dialogue: 0,0:11:09.02,0:11:13.53,Default,,0,0,0,,So this is how the curse was\Nleaked out into the world.
+Dialogue: 0,0:11:15.91,0:11:17.49,Default,,0,0,0,,Hey, you!
+Dialogue: 0,0:11:19.74,0:11:23.00,Default,,0,0,0,,MAO
+Dialogue: 0,0:11:23.66,0:11:26.79,Default,,0,0,0,,What are you people doing here?!
+Dialogue: 0,0:11:28.46,0:11:31.88,Default,,0,0,0,,Young lady...\NYou were among yesterday's initiates!
+Dialogue: 0,0:11:32.76,0:11:36.38,Default,,0,0,0,,This man is the cult's\Nnumber two or something.
+Dialogue: 0,0:11:37.00,0:11:38.89,Default,,0,0,0,,Number... What?
+Dialogue: 0,0:11:38.89,0:11:42.06,Default,,0,0,0,,Yeah. We met earlier.
+Dialogue: 0,0:11:42.06,0:11:42.85,Default,,0,0,0,,This manuscript...
+Dialogue: 0,0:11:44.35,0:11:46.02,Default,,0,0,0,,How did you get your hands on it?
+Dialogue: 0,0:11:47.36,0:11:52.02,Default,,0,0,0,,In my younger days,\NI trained in the secret arts.
+Dialogue: 0,0:11:52.02,0:11:55.86,Default,,0,0,0,,So? Are you claiming that\Nthis was entrusted to you?
+Dialogue: 0,0:11:55.86,0:11:57.66,Default,,0,0,0,,You stole it, didn't you?
+Dialogue: 0,0:11:58.20,0:11:59.60,Default,,0,0,0,,Priestess Shoko!
+Dialogue: 0,0:12:00.74,0:12:04.79,Default,,0,0,0,,That is the type of person\Nyou are, Sogen.
+Dialogue: 0,0:12:05.66,0:12:07.54,Default,,0,0,0,,Please stay back,\NPriestess Shoko.
+Dialogue: 0,0:12:08.21,0:12:11.04,Default,,0,0,0,,I will take care of these intruders.
+Dialogue: 0,0:12:19.97,0:12:21.51,Default,,0,0,0,,Let me ask you...
+Dialogue: 0,0:12:21.51,0:12:26.02,Default,,0,0,0,,Priestess Shoko,\Nhave you encountered Byouki?
+Dialogue: 0,0:12:27.43,0:12:28.77,Default,,0,0,0,,Byouki?
+Dialogue: 0,0:12:28.77,0:12:33.24,Default,,0,0,0,,They say you can manipulate\Npeople's lifespans at will.
+Dialogue: 0,0:12:33.24,0:12:34.27,Default,,0,0,0,,Is that true?
+Dialogue: 0,0:12:35.80,0:12:38.53,Default,,0,0,0,,I have no such powers.
+Dialogue: 0,0:12:38.53,0:12:40.41,Default,,0,0,0,,Priestess Shoko!
+Dialogue: 0,0:12:40.41,0:12:42.78,Default,,0,0,0,,Whoa! She just admitted it!
+Dialogue: 0,0:12:42.78,0:12:44.28,Default,,0,0,0,,What are you saying?!
+Dialogue: 0,0:12:44.28,0:12:47.79,Default,,0,0,0,,Yoriko's father died\Njust as you predicted!
+Dialogue: 0,0:12:47.79,0:12:52.42,Default,,0,0,0,,That was because you were the one
+Dialogue: 0,0:12:52.42,0:12:53.54,Default,,0,0,0,,who put a curse on him.
+Dialogue: 0,0:12:53.54,0:12:57.05,Default,,0,0,0,,What?! That was Master Sogen?!
+Dialogue: 0,0:12:57.05,0:12:59.55,Default,,0,0,0,,He probably learned it\Nfrom the manuscript.
+Dialogue: 0,0:12:59.55,0:13:04.39,Default,,0,0,0,,Was it to make Priestess Shoko's\Nprediction come true?
+Dialogue: 0,0:13:06.10,0:13:07.85,Default,,0,0,0,,As I told you...
+Dialogue: 0,0:13:07.85,0:13:10.69,Default,,0,0,0,,I underwent training.
+Dialogue: 0,0:13:11.23,0:13:13.44,Default,,0,0,0,,Please stop this madness.
+Dialogue: 0,0:13:13.44,0:13:17.44,Default,,0,0,0,,No. I cannot let these people go.
+Dialogue: 0,0:13:17.44,0:13:21.57,Default,,0,0,0,,Does that include me and you?
+Dialogue: 0,0:13:21.57,0:13:24.66,Default,,0,0,0,,We've both learned some\Nvery incriminating secrets.
+Dialogue: 0,0:13:24.66,0:13:29.83,Default,,0,0,0,,I will curse you to death\Nwith my spells!
+Dialogue: 0,0:13:30.58,0:13:34.33,Default,,0,0,0,,You have no clue about\Nthe horrors of a real curse.
+Dialogue: 0,0:13:37.92,0:13:40.67,Default,,0,0,0,,Sogen, was it?
+Dialogue: 0,0:13:40.67,0:13:47.22,Default,,0,0,0,,You cursed Yoriko's father to make good\Non Priestess Shoko's prediction, right?
+Dialogue: 0,0:13:48.64,0:13:49.73,Default,,0,0,0,,I did.
+Dialogue: 0,0:13:49.73,0:13:51.27,Default,,0,0,0,,Let's go, Yoriko!
+Dialogue: 0,0:13:51.27,0:13:52.94,Default,,0,0,0,,Don't do this, Father!
+Dialogue: 0,0:13:52.94,0:13:58.44,Default,,0,0,0,,If that woman is truly a psychic who can\Nmanipulate people's lifespans at will,
+Dialogue: 0,0:13:58.44,0:14:01.49,Default,,0,0,0,,then let's see her kill me\Nwith her supernatural powers!
+Dialogue: 0,0:14:02.74,0:14:04.03,Default,,0,0,0,,Three days...
+Dialogue: 0,0:14:05.45,0:14:08.53,Default,,0,0,0,,Your life will expire in three days.
+Dialogue: 0,0:14:09.83,0:14:14.08,Default,,0,0,0,,I put an end to his life with the Enmi curse.
+Dialogue: 0,0:14:14.08,0:14:15.88,Default,,0,0,0,,Enmi?
+Dialogue: 0,0:14:15.88,0:14:17.71,Default,,0,0,0,,It's here in this manuscript.
+Dialogue: 0,0:14:18.36,0:14:21.22,Default,,0,0,0,,It's a technique that uses\Na cursed effigy of the victim.
+Dialogue: 0,0:14:21.22,0:14:24.33,Default,,0,0,0,,Like pounding a nail\Ninto a straw doll?
+Dialogue: 0,0:14:24.33,0:14:26.22,Default,,0,0,0,,You're well-versed.
+Dialogue: 0,0:14:26.72,0:14:28.39,Default,,0,0,0,,In this instance,
+Dialogue: 0,0:14:28.39,0:14:32.48,Default,,0,0,0,,a cursed doll was buried at\Nthe gate of the intended victim.
+Dialogue: 0,0:14:32.48,0:14:36.48,Default,,0,0,0,,Any family member\Nwho steps on it is cursed.
+Dialogue: 0,0:14:37.52,0:14:38.98,Default,,0,0,0,,Exactly.
+Dialogue: 0,0:14:39.78,0:14:42.61,Default,,0,0,0,,You were so close. So close...
+Dialogue: 0,0:14:42.61,0:14:43.90,Default,,0,0,0,,Huh?
+Dialogue: 0,0:14:44.95,0:14:47.74,Default,,0,0,0,,You should have focused\Nmore energy on the spell.
+Dialogue: 0,0:14:53.16,0:14:55.42,Default,,0,0,0,,W-What's happening?!
+Dialogue: 0,0:14:55.42,0:14:57.13,Default,,0,0,0,,It's the demon god of the curse.
+Dialogue: 0,0:14:57.13,0:15:00.34,Default,,0,0,0,,You can control demon gods, too?!
+Dialogue: 0,0:15:00.34,0:15:01.88,Default,,0,0,0,,I won't be tricked!
+Dialogue: 0,0:15:01.88,0:15:04.88,Default,,0,0,0,,You can't fool me with that illusion!
+Dialogue: 0,0:15:04.88,0:15:06.89,Default,,0,0,0,,Don't you see?
+Dialogue: 0,0:15:11.35,0:15:13.68,Default,,0,0,0,,This is the cursed doll you buried.
+Dialogue: 0,0:15:21.35,0:15:23.36,Default,,0,0,0,,It's your demon god.
+Dialogue: 0,0:15:24.32,0:15:26.73,Default,,0,0,0,,My demon god...?
+Dialogue: 0,0:15:27.29,0:15:30.37,Default,,0,0,0,,The curse I cast actually succeeded?!
+Dialogue: 0,0:15:30.37,0:15:33.37,Default,,0,0,0,,Why does he look so happy?
+Dialogue: 0,0:15:34.20,0:15:39.38,Default,,0,0,0,,You trained in the secret arts and\Nobtained a forbidden book of curses...
+Dialogue: 0,0:15:39.89,0:15:43.38,Default,,0,0,0,,All you needed to do was feed more\Nof your energy into the curse.
+Dialogue: 0,0:15:44.01,0:15:46.55,Default,,0,0,0,,I gave birth to that demon god...
+Dialogue: 0,0:15:46.55,0:15:49.51,Default,,0,0,0,,If I channel my focus,\NI can control it...
+Dialogue: 0,0:15:49.51,0:15:50.78,Default,,0,0,0,,In that case...
+Dialogue: 0,0:15:51.28,0:15:52.89,Default,,0,0,0,,I call on you, my demon god!
+Dialogue: 0,0:15:52.89,0:15:55.64,Default,,0,0,0,,Curse these intruders to death!
+Dialogue: 0,0:15:55.64,0:15:57.98,Default,,0,0,0,,Sogen...
+Dialogue: 0,0:15:57.98,0:15:59.67,Default,,0,0,0,,He believed me.
+Dialogue: 0,0:16:00.48,0:16:02.61,Default,,0,0,0,,You're too late.
+Dialogue: 0,0:16:02.61,0:16:05.07,Default,,0,0,0,,I have bound the demon god
+Dialogue: 0,0:16:05.07,0:16:07.49,Default,,0,0,0,,and it is now under my command.
+Dialogue: 0,0:16:07.49,0:16:09.36,Default,,0,0,0,,But I will return it to you!
+Dialogue: 0,0:16:09.36,0:16:11.70,Default,,0,0,0,,Through a counterspell,
+Dialogue: 0,0:16:11.70,0:16:14.49,Default,,0,0,0,,I unleash the demon god and\Nits curse back upon you.
+Dialogue: 0,0:16:21.59,0:16:23.46,Default,,0,0,0,,What just happened?!
+Dialogue: 0,0:16:31.47,0:16:34.51,Default,,0,0,0,,Master... Sogen...
+Dialogue: 0,0:16:34.51,0:16:38.52,Default,,0,0,0,,- Help me...\N- I won't tell anyone...
+Dialogue: 0,0:16:40.73,0:16:42.52,Default,,0,0,0,,Wretched spirits!
+Dialogue: 0,0:16:42.52,0:16:44.11,Default,,0,0,0,,Have you all gone mad?!
+Dialogue: 0,0:16:44.11,0:16:46.28,Default,,0,0,0,,Vile wraiths!
+Dialogue: 0,0:16:46.28,0:16:48.57,Default,,0,0,0,,Who's he speaking to?
+Dialogue: 0,0:16:48.57,0:16:50.28,Default,,0,0,0,,I don't see anyone.
+Dialogue: 0,0:16:50.28,0:16:54.03,Default,,0,0,0,,He's probably seeing the spirits\Nof the people who were buried.
+Dialogue: 0,0:16:55.12,0:16:58.89,Default,,0,0,0,,Some of our most devout followers\Nsuddenly disappeared.
+Dialogue: 0,0:16:59.87,0:17:01.46,Default,,0,0,0,,After their parents died,
+Dialogue: 0,0:17:01.46,0:17:06.05,Default,,0,0,0,,they donated the land and fortune\Nthey inherited to the Order.
+Dialogue: 0,0:17:07.13,0:17:09.11,Default,,0,0,0,,I didn't want to believe it, but...
+Dialogue: 0,0:17:16.40,0:17:18.73,Default,,0,0,0,,Did you kill them?
+Dialogue: 0,0:17:18.73,0:17:21.56,Default,,0,0,0,,Did you kill our followers\Nand their parents?!
+Dialogue: 0,0:17:22.19,0:17:25.11,Default,,0,0,0,,Did he kill them himself\Nwhen the curses didn't work?
+Dialogue: 0,0:17:25.11,0:17:27.07,Default,,0,0,0,,That's probably what happened.
+Dialogue: 0,0:17:27.69,0:17:29.07,Default,,0,0,0,,It wasn't me.
+Dialogue: 0,0:17:29.61,0:17:32.82,Default,,0,0,0,,They're the murderers!\NThey poisoned their own parents!
+Dialogue: 0,0:17:33.41,0:17:36.27,Default,,0,0,0,,But you handed them the poison,\Ndidn't you?
+Dialogue: 0,0:17:36.27,0:17:39.87,Default,,0,0,0,,Walking through these grounds,
+Dialogue: 0,0:17:39.87,0:17:43.58,Default,,0,0,0,,I found yew, lily of the valley,
+Dialogue: 0,0:17:43.58,0:17:45.84,Default,,0,0,0,,oleander, and wolfsbane...
+Dialogue: 0,0:17:45.84,0:17:47.34,Default,,0,0,0,,A veritable garden...
+Dialogue: 0,0:17:47.80,0:17:50.34,Default,,0,0,0,,...of poisonous plants.
+Dialogue: 0,0:17:51.38,0:17:52.93,Default,,0,0,0,,So what of it?
+Dialogue: 0,0:17:52.93,0:17:55.55,Default,,0,0,0,,That doesn't prove a thing.
+Dialogue: 0,0:17:58.85,0:18:01.85,Default,,0,0,0,,The mouth of the demon god\Nhas possessed you.
+Dialogue: 0,0:18:02.31,0:18:05.86,Default,,0,0,0,,It is charged with the power\Nof your cursed words.
+Dialogue: 0,0:18:05.86,0:18:09.61,Default,,0,0,0,,And that mouth\Ncan speak nothing but the truth.
+Dialogue: 0,0:18:10.28,0:18:12.36,Default,,0,0,0,,Everything you have done\Nwill come to light.
+Dialogue: 0,0:18:14.36,0:18:17.62,Default,,0,0,0,,If you dare to curse someone,\Nbe ready to face the consequences.
+Dialogue: 0,0:18:17.62,0:18:19.62,Default,,0,0,0,,Because once you are exposed,
+Dialogue: 0,0:18:19.62,0:18:23.31,Default,,0,0,0,,your own curse will turn\Non you many times over.
+Dialogue: 0,0:18:23.83,0:18:28.35,Default,,0,0,0,,Curses are not meant\Nfor the uninitiated.
+Dialogue: 0,0:18:35.22,0:18:39.01,Default,,0,0,0,,Father... It's over...
+Dialogue: 0,0:18:39.01,0:18:41.24,Default,,0,0,0,,What?\NThey're father and daughter?
+Dialogue: 0,0:18:42.85,0:18:44.85,Default,,0,0,0,,Turn yourself in.
+Dialogue: 0,0:18:44.85,0:18:46.83,Default,,0,0,0,,I shall do the same.
+Dialogue: 0,0:18:47.81,0:18:49.03,Default,,0,0,0,,Besides...
+Dialogue: 0,0:18:49.63,0:18:52.32,Default,,0,0,0,,Your life is coming to an end soon.
+Dialogue: 0,0:18:54.71,0:18:56.32,Default,,0,0,0,,We found human remains!
+Dialogue: 0,0:18:56.99,0:18:58.83,Default,,0,0,0,,It matches the report exactly.
+Dialogue: 0,0:18:59.53,0:19:00.83,Default,,0,0,0,,Priestess Shoko...
+Dialogue: 0,0:19:00.83,0:19:03.08,Default,,0,0,0,,Keep moving!
+Dialogue: 0,0:19:03.08,0:19:04.96,Default,,0,0,0,,Priestess Shoko!
+Dialogue: 0,0:19:04.96,0:19:07.08,Default,,0,0,0,,Why're they taking\NPriestess Shoko, too?
+Dialogue: 0,0:19:07.08,0:19:08.75,Default,,0,0,0,,So...
+Dialogue: 0,0:19:08.75,0:19:12.67,Default,,0,0,0,,Priestess Shoko was a fraud,\Nafter all, huh?
+Dialogue: 0,0:19:15.34,0:19:17.84,Default,,0,0,0,,Everyone!\NLeave the Imperial Capital now!
+Dialogue: 0,0:19:17.84,0:19:19.85,Default,,0,0,0,,This world will soon come to an end!
+Dialogue: 0,0:19:20.85,0:19:22.52,Default,,0,0,0,,The earth will split apart,
+Dialogue: 0,0:19:22.52,0:19:25.60,Default,,0,0,0,,and tornadoes of fire will\Nravage the Imperial Capital!
+Dialogue: 0,0:19:28.88,0:19:29.98,Default,,0,0,0,,Shut up!
+Dialogue: 0,0:19:29.98,0:19:32.48,Default,,0,0,0,,Stop poisoning people's minds\Nwith your lies!
+Dialogue: 0,0:19:32.48,0:19:36.01,Default,,0,0,0,,What?\NCould it be...?
+Dialogue: 0,0:19:40.24,0:19:42.99,Default,,0,0,0,,They let you go free, Yoriko?
+Dialogue: 0,0:19:42.99,0:19:44.76,Default,,0,0,0,,Yes.
+Dialogue: 0,0:19:44.76,0:19:48.21,Default,,0,0,0,,I gave my father the poison from the Order
+Dialogue: 0,0:19:48.21,0:19:49.58,Default,,0,0,0,,believing it was medicine,
+Dialogue: 0,0:19:49.58,0:19:51.63,Default,,0,0,0,,so I turned myself in\Nto the police, but...
+Dialogue: 0,0:19:52.67,0:19:56.15,Default,,0,0,0,,The medicine I gave Yoriko\Nwas a sedative.
+Dialogue: 0,0:19:56.15,0:19:58.18,Default,,0,0,0,,After she put her father to sleep,
+Dialogue: 0,0:19:58.18,0:20:01.64,Default,,0,0,0,,I snuck in and injected him\Nwith poison to kill him.
+Dialogue: 0,0:20:02.18,0:20:05.31,Default,,0,0,0,,Why would he go to such lengths?
+Dialogue: 0,0:20:05.31,0:20:08.52,Default,,0,0,0,,Before, a follower who had given\Ntheir parent the poison
+Dialogue: 0,0:20:08.52,0:20:11.52,Default,,0,0,0,,panicked at the sight\Nof their suffering,
+Dialogue: 0,0:20:11.52,0:20:15.65,Default,,0,0,0,,and it almost exposed everything,\Nso it was a precaution.
+Dialogue: 0,0:20:15.65,0:20:17.95,Default,,0,0,0,,And they probably wanted\Nto make it seem like
+Dialogue: 0,0:20:17.95,0:20:20.41,Default,,0,0,0,,Yoriko was the one who\Npoisoned her father,
+Dialogue: 0,0:20:20.41,0:20:23.66,Default,,0,0,0,,so they could silence her with guilt.
+Dialogue: 0,0:20:23.66,0:20:25.79,Default,,0,0,0,,Even so, those who couldn't bear it
+Dialogue: 0,0:20:25.79,0:20:31.54,Default,,0,0,0,,and tried to tell the truth\Nwere killed and buried.
+Dialogue: 0,0:20:32.50,0:20:36.30,Default,,0,0,0,,Was Priestess Shoko really a fraud?
+Dialogue: 0,0:20:36.30,0:20:38.80,Default,,0,0,0,,Do you still believe in her?
+Dialogue: 0,0:20:39.34,0:20:45.18,Default,,0,0,0,,I saw her heal a sick baby\Nas her body glowed!
+Dialogue: 0,0:20:45.18,0:20:47.93,Default,,0,0,0,,Yes, Miss Nanoka mentioned it,\Nas well.
+Dialogue: 0,0:20:47.93,0:20:50.15,Default,,0,0,0,,What sort of trick\Ncould she have used?
+Dialogue: 0,0:20:50.15,0:20:52.36,Default,,0,0,0,,She said something about\Na tokkuri sake bottle?
+Dialogue: 0,0:20:52.36,0:20:55.00,Default,,0,0,0,,Miss Nanoka said the room\Nwas thick with smoke
+Dialogue: 0,0:20:55.00,0:20:58.61,Default,,0,0,0,,and the heavy scent of incense.
+Dialogue: 0,0:20:58.61,0:21:02.99,Default,,0,0,0,,Perhaps she really created\Na veil of smoke.
+Dialogue: 0,0:21:02.99,0:21:07.37,Default,,0,0,0,,Then, by uncovering a lamp\Nat the right moment,
+Dialogue: 0,0:21:07.37,0:21:11.45,Default,,0,0,0,,she created the effect of a mystical glow.
+Dialogue: 0,0:21:12.00,0:21:13.27,Default,,0,0,0,,But when it happened,
+Dialogue: 0,0:21:13.27,0:21:16.76,Default,,0,0,0,,Priestess Shoko was holding\Nthe baby in both arms.
+Dialogue: 0,0:21:16.76,0:21:20.01,Default,,0,0,0,,Maybe the mother and child\Nwere accomplices.
+Dialogue: 0,0:21:20.68,0:21:24.14,Default,,0,0,0,,The mother could have\Nremoved the cover.
+Dialogue: 0,0:21:25.35,0:21:29.14,Default,,0,0,0,,Priestess Shoko was probably going\Nalong with Master Sogen's scheme.
+Dialogue: 0,0:21:29.14,0:21:32.44,Default,,0,0,0,,How could I have been so blind?
+Dialogue: 0,0:21:32.44,0:21:38.53,Default,,0,0,0,,The good news is that\Nyou didn't poison your father.
+Dialogue: 0,0:21:39.08,0:21:42.53,Default,,0,0,0,,And also, that Sogen didn't kill you.
+Dialogue: 0,0:21:43.74,0:21:46.39,Default,,0,0,0,,Thank you for everything.
+Dialogue: 0,0:21:46.39,0:21:48.41,Default,,0,0,0,,- Oh!\N- Huh?
+Dialogue: 0,0:21:49.66,0:21:52.58,Default,,0,0,0,,You mustn't fall for Dr. Mao.
+Dialogue: 0,0:21:52.58,0:21:54.54,Default,,0,0,0,,What? Why not?
+Dialogue: 0,0:21:54.54,0:21:56.75,Default,,0,0,0,,He's very picky.
+Dialogue: 0,0:21:57.42,0:21:59.17,Default,,0,0,0,,Stop it.
+Dialogue: 0,0:22:01.17,0:22:05.72,Default,,0,0,0,,I wonder how many days have passed\Nsince I went to the other side...
+Dialogue: 0,0:22:09.77,0:22:10.76,Default,,0,0,0,,Oh.
+Dialogue: 0,0:22:11.43,0:22:13.08,Default,,0,0,0,,Yes!
+Dialogue: 0,0:22:13.08,0:22:15.31,Default,,0,0,0,,Only one hour passed!
+Dialogue: 0,0:22:16.23,0:22:20.07,Default,,0,0,0,,Time is still a complete mystery...
+Dialogue: 0,0:22:20.61,0:22:23.57,Default,,0,0,0,,Great Kanto Earthquake...
+Dialogue: 0,0:22:23.57,0:22:25.07,Default,,0,0,0,,Search.
+Dialogue: 0,0:22:26.83,0:22:30.75,Default,,0,0,0,,"On September 1, 1923,
+Dialogue: 0,0:22:30.75,0:22:33.08,Default,,0,0,0,,11:58 a.m."
+Dialogue: 0,0:22:33.08,0:22:35.63,Default,,0,0,0,,"A massive earthquake occurred."
+Dialogue: 0,0:22:35.63,0:22:37.59,Default,,0,0,0,,"Since it was lunchtime,
+Dialogue: 0,0:22:37.59,0:22:41.87,Default,,0,0,0,,fires broke out immediately afterward\Nat over a hundred locations."
+Dialogue: 0,0:22:41.87,0:22:44.30,Default,,0,0,0,,"Fanned by strong winds,
+Dialogue: 0,0:22:44.30,0:22:47.68,Default,,0,0,0,,the flames spread,\Ncreating fire tornadoes,
+Dialogue: 0,0:22:47.68,0:22:52.35,Default,,0,0,0,,and 43 percent of old Tokyo City\Nwas destroyed."
+Dialogue: 0,0:22:52.35,0:22:54.19,Default,,0,0,0,,Fire tornadoes...
+Dialogue: 0,0:22:55.09,0:22:59.02,Default,,0,0,0,,Tornadoes of fire will ravage\Nthe Imperial Capital!
+Dialogue: 0,0:22:59.02,0:23:02.25,Default,,0,0,0,,It happened exactly as\NPriestess Shoko prophesied...
+Dialogue: 0,0:23:03.08,0:23:04.36,Default,,0,0,0,,This is terrifying.
+Dialogue: 0,0:23:04.36,0:23:07.53,Default,,0,0,0,,September 1st, 1923...
+Dialogue: 0,0:23:07.53,0:23:09.40,Default,,0,0,0,,That's the exact same year
+Dialogue: 0,0:23:09.40,0:23:12.04,Default,,0,0,0,,in the Taisho era on the other side.
+Dialogue: 0,0:23:12.04,0:23:14.97,Default,,0,0,0,,It's about to happen...
+Dialogue: 0,0:23:14.97,0:23:18.07,Default,,0,0,0,,The Great Kanto Earthquake.
+Dialogue: 0,0:24:49.01,0:24:54.85,Default,,0,0,0,,The Great Kanto Earthquake occurred\Nat 11:58 a.m. on September 1.
+Dialogue: 0,0:24:54.85,0:24:58.52,Default,,0,0,0,,The sinkhole accident I was\Ninvolved in was on the same day...
+Dialogue: 0,0:24:58.52,0:25:01.77,Default,,0,0,0,,An odd western-style structure\Nstood at the location
+Dialogue: 0,0:25:01.77,0:25:04.02,Default,,0,0,0,,where the locals enshrined the keystone.
+Dialogue: 0,0:25:04.02,0:25:07.65,Default,,0,0,0,,Mao... We have waited\Nan eternity for you.
+Dialogue: 0,0:25:07.65,0:25:09.65,Default,,0,0,0,,You're asking me to be a decoy?!
+Dialogue: 0,0:25:09.65,0:25:12.49,Default,,0,0,0,,Nanoka, you're the only one\NI can rely on.
+Dialogue: 0,0:25:12.49,0:25:14.99,Default,,0,0,0,,I hate you, Mao!
+Dialogue: 0,0:25:14.99,0:25:17.28,Default,,0,0,0,,Next time: "The Keystone."

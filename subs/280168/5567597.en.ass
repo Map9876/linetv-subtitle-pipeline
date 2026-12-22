@@ -1,0 +1,529 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.90,0:00:13.45,5-normal,,0,0,0,,{\fad(500,1300)\fs55\bord3\shad0\c&H1B1B1B&\b0\3c&HCFF3F9&\pos(1391.467,617)}Schiller
+Dialogue: 0,0:00:08.52,0:00:13.45,6-normal,,0,0,0,,{\fad(500,1300)\fs55\bord3\shad0\c&H1B1B1B&\b0\3c&HCFF3F9&\pos(1082.086,617)}Kotarou Katsura
+Dialogue: 0,0:00:11.53,0:00:13.45,5-normal,,0,0,0,,{\fad(400,1300)\fs55\bord3\shad0\c&H1B1B1B&\b0\3c&HCFF3F9&\pos(534.8,610)}Shinpachi Shimura
+Dialogue: 0,0:00:18.91,0:00:28.42,4-normal,,0,0,0,,{\fad(400,450)\blur0\bord3\fs70\shad0\b1\pos(385,797)}Remember to Maintain Appropriate\NBrightness and Distance When Watching
+Dialogue: 0,0:01:06.46,0:01:10.21,5-normal,,0,0,0,,{\fs85\bord3\c&H101010&\3c&HB4B4B4&\b1\pos(899.333,348)}No Way! Modern Tokugawa Buried Gold?
+Dialogue: 0,0:01:21.97,0:01:23.73,5-normal,,0,0,0,,{\fs80\bord7\c&HCD693A&\3c&H754AC5&\b1\frz8.192\pos(719.333,98.667)}Fantastic Earth Dragon
+Dialogue: 0,0:01:21.97,0:01:23.73,5-normal,,0,0,0,,{\fs80\bord3\c&HD15F29&\3c&HFFFFFF&\b1\frz8.192\pos(719.333,98.667)}Fantastic Earth Dragon
+Dialogue: 0,0:01:21.97,0:01:23.73,5-normal,,0,0,0,,{\fs75\bord4\c&HCD693A&\3c&H4457CC&\b1\frz8.192\c&H21E7F5&\pos(726.333,164.238)}Discovered
+Dialogue: 0,0:01:23.73,0:01:25.48,5-normal,,0,0,0,,{\fs80\bord3\frz341\c&H36E9F2&\b1\3c&H3B33BE&\pos(452,188)}First Successfully Filmed:\NFairy Man
+Dialogue: 0,0:01:27.73,0:01:31.73,5-normal,,0,0,0,,{\fs85\bord0\b1\c&H2B2B2B&\pos(930,50)\frz359.4}Japan Economic Times
+Dialogue: 0,0:01:36.11,0:01:39.12,5-normal,,0,0,0,,{\fs100\bord0\b1\c&H2B2B2B&\pos(939.143,51.714)}Gin News
+Comment: 0,0:02:20.22,0:02:24.70,5-normal,,0,0,0,,{\fs95\bord1\fad(500,0)\c&HFFFFFF&\b1\pos(942,206)\3c&HF6C866&}GINTAMA - Mr.Ginpachi's Zany Class
+Comment: 0,0:02:24.70,0:02:26.52,5-normal,,0,0,0,,{\fs95\bord0\c&HCEAC52&\b1\3c&HF6C866&\pos(948,116)}GINTAMA - Mr.Ginpachi's Zany Class
+Dialogue: 0,0:03:38.99,0:03:43.99,5-normal,,0,0,0,,{\blur0\bord3.5\fs85\shad0\pos(960,106)\3c&HFD6629&\b1}When boys pick up a broom, either they\Nfight or balance it on their arms
+Dialogue: 0,0:03:43.99,0:03:49.00,5-normal,,0,0,0,,{\blur0\bord3.5\fs85\shad0\pos(960,66)\3c&HFD6629&\b1}Are you done, boys? Clean up now
+Dialogue: 0,0:03:49.62,0:03:54.00,5-normal,,0,0,0,,{\fad(1800,0)\fs80\blur0\bord3\shad0\c&HF8F8F9&\b1\3c&H335834&\pos(475,104)\frz20.36}Episode 7
+Dialogue: 0,0:03:49.62,0:03:54.00,5-normal,,0,0,0,,{\fad(1800,0)\fs80\blur0\bord3\shad0\c&HF8F8F9&\b1\3c&H335834&\pos(582,425.333)\frz15.45}So Absorbed in the Old Jump
+Dialogue: 0,0:03:49.62,0:03:54.00,5-normal,,0,0,0,,{\fad(1800,0)\fs80\blur0\bord3\shad0\c&HF8F8F9&\b1\3c&H335834&\pos(811.067,671.067)\frz11.37}That There's Not Much Cleaning Progress
+Dialogue: 0,0:04:12.44,0:04:18.07,5-normal,,0,0,0,,{\fs75\bord0\c&H1C1D1A&\frz10.86\b1\pos(278.182,202.182)}Do you want to fight
+Dialogue: 0,0:05:00.15,0:05:04.11,4-normal,,0,0,0,,{\fs85\move(397.333,109.556,337.333,109.556,25,2903)\bord3\fad(450,0)\b1\c&H1B1A18&\3c&HE9EBE6&}Kyube Yagyu
+Dialogue: 0,0:05:04.86,0:05:10.37,6-normal,,0,0,0,,{\fs85\bord3\fad(450,0)\b1\c&H1B1A18&\3c&HF2F2F2&\pos(1522.133,69.556)}Ayumu Toujou
+Dialogue: 0,0:05:50.45,0:05:52.95,5-normal,,0,0,0,,{\fs90\bord0\fax-0.05\b1\c&H141B19&\3c&HE3E7E2&\frz2.5\pos(1082.857,299.143)}\h\h\hPrincipal's office\h\h\h
+Dialogue: 0,0:05:52.95,0:05:55.71,5-normal,,0,0,0,,{\fs75\bord3\b1\c&H090C05&\3c&HF0F0E4&\pos(857,118)}Love and peace
+Comment: 0,0:06:42.27,0:06:47.24,5-normal,,0,0,0,,{\fs85\bord3\b1\c&H1B1A18&\3c&HE3E7E2&\pos(586,82)}Weekly Shonen Jump
+Dialogue: 0,0:07:16.79,0:07:19.37,5-normal,,0,0,0,,{\fs70\fad(75,0)\bord3\b1\fax-0.1\c&H515957&\3c&HE3E7E2&\frz5.768\move(890,395,890,-60,21,2566)}\h\h\hHome Economics Room\h\h\h
+Dialogue: 0,0:07:28.05,0:07:58.83,6-normal,,0,0,0,,{\fs70\bord3\b1\c&HD1E4F1&\3c&H14151C&\pos(1275,159)}This kind of dirt can't be removed\Nby store-bought detergents
+Dialogue: 0,0:07:57.83,0:07:58.83,4-normal,,0,0,0,,{\fs85\bord3\b1\c&HBEF1FE&\3c&H021416&\pos(346,730)}Brocken Jr. 15,700 yen with tax
+Dialogue: 0,0:08:15.85,0:08:20.85,4-normal,,0,0,0,,{\fs85\fad(210,150)\bord0\b1\c&H171513&\3c&HE3E7E2&\frz351\pos(1156.933,457.333)}Hi, I'm his uncle
+Dialogue: 0,0:08:15.89,0:08:20.64,5-normal,,0,0,0,,{\fs95\fad(210,50)\bord0\b1\c&H890719&\3c&HE3E7E2&\frz0\pos(960,632)}Rumbler
+Dialogue: 0,0:08:20.60,0:08:23.23,5-normal,,0,0,0,,{\fs90\fad(75,0)\bord0\fax-0.08\b1\c&H222222&\frz4.368\move(1077.2,580,1077.2,386,25,2611)}\h\h\hMen's Room\h\h\h
+Dialogue: 0,0:09:15.82,0:09:20.03,5-normal,,0,0,0,,{\fs80\fad(150,0)\bord3\b1\c&H151515&\frz0\3c&H9D9C83&\pos(1762.4,753.6)}Bucket Man
+Dialogue: 0,0:10:17.59,0:10:19.39,5-normal,,0,0,0,,{\fs95\fad(270,0)\bord0\b1\c&H78FFFE&\frz7.035\pos(755.714,268.857)}Class 3-Z Salon
+Dialogue: 0,0:10:17.59,0:10:19.39,6-normal,,0,0,0,,{\fs70\fad(270,0)\bord0\c&HE6EDF8&\frz6.6\pos(1338.8,776)}Female Senior High Student's Daily Life
+Dialogue: 0,0:12:18.05,0:12:21.13,4-normal,,0,0,0,,{\fs85\bord3\fad(50,0)\b1\c&H1C0939&\3c&HFBFDF6&\pos(408,308.889)}No way! Modern Tokugawa Buried Gold?
+Dialogue: 0,0:12:18.05,0:12:21.13,4-normal,,0,0,0,,{\fs75\bord3\fad(50,0)\b1\c&H1C0939&\3c&HFBFDF6&\pos(408,368.889)}Nationwide Senior Highs Stunned! Gold Nuggets Discovered!
+Comment: 0,0:12:26.53,0:12:28.95,5-normal,,0,0,0,,{\fs95\bord0\c&HCEAC52&\b1\3c&HF6C866&\pos(948,116)}GINTAMA - Mr.Ginpachi's Zany Class
+Dialogue: 0,0:13:09.76,0:13:11.02,5-normal,,0,0,0,,{\fs85\bord4\b1\c&HFFFFFF&\3c&H0D0C07&\frz342.4\pos(680,894)}Unexploded Bomb Dormant\N in a Residential Area
+Dialogue: 0,0:13:45.63,0:13:47.43,5-normal,,0,0,0,,{\fs85\bord3\fad(450,0)\b1\c&H1C1816&\3c&HF0EEEC&\pos(1609.333,125)}Haji
+Dialogue: 0,0:14:04.61,0:14:07.07,4-normal,,0,0,0,,{\fs85\fad(450,0)\bord3\b1\c&H1D1D1B&\3c&HEFF0ED&\pos(450.889,83.111)}Heiji Kozenigata
+Dialogue: 0,0:16:45.44,0:16:55.20,5-normal,,0,0,0,,{\fs80\bord4\b1\c&H7CCA3E&\3c&HDEFEDD&\frz342.9\move(1288,-190,1288,536,23,9741)}Special Vehicle Weekly
+Dialogue: 0,0:20:26.58,0:20:29.04,6-normal,,0,0,0,,{\fs80\bord3\move(1170,392,1170,-312)\b1\c&H090909&\3c&HFFFFFF&}A heartfelt love letter...
+Dialogue: 0,0:20:27.91,0:20:30.83,4-normal,,0,0,0,,{\fs80\bord3\fad(900,330)\b1\c&H090909&\3c&HF1F0F0&\pos(348,672)}No courage\Nto give it to her…
+Comment: 0,0:21:14.83,0:21:15.37,5-normal,,0,0,0,,{\fs90\bord0\b1\c&HAFD8F4&\3c&HFFFFFF&\frz24.81\pos(748.667,194.667)}Military
+Dialogue: 0,0:21:22.21,0:21:23.47,6-normal,,0,0,0,,{\fs85\bord4\b1\c&HA7A7A7&\3c&H020202&\pos(1368.4,416)\frz342.5}Unexploded Bomb Found at a Senior High
+Dialogue: 0,0:21:23.47,0:21:24.76,5-normal,,0,0,0,,{\fs95\bord0\b1\c&HB2B2B2&\3c&H020202&\frz6.2\pos(930.571,342.667)}Gym Utterly Destroyed
+Dialogue: 0,0:21:23.47,0:21:24.76,6-normal,,0,0,0,,{\fs75\bord4\c&H242122&\3c&HAFAEAF&\frz6.3\pos(1618.8,874.8)}Nothing Left During Gintama High School's Cleaning
+Dialogue: 0,0:23:27.13,0:23:30.13,5-normal,,0,0,0,,{\fad(1200,0)\fs100\bord0\shad0\pos(960,245)\c&H4E1D75&\b1}This Week's Takasugi
+Dialogue: 0,0:23:55.53,0:24:00.00,4-normal,,0,0,0,,{\fad(1800,0)\fs80\blur0\bord3\shad0\c&HF8F8F9&\b1\3c&H335834&\frz0\pos(453.857,121.873)}Episode 8\NNot Afraid to Be Embarrassed\NWhile Traveling, but Still Try Not To
+Dialogue: 0,0:24:00.00,0:24:05.25,5-normal,,0,0,0,,{\blur0\bord3.5\fs85\shad0\pos(960,106)\3c&HFD6629&\b1}Next Episode Is the Long-Awaited\NSchool Trip That's in Kyoto, of Course
+Dialogue: 0,0:24:05.25,0:24:09.92,5-normal,,0,0,0,,{\blur0\bord3.5\fs85\shad0\pos(960,106)\3c&HFD6629&\b1}New Transfer Student in Class 3-Z\NWill Cause a Commotion
+Dialogue: 0,0:00:01.58,0:00:03.67,dialogue,,0,0,0,,"He that is over-cautious
+Dialogue: 0,0:00:03.75,0:00:06.67,dialogue,,0,0,0,,will accomplish little."
+Dialogue: 0,0:00:06.75,0:00:08.63,dialogue,,0,0,0,,Luffy will be
+Dialogue: 0,0:00:08.71,0:00:09.55,dialogue,,0,0,0,,the Pirate King!
+Dialogue: 0,0:00:09.63,0:00:11.55,dialogue,,0,0,0,,What kind of reaction do you want, Katsura?
+Dialogue: 0,0:00:16.30,0:00:18.39,dialogue,,0,0,0,,I didn't catch him again.
+Dialogue: 0,0:00:19.60,0:00:22.60,dialogue,,0,0,0,,{\an8}But no matter how many times he escapes,
+Dialogue: 0,0:00:22.68,0:00:28.19,dialogue,,0,0,0,,{\an8}a man has things he must pursue and beliefs
+Dialogue: 0,0:00:28.27,0:00:29.44,dialogue,,0,0,0,,he can't give up on.
+Dialogue: 0,0:00:31.07,0:00:32.40,dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:00:32.49,0:00:34.78,dialogue,,0,0,0,,Just like picking out Camus
+Dialogue: 0,0:00:34.86,0:00:36.62,dialogue,,0,0,0,,from thousands of alcohol.
+Dialogue: 0,0:00:43.00,0:00:44.67,dialogue,,0,0,0,,All right.
+Dialogue: 0,0:00:44.75,0:00:46.46,dialogue,,0,0,0,,Is everyone here?
+Dialogue: 0,0:00:46.54,0:00:48.25,dialogue,,0,0,0,,Cleaning starts now.
+Dialogue: 0,0:00:48.71,0:00:50.59,dialogue,,0,0,0,,This isn't just an ordinary cleaning.
+Dialogue: 0,0:00:50.67,0:00:53.09,dialogue,,0,0,0,,In English, it's Big Cleaning.
+Dialogue: 0,0:00:53.17,0:00:54.59,dialogue,,0,0,0,,That sounds super impressive!
+Dialogue: 0,0:00:54.68,0:00:56.13,dialogue,,0,0,0,,No, that's not how you say it in English.
+Dialogue: 0,0:00:56.26,0:00:57.34,dialogue,,0,0,0,,Listen up.
+Dialogue: 0,0:00:57.43,0:01:00.22,dialogue,,0,0,0,,If you clean with enthusiasm,\Nbecoming rich overnight isn't a dream.
+Dialogue: 0,0:01:00.31,0:01:01.52,dialogue,,0,0,0,,Your life will definitely turn around.
+Dialogue: 0,0:01:01.60,0:01:03.43,dialogue,,0,0,0,,You're even talking about life?\NThat's a bit exaggerated.
+Dialogue: 0,0:01:03.89,0:01:06.44,dialogue,,0,0,0,,How is it exaggerated? Look at this.
+Dialogue: 0,0:01:06.98,0:01:08.61,dialogue,,0,0,0,,"Nationwide Senior Highs Stunned.
+Dialogue: 0,0:01:08.69,0:01:10.23,dialogue,,0,0,0,,Gold Nuggets Discovered!"
+Dialogue: 0,0:01:10.57,0:01:13.61,dialogue,,0,0,0,,If it appears at high schools\Nnationwide, that means…
+Dialogue: 0,0:01:14.03,0:01:17.36,dialogue,,0,0,0,,You might dig up some\Nin Gintama High School too.
+Dialogue: 0,0:01:17.53,0:01:19.99,dialogue,,0,0,0,,No… There's no way\Nsomething that good could happen!
+Dialogue: 0,0:01:20.08,0:01:21.99,dialogue,,0,0,0,,That news is probably just one of those
+Dialogue: 0,0:01:22.08,0:01:23.62,dialogue,,0,0,0,,that stir up hype
+Dialogue: 0,0:01:23.70,0:01:25.46,dialogue,,0,0,0,,with silly headlines.
+Dialogue: 0,0:01:25.79,0:01:27.67,dialogue,,0,0,0,,No, it's not. Look closely.
+Dialogue: 0,0:01:29.59,0:01:31.75,dialogue,,0,0,0,,{\pos(1013.333,1041.667)}Why is it in that serious financial newspaper?
+Dialogue: 0,0:01:32.17,0:01:36.13,dialogue,,0,0,0,,In other words, this Big Cleaning\Nis actually a treasure hunt.
+Dialogue: 0,0:01:36.97,0:01:39.09,dialogue,,0,0,0,,That's the Gin News indeed.
+Dialogue: 0,0:01:39.64,0:01:42.72,dialogue,,0,0,0,,If I didn't say that,\Nyou wouldn't clean seriously at all.
+Dialogue: 0,0:01:43.22,0:01:44.52,dialogue,,0,0,0,,Anyway,
+Dialogue: 0,0:01:44.60,0:01:47.31,dialogue,,0,0,0,,the so-called Big Cleaning\Nmeans all hands on deck.
+Dialogue: 0,0:01:47.39,0:01:49.90,dialogue,,0,0,0,,Before we start,\Nlet's shout the usual one.
+Dialogue: 0,0:01:53.19,0:01:54.19,dialogue,,0,0,0,,Hey, hey.
+Dialogue: 0,0:01:54.57,0:01:56.24,dialogue,,0,0,0,,- Big Cleaning!\N- Big Cleaning!
+Dialogue: 0,0:01:56.32,0:01:57.24,dialogue,,0,0,0,,How lame!
+Dialogue: 0,0:01:57.32,0:01:59.53,dialogue,,0,0,0,,By the way, when was that slogan decided?
+Dialogue: 0,0:01:59.62,0:02:01.37,dialogue,,0,0,0,,Am I the only one left out?
+Dialogue: 0,0:02:01.70,0:02:04.49,dialogue,,0,0,0,,Class 3-Z.
+Dialogue: 0,0:02:05.00,0:02:08.96,dialogue,,0,0,0,,- Mr. Ginpachi!\N- Mr. Ginpachi!
+Dialogue: 0,0:03:54.73,0:03:57.19,dialogue,,0,0,0,,I'll announce the cleaning duties now.
+Dialogue: 0,0:03:57.27,0:03:58.32,dialogue,,0,0,0,,First,
+Dialogue: 0,0:03:58.40,0:04:00.65,dialogue,,0,0,0,,Zura, you're in charge\Nof the Home Economics Room.
+Dialogue: 0,0:04:00.74,0:04:03.61,dialogue,,0,0,0,,Remember to remove stubborn grease\Nstains from the stove and ventilation fan.
+Dialogue: 0,0:04:03.70,0:04:06.24,dialogue,,0,0,0,,Sir, I'm not Zura. I'm Katsura.
+Dialogue: 0,0:04:06.33,0:04:08.20,dialogue,,0,0,0,,And you asked me to remove\Nthe stubborn grease stains.
+Dialogue: 0,0:04:08.29,0:04:10.33,dialogue,,0,0,0,,Are you intentionally\Nmaking things hard for me?
+Dialogue: 0,0:04:10.41,0:04:12.66,dialogue,,0,0,0,,I am making things difficult for you.
+Dialogue: 0,0:04:12.75,0:04:14.42,dialogue,,0,0,0,,Sir, I might sue you.
+Dialogue: 0,0:04:14.50,0:04:16.29,dialogue,,0,0,0,,Both criminal and civil cases.
+Dialogue: 0,0:04:16.38,0:04:18.13,dialogue,,0,0,0,,Okay, next.
+Dialogue: 0,0:04:18.34,0:04:20.46,dialogue,,0,0,0,,Gori, Mayo, Sado, Zaki.
+Dialogue: 0,0:04:20.55,0:04:22.09,dialogue,,0,0,0,,Clean the Men's Room.
+Dialogue: 0,0:04:22.17,0:04:25.09,dialogue,,0,0,0,,Sir, why do we have to clean the restroom?
+Dialogue: 0,0:04:25.18,0:04:27.72,dialogue,,0,0,0,,That's what you get\Nfor pissing everywhere.
+Dialogue: 0,0:04:27.80,0:04:29.22,dialogue,,0,0,0,,Scrub it until it's sparkling clean.
+Dialogue: 0,0:04:29.31,0:04:30.85,dialogue,,0,0,0,,Repent to the God of Poop,
+Dialogue: 0,0:04:30.93,0:04:33.10,dialogue,,0,0,0,,"I'll aim well when I pee."
+Dialogue: 0,0:04:33.19,0:04:35.69,dialogue,,0,0,0,,Does the God of Poop really exist?
+Dialogue: 0,0:04:35.77,0:04:37.86,dialogue,,0,0,0,,There's even a God of Pee.
+Dialogue: 0,0:04:37.94,0:04:40.40,dialogue,,0,0,0,,Does such a god really exist?
+Dialogue: 0,0:04:40.48,0:04:42.53,dialogue,,0,0,0,,There's also the God of Wee-Wee…
+Dialogue: 0,0:04:43.57,0:04:45.57,dialogue,,0,0,0,,The God of Wee-Wee…
+Dialogue: 0,0:04:45.66,0:04:46.87,dialogue,,0,0,0,,You're laughing too much.
+Dialogue: 0,0:04:46.95,0:04:49.62,dialogue,,0,0,0,,Don't laugh due to peeing and wee-wee.
+Dialogue: 0,0:04:50.95,0:04:52.00,dialogue,,0,0,0,,I'm sorry, Toushi.
+Dialogue: 0,0:04:52.33,0:04:53.91,dialogue,,0,0,0,,God of Wee-Wee.
+Dialogue: 0,0:04:54.67,0:04:56.71,dialogue,,0,0,0,,So annoying! Stop saying wee-wee!
+Dialogue: 0,0:04:56.79,0:04:57.92,dialogue,,0,0,0,,Okay, next.
+Dialogue: 0,0:04:58.29,0:05:00.13,dialogue,,0,0,0,,The classroom floor waxers are…
+Dialogue: 0,0:05:00.63,0:05:01.92,dialogue,,0,0,0,,Kyube and Toujou.
+Dialogue: 0,0:05:02.01,0:05:03.09,dialogue,,0,0,0,,Got it.
+Dialogue: 0,0:05:03.17,0:05:04.34,dialogue,,0,0,0,,Wait a minute.
+Dialogue: 0,0:05:04.68,0:05:07.72,dialogue,,0,0,0,,Why are Ms. Yagyu and I in charge of waxing?
+Dialogue: 0,0:05:07.80,0:05:10.85,dialogue,,0,0,0,,If the wax splatters on Ms. Yagyu's leg
+Dialogue: 0,0:05:10.93,0:05:13.35,dialogue,,0,0,0,,and causes a rash or inflammation,
+Dialogue: 0,0:05:13.73,0:05:14.56,dialogue,,0,0,0,,as compensation,
+Dialogue: 0,0:05:14.64,0:05:18.19,dialogue,,0,0,0,,it's only right to give me a year's supply\Nthat whoosh thing on the curtain.
+Dialogue: 0,0:05:18.86,0:05:21.48,dialogue,,0,0,0,,Who knows how much of that\Nis a year's supply?
+Dialogue: 0,0:05:21.57,0:05:23.28,dialogue,,0,0,0,,Sir, I'm willing to do it.
+Dialogue: 0,0:05:23.36,0:05:24.53,dialogue,,0,0,0,,No, Ms. Yagyu!
+Dialogue: 0,0:05:24.61,0:05:26.32,dialogue,,0,0,0,,It doesn't matter anyway.
+Dialogue: 0,0:05:26.91,0:05:28.24,dialogue,,0,0,0,,Next then.
+Dialogue: 0,0:05:28.32,0:05:30.33,dialogue,,0,0,0,,Weeding behind the gym.
+Dialogue: 0,0:05:30.41,0:05:32.16,dialogue,,0,0,0,,The ones in charge of that are
+Dialogue: 0,0:05:32.24,0:05:35.96,dialogue,,0,0,0,,Pachi, Kagura, and Dork, the three of you.
+Dialogue: 0,0:05:36.04,0:05:37.12,dialogue,,0,0,0,,Sir.
+Dialogue: 0,0:05:37.21,0:05:38.04,dialogue,,0,0,0,,No.
+Dialogue: 0,0:05:38.13,0:05:40.13,dialogue,,0,0,0,,That was fast.\NI haven't said anything yet!
+Dialogue: 0,0:05:40.21,0:05:42.46,dialogue,,0,0,0,,Sir, I want to ask too.
+Dialogue: 0,0:05:42.55,0:05:44.84,dialogue,,0,0,0,,Why do we have to pull out weeds?
+Dialogue: 0,0:05:44.92,0:05:47.76,dialogue,,0,0,0,,And why is there\Nso much fighting in this world?
+Dialogue: 0,0:05:47.84,0:05:50.43,dialogue,,0,0,0,,Wait, the second question\Nis too large-scale, isn't it?
+Dialogue: 0,0:05:51.26,0:05:53.27,dialogue,,0,0,0,,I'm so curious.
+Dialogue: 0,0:05:53.35,0:05:55.68,dialogue,,0,0,0,,Yes, I'm extremely curious.
+Dialogue: 0,0:05:56.14,0:05:58.94,dialogue,,0,0,0,,I'm so curious about what'll happen\Nin "Just Want To Tell You".
+Dialogue: 0,0:05:59.48,0:06:03.78,dialogue,,0,0,0,,In that issue, Souko wrote\Na love letter to Kazahaya,
+Dialogue: 0,0:06:03.86,0:06:06.95,dialogue,,0,0,0,,- but couldn't give it to him.\N- [I'll tell you my feelings.]
+Dialogue: 0,0:06:07.36,0:06:10.57,dialogue,,0,0,0,,I'm not talking\Nabout "Just Want To Tell You"!
+Dialogue: 0,0:06:11.99,0:06:17.00,dialogue,,0,0,0,,It's about whether Class 3-Z's homeroom\Nteacher assigned students for cleaning.
+Dialogue: 0,0:06:17.08,0:06:17.92,dialogue,,0,0,0,,Definitely not.
+Dialogue: 0,0:06:18.00,0:06:19.67,dialogue,,0,0,0,,He's probably holed up\Nin the Staff Office,
+Dialogue: 0,0:06:19.75,0:06:21.71,dialogue,,0,0,0,,checking the New Year TV schedule.
+Dialogue: 0,0:06:21.92,0:06:25.13,dialogue,,0,0,0,,Maybe I should go warn him.
+Dialogue: 0,0:06:31.39,0:06:32.51,dialogue,,0,0,0,,"Jump"…
+Dialogue: 0,0:06:33.26,0:06:36.81,dialogue,,0,0,0,,Sakata, what are you doing?
+Dialogue: 0,0:06:36.89,0:06:39.19,dialogue,,0,0,0,,I thought I'd do some Big Cleaning too,
+Dialogue: 0,0:06:39.27,0:06:41.52,dialogue,,0,0,0,,so I started organizing old "Jump" issues.
+Dialogue: 0,0:06:42.27,0:06:45.40,dialogue,,0,0,0,,But once you read them, you can't stop.
+Dialogue: 0,0:06:45.48,0:06:47.24,dialogue,,0,0,0,,I haven't made any progress\Nwith cleaning at all.
+Dialogue: 0,0:06:47.53,0:06:49.45,dialogue,,0,0,0,,No, you're a senior high teacher,\Nafter all.
+Dialogue: 0,0:06:49.53,0:06:52.91,dialogue,,0,0,0,,Is it appropriate to have\Nan office desk full of "Jump"?
+Dialogue: 0,0:06:52.99,0:06:56.50,dialogue,,0,0,0,,I see, that's why Luffy\Nembarked on the journey.
+Dialogue: 0,0:06:56.58,0:06:58.50,dialogue,,0,0,0,,It's the first issue of "One Piece"!
+Dialogue: 0,0:06:58.58,0:07:00.00,dialogue,,0,0,0,,How old is that?
+Dialogue: 0,0:07:00.08,0:07:02.67,dialogue,,0,0,0,,If you keep neglecting\Nyour homeroom teacher duties,
+Dialogue: 0,0:07:02.75,0:07:04.92,dialogue,,0,0,0,,I'll confiscate your year-end bonus.
+Dialogue: 0,0:07:05.00,0:07:06.80,dialogue,,0,0,0,,All right.
+Dialogue: 0,0:07:11.47,0:07:15.06,dialogue,,0,0,0,,Seriously, he's a difficult man\Nto deal with all year round.
+Dialogue: 0,0:07:15.14,0:07:16.81,dialogue,,0,0,0,,Jack's arm.
+Dialogue: 0,0:07:17.64,0:07:21.27,dialogue,,0,0,0,,I wonder if those idiots\Nare cleaning properly.
+Dialogue: 0,0:07:25.52,0:07:27.99,dialogue,,0,0,0,,All right, everyone.
+Dialogue: 0,0:07:28.40,0:07:31.03,dialogue,,0,0,0,,Please look at this stubborn grease stain.
+Dialogue: 0,0:07:32.49,0:07:36.37,dialogue,,0,0,0,,This kind of dirt cannot be removed\Nby store-bought cleaning agents.
+Dialogue: 0,0:07:36.45,0:07:38.12,dialogue,,0,0,0,,But in times like these,
+Dialogue: 0,0:07:38.20,0:07:42.62,dialogue,,0,0,0,,just use this powerful\NGerman cleaning agent, Brocken Jr.
+Dialogue: 0,0:07:43.83,0:07:48.17,dialogue,,0,0,0,,Please take a look, just wipe it lightly\Nwith a scrubbing brush.
+Dialogue: 0,0:07:48.26,0:07:53.39,dialogue,,0,0,0,,- See? The dirt vanishes instantly.\N- Amazing…
+Dialogue: 0,0:07:53.47,0:07:55.89,dialogue,,0,0,0,,Also, for burnt frying pans like this,
+Dialogue: 0,0:07:55.97,0:07:57.72,dialogue,,0,0,0,,just use Brocken Jr.
+Dialogue: 0,0:07:57.81,0:07:58.77,dialogue,,0,0,0,,You can clean it sparkling clean
+Dialogue: 0,0:07:58.85,0:07:59.68,dialogue,,0,0,0,,like this too.
+Dialogue: 0,0:07:59.77,0:08:02.44,dialogue,,0,0,0,,- So expensive, I can't afford it.\N- I must discuss it with my husband.
+Dialogue: 0,0:08:02.52,0:08:05.19,dialogue,,0,0,0,,Hey, aren't you buying it?
+Dialogue: 0,0:08:05.27,0:08:09.28,dialogue,,0,0,0,,Zura, why are you slacking off\Nfrom cleaning and doing a sales demo here?
+Dialogue: 0,0:08:09.36,0:08:12.07,dialogue,,0,0,0,,And where did you get\Nthat suspicious product?
+Dialogue: 0,0:08:12.15,0:08:15.82,dialogue,,0,0,0,,No, actually, my uncle is an agent for it…
+Dialogue: 0,0:08:16.87,0:08:18.24,dialogue,,0,0,0,,That's not your uncle!
+Dialogue: 0,0:08:18.33,0:08:20.58,dialogue,,0,0,0,,That's the guy behind the character\Nin anime, isn't it?
+Dialogue: 0,0:08:21.50,0:08:23.25,dialogue,,0,0,0,,Look at this…
+Dialogue: 0,0:08:24.37,0:08:26.17,dialogue,,0,0,0,,This is the true power\Nof centrifugal force!
+Dialogue: 0,0:08:26.25,0:08:27.29,dialogue,,0,0,0,,Amazing, Sougo!
+Dialogue: 0,0:08:27.38,0:08:29.30,dialogue,,0,0,0,,That's enough.\NHow long are you going to play?
+Dialogue: 0,0:08:29.38,0:08:30.80,dialogue,,0,0,0,,Hurry up and clean.
+Dialogue: 0,0:08:30.88,0:08:32.09,dialogue,,0,0,0,,Fire.
+Dialogue: 0,0:08:34.34,0:08:35.18,dialogue,,0,0,0,,Tsk.
+Dialogue: 0,0:08:35.26,0:08:36.35,dialogue,,0,0,0,,What are you doing?
+Dialogue: 0,0:08:36.55,0:08:37.72,dialogue,,0,0,0,,I'm sorry.
+Dialogue: 0,0:08:37.80,0:08:39.72,dialogue,,0,0,0,,After all, "even Okita makes mistakes."
+Dialogue: 0,0:08:39.81,0:08:41.73,dialogue,,0,0,0,,Don't just make up proverbs.
+Dialogue: 0,0:08:41.81,0:08:44.35,dialogue,,0,0,0,,And you did it on purpose\Nwhen you shouted "Fire", right?
+Dialogue: 0,0:08:46.10,0:08:49.48,dialogue,,0,0,0,,Aren't you tired of this yet? Clean up.
+Dialogue: 0,0:08:49.57,0:08:51.90,dialogue,,0,0,0,,Then, Hijikata, you try it too.
+Dialogue: 0,0:08:51.99,0:08:53.36,dialogue,,0,0,0,,"Buckets Rolling Fiesta."
+Dialogue: 0,0:08:53.45,0:08:54.99,dialogue,,0,0,0,,Just call it "Swinging Buckets".
+Dialogue: 0,0:08:55.07,0:08:56.28,dialogue,,0,0,0,,What kind of name is that?
+Dialogue: 0,0:08:56.62,0:08:58.91,dialogue,,0,0,0,,Why would I do something brats do?
+Dialogue: 0,0:08:58.99,0:09:01.75,dialogue,,0,0,0,,Are you afraid\Nof getting splashed with water?
+Dialogue: 0,0:09:01.95,0:09:05.67,dialogue,,0,0,0,,Who said I was afraid?
+Dialogue: 0,0:09:07.17,0:09:08.75,dialogue,,0,0,0,,I'm sorry, Hijikata.
+Dialogue: 0,0:09:08.84,0:09:11.13,dialogue,,0,0,0,,"Even Okita can't escape\Nthe brush's mischief."
+Dialogue: 0,0:09:11.88,0:09:14.13,dialogue,,0,0,0,,That proverb is too unique.
+Dialogue: 0,0:09:14.34,0:09:15.76,dialogue,,0,0,0,,Sougo!
+Dialogue: 0,0:09:16.05,0:09:17.18,dialogue,,0,0,0,,That's enough!
+Dialogue: 0,0:09:17.26,0:09:18.43,dialogue,,0,0,0,,Follow the bucket spirit!
+Dialogue: 0,0:09:18.51,0:09:20.06,dialogue,,0,0,0,,What kind of spirit is that?
+Dialogue: 0,0:09:20.43,0:09:22.06,dialogue,,0,0,0,,Are you guys done messing around?
+Dialogue: 0,0:09:23.06,0:09:25.73,dialogue,,0,0,0,,You're having a big brawl,\Njust as I thought.
+Dialogue: 0,0:09:25.94,0:09:29.02,dialogue,,0,0,0,,Just so you know, I'm cleaning seriously.
+Dialogue: 0,0:09:29.11,0:09:29.94,dialogue,,0,0,0,,You brat.
+Dialogue: 0,0:09:30.02,0:09:33.11,dialogue,,0,0,0,,Why are you so sweaty from cleaning?
+Dialogue: 0,0:09:33.19,0:09:34.19,dialogue,,0,0,0,,You might die.
+Dialogue: 0,0:09:34.99,0:09:36.86,dialogue,,0,0,0,,No, this isn't sweat.
+Dialogue: 0,0:09:36.95,0:09:38.95,dialogue,,0,0,0,,Besides, it's all your fault!
+Dialogue: 0,0:09:40.16,0:09:40.99,dialogue,,0,0,0,,Seriously.
+Dialogue: 0,0:09:41.33,0:09:43.29,dialogue,,0,0,0,,They're all the same.
+Dialogue: 0,0:09:44.04,0:09:45.91,dialogue,,0,0,0,,Are you done waxing?
+Dialogue: 0,0:09:46.00,0:09:47.62,dialogue,,0,0,0,,No, actually…
+Dialogue: 0,0:09:47.71,0:09:49.84,dialogue,,0,0,0,,I said I was going to wax, but…
+Dialogue: 0,0:09:50.29,0:09:51.55,dialogue,,0,0,0,,What's wrong?
+Dialogue: 0,0:09:55.13,0:09:58.34,dialogue,,0,0,0,,I put all my effort into making\Nthe entire floor shiny.
+Dialogue: 0,0:09:58.43,0:10:00.80,dialogue,,0,0,0,,It's oily instead of shiny.
+Dialogue: 0,0:10:02.47,0:10:04.93,dialogue,,0,0,0,,By the way, isn't this lube?
+Dialogue: 0,0:10:05.02,0:10:07.10,dialogue,,0,0,0,,Yes, it's lube.
+Dialogue: 0,0:10:07.19,0:10:08.60,dialogue,,0,0,0,,To increase smoothness,
+Dialogue: 0,0:10:08.69,0:10:11.44,dialogue,,0,0,0,,I think this is more fitting than waxing.
+Dialogue: 0,0:10:11.65,0:10:13.65,dialogue,,0,0,0,,No, what kind of decadent vibe is this?
+Dialogue: 0,0:10:13.73,0:10:17.40,dialogue,,0,0,0,,What if people think it's\Nthat kind of place called "Class 3-Z"?
+Dialogue: 0,0:10:20.12,0:10:21.20,dialogue,,0,0,0,,And look at you,
+Dialogue: 0,0:10:21.28,0:10:23.79,dialogue,,0,0,0,,how are you going to walk\Non such a slippery floor?
+Dialogue: 0,0:10:23.87,0:10:27.08,dialogue,,0,0,0,,It's fine. If you get\Nthe hang of it, you can do it.
+Dialogue: 0,0:10:28.87,0:10:30.79,dialogue,,0,0,0,,You can't walk on it indeed!
+Dialogue: 0,0:10:30.88,0:10:35.34,dialogue,,0,0,0,,It's fine. I can get up quickly.
+Dialogue: 0,0:10:39.13,0:10:41.47,dialogue,,0,0,0,,I'm walking back now.
+Dialogue: 0,0:10:41.55,0:10:42.72,dialogue,,0,0,0,,No, it's like a horror movie!
+Dialogue: 0,0:10:42.80,0:10:44.85,dialogue,,0,0,0,,It has become super disgusting!
+Dialogue: 0,0:10:45.89,0:10:47.73,dialogue,,0,0,0,,I'll leave the rest to you.
+Dialogue: 0,0:10:55.44,0:10:57.99,dialogue,,0,0,0,,A day like this might not be so bad.
+Dialogue: 0,0:10:58.07,0:11:01.91,dialogue,,0,0,0,,Before I know it, the cold is gone.
+Dialogue: 0,0:11:01.99,0:11:03.62,dialogue,,0,0,0,,I haven't smelled dirt for a long time…
+Dialogue: 0,0:11:05.95,0:11:09.41,dialogue,,0,0,0,,It seems like I accidentally ran over\NFour-Eyes who says awkward things.
+Dialogue: 0,0:11:09.79,0:11:12.29,dialogue,,0,0,0,,Not "it seems," you really did!
+Dialogue: 0,0:11:12.38,0:11:14.29,dialogue,,0,0,0,,Kagura, this won't do.
+Dialogue: 0,0:11:14.38,0:11:16.42,dialogue,,0,0,0,,Don't you see Hasegawa cleaning seriously?
+Dialogue: 0,0:11:16.51,0:11:18.26,dialogue,,0,0,0,,It's overflowing!
+Dialogue: 0,0:11:18.34,0:11:20.18,dialogue,,0,0,0,,Is it that abundant over there?
+Dialogue: 0,0:11:20.84,0:11:22.43,dialogue,,0,0,0,,It's too thick over here!
+Dialogue: 0,0:11:22.76,0:11:25.47,dialogue,,0,0,0,,Overflowing…
+Dialogue: 0,0:11:25.56,0:11:27.43,dialogue,,0,0,0,,- Wait, it's that kind of overflowing?\N- Overflowing…
+Dialogue: 0,0:11:27.52,0:11:30.35,dialogue,,0,0,0,,- Captain, how overflowing is it?\N- Overflowing…
+Dialogue: 0,0:11:30.44,0:11:31.85,dialogue,,0,0,0,,There's no need to look!
+Dialogue: 0,0:11:32.31,0:11:35.15,dialogue,,0,0,0,,Hey, after the lube, it's an erotic book?
+Dialogue: 0,0:11:35.23,0:11:37.28,dialogue,,0,0,0,,Sir, no, it's not like that.
+Dialogue: 0,0:11:37.36,0:11:38.19,dialogue,,0,0,0,,This is…
+Dialogue: 0,0:11:38.28,0:11:41.11,dialogue,,0,0,0,,This is Assistant Captain Shimura's\Npersonal collection.
+Dialogue: 0,0:11:41.20,0:11:43.95,dialogue,,0,0,0,,No, it's not!\NDon't spread false information!
+Dialogue: 0,0:11:44.37,0:11:46.03,dialogue,,0,0,0,,Fine, whatever.
+Dialogue: 0,0:11:46.12,0:11:48.79,dialogue,,0,0,0,,Can you hurry up and pull out the weeds?
+Dialogue: 0,0:11:49.29,0:11:51.62,dialogue,,0,0,0,,I knew you're going to read it.
+Dialogue: 0,0:11:51.71,0:11:53.13,dialogue,,0,0,0,,But sir,
+Dialogue: 0,0:11:53.21,0:11:55.54,dialogue,,0,0,0,,this is too much for just the three of us.
+Dialogue: 0,0:11:55.84,0:11:57.38,dialogue,,0,0,0,,You have Sadaharu too.
+Dialogue: 0,0:11:57.46,0:11:59.34,dialogue,,0,0,0,,No, paw pads can't pull out weeds.
+Dialogue: 0,0:11:59.42,0:12:00.26,dialogue,,0,0,0,,Woof, woof.
+Dialogue: 0,0:12:00.34,0:12:01.18,dialogue,,0,0,0,,Listen.
+Dialogue: 0,0:12:01.26,0:12:04.01,dialogue,,0,0,0,,He said, "I pull out weeds too. Woof."
+Dialogue: 0,0:12:06.85,0:12:09.39,dialogue,,0,0,0,,No, I think he dug up something.
+Dialogue: 0,0:12:10.10,0:12:14.52,dialogue,,0,0,0,,What is it? A thermos?
+Dialogue: 0,0:12:14.90,0:12:17.82,dialogue,,0,0,0,,Hey, could that be it?
+Dialogue: 0,0:12:19.07,0:12:19.90,dialogue,,0,0,0,,That's what the teacher said
+Dialogue: 0,0:12:19.99,0:12:21.11,dialogue,,0,0,0,,this morning.
+Dialogue: 0,0:12:23.24,0:12:25.57,dialogue,,0,0,0,,- Gold nuggets?\N- Gold nuggets?
+Dialogue: 0,0:12:30.25,0:12:31.50,dialogue,,0,0,0,,This is…
+Dialogue: 0,0:12:32.12,0:12:33.58,dialogue,,0,0,0,,Gold nuggets…
+Dialogue: 0,0:12:34.29,0:12:36.04,dialogue,,0,0,0,,- It's mine!\N- It's mine!
+Dialogue: 0,0:12:36.75,0:12:38.17,dialogue,,0,0,0,,Wait a minute!
+Dialogue: 0,0:12:38.75,0:12:39.67,dialogue,,0,0,0,,If it's really gold nuggets,
+Dialogue: 0,0:12:39.76,0:12:41.26,dialogue,,0,0,0,,it's thanks to this guy.
+Dialogue: 0,0:12:41.34,0:12:42.26,dialogue,,0,0,0,,But it's a dog.
+Dialogue: 0,0:12:42.34,0:12:43.63,dialogue,,0,0,0,,Shut up, Dork!
+Dialogue: 0,0:12:43.72,0:12:46.14,dialogue,,0,0,0,,Dogs have expenses too, like dog food.
+Dialogue: 0,0:12:46.22,0:12:47.55,dialogue,,0,0,0,,I'll safekeep this.
+Dialogue: 0,0:12:47.64,0:12:49.56,dialogue,,0,0,0,,You say that, but you want\Nto keep it for yourself, right?
+Dialogue: 0,0:12:49.64,0:12:51.93,dialogue,,0,0,0,,Then your homeroom teacher\Nwill safekeep it.
+Dialogue: 0,0:12:52.02,0:12:54.02,dialogue,,0,0,0,,- Don't act like one only at such a time.\N- Well…
+Dialogue: 0,0:12:54.10,0:12:55.19,dialogue,,0,0,0,,Everyone.
+Dialogue: 0,0:12:55.27,0:12:56.19,dialogue,,0,0,0,,What?
+Dialogue: 0,0:12:56.27,0:12:57.36,dialogue,,0,0,0,,This…
+Dialogue: 0,0:12:57.44,0:13:00.40,dialogue,,0,0,0,,couldn't be… an unexploded bomb\Nor something, right?
+Dialogue: 0,0:13:03.32,0:13:05.32,dialogue,,0,0,0,,No… That's impossible!
+Dialogue: 0,0:13:05.41,0:13:07.45,dialogue,,0,0,0,,That joke isn't funny at all!
+Dialogue: 0,0:13:07.53,0:13:08.99,dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:13:12.75,0:13:15.29,dialogue,,0,0,0,,Besides, that article was from Gin News.
+Dialogue: 0,0:13:15.37,0:13:17.67,dialogue,,0,0,0,,In that case, it's more likely\Nto be an old bomb, isn't it?
+Dialogue: 0,0:13:17.75,0:13:20.30,dialogue,,0,0,0,,Wait, you actually left me behind.\NThat's so mean!
+Dialogue: 0,0:13:20.38,0:13:23.26,dialogue,,0,0,0,,- Sadaharu, come here too!\N- Woof!
+Dialogue: 0,0:13:24.17,0:13:25.34,dialogue,,0,0,0,,No, we don't need that!
+Dialogue: 0,0:13:25.43,0:13:27.76,dialogue,,0,0,0,,- Put it back!\N- Don't come near us! Don't bring it over!
+Dialogue: 0,0:13:32.14,0:13:35.10,dialogue,,0,0,0,,So, what should we do, sir?
+Dialogue: 0,0:13:35.19,0:13:36.02,dialogue,,0,0,0,,Calm down.
+Dialogue: 0,0:13:36.10,0:13:37.69,dialogue,,0,0,0,,Since it has come to this,\Nwe can only call the police.
+Dialogue: 0,0:13:38.31,0:13:39.15,dialogue,,0,0,0,,Hello?
+Dialogue: 0,0:13:39.23,0:13:41.15,dialogue,,0,0,0,,- No, you need to calm down!\N- No, you need to calm down!
+Dialogue: 0,0:13:42.11,0:13:43.44,dialogue,,0,0,0,,Sorry to keep you waiting.
+Dialogue: 0,0:13:43.90,0:13:45.99,dialogue,,0,0,0,,I'm Assistant Inspector Haji\Nfrom the Explosive Ordinance Disposal Unit
+Dialogue: 0,0:13:46.07,0:13:47.41,dialogue,,0,0,0,,of the Metropolitan Police Department.
+Dialogue: 0,0:13:47.82,0:13:50.49,dialogue,,0,0,0,,Please, will you be okay by yourself?
+Dialogue: 0,0:13:50.58,0:13:53.58,dialogue,,0,0,0,,Don't worry.\NMy superior will be here soon.
+Dialogue: 0,0:13:58.25,0:13:59.54,dialogue,,0,0,0,,Sorry to keep you waiting.
+Dialogue: 0,0:13:59.63,0:14:01.25,dialogue,,0,0,0,,Heiji… I mean…
+Dialogue: 0,0:14:01.34,0:14:02.96,dialogue,,0,0,0,,Inspector, thank you for your hard work.
+Dialogue: 0,0:14:03.42,0:14:04.97,dialogue,,0,0,0,,I'm Heiji Kozenigata from\Nthe Explosive Ordinance Disposal Unit
+Dialogue: 0,0:14:05.05,0:14:07.01,dialogue,,0,0,0,,of the Metropolitan Police Department.
+Dialogue: 0,0:14:07.38,0:14:09.14,dialogue,,0,0,0,,Inspector! Hurry, over there…
+Dialogue: 0,0:14:10.80,0:14:15.31,dialogue,,0,0,0,,Before I start working,\NI need to perform a ritual.
+Dialogue: 0,0:14:16.19,0:14:19.81,dialogue,,0,0,0,,Perhaps it's because\NI've always stuck to this obsession
+Dialogue: 0,0:14:19.90,0:14:23.11,dialogue,,0,0,0,,that I've managed to survive until today.
+Dialogue: 0,0:14:23.98,0:14:28.11,dialogue,,0,0,0,,Sir, another Camus on the rocks.
+Dialogue: 0,0:14:29.24,0:14:32.41,dialogue,,0,0,0,,No, I'm not a bar owner. I'm a teacher.
+Dialogue: 0,0:14:32.49,0:14:34.62,dialogue,,0,0,0,,Who is this fake tough guy?
+Dialogue: 0,0:14:34.70,0:14:36.58,dialogue,,0,0,0,,My expectations have hit rock bottom.
+Dialogue: 0,0:14:37.29,0:14:39.50,dialogue,,0,0,0,,The bar owner isn't here…
+Dialogue: 0,0:14:39.58,0:14:42.09,dialogue,,0,0,0,,When usual habits are messed up,
+Dialogue: 0,0:14:42.17,0:14:44.67,dialogue,,0,0,0,,it's often a sign that something\Nis about to happen.
+Dialogue: 0,0:14:47.51,0:14:48.93,dialogue,,0,0,0,,Haji, seal off the scene!
+Dialogue: 0,0:14:49.01,0:14:50.18,dialogue,,0,0,0,,Yes, Inspector!
+Dialogue: 0,0:14:50.51,0:14:52.76,dialogue,,0,0,0,,Sir, the restroom is clean.
+Dialogue: 0,0:14:52.85,0:14:55.43,dialogue,,0,0,0,,I also successfully escaped the classroom.
+Dialogue: 0,0:14:56.73,0:14:58.94,dialogue,,0,0,0,,No, this is a restricted area.
+Dialogue: 0,0:14:59.02,0:15:00.23,dialogue,,0,0,0,,No, it's the other way around.
+Dialogue: 0,0:15:00.31,0:15:02.27,dialogue,,0,0,0,,We're dealing with an unexploded bomb.
+Dialogue: 0,0:15:02.36,0:15:03.69,dialogue,,0,0,0,,Since you've already walked in,
+Dialogue: 0,0:15:03.77,0:15:06.03,dialogue,,0,0,0,,we're all in this together.
+Dialogue: 0,0:15:06.40,0:15:08.61,dialogue,,0,0,0,,- An unexploded bomb?\N- An unexploded bomb?
+Dialogue: 0,0:15:09.20,0:15:11.28,dialogue,,0,0,0,,The relevant item is here.
+Dialogue: 0,0:15:11.37,0:15:13.24,dialogue,,0,0,0,,It's over there, over there.
+Dialogue: 0,0:15:13.53,0:15:14.79,dialogue,,0,0,0,,You idiot!
+Dialogue: 0,0:15:15.49,0:15:18.12,dialogue,,0,0,0,,This is an Explosive\NOrdinance Disposal scene.
+Dialogue: 0,0:15:18.21,0:15:20.17,dialogue,,0,0,0,,Smoking is absolutely prohibited!
+Dialogue: 0,0:15:20.54,0:15:21.83,dialogue,,0,0,0,,I'm sorry.
+Dialogue: 0,0:15:23.54,0:15:27.92,dialogue,,0,0,0,,Civilians sometimes\Nget in the way of the mission.
+Dialogue: 0,0:15:28.01,0:15:31.34,dialogue,,0,0,0,,At times, it's necessary to scold them
+Dialogue: 0,0:15:31.43,0:15:32.93,dialogue,,0,0,0,,a little harshly.
+Dialogue: 0,0:15:33.51,0:15:36.14,dialogue,,0,0,0,,But it's also necessary\Nto care for them afterwards.
+Dialogue: 0,0:15:36.64,0:15:38.64,dialogue,,0,0,0,,I'm sorry for hitting you.
+Dialogue: 0,0:15:38.73,0:15:40.56,dialogue,,0,0,0,,But after I'm done with my work,
+Dialogue: 0,0:15:40.64,0:15:43.15,dialogue,,0,0,0,,you can smoke as much as you want.
+Dialogue: 0,0:15:46.98,0:15:48.69,dialogue,,0,0,0,,But you're smoking too!
+Dialogue: 0,0:15:49.36,0:15:51.70,dialogue,,0,0,0,,That's enough, deal with that bomb now.
+Dialogue: 0,0:15:55.70,0:15:59.04,dialogue,,0,0,0,,Is it confirmed to be an unexploded bomb?
+Dialogue: 0,0:16:00.50,0:16:03.04,dialogue,,0,0,0,,Yes, and it's quite lethal.
+Dialogue: 0,0:16:03.46,0:16:05.21,dialogue,,0,0,0,,How can something like that be here?
+Dialogue: 0,0:16:05.29,0:16:06.71,dialogue,,0,0,0,,I heard all about it.
+Dialogue: 0,0:16:06.80,0:16:09.21,dialogue,,0,0,0,,Many have been found\Nin this area recently.
+Dialogue: 0,0:16:09.30,0:16:13.51,dialogue,,0,0,0,,I accidentally blew one up\Na few days ago too.
+Dialogue: 0,0:16:16.26,0:16:18.72,dialogue,,0,0,0,,No, no one's talking about yours!
+Dialogue: 0,0:16:19.43,0:16:21.77,dialogue,,0,0,0,,Let's go back to the bar\Nand continue to come up with a plan.
+Dialogue: 0,0:16:21.85,0:16:23.69,dialogue,,0,0,0,,No, there's no bar here,
+Dialogue: 0,0:16:23.77,0:16:25.15,dialogue,,0,0,0,,only a student cafeteria.
+Dialogue: 0,0:16:25.23,0:16:26.15,dialogue,,0,0,0,,Let's just go there.
+Dialogue: 0,0:16:27.23,0:16:29.44,dialogue,,0,0,0,,The counter somehow feels like a bar.
+Dialogue: 0,0:16:29.53,0:16:32.32,dialogue,,0,0,0,,What a stretch!\NAnd please get to work already!
+Dialogue: 0,0:16:32.74,0:16:35.24,dialogue,,0,0,0,,By the way, speaking of\Nthe Explosive Ordinance Disposal unit,
+Dialogue: 0,0:16:35.32,0:16:37.83,dialogue,,0,0,0,,don't you usually have\Na super awesome armored vehicle?
+Dialogue: 0,0:16:37.91,0:16:39.24,dialogue,,0,0,0,,Don't you have that today?
+Dialogue: 0,0:16:39.95,0:16:42.92,dialogue,,0,0,0,,Unfortunately, all the vehicles\Nare at other scenes.
+Dialogue: 0,0:16:43.29,0:16:45.17,dialogue,,0,0,0,,Are there bombs elsewhere besides here?
+Dialogue: 0,0:16:45.71,0:16:49.38,dialogue,,0,0,0,,No, they were sent to a photo shoot\Nfor a certain magazine.
+Dialogue: 0,0:16:49.46,0:16:51.01,dialogue,,0,0,0,,There are none left.
+Dialogue: 0,0:16:51.09,0:16:52.09,dialogue,,0,0,0,,They actually went to a photo shoot?
+Dialogue: 0,0:16:52.17,0:16:53.01,dialogue,,0,0,0,,Anyway, how can we deal
+Dialogue: 0,0:16:53.09,0:16:55.22,dialogue,,0,0,0,,with a bomb without a special car?
+Dialogue: 0,0:16:55.55,0:16:57.18,dialogue,,0,0,0,,Don't worry.
+Dialogue: 0,0:16:57.26,0:17:00.31,dialogue,,0,0,0,,Heiji doesn't just stop explosions.
+Dialogue: 0,0:17:00.39,0:17:02.73,dialogue,,0,0,0,,Sometimes, he only arrives\Nafter the explosion.
+Dialogue: 0,0:17:02.81,0:17:04.90,dialogue,,0,0,0,,So he didn't make it in time!
+Dialogue: 0,0:17:05.52,0:17:09.02,dialogue,,0,0,0,,It's okay. I've got the knowledge\Nall locked down.
+Dialogue: 0,0:17:09.11,0:17:12.95,dialogue,,0,0,0,,Cooling down a bomb reduces\Nits risk of exploding.
+Dialogue: 0,0:17:13.03,0:17:16.20,dialogue,,0,0,0,,We just need to follow the same procedure\Nand send it to a safe place.
+Dialogue: 0,0:17:16.62,0:17:17.57,dialogue,,0,0,0,,You're right.
+Dialogue: 0,0:17:17.66,0:17:20.79,dialogue,,0,0,0,,It takes time for a bomb to reactivate\Nafter cooling down.
+Dialogue: 0,0:17:20.87,0:17:23.25,dialogue,,0,0,0,,That sounds exactly like something\Nfrom that kind of context.
+Dialogue: 0,0:17:23.87,0:17:26.88,dialogue,,0,0,0,,Haji, go to the store and get\Nas many cooling patches as you can!
+Dialogue: 0,0:17:26.96,0:17:27.79,dialogue,,0,0,0,,Yes, sir!
+Dialogue: 0,0:17:27.88,0:17:30.80,dialogue,,0,0,0,,No, even a layman would know\Nthat cooling patches won't work!
+Dialogue: 0,0:17:30.88,0:17:32.34,dialogue,,0,0,0,,Then we'll use fever relief patches!
+Dialogue: 0,0:17:32.42,0:17:33.59,dialogue,,0,0,0,,Stop thinking about patches!
+Dialogue: 0,0:17:33.67,0:17:35.09,dialogue,,0,0,0,,Then let's use my lube!
+Dialogue: 0,0:17:35.18,0:17:36.30,dialogue,,0,0,0,,Hey, you!
+Dialogue: 0,0:17:37.97,0:17:39.76,dialogue,,0,0,0,,I thought I'd go for a cooling effect.
+Dialogue: 0,0:17:39.85,0:17:43.60,dialogue,,0,0,0,,This is definitely more fitting\Nthan patches. My apologies.
+Dialogue: 0,0:17:43.68,0:17:45.10,dialogue,,0,0,0,,You jerk!
+Dialogue: 0,0:17:45.52,0:17:46.98,dialogue,,0,0,0,,Please stop!
+Dialogue: 0,0:17:47.06,0:17:49.11,dialogue,,0,0,0,,You're in front of an unexploded bomb!
+Dialogue: 0,0:17:49.19,0:17:51.11,dialogue,,0,0,0,,Unexploded bombs are dangerous indeed.
+Dialogue: 0,0:17:51.19,0:17:54.49,dialogue,,0,0,0,,Three days ago,\NI accidentally blew one up too.
+Dialogue: 0,0:17:57.11,0:17:59.41,dialogue,,0,0,0,,- You too?\N- Camus…
+Dialogue: 0,0:18:00.20,0:18:03.33,dialogue,,0,0,0,,In that case, we have no choice\Nbut to transport that bomb out of here.
+Dialogue: 0,0:18:03.66,0:18:05.75,dialogue,,0,0,0,,So, who among you wants…
+Dialogue: 0,0:18:05.83,0:18:06.67,dialogue,,0,0,0,,Hey.
+Dialogue: 0,0:18:06.75,0:18:08.79,dialogue,,0,0,0,,Don't push it onto our students.
+Dialogue: 0,0:18:08.88,0:18:11.50,dialogue,,0,0,0,,Get another Explosive Ordinance\NDisposal unit! We're replacing you!
+Dialogue: 0,0:18:11.59,0:18:13.21,dialogue,,0,0,0,,This is so insulting.
+Dialogue: 0,0:18:13.30,0:18:15.84,dialogue,,0,0,0,,Since I joined this industry
+Dialogue: 0,0:18:15.92,0:18:18.43,dialogue,,0,0,0,,until today,
+Dialogue: 0,0:18:18.51,0:18:20.80,dialogue,,0,0,0,,I've never gotten replaced!
+Dialogue: 0,0:18:20.89,0:18:22.64,dialogue,,0,0,0,,- No, your character setting has changed!\N- No, your character setting has changed!
+Dialogue: 0,0:18:22.72,0:18:25.02,dialogue,,0,0,0,,You're not even a fake tough guy anymore!
+Dialogue: 0,0:18:25.10,0:18:26.77,dialogue,,0,0,0,,No, Sadaharu!
+Dialogue: 0,0:18:27.52,0:18:29.27,dialogue,,0,0,0,,Come back, Sadaharu!
+Dialogue: 0,0:18:31.48,0:18:32.86,dialogue,,0,0,0,,Sadaharu!
+Dialogue: 0,0:18:32.94,0:18:34.40,dialogue,,0,0,0,,Don't shake it…
+Dialogue: 0,0:18:35.40,0:18:36.49,dialogue,,0,0,0,,- It's going to explode!\N- It's going to explode!
+Dialogue: 0,0:18:36.57,0:18:39.24,dialogue,,0,0,0,,I want to live…
+Dialogue: 0,0:18:53.84,0:18:54.84,dialogue,,0,0,0,,What?
+Dialogue: 0,0:18:57.26,0:18:58.43,dialogue,,0,0,0,,Hey.
+Dialogue: 0,0:18:58.51,0:19:00.34,dialogue,,0,0,0,,That's not actually a bomb, is it?
+Dialogue: 0,0:19:00.43,0:19:02.43,dialogue,,0,0,0,,Is it some kind of container?
+Dialogue: 0,0:19:02.51,0:19:03.97,dialogue,,0,0,0,,What the heck, stupid officer?
+Dialogue: 0,0:19:04.39,0:19:05.56,dialogue,,0,0,0,,How unexpected.
+Dialogue: 0,0:19:05.64,0:19:08.64,dialogue,,0,0,0,,What I thought was a bomb is actually not.
+Dialogue: 0,0:19:08.73,0:19:09.65,dialogue,,0,0,0,,However,
+Dialogue: 0,0:19:09.73,0:19:12.27,dialogue,,0,0,0,,even experts make mistakes.
+Dialogue: 0,0:19:12.36,0:19:15.98,dialogue,,0,0,0,,That's what makes this job fun.
+Dialogue: 0,0:19:16.65,0:19:18.57,dialogue,,0,0,0,,You're just making excuses!
+Dialogue: 0,0:19:21.20,0:19:22.57,dialogue,,0,0,0,,Goodbye, everyone!
+Dialogue: 0,0:19:22.66,0:19:23.66,dialogue,,0,0,0,,Inspector!
+Dialogue: 0,0:19:23.74,0:19:24.58,dialogue,,0,0,0,,Darn it.
+Dialogue: 0,0:19:25.70,0:19:27.12,dialogue,,0,0,0,,There seems to be a paper inside.
+Dialogue: 0,0:19:27.20,0:19:29.46,dialogue,,0,0,0,,This time, it's surely\Na treasure map of the buried gold!
+Dialogue: 0,0:19:29.54,0:19:30.83,dialogue,,0,0,0,,It looks like a letter.
+Dialogue: 0,0:19:30.92,0:19:32.08,dialogue,,0,0,0,,A letter?
+Dialogue: 0,0:19:32.17,0:19:33.29,dialogue,,0,0,0,,Well…
+Dialogue: 0,0:19:33.75,0:19:35.25,dialogue,,0,0,0,,"Because I'm not good with words,
+Dialogue: 0,0:19:35.34,0:19:38.92,dialogue,,0,0,0,,this is the only way\NI can express my feelings for you."
+Dialogue: 0,0:19:39.01,0:19:41.80,dialogue,,0,0,0,,"Just by looking at you\Nfrom afar each time,
+Dialogue: 0,0:19:41.89,0:19:44.97,dialogue,,0,0,0,,I become like a baby who can't speak."
+Dialogue: 0,0:19:45.06,0:19:47.39,dialogue,,0,0,0,,"I can't say anything."
+Dialogue: 0,0:19:48.52,0:19:50.19,dialogue,,0,0,0,,This is a love letter.
+Dialogue: 0,0:19:50.27,0:19:52.94,dialogue,,0,0,0,,What an awkward letter. Who wrote this?
+Dialogue: 0,0:19:53.69,0:19:57.11,dialogue,,0,0,0,,"From the man who's had\Na slight fever since he met you."
+Dialogue: 0,0:19:57.19,0:19:59.24,dialogue,,0,0,0,,This is a time capsule.
+Dialogue: 0,0:20:00.11,0:20:03.32,dialogue,,0,0,0,,The love letter I couldn't give out\Nwas placed in here
+Dialogue: 0,0:20:03.41,0:20:06.24,dialogue,,0,0,0,,to preserve memories from school days.
+Dialogue: 0,0:20:07.54,0:20:10.33,dialogue,,0,0,0,,This male student "loverboy" is…
+Dialogue: 0,0:20:11.79,0:20:14.46,dialogue,,0,0,0,,There you are, Sakata.
+Dialogue: 0,0:20:14.54,0:20:16.88,dialogue,,0,0,0,,Your classroom is all sticky.
+Dialogue: 0,0:20:18.59,0:20:20.88,dialogue,,0,0,0,,You can't just take that out!
+Dialogue: 0,0:20:20.97,0:20:23.05,dialogue,,0,0,0,,That's the time capsule I buried!
+Dialogue: 0,0:20:23.14,0:20:26.35,dialogue,,0,0,0,,- Seriously?\N- Did you write this, Mr. Hata?
+Dialogue: 0,0:20:27.18,0:20:29.18,dialogue,,0,0,0,,I did write it.
+Dialogue: 0,0:20:29.27,0:20:30.73,dialogue,,0,0,0,,but I didn't have the courage
+Dialogue: 0,0:20:30.81,0:20:32.56,dialogue,,0,0,0,,to give it to her.
+Dialogue: 0,0:20:33.27,0:20:35.15,dialogue,,0,0,0,,I was moved for nothing.
+Dialogue: 0,0:20:35.23,0:20:37.32,dialogue,,0,0,0,,What is Hata so shy about?
+Dialogue: 0,0:20:37.40,0:20:40.07,dialogue,,0,0,0,,How does someone who looks like\Na footballfish dare to say that?
+Dialogue: 0,0:20:40.15,0:20:41.49,dialogue,,0,0,0,,How is he like that "loverboy"?
+Dialogue: 0,0:20:41.57,0:20:43.16,dialogue,,0,0,0,,Are you demons?
+Dialogue: 0,0:20:43.78,0:20:44.62,dialogue,,0,0,0,,Anyway,
+Dialogue: 0,0:20:44.70,0:20:48.24,dialogue,,0,0,0,,help me bury that time capsule again.
+Dialogue: 0,0:20:48.33,0:20:49.91,dialogue,,0,0,0,,It's a precious memory of mine.
+Dialogue: 0,0:20:50.00,0:20:50.83,dialogue,,0,0,0,,Sir!
+Dialogue: 0,0:20:50.91,0:20:53.67,dialogue,,0,0,0,,Sadaharu dug up another time capsule!
+Dialogue: 0,0:20:53.92,0:20:57.04,dialogue,,0,0,0,,Hey, how many are buried here?
+Dialogue: 0,0:20:57.13,0:20:59.51,dialogue,,0,0,0,,Whose is it this time? Let's open it.
+Dialogue: 0,0:20:59.92,0:21:01.63,dialogue,,0,0,0,,No, sir.
+Dialogue: 0,0:21:01.72,0:21:04.22,dialogue,,0,0,0,,A time capsule should be opened\Nby the person who buried it.
+Dialogue: 0,0:21:04.30,0:21:06.35,dialogue,,0,0,0,,- The lid is too tight.\N- You must pull that part, right?
+Dialogue: 0,0:21:06.43,0:21:09.01,dialogue,,0,0,0,,- I can't open it at all.\N- Does it say
+Dialogue: 0,0:21:09.10,0:21:11.23,dialogue,,0,0,0,,- Are you listening?\N- how to open it?
+Dialogue: 0,0:21:12.43,0:21:14.65,dialogue,,0,0,0,,It's a bit rusty. I can't read it.
+Dialogue: 0,0:21:14.73,0:21:16.94,dialogue,,0,0,0,,But it says "Military" here.
+Dialogue: 0,0:21:26.57,0:21:28.83,dialogue,,0,0,0,,We're lucky to be alive.
+Dialogue: 0,0:21:29.58,0:21:31.87,dialogue,,0,0,0,,That industry rule saved us.
+Dialogue: 0,0:21:31.95,0:21:35.50,dialogue,,0,0,0,,"No one dies from an explosion\Nin a comedy anime."
+Dialogue: 0,0:21:35.58,0:21:37.00,dialogue,,0,0,0,,You guys.
+Dialogue: 0,0:21:37.08,0:21:40.00,dialogue,,0,0,0,,The gym's all blown up. What now?
+Dialogue: 0,0:21:40.09,0:21:41.76,dialogue,,0,0,0,,Just consider it part of the Big Cleaning.
+Dialogue: 0,0:21:41.84,0:21:44.80,dialogue,,0,0,0,,As if! This is a huge deficit!
+Dialogue: 0,0:21:44.88,0:21:46.13,dialogue,,0,0,0,,Hey, say something too!
+Dialogue: 0,0:21:46.22,0:21:48.55,dialogue,,0,0,0,,Well, Principal, I think someone's inside.
+Dialogue: 0,0:21:49.64,0:21:50.72,dialogue,,0,0,0,,Nurse.
+Dialogue: 0,0:21:50.81,0:21:52.60,dialogue,,0,0,0,,Give me Camus on the rocks.
+Dialogue: 0,0:21:54.18,0:21:57.02,dialogue,,0,0,0,,- Wait, are you injured too?\N- Wait, are you injured too?

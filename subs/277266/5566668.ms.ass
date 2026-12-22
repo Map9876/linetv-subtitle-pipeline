@@ -1,0 +1,413 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+PlayDepth: 0
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: 对话字,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 定位用777,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,10,10,10,1
+Style: tuong dong,Noto Sans,120,&H004B8C81,&H000000FF,&H0041685B,&H00000000,-1,0,0,0,100,100,0,0,1,4,2,2,10,120,10,1
+Style: 对白字,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:55.32,0:01:00.37,4-normal,,0,0,0,超框,{\bord2\fad(1050,0)\fs80\b1\c&H16FFFB&\3c&H1D4947&\pos(1266,374.4)}Banished from {\bord1\fad(1050,0)\fs80\b1\pos(1278,256)\c&H1B1915&\3c&H1B1915&}the Hero's Party
+Dialogue: 0,0:00:55.32,0:01:00.37,4-normal,,0,0,0,超框,{\3a&H15&\bord6\fad(1050,0)\fs80\b1\c&H16FFFB&\3c&HFDF7EF&\pos(1266,374.4)}Banished from the Hero's Party
+Dialogue: 1,0:00:55.32,0:01:00.37,4-normal,,0,0,0,超框,{\bord1\fad(1050,0)\fs80\b1\c&H1B1915&\3c&H1B1915&\pos(1266,434.4)}I Decided to Live a Quiet Life
+Dialogue: 0,0:00:55.32,0:01:00.37,4-normal,,0,0,0,超框,{\3a&H15&\bord6\fad(1050,0)\fs80\b1\c&H16FFFB&\3c&HFDF7EF&\pos(1266,434.4)}I Decided to Live a Quiet Life
+Dialogue: 1,0:00:55.32,0:01:00.37,4-normal,,0,0,0,,{\bord2\fad(1050,0)\fs80\b1\c&H16FFFB&\3c&H1D4947&\pos(1266,494.4)}in the{\bord1\fad(1050,0)\fs80\b1\pos(1278,376)\c&H1B1915&\3c&H1B1915&} Countryside
+Dialogue: 0,0:00:55.32,0:01:00.37,4-normal,,0,0,0,,{\3a&H15&\bord6\fad(1050,0)\fs80\b1\c&H16FFFB&\3c&HFDF7EF&\pos(1266,494.4)}in the Countryside
+Dialogue: 0,0:02:13.07,0:02:19.49,5-normal,,0,0,0,,{\bord2\fad(900,900)\fs100\b1\3a&H45&\c&HFBFEFC&\3c&H1AB69F&\pos(475.371,840.8)}Hero{\bord2\fad(900,900)\fs100\b1\3a&H45&\c&H08FCF9&\3c&H1AB69F&\pos(475.371,840.8)} Berkumpul{\bord2\fad(900,900)\fs100\b1\3a&H45&\c&HFBFEFC&\3c&H1AB69F&\pos(475.371,840.8)} Di Zoltan
+Dialogue: 0,0:08:26.23,0:08:28.77,对话字,,0,0,0,补,(Farmasi Red dan Rit)
+Dialogue: 0,0:00:01.41,0:00:02.39,对话字,,0,0,0,,Terima kasih!
+Dialogue: 0,0:00:03.05,0:00:05.15,对话字,,0,0,0,,Rit dah beritahu saya tentang\Nperkara semalam.
+Dialogue: 0,0:00:06.30,0:00:08.37,对话字,,0,0,0,,Awak tak perlu berterima kasih\Nkepada saya.
+Dialogue: 0,0:00:08.37,0:00:12.34,对话字,,0,0,0,,Saya anggap Puan Ruti sebagai kawan saya.
+Dialogue: 0,0:00:12.34,0:00:14.32,对话字,,0,0,0,,Itulah yang saya cakap.
+Dialogue: 0,0:00:14.73,0:00:18.16,对话字,,0,0,0,,Terima kasih kerana jadi kawan Ruti.
+Dialogue: 0,0:00:19.20,0:00:20.56,对话字,,0,0,0,,Kalau itu benar,
+Dialogue: 0,0:00:20.56,0:00:26.19,对话字,,0,0,0,,sepatutnya Puan Ruti beritahu awak,\NEncik Gideon, bukan, Encik Red.
+Dialogue: 0,0:00:26.19,0:00:29.25,对话字,,0,0,0,,Namun, macam susah untuk dia sekarang.
+Dialogue: 0,0:00:29.25,0:00:31.38,对话字,,0,0,0,,Tak apa.
+Dialogue: 0,0:00:31.38,0:00:35.07,对话字,,0,0,0,,Kami juga perasan Ruti dah berbeza sikit.
+Dialogue: 0,0:00:35.07,0:00:41.02,对话字,,0,0,0,,Saya akan mempercayai awak dan\Nberitahu awak semua yang saya tahu.
+Dialogue: 0,0:02:13.32,0:02:15.75,对话字,,0,0,960,,Tak sangka iblis kontrak membuat
+Dialogue: 0,0:02:15.76,0:02:17.82,对话字,,0,0,960,,perjanjian dengan Ruti.
+Dialogue: 0,0:02:18.55,0:02:19.93,对话字,,0,0,960,,the Divine Blessing of the Demon,
+Dialogue: 0,0:02:19.93,0:02:21.62,对话字,,0,0,0,,Kalau dia terus guna Rahmat Ilahi Iblis,
+Dialogue: 0,0:02:21.62,0:02:24.12,对话字,,0,0,0,,adakah Ruti akan ketagih juga?
+Dialogue: 0,0:02:24.53,0:02:27.27,对话字,,0,0,0,,Selagi rintangan sepenuh Hero\Nmasih efektif,
+Dialogue: 0,0:02:27.27,0:02:28.76,对话字,,0,0,0,,dia sepatutnya tidak akan ada apa-apa.
+Dialogue: 0,0:02:28.76,0:02:32.46,对话字,,0,0,0,,Namun, ubat itu akan melemahkan\NRahmat Ilahi awak.
+Dialogue: 0,0:02:32.46,0:02:35.86,对话字,,0,0,0,,Jadi, kalau Rahmat Ilahi dia\Nmelemah sehingga tahap rintangannya
+Dialogue: 0,0:02:35.86,0:02:38.67,对话字,,0,0,0,,tak efektif lagi,\Ndia mungkin jadi ketagih?
+Dialogue: 0,0:02:39.30,0:02:41.14,对话字,,0,0,0,,Saya rasa itu berkemungkinan besar.
+Dialogue: 0,0:02:41.69,0:02:44.89,对话字,,0,0,0,,Bagaimanapun, mari kita bincang\Ndengan Godwin.
+Dialogue: 0,0:02:44.89,0:02:46.89,对话字,,0,0,0,,Dia di runtuhan bunian purba, kan?
+Dialogue: 0,0:02:46.89,0:02:49.52,对话字,,0,0,0,,Ya...
+Dialogue: 0,0:02:51.77,0:02:56.78,对话字,,0,0,0,,Adakah awak marah kepada Puan Ruti\Nkerana melepaskan Godwin dari penjara?
+Dialogue: 0,0:02:58.14,0:03:01.54,对话字,,0,0,0,,Tiada mangsa untuk kali ini.
+Dialogue: 0,0:03:01.54,0:03:04.56,对话字,,0,0,0,,Saya tak tahu sama ada itu betul,
+Dialogue: 0,0:03:04.56,0:03:06.79,对话字,,0,0,0,,tapi saya tidak sesuai\Nmemberi sebarang kritikan.
+Dialogue: 0,0:03:07.87,0:03:11.22,对话字,,0,0,0,,Sila pasti beritahu Puan Ruti tentang ini!
+Dialogue: 0,0:03:11.22,0:03:15.04,对话字,,0,0,0,,Saya rasa dia takut diketahui oleh awak.
+Dialogue: 0,0:03:15.41,0:03:16.55,对话字,,0,0,0,,Baik!
+Dialogue: 0,0:03:16.55,0:03:22.16,对话字,,0,0,0,,Saya juga nak pergi ke pelabuhan dan beli\Nalat alkimia yang diminta oleh Godwin.
+Dialogue: 0,0:03:22.16,0:03:25.62,对话字,,0,0,0,,Ini adalah perhentian terakhir\Nuntuk kapal kargo,.
+Dialogue: 0,0:03:25.62,0:03:28.52,对话字,,0,0,0,,Saya tak tahu sama ada mereka ada apa\Nyang awak cari, tapi saya akan pergi.
+Dialogue: 0,0:03:28.52,0:03:32.31,对话字,,0,0,0,,Kalau begitu, kami akan pinjam Naga Darat\Ndan bertolak.
+Dialogue: 0,0:03:32.77,0:03:33.91,对话字,,0,0,0,,Baik.
+Dialogue: 0,0:03:33.91,0:03:35.48,对话字,,0,0,0,,Saya akan mengejar awak tak lama lagi.
+Dialogue: 0,0:03:36.94,0:03:38.94,对话字,,0,0,0,,Pelabuhan yang buruk ini.
+Dialogue: 0,0:03:39.28,0:03:43.71,对话字,,0,0,0,,Adakah awak pasti tiada orang\Nmengenali saya dengan memakai ini?
+Dialogue: 0,0:03:43.71,0:03:47.96,对话字,,0,0,0,,Pembalut itu mempunyai jampi gangguan.
+Dialogue: 0,0:03:47.96,0:03:49.91,对话字,,0,0,0,,Awak perlu bersabar dengan itu untuk sekarang.
+Dialogue: 0,0:03:49.91,0:03:52.18,对话字,,0,0,0,,Mari kita cari penginapan di sini.
+Dialogue: 0,0:03:52.18,0:03:54.08,对话字,,0,0,0,,Maklumat berkumpul di pelabuhan.
+Dialogue: 0,0:03:54.08,0:03:57.63,对话字,,0,0,0,,Saya tidak akan tinggal di\Ntempat kotor seperti ini.
+Dialogue: 0,0:03:57.63,0:04:00.00,对话字,,0,0,0,,Pusat itu kelihatan lebih baik,
+Dialogue: 0,0:04:00.00,0:04:01.84,对话字,,0,0,0,,mari kita cari penginapan di sana.
+Dialogue: 0,0:04:16.56,0:04:17.41,对话字,,0,0,0,,Itulah.
+Dialogue: 0,0:04:17.41,0:04:18.69,对话字,,0,0,0,,Gideon!
+Dialogue: 0,0:04:20.16,0:04:21.65,对话字,,0,0,0,,Danan!
+Dialogue: 0,0:04:21.65,0:04:23.40,对话字,,0,0,0,,Betulkah awak?
+Dialogue: 0,0:04:23.40,0:04:26.63,对话字,,0,0,0,,Saya gembira kerana dapat berjumpa\Ndengan awak lagi, kawan saya!
+Dialogue: 0,0:04:31.06,0:04:32.68,对话字,,0,0,0,,Ini memang sedap!
+Dialogue: 0,0:04:32.68,0:04:35.08,对话字,,0,0,0,,Semua pun awak cakap begitu.
+Dialogue: 0,0:04:35.46,0:04:36.74,对话字,,0,0,0,,Bukan!
+Dialogue: 0,0:04:36.74,0:04:43.47,对话字,,0,0,0,,Saya hanya makan masakan Ares yang\Nmenjijikkan sejak awak meninggalkan parti!
+Dialogue: 0,0:04:43.47,0:04:46.34,对话字,,0,0,0,,Jadi, kenapa awak meninggalkan parti?
+Dialogue: 0,0:04:46.34,0:04:48.05,对话字,,0,0,0,,Ares dah beritahu awak, kan?
+Dialogue: 0,0:04:48.84,0:04:51.75,对话字,,0,0,0,,Saya tak mampu mengikut rentak pertempuran lagi.
+Dialogue: 0,0:04:51.75,0:04:53.18,对话字,,0,0,0,,Itu tak betul!
+Dialogue: 0,0:04:53.18,0:04:56.13,对话字,,0,0,0,,Saya faham sepenuhnya selepas awak pergi.
+Dialogue: 0,0:04:56.13,0:04:58.40,对话字,,0,0,0,,Gideon, awak kuat.
+Dialogue: 0,0:04:58.93,0:05:01.68,对话字,,0,0,0,,Walaupun berlawan dengan\Norang yang lebih kuat daripada awak,
+Dialogue: 0,0:05:01.68,0:05:03.94,对话字,,0,0,0,,awak dapat membuat keputusan\Ndengan tenang.
+Dialogue: 0,0:05:04.81,0:05:08.14,对话字,,0,0,0,,Awak tahu untuk bertindak efektif\Ndalam pertempuran
+Dialogue: 0,0:05:08.14,0:05:10.28,对话字,,0,0,0,,walaupun tiada senjata atau sihir.
+Dialogue: 0,0:05:10.28,0:05:12.72,对话字,,0,0,0,,Awak memang seorang yang kuat,
+Dialogue: 0,0:05:12.72,0:05:14.22,对话字,,0,0,0,,dan kami perlu awak dalam pengembaraan kami.
+Dialogue: 0,0:05:14.22,0:05:15.84,对话字,,0,0,0,,Minta maaf,
+Dialogue: 0,0:05:15.84,0:05:19.02,对话字,,0,0,0,,saya dah jumpa tempat yang\Nsesuai dengan saya.
+Dialogue: 0,0:05:20.07,0:05:22.05,对话字,,0,0,0,,Saya tak boleh pergi bersama awak.
+Dialogue: 0,0:05:27.83,0:05:29.20,对话字,,0,0,0,,Rupa-rupanya begitu.
+Dialogue: 0,0:05:29.20,0:05:32.06,对话字,,0,0,0,,Jadi awak menghentikan\Nperjalanan awak sendiri.
+Dialogue: 0,0:05:32.45,0:05:33.46,对话字,,0,0,0,,Ya!
+Dialogue: 0,0:05:34.39,0:05:39.26,对话字,,0,0,0,,Sekurang-kurangnya tunjukkan saya apa\Nawak lakukan di Zoltan sekarang.
+Dialogue: 0,0:05:39.26,0:05:41.44,对话字,,0,0,0,,Saya perlu memikirkan apa yang\Nperlu dilakukan selepas itu.
+Dialogue: 0,0:05:41.44,0:05:46.26,对话字,,0,0,0,,Saya tak kisah itu,\Ntapi ada masalah lain.
+Dialogue: 0,0:05:46.26,0:05:47.32,对话字,,0,0,0,,Masalah?
+Dialogue: 0,0:05:47.89,0:05:49.32,对话字,,0,0,0,,Ruti di sini.
+Dialogue: 0,0:05:53.39,0:05:55.33,对话字,,0,0,0,,Dia sedang bergelut\Ndengan Rahmat Ilahinya?
+Dialogue: 0,0:05:55.33,0:05:57.76,对话字,,0,0,0,,Saya tak faham itu.
+Dialogue: 0,0:05:58.83,0:06:00.44,对话字,,0,0,0,,Saya tak faham,
+Dialogue: 0,0:06:00.44,0:06:03.99,对话字,,0,0,0,,tapi sekurang-kurangnya saya tahu\Nsaya tak faham apa-apa!
+Dialogue: 0,0:06:03.99,0:06:06.55,对话字,,0,0,0,,Saya cuma pandai berlawan!
+Dialogue: 0,0:06:06.55,0:06:08.66,对话字,,0,0,0,,Awak memang riang.
+Dialogue: 0,0:06:08.66,0:06:12.93,对话字,,0,0,0,,Saya akan berlawan untuk apa-apa kehendak Hero.
+Dialogue: 0,0:06:13.37,0:06:16.69,对话字,,0,0,0,,Kalau Hero memutuskan dia mahu berhenti,
+Dialogue: 0,0:06:16.69,0:06:18.94,对话字,,0,0,0,,saya akan menangani masalah itu.
+Dialogue: 0,0:06:18.94,0:06:23.57,对话字,,0,0,0,,Selepas ada keputusan,\Ndah tiada masa untuk bermain-main!
+Dialogue: 0,0:06:23.57,0:06:25.27,对话字,,0,0,0,,Mari kita pergi, Gideon!
+Dialogue: 0,0:06:25.27,0:06:28.15,对话字,,0,0,0,,Tujuan kita adalah untuk membantu Hero!
+Dialogue: 0,0:06:28.15,0:06:29.37,对话字,,0,0,0,,Tunggu sekejap!
+Dialogue: 0,0:06:29.37,0:06:31.06,对话字,,0,0,0,,Saya masih nak bersembang\Ndengan awak lagi.
+Dialogue: 0,0:06:31.06,0:06:33.33,对话字,,0,0,0,,Kita boleh bersembang sambil berjalan!
+Dialogue: 0,0:06:33.33,0:06:35.83,对话字,,0,0,0,,Saya pasti itu bukan\Nperkara penting jika ia mengenai saya!
+Dialogue: 0,0:06:35.83,0:06:39.02,对话字,,0,0,0,,Kehilangan tangan kanan awak\Nadalah perkara penting!
+Dialogue: 0,0:06:40.89,0:06:42.38,对话字,,0,0,0,,Bukankah kita patut mengikuti mereka?
+Dialogue: 0,0:06:50.46,0:06:51.76,对话字,,0,0,0,,Saya di sini.
+Dialogue: 0,0:06:52.08,0:06:53.26,对话字,,0,0,0,,Danan?
+Dialogue: 0,0:06:56.29,0:06:59.02,对话字,,0,0,0,,Kenapa awak di sini?
+Dialogue: 0,0:06:59.02,0:07:01.65,对话字,,0,0,0,,Saya nak jumpa Gideon.
+Dialogue: 0,0:07:02.14,0:07:03.45,对话字,,0,0,0,,Gideon di sini?
+Dialogue: 0,0:07:03.45,0:07:04.02,对话字,,0,0,0,,Ya.
+Dialogue: 0,0:07:04.47,0:07:06.43,对话字,,0,0,0,,Rasanya, dia ada sebuah farmasi.
+Dialogue: 0,0:07:06.43,0:07:09.37,对话字,,0,0,0,,Jadi, mana Hero?
+Dialogue: 0,0:07:09.37,0:07:10.90,对话字,,0,0,0,,Dia tiada di sini.
+Dialogue: 0,0:07:10.90,0:07:12.66,对话字,,0,0,0,,Apa yang awak cakap?
+Dialogue: 0,0:07:12.66,0:07:15.76,对话字,,0,0,0,,Saya tak mahu beritahu awak tentang ini.
+Dialogue: 0,0:07:15.76,0:07:19.00,对话字,,0,0,0,,Gideon nak tinggal di sini.
+Dialogue: 0,0:07:19.47,0:07:23.71,对话字,,0,0,0,,Adakah awak masih ingat Loggervia Rizlet?
+Dialogue: 0,0:07:23.71,0:07:26.70,对话字,,0,0,0,,Dia tinggal bersama puteri itu sekarang.
+Dialogue: 0,0:07:27.41,0:07:32.47,对话字,,0,0,0,,Dia melarikan diri untuk hidup aman\Nmanakala saya masih berjuang,
+Dialogue: 0,0:07:32.47,0:07:35.05,对话字,,0,0,0,,dan dia nak kahwin dengan\Nkerabat diraja sekarang?
+Dialogue: 0,0:07:35.05,0:07:36.81,对话字,,0,0,0,,Lelaki yang keji.
+Dialogue: 0,0:07:36.81,0:07:42.78,对话字,,0,0,0,,Tak berguna kalau Hero mahu\Nbawa balik Gideon.
+Dialogue: 0,0:07:43.68,0:07:47.44,对话字,,0,0,0,,Dia tak tahu mana Gideon, kan?
+Dialogue: 0,0:07:49.08,0:07:50.55,对话字,,0,0,0,,Rupa-rupanya begitu!
+Dialogue: 0,0:07:50.55,0:07:55.20,对话字,,0,0,0,,Ruti tahu Gideon di sini kerana iblis itu.
+Dialogue: 0,0:07:55.85,0:07:58.38,对话字,,0,0,0,,Bawa saya ke kedai Gideon.
+Dialogue: 0,0:07:58.38,0:07:59.80,对话字,,0,0,0,,Saya tak kisah,
+Dialogue: 0,0:07:59.80,0:08:01.08,对话字,,0,0,0,,tapi apa awak nak buat?
+Dialogue: 0,0:08:01.08,0:08:05.58,对话字,,0,0,0,,Saya akan berjumpa dengannya dan\Nmenghapuskannya di depan Ruti!
+Dialogue: 0,0:08:05.58,0:08:08.21,对话字,,0,0,0,,Saya tak rasa dia akan\Nmelakukan seperti yang awak katakan.
+Dialogue: 0,0:08:08.21,0:08:10.88,对话字,,0,0,0,,Saya akan guna kekerasan kalau perlu.
+Dialogue: 0,0:08:10.88,0:08:14.09,对话字,,0,0,0,,Mana kedainya?
+Dialogue: 0,0:08:15.83,0:08:17.05,对话字,,0,0,0,,Saya akan bawa awak ke sana.
+Dialogue: 0,0:08:19.92,0:08:21.68,对话字,,0,0,0,,Gideon!
+Dialogue: 0,0:08:21.68,0:08:24.77,对话字,,0,0,0,,Awak selalu menghalang saya\Ntak kira di mana-mana tempat.
+Dialogue: 0,0:08:29.41,0:08:30.79,对话字,,0,0,0,,Gideon!
+Dialogue: 0,0:08:30.79,0:08:36.53,对话字,,0,0,0,,Kenapa awak bawa Hero ke\Ntempat yang begitu teruk?
+Dialogue: 0,0:08:44.87,0:08:46.29,对话字,,0,0,0,,Tak guna!
+Dialogue: 0,0:08:57.01,0:08:59.83,对话字,,0,0,0,,Jadi, apa yang kita dapat\Ndaripada kemarahan awak
+Dialogue: 0,0:08:59.83,0:09:03.09,对话字,,0,0,0,,ialah tiada maklumat yang berguna di sini.
+Dialogue: 0,0:09:03.09,0:09:03.98,对话字,,0,0,0,,Diam!
+Dialogue: 0,0:09:05.09,0:09:06.27,对话字,,0,0,0,,Diam...
+Dialogue: 0,0:09:06.27,0:09:08.98,对话字,,0,0,0,,Diam!
+Dialogue: 0,0:09:13.74,0:09:15.78,对话字,,0,0,0,,Shisandan masih hidup?
+Dialogue: 0,0:09:15.78,0:09:17.05,对话字,,0,0,0,,Ya.
+Dialogue: 0,0:09:17.05,0:09:21.24,对话字,,0,0,0,,Dia menyerang saya dalam perjalanan saya\Ndi sini dan makan tangan kanan saya.
+Dialogue: 0,0:09:21.58,0:09:22.96,对话字,,0,0,0,,Saya jatuh ke dalam air
+Dialogue: 0,0:09:22.96,0:09:25.71,对话字,,0,0,0,,dan saya terselamat kerana\Nberhanyut ke pelabuhan.
+Dialogue: 0,0:09:25.71,0:09:28.21,对话字,,0,0,0,,Dia telah menyamar seorang pengembara.
+Dialogue: 0,0:09:28.21,0:09:33.46,对话字,,0,0,0,,Saya yakin itu Iblis Ashura yang kita\Nlawan di Loggervia, Shisandan.
+Dialogue: 0,0:09:33.46,0:09:35.97,对话字,,0,0,0,,Saya pasti Ruti dah menewaskan dia!
+Dialogue: 0,0:09:41.14,0:09:44.53,对话字,,0,0,0,,Dia pasti telah menusuk jantungnya.
+Dialogue: 0,0:09:44.53,0:09:46.08,对话字,,0,0,0,,Jangan risau tentangnya.
+Dialogue: 0,0:09:46.08,0:09:47.64,对话字,,0,0,0,,Ini tak penting.
+Dialogue: 0,0:09:48.04,0:09:52.25,对话字,,0,0,0,,Kalau dia terus kembali hidup,\Nsaya hanya perlu terus membunuhnya.
+Dialogue: 0,0:10:01.53,0:10:06.79,对话字,,0,0,0,,Saya pasti tiada ahli sihir yang bertahap\Ntinggi untuk memanggil naga di Zoltan.
+Dialogue: 0,0:10:06.79,0:10:10.24,对话字,,0,0,0,,Nampaknya, mereka sedang menuju\Nke gunung, ke arah Hero.
+Dialogue: 0,0:10:10.24,0:10:12.71,对话字,,0,0,0,,Gideon, pergi ke sana secepat mungkin.
+Dialogue: 0,0:10:12.71,0:10:14.96,对话字,,0,0,0,,Saya akan cuba ikut di belakang awak.
+Dialogue: 0,0:10:14.96,0:10:15.76,对话字,,0,0,0,,Baik!
+Dialogue: 0,0:10:21.51,0:10:22.40,对话字,,0,0,0,,Rit!
+Dialogue: 0,0:10:22.40,0:10:23.39,对话字,,0,0,0,,Tisse!
+Dialogue: 0,0:10:23.39,0:10:24.97,对话字,,0,0,0,,Red!
+Dialogue: 0,0:10:25.44,0:10:26.93,对话字,,0,0,0,,Danan akan menyertai kami tak lama lagi.
+Dialogue: 0,0:10:27.29,0:10:28.44,对话字,,0,0,0,,Awak jumpa Danan?
+Dialogue: 0,0:10:28.44,0:10:30.91,对话字,,0,0,0,,Ya, di pelabuhan.
+Dialogue: 0,0:10:30.91,0:10:32.44,对话字,,0,0,0,,Saya rasa dia sedang mencari saya.
+Dialogue: 0,0:10:33.75,0:10:35.14,对话字,,0,0,0,,Minta maaf.
+Dialogue: 0,0:10:35.14,0:10:37.22,对话字,,0,0,0,,Sebenarnya, saya jumpa dia juga.
+Dialogue: 0,0:10:37.22,0:10:38.38,对话字,,0,0,0,,Danan?
+Dialogue: 0,0:10:38.38,0:10:39.37,对话字,,0,0,0,,Ya.
+Dialogue: 0,0:10:39.37,0:10:42.99,对话字,,0,0,0,,Kami memutuskan kamu tak patut berjumpa\Nkerana awak nak hidup dengan tenang.
+Dialogue: 0,0:10:42.99,0:10:45.20,对话字,,0,0,0,,Itulah sebab saya tak beritahu awak.
+Dialogue: 0,0:10:45.20,0:10:48.82,对话字,,0,0,0,,Adakah awak perasan sesuatu\Nyang berbeza tentang dia?
+Dialogue: 0,0:10:48.82,0:10:50.31,对话字,,0,0,0,,Sesuatu yang berbeza?
+Dialogue: 0,0:10:50.31,0:10:52.82,对话字,,0,0,0,,Tak.
+Dialogue: 0,0:10:52.82,0:10:54.21,对话字,,0,0,0,,Rupa-rupanya begitu.
+Dialogue: 0,0:10:54.71,0:10:58.72,对话字,,0,0,0,,Danan yang saya jumpa\Nkehilangan tangan kanannya.
+Dialogue: 0,0:10:59.59,0:11:01.98,对话字,,0,0,0,,Apa berlaku padanya?
+Dialogue: 0,0:11:01.98,0:11:05.74,对话字,,0,0,0,,Shisandan makan tangan kanan Danan.
+Dialogue: 0,0:11:06.48,0:11:07.77,对话字,,0,0,0,,Mustahil!
+Dialogue: 0,0:11:08.31,0:11:11.14,对话字,,0,0,0,,Saya pasti Shisandan dah mati!
+Dialogue: 0,0:11:11.14,0:11:12.76,对话字,,0,0,0,,Itu betul.
+Dialogue: 0,0:11:12.76,0:11:16.29,对话字,,0,0,0,,Namun, Danan tak pernah lupa\Nsesiapa yang pernah dilawannya.
+Dialogue: 0,0:11:16.29,0:11:18.34,对话字,,0,0,0,,Kalau dia cakap begitu,
+Dialogue: 0,0:11:18.34,0:11:20.03,对话字,,0,0,0,,saya rasa kita perlu mempercayainya.
+Dialogue: 0,0:11:20.03,0:11:23.53,对话字,,0,0,0,,Jadi, siapa Danan yang saya jumpa?
+Dialogue: 0,0:11:23.53,0:11:25.54,对话字,,0,0,0,,Mungkin Shisandan.
+Dialogue: 0,0:11:25.54,0:11:29.41,对话字,,0,0,0,,Dia makan tangan kanan Danan\Ndan menyamar dia.
+Dialogue: 0,0:11:29.41,0:11:32.42,对话字,,0,0,0,,Kalau saya memberitahu awak lebih awal,
+Dialogue: 0,0:11:32.42,0:11:35.80,对话字,,0,0,0,,saya pasti awak dapat tahu\Ndia adalah palsu
+Dialogue: 0,0:11:35.80,0:11:37.92,对话字,,0,0,0,,dan saya akan...
+Dialogue: 0,0:11:38.25,0:11:39.42,对话字,,0,0,0,,Pergi membunuh dia?
+Dialogue: 0,0:11:40.11,0:11:41.24,对话字,,0,0,0,,Ya.
+Dialogue: 0,0:11:41.24,0:11:43.64,对话字,,0,0,0,,Saya tak mahu kembali\Nmenjadi seorang pengembara,
+Dialogue: 0,0:11:43.64,0:11:44.93,对话字,,0,0,0,,tapi dia terkecuali.
+Dialogue: 0,0:11:45.30,0:11:48.56,对话字,,0,0,0,,Kalau Shisandan betul-betul di sini,\Nmari kita berjuang bersama.
+Dialogue: 0,0:11:49.03,0:11:51.37,对话字,,0,0,0,,Kita akan meuntut bela\Nuntuk Gaius untuk kali ini.
+Dialogue: 0,0:11:51.37,0:11:52.70,对话字,,0,0,0,,Namun, awak bukan...
+Dialogue: 0,0:11:53.63,0:11:58.32,对话字,,0,0,0,,Kalau awak perlu melawan,\Nsaya juga akan melawan lagi.
+Dialogue: 0,0:11:59.02,0:12:03.00,对话字,,0,0,0,,Kita tak perlu mengelakkan\Npertempuran jika kita akan menyesal.
+Dialogue: 0,0:12:03.00,0:12:03.93,对话字,,0,0,0,,Ya!
+Dialogue: 0,0:12:03.93,0:12:05.91,对话字,,0,0,0,,Kalau saya jumpa Shisandan lagi,
+Dialogue: 0,0:12:05.91,0:12:08.83,对话字,,0,0,0,,saya akan jadi Heroin Rit sekali lagi.
+Dialogue: 0,0:12:09.36,0:12:12.00,对话字,,0,0,0,,Saya tak apa-apa di sini, jadi teruskan.
+Dialogue: 0,0:12:12.39,0:12:13.75,对话字,,0,0,0,,Okey.
+Dialogue: 0,0:12:43.62,0:12:47.46,对话字,,0,0,0,,Dia boleh membukanya dengan menggerakkan\Nperanti dengan cara yang betul,
+Dialogue: 0,0:12:47.46,0:12:51.26,对话字,,0,0,0,,tapi kadang-kadang Ruti cuai.
+Dialogue: 0,0:12:56.88,0:12:58.04,对话字,,0,0,0,,Baik.
+Dialogue: 0,0:12:58.68,0:13:01.94,对话字,,0,0,0,,Penguasaan Keringanan:\NTurun Perlahan-lahan.
+Dialogue: 0,0:13:13.81,0:13:16.52,对话字,,0,0,0,,Dia berkata itu ialah\Nbahagian barat daya dari sini.
+Dialogue: 0,0:13:19.23,0:13:22.11,对话字,,0,0,0,,Ini tulisan bunian hutan.
+Dialogue: 0,0:13:22.11,0:13:25.82,对话字,,0,0,0,,Kenapa terdapat tulisan bunian hutan\Ndi puing bunian purba?
+Dialogue: 0,0:13:25.82,0:13:27.90,对话字,,0,0,0,,Jabatan Pengurusan Hero?
+Dialogue: 0,0:13:27.90,0:13:29.32,对话字,,0,0,0,,Apa maksud ini?
+Dialogue: 0,0:13:34.72,0:13:36.04,对话字,,0,0,0,,Jalan sini?
+Dialogue: 0,0:13:42.96,0:13:45.42,对话字,,0,0,0,,Awak ahli farmasi itu!
+Dialogue: 0,0:13:46.03,0:13:48.43,对话字,,0,0,0,,Mana perempuan yang tangkap awak?
+Dialogue: 0,0:13:48.43,0:13:49.95,对话字,,0,0,0,,Saya tak tahu.
+Dialogue: 0,0:13:49.95,0:13:52.35,对话字,,0,0,0,,Bukankah dia di suatu tempat dalam puing?
+Dialogue: 0,0:13:52.69,0:13:55.31,对话字,,0,0,0,,Apa kata awak cuba menghubunginya?
+Dialogue: 0,0:13:56.01,0:13:57.73,对话字,,0,0,0,,Kenapa awak tak hubungi dia sendiri?
+Dialogue: 0,0:13:57.73,0:14:00.56,对话字,,0,0,0,,Saya memang takut pada wanita itu.
+Dialogue: 0,0:14:00.95,0:14:01.96,对话字,,0,0,0,,Rupa-rupanya begitu.
+Dialogue: 0,0:14:01.96,0:14:03.07,对话字,,0,0,0,,Jadi, tak apa.
+Dialogue: 0,0:14:09.16,0:14:10.37,对话字,,0,0,0,,Abang?
+Dialogue: 0,0:14:15.83,0:14:17.87,对话字,,0,0,0,,Tisse dah beritahu saya semuanya.
+Dialogue: 0,0:14:18.36,0:14:19.50,对话字,,0,0,0,,Minta maaf.
+Dialogue: 0,0:14:19.50,0:14:21.50,对话字,,0,0,0,,Saya tak buat apa-apa.
+Dialogue: 0,0:14:22.13,0:14:26.63,对话字,,0,0,0,,Saya selalu mencari jalan untuk\Nmeyekat Rahmat Ilahi awak juga.
+Dialogue: 0,0:14:27.51,0:14:30.33,对话字,,0,0,0,,Ubat ini membantu meyekat\Nkesan Rahmat Ilahi awak,
+Dialogue: 0,0:14:30.33,0:14:32.60,对话字,,0,0,0,,tapi ia beracun.
+Dialogue: 0,0:14:33.09,0:14:35.11,对话字,,0,0,0,,Ia takkan mempengaruhi\NRahmat Ilahi Hero.
+Dialogue: 0,0:14:35.11,0:14:36.22,对话字,,0,0,0,,Kenapa?
+Dialogue: 0,0:14:37.01,0:14:40.52,对话字,,0,0,0,,Bukankah awak nak menyelamatkan\Ndunia sepanjang masa inii?
+Dialogue: 0,0:14:40.52,0:14:44.19,对话字,,0,0,0,,Masa kita kecil, awak selalu cakap nak\Njadi lebih kuat dan menyertai kesateria.
+Dialogue: 0,0:14:44.55,0:14:46.22,对话字,,0,0,0,,Awak nak membantu banyak orang
+Dialogue: 0,0:14:46.22,0:14:50.16,对话字,,0,0,0,,dan melawan Raja Iblis bersama saya.
+Dialogue: 0,0:14:50.82,0:14:55.27,对话字,,0,0,0,,Awak tak perlu membantu orang lain\Nseperti apa yang saya buat,
+Dialogue: 0,0:14:55.27,0:14:56.66,对话字,,0,0,0,,tapi awak masih berlawan.
+Dialogue: 0,0:14:57.66,0:15:00.61,对话字,,0,0,0,,Saya tak pernah beritahu awak,
+Dialogue: 0,0:15:00.61,0:15:03.17,对话字,,0,0,0,,saya cuma nak melindungi awak.
+Dialogue: 0,0:15:03.70,0:15:05.11,对话字,,0,0,0,,Kenapa?
+Dialogue: 0,0:15:05.11,0:15:06.98,对话字,,0,0,0,,Sebab saya Hero?
+Dialogue: 0,0:15:06.98,0:15:08.04,对话字,,0,0,0,,Awak dungu.
+Dialogue: 0,0:15:08.04,0:15:09.78,对话字,,0,0,0,,Bukankah itu jelas?
+Dialogue: 0,0:15:10.99,0:15:13.22,对话字,,0,0,0,,Sebab awak penting untuk saya.
+Dialogue: 0,0:15:14.85,0:15:17.76,对话字,,0,0,0,,Saya tahu awak perlu keluar dan\Nmengembara suatu hari nanti,
+Dialogue: 0,0:15:18.49,0:15:21.76,对话字,,0,0,0,,saya cuma bersedia untuk hari itu.
+Dialogue: 0,0:15:21.76,0:15:27.24,对话字,,0,0,0,,Sebab itu saya tak kisah langsung jika\Nawak tak nak jadi Hero lagi.
+Dialogue: 0,0:15:27.24,0:15:28.24,对话字,,0,0,0,,Saya takkan menyalahkan awak.
+Dialogue: 0,0:15:28.63,0:15:30.12,对话字,,0,0,0,,Adakah awak pasti itu tak apa?
+Dialogue: 0,0:15:30.12,0:15:32.65,对话字,,0,0,0,,Saya meninggalkan parti saya.
+Dialogue: 0,0:15:32.65,0:15:34.82,对话字,,0,0,0,,Saya lepaskan Godwin dari penjara lagi.
+Dialogue: 0,0:15:34.82,0:15:36.87,对话字,,0,0,0,,Sekarang, saya tak nak jadi Hero lagi...
+Dialogue: 0,0:15:36.87,0:15:38.88,对话字,,0,0,0,,Bolehkah awak maafkan saya\Nselepas semua itu?
+Dialogue: 0,0:15:39.61,0:15:40.37,对话字,,0,0,0,,Saya boleh.
+Dialogue: 0,0:15:40.69,0:15:42.88,对话字,,0,0,0,,Kalau saya boleh pentingkan diri untuk sekali.
+Dialogue: 0,0:15:42.88,0:15:44.96,对话字,,0,0,0,,Sebelum melakukan apa yang\Ndiperlukan dunia,
+Dialogue: 0,0:15:44.96,0:15:46.88,对话字,,0,0,0,,atau apa yang diperlukan Rahmat Ilahi saya,
+Dialogue: 0,0:15:46.88,0:15:49.51,对话字,,0,0,0,,adakah saya boleh melakukan apa\Nyang saya mahu?
+Dialogue: 0,0:15:50.17,0:15:53.00,对话字,,0,0,0,,Sama seperti saya boleh memilih apa\Nyang saya nak lakukan dalam hidup saya,
+Dialogue: 0,0:15:53.00,0:15:55.22,对话字,,0,0,0,,awak boleh memilih apa yang\Nawak mahu lakukan.
+Dialogue: 0,0:15:58.62,0:16:00.14,对话字,,0,0,0,,Abang...
+Dialogue: 0,0:16:02.10,0:16:05.01,对话字,,0,0,0,,Saya memang pentingkan diri sendiri.
+Dialogue: 0,0:16:05.01,0:16:07.51,对话字,,0,0,0,,Terlalu pentingkan diri untuk menjadi Hero.
+Dialogue: 0,0:16:07.51,0:16:11.54,对话字,,0,0,0,,Namun, saya harap awak tak benci saya\Nwalaupun begitu.
+Dialogue: 0,0:16:12.89,0:16:15.82,对话字,,0,0,0,,Awak ialah adik kesayangan saya selama-lamanya.
+Dialogue: 0,0:16:16.19,0:16:17.48,对话字,,0,0,0,,Terima kasih.
+Dialogue: 0,0:16:17.48,0:16:21.33,对话字,,0,0,0,,Saya sayang awak juga, abang.
+Dialogue: 0,0:16:22.02,0:16:24.09,对话字,,0,0,0,,Dia sepatutnya berada berdekatan sini.
+Dialogue: 0,0:16:24.09,0:16:26.17,对话字,,0,0,0,,Kenapa kita tak dapat cari dia?
+Dialogue: 0,0:16:26.17,0:16:27.58,对话字,,0,0,0,,Cuba fikirkan,
+Dialogue: 0,0:16:27.58,0:16:30.50,对话字,,0,0,0,,terdapat beberapa puing bunian purba\Ndi gunung ini.
+Dialogue: 0,0:16:30.50,0:16:32.50,对话字,,0,0,0,,Apa yang penting?
+Dialogue: 0,0:16:32.50,0:16:35.44,对话字,,0,0,0,,Berhenti mengarut dan cari Ruti!
+Dialogue: 0,0:16:35.44,0:16:39.35,对话字,,0,0,0,,Puing tersebut ada bahagian bawah tanah.
+Dialogue: 0,0:16:39.35,0:16:41.94,对话字,,0,0,0,,Kenapa awak tak cakap awal?!
+Dialogue: 0,0:16:41.94,0:16:43.80,对话字,,0,0,0,,Saya dah lupa.
+Dialogue: 0,0:16:43.80,0:16:47.27,对话字,,0,0,0,,Mana puing itu?
+Dialogue: 0,0:16:58.83,0:17:00.33,对话字,,0,0,0,,Theodora!
+Dialogue: 0,0:17:01.80,0:17:02.91,对话字,,0,0,0,,Red!
+Dialogue: 0,0:17:02.91,0:17:04.22,对话字,,0,0,0,,Awak cepat sampai.
+Dialogue: 0,0:17:04.22,0:17:05.62,对话字,,0,0,0,,Kami tergesa-gesa.
+Dialogue: 0,0:17:05.62,0:17:08.00,对话字,,0,0,0,,Puan Ruti, saya...
+Dialogue: 0,0:17:09.17,0:17:10.50,对话字,,0,0,0,,Tisse,
+Dialogue: 0,0:17:10.50,0:17:13.88,对话字,,0,0,0,,terima kasih kerana membawa\Nabang dan Rit ke sini.
+Dialogue: 0,0:17:16.78,0:17:19.66,对话字,,0,0,0,,Saya nak bercakap dengan Godwin sekarang.
+Dialogue: 0,0:17:19.66,0:17:24.07,对话字,,0,0,0,,Jantung iblis diperlukan untuk mencipta\NRahmat Ilahi Iblis.
+Dialogue: 0,0:17:24.07,0:17:26.56,对话字,,0,0,0,,Kita perlu tanya dia cara pembuatan.
+Dialogue: 0,0:17:27.48,0:17:31.09,对话字,,0,0,0,,Iblis yang saya jumpa kata awak\Nperlukan jantung,
+Dialogue: 0,0:17:31.09,0:17:35.85,对话字,,0,0,0,,tapi kesan jantung iblis\Nmerupakan satu sumpahan,
+Dialogue: 0,0:17:35.85,0:17:38.57,对话字,,0,0,0,,jadi mereka tak memberikan saya\NRahmat Ilahi Iblis.
+Dialogue: 0,0:17:38.57,0:17:43.29,对话字,,0,0,0,,Jadi bagaimana Rahmat Ilahi Hero awak\Nmenjadi lemah?
+Dialogue: 0,0:17:43.29,0:17:46.21,对话字,,0,0,0,,Saya diberi satu Rahmat Ilahi\Nyang tiada nama.
+Dialogue: 0,0:17:46.21,0:17:47.96,对话字,,0,0,0,,Rahmat Ilahi yang tiada nama?
+Dialogue: 0,0:17:47.96,0:17:50.84,对话字,,0,0,0,,Ya, ia tiada kemahiran,
+Dialogue: 0,0:17:50.84,0:17:54.34,对话字,,0,0,0,,dan ia tiada pergerakan,\Nia cuma Rahmat Ilahi kosong.
+Dialogue: 0,0:17:55.90,0:17:58.35,对话字,,0,0,0,,Saya juga tak tahu apa-apa mengenainya!
+Dialogue: 0,0:17:58.35,0:18:01.10,对话字,,0,0,0,,Apakah fungsi Rahmat Ilahi yang tiada nama?
+Dialogue: 0,0:18:02.50,0:18:04.02,对话字,,0,0,0,,Saya nak tahu apa pendapat awak.
+Dialogue: 0,0:18:04.48,0:18:06.48,对话字,,0,0,0,,Bolehkah ia melahirkan\Nniat membunuh dalam dirinya?
+Dialogue: 0,0:18:06.48,0:18:10.82,对话字,,0,0,0,,Niat membunuh datang dari\NRahmat Ilahi Iblis Kapak.
+Dialogue: 0,0:18:10.82,0:18:12.40,对话字,,0,0,0,,Selagi dia tidak mempunyai itu,
+Dialogue: 0,0:18:12.40,0:18:14.86,对话字,,0,0,0,,dia takkan ada niat membunuh.
+Dialogue: 0,0:18:15.27,0:18:18.14,对话字,,0,0,0,,Kalau Rahmat Ilahi yang tiada nama\Ntak berkesan terhadapnya,
+Dialogue: 0,0:18:18.14,0:18:20.76,对话字,,0,0,0,,kenapa awak risau tentang\Nsesuatu yang akan berlaku?
+Dialogue: 0,0:18:20.76,0:18:24.62,对话字,,0,0,0,,Secara ringkasnya, apakah maksudnya?
+Dialogue: 0,0:18:24.62,0:18:28.25,对话字,,0,0,0,,Nampaknya, ada sikit bahaya buat masa ini.
+Dialogue: 0,0:18:29.93,0:18:31.00,对话字,,0,0,0,,Sesuatu tengah datang!
+Dialogue: 0,0:18:33.75,0:18:35.67,对话字,,0,0,0,,Itu Mata Wabak.
+Dialogue: 0,0:18:35.67,0:18:38.32,对话字,,0,0,0,,Mereka membiak dan memakan\Nmusuh sehingga jampi itu habis.
+Dialogue: 0,0:18:38.32,0:18:41.25,对话字,,0,0,0,,Mereka mendedahkan lokasi awak kepada\Nahli jampi mereka jika awak menyerang mereka.
+Dialogue: 0,0:18:41.25,0:18:42.47,对话字,,0,0,0,,Mudahnya.
+Dialogue: 0,0:18:42.47,0:18:45.31,对话字,,0,0,0,,Kilat Penghakiman!
+Dialogue: 0,0:18:48.04,0:18:49.73,对话字,,0,0,0,,Hei, jangan menyerang dengan sendiri.
+Dialogue: 0,0:18:49.73,0:18:50.73,对话字,,0,0,0,,Red!
+Dialogue: 0,0:18:51.28,0:18:54.33,对话字,,0,0,0,,Melindungi Godwin dan jumpa kami nanti.
+Dialogue: 0,0:18:54.33,0:18:55.53,对话字,,0,0,0,,Okey!
+Dialogue: 0,0:18:56.11,0:19:01.08,对话字,,0,0,0,,Bagaimana Ruti berlawan\Nsejak saya meninggalkan parti?
+Dialogue: 0,0:19:01.08,0:19:02.52,对话字,,0,0,0,,Ruti!
+Dialogue: 0,0:19:02.52,0:19:04.45,对话字,,0,0,0,,Di selekoh itu!
+Dialogue: 0,0:19:09.94,0:19:11.13,对话字,,0,0,0,,Ares!
+Dialogue: 0,0:19:11.13,0:19:13.17,对话字,,0,0,0,,Akhirnya, saya jumpa awak.
+Dialogue: 0,0:19:13.62,0:19:16.17,对话字,,0,0,0,,Mari kita menewaskan Raja Iblis bersama.
+Dialogue: 0,0:19:16.17,0:19:19.42,对话字,,0,0,0,,Hanya awak dapat\Nmenyelamatkan dunia, Hero Ruti,
+Dialogue: 0,0:19:20.01,0:19:23.14,对话字,,0,0,0,,dan awak perlukan saya di sisi awak.
+Dialogue: 0,0:19:23.51,0:19:26.71,对话字,,0,0,0,,Saya pasti awak telah menyedari awak\Ntak perlu komrad lain, kan?
+Dialogue: 0,0:19:26.71,0:19:32.27,对话字,,0,0,0,,Sebab mereka semua tak berguna!
+Dialogue: 0,0:19:32.27,0:19:35.52,对话字,,0,0,0,,Mari kita kalahkan Raja Iblis\Nbersama, hanya kita berdua.
+Dialogue: 0,0:19:35.52,0:19:38.78,对话字,,0,0,0,,Masa depan yang cerah menanti kita.
+Dialogue: 0,0:19:38.78,0:19:41.41,对话字,,0,0,0,,Mari, pegang tangan saya.
+Dialogue: 0,0:19:41.41,0:19:43.53,对话字,,0,0,0,,Saya tak mengembara dengan awak lagi.
+Dialogue: 0,0:19:44.82,0:19:46.87,对话字,,0,0,0,,Pengembaraan saya bersama awak dah tamat.
+Dialogue: 0,0:19:47.46,0:19:51.37,对话字,,0,0,0,,Saya mara ke depan sebagai Ruti,\Nbukan Hero.
+Dialogue: 0,0:19:52.20,0:19:54.85,对话字,,0,0,0,,Awak memang baik hati, Ruti.
+Dialogue: 0,0:19:54.85,0:19:56.37,对话字,,0,0,0,,Kalau Gideon di sini,
+Dialogue: 0,0:19:56.37,0:19:58.46,对话字,,0,0,0,,awak tak boleh menghapuskan\Nsampah yang menghalang awak,
+Dialogue: 0,0:19:58.46,0:20:01.30,对话字,,0,0,0,,jadi awak lebih suka mengembara dengan\NRahmat Ilahinya yang tak berguna.
+Dialogue: 0,0:20:01.30,0:20:03.59,对话字,,0,0,0,,Awak dah salah, Ares! Ruti...
+Dialogue: 0,0:20:03.59,0:20:05.68,对话字,,0,0,0,,Diam!
+Dialogue: 0,0:20:09.70,0:20:11.23,对话字,,0,0,0,,Marilah, Ruti!
+Dialogue: 0,0:20:11.23,0:20:12.78,对话字,,0,0,0,,Tak apa-apa sekarang!
+Dialogue: 0,0:20:12.78,0:20:15.61,对话字,,0,0,0,,Mari kita mengalahkan Raja Iblis!
+Dialogue: 0,0:20:17.04,0:20:21.53,对话字,,0,0,0,,Pada akhirnya,\Nawak masih tak memahami saya.
+Dialogue: 0,0:20:24.40,0:20:26.17,对话字,,0,0,0,,Saya mengelakkan mana-mana organ penting,
+Dialogue: 0,0:20:26.17,0:20:28.26,对话字,,0,0,0,,jadi saya pasti awak\Ndapat sembuhkan diri sendiri.
+Dialogue: 0,0:20:28.26,0:20:30.54,对话字,,0,0,0,,Inilah jawapan saya.
+Dialogue: 0,0:20:31.15,0:20:33.29,对话字,,0,0,0,,Kalau awak mencederakan\Nabang dengan teruk,
+Dialogue: 0,0:20:33.73,0:20:35.79,对话字,,0,0,0,,saya akan bunuh awak.
+Dialogue: 0,0:20:42.04,0:20:43.05,对话字,,0,0,0,,Abang!
+Dialogue: 0,0:20:43.05,0:20:44.25,对话字,,0,0,0,,Adakah awak okey?
+Dialogue: 0,0:20:44.25,0:20:45.33,对话字,,0,0,0,,Ya...
+Dialogue: 0,0:20:47.16,0:20:48.51,对话字,,0,0,0,,Ruti...
+Dialogue: 0,0:20:51.05,0:20:53.56,对话字,,0,0,0,,Saya bukan Hero, saya Ruti,
+Dialogue: 0,0:20:53.56,0:20:55.40,对话字,,0,0,0,,jadi saya tak perlu membantu awak lagi.
+Dialogue: 0,0:20:58.06,0:20:59.91,对话字,,0,0,0,,Kenapa?
+Dialogue: 0,0:20:59.91,0:21:03.40,对话字,,0,0,0,,Kenapa awak tak boleh\Nhidup sebagai Hero?
+Dialogue: 0,0:21:04.25,0:21:07.91,对话字,,0,0,0,,Mengapa Pendeta seperti\Nsaya berdarah sendirian?
+Dialogue: 0,0:21:08.58,0:21:11.13,对话字,,0,0,0,,Kenapa orang jadi dungu?
+Dialogue: 0,0:21:11.13,0:21:13.41,对话字,,0,0,0,,Tak guna!
+Dialogue: 0,0:21:13.41,0:21:15.29,对话字,,0,0,0,,Adakah awak okey?
+Dialogue: 0,0:21:16.41,0:21:18.75,对话字,,0,0,0,,Nama saya Bewie,\Nsaya seorang pengembara.
+Dialogue: 0,0:21:18.75,0:21:20.36,对话字,,0,0,0,,Ini untuk awak.
+Dialogue: 0,0:21:25.03,0:21:27.33,对话字,,0,0,0,,Jadi, awak boleh guna sihir penyembuhan?
+Dialogue: 0,0:21:27.33,0:21:28.93,对话字,,0,0,0,,Saya tak perlu itu.
+Dialogue: 0,0:21:29.38,0:21:31.82,对话字,,0,0,0,,Awak seorang Iblis Ashura, kan?
+Dialogue: 0,0:21:31.82,0:21:33.83,对话字,,0,0,0,,Itulah kemahiran menilai saya.
+Dialogue: 0,0:21:34.43,0:21:36.67,对话字,,0,0,0,,Awak tiada Rahmat Ilahi.
+Dialogue: 0,0:21:36.67,0:21:41.07,对话字,,0,0,0,,Satu-satunya makhluk yang tiada Rahmat\NIlahi di dunia ini ialah Iblis Ashura.
+Dialogue: 0,0:21:41.07,0:21:43.14,对话字,,0,0,0,,Seperti jangkaan untuk seorang Pendeta.
+Dialogue: 0,0:21:43.14,0:21:45.70,对话字,,0,0,0,,Saya tak nak berlawan dengan awak.
+Dialogue: 0,0:21:46.03,0:21:46.90,对话字,,0,0,0,,Apa pendapat awak?
+Dialogue: 0,0:21:46.90,0:21:49.36,对话字,,0,0,0,,Apa kata awak menyertai\Nparti saya sekarang?
+Dialogue: 0,0:21:50.09,0:21:51.45,对话字,,0,0,0,,Adakah awak dungu?
+Dialogue: 0,0:21:51.89,0:21:56.05,对话字,,0,0,0,,Warisan Hero pertama\Nterletak di dalam puing ini.
+Dialogue: 0,0:21:56.05,0:22:00.42,对话字,,0,0,0,,Bukankah lebih baik untuk\Nkita berlawan selepas memperolehinya?
+Dialogue: 0,0:22:00.42,0:22:02.25,对话字,,0,0,0,,Warisan Hero pertama?
+Dialogue: 0,0:22:02.25,0:22:03.15,对话字,,0,0,0,,Ya.
+Dialogue: 0,0:22:03.15,0:22:04.77,对话字,,0,0,0,,Kalau awak berikan itu kepadanya,
+Dialogue: 0,0:22:04.77,0:22:07.88,对话字,,0,0,0,,Hero akan kembali kepada awak.

@@ -1,0 +1,351 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.98,0:00:05.73,4-normal,,0,0,0,,{\move(217,280,115,280,23,2734)\fs65\b1\c&H67ECFF&\3c&H2E5B8D&\bord3}Rest 6,200 yen\NStay 8,800 yen
+Dialogue: 0,0:00:02.98,0:00:05.73,4-normal,,0,0,0,,{\move(890,280,787,280,23,2734)\fs65\b1\c&H67ECFF&\3c&H1D4278&\bord3}Rest 6,300 yen\NStay 8,900 yen
+Dialogue: 0,0:00:02.98,0:00:05.73,4-normal,,0,0,0,,{\move(1573,920,1470,920,23,2734)\fs65\b1\c&H67ECFF&\3c&H1D4278&\bord3}Rest 5,200 yen\NStay 8,800 yen
+Dialogue: 0,0:02:05.27,0:02:14.19,5-normal,,0,0,0,,{\pos(960,63)\fs100\b1\bord0\shad4\c&H0E97ED&\4c&HFFFFFF&}Chitose{\c&H000000&\3c&HFFFFFF&} Is in the {\c&HFFB602&}Ramune {\c&H0E97ED&}Bottle
+Dialogue: 0,0:03:20.97,0:03:22.72,4-normal,,0,0,0,,{\frz14.94\fs100\b1\bord0\c&H68625E&\pos(340,551.429)}Kura: Remember to wear a condom
+Dialogue: 0,0:20:11.44,0:20:13.44,5-normal,,0,0,0,,{\move(399,146,545,146,20,1981)\frz356\fs65\b1\bord7\c&H4A5AA0&\2c&H89D2D3&\3c&H89D2D3&}Dinosaur Kingdom
+Dialogue: 0,0:20:11.44,0:20:13.44,5-normal,,0,0,0,,{\move(399,146,545,146,20,1981)\frz356\fs65\b1\bord3\c&H4A5AA0&\3c&HCFE9EE&}Dinosaur Kingdom
+Dialogue: 0,0:20:11.44,0:20:13.44,5-normal,,0,0,0,,{\move(468,470,613,470,20,1981)\frz2.314\fax-0.15\fs80\b1\bord7\c&H624F9E&\3c&H624F9E&}\h\h\hWelcome to Fukui\h\h\h
+Dialogue: 0,0:20:11.44,0:20:13.44,5-normal,,0,0,0,,{\move(468,470,613,470,20,1981)\frz2.314\fax-0.15\fs80\b1\bord4\c&HCB8A96&\3c&HF3E8F7&}\h\h\hWelcome to Fukui\h\h\h
+Dialogue: 0,0:20:13.44,0:20:15.44,5-normal,,0,0,0,,{\move(1044,100,936,100,22,1983)\frz22.84\fs65\b1\bord3\shad3\c&H3A3332&\3c&HF8F7F8&\4c&H2F4A3A&}Dinosaur Kingdom
+Dialogue: 0,0:20:13.44,0:20:15.44,5-normal,,0,0,0,,{\move(1205,332,1097,332,22,1983)\frz16.69\fs85\b1\bord4\shad3\c&H3A3332&\3c&HF8F7F8&\4c&H2F4A3A&}Fukui
+Dialogue: 0,0:23:35.68,0:23:40.02,5-normal,,0,0,0,,{\fad(500,0)\fs65\blur0\bord3\shad0\c&HFEAE38&\3c&HFFFFFF&\b1\pos(1278.6,767.2)}Next Episode
+Dialogue: 0,0:23:35.64,0:23:40.02,5-normal,,0,0,0,,{\fad(600,0)\fs75\blur0\bord3\shad0\c&HFEAE38&\3c&HFFFFFF&\b1\pos(1465.2,1010)}Tomorrow's Wind
+Dialogue: 0,0:00:29.05,0:00:31.97,Default,,0,0,0,,Wow, the bathroom is glowing!
+Dialogue: 0,0:00:31.97,0:00:33.05,Default,,0,0,0,,Let's…
+Dialogue: 0,0:00:33.05,0:00:35.14,Default,,0,0,0,,We can go in together, right?
+Dialogue: 0,0:00:35.14,0:00:37.27,Default,,0,0,0,,Shall we wash each other's backs?
+Dialogue: 0,0:00:37.27,0:00:39.31,Default,,0,0,0,,Shall we make jellyfish with towels?
+Dialogue: 0,0:00:41.10,0:00:45.32,Default,,0,0,0,,Let's press the hot water switch together.
+Dialogue: 0,0:00:47.03,0:00:49.07,Default,,0,0,0,,I don't really get it,
+Dialogue: 0,0:00:49.07,0:00:51.24,Default,,0,0,0,,but I'll just play along.
+Dialogue: 0,0:02:27.67,0:02:29.55,Default,,0,0,0,,Asuka, you go wash up first.
+Dialogue: 0,0:02:29.55,0:02:31.09,Default,,0,0,0,,Are you sure?
+Dialogue: 0,0:02:31.09,0:02:33.84,Default,,0,0,0,,Then I'll take you up on that.
+Dialogue: 0,0:02:42.52,0:02:44.06,Default,,0,0,0,,By the way,
+Dialogue: 0,0:02:44.06,0:02:46.27,Default,,0,0,0,,so many unusual things have happened.
+Dialogue: 0,0:02:46.27,0:02:47.86,Default,,0,0,0,,If I don't stay alert,
+Dialogue: 0,0:02:47.86,0:02:49.61,Default,,0,0,0,,I feel like I'm going to lose it.
+Dialogue: 0,0:02:51.32,0:02:54.03,Default,,0,0,0,,It's been a short yet long day.
+Dialogue: 0,0:02:54.03,0:02:56.70,Default,,0,0,0,,It's enough for me\Nto see Asuka as a woman
+Dialogue: 0,0:02:56.70,0:03:02.37,Default,,0,0,0,,and as someone I could desire sexually.
+Dialogue: 0,0:03:23.98,0:03:26.06,Default,,0,0,0,,I'll kill you, you bastard!
+Dialogue: 0,0:03:42.32,0:03:43.83,Default,,0,0,0,,It's your turn to wash.
+Dialogue: 0,0:03:44.54,0:03:46.87,Default,,0,0,0,,Asuka, don't move.
+Dialogue: 0,0:03:46.87,0:03:47.87,Default,,0,0,0,,You'll expose yourself.
+Dialogue: 0,0:03:50.13,0:03:51.66,Default,,0,0,0,,Oh, right.
+Dialogue: 0,0:03:54.38,0:03:55.63,Default,,0,0,0,,Asuka, please.
+Dialogue: 0,0:03:55.63,0:03:57.13,Default,,0,0,0,,Change your clothes over here.
+Dialogue: 0,0:03:57.13,0:04:00.14,Default,,0,0,0,,Don't you think that's embarrassing too?
+Dialogue: 0,0:04:02.39,0:04:03.64,Default,,0,0,0,,True.
+Dialogue: 0,0:04:07.64,0:04:10.16,Default,,0,0,0,,Is this really okay?
+Dialogue: 0,0:04:28.75,0:04:31.13,Default,,0,0,0,,It really is a bit embarrassing.
+Dialogue: 0,0:04:31.54,0:04:33.60,Default,,0,0,0,,It's almost like we're living together.
+Dialogue: 0,0:04:34.08,0:04:34.88,Default,,0,0,0,,Well then,
+Dialogue: 0,0:04:35.30,0:04:38.55,Default,,0,0,0,,I'm the first person to wear\Nmatching pajamas with you.
+Dialogue: 0,0:04:38.55,0:04:42.39,Default,,0,0,0,,Even if we drift apart in the future.
+Dialogue: 0,0:04:43.93,0:04:47.39,Default,,0,0,0,,I'm sure I'll never forget this.
+Dialogue: 0,0:04:51.10,0:04:51.90,Default,,0,0,0,,Okay!
+Dialogue: 0,0:04:51.90,0:04:53.61,Default,,0,0,0,,Let's explore the room.
+Dialogue: 0,0:04:53.61,0:04:55.78,Default,,0,0,0,,No, I don't think that's a good idea.
+Dialogue: 0,0:04:55.78,0:04:58.90,Default,,0,0,0,,Look, there's a strange-looking fridge.
+Dialogue: 0,0:05:03.28,0:05:05.16,Default,,0,0,0,,Didn't I tell you?
+Dialogue: 0,0:05:05.16,0:05:06.91,Default,,0,0,0,,This is that kind of hotel.
+Dialogue: 0,0:05:08.54,0:05:11.29,Default,,0,0,0,,You probably think I'm naive\Nabout the world, don't you?
+Dialogue: 0,0:05:11.29,0:05:13.71,Default,,0,0,0,,I've been feeling that way\Nsince this morning.
+Dialogue: 0,0:05:13.71,0:05:16.67,Default,,0,0,0,,I'm already a third-year high schooler.
+Dialogue: 0,0:05:16.67,0:05:18.63,Default,,0,0,0,,I know exactly
+Dialogue: 0,0:05:18.63,0:05:21.18,Default,,0,0,0,,what's in here and how to use it.
+Dialogue: 0,0:05:21.76,0:05:26.18,Default,,0,0,0,,So… even if things really go that far,
+Dialogue: 0,0:05:26.89,0:05:29.89,Default,,0,0,0,,I won't be so inexperienced\Nthat I'll cry from fear.
+Dialogue: 0,0:05:29.89,0:05:31.14,Default,,0,0,0,,That's what I think.
+Dialogue: 0,0:05:31.85,0:05:33.19,Default,,0,0,0,,I'm serious.
+Dialogue: 0,0:05:35.19,0:05:38.86,Default,,0,0,0,,But at least while we're on this trip,
+Dialogue: 0,0:05:38.86,0:05:40.38,Default,,0,0,0,,I want to be like I was back then,
+Dialogue: 0,0:05:40.38,0:05:43.70,Default,,0,0,0,,as innocent as a child.
+Dialogue: 0,0:05:43.70,0:05:47.70,Default,,0,0,0,,That's what I was thinking.
+Dialogue: 0,0:05:50.08,0:05:53.08,Default,,0,0,0,,In this situation?\NPlease, give me a break.
+Dialogue: 0,0:06:09.14,0:06:10.43,Default,,0,0,0,,I mean, seriously…
+Dialogue: 0,0:06:10.85,0:06:13.89,Default,,0,0,0,,Why bring up a topic like that now?
+Dialogue: 0,0:06:13.89,0:06:16.19,Default,,0,0,0,,Because… because…
+Dialogue: 0,0:06:16.19,0:06:18.32,Default,,0,0,0,,you're a guy too.
+Dialogue: 0,0:06:18.32,0:06:21.82,Default,,0,0,0,,I thought I should at least be prepared.
+Dialogue: 0,0:06:21.82,0:06:25.41,Default,,0,0,0,,If you want to be an editor,\Nthink about the narrative structure.
+Dialogue: 0,0:06:25.41,0:06:26.87,Default,,0,0,0,,Take it one step at a time.
+Dialogue: 0,0:06:26.87,0:06:29.70,Default,,0,0,0,,Aren't you going to live\Nin Tokyo, in this city?
+Dialogue: 0,0:06:30.16,0:06:33.96,Default,,0,0,0,,Pull yourself together.\NDon't let the situation sway you.
+Dialogue: 0,0:06:33.96,0:06:35.92,Default,,0,0,0,,Stand by your convictions.
+Dialogue: 0,0:06:35.92,0:06:38.42,Default,,0,0,0,,Look them in the eye\Nand chase your dreams.
+Dialogue: 0,0:06:38.42,0:06:40.46,Default,,0,0,0,,You have to be yourself!
+Dialogue: 0,0:06:40.46,0:06:44.47,Default,,0,0,0,,If there's a future for the two of us,
+Dialogue: 0,0:06:45.58,0:06:48.60,Default,,0,0,0,,and if we both wish\Nto become one someday,
+Dialogue: 0,0:06:49.14,0:06:53.60,Default,,0,0,0,,then we can have\Nthat kind of relationship.
+Dialogue: 0,0:06:53.60,0:06:56.60,Default,,0,0,0,,I'm an old-fashioned man, after all.
+Dialogue: 0,0:06:57.48,0:07:01.15,Default,,0,0,0,,Um, can I say something?
+Dialogue: 0,0:07:03.40,0:07:07.62,Default,,0,0,0,,I have my own narrative structure\Nand emotional shifts too!
+Dialogue: 0,0:07:07.62,0:07:10.12,Default,,0,0,0,,I'm not being swayed by the situation.
+Dialogue: 0,0:07:10.12,0:07:12.40,Default,,0,0,0,,I said it while looking you in the eye.
+Dialogue: 0,0:07:12.87,0:07:15.12,Default,,0,0,0,,Stop saying whatever you want, you poser!
+Dialogue: 0,0:07:15.12,0:07:16.50,Default,,0,0,0,,Wasn't it just one thing?
+Dialogue: 0,0:07:16.98,0:07:18.30,Default,,0,0,0,,Bring it on!
+Dialogue: 0,0:07:18.30,0:07:21.94,Default,,0,0,0,,You're a coward who won't take what's offered\Nto you and chokes when it matters most.
+Dialogue: 0,0:07:21.94,0:07:24.34,Default,,0,0,0,,Fine by me,\Nyou surprisingly useless princess.
+Dialogue: 0,0:07:24.34,0:07:26.76,Default,,0,0,0,,I'll show you how cruel the world can be!
+Dialogue: 0,0:07:26.76,0:07:27.76,Default,,0,0,0,,Take this!
+Dialogue: 0,0:07:27.76,0:07:29.64,Default,,0,0,0,,You've got guts!
+Dialogue: 0,0:07:29.64,0:07:31.51,Default,,0,0,0,,No throwing two at once!
+Dialogue: 0,0:07:31.89,0:07:36.13,Default,,0,0,0,,Though we'll have to grow up eventually,
+Dialogue: 0,0:07:36.96,0:07:38.31,Default,,0,0,0,,until then,
+Dialogue: 0,0:07:38.31,0:07:41.52,Default,,0,0,0,,I want to enjoy being an innocent child\Nas much as I can.
+Dialogue: 0,0:07:42.23,0:07:44.36,Default,,0,0,0,,If you don't get to be a child properly,
+Dialogue: 0,0:07:44.36,0:07:46.40,Default,,0,0,0,,you can't truly become an adult.
+Dialogue: 0,0:07:47.03,0:07:48.64,Default,,0,0,0,,For instance, on a night like this,
+Dialogue: 0,0:07:49.10,0:07:51.58,Default,,0,0,0,,so innocent and childish.
+Dialogue: 0,0:07:56.08,0:07:59.00,Default,,0,0,0,,Let's talk about something.
+Dialogue: 0,0:07:59.00,0:08:01.71,Default,,0,0,0,,A once-in-a-lifetime trip.
+Dialogue: 0,0:08:01.71,0:08:04.80,Default,,0,0,0,,Let's tell a story fit for the finale.
+Dialogue: 0,0:08:05.34,0:08:09.05,Default,,0,0,0,,She's right.\NThere won't be another trip like this.
+Dialogue: 0,0:08:09.05,0:08:12.68,Default,,0,0,0,,So, let me hear your story.
+Dialogue: 0,0:08:13.64,0:08:16.26,Default,,0,0,0,,It doesn't have\Nto be dramatic or romantic.
+Dialogue: 0,0:08:16.77,0:08:21.31,Default,,0,0,0,,Tell me how you\Nbecame who you are now.
+Dialogue: 0,0:08:21.77,0:08:23.65,Default,,0,0,0,,If I tell you,
+Dialogue: 0,0:08:23.65,0:08:27.82,Default,,0,0,0,,could it light up\Nat least one candle in Asuka's future?
+Dialogue: 0,0:08:29.95,0:08:31.70,Default,,0,0,0,,For me, right now,
+Dialogue: 0,0:08:32.20,0:08:33.58,Default,,0,0,0,,at the end of this journey,
+Dialogue: 0,0:08:33.99,0:08:35.58,Default,,0,0,0,,on this night,
+Dialogue: 0,0:08:36.08,0:08:38.08,Default,,0,0,0,,tell me about yourself.
+Dialogue: 0,0:08:38.08,0:08:41.58,Default,,0,0,0,,It's a common and cheap past.
+Dialogue: 0,0:08:42.04,0:08:46.27,Default,,0,0,0,,Even if it's a common and cheap story,
+Dialogue: 0,0:08:46.88,0:08:51.59,Default,,0,0,0,,I'll edit it and make it\Na one-of-a-kind story.
+Dialogue: 0,0:08:55.47,0:08:57.10,Default,,0,0,0,,If that's the case, I'm relieved.
+Dialogue: 0,0:08:58.10,0:09:00.35,Default,,0,0,0,,On this once-in-a-lifetime night,
+Dialogue: 0,0:09:00.35,0:09:04.11,Default,,0,0,0,,let's talk about\Na once-in-a-lifetime topic.
+Dialogue: 0,0:09:05.07,0:09:08.53,Default,,0,0,0,,Though it's insignificant, dull,
+Dialogue: 0,0:09:08.53,0:09:10.00,Default,,0,0,0,,and worthless,
+Dialogue: 0,0:09:10.70,0:09:12.56,Default,,0,0,0,,let's talk about\Nthe story of Saku Chitose.
+Dialogue: 0,0:09:15.41,0:09:18.91,Default,,0,0,0,,I've always stood out since I was a kid.
+Dialogue: 0,0:09:19.41,0:09:22.67,Default,,0,0,0,,I never lost a single race\Non sports day.
+Dialogue: 0,0:09:23.13,0:09:27.55,Default,,0,0,0,,Since kindergarten,\Na lot of girls liked me.
+Dialogue: 0,0:09:27.98,0:09:31.13,Default,,0,0,0,,That didn't change\Neven in elementary school.
+Dialogue: 0,0:09:31.13,0:09:32.93,Default,,0,0,0,,I was always at the top of the class.
+Dialogue: 0,0:09:33.71,0:09:35.10,Default,,0,0,0,,I started to realize
+Dialogue: 0,0:09:35.10,0:09:38.52,Default,,0,0,0,,that not everyone could do things\Nas well as I could.
+Dialogue: 0,0:09:38.52,0:09:41.86,Default,,0,0,0,,That was around fourth grade.
+Dialogue: 0,0:09:42.77,0:09:46.62,Default,,0,0,0,,But I didn't look down on others.
+Dialogue: 0,0:09:48.58,0:09:50.69,Default,,0,0,0,,It's a bit weird for me to say this,
+Dialogue: 0,0:09:50.69,0:09:52.36,Default,,0,0,0,,but compared to now,
+Dialogue: 0,0:09:52.36,0:09:54.51,Default,,0,0,0,,I think I was\Na pretty good person back then.
+Dialogue: 0,0:09:55.66,0:09:59.66,Default,,0,0,0,,There was a girl\Nwho always drew alone during recess.
+Dialogue: 0,0:09:59.66,0:10:01.55,Default,,0,0,0,,Everyone excluded her.
+Dialogue: 0,0:10:02.22,0:10:05.29,Default,,0,0,0,,But I hated that kind of thing.
+Dialogue: 0,0:10:05.29,0:10:08.34,Default,,0,0,0,,So I went up to talk to her\Nand found her really interesting.
+Dialogue: 0,0:10:09.25,0:10:12.67,Default,,0,0,0,,She even drew my favorite\Nmanga characters and gave them to me.
+Dialogue: 0,0:10:13.15,0:10:14.93,Default,,0,0,0,,I was really happy back then.
+Dialogue: 0,0:10:16.02,0:10:18.96,Default,,0,0,0,,But after she confessed\Nand I rejected her,
+Dialogue: 0,0:10:18.96,0:10:21.41,Default,,0,0,0,,she gave me a real earful.
+Dialogue: 0,0:10:22.31,0:10:25.65,Default,,0,0,0,,She said she didn't want me\Nto do that out of pity.
+Dialogue: 0,0:10:27.44,0:10:30.90,Default,,0,0,0,,But I didn't do it out of pity.
+Dialogue: 0,0:10:33.28,0:10:36.07,Default,,0,0,0,,People often asked me for favors too.
+Dialogue: 0,0:10:36.07,0:10:38.20,Default,,0,0,0,,I basically never said no.
+Dialogue: 0,0:10:38.20,0:10:40.29,Default,,0,0,0,,At first, everyone was happy.
+Dialogue: 0,0:10:40.91,0:10:42.83,Default,,0,0,0,,But over time,
+Dialogue: 0,0:10:42.83,0:10:46.67,Default,,0,0,0,,it became the norm to leave\Nall the troublesome tasks to Chitose.
+Dialogue: 0,0:10:47.46,0:10:48.92,Default,,0,0,0,,If I refused,
+Dialogue: 0,0:10:48.92,0:10:51.67,Default,,0,0,0,,or if the result didn't meet\Ntheir expectations,
+Dialogue: 0,0:10:51.67,0:10:53.82,Default,,0,0,0,,they'd even blame me.
+Dialogue: 0,0:10:56.02,0:10:57.93,Default,,0,0,0,,If I deviated even slightly
+Dialogue: 0,0:10:57.93,0:11:00.88,Default,,0,0,0,,from the image of the omnipotent Chitose,\Nwho was kind to everyone,
+Dialogue: 0,0:11:00.88,0:11:04.05,Default,,0,0,0,,I'd be attacked more than necessary.
+Dialogue: 0,0:11:04.85,0:11:08.40,Default,,0,0,0,,But you can't stay number one forever
+Dialogue: 0,0:11:08.40,0:11:11.30,Default,,0,0,0,,just by relying on natural talent.
+Dialogue: 0,0:11:13.06,0:11:14.69,Default,,0,0,0,,It was a kind of fear.
+Dialogue: 0,0:11:14.69,0:11:17.07,Default,,0,0,0,,The fear that someone\Nwas closing in behind me,
+Dialogue: 0,0:11:17.07,0:11:20.13,Default,,0,0,0,,and that I'd be abandoned\Nif anyone overtook me even once.
+Dialogue: 0,0:11:20.87,0:11:22.79,Default,,0,0,0,,So I worked desperately hard.
+Dialogue: 0,0:11:22.79,0:11:25.04,Default,,0,0,0,,Even when I first started baseball,
+Dialogue: 0,0:11:25.04,0:11:27.58,Default,,0,0,0,,none of the upperclassmen on the team
+Dialogue: 0,0:11:27.58,0:11:29.21,Default,,0,0,0,,had hands as battered and torn as mine.
+Dialogue: 0,0:11:29.98,0:11:31.84,Default,,0,0,0,,By the time I was in fifth grade,
+Dialogue: 0,0:11:31.84,0:11:35.22,Default,,0,0,0,,my achievements were taken for granted.
+Dialogue: 0,0:11:35.70,0:11:39.82,Default,,0,0,0,,Then people started plotting\Nto make me fail.
+Dialogue: 0,0:11:40.35,0:11:43.81,Default,,0,0,0,,My finished homework\Nwould vanish from my desk.
+Dialogue: 0,0:11:43.81,0:11:47.48,Default,,0,0,0,,My gym clothes were sprayed\Nwith foul-smelling prank perfume.
+Dialogue: 0,0:11:47.48,0:11:50.70,Default,,0,0,0,,And everyone would laugh happily.
+Dialogue: 0,0:11:50.70,0:11:54.28,Default,,0,0,0,,But no one thought of it as bullying.
+Dialogue: 0,0:11:54.28,0:11:56.37,Default,,0,0,0,,I didn't think so either.
+Dialogue: 0,0:11:57.03,0:12:00.21,Default,,0,0,0,,I still played with them\Nafter school as usual.
+Dialogue: 0,0:12:01.41,0:12:06.75,Default,,0,0,0,,I think they just wanted\Nto close the gap a little.
+Dialogue: 0,0:12:09.17,0:12:12.92,Default,,0,0,0,,That's when a teacher said to me,
+Dialogue: 0,0:12:13.33,0:12:17.06,Default,,0,0,0,,"Those born with many gifts from God
+Dialogue: 0,0:12:17.62,0:12:21.43,Default,,0,0,0,,have a duty to lead everyone\Nfrom the front.
+Dialogue: 0,0:12:21.97,0:12:26.18,Default,,0,0,0,,So jump higher and run faster.
+Dialogue: 0,0:12:26.18,0:12:28.23,Default,,0,0,0,,Become a hero that everyone admires
+Dialogue: 0,0:12:28.23,0:12:31.86,Default,,0,0,0,,and can't help but follow."
+Dialogue: 0,0:12:32.61,0:12:34.59,Default,,0,0,0,,I twisted those words
+Dialogue: 0,0:12:34.59,0:12:38.62,Default,,0,0,0,,into something completely different\Nfrom the teacher's kind intentions.
+Dialogue: 0,0:12:39.53,0:12:43.58,Default,,0,0,0,,Simply put, I'd become so perfect
+Dialogue: 0,0:12:43.58,0:12:46.45,Default,,0,0,0,,that no one would even try to sabotage me.
+Dialogue: 0,0:12:47.52,0:12:49.92,Default,,0,0,0,,It wasn't to save anyone.
+Dialogue: 0,0:12:49.92,0:12:52.21,Default,,0,0,0,,It was to keep everyone at a distance.
+Dialogue: 0,0:12:52.21,0:12:55.39,Default,,0,0,0,,I swore to become the perfect hero.
+Dialogue: 0,0:12:56.01,0:13:00.01,Default,,0,0,0,,For example, I saved a boy\Nfrom bullying in middle school,
+Dialogue: 0,0:13:00.01,0:13:01.76,Default,,0,0,0,,and he started following me every day.
+Dialogue: 0,0:13:01.76,0:13:04.93,Default,,0,0,0,,He even staked out\Nmy house on days off.
+Dialogue: 0,0:13:05.60,0:13:08.10,Default,,0,0,0,,When I told him it was bothering me,
+Dialogue: 0,0:13:08.10,0:13:11.55,Default,,0,0,0,,he started badmouthing me to everyone.
+Dialogue: 0,0:13:12.00,0:13:15.86,Default,,0,0,0,,If that's how it was going to be, I should've\Nsaid from the start that it wasn't kindness,
+Dialogue: 0,0:13:15.86,0:13:19.15,Default,,0,0,0,,but that I was acting for my own sake.
+Dialogue: 0,0:13:19.15,0:13:23.38,Default,,0,0,0,,Even if I help you, I have\Nno intention of hanging out with you.
+Dialogue: 0,0:13:24.24,0:13:27.49,Default,,0,0,0,,That way, there won't be any excessive\Nexpectations or disappointments.
+Dialogue: 0,0:13:28.29,0:13:31.79,Default,,0,0,0,,If girls fall for me on their own\Nand then get dumped,
+Dialogue: 0,0:13:31.79,0:13:34.71,Default,,0,0,0,,they'll complain that I'm a playboy\Nwho plays with their feelings.
+Dialogue: 0,0:13:34.71,0:13:38.46,Default,,0,0,0,,So I might as well be a frivolous,\Nunreliable guy from the start.
+Dialogue: 0,0:13:39.17,0:13:43.53,Default,,0,0,0,,If I'm modest,\Npeople will just talk behind my back.
+Dialogue: 0,0:13:44.01,0:13:47.22,Default,,0,0,0,,So I might as well be\Nan obnoxious jerk from the start.
+Dialogue: 0,0:13:48.10,0:13:51.54,Default,,0,0,0,,But if being too perfect\Nalso rubs people the wrong way,
+Dialogue: 0,0:13:52.16,0:13:55.42,Default,,0,0,0,,I'll just tell a lame joke now and then\Nto lighten the mood.
+Dialogue: 0,0:13:56.27,0:13:59.40,Default,,0,0,0,,It's not that I was traumatized
+Dialogue: 0,0:13:59.40,0:14:01.06,Default,,0,0,0,,by a single incident.
+Dialogue: 0,0:14:02.05,0:14:06.77,Default,,0,0,0,,I just dodged the little pebbles\Npeople threw at me, one by one.
+Dialogue: 0,0:14:06.77,0:14:10.54,Default,,0,0,0,,Before I knew it,\NI became this kind of person.
+Dialogue: 0,0:14:10.54,0:14:12.21,Default,,0,0,0,,See?
+Dialogue: 0,0:14:12.21,0:14:16.29,Default,,0,0,0,,I told you it was a trivial, dull,
+Dialogue: 0,0:14:16.29,0:14:17.84,Default,,0,0,0,,and worthless story.
+Dialogue: 0,0:14:19.05,0:14:21.70,Default,,0,0,0,,My story ends here.
+Dialogue: 0,0:14:23.18,0:14:27.10,Default,,0,0,0,,That day, I intended to reach out\Nand touch the moon.
+Dialogue: 0,0:14:27.65,0:14:31.33,Default,,0,0,0,,I wanted to be the glass marble\Ninside a Ramune bottle.
+Dialogue: 0,0:14:31.98,0:14:34.50,Default,,0,0,0,,I wanted to be a noble existence
+Dialogue: 0,0:14:34.50,0:14:39.40,Default,,0,0,0,,that everyone admired and longed for,\Nyet whose image could never be changed.
+Dialogue: 0,0:14:39.40,0:14:42.15,Default,,0,0,0,,But the marble in a Ramune bottle
+Dialogue: 0,0:14:42.15,0:14:44.20,Default,,0,0,0,,isn't the moon hanging in the night sky.
+Dialogue: 0,0:14:45.14,0:14:49.45,Default,,0,0,0,,I just built high walls around myself,\Nafraid of everything.
+Dialogue: 0,0:14:49.45,0:14:51.87,Default,,0,0,0,,From the bottom of the bottle,
+Dialogue: 0,0:14:51.87,0:14:54.38,Default,,0,0,0,,I just stared at the moon\Nshining in the distance.
+Dialogue: 0,0:14:54.92,0:14:57.41,Default,,0,0,0,,Staring at the moon\Nthat lit up the darkness.
+Dialogue: 0,0:14:58.46,0:15:03.06,Default,,0,0,0,,And I'm not the moon.\NI'm the marble.
+Dialogue: 0,0:15:03.74,0:15:06.29,Default,,0,0,0,,That's the kind of story this is.
+Dialogue: 0,0:15:08.72,0:15:10.93,Default,,0,0,0,,I finally get
+Dialogue: 0,0:15:10.93,0:15:15.10,Default,,0,0,0,,why you, a hero\Nstraight out of a shonen manga,
+Dialogue: 0,0:15:15.10,0:15:17.86,Default,,0,0,0,,live your life this way.
+Dialogue: 0,0:15:18.62,0:15:22.11,Default,,0,0,0,,It's not because\Nyou don't have a story.
+Dialogue: 0,0:15:22.86,0:15:25.10,Default,,0,0,0,,It's because you have too many.
+Dialogue: 0,0:15:26.30,0:15:27.74,Default,,0,0,0,,Most people,
+Dialogue: 0,0:15:27.74,0:15:30.32,Default,,0,0,0,,if they experienced even one of\Nthe things you mentioned,
+Dialogue: 0,0:15:30.32,0:15:32.66,Default,,0,0,0,,would turn it into a story.
+Dialogue: 0,0:15:32.66,0:15:36.25,Default,,0,0,0,,That way, when things don't go well,
+Dialogue: 0,0:15:36.25,0:15:37.88,Default,,0,0,0,,they can feel a bit better.
+Dialogue: 0,0:15:38.45,0:15:39.63,Default,,0,0,0,,But
+Dialogue: 0,0:15:39.63,0:15:44.77,Default,,0,0,0,,you don't allow anything\Nto become a story.
+Dialogue: 0,0:15:44.77,0:15:47.51,Default,,0,0,0,,You think such things\Nare trivial pains,
+Dialogue: 0,0:15:47.51,0:15:49.22,Default,,0,0,0,,worthless scars,
+Dialogue: 0,0:15:49.22,0:15:52.01,Default,,0,0,0,,and things you should overcome\Non your own.
+Dialogue: 0,0:15:52.93,0:15:57.06,Default,,0,0,0,,Because no hero like you\Never came to save you.
+Dialogue: 0,0:15:57.06,0:15:59.19,Default,,0,0,0,,That's why you're like this,
+Dialogue: 0,0:15:59.19,0:16:04.03,Default,,0,0,0,,protecting your way of life\Nand ideals all by yourself, isn't it?
+Dialogue: 0,0:16:04.65,0:16:07.02,Default,,0,0,0,,Just so you can continue\Nto live beautifully.
+Dialogue: 0,0:16:08.90,0:16:10.28,Default,,0,0,0,,When I was little…
+Dialogue: 0,0:16:11.03,0:16:16.04,Default,,0,0,0,,When I was little, I wanted\Nto be a hero in a shonen manga too.
+Dialogue: 0,0:16:16.04,0:16:19.00,Default,,0,0,0,,I wanted to be someone\Nwho faces everything head-on,
+Dialogue: 0,0:16:19.00,0:16:22.27,Default,,0,0,0,,works hard, and cherishes his friends.
+Dialogue: 0,0:16:22.27,0:16:24.13,Default,,0,0,0,,Someone who sees people in trouble
+Dialogue: 0,0:16:24.13,0:16:27.55,Default,,0,0,0,,and helps them unconditionally.
+Dialogue: 0,0:16:27.55,0:16:30.11,Default,,0,0,0,,But… but…
+Dialogue: 0,0:16:30.55,0:16:34.60,Default,,0,0,0,,But no one wanted that version of me!
+Dialogue: 0,0:16:37.66,0:16:38.85,Default,,0,0,0,,Isn't that person
+Dialogue: 0,0:16:39.35,0:16:40.91,Default,,0,0,0,,exactly who you are?
+Dialogue: 0,0:16:41.52,0:16:45.28,Default,,0,0,0,,You helped Yamazaki\Nand Nanase unconditionally.
+Dialogue: 0,0:16:45.28,0:16:48.59,Default,,0,0,0,,You sincerely faced their problems\Nand did your best to resolve them
+Dialogue: 0,0:16:49.10,0:16:52.49,Default,,0,0,0,,because you truly cherished them.
+Dialogue: 0,0:16:52.49,0:16:54.37,Default,,0,0,0,,That's not it.
+Dialogue: 0,0:16:54.37,0:16:58.08,Default,,0,0,0,,That's just what you want to believe.
+Dialogue: 0,0:16:58.08,0:17:00.21,Default,,0,0,0,,That's why you always play the villain
+Dialogue: 0,0:17:00.21,0:17:03.75,Default,,0,0,0,,and choose self-sacrificing solutions.
+Dialogue: 0,0:17:03.75,0:17:06.38,Default,,0,0,0,,I'm not that noble.
+Dialogue: 0,0:17:06.38,0:17:08.63,Default,,0,0,0,,The real Saku Chitose…
+Dialogue: 0,0:17:08.63,0:17:11.39,Default,,0,0,0,,is someone who gives up on things
+Dialogue: 0,0:17:11.39,0:17:13.22,Default,,0,0,0,,but can't let go completely.
+Dialogue: 0,0:17:13.22,0:17:16.77,Default,,0,0,0,,Just an ordinary kid\Nwho keeps struggling to the end.
+Dialogue: 0,0:17:17.82,0:17:18.89,Default,,0,0,0,,That kind of person
+Dialogue: 0,0:17:19.50,0:17:22.35,Default,,0,0,0,,is exactly what we call a hero.
+Dialogue: 0,0:17:24.52,0:17:28.11,Default,,0,0,0,,Not everyone\Ncan keep struggling like you do,
+Dialogue: 0,0:17:28.11,0:17:31.84,Default,,0,0,0,,or reach for the moon\Neven when they know it's out of reach.
+Dialogue: 0,0:17:32.37,0:17:34.45,Default,,0,0,0,,So when people see someone like that,
+Dialogue: 0,0:17:34.45,0:17:39.41,Default,,0,0,0,,they try to convince themselves,\N"I'm normal, and he's the outlier."
+Dialogue: 0,0:17:39.41,0:17:40.58,Default,,0,0,0,,If they don't,
+Dialogue: 0,0:17:40.58,0:17:43.78,Default,,0,0,0,,they can't accept\Ntheir own lack of passion.
+Dialogue: 0,0:17:44.42,0:17:48.55,Default,,0,0,0,,What you yearn for might be the full moon.
+Dialogue: 0,0:17:49.49,0:17:53.51,Default,,0,0,0,,But the half-moon and new moon in between,
+Dialogue: 0,0:17:53.51,0:17:56.56,Default,,0,0,0,,and the glass marble\Nfloating in a Ramune bottle,
+Dialogue: 0,0:17:56.97,0:18:00.56,Default,,0,0,0,,are all treasures to someone.
+Dialogue: 0,0:18:02.69,0:18:05.09,Default,,0,0,0,,Touch me.
+Dialogue: 0,0:18:05.56,0:18:06.82,Default,,0,0,0,,Touch my forehead,
+Dialogue: 0,0:18:06.82,0:18:08.19,Default,,0,0,0,,my cheeks,
+Dialogue: 0,0:18:08.19,0:18:09.55,Default,,0,0,0,,and my lips.
+Dialogue: 0,0:18:10.32,0:18:12.95,Default,,0,0,0,,It's a bit embarrassing,\Nbut my thighs too.
+Dialogue: 0,0:18:12.95,0:18:14.70,Default,,0,0,0,,And my knees.
+Dialogue: 0,0:18:18.34,0:18:20.37,Default,,0,0,0,,I'm right here.
+Dialogue: 0,0:18:21.12,0:18:25.33,Default,,0,0,0,,You really are a shining light to someone.
+Dialogue: 0,0:18:26.06,0:18:28.40,Default,,0,0,0,,I'll prove it to you.
+Dialogue: 0,0:18:32.09,0:18:36.35,Default,,0,0,0,,That smile floating\Nin the deep blue night sky
+Dialogue: 0,0:18:37.12,0:18:41.47,Default,,0,0,0,,looks like the moon\NI keep reaching for.
+Dialogue: 0,0:18:43.35,0:18:46.22,Default,,0,0,0,,We talked about so many things.
+Dialogue: 0,0:18:46.22,0:18:48.73,Default,,0,0,0,,Urban legends we believed as children.
+Dialogue: 0,0:18:49.33,0:18:51.36,Default,,0,0,0,,Our own secret hideouts.
+Dialogue: 0,0:18:51.36,0:18:52.99,Default,,0,0,0,,Our favorite toys.
+Dialogue: 0,0:18:53.70,0:18:58.67,Default,,0,0,0,,As if stopping the conversation\Nwould wake us from this dream.
+Dialogue: 0,0:19:03.25,0:19:05.50,Default,,0,0,0,,If, ten years from now,
+Dialogue: 0,0:19:05.50,0:19:08.75,Default,,0,0,0,,I suddenly miss this night,
+Dialogue: 0,0:19:08.75,0:19:10.13,Default,,0,0,0,,I wonder…
+Dialogue: 0,0:19:10.13,0:19:13.76,Default,,0,0,0,,what kind of adults we'll have become.
+Dialogue: 0,0:19:14.22,0:19:16.93,Default,,0,0,0,,And who will be the one
+Dialogue: 0,0:19:16.93,0:19:18.01,Default,,0,0,0,,by our side then?
+Dialogue: 0,0:19:33.65,0:19:35.89,Default,,0,0,0,,My mission's over.
+Dialogue: 0,0:19:36.64,0:19:41.73,Default,,0,0,0,,From here on, Asuka will surely turn it\Ninto a one-of-a-kind story.
+Dialogue: 0,0:19:42.56,0:19:44.79,Default,,0,0,0,,Half-asleep, half-awake,
+Dialogue: 0,0:19:44.79,0:19:48.85,Default,,0,0,0,,a boy and girl run along a small trail\Nthrough the summer fields.
+Dialogue: 0,0:19:58.18,0:20:00.68,Default,,0,0,0,,Can I hold your hand?
+Dialogue: 0,0:20:33.71,0:20:37.30,Default,,0,0,0,,Dad, I'm sorry for making you worry.
+Dialogue: 0,0:20:37.30,0:20:40.80,Default,,0,0,0,,Whatever you do, follow the rules.
+Dialogue: 0,0:20:42.68,0:20:45.06,Default,,0,0,0,,Sorry for worrying you too, Kura.
+Dialogue: 0,0:20:45.87,0:20:49.19,Default,,0,0,0,,I only have one concern.
+Dialogue: 0,0:20:51.61,0:20:53.98,Default,,0,0,0,,I have a favor to ask you both.
+Dialogue: 0,0:20:53.98,0:20:55.65,Default,,0,0,0,,After school the day after tomorrow,
+Dialogue: 0,0:20:55.65,0:20:58.99,Default,,0,0,0,,can we have another\Nparent-teacher-student conference?
+Dialogue: 0,0:21:00.99,0:21:04.08,Default,,0,0,0,,Sure. I'm free anyway.
+Dialogue: 0,0:21:04.08,0:21:05.66,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:21:09.54,0:21:12.08,Default,,0,0,0,,This will be the last time.
+Dialogue: 0,0:21:12.63,0:21:13.63,Default,,0,0,0,,Okay.
+Dialogue: 0,0:21:14.84,0:21:20.13,Default,,0,0,0,,And let's go on another date\Ntomorrow after school.
+Dialogue: 0,0:21:20.13,0:21:21.26,Default,,0,0,0,,What?
+Dialogue: 0,0:21:21.26,0:21:23.47,Default,,0,0,0,,It's settled then!
+Dialogue: 0,0:21:28.60,0:21:29.73,Default,,0,0,0,,Mr. Nishino.
+Dialogue: 0,0:21:30.85,0:21:32.35,Default,,0,0,0,,Here.
+Dialogue: 0,0:21:32.35,0:21:34.44,Default,,0,0,0,,Didn't I say I don't like it?
+Dialogue: 0,0:21:34.44,0:21:36.32,Default,,0,0,0,,That's why I'm giving it to you.
+Dialogue: 0,0:21:43.06,0:21:45.62,Default,,0,0,0,,My day off was totally ruined.
+Dialogue: 0,0:21:45.62,0:21:47.41,Default,,0,0,0,,You'd better treat me to yakiniku.
+Dialogue: 0,0:21:47.41,0:21:49.50,Default,,0,0,0,,Can we just do Hachiban?
+Dialogue: 0,0:21:49.50,0:21:52.17,Default,,0,0,0,,Then I'm adding gyoza and beer.
+Dialogue: 0,0:21:52.17,0:21:55.01,Default,,0,0,0,,Don't make your student buy you drinks!
+Dialogue: 0,0:21:58.00,0:21:59.89,Default,,0,0,0,,With this,
+Dialogue: 0,0:22:00.50,0:22:03.33,Default,,0,0,0,,our brief runaway is truly over.
+Dialogue: 0,0:23:37.77,0:23:39.46,Default Above,,0,0,0,,Tomorrow's Wind.

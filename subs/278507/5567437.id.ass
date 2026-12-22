@@ -1,0 +1,462 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0,0,0,1
+Style: judul ep,Noto Sans,70,&H00DB2734,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,4,0,3,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:17.58,0:00:22.25,tanda,,0,0,0,,{\fad(200,0)\an5\fs70\c&HF0E9EB&\frz24.21\pos(1055.867,979.067)}Hinami Aoi
+Dialogue: 0,0:00:23.25,0:00:27.00,tanda,,0,0,0,,{\an5\fs80\c&H706E6E&\frz26.65\pos(499.904,246.096)}Mizusawa
+Dialogue: 0,0:00:23.25,0:00:27.00,tanda,,0,0,0,,{\an1\bord3\fs80\c&H706E6E&\frz27.65\pos(287.667,754)\3c&HF7F7F7&}Fumiya, maaf, bisa kerja dari sekarang?\NAda satu orang yang tidak bisa datang
+Dialogue: 0,0:02:00.89,0:02:05.91,judul ep,,0,0,0,,{\fad(500,500)\an1\blur0\c&HB2C909&\pos(120,789)\b1}Walaupun Kau Terus Tersesat di dalam Pilihan,\NCerita Tidak Akan Berlanjut
+Dialogue: 0,0:08:36.43,0:08:41.45,tanda,,0,0,0,,{\fad(200,0)\an5\fs70\bord2\c&HD9B258&\3c&HFFFFFF&\pos(474,27)}Rute Nanami Hinami
+Dialogue: 0,0:08:36.43,0:08:41.45,tanda,,0,0,0,,{\fad(200,0)\an5\bord2\fs70\c&HC2609A&\3c&HFFFFFF&\pos(1485.333,27)}Rute Kikuchi Fuuka
+Dialogue: 0,0:08:36.43,0:08:41.45,tanda,,0,0,0,,{\fad(200,0)\an5\fs80\bord2\c&H717171&\3c&HFFFFFF&\pos(376,756)}Event
+Dialogue: 0,0:08:36.43,0:08:41.45,tanda,,0,0,0,,{\fad(200,0)\an5\fs80\bord2\c&H717171&\3c&HFFFFFF&\pos(376,566)}Event
+Dialogue: 0,0:08:36.43,0:08:41.45,tanda,,0,0,0,,{\fad(200,0)\an5\fs80\bord2\c&H717171&\3c&HFFFFFF&\pos(1386,568)}Event
+Dialogue: 0,0:08:36.43,0:08:41.45,tanda,,0,0,0,,{\fad(200,0)\an5\fs80\bord2\c&H717171&\3c&HFFFFFF&\pos(1386,746)}Event
+Dialogue: 0,0:08:36.43,0:08:41.45,tanda,,0,0,0,,{\fad(200,0)\an5\fs80\bord2\c&H717171&\3c&HFFFFFF&\pos(376,928)}Event
+Dialogue: 0,0:08:36.43,0:08:41.45,tanda,,0,0,0,,{\fad(200,0)\an5\fs80\bord2\c&H717171&\3c&HFFFFFF&\pos(1386,926)}Event
+Dialogue: 10,0:00:03.22,0:00:06.23,dialog,,0,0,0,,"Kau berpikir suka yang seperti "itu", bukan?"
+Dialogue: 10,0:00:06.54,0:00:09.15,dialog,,0,0,0,,"Memang benar itu adalah\Nsuka yang seperti 'itu', sih, ya?"
+Dialogue: 10,0:00:09.97,0:00:13.84,dialog,,0,0,0,,Tidak, terhadap karakter lemah sepertiku,\Napa hal itu bisa terjadi?
+Dialogue: 10,0:00:13.84,0:00:17.37,dialog,,0,0,0,,Di saat seperti ini, sebaiknya aku\Nmeminta bantuan kepada karakter kuat.
+Dialogue: 10,0:00:18.62,0:00:21.37,dialog - atas,,0,0,0,,Sebaiknya aku harus meminta saran\Nkepada Hinami, ya?
+Dialogue: 10,0:00:24.35,0:00:25.72,dialog,,0,0,0,,Mizusawa?
+Dialogue: 10,0:02:00.85,0:02:03.01,dialog,,0,0,0,,Maaf tiba-tiba.
+Dialogue: 10,0:02:03.01,0:02:04.57,dialog,,0,0,0,,Kau sudah membantuku.
+Dialogue: 10,0:02:04.57,0:02:05.27,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:02:06.21,0:02:07.60,dialog,,0,0,0,,Ada apa, Fumiya?
+Dialogue: 10,0:02:08.24,0:02:11.98,dialog,,0,0,0,,Aku tidak bisa memberi tahu ini\Ntentang Mimimi, ya?
+Dialogue: 10,0:02:13.88,0:02:15.99,dialog,,0,0,0,,Apa ini tentang cewek?
+Dialogue: 10,0:02:17.11,0:02:19.05,dialog,,0,0,0,,Aku benar, ya?
+Dialogue: 10,0:02:19.05,0:02:21.13,dialog,,0,0,0,,Apa kau ditolak oleh seseorang?
+Dialogue: 10,0:02:21.93,0:02:23.66,dialog,,0,0,0,,Apa kau mengatakan cintamu terlalu cepat?
+Dialogue: 10,0:02:23.97,0:02:26.66,dialog,,0,0,0,,Tidak, bukannya aku sudah ditolak...
+Dialogue: 10,0:02:27.81,0:02:30.03,dialog,,0,0,0,,Sebaliknya, apa ada yang menyatakan\Ncintanya kepadamu?
+Dialogue: 10,0:02:30.03,0:02:32.65,dialog,,0,0,0,,Akhir-akhir ini kau selalu berdua, sih, ya,
+Dialogue: 10,0:02:32.65,0:02:33.71,dialog,,0,0,0,,bersama Kikuchi.
+Dialogue: 10,0:02:33.73,0:02:34.52,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:02:34.52,0:02:35.84,dialog,,0,0,0,,Kikuchi?
+Dialogue: 10,0:02:36.85,0:02:38.22,dialog,,0,0,0,,Bukan, ya?
+Dialogue: 10,0:02:39.42,0:02:41.01,dialog,,0,0,0,,Tidak...
+Dialogue: 10,0:02:42.32,0:02:43.92,dialog,,0,0,0,,Itu artinya...
+Dialogue: 10,0:02:44.51,0:02:46.52,dialog,,0,0,0,,Yang memiliki kemungkinan...
+Dialogue: 10,0:02:47.80,0:02:49.19,dialog,,0,0,0,,Apa Mimimi?
+Dialogue: 10,0:02:50.44,0:02:54.07,dialog,,0,0,0,,Hei, hei, betulan Mimimi?
+Dialogue: 10,0:02:56.70,0:02:58.16,dialog,,0,0,0,,Jadi begitu, ya.
+Dialogue: 10,0:02:58.73,0:03:01.45,dialog,,0,0,0,,Jadi, kenapa kau bingung, Fumiya?
+Dialogue: 10,0:03:01.72,0:03:06.45,dialog,,0,0,0,,Pertama-tama, aku bahkan tidak tahu\Napakah itu sebuah pengakuan cinta atau bukan.
+Dialogue: 10,0:03:06.90,0:03:08.83,dialog,,0,0,0,,Ambigu, ya.
+Dialogue: 10,0:03:08.83,0:03:11.16,dialog,,0,0,0,,Bisa dibilang pengakuan cinta,
+Dialogue: 10,0:03:11.16,0:03:12.83,dialog,,0,0,0,,bisa juga dibilang tarik ulur.
+Dialogue: 10,0:03:13.50,0:03:15.34,dialog,,0,0,0,,Tarik ulur...
+Dialogue: 10,0:03:15.34,0:03:18.26,dialog,,0,0,0,,Jika kau ingin meneruskan\Nhubungan seperti selama ini,
+Dialogue: 10,0:03:18.26,0:03:20.88,dialog,,0,0,0,,kau bisa diam\Ndan bertindak seperti selama ini,
+Dialogue: 10,0:03:20.88,0:03:22.33,dialog,,0,0,0,,itu sama sekali tidak masalah.
+Dialogue: 10,0:03:22.33,0:03:24.45,dialog,,0,0,0,,A-Apa iya?
+Dialogue: 10,0:03:24.45,0:03:26.91,dialog,,0,0,0,,Yang bisa kukatakan,
+Dialogue: 10,0:03:26.91,0:03:31.09,dialog,,0,0,0,,jika kau sekarang dalam keadaan\Ningin berpacaran dengan Mimimi,
+Dialogue: 10,0:03:31.09,0:03:32.31,dialog,,0,0,0,,kurasa kau bisa.
+Dialogue: 10,0:03:32.31,0:03:33.02,dialog,,0,0,0,,Hah?!
+Dialogue: 10,0:03:33.47,0:03:34.52,dialog,,0,0,0,,Berisik.
+Dialogue: 10,0:03:36.09,0:03:37.15,dialog,,0,0,0,,Maaf.
+Dialogue: 10,0:03:37.15,0:03:41.81,dialog,,0,0,0,,Ya, tapi memang terlihat\Nkalau dia sedang tergesa-gesa.
+Dialogue: 10,0:03:41.81,0:03:43.25,dialog,,0,0,0,,Maksudmu apa?
+Dialogue: 10,0:03:43.25,0:03:44.61,dialog,,0,0,0,,Aku sudah bilang, bukan?
+Dialogue: 10,0:03:44.61,0:03:46.66,dialog,,0,0,0,,Dia yang populer, akan populer.
+Dialogue: 10,0:03:46.66,0:03:50.18,dialog,,0,0,0,,Mimimi itu tergesa-gesa\Nkarena takut kau direbut
+Dialogue: 10,0:03:50.18,0:03:56.42,dialog,,0,0,0,,oleh orang lain seperti Kikuchi\Ndan gadis SMA lainnya.
+Dialogue: 10,0:03:56.65,0:04:01.30,dialog,,0,0,0,,Tapi jika orang seperti aku direbut pun,\Npenggantinya ada banyak.
+Dialogue: 10,0:04:01.30,0:04:02.55,dialog,,0,0,0,,Kau ini...
+Dialogue: 10,0:04:03.54,0:04:06.39,dialog,,0,0,0,,Kapan bisa berhenti mencela diri sendiri?
+Dialogue: 10,0:04:06.39,0:04:09.95,dialog,,0,0,0,,Menjadikan kelemahanmu seperti itu,
+Dialogue: 10,0:04:09.95,0:04:13.14,dialog,,0,0,0,,sebagai alasan untuk berpaling\Ndari harapan dan niat baik orang lain
+Dialogue: 10,0:04:13.14,0:04:15.40,dialog,,0,0,0,,adalah kebiasaan burukmu.
+Dialogue: 10,0:04:15.40,0:04:17.12,dialog,,0,0,0,,Apa kau menyadarinya?
+Dialogue: 10,0:04:17.12,0:04:19.63,dialog,,0,0,0,,Saat kau merendahkan dirimu sendiri,
+Dialogue: 10,0:04:19.63,0:04:22.03,dialog,,0,0,0,,wajahmu menunjukkan ekspresi lega.
+Dialogue: 10,0:04:23.15,0:04:25.78,dialog,,0,0,0,,Jangan merasa lega\Ndengan merendahkan dirimu!
+Dialogue: 10,0:04:25.78,0:04:27.84,dialog,,0,0,0,,Kau harus meningkatkan standarmu sendiri,
+Dialogue: 10,0:04:27.84,0:04:29.57,dialog,,0,0,0,,merasa cemas kemudian berusaha,
+Dialogue: 10,0:04:29.57,0:04:34.16,dialog,,0,0,0,,dan merasa lega di saat pertama kali\Nkau bisa melewati standar itu,
+Dialogue: 10,0:04:34.16,0:04:36.79,dialog,,0,0,0,,adalah pria keren yang sebenarnya.
+Dialogue: 10,0:04:36.79,0:04:38.56,dialog,,0,0,0,,Sejujurnya,
+Dialogue: 10,0:04:38.56,0:04:41.14,dialog,,0,0,0,,merendahkan dirimu sendiri adalah hakmu.
+Dialogue: 10,0:04:41.14,0:04:42.42,dialog,,0,0,0,,Lakukan sesukamu.
+Dialogue: 10,0:04:42.42,0:04:45.93,dialog,,0,0,0,,Tapi saat kau merendahkan dirimu sendiri,
+Dialogue: 10,0:04:45.93,0:04:49.89,dialog,,0,0,0,,mereka yang menyukaimu akan merasa sedih.
+Dialogue: 10,0:04:58.36,0:05:03.79,dialog,,0,0,0,,Tidak salah lagi, dalam kehidupan ini\Naku adalah karakter lemah, 'kan?
+Dialogue: 10,0:05:03.79,0:05:06.25,dialog,,0,0,0,,Walaupun diri sendiri berpikir\Naku hanya berkata jujur,
+Dialogue: 10,0:05:06.25,0:05:08.73,dialog,,0,0,0,,kemudian menjadikan kelemahanmu\Nsebagai alasan.
+Dialogue: 10,0:05:08.73,0:05:12.52,dialog,,0,0,0,,Lalu berhenti berpikir tentang\Ntidak mungkin seseorang akan memilihku.
+Dialogue: 10,0:05:12.52,0:05:17.12,dialog,,0,0,0,,Tapi sesungguhnya,\Ndi suatu tempat di dalam hatiku mengetahuinya.
+Dialogue: 10,0:05:17.55,0:05:20.84,dialog,,0,0,0,,Itu hanya berpura-pura tidak mengetahuinya.
+Dialogue: 10,0:05:20.84,0:05:23.97,dialog,,0,0,0,,Itulah kenapa aku yang sekarang di sini,
+Dialogue: 10,0:05:23.97,0:05:27.97,dialog,,0,0,0,,berusaha mengatakan arti\Nkejujuran yang sebenarnya.
+Dialogue: 10,0:05:28.60,0:05:29.72,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:05:29.72,0:05:30.72,dialog,,0,0,0,,Dia.
+Dialogue: 10,0:05:31.13,0:05:33.10,dialog,,0,0,0,,Nanami Hinami itu...
+Dialogue: 10,0:05:33.95,0:05:36.46,dialog,,0,0,0,,Menyukaiku.
+Dialogue: 10,0:05:39.36,0:05:40.23,dialog,,0,0,0,,Kalau begitu,
+Dialogue: 10,0:05:40.61,0:05:42.83,dialog,,0,0,0,,yang harus kau taklukkan itu\Ndua orang lebih.
+Dialogue: 10,0:05:43.48,0:05:46.24,dialog,,0,0,0,,Kau sudah memutuskan orangnya siapa, 'kan?
+Dialogue: 10,0:05:46.24,0:05:49.16,dialog,,0,0,0,,Hinami, ada satu hal yang ingin kutanyakan.
+Dialogue: 10,0:05:49.16,0:05:50.24,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:05:50.24,0:05:54.70,dialog,,0,0,0,,Menyukai seseorang itu... maksudnya apa?
+Dialogue: 10,0:05:55.21,0:05:58.08,dialog,,0,0,0,,Kenapa kau mengucapkan hal memalukan\Ndengan tersenyum seperti itu?
+Dialogue: 10,0:05:58.57,0:06:02.96,dialog,,0,0,0,,Jika kau mengatakannya seperti itu,\Naku jadi malu sungguhan. Hentikan.
+Dialogue: 10,0:06:03.56,0:06:06.33,dialog,,0,0,0,,Jika dikatakan secara analisis,
+Dialogue: 10,0:06:06.33,0:06:09.53,dialog,,0,0,0,,sifat posesif yang dibutuhkan...
+Dialogue: 10,0:06:09.53,0:06:12.35,dialog,,0,0,0,,atau sebuah kecocokan hubungan.
+Dialogue: 10,0:06:12.35,0:06:13.71,dialog,,0,0,0,,Secara tepatnya,
+Dialogue: 10,0:06:13.71,0:06:15.85,dialog,,0,0,0,,Itu adalah emosi yang campur aduk.
+Dialogue: 10,0:06:16.35,0:06:18.22,dialog,,0,0,0,,Seperti itulah kira-kira.
+Dialogue: 10,0:06:18.22,0:06:22.72,dialog,,0,0,0,,Tidak, yang ingin kukatakan\Nadalah hal yang lebih pribadi,
+Dialogue: 10,0:06:22.72,0:06:26.49,dialog,,0,0,0,,Seperti kau menyukai siapa...
+Dialogue: 10,0:06:26.49,0:06:30.74,dialog,,0,0,0,,Atau seperti bagaimana caranya\Nkau bisa mengetahui hal seperti itu.
+Dialogue: 10,0:06:32.03,0:06:33.99,dialog,,0,0,0,,Kau masih berkata hal seperti itu?
+Dialogue: 10,0:06:33.99,0:06:37.12,dialog,,0,0,0,,Aku memiliki perasaan\Nuntuk segera memutuskan.
+Dialogue: 10,0:06:37.12,0:06:40.37,dialog,,0,0,0,,Tapi masih belum bisa memutuskan.
+Dialogue: 10,0:06:40.37,0:06:41.48,dialog,,0,0,0,,Dengar, ya?
+Dialogue: 10,0:06:41.48,0:06:44.97,dialog,,0,0,0,,Karena itulah kau harus\Nmemilih lebih dari dua orang.
+Dialogue: 10,0:06:44.97,0:06:48.37,dialog,,0,0,0,,Tidak bisa memilih seseorang\Nadalah sebuah perasaan yang tulus,
+Dialogue: 10,0:06:48.37,0:06:50.89,dialog,,0,0,0,,tapi memaksa untuk mempersempitnya\Nmenjadi satu orang itu.
+Dialogue: 10,0:06:50.89,0:06:54.01,dialog,,0,0,0,,Termasuk hal yang lebih tidak jujur, bukan?
+Dialogue: 10,0:06:55.64,0:06:57.39,dialog,,0,0,0,,Atau mungkin apa?
+Dialogue: 10,0:06:57.39,0:07:01.40,dialog,,0,0,0,,Kau tidak ada ketertarikan\Nkepada satu pun perempuan?
+Dialogue: 10,0:07:01.40,0:07:04.65,dialog,,0,0,0,,Tidak, bukannya tidak ada...
+Dialogue: 10,0:07:04.88,0:07:08.54,dialog,,0,0,0,,Lagi pula, bukannya berarti aku menyuruhmu\Nuntuk mengungkapkan cintamu kepadanya,
+Dialogue: 10,0:07:08.54,0:07:11.08,dialog,,0,0,0,,kau boleh memilihnya meskipun tidak yakin.
+Dialogue: 10,0:07:11.08,0:07:14.32,dialog,,0,0,0,,Dengan siapa kau ingin\Nmemperdalam hubungan selanjutnya,
+Dialogue: 10,0:07:14.32,0:07:16.16,dialog,,0,0,0,,kau boleh memutuskannya lagi.
+Dialogue: 10,0:07:18.06,0:07:19.66,dialog,,0,0,0,,Aku mengerti.
+Dialogue: 10,0:07:20.13,0:07:22.25,dialog,,0,0,0,,Aku tertarik dengan...
+Dialogue: 10,0:07:23.79,0:07:25.56,dialog,,0,0,0,,Mimimi dan Kikuchi.
+Dialogue: 10,0:07:28.72,0:07:31.34,dialog,,0,0,0,,Meskipun begitu,\Nmengingat sebingung apa dirimu,
+Dialogue: 10,0:07:31.34,0:07:34.85,dialog,,0,0,0,,jawabanmu terlalu terprediksi\Nsampai aku tak bisa berkata apa-apa.
+Dialogue: 10,0:07:35.50,0:07:36.85,dialog,,0,0,0,,Berisik!
+Dialogue: 10,0:07:37.30,0:07:39.85,dialog,,0,0,0,,Kalau begitu, mulai hari ini...
+Dialogue: 10,0:07:39.85,0:07:44.86,dialog,,0,0,0,,Kau harus mendekatkan jarakmu dengan\Ntujuan untuk menjadi hubungan pacaran.
+Dialogue: 10,0:07:44.86,0:07:47.36,dialog,,0,0,0,,Hubungan pacaran...
+Dialogue: 10,0:07:47.36,0:07:49.54,dialog,,0,0,0,,Coba kau bayangkan.
+Dialogue: 10,0:07:49.54,0:07:51.61,dialog,,0,0,0,,Mimimi yang datang ke kamarmu.
+Dialogue: 10,0:07:52.13,0:07:54.70,dialog,,0,0,0,,Duduk berduaan di atas kasur.
+Dialogue: 10,0:07:54.70,0:07:56.95,dialog,,0,0,0,,Saling berbicara satu sama lain.
+Dialogue: 10,0:07:56.95,0:07:59.20,dialog,,0,0,0,,Saling berpegangan tangan.
+Dialogue: 10,0:07:59.80,0:08:02.04,dialog,,0,0,0,,Atau dengan Fuuka.
+Dialogue: 10,0:08:02.04,0:08:04.29,dialog,,0,0,0,,Saling berbicara satu sama lain.
+Dialogue: 10,0:08:04.29,0:08:06.79,dialog,,0,0,0,,Berpegangan tangan...
+Dialogue: 10,0:08:08.16,0:08:09.25,dialog,,0,0,0,,Oke.
+Dialogue: 10,0:08:10.05,0:08:12.30,dialog,,0,0,0,,Sepertinya kau sudah berhasil\Nmembayangkannya, ya.
+Dialogue: 10,0:08:12.65,0:08:13.95,dialog,,0,0,0,,Dia...
+Dialogue: 10,0:08:14.55,0:08:17.81,dialog,,0,0,0,,Kalau begitu, kita putuskan terlebih dahulu\Ntujuan selanjutnya.
+Dialogue: 10,0:08:18.18,0:08:20.81,dialog,,0,0,0,,Memutuskan siapa yang kau sukai.
+Dialogue: 10,0:08:21.44,0:08:23.06,dialog,,0,0,0,,Saat jawaban itu sudah ada.
+Dialogue: 10,0:08:23.06,0:08:26.51,dialog,,0,0,0,,Menjadikan targetmu mengerti\Ndengan maksudmu sebagai tujuan.
+Dialogue: 10,0:08:26.51,0:08:30.61,dialog,,0,0,0,,Tujuan kecil yang harus kau capai\Nsampai festival budaya kali ini adalah
+Dialogue: 10,0:08:30.61,0:08:33.99,dialog,,0,0,0,,mengisi peta event cinta sejati.
+Dialogue: 10,0:08:33.99,0:08:36.37,dialog,,0,0,0,,Peta event...
+Dialogue: 10,0:08:36.96,0:08:41.45,dialog,,0,0,0,,{\pos(884.8,1015)}Seperti simulasi\Npeta event cinta sejati, ya?
+Dialogue: 10,0:08:41.97,0:08:43.58,dialog,,0,0,0,,Super betul.
+Dialogue: 10,0:08:44.03,0:08:46.19,dialog,,0,0,0,,Kemudian pada akhirnya\Nkau mengungkapkan cintamu,
+Dialogue: 10,0:08:46.19,0:08:47.71,dialog,,0,0,0,,jika berakhir jadi sepasang kekasih,
+Dialogue: 10,0:08:48.24,0:08:50.84,dialog,,0,0,0,,tujuan sedangmu berhasil diselesaikan.
+Dialogue: 10,0:08:51.18,0:08:52.59,dialog,,0,0,0,,Tunggu sebentar.
+Dialogue: 10,0:08:52.59,0:08:54.20,dialog,,0,0,0,,Ada apa?
+Dialogue: 10,0:08:54.20,0:08:57.48,dialog,,0,0,0,,Aku tidak ingin menjadikan\Nmengungkapkan cinta sebagai tujuanku.
+Dialogue: 10,0:08:57.48,0:08:59.60,dialog,,0,0,0,,Jika aku memang\Nakan mengungkapkan cintaku...
+Dialogue: 10,0:08:59.60,0:09:03.07,dialog,,0,0,0,,Aku tidak ingin melakukannya\Nsebagai tujuan atau tugas.
+Dialogue: 10,0:09:04.46,0:09:09.36,dialog,,0,0,0,,Aku ingin melakukannya\Nkarena aku merasa ingin melakukannya.
+Dialogue: 10,0:09:09.36,0:09:11.47,dialog,,0,0,0,,Hah, apa?
+Dialogue: 10,0:09:11.47,0:09:13.31,dialog,,0,0,0,,Kau mau bilang\Nkalau hasil itu tidak penting,
+Dialogue: 10,0:09:13.31,0:09:16.13,dialog,,0,0,0,,yang penting itu\Nbagaimana kau melakukannya?
+Dialogue: 10,0:09:16.13,0:09:18.12,dialog,,0,0,0,,nanashi berkata seperti itu?
+Dialogue: 10,0:09:18.12,0:09:22.24,dialog,,0,0,0,,Aku merasa hasil juga penting.
+Dialogue: 10,0:09:22.24,0:09:23.29,dialog,,0,0,0,,Benar, 'kan?
+Dialogue: 10,0:09:23.29,0:09:24.75,dialog,,0,0,0,,Kalau begitu, tidak masalah.
+Dialogue: 10,0:09:24.75,0:09:27.56,dialog,,0,0,0,,Menganggap hasil dan bagaimana cara\Nmelakukannya sebagai hal penting
+Dialogue: 10,0:09:27.57,0:09:29.61,dialog,,0,0,0,,adalah cara bermain nanashi.
+Dialogue: 10,0:09:29.61,0:09:33.76,dialog,,0,0,0,,Aku berpikir kalau sudah bisa menjadi\Nnomor satu di Jepang dengan cara itu.
+Dialogue: 10,0:09:34.11,0:09:38.66,dialog,,0,0,0,,Dalam kehidupan pun tingkat keberhasilannya,\Nakan tinggi jika seperti itu, 'kan?
+Dialogue: 10,0:09:40.64,0:09:43.81,dialog,,0,0,0,,Jika kau berkata seperti itu,\Naku tidak masalah.
+Dialogue: 10,0:09:44.54,0:09:45.81,dialog,,0,0,0,,Kalau begitu selanjutnya,
+Dialogue: 10,0:09:45.81,0:09:48.44,dialog,,0,0,0,,kita bahas detail tentang peta event.
+Dialogue: 10,0:09:48.44,0:09:49.31,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:09:49.31,0:09:51.32,dialog,,0,0,0,,Event yang harus kau selesaikan adalah...
+Dialogue: 10,0:09:51.64,0:09:53.32,dialog,,0,0,0,,Aku sudah mengirimkan tiga.
+Dialogue: 10,0:09:55.21,0:09:57.32,dialog,,0,0,0,,Untuk permulaan, yang pertama.
+Dialogue: 10,0:09:57.32,0:10:00.83,dialog,,0,0,0,,Diskusikan syarat seperti apa yang kalian\Ninginkan dengan orang yang kau ingin kencani.
+Dialogue: 10,0:10:00.83,0:10:03.33,dialog,,0,0,0,,Langsung ke intinya.
+Dialogue: 10,0:10:03.33,0:10:04.58,dialog,,0,0,0,,Yang kedua.
+Dialogue: 10,0:10:04.91,0:10:08.58,dialog,,0,0,0,,Secara sadar berpegangan tangan\Nselama lima detik lebih.
+Dialogue: 10,0:10:09.30,0:10:10.08,dialog,,0,0,0,,Hah?
+Dialogue: 10,0:10:10.43,0:10:11.34,dialog,,0,0,0,,Yang ketiga.
+Dialogue: 10,0:10:11.97,0:10:14.84,dialog,,0,0,0,,Memakai aksesori yang sama.
+Dialogue: 10,0:10:14.84,0:10:16.51,dialog,,0,0,0,,Tunggu dulu!
+Dialogue: 10,0:10:16.51,0:10:20.85,dialog,,0,0,0,,Bukankah perbedaan tingkat kesulitan\Nsetiap tugasnya sangat tinggi sekali?
+Dialogue: 10,0:10:20.85,0:10:22.43,dialog,,0,0,0,,Memang benar.
+Dialogue: 10,0:10:22.43,0:10:24.32,dialog,,0,0,0,,Tapi kau pasti bisa melakukannya.
+Dialogue: 10,0:10:25.21,0:10:27.20,dialog,,0,0,0,,Sampai saat ini pun,
+Dialogue: 10,0:10:27.20,0:10:30.34,dialog,,0,0,0,,kau berhasil menyelesaikan tugas-tugasmu.
+Dialogue: 10,0:10:30.34,0:10:32.11,dialog,,0,0,0,,Bukankah begitu?
+Dialogue: 10,0:10:45.00,0:10:45.97,dialog,,0,0,0,,Baiklah...
+Dialogue: 10,0:10:49.00,0:10:52.82,dialog,,0,0,0,,Di dalam menu kantin ada kare keju.
+Dialogue: 10,0:10:52.82,0:10:55.58,dialog,,0,0,0,,Kau menggunakan kekuasaanmu\Nsebagai ketua OSIS, bukan?
+Dialogue: 10,0:10:55.58,0:10:57.59,dialog,,0,0,0,,Tidak mungkin seperti itu, bukan?
+Dialogue: 10,0:10:57.59,0:10:59.20,dialog,,0,0,0,,Sungguh?
+Dialogue: 10,0:11:08.57,0:11:10.65,dialog,,0,0,0,,A-Apa ini?
+Dialogue: 10,0:11:10.65,0:11:13.40,dialog,,0,0,0,,Mimimi, kau kenapa?
+Dialogue: 10,0:11:13.40,0:11:14.78,dialog,,0,0,0,,Gawat.
+Dialogue: 10,0:11:14.78,0:11:15.87,dialog,,0,0,0,,Aku, sih, tidak apa-apa.
+Dialogue: 10,0:11:15.87,0:11:19.15,dialog,,0,0,0,,Tapi jika Mimimi bertingkah aneh,\NHinami akan mengetahuinya.
+Dialogue: 10,0:11:26.05,0:11:30.34,dialog,,0,0,0,,Mizusawa berkata jika pola bertindak biasa\Nseperti selama ini bisa dilakukan,
+Dialogue: 10,0:11:31.09,0:11:32.96,dialog,,0,0,0,,tapi sepertinya aku tidak bisa.
+Dialogue: 10,0:11:49.73,0:11:54.44,dialog,,0,0,0,,Yang pertama, syarat seperti apa\Ndengan orang yang kau ingin kencani, ya?
+Dialogue: 10,0:11:55.34,0:11:56.77,dialog,,0,0,0,,Maaf membuatmu menunggu.
+Dialogue: 10,0:11:58.52,0:12:00.40,dialog,,0,0,0,,Maafkan aku.
+Dialogue: 10,0:12:00.40,0:12:02.66,dialog,,0,0,0,,Apa aku mengejutkanmu?
+Dialogue: 10,0:12:02.66,0:12:05.73,dialog,,0,0,0,,Ah, tidak, aku baik-baik saja.
+Dialogue: 10,0:12:08.06,0:12:09.41,dialog,,0,0,0,,Hebat sekali.
+Dialogue: 10,0:12:09.41,0:12:11.60,dialog,,0,0,0,,Terasa seperti naskah.
+Dialogue: 10,0:12:12.74,0:12:14.01,dialog,,0,0,0,,Iya, ya.
+Dialogue: 10,0:12:14.01,0:12:16.10,dialog,,0,0,0,,Tapi cepat sekali, ya?
+Dialogue: 10,0:12:16.10,0:12:17.29,dialog,,0,0,0,,Sudah jadi lagi.
+Dialogue: 10,0:12:17.57,0:12:22.51,dialog,,0,0,0,,Eng... Sebenarnya aku belum\Nmemutuskan setengah sisanya.
+Dialogue: 10,0:12:22.51,0:12:24.64,dialog,,0,0,0,,Ah, begitu, ya?
+Dialogue: 10,0:12:24.64,0:12:27.18,dialog,,0,0,0,,Tapi entah kenapa terasa menyenangkan.
+Dialogue: 10,0:12:27.93,0:12:31.74,dialog,,0,0,0,,Saat aku berpikir karakter-karakter ini\Nakan bergerak di pertunjukan,
+Dialogue: 10,0:12:31.74,0:12:33.83,dialog,,0,0,0,,membuatku bersemangat.
+Dialogue: 10,0:12:33.83,0:12:36.42,dialog,,0,0,0,,Walaupun aku merasa sedikit tegang.
+Dialogue: 10,0:12:36.42,0:12:38.66,dialog,,0,0,0,,Rasanya bisa kumengerti.
+Dialogue: 10,0:12:38.66,0:12:42.82,dialog,,0,0,0,,Karena berbagai orang akan melihatnya\Ndi panggung festival, ya.
+Dialogue: 10,0:12:43.61,0:12:44.70,dialog,,0,0,0,,Kalau begitu...
+Dialogue: 10,0:12:44.70,0:12:46.57,dialog,,0,0,0,,Aku akan membaca skenarionya,
+Dialogue: 10,0:12:46.84,0:12:49.08,dialog,,0,0,0,,jadi, ayo rapat lagi\Nsetelah pulang sekolah.
+Dialogue: 10,0:12:49.08,0:12:51.01,dialog,,0,0,0,,Mohon bantuannya.
+Dialogue: 10,0:12:51.70,0:12:53.62,dialog,,0,0,0,,Omong-omong...
+Dialogue: 10,0:12:53.96,0:12:55.88,dialog,,0,0,0,,Ya, ada apa?
+Dialogue: 10,0:12:57.14,0:12:58.63,dialog,,0,0,0,,Itu...
+Dialogue: 10,0:12:58.63,0:13:00.75,dialog,,0,0,0,,Ada apa?
+Dialogue: 10,0:13:03.84,0:13:06.01,dialog,,0,0,0,,Apa yang harus kulakukan dari sini?
+Dialogue: 10,0:13:08.35,0:13:11.17,dialog,,0,0,0,,Oh iya, jika lawan bicaranya Kikuchi...
+Dialogue: 10,0:13:11.85,0:13:14.59,dialog,,0,0,0,,Sebelumnya, tentang klimaks cerita.
+Dialogue: 10,0:13:14.59,0:13:18.41,dialog,,0,0,0,,Kau bingung untuk memutuskan\Ndengan siapa Libra
+Dialogue: 10,0:13:18.41,0:13:20.61,dialog,,0,0,0,,sang pemeran utama akan berakhir, bukan?
+Dialogue: 10,0:13:20.89,0:13:22.03,dialog,,0,0,0,,Iya.
+Dialogue: 10,0:13:22.03,0:13:24.61,dialog,,0,0,0,,Apakah itu Chris atau Althea.
+Dialogue: 10,0:13:24.61,0:13:28.12,dialog,,0,0,0,,Cerita ini, tentang siapa dan\Nsiapa percintaan mereka akan berakhir,
+Dialogue: 10,0:13:28.12,0:13:30.86,dialog,,0,0,0,,membuat penasaran\Nuntuk mereka para penonton, ya?
+Dialogue: 10,0:13:30.86,0:13:31.77,dialog,,0,0,0,,Iya.
+Dialogue: 10,0:13:32.45,0:13:33.38,dialog,,0,0,0,,Kalau begitu...
+Dialogue: 10,0:13:33.38,0:13:34.90,dialog,,0,0,0,,Kikuchi itu...
+Dialogue: 10,0:13:34.90,0:13:36.87,dialog,,0,0,0,,Dalam hubungan pria dan wanita,
+Dialogue: 10,0:13:37.22,0:13:39.26,dialog,,0,0,0,,saat akan berkencan,
+Dialogue: 10,0:13:39.26,0:13:41.88,dialog,,0,0,0,,hal apa yang kau jadikan dasar\Nuntuk memilih seseorang?
+Dialogue: 10,0:13:41.88,0:13:45.65,dialog,,0,0,0,,Dasar untuk memilih seseorang\Nuntuk dikencani?
+Dialogue: 10,0:13:46.17,0:13:46.75,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:13:47.18,0:13:48.14,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:13:49.61,0:13:54.14,dialog,,0,0,0,,Ada banyak sekali\Nhal yang belum kuketahui.
+Dialogue: 10,0:13:54.73,0:13:58.38,dialog,,0,0,0,,Mungkin itu tergantung\Nkepada pemikiran tentang
+Dialogue: 10,0:13:58.38,0:14:03.40,dialog,,0,0,0,,apa itu arti kencan\Nyang dimiliki orang itu.
+Dialogue: 10,0:14:03.96,0:14:06.86,dialog,,0,0,0,,Arti dalam berkencan?
+Dialogue: 10,0:14:06.86,0:14:11.94,dialog,,0,0,0,,Contohnya, ingin berkencan karena\Nhanya memiliki minat dengan kencan itu sendiri.
+Dialogue: 10,0:14:11.94,0:14:16.58,dialog,,0,0,0,,Atau menginginkan nama terhadap\Nhubungan antara dua orang.
+Dialogue: 10,0:14:17.72,0:14:19.16,dialog,,0,0,0,,Jadi seperti itu.
+Dialogue: 10,0:14:19.81,0:14:23.55,dialog,,0,0,0,,Mungkin sebagai tugas, ini sudah tercapai.
+Dialogue: 10,0:14:23.55,0:14:27.55,dialog,,0,0,0,,Namun, aku ingin berjalan\Nsatu langkah lagi.
+Dialogue: 10,0:14:28.30,0:14:31.80,dialog,,0,0,0,,Kalau begitu, bagimu, Kikuchi...
+Dialogue: 10,0:14:31.80,0:14:33.71,dialog,,0,0,0,,Bagaimana arti kencan
+Dialogue: 10,0:14:33.71,0:14:35.56,dialog,,0,0,0,,menurutmu secara pribadi?
+Dialogue: 10,0:14:36.05,0:14:39.06,dialog,,0,0,0,,Bagiku, ya?
+Dialogue: 10,0:14:40.12,0:14:41.31,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:14:41.31,0:14:42.82,dialog,,0,0,0,,Eng...
+Dialogue: 10,0:14:42.83,0:14:47.98,dialog,,0,0,0,,Misalnya, dalam karya Andy ada cerita pendek\Nberjudul kebohongan manusia gunting.
+Dialogue: 10,0:14:47.98,0:14:49.15,dialog,,0,0,0,,Ah, yang itu.
+Dialogue: 10,0:14:49.15,0:14:52.91,dialog,,0,0,0,,Cerita pendek cinta manusia gunting\Ndan tuan putri, ya?
+Dialogue: 10,0:14:52.91,0:14:53.83,dialog,,0,0,0,,Iya.
+Dialogue: 10,0:14:54.50,0:14:56.57,dialog,,0,0,0,,Tangannya terbuat dari gunting,
+Dialogue: 10,0:14:56.57,0:14:59.54,dialog,,0,0,0,,Dia melukai orang\Ndi sekitarnya tanpa maksud,
+Dialogue: 10,0:14:59.54,0:15:03.48,dialog,,0,0,0,,dia jatuh cinta kepada tuan putri\Nyang terjebak di dunia buku gambar.
+Dialogue: 10,0:15:03.90,0:15:05.47,dialog,,0,0,0,,Mereka berdua yang kesepian.
+Dialogue: 10,0:15:05.47,0:15:08.04,dialog,,0,0,0,,Secara bertahap membentuk ikatan.
+Dialogue: 10,0:15:08.64,0:15:12.24,dialog,,0,0,0,,Tuan putri tidak bisa\Njika tidak bersama manusia gunting.
+Dialogue: 10,0:15:12.24,0:15:16.93,dialog,,0,0,0,,Manusia gunting pun tidak bisa\Njika tidak bersama tuan putri.
+Dialogue: 10,0:15:17.38,0:15:23.15,dialog,,0,0,0,,Hubungan seperti itulah\Nyang aku rasa adalah arti dari kencan.
+Dialogue: 10,0:15:23.97,0:15:28.04,dialog,,0,0,0,,Itu artinya sebuah hubungan\Nyang tidak ada penggantinya, ya.
+Dialogue: 10,0:15:28.04,0:15:29.29,dialog,,0,0,0,,Iya, ya.
+Dialogue: 10,0:15:29.29,0:15:33.93,dialog,,0,0,0,,Terbentuk hubungan spesial\Nkarena tidak bisa jika tidak bersama dia,
+Dialogue: 10,0:15:33.93,0:15:36.79,dialog,,0,0,0,,kemudian berubah menjadi bentuk ideal.
+Dialogue: 10,0:15:36.79,0:15:42.29,dialog,,0,0,0,,Itu adalah arti dari kencan\Nyang aku pikirkan.
+Dialogue: 10,0:15:42.82,0:15:45.86,dialog,,0,0,0,,Bentuk ideal, ya?
+Dialogue: 10,0:15:45.86,0:15:48.55,dialog,,0,0,0,,Aku juga harus benar-benar memikirkannya, ya.
+Dialogue: 10,0:15:48.55,0:15:51.80,dialog,,0,0,0,,Apa kau tidak memilikinya, Tomozaki?
+Dialogue: 10,0:15:53.00,0:15:55.33,dialog,,0,0,0,,Aku tidak pernah memikirkannya.
+Dialogue: 10,0:15:55.33,0:15:57.06,dialog,,0,0,0,,Begitu, ya.
+Dialogue: 10,0:15:57.06,0:15:59.04,dialog,,0,0,0,,Namun, justru karena itu,
+Dialogue: 10,0:15:59.04,0:16:04.56,dialog,,0,0,0,,aku hanya perlu mencari apa arti dari kencan\Nyang sebenarnya dari sekarang.
+Dialogue: 10,0:16:04.56,0:16:06.02,dialog,,0,0,0,,Kalau begitu,
+Dialogue: 10,0:16:06.02,0:16:10.07,dialog,,0,0,0,,tolong beri tahu aku\Njika kau sudah menemukan jawabannya.
+Dialogue: 10,0:16:10.07,0:16:10.78,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:16:11.45,0:16:13.65,dialog,,0,0,0,,Ah, naskah!
+Dialogue: 10,0:16:13.65,0:16:17.33,dialog,,0,0,0,,Aku ingin menjadikannya\Nsebagai referensi naskah.
+Dialogue: 10,0:16:17.33,0:16:19.92,dialog,,0,0,0,,Re-Referensi, ya?
+Dialogue: 10,0:16:19.92,0:16:22.46,dialog,,0,0,0,,Iya, referensi.
+Dialogue: 10,0:16:27.74,0:16:28.46,dialog,,0,0,0,,Hei.
+Dialogue: 10,0:16:28.46,0:16:29.57,dialog,,0,0,0,,Fumiya.
+Dialogue: 10,0:16:29.57,0:16:31.47,dialog,,0,0,0,,Ada apa, Mizusawa?
+Dialogue: 10,0:16:33.22,0:16:35.47,dialog,,0,0,0,,Kau mengalami kesulitan dengan Mimimi, ya?
+Dialogue: 10,0:16:36.30,0:16:39.06,dialog,,0,0,0,,Itu, yah...
+Dialogue: 10,0:16:39.06,0:16:41.93,dialog,,0,0,0,,Haruskah kita melakukan perbaikan kasar?
+Dialogue: 10,0:16:42.58,0:16:43.94,dialog,,0,0,0,,Ayo pergi ke kantin.
+Dialogue: 10,0:16:43.94,0:16:44.67,dialog,,0,0,0,,Hah?
+Dialogue: 10,0:16:52.82,0:16:55.32,dialog,,0,0,0,,Kau memesan mabotofu, ya, Brain?
+Dialogue: 10,0:16:55.32,0:16:57.82,dialog,,0,0,0,,Mimimi, memesan ramen, ya?
+Dialogue: 10,0:17:00.84,0:17:02.25,dialog,,0,0,0,,Tomozaki.
+Dialogue: 10,0:17:02.25,0:17:03.83,dialog,,0,0,0,,A-Apa?
+Dialogue: 10,0:17:04.26,0:17:07.58,dialog,,0,0,0,,Ini tentang yang kemarin...
+Dialogue: 10,0:17:09.61,0:17:12.86,dialog,,0,0,0,,Yah, aku ingin kau tidak perlu khawatir.
+Dialogue: 10,0:17:12.86,0:17:14.55,dialog,,0,0,0,,Lupakanlah!
+Dialogue: 10,0:17:15.09,0:17:17.78,dialog,,0,0,0,,Tapi bukan itu maksudku.
+Dialogue: 10,0:17:17.78,0:17:21.81,dialog,,0,0,0,,Usahakan untuk bertindak\Nseperti biasa sebisa mungkin.
+Dialogue: 10,0:17:22.73,0:17:23.81,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:17:23.81,0:17:24.89,dialog,,0,0,0,,Aku mengerti.
+Dialogue: 10,0:17:27.24,0:17:29.86,dialog,,0,0,0,,Oh, begitu, ya.
+Dialogue: 10,0:17:29.86,0:17:31.61,dialog,,0,0,0,,Aoi juga begitu, bukan?
+Dialogue: 10,0:17:31.61,0:17:37.11,dialog,,0,0,0,,Iya, aku ditanyai\Napakah aku dan Takahiro itu berkencan.
+Dialogue: 10,0:17:38.08,0:17:43.29,dialog,,0,0,0,,Ya, ya, memang benar\Nmereka berdua sangat cocok, ya.
+Dialogue: 10,0:17:43.29,0:17:45.33,dialog,,0,0,0,,Kau mengatakan itu sendiri?
+Dialogue: 10,0:17:45.78,0:17:48.46,dialog,,0,0,0,,Kalau begitu, bagaimana denganmu, Tomozaki?
+Dialogue: 10,0:17:50.46,0:17:52.71,dialog,,0,0,0,,Eng, itu...
+Dialogue: 10,0:17:52.71,0:17:56.97,dialog,,0,0,0,,Aku merasakan tekanan yang menyuruhku\Nuntuk memanfaatkan situasi ini
+Dialogue: 10,0:17:56.97,0:17:58.72,dialog,,0,0,0,,dan menyelesaikan tugasku.
+Dialogue: 10,0:17:58.72,0:18:00.60,dialog,,0,0,0,,A-Aku?
+Dialogue: 10,0:18:00.60,0:18:02.28,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:18:02.28,0:18:05.31,dialog,,0,0,0,,Kau seperti memilikinya\Ndan tidak memilikinya,
+Dialogue: 10,0:18:05.31,0:18:07.60,dialog,,0,0,0,,seperti tidak memilikinya\Ndan seperti memilikinya.
+Dialogue: 10,0:18:07.60,0:18:08.98,dialog,,0,0,0,,Jadinya yang mana?
+Dialogue: 10,0:18:08.98,0:18:11.13,dialog,,0,0,0,,Tidak mungkin tidak ada, bukan?
+Dialogue: 10,0:18:11.14,0:18:14.23,dialog,,0,0,0,,Karena belum lama kau juga pergi\Nke festival budaya sekolah khusus perempuan.
+Dialogue: 10,0:18:14.70,0:18:17.24,dialog,,0,0,0,,Kau sudah berusaha\Nberbicara dengan siswi biasa, ya.
+Dialogue: 10,0:18:19.11,0:18:22.62,dialog,,0,0,0,,Semenjak hari itu,\Ntidak akan aneh jika terjadi sesuatu.
+Dialogue: 10,0:18:22.62,0:18:25.12,dialog,,0,0,0,,A-Apa benar, Brain?!
+Dialogue: 10,0:18:25.12,0:18:27.96,dialog,,0,0,0,,Ti-Tidak, tidak terjadi apa pun!
+Dialogue: 10,0:18:29.78,0:18:31.71,dialog,,0,0,0,,Ada apa, Minmi?
+Dialogue: 10,0:18:31.71,0:18:33.31,dialog,,0,0,0,,Apanya?!
+Dialogue: 10,0:18:33.31,0:18:34.80,dialog,,0,0,0,,Hari ini, kau agak aneh.
+Dialogue: 10,0:18:34.80,0:18:37.82,dialog,,0,0,0,,Ah, aku pun berpikir seperti itu.
+Dialogue: 10,0:18:37.82,0:18:41.30,dialog,,0,0,0,,Kau seperti menyembunyikan sesuatu,\Nbukan begitu, Mimimi?
+Dialogue: 10,0:18:41.30,0:18:45.14,dialog,,0,0,0,,Ti-Tidak sama sekali...
+Dialogue: 10,0:18:45.14,0:18:45.90,dialog,,0,0,0,,Tunggu!
+Dialogue: 10,0:18:45.90,0:18:49.39,dialog,,0,0,0,,Kau seharusnya tidak boleh melihat ke arahku\Ndi saat seperti ini, Mimimi.
+Dialogue: 10,0:18:49.69,0:18:53.26,dialog,,0,0,0,,Sudah, sudah,\Nkita akhiri pembahasan itu di sini.
+Dialogue: 10,0:18:53.26,0:18:56.40,dialog,,0,0,0,,Wah, ramenku sudah mengembang!
+Dialogue: 10,0:18:56.40,0:19:00.41,dialog,,0,0,0,,Ayo, kalian juga segera makan\Nsebelum makanannya dingin!
+Dialogue: 10,0:19:06.62,0:19:09.41,dialog,,0,0,0,,Cara terbang yang tidak kuketahui.
+Dialogue: 10,0:19:09.41,0:19:11.70,dialog,,0,0,0,,Beginilah ceritanya.
+Dialogue: 10,0:19:12.54,0:19:15.41,dialog,,0,0,0,,Dunia di mana manusia dan naga\Nhidup bersama.
+Dialogue: 10,0:19:15.41,0:19:19.96,dialog,,0,0,0,,Yang dianggap istimewa pada saat itu\Nadalah Naga Langit yang bisa terbang.
+Dialogue: 10,0:19:19.96,0:19:23.32,dialog,,0,0,0,,Apa yang penting dalam merawat\Nnaga yang lemah terhadap stres
+Dialogue: 10,0:19:23.32,0:19:26.36,dialog,,0,0,0,,dan tidak bisa akrab dengan manusia
+Dialogue: 10,0:19:26.36,0:19:29.52,dialog,,0,0,0,,adalah untuk tidak membawa kekotoran dunia.
+Dialogue: 10,0:19:30.56,0:19:34.73,dialog,,0,0,0,,Libra yang merupakan anak dari tukang kunci\Ndan Althea yang merupakan calon ratu berikutnya,
+Dialogue: 10,0:19:34.73,0:19:36.51,dialog,,0,0,0,,mereka berdua sama-sama berumur 15 tahun.
+Dialogue: 10,0:19:36.51,0:19:39.30,dialog,,0,0,0,,Walaupun kasta mereka berbeda,\Nmereka adalah teman masa kecil.
+Dialogue: 10,0:19:39.30,0:19:43.49,dialog,,0,0,0,,Saat Libra masih kecil,\Ndia membantu pekerjaan ayahnya pergi ke istana,
+Dialogue: 10,0:19:43.49,0:19:46.02,dialog,,0,0,0,,dia bertemu Althea yang pintar\Ndan benci dengan kekalahan,
+Dialogue: 10,0:19:46.02,0:19:48.29,dialog,,0,0,0,,lalu mereka menjadi akrab.
+Dialogue: 10,0:19:48.62,0:19:52.02,dialog,,0,0,0,,Suatu hari, saat ayahnya sedang bekerja.
+Dialogue: 10,0:19:52.02,0:19:56.80,dialog,,0,0,0,,Libra diajak Althea untuk menjelajahi istana.
+Dialogue: 10,0:19:57.32,0:20:02.04,dialog,,0,0,0,,Di istana ada kebun\Nyang tidak boleh dimasuki.
+Dialogue: 10,0:20:02.04,0:20:06.36,dialog,,0,0,0,,Karena mereka dipenuhi rasa ingin tahu,\Nmereka pun masuk.
+Dialogue: 10,0:20:06.36,0:20:07.76,dialog,,0,0,0,,Kemudian...
+Dialogue: 10,0:20:07.76,0:20:11.79,dialog,,0,0,0,,Mereka melihat naga putih\Ndengan sayap yang besar.
+Dialogue: 10,0:20:11.79,0:20:16.40,dialog,,0,0,0,,Dan gadis kecil bernama Chris\Nyang tidak mengetahui apa pun tentang dunia ini.
+Dialogue: 10,0:20:16.40,0:20:21.18,dialog,,0,0,0,,Chris adalah gadis yang dibuang\Ndi depan istana sejak bayi.
+Dialogue: 10,0:20:21.18,0:20:23.56,dialog,,0,0,0,,Sekarang dia berumur 15 tahun.
+Dialogue: 10,0:20:23.56,0:20:28.02,dialog,,0,0,0,,Demi merawat naga, dia hidup terpisah\Ndari dunia luar dan hidup bersama naga.
+Dialogue: 10,0:20:28.88,0:20:30.46,dialog,,0,0,0,,Chris dan naga sama-sama dilarang
+Dialogue: 10,0:20:30.46,0:20:33.89,dialog,,0,0,0,,untuk berhubungan dengan orang luar\Nselain keluarga kerajaan.
+Dialogue: 10,0:20:36.02,0:20:38.88,dialog,,0,0,0,,Libra yang menginjakkan kakinya\Nke taman terlarang
+Dialogue: 10,0:20:38.88,0:20:42.42,dialog,,0,0,0,,hampir dieksekusi mati\Nberdasarkan perintah sang raja.
+Dialogue: 10,0:20:42.59,0:20:45.90,dialog,,0,0,0,,Namun, sang Raja\Nyang melupakan ayah dari Althea,
+Dialogue: 10,0:20:45.90,0:20:48.43,dialog,,0,0,0,,dipojokkan oleh suatu hal.
+Dialogue: 10,0:20:48.43,0:20:53.60,dialog,,0,0,0,,Sebenarnya Raja memiliki anak tersembunyi\Ndi banyak tempat.
+Dialogue: 10,0:20:53.98,0:20:59.36,dialog,,0,0,0,,Kemudian Althea berkata\Njika Libra adalah salah satu dari anak itu,
+Dialogue: 10,0:20:59.36,0:21:01.50,dialog,,0,0,0,,dan merupakan keluarga kerajaan,\Nmerupakan adiknya.
+Dialogue: 10,0:21:01.50,0:21:02.61,dialog,,0,0,0,,Dia menggertak.
+Dialogue: 10,0:21:03.61,0:21:05.49,dialog,,0,0,0,,Jika Libra adalah keluarga kerajaan,
+Dialogue: 10,0:21:05.49,0:21:08.08,dialog,,0,0,0,,jadi dia tidak membawa\Nkekotoran kepada Naga langit.
+Dialogue: 10,0:21:09.31,0:21:13.15,dialog,,0,0,0,,Karena dia tak mau memiliki anak tersembunyi\Ndijadikan konsumsi publik,
+Dialogue: 10,0:21:13.15,0:21:16.37,dialog,,0,0,0,,Raja menarik kembali perintahnya.
+Dialogue: 10,0:21:16.37,0:21:18.60,dialog,,0,0,0,,Libra yang diampuni nyawanya,
+Dialogue: 10,0:21:18.60,0:21:22.38,dialog,,0,0,0,,menjalani hidup berhubungan\Ndengan dunianya Chris.
+Dialogue: 10,0:21:24.38,0:21:26.26,dialog,,0,0,0,,Eng...
+Dialogue: 10,0:21:26.62,0:21:28.01,dialog,,0,0,0,,Sangat menarik.
+Dialogue: 10,0:21:28.01,0:21:30.14,dialog,,0,0,0,,Apa benar?
+Dialogue: 10,0:21:30.14,0:21:31.02,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:21:31.42,0:21:35.64,dialog,,0,0,0,,Kurasa kesannya hampir mirip\Nsaat aku membaca novel.
+Dialogue: 10,0:21:35.64,0:21:37.65,dialog,,0,0,0,,Syukurlah.
+Dialogue: 10,0:21:38.42,0:21:39.29,dialog,,0,0,0,,Anu..
+Dialogue: 10,0:21:39.29,0:21:42.90,dialog,,0,0,0,,Sampai sini, apakah ada bagian\Nyang mengganggumu?
+Dialogue: 10,0:21:43.29,0:21:45.14,dialog,,0,0,0,,Itu...
+Dialogue: 10,0:21:45.17,0:21:46.78,dialog,,0,0,0,,Mungkin karakter?
+Dialogue: 10,0:21:47.17,0:21:49.41,dialog,,0,0,0,,Karakter?
+Dialogue: 10,0:21:49.41,0:21:52.69,dialog,,0,0,0,,Karakternya terasa menjadi biasa.
+Dialogue: 10,0:21:52.69,0:21:55.84,dialog,,0,0,0,,Jika dibilang mudah ditebak,\Niya juga, tapi...
+Dialogue: 10,0:21:55.84,0:21:58.92,dialog,,0,0,0,,Seperti ada yang menggangguku.
+Dialogue: 10,0:21:58.92,0:22:01.17,dialog,,0,0,0,,Mungkin saja seperti itu.
+Dialogue: 10,0:22:01.57,0:22:04.94,dialog,,0,0,0,,Sebenarnya aku sudah\Nmengubah konsepnya sedikit.
+Dialogue: 10,0:22:04.94,0:22:07.26,dialog,,0,0,0,,Supaya teman-teman\Nbisa lebih mudah memperagakannya,
+Dialogue: 10,0:22:07.26,0:22:10.55,dialog,,0,0,0,,aku membuat bagian dalam dari karakternya\Nmenjadi lebih simpel.
+Dialogue: 10,0:22:10.55,0:22:12.59,dialog,,0,0,0,,Karena menjadi lebih sederhana,
+Dialogue: 10,0:22:12.59,0:22:15.85,dialog,,0,0,0,,membuat karakternya terasa tidak matang.
+Dialogue: 10,0:22:16.75,0:22:17.85,dialog,,0,0,0,,Seperti itu, ya.
+Dialogue: 10,0:22:18.33,0:22:23.19,dialog,,0,0,0,,Jika di dalam novel, keunikan karakter\Nyang mendalam, kebiasaan berpikir,
+Dialogue: 10,0:22:23.19,0:22:25.94,dialog,,0,0,0,,sampai kontradiksi perasaan pun tertuliskan,
+Dialogue: 10,0:22:25.94,0:22:29.20,dialog,,0,0,0,,aku berpikir bagian itulah\Nyang membuat menarik.
+Dialogue: 10,0:22:29.20,0:22:31.48,dialog,,0,0,0,,Dibanding perasaan yang kompleks,
+Dialogue: 10,0:22:31.48,0:22:34.58,dialog,,0,0,0,,aku mencoba menyajikan\Npemikiran secara langsung.
+Dialogue: 10,0:22:36.17,0:22:38.10,dialog,,0,0,0,,Tapi yang kurasakan sebelumnya,
+Dialogue: 10,0:22:38.10,0:22:41.92,dialog,,0,0,0,,perasaan di mana itu terasa nyata\Nmenjadi tipis.
+Dialogue: 10,0:22:42.65,0:22:46.59,dialog,,0,0,0,,Apakah tidak apa-apa jika aku\Nmelanjutkan seperti ini sampai akhir?
+Dialogue: 10,0:22:47.13,0:22:52.22,dialog,,0,0,0,,Aku berpikir lebih baik mengembalikannya\Nke dalam karakter sebelumnya.
+Dialogue: 10,0:22:54.53,0:22:57.10,dialog,,0,0,0,,Mungkin akan membuat\Nlebih sulit diperagakan.
+Dialogue: 10,0:22:57.52,0:22:58.52,dialog,,0,0,0,,Kikuchi juga,
+Dialogue: 10,0:22:58.52,0:23:02.23,dialog,,0,0,0,,mungkin kesulitan kalau harus mengekspresikannya\Nhanya lewat kalimat saja.
+Dialogue: 10,0:23:02.98,0:23:04.23,dialog,,0,0,0,,Namun...
+Dialogue: 10,0:23:04.23,0:23:07.24,dialog,,0,0,0,,Dengan begitu, pasti akan lebih menarik.
+Dialogue: 10,0:23:09.14,0:23:11.28,dialog,,0,0,0,,Baik, aku mengerti.
+Dialogue: 10,0:23:11.28,0:23:12.74,dialog,,0,0,0,,Aku akan mencobanya.
+Dialogue: 10,0:23:15.50,0:23:18.50,dialog,,0,0,0,,Terlalu banyak yang hal terjadi hari ini.
+Dialogue: 10,0:23:18.50,0:23:20.53,dialog,,0,0,0,,Kepalaku terasa mau meledak.
+Dialogue: 10,0:23:21.50,0:23:24.00,dialog,,0,0,0,,Apa yang harus kupikirkan dari sekarang...
+Dialogue: 10,0:23:24.00,0:23:25.77,dialog,,0,0,0,,Apa yang harus kulakukan...
+Dialogue: 10,0:23:26.50,0:23:28.51,dialog,,0,0,0,,Arti sebenarnya dari kencan...
+Dialogue: 10,0:23:28.51,0:23:31.51,dialog,,0,0,0,,Jika suatu saat aku menemukan itu...
+Dialogue: 10,0:23:31.51,0:23:34.22,dialog,,0,0,0,,Siapa yang kupikir akan bersama denganku...
+Dialogue: 10,0:23:34.22,0:23:36.42,dialog,,0,0,0,,Mimimi atau Kikuchi,
+Dialogue: 10,0:23:36.42,0:23:38.45,dialog,,0,0,0,,entah siapa?
+Comment: 0,0:02:00.87,0:02:05.91,judul ep,,0,0,0,,{\fad(500,500)\an1\blur0.5\c&HA3C911&\pos(124,789)}Walaupun Kau Terus Tersesat di dalam Pilihan,\N Cerita Tidak Akan Berlanjut
+Comment: 0,0:00:17.64,0:00:21.39,tanda,,0,0,0,,{\fad(300,0)\an5\fs60\c&HF0E9EB&\pos(1068.667,980.667)\frz24.21}Hinami Aoi
+Comment: 0,0:00:23.25,0:00:27.00,tanda,,0,0,0,,{\an5\fs70\c&H706E6E&\pos(479.333,242.667)\frz26.65}Mizusawa
+Comment: 0,0:00:23.25,0:00:27.00,tanda,,0,0,0,,{\an1\fs70\c&H706E6E&\frz26.65\pos(287.667,754)}Fumiya, maaf, bisa kerja dari sekarang?\NAda satu orang yang tidak bisa datang
+Comment: 0,0:08:36.43,0:08:41.45,tanda,,0,0,0,,{\fad(200,0)\an5\fs60\bord2\c&HD9B258&\3c&HFFFFFF&\pos(474,20.667)}Rute Nanami Hinami
+Comment: 0,0:08:36.43,0:08:41.45,tanda,,0,0,0,,{\fad(200,0)\an5\bord2\fs60\c&HC2609A&\3c&HFFFFFF&\pos(1485.333,27.733)}Rute Kikuchi Fuuka
+Comment: 0,0:08:36.43,0:08:41.45,tanda,,0,0,0,,{\fad(200,0)\an5\fs80\bord2\c&H767676&\3c&HFFFFFF&\pos(376,756)}Event
+Comment: 0,0:08:36.43,0:08:41.45,tanda,,0,0,0,,{\fad(200,0)\an5\fs80\bord2\c&H767676&\3c&HFFFFFF&\pos(384,566)}Event
+Comment: 0,0:08:36.43,0:08:41.45,tanda,,0,0,0,,{\fad(200,0)\an5\fs80\bord2\c&H767676&\3c&HFFFFFF&\pos(1382,568)}Event
+Comment: 0,0:08:36.43,0:08:41.45,tanda,,0,0,0,,{\fad(200,0)\an5\fs80\bord2\c&H767676&\3c&HFFFFFF&\pos(1386,746)}Event
+Comment: 0,0:08:36.43,0:08:41.45,tanda,,0,0,0,,{\fad(200,0)\an5\fs80\bord2\c&H767676&\3c&HFFFFFF&\pos(382,928)}Event
+Comment: 0,0:08:36.43,0:08:41.45,tanda,,0,0,0,,{\fad(200,0)\an5\fs80\bord2\c&H767676&\3c&HFFFFFF&\pos(1378,926)}Event

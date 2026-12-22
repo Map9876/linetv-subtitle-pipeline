@@ -1,0 +1,488 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.94,0:00:09.44,tanda-5,signs,0,0,0,,{\bord3\fs80\shad0\pos(960,710)\c&HFAFAFA&\3c&H2B2B2B&}Magic Forest
+Dialogue: 0,0:00:30.76,0:00:34.76,tanda-4,signs,0,0,0,,{\fs75\fad(630,0)\bord3\b1\3c&HF0A03C&\c&HFFFFFF&\pos(357.151,146.122)}Lootable Item
+Dialogue: 0,0:00:30.76,0:00:34.76,tanda-4,signs,0,0,0,,{\fad(630,0)\bord4\fs90\shad0\c&H010003&\3c&HFFFFFF&\pos(834,300)}Phantom Leaf
+Dialogue: 0,0:00:30.76,0:00:34.76,tanda-4,signs,0,0,0,,{\fad(630,0)\bord4\fs70\shad0\c&H010003&\3c&HFFFFFF&\pos(623,858)}A medicinal herb from the Magic Forest that grows sparsely.\NA material for Elven Nostrum.\NCan be sold for 50,000 shil.
+Dialogue: 0,0:00:33.26,0:00:34.76,tanda-5,signs,0,0,0,,{\fad(100,0)\bord5\fs100\shad0\c&H010003&\3c&HFDFDFD&\pos(960,422)}Can be sold for 50,000 shil.
+Dialogue: 0,0:01:09.38,0:01:15.59,5-normal,,0,0,0,,{\fs100\fad(180,0)\bord0\b1\3c&HC05445&\c&H020202&\pos(960,188)}The World's {\c&H0300F0&}Strongest Witch
+Dialogue: 0,0:02:10.40,0:02:13.48,5-normal,,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(960,799)\3c&HC35A50&\c&HFFFFFF&\b1}Last Night
+Dialogue: 0,0:02:13.61,0:02:18.32,4-normal,,0,0,0,,{\fad(450,500)\bord2\shad2\fs80\c&H040800&\3c&HFFFFFF&\b1\pos(1160,775)}Episode 4: I Tried\NStopping {\c&H074CE6&}Evil Ambitions!
+Dialogue: 0,0:02:35.71,0:02:39.38,tanda-5,signs,0,0,0,,{\bord0\fs99\shad0\pos(960,390)}Post Comment
+Dialogue: 0,0:03:06.58,0:03:07.41,tanda-5,signs,0,0,0,,{\bord0\fs99\shad0\pos(960,418)}Post
+Dialogue: 0,0:03:07.62,0:03:09.16,tanda-4,signs,0,0,0,,{\bord0\fs99\shad0\c&H656568&\pos(198.2,85)}Discussion (67 comments)
+Dialogue: 0,0:03:07.62,0:03:09.16,tanda-4,signs,0,0,0,,{\bord0\fs90\shad0\c&H27B632&\pos(200.333,419.556)}Anonymous Lorna:
+Dialogue: 0,0:03:07.62,0:03:09.16,tanda-4,signs,0,0,0,,{\bord0\fs80\shad0\c&H767676&\pos(192.286,952)}I'm in Aiphoné now, any good way to make money?
+Dialogue: 0,0:03:23.18,0:03:25.10,tanda-4,signs,0,0,0,,{\fad(240,300)\bord3\fs80\shad0\frz10.24\c&H34C535&\3c&HEFEFEF&\pos(541.111,177.111)}\hAnonymous Heave-ho:\N{\fs70\c&H787878&}First, take off your clothes
+Dialogue: 0,0:03:24.89,0:03:27.47,tanda-4,signs,0,0,0,,{\fad(330,180)\bord3\fs80\shad0\frz10.24\c&H34C535&\3c&HEFEFEF&\pos(611.333,170)}\hAnonymous Night:\N{\c&H787878&\fs70}MOAR MOAR
+Dialogue: 0,0:03:27.31,0:03:30.56,tanda-4,signs,0,0,0,,{\fad(210,0)\bord3\fs70\shad0\frz11.24\c&H20CA2F&\3c&HEFEFEF&\pos(179,168)}\hAnonymous Otaku:\N{\fs60\c&H787878&}Whoa lol, now that's a pretty direct question!
+Dialogue: 0,0:03:44.47,0:03:45.85,dialogue,,0,0,0,,{\an8\fs90\bord3\b1}- Y'all need to log off fr.
+Dialogue: 0,0:03:44.45,0:03:49.45,4-normal,,0,0,0,,{\fs70\bord3\b1\c&H9B9B9B&\3c&HF7F7F7&\pos(1076.667,715.333)}Is LornaDesu a beginner?\NIf you really need money,\Nyou should farm Phantom Leaves\Nin Ipple Woods.
+Dialogue: 0,0:03:45.85,0:03:49.47,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- I see you're new here, Lorna.\NIf you need to make some cash...
+Dialogue: 0,0:04:05.85,0:04:11.68,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(955,799)\3c&HC35A50&\c&HFFFFFF&}Phantom Leaf: HP001
+Dialogue: 0,0:04:28.41,0:04:34.37,tanda-4,signs,0,0,0,,{\fad(150,0)\bord0\fs70\shad0\c&HFAFAFA&\3c&H2B2B2B&\pos(637,802)}Lorna obtained Phantom Leaf
+Dialogue: 0,0:06:27.74,0:06:30.16,tanda-4,signs,0,0,0,,{\fad(900,0)\bord3\fs70\shad0\c&HFAFAFA&\3c&H2B2B2B&\pos(637,912)}Accepted side quest: The Toxic Ambitions
+Dialogue: 0,0:06:30.16,0:06:36.45,4-normal,,0,0,0,,{\fs70\bord3\fad(0,180)\b1\3c&HF5CB4C&\c&HFFFFFF&\pos(84,194)}Side Quest: {\c&H171410&\3c&HFFFFFF&}The Toxic Ambitions. {\c&H0B0804&}Recommended Level: 50\NLocation: Ipple Woods. Rewards: Elf Queen's Amulet (A)\NDetails: Get to the bottom of the mysterious epidemic with the Elf Elna.\NThere are a lot of plant monsters that inflict status ailments,\Nso make sure to bring counters for them.
+Dialogue: 0,0:06:49.88,0:06:51.89,tanda-5,signs,0,0,0,,{\bord3\fs80\shad0\c&HFAFAFA&\3c&H2B2B2B&\pos(960,710)}Woods of Confusion
+Dialogue: 0,0:09:05.35,0:09:07.86,tanda-5,signs,0,0,0,,{\bord3\fs80\shad0\c&HFAFAFA&\3c&H2B2B2B&\pos(960,710)}Hidden Village of the Elves
+Dialogue: 0,0:09:43.31,0:09:45.31,tanda-4,signs,0,0,0,,{\fs70\bord3\b1\3c&HFEFDFB&\c&H010100&\frz14.57\pos(408,552)}The Hidden Village of the Elves. A village of elves\Nwithin the Ipple Woods. Has its own Elven culture,\Nand many items can only be found in this village.
+Dialogue: 0,0:09:43.31,0:09:45.73,5-normal,,0,0,0,,{\fs70\bord3\b1\fad(0,180)\3c&HF4C950&\c&HFFFFFF&\frz15.49\pos(298,544)}Its Map
+Dialogue: 0,0:09:45.39,0:09:46.89,tanda-4,signs,0,0,0,,{\fad(480,0)\bord4\fs75\shad0\c&H010101&\3c&HF5F4F5&\pos(446,765)\frz15.62}Its regional delicacies are Elf juice and Elf crackers.
+Dialogue: 0,0:15:16.58,0:15:19.62,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Let loose and have a blast, my people!
+Dialogue: 0,0:16:08.19,0:16:08.57,tanda-4,signs,0,0,0,,{\fad(150,0)\bord0\fs70\shad0\c&HFAFAFA&\3c&H2B2B2B&\pos(629,802)}SKILL UP!
+Dialogue: 0,0:16:08.61,0:16:08.98,tanda-4,signs,0,0,0,,{\fad(150,0)\bord0\fs70\shad0\c&HFAFAFA&\3c&H2B2B2B&\pos(640,802)}Alchemy IV
+Dialogue: 0,0:16:09.03,0:16:09.53,tanda-4,signs,0,0,0,,{\fad(150,0)\bord0\fs70\shad0\c&HFAFAFA&\3c&H2B2B2B&\pos(629,802)}--> Alchemy V
+Dialogue: 0,0:16:09.57,0:16:10.03,tanda-4,signs,0,0,0,,{\fad(150,0)\bord0\fs70\shad0\c&HFAFAFA&\3c&H2B2B2B&\pos(629,802)}Equipment (Accessories)
+Dialogue: 0,0:16:10.03,0:16:11.61,tanda-4,signs,0,0,0,,{\fad(150,0)\bord0\fs70\shad0\c&HFAFAFA&\3c&H2B2B2B&\pos(629,802)}added to Alchemy Category
+Dialogue: 0,0:16:32.09,0:16:35.72,tanda-4,signs,0,0,0,,{\fad(0,0)\bord0\fs70\shad0\c&HC8C8C8&\3c&H2B2B2B&\pos(637,802)}Lorna obtained Phantom Leaf
+Dialogue: 0,0:16:38.35,0:16:47.06,tanda-4,signs,0,0,0,,{\fad(600,0)\bord3\fs80\shad0\c&H060603&\3c&HFBFBFB&\frz9.765\pos(581,277)}Zariche Venomgarden - {\fs75\c&H1D1611&}Side Quest Boss
+Dialogue: 0,0:16:38.35,0:16:47.06,4-normal,,0,0,0,,{\fs60\fad(600,0)\bord3\b1\3c&HDABF72&\c&HFFFFFF&\frz10.59\pos(428.571,449.714)}Details: {\c&H060603&\3c&HFBFBFB&}A boss appearing in the side quest, the Toxic Ambitions. She spreads poisonous\Npollen to wreak havoc on the elven village, selling the nostrum for profit. Her\Ngreatest ambition is global domination, which she plans to accomplish by enslaving\Nthe people of the world using pollen from the Queen's Heart Crown.
+Dialogue: 0,0:19:58.26,0:20:04.72,4-normal,,0,0,0,,{\fad(210,0)\bord3\fs75\shad0\c&H060603&\3c&HFBFBFB&\b1\pos(566.381,344.571)\frz9.398}Rank F - Substitute Doll
+Dialogue: 0,0:19:58.26,0:20:04.72,5-normal,,0,0,0,,{\fs65\bord3\fad(210,0)\b1\3c&HF7C446&\c&HFFFFFF&\frz8.7\pos(355.429,386.286)}Details
+Dialogue: 0,0:19:58.26,0:20:04.72,4-normal,,0,0,0,,{\fs65\an7\bord3\fad(210,0)\b1\c&H060603&\3c&HFBFBFB&\pos(303.429,676.286)\frz9.059}An accessory. Takes damage\Nfor the user a single time.\NDespite its low rank, it's a very broken item.\NDespite the fact that the doll takes damage\Nfor the user only a single time...
+Comment: 0,0:19:58.93,0:20:04.74,4-normal,,0,0,0,,{\fs75\bord4\b0\c&H323232&\3c&HE3E3E3&\frz8.7\pos(324,756)}for the user a single time.
+Comment: 0,0:19:58.93,0:20:04.74,4-normal,,0,0,0,,{\fs75\bord4\b0\c&H323232&\3c&HE3E3E3&\frz8.7\pos(334,810)}Despite its low rank, it's a very broken item.
+Comment: 0,0:19:58.93,0:20:04.74,4-normal,,0,0,0,,{\fs75\bord4\b0\c&H323232&\3c&HE3E3E3&\frz8.7\pos(344,870)}Despite the fact that the doll takes damage
+Comment: 0,0:19:58.93,0:20:04.74,4-normal,,0,0,0,,{\fs75\bord4\b0\c&H323232&\3c&HE3E3E3&\frz8.7\pos(360,922)}for the user only a single time...
+Comment: 0,0:20:15.23,0:20:21.32,5-normal,,0,0,0,,{\fad(210,0)\bord3\fs70\shad0\c&H020201&\3c&HFBFBFB&\frz13.95\pos(454,158)\b1}Queen's Heart Crown & Zariche (Boss) -\NSpawn Location: Poison Rose Gardens\N
+Dialogue: 0,0:20:15.23,0:20:21.32,4-normal,,0,0,0,,{\fs70\fad(210,0)\bord3\b1\c&H020201&\3c&HFBFBFB&\frz14.08\pos(586.857,550.857)}Queen's Heart Crown & Zariche (Boss) -\NSpawn Location: Poison Rose Gardens\NLevel: 53 - Weaknesses:{\c&H7B64DE&} Fire, {\c&HF2B883&}Ice
+Dialogue: 0,0:20:15.23,0:20:21.32,5-normal,,0,0,0,,{\fs70\fad(210,0)\bord3\b1\c&HFFFFFF&\3c&HF0C146&\pos(344.889,522.222)\frz14.43}Details:
+Dialogue: 0,0:20:15.23,0:20:21.32,4-normal,,0,0,0,,{\fs65\bord3\fad(210,0)\b1\c&H020201&\3c&HFBFBFB&\frz14.59\pos(340.534,906.933)}The boss for the side quest The Toxic Ambitions.\NThe small enemies around are tough to\Nfight with their status ailment attacks...\Nbut this can be circumvented completely\Nby equipping a Substitute Doll.
+Comment: 0,0:20:17.46,0:20:19.29,4-normal,,0,0,0,,{\fs75\bord4\b0\c&H323232&\3c&HE3E3E3&\frz14.11\pos(254,842)}The small enemies around are tough to\Nfight with their status ailment attacks...
+Comment: 0,0:20:19.29,0:20:21.34,4-normal,,0,0,0,,{\fs75\bord4\b0\c&H323232&\3c&HE3E3E3&\frz14.11\pos(254,842)}but this can be circumvented completely\Nby equipping a Substitute Doll.
+Dialogue: 0,0:20:43.70,0:20:46.36,5-normal,,0,0,0,,{\an8\fs90\bord3}- Yes! It's all good!
+Dialogue: 0,0:21:40.44,0:21:41.61,5-normal,,0,0,0,,{\fs75\fad(400,0)\bord4\an8\b1\3c&HC05445&\pos(966,42)}Queen's Heart Crown defeated!\NYou gained 8,787 EXP!\NLEVEL UP! Lv. 42>Lv. 44 - Dozeblossom\Nswarm defeated! You gained 820 EXP!
+Dialogue: 0,0:21:41.61,0:21:42.40,5-normal,,0,0,0,,{\fs75\fad(0,0)\bord4\an8\b1\3c&HC05445&\pos(966,42)}Toxibloom swarm defeated! You gained\N1,260 EXP! - Paraflower swarm defeated!\NYou gained 1,040 EXP! -\NYou learned the Plant Killer I skill!
+Dialogue: 0,0:21:42.40,0:21:43.11,5-normal,,0,0,0,,{\fs75\fad(0,0)\bord4\an8\b1\3c&HC05445&\pos(966,42)}SKILL UP! Art of Slaughter I>Art of Slaughter II\NSKILL UP! Magic VII>Magic VIII
+Dialogue: 0,0:21:43.11,0:21:44.07,5-normal,,0,0,0,,{\fs75\fad(0,270)\bord4\an8\b1\3c&HC05445&\pos(966,42)}You learned the Petit Bind and\NPetit Charge starter spells!\NObtained Title: "Queen's Heart\NCrown Exterminator"
+Dialogue: 0,0:00:04.29,0:00:06.32,dialogue,,0,0,0,,According to the Internet,
+Dialogue: 0,0:00:06.45,0:00:09.46,dialogue,,0,0,0,,the herbs should be around here.
+Dialogue: 0,0:00:13.58,0:00:16.22,dialogue,,0,0,0,,I-I feel sick...
+Dialogue: 0,0:00:16.22,0:00:19.18,dialogue,,0,0,0,,It's convenient to fly in the sky,
+Dialogue: 0,0:00:19.18,0:00:22.23,dialogue,,0,0,0,,I need to fly more stably...
+Dialogue: 0,0:00:23.23,0:00:24.85,dialogue,,0,0,0,,Never mind that...
+Dialogue: 0,0:00:25.44,0:00:28.57,dialogue,,0,0,0,,I need to find the herbs...
+Dialogue: 0,0:00:35.32,0:00:40.04,dialogue,,0,0,0,,With this herb, I can get mountains of money!
+Dialogue: 0,0:00:40.79,0:00:42.45,dialogue,,0,0,0,,♪A cute hairstyle (Cute)♪
+Dialogue: 0,0:00:42.45,0:00:43.83,dialogue,,0,0,0,,♪Tell me, oh God (God)♪
+Dialogue: 0,0:00:43.83,0:00:45.67,dialogue,,0,0,0,,♪No matter how much I dig or ignore,\Nit keeps coming♪
+Dialogue: 0,0:00:45.67,0:00:47.17,dialogue,,0,0,0,,♪We are the Internet (Net)♪
+Dialogue: 0,0:00:47.17,0:00:48.75,dialogue,,0,0,0,,♪Freaky at efficiency (Meat's so juicy)♪
+Dialogue: 0,0:00:48.75,0:00:50.25,dialogue,,0,0,0,,♪Baby tooth's falling out\N(Ow-wow-wow!)♪
+Dialogue: 0,0:00:50.25,0:00:53.51,dialogue,,0,0,0,,♪Wanna see something\Nunedited like magic? Oh-so-cute!♪
+Dialogue: 0,0:00:53.51,0:00:56.64,dialogue,,0,0,0,,♪I'm the strongest, it's my turn (Turn)♪
+Dialogue: 0,0:00:56.64,0:00:59.64,dialogue,,0,0,0,,♪Too much power and I'll get a ban? (Ban)♪
+Dialogue: 0,0:00:59.64,0:01:02.89,dialogue,,0,0,0,,♪It might be a cheat, but this is reality♪
+Dialogue: 0,0:01:02.89,0:01:05.35,dialogue,,0,0,0,,♪Let's treat each other with\Nmore love and care, 'kay?♪
+Dialogue: 0,0:01:05.35,0:01:08.69,dialogue,,0,0,0,,♪Stand up! Bow! Sit down!♪
+Dialogue: 0,0:01:15.61,0:01:18.78,dialogue,,0,0,0,,♪There's no one below me, anyway♪
+Dialogue: 0,0:01:18.78,0:01:21.95,dialogue,,0,0,0,,♪I have zero influence, too♪
+Dialogue: 0,0:01:21.95,0:01:25.04,dialogue,,0,0,0,,♪But even so, this whole\Nworld still goes on♪
+Dialogue: 0,0:01:25.04,0:01:28.29,dialogue,,0,0,0,,♪It's all thanks to you\Nthat I could change myself♪
+Dialogue: 0,0:01:28.29,0:01:29.84,dialogue,,0,0,0,,♪Emergency quest (Whaat?)♪
+Dialogue: 0,0:01:29.84,0:01:31.34,dialogue,,0,0,0,,♪Alone makes me question (Question)♪
+Dialogue: 0,0:01:31.34,0:01:33.01,dialogue,,0,0,0,,♪Do whatever I want,\Nmake mistakes and regret them♪
+Dialogue: 0,0:01:33.01,0:01:34.59,dialogue,,0,0,0,,♪We are the Internet (Net)♪
+Dialogue: 0,0:01:34.59,0:01:36.13,dialogue,,0,0,0,,♪Innocent and carefree\N(Like penguin in shorts?)♪
+Dialogue: 0,0:01:36.13,0:01:37.68,dialogue,,0,0,0,,♪One punch cuteness\N(Ow-wow-wow!)♪
+Dialogue: 0,0:01:37.68,0:01:39.39,dialogue,,0,0,0,,♪Picturesque face,\Nmelting at your old phase♪
+Dialogue: 0,0:01:39.39,0:01:40.89,dialogue,,0,0,0,,♪Happy-go-lucky, yes!♪
+Dialogue: 0,0:01:40.89,0:01:44.06,dialogue,,0,0,0,,♪The shortest way to level up\Nthrough giant killing♪
+Dialogue: 0,0:01:44.06,0:01:47.10,dialogue,,0,0,0,,♪Got me a bug exploit\Nand skipped levels ahead♪
+Dialogue: 0,0:01:47.10,0:01:50.40,dialogue,,0,0,0,,♪Oblivious and an airhead,\Nand that makes me cute♪
+Dialogue: 0,0:01:50.40,0:01:52.52,dialogue,,0,0,0,,♪Time to gain more rep in the slyest way♪
+Dialogue: 0,0:01:52.52,0:01:53.53,dialogue,,0,0,0,,♪Here we go!♪
+Dialogue: 0,0:01:53.53,0:01:56.65,dialogue,,0,0,0,,♪I'm the strongest, it's my turn (Turn)♪
+Dialogue: 0,0:01:56.65,0:01:59.62,dialogue,,0,0,0,,♪Too much power and I'll get a ban? (Ban)♪
+Dialogue: 0,0:01:59.62,0:02:02.95,dialogue,,0,0,0,,♪It might be a cheat, but this is reality♪
+Dialogue: 0,0:02:02.95,0:02:05.37,dialogue,,0,0,0,,♪Let's treat each other with\Nmore love and care, 'kay?♪
+Dialogue: 0,0:02:05.37,0:02:08.87,dialogue,,0,0,0,,♪Stand up! Bow! Sit down!♪
+Dialogue: 0,0:02:11.08,0:02:13.50,dialogue,,0,0,0,,{\an8}Today's battle with the dragon was a close call,
+Dialogue: 0,0:02:13.75,0:02:17.30,dialogue,,0,0,0,,{\pos(677.333,1007)}so I gotta scour\Nthe Internet some more.
+Dialogue: 0,0:02:17.30,0:02:18.51,dialogue,,0,0,0,,Let's see...
+Dialogue: 0,0:02:19.01,0:02:23.76,dialogue,,0,0,0,,"As adventurers explore dungeons, the\Nking of an ancient magical civilization
+Dialogue: 0,0:02:23.76,0:02:25.72,dialogue,,0,0,0,,and the demonic tribes are resurrected,
+Dialogue: 0,0:02:25.72,0:02:28.69,dialogue,,0,0,0,,and plot to conquer the world..."
+Dialogue: 0,0:02:28.69,0:02:29.98,dialogue,,0,0,0,,Wow...
+Dialogue: 0,0:02:29.98,0:02:34.90,dialogue,,0,0,0,,There's so much I don't know,\NI wish I could just ask away.
+Dialogue: 0,0:02:34.90,0:02:35.73,dialogue,,0,0,0,,Hm?
+Dialogue: 0,0:02:36.36,0:02:39.40,dialogue,,0,0,0,,Can I write in this discussion board too?
+Dialogue: 0,0:02:40.07,0:02:43.91,dialogue,,0,0,0,,Does that mean I can have\Na direct conversation with the gods?!
+Dialogue: 0,0:02:43.91,0:02:49.08,dialogue,,0,0,0,,I've just discovered yet another\Ncrazy power of the Internet!
+Dialogue: 0,0:02:50.00,0:02:54.84,dialogue,,0,0,0,,But can I really ask the gods in person?
+Dialogue: 0,0:02:54.84,0:03:00.30,dialogue,,0,0,0,,Would they even answer the worries of\Nordinary people? Maybe I shouldn't...
+Dialogue: 0,0:03:00.30,0:03:02.22,dialogue,,0,0,0,,But I've come this far...
+Dialogue: 0,0:03:03.55,0:03:06.60,dialogue,,0,0,0,,All right! Time to tap\Nthe words away!
+Dialogue: 0,0:03:06.60,0:03:07.43,dialogue,,0,0,0,,And post!
+Dialogue: 0,0:03:09.89,0:03:12.15,dialogue,,0,0,0,,I actually asked the gods...
+Dialogue: 0,0:03:12.15,0:03:14.86,dialogue,,0,0,0,,And it's about how to\Nmake money, too!
+Dialogue: 0,0:03:14.86,0:03:17.03,dialogue,,0,0,0,,I'm not breaking any\Netiquette rules, am I?
+Dialogue: 0,0:03:17.03,0:03:19.40,dialogue,,0,0,0,,I'm getting cold sweats!
+Dialogue: 0,0:03:21.66,0:03:23.03,dialogue,,0,0,0,,I've got a reply already!
+Dialogue: 0,0:03:23.03,0:03:24.28,dialogue,,0,0,0,,First, take off your clothes.
+Dialogue: 0,0:03:24.28,0:03:24.78,dialogue,,0,0,0,,Huh?!
+Dialogue: 0,0:03:24.78,0:03:26.03,dialogue,,0,0,0,,Moar, moar!
+Dialogue: 0,0:03:26.03,0:03:27.33,dialogue,,0,0,0,,What does that even mean?!
+Dialogue: 0,0:03:27.33,0:03:30.58,dialogue,,0,0,0,,Whoa lol, now that's\Na pretty direct question!
+Dialogue: 0,0:03:31.75,0:03:36.84,dialogue,,0,0,0,,Whatever the gods are thinking,\Nit's way beyond my dimension...
+Dialogue: 0,0:03:38.51,0:03:40.36,dialogue,,0,0,0,,No dice, huh...
+Dialogue: 0,0:03:41.26,0:03:44.47,dialogue,,0,0,0,,Oh, a reply from another god.
+Dialogue: 0,0:03:45.81,0:03:48.94,dialogue,,0,0,0,,Duplicate some Phantom Leaves?
+Dialogue: 0,0:03:50.18,0:03:54.90,dialogue,,0,0,0,,The kind god taught me how to gather\Nan unlimited amount of herbs...
+Dialogue: 0,0:03:56.69,0:03:58.86,dialogue,,0,0,0,,First, I water the leaf\Nwith a watering can.
+Dialogue: 0,0:03:59.78,0:04:02.61,dialogue,,0,0,0,,Then, once I make it gatherable,
+Dialogue: 0,0:04:02.61,0:04:05.62,dialogue,,0,0,0,,I pick only the leaves,\Nmaking sure not to cut the root.
+Dialogue: 0,0:04:06.49,0:04:11.71,dialogue,,0,0,0,,{\an8}It will still have 1 HP with the root intact,\Nand that's when I cast...
+Dialogue: 0,0:04:12.12,0:04:13.21,dialogue,,0,0,0,,Petit Heal!
+Dialogue: 0,0:04:16.71,0:04:20.46,dialogue,,0,0,0,,It's true.\NIt just keeps growing.
+Dialogue: 0,0:04:20.47,0:04:23.97,dialogue,,0,0,0,,I knew it!\NThe Internet never lies!
+Dialogue: 0,0:04:25.18,0:04:27.97,dialogue,,0,0,0,,Money is sprouting from the ground!
+Dialogue: 0,0:04:27.97,0:04:31.43,dialogue,,0,0,0,,Secret Technique: Unlimited Herb Gathering!
+Dialogue: 0,0:04:34.94,0:04:38.52,dialogue,,0,0,0,,Since Phantom Leaves\Nsell for 50,000 each...
+Dialogue: 0,0:04:39.02,0:04:41.28,dialogue,,0,0,0,,This many leaves are\Nalready worth 5 million shil?!
+Dialogue: 0,0:04:41.28,0:04:44.24,dialogue,,0,0,0,,I heard I shouldn't sell them all at once\Nsince it drives the price down.
+Dialogue: 0,0:04:44.24,0:04:46.78,dialogue,,0,0,0,,With the Item Box,\NI can store them for now.
+Dialogue: 0,0:04:46.78,0:04:48.95,dialogue,,0,0,0,,Selling them little by little\Nshould be fine, right?
+Dialogue: 0,0:04:49.21,0:04:51.54,dialogue,,0,0,0,,All right, time to cash in!
+Dialogue: 0,0:04:52.04,0:04:55.21,dialogue,,0,0,0,,Now where's the exit...
+Dialogue: 0,0:04:55.75,0:05:00.13,dialogue,,0,0,0,,This point... I think it's the\Nstarting point for a side quest?
+Dialogue: 0,0:05:00.13,0:05:02.05,dialogue,,0,0,0,,Eep!
+Dialogue: 0,0:05:11.10,0:05:12.47,dialogue,,0,0,0,,Stay back!
+Dialogue: 0,0:05:13.98,0:05:18.69,dialogue,,0,0,0,,Am I going to die here without even\Nbeing able to rescue my mother?
+Dialogue: 0,0:05:20.76,0:05:23.68,dialogue,,0,0,0,,I don't want that! God, please!
+Dialogue: 0,0:05:29.78,0:05:31.74,dialogue,,0,0,0,,W-What just...
+Dialogue: 0,0:05:32.83,0:05:34.83,dialogue,,0,0,0,,This can't be a human's doing.
+Dialogue: 0,0:05:34.83,0:05:37.12,dialogue,,0,0,0,,So it really is...
+Dialogue: 0,0:05:48.76,0:05:50.01,dialogue,,0,0,0,,A goddess...
+Dialogue: 0,0:05:50.01,0:05:52.47,dialogue,,0,0,0,,Huh? No, I'm not.
+Dialogue: 0,0:05:53.47,0:05:54.64,dialogue,,0,0,0,,Is that...?!
+Dialogue: 0,0:05:55.18,0:05:57.73,dialogue,,0,0,0,,I'm sorry!\NSo you must be the Savior!
+Dialogue: 0,0:05:57.73,0:05:59.86,dialogue,,0,0,0,,Huh?\NNo, I'm not that either.
+Dialogue: 0,0:06:00.94,0:06:04.61,dialogue,,0,0,0,,I see. So she doesn't want\Nto be called that.
+Dialogue: 0,0:06:04.61,0:06:10.12,dialogue,,0,0,0,,Could it be that God heard\Nmy wish and sent you to me?
+Dialogue: 0,0:06:10.12,0:06:11.95,dialogue,,0,0,0,,Why God?
+Dialogue: 0,0:06:11.95,0:06:15.50,dialogue,,0,0,0,,But I guess that's not\Nfar from the truth...
+Dialogue: 0,0:06:15.50,0:06:17.00,dialogue,,0,0,0,,I knew it!
+Dialogue: 0,0:06:17.00,0:06:19.50,dialogue,,0,0,0,,I beg you, O Savior!
+Dialogue: 0,0:06:19.50,0:06:23.84,dialogue,,0,0,0,,Please save my mother\Nand the Elven village!
+Dialogue: 0,0:06:25.01,0:06:27.42,dialogue,,0,0,0,,Huh? O-Okay?
+Dialogue: 0,0:06:30.73,0:06:32.43,dialogue,,0,0,0,,Level 50...
+Dialogue: 0,0:06:32.43,0:06:34.76,dialogue,,0,0,0,,I can't cancel this one, can I?
+Dialogue: 0,0:06:34.76,0:06:36.64,dialogue,,0,0,0,,O Savior!
+Dialogue: 0,0:06:36.64,0:06:37.18,dialogue,,0,0,0,,Yeah?
+Dialogue: 0,0:06:37.18,0:06:39.31,dialogue,,0,0,0,,Follow me to the\NHidden Village of the Elves.
+Dialogue: 0,0:06:39.31,0:06:40.98,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:06:40.98,0:06:43.11,dialogue,,0,0,0,,But I'm no savior...
+Dialogue: 0,0:06:43.77,0:06:48.28,dialogue,,0,0,0,,Make sure to hold my hand, okay?\NYou can't go back if you don't.
+Dialogue: 0,0:06:48.28,0:06:49.91,dialogue,,0,0,0,,Hey, that's scary...
+Dialogue: 0,0:06:51.91,0:06:55.28,dialogue,,0,0,0,,I think this place is called\NWoods of Confusion...
+Dialogue: 0,0:06:55.79,0:06:57.66,dialogue,,0,0,0,,I wanna go home...
+Dialogue: 0,0:06:57.66,0:06:59.75,dialogue,,0,0,0,,We're almost at the village.
+Dialogue: 0,0:06:59.75,0:07:01.58,dialogue,,0,0,0,,Oh, that's great.
+Dialogue: 0,0:07:01.58,0:07:03.38,dialogue,,0,0,0,,Begone, human!
+Dialogue: 0,0:07:03.38,0:07:04.13,dialogue,,0,0,0,,What?
+Dialogue: 0,0:07:07.76,0:07:11.76,dialogue,,0,0,0,,What are you doing?\NThis person is not evil!
+Dialogue: 0,0:07:12.34,0:07:13.60,dialogue,,0,0,0,,Princess Elna?!
+Dialogue: 0,0:07:13.60,0:07:14.72,dialogue,,0,0,0,,Prin-what?!
+Dialogue: 0,0:07:14.72,0:07:18.48,dialogue,,0,0,0,,So Elna's of the royal blood, huh...
+Dialogue: 0,0:07:18.48,0:07:20.89,dialogue,,0,0,0,,I-I was just asked to come here by her...
+Dialogue: 0,0:07:20.89,0:07:22.27,dialogue,,0,0,0,,Do not lie to us!
+Dialogue: 0,0:07:22.27,0:07:26.36,dialogue,,0,0,0,,I know you're the one who caused\Nthe natural disasters in these woods!
+Dialogue: 0,0:07:26.36,0:07:28.99,dialogue,,0,0,0,,H-How did he know?
+Dialogue: 0,0:07:28.99,0:07:32.41,dialogue,,0,0,0,,With that absurd amount of mana,\Nit can only be you!
+Dialogue: 0,0:07:32.41,0:07:34.95,dialogue,,0,0,0,,I've never seen such\Na huge amount before!
+Dialogue: 0,0:07:36.66,0:07:40.00,dialogue,,0,0,0,,Curse you, Witch of Calamity!\NAre you trying to destroy our woods?!
+Dialogue: 0,0:07:40.00,0:07:43.71,dialogue,,0,0,0,,H-How did it come to this?
+Dialogue: 0,0:07:43.71,0:07:45.21,dialogue,,0,0,0,,Everyone.
+Dialogue: 0,0:07:45.21,0:07:48.38,dialogue,,0,0,0,,Calm down and take\Na good look at this staff.
+Dialogue: 0,0:07:48.38,0:07:50.30,dialogue,,0,0,0,,This?
+Dialogue: 0,0:07:50.97,0:07:52.24,dialogue,,0,0,0,,It can't be...
+Dialogue: 0,0:07:52.24,0:07:56.35,dialogue,,0,0,0,,The legendary Staff of World Tree\Nas told in Elven mythology?!
+Dialogue: 0,0:07:56.35,0:07:58.56,dialogue,,0,0,0,,That means this person...
+Dialogue: 0,0:07:58.56,0:08:01.02,dialogue,,0,0,0,,She's the Savior\Nas the prophecy stated?!
+Dialogue: 0,0:08:01.02,0:08:02.44,dialogue,,0,0,0,,What? Really?
+Dialogue: 0,0:08:02.44,0:08:07.19,dialogue,,0,0,0,,Yes! The Savior came to our rescue\Nsince this village is in danger!
+Dialogue: 0,0:08:07.19,0:08:08.36,dialogue,,0,0,0,,Is that so...
+Dialogue: 0,0:08:08.36,0:08:11.32,dialogue,,0,0,0,,Will our village be saved now?
+Dialogue: 0,0:08:11.32,0:08:14.16,dialogue,,0,0,0,,If it's true, then that was\Ninexcusable of me...
+Dialogue: 0,0:08:14.16,0:08:17.53,dialogue,,0,0,0,,We're really sorry, O Savior!
+Dialogue: 0,0:08:17.53,0:08:23.04,dialogue,,0,0,0,,This isn't turning\Ninto a big deal, is it?
+Dialogue: 0,0:08:23.67,0:08:25.79,dialogue,,0,0,0,,How did it go?
+Dialogue: 0,0:08:26.29,0:08:28.80,dialogue,,0,0,0,,The plan is also coming along nicely.
+Dialogue: 0,0:08:29.30,0:08:33.43,dialogue,,0,0,0,,It's all thanks to the enormous\Nfinancial and mana support.
+Dialogue: 0,0:08:33.43,0:08:39.18,dialogue,,0,0,0,,With this power, it will surely lead to\Nthe prosperity of the Guugelheit family.
+Dialogue: 0,0:08:39.18,0:08:41.18,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:08:41.18,0:08:43.71,dialogue,,0,0,0,,Keep up the good work.
+Dialogue: 0,0:08:43.71,0:08:45.48,dialogue,,0,0,0,,Understood.
+Dialogue: 0,0:08:45.48,0:08:48.94,dialogue,,0,0,0,,All for the Guugelheit family's sake.
+Dialogue: 0,0:08:51.82,0:08:55.95,dialogue,,0,0,0,,For some reason, nothing good\Nhas happened since we banished Lorna.
+Dialogue: 0,0:08:55.95,0:08:57.12,dialogue,,0,0,0,,But...
+Dialogue: 0,0:08:58.12,0:09:00.62,dialogue,,0,0,0,,Being our last resort...
+Dialogue: 0,0:09:01.12,0:09:05.37,dialogue,,0,0,0,,No one can stand up to that woman.
+Dialogue: 0,0:09:08.38,0:09:12.09,dialogue,,0,0,0,,Wow! It's such a beautiful place!
+Dialogue: 0,0:09:12.09,0:09:15.01,dialogue,,0,0,0,,It makes me happy that\Nthe Savior is saying this to me.
+Dialogue: 0,0:09:15.01,0:09:17.97,dialogue,,0,0,0,,I'm not the Savior, though...
+Dialogue: 0,0:09:19.18,0:09:20.81,dialogue,,0,0,0,,Huh...
+Dialogue: 0,0:09:20.81,0:09:24.52,dialogue,,0,0,0,,Come to think of it, there's an illness\Ngoing around in the village, isn't there?
+Dialogue: 0,0:09:24.52,0:09:29.23,dialogue,,0,0,0,,Huh? But I haven't told you that yet.\NWhere did you get that information from?
+Dialogue: 0,0:09:29.23,0:09:32.20,dialogue,,0,0,0,,Uh, where was it, again?
+Dialogue: 0,0:09:32.20,0:09:34.99,dialogue,,0,0,0,,It was from the Internet...
+Dialogue: 0,0:09:35.78,0:09:37.79,dialogue,,0,0,0,,So, the crisis facing the village was
+Dialogue: 0,0:09:37.79,0:09:40.24,dialogue,,0,0,0,,actually this epidemic, wasn't it?
+Dialogue: 0,0:09:40.87,0:09:43.33,dialogue,,0,0,0,,I'd like to do something about it...
+Dialogue: 0,0:09:43.33,0:09:46.92,dialogue,,0,0,0,,I wish there were a hint or something...
+Dialogue: 0,0:09:47.71,0:09:48.96,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:09:48.96,0:09:54.63,dialogue,,0,0,0,,Um, by the way, where can I\Nbuy Elf juice and Elf crackers?
+Dialogue: 0,0:09:55.35,0:09:58.16,dialogue,,0,0,0,,I'm sorry, but we haven't\Nbeen able to produce those
+Dialogue: 0,0:09:58.16,0:09:59.59,dialogue,,0,0,0,,because of the epidemic...
+Dialogue: 0,0:10:01.51,0:10:02.93,dialogue,,0,0,0,,Savior?
+Dialogue: 0,0:10:03.93,0:10:05.68,dialogue,,0,0,0,,Elna!
+Dialogue: 0,0:10:05.68,0:10:10.94,dialogue,,0,0,0,,I'll definitely do something\Nabout the crisis in this village!
+Dialogue: 0,0:10:12.32,0:10:15.44,dialogue,,0,0,0,,We're here, Savior.
+Dialogue: 0,0:10:16.36,0:10:18.99,dialogue,,0,0,0,,To think you'd help us, complete strangers...
+Dialogue: 0,0:10:19.53,0:10:21.28,dialogue,,0,0,0,,I'm deeply moved!
+Dialogue: 0,0:10:21.28,0:10:23.28,dialogue,,0,0,0,,Yeah...
+Dialogue: 0,0:10:23.28,0:10:26.12,dialogue,,0,0,0,,It's hard to say that\Nmy motives are entirely pure...
+Dialogue: 0,0:10:26.12,0:10:27.79,dialogue,,0,0,0,,This way.
+Dialogue: 0,0:10:28.54,0:10:29.79,dialogue,,0,0,0,,Mother.
+Dialogue: 0,0:10:30.33,0:10:32.54,dialogue,,0,0,0,,I've brought the Savior with me.
+Dialogue: 0,0:10:33.34,0:10:34.30,dialogue,,0,0,0,,Come in.
+Dialogue: 0,0:10:41.01,0:10:42.30,dialogue,,0,0,0,,This person...
+Dialogue: 0,0:10:42.80,0:10:46.81,dialogue,,0,0,0,,She's the Elf Queen...\NSo pretty.
+Dialogue: 0,0:10:46.81,0:10:49.64,dialogue,,0,0,0,,Are you the Savior?
+Dialogue: 0,0:10:49.64,0:10:53.23,dialogue,,0,0,0,,Oh, yes.\NHello, I'm Lorna.
+Dialogue: 0,0:10:53.23,0:10:54.90,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:10:54.90,0:10:57.11,dialogue,,0,0,0,,I'm sorry things turned out this way,
+Dialogue: 0,0:10:57.11,0:10:59.70,dialogue,,0,0,0,,even though you took\Nthe trouble to come all this way.
+Dialogue: 0,0:10:59.70,0:11:02.70,dialogue,,0,0,0,,No, it's okay.
+Dialogue: 0,0:11:02.70,0:11:03.87,dialogue,,0,0,0,,I get it now.
+Dialogue: 0,0:11:03.87,0:11:04.49,dialogue,,0,0,0,,Hm?
+Dialogue: 0,0:11:04.49,0:11:08.52,dialogue,,0,0,0,,You don't seem to have the\NStaff of World Tree with you now,
+Dialogue: 0,0:11:08.52,0:11:11.79,dialogue,,0,0,0,,but I sense the very\Nessence of the world,
+Dialogue: 0,0:11:11.79,0:11:14.42,dialogue,,0,0,0,,something close to the divine,\Ncoming from you.
+Dialogue: 0,0:11:15.88,0:11:21.13,dialogue,,0,0,0,,I set it to incognito mode now,\Nso no one else should be able to see...
+Dialogue: 0,0:11:22.44,0:11:26.79,dialogue,,0,0,0,,Today is a joyous day.\NWe must prepare a welcoming...
+Dialogue: 0,0:11:27.55,0:11:28.89,dialogue,,0,0,0,,Mother!
+Dialogue: 0,0:11:28.89,0:11:32.39,dialogue,,0,0,0,,Your Majesty, talking too\Nmuch will worsen your health!
+Dialogue: 0,0:11:32.40,0:11:33.52,dialogue,,0,0,0,,Here.
+Dialogue: 0,0:11:35.06,0:11:36.15,dialogue,,0,0,0,,Apologies.
+Dialogue: 0,0:11:38.90,0:11:41.78,dialogue,,0,0,0,,The medicine you make\Nalways works on me, Zariche.
+Dialogue: 0,0:11:42.32,0:11:45.87,dialogue,,0,0,0,,It's no wonder you're\Ncalled the Savior, too.
+Dialogue: 0,0:11:45.87,0:11:49.62,dialogue,,0,0,0,,Thank you for your kind words.\NAlthough...
+Dialogue: 0,0:11:50.22,0:11:52.37,dialogue,,0,0,0,,If she were a true savior,
+Dialogue: 0,0:11:52.37,0:11:55.88,dialogue,,0,0,0,,she would probably be able to cure\Nthis kind of illness right away.
+Dialogue: 0,0:11:56.92,0:11:59.80,dialogue,,0,0,0,,Is she doubting me?
+Dialogue: 0,0:11:59.80,0:12:02.76,dialogue,,0,0,0,,Don't ask too much of her.
+Dialogue: 0,0:12:02.76,0:12:07.51,dialogue,,0,0,0,,This disease is something\Nunprecedented in the village's history.
+Dialogue: 0,0:12:07.51,0:12:10.31,dialogue,,0,0,0,,My apologies, Your Majesty.
+Dialogue: 0,0:12:10.31,0:12:15.31,dialogue,,0,0,0,,Zariche, how is my mother doing?
+Dialogue: 0,0:12:15.31,0:12:17.40,dialogue,,0,0,0,,Well...
+Dialogue: 0,0:12:17.40,0:12:19.57,dialogue,,0,0,0,,It's okay.\NYou can speak.
+Dialogue: 0,0:12:19.57,0:12:23.15,dialogue,,0,0,0,,To be honest,\Nit's not faring well.
+Dialogue: 0,0:12:23.15,0:12:25.49,dialogue,,0,0,0,,I see...
+Dialogue: 0,0:12:25.49,0:12:29.70,dialogue,,0,0,0,,If only I had that ingredient,\NI could make the Elven Nostrum...
+Dialogue: 0,0:12:29.70,0:12:30.87,dialogue,,0,0,0,,Hm?
+Dialogue: 0,0:12:30.87,0:12:32.21,dialogue,,0,0,0,,I'm sorry.
+Dialogue: 0,0:12:32.21,0:12:37.84,dialogue,,0,0,0,,I went into the woods to look for it,\Nbut I just couldn't find it...
+Dialogue: 0,0:12:37.84,0:12:40.63,dialogue,,0,0,0,,It's not your fault.
+Dialogue: 0,0:12:40.63,0:12:42.09,dialogue,,0,0,0,,So don't cry.
+Dialogue: 0,0:12:44.68,0:12:47.64,dialogue,,0,0,0,,Mother!
+Dialogue: 0,0:12:48.81,0:12:53.69,dialogue,,0,0,0,,I... feel so out of place here...
+Dialogue: 0,0:12:53.69,0:12:55.27,dialogue,,0,0,0,,That'll be all, Your Majesty.
+Dialogue: 0,0:12:55.27,0:12:58.98,dialogue,,0,0,0,,I have other patients to see.
+Dialogue: 0,0:12:58.98,0:13:02.15,dialogue,,0,0,0,,Please take care of our people.
+Dialogue: 0,0:13:02.15,0:13:04.24,dialogue,,0,0,0,,Of course.
+Dialogue: 0,0:13:06.81,0:13:09.16,dialogue,,0,0,0,,Oh, Lady Zariche...
+Dialogue: 0,0:13:09.16,0:13:11.24,dialogue,,0,0,0,,Please give me medicine...
+Dialogue: 0,0:13:11.24,0:13:13.54,dialogue,,0,0,0,,Please wait just a little longer.
+Dialogue: 0,0:13:13.54,0:13:16.75,dialogue,,0,0,0,,I'll bring your medicine\Nat the usual time.
+Dialogue: 0,0:13:17.38,0:13:21.50,dialogue,,0,0,0,,That doctor is really loved\Nby the people, huh?
+Dialogue: 0,0:13:21.50,0:13:25.43,dialogue,,0,0,0,,But I think I've seen her name\Nsomewhere before...
+Dialogue: 0,0:13:37.35,0:13:41.11,dialogue,,0,0,0,,Every single one of them is\Nso foolish it's almost endearing!
+Dialogue: 0,0:13:41.77,0:13:45.30,dialogue,,0,0,0,,The poisonous pollen from\Nthe flowers here, once it's released,
+Dialogue: 0,0:13:45.30,0:13:48.66,dialogue,,0,0,0,,is colorless and odorless,\Nmaking it impossible to avoid.
+Dialogue: 0,0:13:48.66,0:13:54.29,dialogue,,0,0,0,,Under the right conditions, it can be\Nlaunched hundreds of kilometers away.
+Dialogue: 0,0:13:54.29,0:13:58.33,dialogue,,0,0,0,,I scattered some of this mildly\Npoisonous pollen as part of an experiment,
+Dialogue: 0,0:13:58.33,0:13:59.92,dialogue,,0,0,0,,and it was a huge success.
+Dialogue: 0,0:14:00.75,0:14:03.73,dialogue,,0,0,0,,The only way to relieve the symptoms,\Neven temporarily,
+Dialogue: 0,0:14:03.73,0:14:06.88,dialogue,,0,0,0,,is to use my medicine.
+Dialogue: 0,0:14:07.38,0:14:12.18,dialogue,,0,0,0,,Besides, I have the one-of-a-kind,\Nthe world's strongest flower.
+Dialogue: 0,0:14:12.18,0:14:14.77,dialogue,,0,0,0,,The Queen's Heart Crown.
+Dialogue: 0,0:14:15.35,0:14:20.77,dialogue,,0,0,0,,When this flower blooms,\NI shall become the queen of this world!
+Dialogue: 0,0:14:21.36,0:14:23.78,dialogue,,0,0,0,,Even that great Elven queen,
+Dialogue: 0,0:14:24.32,0:14:26.53,dialogue,,0,0,0,,and the Guugelheit family...
+Dialogue: 0,0:14:26.53,0:14:29.78,dialogue,,0,0,0,,They're bound to end up serving me.
+Dialogue: 0,0:14:31.87,0:14:32.87,dialogue,,0,0,0,,Whoops.
+Dialogue: 0,0:14:34.29,0:14:36.87,dialogue,,0,0,0,,It's time for their medicine.
+Dialogue: 0,0:14:38.87,0:14:43.67,dialogue,,0,0,0,,Go ahead and worship me like\Na savior without knowing a thing,
+Dialogue: 0,0:14:43.67,0:14:46.30,dialogue,,0,0,0,,and offer up all your wealth to me.
+Dialogue: 0,0:14:46.30,0:14:48.55,dialogue,,0,0,0,,Cheers!
+Dialogue: 0,0:14:49.26,0:14:50.18,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:14:50.18,0:14:51.84,dialogue,,0,0,0,,My body feels light!
+Dialogue: 0,0:14:51.84,0:14:53.35,dialogue,,0,0,0,,I've fully recovered!
+Dialogue: 0,0:14:53.35,0:14:56.93,dialogue,,0,0,0,,Just drink up! Forget about\Nthat damn expensive medicine!
+Dialogue: 0,0:14:56.93,0:15:00.19,dialogue,,0,0,0,,What the what?!
+Dialogue: 0,0:15:00.19,0:15:02.59,dialogue,,0,0,0,,What's going on here?
+Dialogue: 0,0:15:04.05,0:15:06.40,dialogue,,0,0,0,,We still have a lot of medicine here!
+Dialogue: 0,0:15:07.92,0:15:11.93,dialogue,,0,0,0,,There's enough for everyone,\Nso please don't be shy!
+Dialogue: 0,0:15:11.93,0:15:13.84,dialogue,,0,0,0,,In celebration of our complete recovery...
+Dialogue: 0,0:15:13.84,0:15:16.58,dialogue,,0,0,0,,...from disease and\Nthe arrival of our Savior!!
+Dialogue: 0,0:15:17.29,0:15:19.62,dialogue,,0,0,0,,Wasn't the queen dying just earlier?!
+Dialogue: 0,0:15:19.62,0:15:21.62,dialogue,,0,0,0,,Yeah!
+Dialogue: 0,0:15:21.62,0:15:25.29,dialogue,,0,0,0,,That can't be...\NThe Elven Nostrum?!
+Dialogue: 0,0:15:27.30,0:15:30.55,dialogue,,0,0,0,,The material, Phantom Leaf,\Nshouldn't be so easy to find...
+Dialogue: 0,0:15:30.55,0:15:33.30,dialogue,,0,0,0,,Why?! How?!
+Dialogue: 0,0:15:33.30,0:15:36.14,dialogue,,0,0,0,,My plan should have been perfect!
+Dialogue: 0,0:15:38.64,0:15:40.14,dialogue,,0,0,0,,What?
+Dialogue: 0,0:15:40.14,0:15:42.69,dialogue,,0,0,0,,So she's the one who's\Nbeen spreading the poison.
+Dialogue: 0,0:15:42.69,0:15:45.11,dialogue,,0,0,0,,The pollen that made us feel sick?
+Dialogue: 0,0:15:45.11,0:15:47.53,dialogue,,0,0,0,,How dare you take our property...
+Dialogue: 0,0:15:47.53,0:15:49.79,dialogue,,0,0,0,,They even found out about my schemes?!
+Dialogue: 0,0:15:50.99,0:15:52.74,dialogue,,0,0,0,,Peace!
+Dialogue: 0,0:15:53.41,0:15:54.70,dialogue,,0,0,0,,My body feels numb!
+Dialogue: 0,0:15:54.70,0:15:56.58,dialogue,,0,0,0,,So she was the one\Nspreading the disease!
+Dialogue: 0,0:15:57.08,0:15:59.41,dialogue,,0,0,0,,She got away.\NAre you sure about this?
+Dialogue: 0,0:15:59.41,0:16:02.58,dialogue,,0,0,0,,Yes. I haven't figured out\Nhow to deal with her yet.
+Dialogue: 0,0:16:02.58,0:16:06.46,dialogue,,0,0,0,,According to the Internet,\Nthat skill is soon to pop up...
+Dialogue: 0,0:16:11.63,0:16:15.39,dialogue,,0,0,0,,All right, my Alchemy skill\Nhas leveled up.
+Dialogue: 0,0:16:15.39,0:16:18.10,dialogue,,0,0,0,,Now I can deal with Miss Zariche.
+Dialogue: 0,0:16:18.10,0:16:21.87,dialogue,,0,0,0,,Well, if I had plenty of MP\Nand high-quality materials,
+Dialogue: 0,0:16:21.87,0:16:23.48,dialogue,,0,0,0,,I could do alchemy\Nto my heart's content
+Dialogue: 0,0:16:23.48,0:16:25.61,dialogue,,0,0,0,,and level up my skills\Nas much as I wanted,
+Dialogue: 0,0:16:25.61,0:16:27.24,dialogue,,0,0,0,,but if the pro alchemists\Nfound out,
+Dialogue: 0,0:16:27.24,0:16:29.11,dialogue,,0,0,0,,they'd probably get mad\Nand call it cheating.
+Dialogue: 0,0:16:30.11,0:16:33.91,dialogue,,0,0,0,,I'm glad I did the unlimited\NPhantom Leaf gathering earlier
+Dialogue: 0,0:16:33.91,0:16:35.74,dialogue,,0,0,0,,since I needed it for the Elven Nostrum.
+Dialogue: 0,0:16:36.28,0:16:41.25,dialogue,,0,0,0,,By the way, Miss Zariche\Nreally was an enemy...
+Dialogue: 0,0:16:41.25,0:16:45.75,dialogue,,0,0,0,,It felt like I was hit with massive\Nspoilers when I read about her earlier...
+Dialogue: 0,0:16:45.75,0:16:47.08,dialogue,,0,0,0,,Anyway...
+Dialogue: 0,0:16:47.59,0:16:50.55,dialogue,,0,0,0,,Now I can deal with\Nthe status ailments she inflicts.
+Dialogue: 0,0:16:51.21,0:16:53.89,dialogue,,0,0,0,,I'll be leaving for a moment.
+Dialogue: 0,0:16:53.90,0:16:56.54,dialogue,,0,0,0,,Everyone, please enjoy the party.
+Dialogue: 0,0:16:56.54,0:16:58.18,dialogue,,0,0,0,,Where are you going?
+Dialogue: 0,0:16:58.74,0:17:02.02,dialogue,,0,0,0,,I'm going to stop\NMiss Zariche's ambitions for now.
+Dialogue: 0,0:17:03.92,0:17:07.77,dialogue,,0,0,0,,She's fighting alone for our sake...
+Dialogue: 0,0:17:08.40,0:17:14.53,dialogue,,0,0,0,,Just as the legend says, the Savior\Nis a very kind and brave person...
+Dialogue: 0,0:17:14.53,0:17:19.28,dialogue,,0,0,0,,Elf crackers, Elf juice...\NElf crackers, Elf juice...
+Dialogue: 0,0:17:19.28,0:17:22.08,dialogue,,0,0,0,,I should be safe inside this greenhouse.
+Dialogue: 0,0:17:22.08,0:17:25.96,dialogue,,0,0,0,,It's all because of that girl...\NJust who is she?
+Dialogue: 0,0:17:25.96,0:17:29.29,dialogue,,0,0,0,,Don't tell me she really is the Savior?
+Dialogue: 0,0:17:29.29,0:17:33.38,dialogue,,0,0,0,,In that case...\Ntime for the last resort!
+Dialogue: 0,0:17:33.38,0:17:36.43,dialogue,,0,0,0,,I'll gather all the mana\Ncirculating inside the greenhouse,
+Dialogue: 0,0:17:36.43,0:17:40.89,dialogue,,0,0,0,,and direct it to the Queen's Heart Crown\Nto hasten its blooming.
+Dialogue: 0,0:17:41.39,0:17:44.81,dialogue,,0,0,0,,Anyone who inhales the enchanting pollen\Nof this Queen's Heart Crown
+Dialogue: 0,0:17:44.81,0:17:48.77,dialogue,,0,0,0,,will become the slave to me,\Nthe mistress of this flower.
+Dialogue: 0,0:17:48.77,0:17:52.02,dialogue,,0,0,0,,In other words, if I can make\Nit bloom all over the world,
+Dialogue: 0,0:17:52.53,0:17:57.53,dialogue,,0,0,0,,I can become the queen\Nwho rules the world!
+Dialogue: 0,0:18:00.03,0:18:04.79,dialogue,,0,0,0,,All I have to do now is buy some time\Nuntil the flower blooms, and I'll win.
+Dialogue: 0,0:18:05.73,0:18:08.03,dialogue,,0,0,0,,This greenhouse is my castle!
+Dialogue: 0,0:18:08.03,0:18:12.38,dialogue,,0,0,0,,An impregnable dungeon built\Nusing the Plant Control skill!
+Dialogue: 0,0:18:12.38,0:18:16.76,dialogue,,0,0,0,,Bring it on from anywhere\Nif you've got what it takes!
+Dialogue: 0,0:18:19.34,0:18:20.51,dialogue,,0,0,0,,From above?!
+Dialogue: 0,0:18:20.51,0:18:22.22,dialogue,,0,0,0,,Whoaaa!
+Dialogue: 0,0:18:22.22,0:18:24.39,dialogue,,0,0,0,,Not to mention...
+Dialogue: 0,0:18:24.39,0:18:28.02,dialogue,,0,0,0,,She's showing up carrying something\Nthat looks kind of dangerous...
+Dialogue: 0,0:18:28.64,0:18:30.63,dialogue,,0,0,0,,That's weird...
+Dialogue: 0,0:18:30.64,0:18:35.65,dialogue,,0,0,0,,The Internet said there was\Na hidden passage here...
+Dialogue: 0,0:18:36.15,0:18:39.41,dialogue,,0,0,0,,It turned out to be a more\Ndramatic entrance than I expected.
+Dialogue: 0,0:18:39.41,0:18:43.23,dialogue,,0,0,0,,I still have to pay\Nthe remaining mortgage, though...
+Dialogue: 0,0:18:43.23,0:18:46.20,dialogue,,0,0,0,,But what a complete\Nidiot you are, eh?
+Dialogue: 0,0:18:47.43,0:18:52.67,dialogue,,0,0,0,,Welcome to my poison garden,\Nunwelcome intruder.
+Dialogue: 0,0:18:53.16,0:18:56.67,dialogue,,0,0,0,,Did you go out of your way just\Nto come here and defeat me?
+Dialogue: 0,0:18:56.67,0:18:59.80,dialogue,,0,0,0,,Alas, what a shame.
+Dialogue: 0,0:18:59.80,0:19:05.51,dialogue,,0,0,0,,The moment you stepped in here,\Nyour defeat was a foregone conclusion.
+Dialogue: 0,0:19:05.51,0:19:07.06,dialogue,,0,0,0,,What do you mean?
+Dialogue: 0,0:19:07.06,0:19:11.31,dialogue,,0,0,0,,There, it should be starting to\Ntake effect by now.
+Dialogue: 0,0:19:11.31,0:19:14.40,dialogue,,0,0,0,,My special poisonous pollen.
+Dialogue: 0,0:19:15.92,0:19:18.94,dialogue,,0,0,0,,Even if you know everything,
+Dialogue: 0,0:19:18.94,0:19:23.28,dialogue,,0,0,0,,it's impossible to deal\Nwith every status ailment skill.
+Dialogue: 0,0:19:23.28,0:19:28.20,dialogue,,0,0,0,,Even with the Elven Nostrum, if you can't\Nmove from paralysis and drowsiness,
+Dialogue: 0,0:19:28.20,0:19:30.58,dialogue,,0,0,0,,you can't even drink that nostrum.
+Dialogue: 0,0:19:30.58,0:19:36.46,dialogue,,0,0,0,,Now, would you show me\Nthe dance of suffering?
+Dialogue: 0,0:19:39.09,0:19:40.84,dialogue,,0,0,0,,It's about time now!
+Dialogue: 0,0:19:48.72,0:19:51.27,dialogue,,0,0,0,,Hey, why isn't it working?
+Dialogue: 0,0:19:51.27,0:19:53.73,dialogue,,0,0,0,,I'm really sorry...
+Dialogue: 0,0:19:55.19,0:19:58.23,dialogue,,0,0,0,,I can't believe it actually worked out.
+Dialogue: 0,0:19:58.78,0:20:00.24,dialogue,,0,0,0,,And done!
+Dialogue: 0,0:20:00.24,0:20:02.95,dialogue,,0,0,0,,Is this a doll of you?
+Dialogue: 0,0:20:02.95,0:20:04.74,dialogue,,0,0,0,,So cute!
+Dialogue: 0,0:20:05.41,0:20:09.62,dialogue,,0,0,0,,According to the Internet,\Nthe proper effect of a Substitute Doll
+Dialogue: 0,0:20:09.62,0:20:15.17,dialogue,,0,0,0,,is that it "continues to take attacks in\Nyour place until it takes damage once".
+Dialogue: 0,0:20:15.17,0:20:16.13,dialogue,,0,0,0,,{\an8}In other words,
+Dialogue: 0,0:20:16.13,0:20:18.67,dialogue,,0,0,0,,{\an8}status ailment attacks that don't deal damage
+Dialogue: 0,0:20:18.67,0:20:21.34,dialogue,,0,0,0,,{\an8}can be absorbed indefinitely.
+Dialogue: 0,0:20:21.92,0:20:25.47,dialogue,,0,0,0,,All right! Now I just need to stay out\Nof the monster's attack range!
+Dialogue: 0,0:20:25.47,0:20:27.93,dialogue,,0,0,0,,Hey, Zariche!
+Dialogue: 0,0:20:27.93,0:20:30.49,dialogue,,0,0,0,,You sound perplexed.
+Dialogue: 0,0:20:30.49,0:20:33.73,dialogue,,0,0,0,,There's no problem at all,\NLord Guugelheit!
+Dialogue: 0,0:20:33.73,0:20:35.60,dialogue,,0,0,0,,Dad?!
+Dialogue: 0,0:20:35.60,0:20:40.28,dialogue,,0,0,0,,You're our final trump card now...
+Dialogue: 0,0:20:40.28,0:20:43.70,dialogue,,0,0,0,,Ahem, I'm expecting\Ngreat things from you.
+Dialogue: 0,0:20:43.70,0:20:50.20,dialogue,,0,0,0,,Could it be... that she was in\Ncahoots with the Guugelheit family?
+Dialogue: 0,0:20:50.20,0:20:55.67,dialogue,,0,0,0,,That means the ones who\Nput the Elves through suffering are...
+Dialogue: 0,0:20:57.04,0:21:01.38,dialogue,,0,0,0,,Even though I was banished,\NI'm still a Guugelheit.
+Dialogue: 0,0:21:02.42,0:21:06.14,dialogue,,0,0,0,,I need to deal with my own family.
+Dialogue: 0,0:21:07.47,0:21:11.02,dialogue,,0,0,0,,I won't let you hurt anyone anymore!
+Dialogue: 0,0:21:12.06,0:21:13.39,dialogue,,0,0,0,,Terra Drain!
+Dialogue: 0,0:21:14.98,0:21:17.40,dialogue,,0,0,0,,The mana from the poisonous plants\Nis being absorbed!
+Dialogue: 0,0:21:17.40,0:21:21.57,dialogue,,0,0,0,,And an all-out... Petit Flame!
+Dialogue: 0,0:21:21.57,0:21:23.90,dialogue,,0,0,0,,Nooooo!
+Dialogue: 0,0:21:23.90,0:21:28.28,dialogue,,0,0,0,,My plan! My genius plan!
+Dialogue: 0,0:21:32.29,0:21:36.71,dialogue,,0,0,0,,No! Anything but that!\NAnything but that, please!
+Dialogue: 0,0:21:45.63,0:21:48.89,dialogue,,0,0,0,,The Queen's Heart Crown\Nis down with just one strike?
+Dialogue: 0,0:21:49.55,0:21:54.56,dialogue,,0,0,0,,Impossible...\NMy plan was supposed to be perfect...
+Dialogue: 0,0:21:55.23,0:21:59.98,dialogue,,0,0,0,,Wh-What kind of spell was that?\NA wide-area destruction spell?
+Dialogue: 0,0:21:59.99,0:22:04.28,dialogue,,0,0,0,,Hm? That was just a starter spell.
+Dialogue: 0,0:22:05.90,0:22:09.24,dialogue,,0,0,0,,Yeah, nah, I'm not winning this one.
+Dialogue: 0,0:22:10.99,0:22:14.10,dialogue,,0,0,0,,♪Your voice, saying "I love you"♪
+Dialogue: 0,0:22:14.10,0:22:17.73,dialogue,,0,0,0,,♪Like the repeating waves,\Nit grows dear to me♪
+Dialogue: 0,0:22:17.73,0:22:21.31,dialogue,,0,0,0,,♪A gentle song, like magic♪
+Dialogue: 0,0:22:21.31,0:22:26.24,dialogue,,0,0,0,,♪Let me hear it by your side,\Nat the end of this journey♪
+Dialogue: 0,0:22:32.64,0:22:35.83,dialogue,,0,0,0,,♪Hey, I want to save you♪
+Dialogue: 0,0:22:35.83,0:22:39.35,dialogue,,0,0,0,,♪But I want to be saved too♪
+Dialogue: 0,0:22:39.36,0:22:42.79,dialogue,,0,0,0,,♪Searching for a reason to exist♪
+Dialogue: 0,0:22:42.79,0:22:45.11,dialogue,,0,0,0,,♪A solo session of self-reflection♪
+Dialogue: 0,0:22:46.37,0:22:50.22,dialogue,,0,0,0,,♪Before this world comes to an end♪
+Dialogue: 0,0:22:50.22,0:22:53.82,dialogue,,0,0,0,,♪I have to find you soon♪
+Dialogue: 0,0:22:53.83,0:22:57.27,dialogue,,0,0,0,,♪Toward the tomorrow I've held onto♪
+Dialogue: 0,0:22:57.27,0:22:59.67,dialogue,,0,0,0,,♪Please, keep moving forward♪
+Dialogue: 0,0:23:01.51,0:23:02.87,dialogue,,0,0,0,,♪A lazy wish♪
+Dialogue: 0,0:23:02.88,0:23:04.66,dialogue,,0,0,0,,♪I don't even have any certainty♪
+Dialogue: 0,0:23:04.67,0:23:06.50,dialogue,,0,0,0,,♪We don't need winners or losers♪
+Dialogue: 0,0:23:06.51,0:23:08.67,dialogue,,0,0,0,,♪Let's turn the switch off♪
+Dialogue: 0,0:23:08.68,0:23:10.13,dialogue,,0,0,0,,♪Need to be early tomorrow,♪
+Dialogue: 0,0:23:10.14,0:23:11.84,dialogue,,0,0,0,,♪but I can't sleep from overthinking♪
+Dialogue: 0,0:23:11.85,0:23:14.27,dialogue,,0,0,0,,♪Ah, time to say goodbye to today♪
+Dialogue: 0,0:23:15.98,0:23:19.26,dialogue,,0,0,0,,♪Your voice, saying "I love you"♪
+Dialogue: 0,0:23:19.27,0:23:22.71,dialogue,,0,0,0,,♪Like the repeating waves,\Nit grows dear to me♪
+Dialogue: 0,0:23:22.71,0:23:26.30,dialogue,,0,0,0,,♪I recall it, like magic♪
+Dialogue: 0,0:23:26.30,0:23:31.24,dialogue,,0,0,0,,♪That warmth, halfway\Nthrough my journey♪

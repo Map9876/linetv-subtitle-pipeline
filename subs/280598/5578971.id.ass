@@ -1,0 +1,468 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.36,0:00:10.61,tanda-4,signs,0,0,0,,{\fs65\bord0\shad0\c&HA8EEEF&\pos(1235,91)}Obral
+Dialogue: 0,0:00:10.86,0:00:14.61,tanda-5,signs,0,0,0,,{\bord5\fs90\shad0\frz17.92\c&H522FDB&\3c&HFCFBFF&\pos(1536,223.6)}Merah
+Dialogue: 0,0:00:11.61,0:00:14.61,tanda-5,signs,0,0,0,,{\bord5\fs90\shad0\c&HCC8D4E&\3c&HFEFEFD&\pos(354.444,398.667)\frz16.16}Biru Air
+Dialogue: 0,0:00:12.90,0:00:14.61,tanda-5,signs,0,0,0,,{\fad(600,0)\bord5\fs100\shad0\c&H901ADD&\3c&HFFFFFF&\frz0.3022\pos(1084.4,60)}Dapat Pelajaran
+Dialogue: 0,0:00:14.61,0:00:16.62,tanda-5,signs,0,0,0,,{\move(1043,100,1018,100,30,1990)\frz0.274\fs90\b1\bord4\c&HBFB1A2&\3c&HF5FD89&}Ransel
+Dialogue: 0,0:00:23.37,0:00:24.37,tanda-5,signs,0,0,0,,{\fad(210,240)\bord5\shad0\fs65\pos(1318,183)\c&H9233E4&\3c&HFFFFFF&}Melirik
+Dialogue: 0,0:01:21.01,0:01:30.65,tanda-5,signs,0,0,0,,{\pos(960,139)\fs100\b1\bord4\c&H000000&\3c&HFFFFFF&\fad(150,0)}You and I Are Polar Opposites Season 2
+Dialogue: 0,0:02:56.82,0:02:58.19,tanda-5,signs,0,0,0,,{\fad(125,210)\bord5\fs90\shad0\pos(378,50)\c&H80FFF9&\3c&H830095&}Kerja Bagus!!
+Dialogue: 0,0:04:01.22,0:04:05.47,tanda-4,signs,0,0,0,,{\fs70\bord0\shad0\c&H494647&\frz9.505\pos(730,367)}Serapan Kerja Jurusan Sastra
+Dialogue: 0,0:04:54.44,0:04:59.90,tanda-5,signs,0,0,0,,{\fad(150,0)\bord3\fs100\shad0\pos(1586,150)\c&HE1D813&\3c&H6F5909&}Eh…
+Dialogue: 0,0:05:07.82,0:05:09.41,tanda-5,signs,0,0,0,,{\fad(1200,75)\bord3\fs100\shad0\c&H8D00A7&\3c&HFEF5F0&\pos(668,70)}Menatap...
+Dialogue: 0,0:05:09.41,0:05:11.41,tanda-5,signs,0,0,0,,{\fad(50,0)\bord3\fs85\shad0\c&H8C00A5&\3c&HFFFAFE&\pos(1098,80)}Menatap...
+Dialogue: 0,0:05:14.71,0:05:16.17,tanda-5,signs,0,0,0,,{\fad(180,0)\bord0\fs90\shad0\frz11.53\pos(572,156)\c&H953AEB&\3c&HFFFFFF&}Lega...
+Dialogue: 0,0:07:06.53,0:07:08.03,tanda-5,signs,0,0,0,,{\bord3\fs75\shad0\pos(946,868)\c&H7C8A24&\3c&HDEEFC1&}Pustakawan Kelas Satu
+Dialogue: 0,0:07:09.53,0:07:12.41,tanda-4,signs,0,0,0,,{\bord3\fs75\shad0\c&H3A3A3A&\3c&HFFFFFF&\pos(880,197)}Berjalan pulang bersama saat sepi
+Dialogue: 0,0:07:55.32,0:08:00.29,tanda-5,signs,0,0,0,,{\fad(900,0)\bord3\fs80\shad0\c&H6831D2&\3c&HFDFDFD&\pos(864.533,224)}Nishi
+Dialogue: 0,0:07:55.32,0:08:00.29,tanda-5,signs,0,0,0,,{\fad(900,0)\bord3\fs80\shad0\c&H89B70E&\3c&HFDFDFD&\pos(666,410)}Yamada
+Dialogue: 0,0:08:55.43,0:08:58.60,tanda-5,signs,0,0,0,,{\bord3\fs70\shad0\frz16.62\pos(1334,120)\c&H1C1C20&\3c&HEDEDEE&}Kue Sus Lezat
+Dialogue: 0,0:10:42.62,0:10:47.00,tanda-5,signs,0,0,0,,{\bord3\fs80\shad0\pos(946,90)\c&H413E47&\3c&HFFFFFF&}Apa Dia Bakal Kecewa Padaku Nantinya?
+Dialogue: 0,0:11:28.95,0:11:30.66,tanda-5,signs,0,0,0,,{\fad(450,0)\bord3.5\fs80\shad0\pos(1592,66)\c&HF5EDEF&\3c&H850455&}Aku Salah Tingkah…
+Dialogue: 0,0:11:30.66,0:11:35.42,tanda-5,signs,0,0,0,,{\fad(150,0)\bord3\fs65\shad0\c&HF5EDEF&\3c&H800E56&\pos(1682,475)}Aku Salah Tingkah…
+Dialogue: 0,0:11:53.98,0:11:56.19,tanda-5,signs,0,0,0,,{\fad(400,0)\bord4\fs80\shad0\c&H9C0047&\3c&HFFFFFF&\pos(237.143,280)\frz22.01}Kayaknya Aku\NPernah Bilang\NBegini Sebelumnya
+Dialogue: 0,0:12:05.70,0:12:09.58,tanda-5,signs,0,0,0,,{\fs80\bord4\shad0\pos(1150,62)\c&HF5F5F5&\3c&H3D3D3D&}Enggak Perlu Mencemaskan Reaksiku
+Dialogue: 0,0:12:28.76,0:12:30.35,tanda-5,signs,0,0,0,,{\fad(150,150)\bord3.5\fs85\shad0\pos(1676,206)\c&HE745BA&\3c&HFDF1FB&}Bergumam...
+Dialogue: 0,0:12:53.54,0:12:56.13,tanda-5,signs,0,0,0,,{\fad(180,700)\bord3\fs80\shad0\pos(1214,292)\c&HBF3EE9&\3c&HFFFAFE&}Memeluk Erat...
+Dialogue: 0,0:13:51.68,0:13:57.02,tanda-5,signs,0,0,0,,{\fs70\bord3\shad0\c&H8B4715&\3c&HF0FED5&\pos(1348,208)}Sementara Itu, di Tempat Lain
+Dialogue: 0,0:13:54.68,0:13:57.02,tanda-5,signs,0,0,0,,{\fs70\bord3\shad0\c&H8C007A&\3c&HEEF4F8&\pos(757.6,330)}Semuanya didorong\Nke dalam lemari
+Dialogue: 0,0:13:54.68,0:13:57.02,tanda-5,signs,0,0,0,,{\fs70\bord3\shad0\c&HF2932F&\3c&HFFFBFA&\pos(960,715.334)}Karena buru-buru dirapikan, longsor sedang terjadi
+Dialogue: 0,0:14:03.57,0:14:11.53,tanda-5,signs,0,0,0,,{\fad(170,0)\fs65\bord3\shad0\c&H986A6D&\3c&HF7FAF9&\pos(1108.667,71.333)}Stasiun Depan\NUniversitas Kumaneko
+Dialogue: 0,0:14:03.57,0:14:11.53,tanda-5,signs,0,0,0,,{\fad(170,0)\fs65\bord3\shad0\c&H986A6D&\3c&HF7FAF9&\pos(1312.8,830.4)}Stasiun Depan\NUniversitas Shirahama
+Dialogue: 0,0:14:03.57,0:14:11.53,tanda-5,signs,0,0,0,,{\fad(170,0)\fs65\bord3\shad0\c&H986A6D&\3c&HF7FAF9&\pos(620,868)}Ko-Neko-Cho\N(Stasiun Lokal)
+Dialogue: 0,0:14:05.61,0:14:11.53,tanda-5,signs,0,0,0,,{\fad(75,0)\fs65\bord3\shad0\c&HDF444B&\3c&HF6FAF2&\frz30.06\pos(1125.6,245.2)}Negeri
+Dialogue: 0,0:14:06.32,0:14:11.53,tanda-5,signs,0,0,0,,{\fad(170,0)\bord3\fs70\shad0\c&HD2FFD7&\3c&H94A924&\pos(1447.333,352)}Universitas\NImpian Tani
+Dialogue: 0,0:14:06.32,0:14:11.53,tanda-5,signs,0,0,0,,{\fad(170,0)\bord3\fs80\shad0\c&HEFFFC7&\3c&HC15554&\pos(1326,534)}Universitas Shirahama
+Dialogue: 0,0:14:07.20,0:14:11.53,tanda-5,signs,0,0,0,,{\fad(75,0)\fs65\bord3\shad0\c&H8629D0&\3c&HF3F3F4&\frz342.2\pos(810,148)}Negeri
+Dialogue: 0,0:14:08.20,0:14:11.53,tanda-4,signs,0,0,0,,{\fad(170,0)\bord3\fs70\shad0\c&HDBB6F3&\3c&HB30F80&\pos(452.899,283.313)}Universitas\NImpian Suzuki
+Dialogue: 0,0:14:08.20,0:14:11.53,tanda-5,signs,0,0,0,,{\fad(170,0)\bord3\fs80\shad0\c&HBEDCF9&\3c&H7015E1&\pos(657.333,579.333)}Universitas Kumaneko
+Dialogue: 0,0:14:31.35,0:14:34.60,tanda-6,signs,0,0,0,,{\fs75\bord3\fad(180,0)\shad0\c&H7E00B6&\3c&HE4F4FB&\pos(1312.4,205.2)}Lebih Enak\N{\3c&H7E00B6&\c&H7ADFFB&}Duduk Bersimpuh, Kan?!
+Dialogue: 0,0:14:31.35,0:14:34.60,tanda-5,signs,0,0,0,,{\bord3\fs70\fad(180,0)\shad0\c&H8200BB&\3c&HDFF4FA&\frz351.3\pos(1547.333,505.333)}Kursi nenek
+Dialogue: 0,0:14:53.03,0:14:54.08,tanda-5,signs,0,0,0,,{\fad(150,180)\bord4\shad0\fs80\c&H8C3CEA&\3c&HF8F6F1&\frz13.98\pos(536.286,341.829)}Memeluk Erat...
+Dialogue: 0,0:14:54.16,0:14:57.62,tanda-4,signs,0,0,0,,{\bord3.5\fs80\shad0\c&H2787EB&\3c&HFFFFFF&\pos(1346,284.8)}Bersenandung…
+Dialogue: 0,0:14:57.29,0:14:57.62,tanda-5,signs,0,0,0,,{\bord4\fs70\shad0\pos(498,202)\c&H930265&\3c&HF6F6F6&}Ahhh…
+Dialogue: 0,0:15:02.63,0:15:05.13,tanda-5,signs,0,0,0,,{\bord3\fs90\shad0\c&H9522EB&\3c&HFFFFFF&\pos(686,124)}Deg
+Dialogue: 0,0:15:02.63,0:15:05.13,tanda-5,signs,0,0,0,,{\bord3\fs90\shad0\c&H9522EB&\3c&HFFFFFF&\pos(500,512)}Deg
+Dialogue: 0,0:15:02.63,0:15:05.13,tanda-5,signs,0,0,0,,{\bord3\fs90\shad0\c&H9522EB&\3c&HFFFFFF&\pos(1538,642)}Deg
+Dialogue: 0,0:15:05.75,0:15:06.63,tanda-5,signs,0,0,0,,{\fad(0,200)\bord3.5\shad3\fs100\pos(960,68)\c&H68FFFB&\3c&H834F1A&\4c&HD7F799&}Buk
+Dialogue: 0,0:15:07.55,0:15:09.51,tanda-5,signs,0,0,0,,{\fad(150,0)\bord3\fs90\shad0\c&HF0FE1E&\move(1074,240,1074,180)\3c&HFFFFFF&}Hidungku…
+Dialogue: 0,0:15:11.76,0:15:14.26,tanda-5,signs,0,0,0,,{\bord3\fs80\shad2\pos(1688,536)\c&H97FFF7&\3c&HB3420C&\4c&HB3420C&}Harga Diri Tinggi
+Dialogue: 0,0:15:17.06,0:15:18.52,tanda-5,signs,0,0,0,,{\fad(150,0)\bord4\shad0\fs90\pos(1452,58)\c&H8DFFF8&\3c&H5700C7&\4c&H5900C9&}Melotot
+Dialogue: 0,0:15:23.81,0:15:26.02,tanda-5,signs,0,0,0,,{\fad(150,0)\move(1406,365,1410,342)\bord3\fs85\shad0\c&H8B2BEA&\3c&HFFFFFF&}Bingung…
+Dialogue: 0,0:15:32.91,0:15:36.41,tanda-5,signs,0,0,0,,{\bord3\fs70\shad0\c&H405163&\3c&HDDFBF9&\pos(1556.4,450.8)}Universitas Shirahama
+Dialogue: 0,0:17:01.58,0:17:02.58,tanda-5,signs,0,0,0,,{\fad(0,180)\bord3\fs75\shad0\c&HA70078&\3c&HF4F3F4&\move(999.333,633.333,990,602.8,24,983)}Ketuk…
+Dialogue: 0,0:17:14.72,0:17:16.47,tanda-5,signs,0,0,0,,{\bord4\fs99\shad0\c&H8E0061&\3c&HFBF9FD&\frz15.48\pos(618,114.909)}Tamat
+Dialogue: 0,0:17:19.76,0:17:23.48,tanda-5,signs,0,0,0,,{\fad(1000,0)\bord8.5\fs100\shad0\c&HF1A3F7&\3c&HFFFFFF&\frz12.02\pos(916,366)}Kembali Belajar...
+Dialogue: 0,0:17:19.76,0:17:23.48,tanda-5,signs,0,0,0,,{\fad(1000,0)\bord4.5\fs100\shad0\c&HF1A3F7&\3c&H893EF4&\frz12.02\pos(916,366)}Kembali Belajar...
+Dialogue: 0,0:17:26.73,0:17:33.07,tanda-5,signs,0,0,0,,{\fad(0,180)\bord8.5\fs100\shad0\pos(960,785)\c&HADFFD8&\3c&HFFFFFF&}Memikirkan Universitas Nijigaoka...
+Dialogue: 0,0:17:26.73,0:17:33.07,tanda-5,signs,0,0,0,,{\fad(0,180)\bord4.5\fs100\shad0\pos(960,785)\c&HADFFD8&\3c&HA10098&}Memikirkan Universitas Nijigaoka...
+Dialogue: 0,0:17:26.73,0:17:28.94,tanda-5,signs,0,0,0,,{\fad(0,180)\bord3\fs80\shad0\c&H4C9139&\3c&HA7FFFA&\frz14.15\pos(654,504)}Universitas Nijigaoka
+Dialogue: 0,0:17:32.90,0:17:37.99,tanda-5,signs,0,0,0,,{\fad(150,0)\bord8.5\fs100\shad0\c&HA5FFFF&\3c&HFFFFFF&\pos(960,728)}Aku Bakal Masuk Universitas Shirahama!
+Dialogue: 0,0:17:32.90,0:17:37.99,tanda-5,signs,0,0,0,,{\fad(150,0)\bord4.5\fs100\shad0\c&HA5FFFF&\3c&H9E9F11&\pos(960,728)}Aku Bakal Masuk Universitas Shirahama!
+Dialogue: 0,0:18:02.81,0:18:04.47,tanda-5,signs,0,0,0,,{\fad(180,180)\bord4\fs90\shad0\pos(1140,50)\c&HA703DB&\3c&HF9F5F8&}Ingin Pulang Bersama
+Dialogue: 0,0:18:04.64,0:18:06.69,tanda-5,signs,0,0,0,,{\fad(400,150)\bord4\fs90\shad0\c&H8F0091&\3c&HF9F1F6&\pos(1025,67.333)}Ingin Mengobrol Sebentar
+Dialogue: 0,0:18:06.56,0:18:09.52,tanda-6,signs,0,0,0,,{\fad(150,700)\bord4\fs90\shad0\c&HD1A4F4&\3c&H7C0241&\frz13.36\pos(578.266,284.933)}Terkadang Ingin\NBelajar Bersama\NPas Akhir Pekan
+Dialogue: 0,0:20:47.89,0:20:50.85,tanda-4,signs,0,0,0,,{\fad(450,0)\bord4\fs100\shad0\c&HC100AF&\3c&HF7F6F7&\b1\pos(497.889,110.222)}Tangis Pecah
+Dialogue: 0,0:21:17.54,0:21:19.88,tanda-4,signs,0,0,0,,{\fad(450,0)\bord3.5\fs90\shad0\c&H7E23EA&\3c&HF8F8FB&\pos(1032,213.2)}Ketakutan
+Dialogue: 0,0:22:17.60,0:22:22.07,tanda-5,signs,0,0,0,,{\fad(180,0)\bord3.5\fs90\shad0\c&HFDEA82&\3c&HA6009E&\pos(1176,119.714)}Muram
+Dialogue: 0,0:22:19.35,0:22:22.07,tanda-5,signs,0,0,0,,{\fad(180,0)\bord3.5\fs80\shad0\c&HAF7AF0&\3c&H4A1589&\pos(1632,502.4)}Astaga
+Dialogue: 10,0:00:06.73,0:00:08.69,dialog,,0,0,0,,Warna merah terlalu mencolok buatmu.
+Dialogue: 10,0:00:08.77,0:00:10.44,dialog,,0,0,0,,Warna biru air lebih cocok.
+Dialogue: 10,0:00:12.48,0:00:14.44,dialog,,0,0,0,,Oh, begitu rupanya.
+Dialogue: 10,0:00:15.24,0:00:16.49,dialog,,0,0,0,,Aku...
+Dialogue: 10,0:00:16.95,0:00:18.78,dialog,,0,0,0,,Sampai saat ini...
+Dialogue: 10,0:00:21.12,0:00:22.62,dialog,,0,0,0,,Itu bagus.
+Dialogue: 10,0:00:23.37,0:00:24.33,dialog,,0,0,0,,Ini...
+Dialogue: 10,0:00:26.92,0:00:29.08,dialog,,0,0,0,,Bukankah warna merah itu pilihan standar?
+Dialogue: 10,0:00:29.17,0:00:30.88,dialog,,0,0,0,,Kamu bakal cepat bosan dengan warna unik.
+Dialogue: 10,0:00:30.96,0:00:31.84,dialog,,0,0,0,,Enggak masalah, kan?
+Dialogue: 10,0:00:32.67,0:00:33.88,dialog,,0,0,0,,Enggak apa-apa.
+Dialogue: 10,0:00:33.96,0:00:35.01,dialog,,0,0,0,,Benar, kan?
+Dialogue: 10,0:00:35.59,0:00:38.39,dialog,,0,0,0,,Aku selalu membiarkan\Norang lain memilihkan untukku.
+Dialogue: 10,0:00:40.26,0:00:41.76,dialog,,0,0,0,,Sudah kuduga, di bidang ilmu sosial,
+Dialogue: 10,0:00:41.85,0:00:46.43,dialog,,0,0,0,,jurusan Ekonomi atau Bisnis punya\Ntingkat serapan kerja yang lebih tinggi.
+Dialogue: 10,0:00:46.52,0:00:48.56,dialog,,0,0,0,,Pilihan ini jelas lebih aman.
+Dialogue: 10,0:00:49.06,0:00:50.31,dialog,,0,0,0,,Benar, kan?
+Dialogue: 10,0:00:51.11,0:00:53.40,dialog,,0,0,0,,Lihat, kan? Bukan cuma nama kampusnya.
+Dialogue: 10,0:00:53.48,0:00:55.78,dialog,,0,0,0,,Jurusan juga sangat memengaruhi kariermu.
+Dialogue: 10,0:00:55.86,0:00:58.61,dialog,,0,0,0,,Aku merasa cemas,\Njadi aku mengecek tingkat serapan kerjanya.
+Dialogue: 10,0:00:58.72,0:01:00.26,dialog,,0,0,0,,- Bahkan sampai sekarang,\N- Ekonomi dan Bisnis.
+Dialogue: 10,0:01:00.32,0:01:02.33,dialog,,0,0,0,,- aku...\N- Kamu bisa mendaftar keduanya, kan?
+Dialogue: 10,0:01:02.95,0:01:05.00,dialog,,0,0,0,,masih belum benar-benar berubah.
+Dialogue: 10,0:02:37.98,0:02:38.86,dialog,,0,0,0,,Nishi.
+Dialogue: 10,0:02:39.78,0:02:42.45,dialog,,0,0,0,,Kamu sudah menentukan pilihan kampusmu?
+Dialogue: 10,0:02:42.53,0:02:44.45,dialog,,0,0,0,,Begini...
+Dialogue: 10,0:02:44.53,0:02:47.54,dialog,,0,0,0,,Aku belum mendapat izin\Nuntuk masuk jurusan yang aku mau.
+Dialogue: 10,0:02:47.95,0:02:50.00,dialog,,0,0,0,,Kamu butuh izin untuk itu?
+Dialogue: 10,0:02:50.37,0:02:52.54,dialog,,0,0,0,,Kami sempat membahasnya sedikit kemarin.
+Dialogue: 10,0:02:52.62,0:02:54.08,dialog,,0,0,0,,Kamu sudah menyampaikan\Nsemua yang ingin kamu utarakan?
+Dialogue: 10,0:02:54.17,0:02:55.71,dialog,,0,0,0,,Kurasa begitu.
+Dialogue: 10,0:02:56.46,0:02:58.00,dialog,,0,0,0,,Syukurlah kalau begitu.
+Dialogue: 10,0:02:58.42,0:03:02.68,dialog,,0,0,0,,Aku sendiri enggak yakin apakah "syukurlah"\Nadalah tanggapan yang tepat.
+Dialogue: 10,0:03:03.26,0:03:04.26,dialog,,0,0,0,,Kenapa?
+Dialogue: 10,0:03:05.30,0:03:06.60,dialog,,0,0,0,,Kemarin...
+Dialogue: 10,0:03:06.68,0:03:08.39,dialog,,0,0,0,,Ekonomi dan Bisnis.
+Dialogue: 10,0:03:08.47,0:03:10.39,dialog,,0,0,0,,Kamu bisa mendaftar di keduanya, kan?
+Dialogue: 10,0:03:11.64,0:03:15.65,dialog,,0,0,0,,Tanpa kusadari, sepertinya jurusanku\Nsudah ditentukan secara sepihak.
+Dialogue: 10,0:03:16.06,0:03:18.94,dialog,,0,0,0,,Seharusnya kamu mencari tahu sendiri.
+Dialogue: 10,0:03:19.03,0:03:22.11,dialog,,0,0,0,,Kamu belum perlu mencemaskan hal itu.
+Dialogue: 10,0:03:22.20,0:03:23.74,dialog,,0,0,0,,Enggak, justru ini bagian yang terpenting.
+Dialogue: 10,0:03:23.82,0:03:25.03,dialog,,0,0,0,,Tunggu dulu.
+Dialogue: 10,0:03:25.12,0:03:26.53,dialog,,0,0,0,,Aku...
+Dialogue: 10,0:03:28.45,0:03:30.58,dialog,,0,0,0,,masih belum memutuskan pilihanku.
+Dialogue: 10,0:03:31.50,0:03:32.50,dialog,,0,0,0,,Begitukah?
+Dialogue: 10,0:03:32.58,0:03:34.29,dialog,,0,0,0,,Bukannya ini sudah agak terlambat?\NKamu enggak masalah?
+Dialogue: 10,0:03:35.17,0:03:37.17,dialog,,0,0,0,,Aku sudah pernah membahas ini.
+Dialogue: 10,0:03:37.25,0:03:39.13,dialog,,0,0,0,,Kenapa kamu masih ragu?
+Dialogue: 10,0:03:42.22,0:03:44.63,dialog,,0,0,0,,Aku ingin masuk jurusan Sastra.
+Dialogue: 10,0:03:45.30,0:03:47.97,dialog,,0,0,0,,Aku enggak mengatakan hal yang aneh, kan?
+Dialogue: 10,0:03:48.05,0:03:50.14,dialog,,0,0,0,,Kenapa aku jadi sangat gugup?
+Dialogue: 10,0:03:51.14,0:03:54.10,dialog,,0,0,0,,Apa karena aku takut pendapatku ditolak?
+Dialogue: 10,0:03:55.27,0:03:59.98,dialog,,0,0,0,,Itu jauh lebih baik daripada jurusan\Nbernama aneh yang belum pernah kudengar...
+Dialogue: 10,0:04:00.53,0:04:01.61,dialog,,0,0,0,,Lihat, deh.
+Dialogue: 10,0:04:01.69,0:04:03.28,dialog,,0,0,0,,Kalau kamu mencari "jurusan Sastra",
+Dialogue: 10,0:04:03.36,0:04:05.49,dialog,,0,0,0,,hasil "sulit dapat kerja" langsung muncul.
+Dialogue: 10,0:04:05.82,0:04:07.41,dialog,,0,0,0,,Pada akhirnya, kamu akan masuk kuliah.
+Dialogue: 10,0:04:07.49,0:04:09.62,dialog,,0,0,0,,Bukankah kamu benci\Nmerasa kesusahan nantinya?
+Dialogue: 10,0:04:09.70,0:04:12.41,dialog,,0,0,0,,Kalau kamu belum punya tujuan yang spesifik,
+Dialogue: 10,0:04:12.50,0:04:14.79,dialog,,0,0,0,,bukankah lebih baik memilih\Njurusan yang sudah pasti aman?
+Dialogue: 10,0:04:14.87,0:04:16.12,dialog,,0,0,0,,Bagaimana menurutmu?
+Dialogue: 10,0:04:18.25,0:04:19.88,dialog,,0,0,0,,Sepertinya ucapanmu itu masuk akal.
+Dialogue: 10,0:04:20.63,0:04:23.34,dialog,,0,0,0,,Kurasa jurusan Ekonomi lebih baik.
+Dialogue: 10,0:04:23.88,0:04:26.22,dialog,,0,0,0,,Bukan begitu, tapi...
+Dialogue: 10,0:04:43.11,0:04:44.65,dialog,,0,0,0,,Aku sangat ingin belajar Sastra.
+Dialogue: 10,0:04:45.15,0:04:47.86,dialog,,0,0,0,,Saat membayangkan diriku belajar di sana,
+Dialogue: 10,0:04:47.95,0:04:49.74,dialog,,0,0,0,,hal itulah yang paling membuatku antusias.
+Dialogue: 10,0:04:50.53,0:04:51.99,dialog,,0,0,0,,Antusias...
+Dialogue: 10,0:04:53.12,0:04:54.58,dialog,,0,0,0,,Kamu memilih jurusan itu\Nhanya untuk bersenang-senang saja?
+Dialogue: 10,0:04:54.96,0:04:56.67,dialog,,0,0,0,,Ibu paham kamu ingin menikmati masa kuliah,
+Dialogue: 10,0:04:56.75,0:04:58.58,dialog,,0,0,0,,tapi menjadikan itu sebagai\Ntujuan utama rasanya agak...
+Dialogue: 10,0:04:58.67,0:04:59.88,dialog,,0,0,0,,Enggak, bukan begitu maksudku.
+Dialogue: 10,0:05:00.21,0:05:01.59,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:05:01.88,0:05:04.01,dialog,,0,0,0,,Karena Natsumi sudah bilang begitu,
+Dialogue: 10,0:05:04.09,0:05:07.68,dialog,,0,0,0,,kenapa kamu enggak mencoba\Nmendaftar untuk keduanya saja?
+Dialogue: 10,0:05:08.26,0:05:11.35,dialog,,0,0,0,,Ada apa?
+Dialogue: 10,0:05:11.89,0:05:13.52,dialog,,0,0,0,,Bagaimana, Natsumi?
+Dialogue: 10,0:05:14.22,0:05:15.14,dialog,,0,0,0,,Ayah...
+Dialogue: 10,0:05:19.98,0:05:22.27,dialog,,0,0,0,,Baiklah, Ibu mengerti.
+Dialogue: 10,0:05:22.36,0:05:25.24,dialog,,0,0,0,,Ibu enggak akan memaksamu lagi.
+Dialogue: 10,0:05:25.32,0:05:26.61,dialog,,0,0,0,,Terserah padamu saja.
+Dialogue: 10,0:05:34.58,0:05:37.71,dialog,,0,0,0,,Ibu bilang terserah padamu.\NItu pertanda bagus.
+Dialogue: 10,0:05:38.08,0:05:41.21,dialog,,0,0,0,,Tunggu, apa aku baru saja mendapatkan izinku?
+Dialogue: 10,0:05:43.04,0:05:44.84,dialog,,0,0,0,,Tapi bagaimana aku harus menjelaskannya?
+Dialogue: 10,0:05:45.84,0:05:48.68,dialog,,0,0,0,,Aku sama sekali enggak merasa\Nmendapat restu sepenuhnya.
+Dialogue: 10,0:05:48.76,0:05:50.47,dialog,,0,0,0,,Kurasa memang begitu.
+Dialogue: 10,0:05:50.64,0:05:53.31,dialog,,0,0,0,,Lagi pula,\Nsekalipun kamu masuk jurusan Ekonomi,
+Dialogue: 10,0:05:53.39,0:05:55.77,dialog,,0,0,0,,itu enggak serta-merta\Nmenjaminmu mudah dapat kerja.
+Dialogue: 10,0:05:55.85,0:05:57.18,dialog,,0,0,0,,Dan belajar ilmu Sastra bukan berarti
+Dialogue: 10,0:05:57.27,0:06:00.31,dialog,,0,0,0,,semua orang harus mengincar\Nkarier yang linier dengan jurusannya.
+Dialogue: 10,0:06:00.60,0:06:01.98,dialog,,0,0,0,,Memangnya apa salahnya dengan itu?
+Dialogue: 10,0:06:02.77,0:06:04.07,dialog,,0,0,0,,Oh, begitu rupanya.
+Dialogue: 10,0:06:04.90,0:06:07.53,dialog,,0,0,0,,Seandainya aku bisa menjawab selugas itu,
+Dialogue: 10,0:06:07.61,0:06:10.66,dialog,,0,0,0,,mungkin ibuku akan lebih mudah menerimanya.
+Dialogue: 10,0:06:10.74,0:06:11.91,dialog,,0,0,0,,Tapi,
+Dialogue: 10,0:06:12.16,0:06:14.66,dialog,,0,0,0,,pada akhirnya, jika kamu sudah bisa mengikuti\Nkata hatimu sendiri,
+Dialogue: 10,0:06:14.74,0:06:16.04,dialog,,0,0,0,,bukankah itu terasa melegakan?
+Dialogue: 10,0:06:16.12,0:06:17.41,dialog,,0,0,0,,Tumbuhkanlah rasa percaya dirimu sedikit.
+Dialogue: 10,0:06:17.95,0:06:19.12,dialog,,0,0,0,,Kata hatiku...
+Dialogue: 10,0:06:21.71,0:06:23.42,dialog,,0,0,0,,Pokoknya,
+Dialogue: 10,0:06:24.50,0:06:27.76,dialog,,0,0,0,,tujuanku akhirnya menjadi lebih jelas.
+Dialogue: 10,0:06:29.26,0:06:31.22,dialog,,0,0,0,,Sebelumnya, aku pasti akan langsung menurut,
+Dialogue: 10,0:06:31.47,0:06:34.85,dialog,,0,0,0,,bilang, "Kurasa begitu,"\Ndan pasrah mengikuti kemauan mereka.
+Dialogue: 10,0:06:35.47,0:06:38.56,dialog,,0,0,0,,Bisa mengutarakan perasaanku\Nyang sejujurnya saja,
+Dialogue: 10,0:06:39.18,0:06:40.69,dialog,,0,0,0,,itu sudah menjadi suatu perubahan besar.
+Dialogue: 10,0:06:41.85,0:06:43.15,dialog,,0,0,0,,Kurasa kamu benar.
+Dialogue: 10,0:06:53.78,0:06:54.78,dialog,,0,0,0,,Sia-sia saja.
+Dialogue: 10,0:06:55.24,0:06:58.20,dialog,,0,0,0,,Aku enggak bisa tenang.\NAku sama sekali enggak bisa fokus.
+Dialogue: 10,0:07:01.54,0:07:03.67,dialog,,0,0,0,,Kamu sudah berjuang keras.
+Dialogue: 10,0:07:04.21,0:07:06.46,dialog,,0,0,0,,Ada apa dengan mereka berdua?
+Dialogue: 10,0:07:08.59,0:07:09.59,dialog,,0,0,0,,Sesi belajar yang sangat produktif.
+Dialogue: 10,0:07:10.05,0:07:11.51,dialog,,0,0,0,,Maaf sudah membuatmu menunggu lama.
+Dialogue: 10,0:07:11.59,0:07:12.51,dialog,,0,0,0,,Enggak sama sekali, kok.
+Dialogue: 10,0:07:12.59,0:07:15.51,dialog,,0,0,0,,Aku menunggumu karena aku yang mau.
+Dialogue: 10,0:07:16.93,0:07:18.18,dialog,,0,0,0,,Aku juga begitu.
+Dialogue: 10,0:07:18.77,0:07:21.14,dialog,,0,0,0,,Sejujurnya, aku justru lebih\Ningin cepat bertemu denganmu.
+Dialogue: 10,0:07:21.56,0:07:22.48,dialog,,0,0,0,,Sungguh?
+Dialogue: 10,0:07:23.06,0:07:24.56,dialog,,0,0,0,,Suaraku terlalu kencang tadi. Maaf.
+Dialogue: 10,0:07:24.65,0:07:26.31,dialog,,0,0,0,,Apa itu mengejutkan buatmu?
+Dialogue: 10,0:07:26.40,0:07:28.36,dialog,,0,0,0,,Enggak, hanya saja...
+Dialogue: 10,0:07:28.90,0:07:30.69,dialog,,0,0,0,,Belakangan ini kita jadi jarang bertemu,
+Dialogue: 10,0:07:30.78,0:07:32.57,dialog,,0,0,0,,tapi aku juga enggak mau\Nterus-terusan mengganggumu lewat pesan.
+Dialogue: 10,0:07:32.65,0:07:35.53,dialog,,0,0,0,,Lagi pula, aku enggak bisa memberimu\Nnasihat berguna soal ujian.
+Dialogue: 10,0:07:35.62,0:07:40.70,dialog,,0,0,0,,Intinya aku takut dicampakkan\Nkarena bersikap terlalu merepotkan.
+Dialogue: 10,0:07:41.50,0:07:43.21,dialog,,0,0,0,,Ternyata pikiranmu sampai sejauh itu?
+Dialogue: 10,0:07:43.29,0:07:45.46,dialog,,0,0,0,,Aku enggak pernah memikirkan\Nhal itu sama sekali.
+Dialogue: 10,0:07:45.54,0:07:46.46,dialog,,0,0,0,,Benarkah?
+Dialogue: 10,0:07:46.54,0:07:47.46,dialog,,0,0,0,,Maksudku,
+Dialogue: 10,0:07:47.75,0:07:50.34,dialog,,0,0,0,,apa kamu pernah berpikiran negatif juga?
+Dialogue: 10,0:07:50.42,0:07:52.42,dialog,,0,0,0,,Memangnya kamu pikir aku ini siapa?
+Dialogue: 10,0:07:55.51,0:07:56.93,dialog,,0,0,0,,Kita sudah sampai.
+Dialogue: 10,0:07:57.93,0:07:59.89,dialog,,0,0,0,,Cepat sekali, ya.
+Dialogue: 10,0:08:00.56,0:08:01.39,dialog,,0,0,0,,Kalau begitu...
+Dialogue: 10,0:08:01.47,0:08:03.39,dialog,,0,0,0,,Sampai jumpa di sekolah hari Senin?
+Dialogue: 10,0:08:03.89,0:08:05.56,dialog,,0,0,0,,Semoga belajarmu lancar, ya.
+Dialogue: 10,0:08:05.65,0:08:06.69,dialog,,0,0,0,,Aku akan berusaha.
+Dialogue: 10,0:08:10.03,0:08:11.94,dialog,,0,0,0,,Aku tahu aku harus berjuang keras sekarang,
+Dialogue: 10,0:08:15.28,0:08:17.03,dialog,,0,0,0,,tapi hatiku terasa sangat berat.
+Dialogue: 10,0:08:20.74,0:08:22.12,dialog,,0,0,0,,Kentaro.
+Dialogue: 10,0:08:24.12,0:08:26.46,dialog,,0,0,0,,Aku ingin bersamamu sedikit lebih lama lagi.
+Dialogue: 10,0:08:29.42,0:08:33.51,dialog,,0,0,0,,Kurasa ini baru pertama kalinya aku memborong\Ncamilan sebanyak ini di toserba.
+Dialogue: 10,0:08:33.59,0:08:34.59,dialog,,0,0,0,,Sungguh?
+Dialogue: 10,0:08:34.67,0:08:36.84,dialog,,0,0,0,,Aku enggak menyangka\Nrasanya bakal seseru ini.
+Dialogue: 10,0:08:40.85,0:08:42.68,dialog,,0,0,0,,Permisi.
+Dialogue: 10,0:08:42.77,0:08:44.48,dialog,,0,0,0,,Rumahku sedang kosong.
+Dialogue: 10,0:08:44.56,0:08:45.60,dialog,,0,0,0,,Tetap harus mengucap permisi.
+Dialogue: 10,0:08:46.39,0:08:48.23,dialog,,0,0,0,,Maaf, aku kunci pintunya, ya.
+Dialogue: 10,0:08:48.31,0:08:49.15,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:08:52.82,0:08:53.82,dialog,,0,0,0,,Kemarilah.
+Dialogue: 10,0:08:56.07,0:08:58.57,dialog,,0,0,0,,Tahu enggak, kadang-kadang
+Dialogue: 10,0:08:59.07,0:09:00.62,dialog,,0,0,0,,kamu itu kelihatan sangat berpengalaman.
+Dialogue: 10,0:09:00.70,0:09:02.33,dialog,,0,0,0,,Bagaimana ya cara mengatakannya?
+Dialogue: 10,0:09:02.41,0:09:05.37,dialog,,0,0,0,,Tunggu dulu, siapa yang lebih dulu\Nmenciumku di luar waktu itu?
+Dialogue: 10,0:09:05.46,0:09:07.87,dialog,,0,0,0,,Jangan mengungkit kejadian itu lagi.
+Dialogue: 10,0:09:07.96,0:09:09.17,dialog,,0,0,0,,Aku bakal terus mengungkitnya.
+Dialogue: 10,0:09:17.97,0:09:19.85,dialog,,0,0,0,,Kamu sudah terbiasa sekarang?
+Dialogue: 10,0:09:20.93,0:09:23.85,dialog,,0,0,0,,Entahlah apa aku sudah terbiasa atau belum,
+Dialogue: 10,0:09:23.93,0:09:26.14,dialog,,0,0,0,,tapi aku tetap saja merasa deg-degan.
+Dialogue: 10,0:09:28.06,0:09:29.98,dialog,,0,0,0,,Wanginya seperti wangimu, Kentaro.
+Dialogue: 10,0:09:30.69,0:09:31.61,dialog,,0,0,0,,Wanginya enggak enak, ya?
+Dialogue: 10,0:09:32.11,0:09:33.61,dialog,,0,0,0,,Jangan malah tertawa.
+Dialogue: 10,0:09:33.69,0:09:35.11,dialog,,0,0,0,,Enggak apa-apa, kok.
+Dialogue: 10,0:09:48.29,0:09:49.29,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:09:53.34,0:09:54.50,dialog,,0,0,0,,Agak aneh rasanya.
+Dialogue: 10,0:09:59.80,0:10:01.97,dialog,,0,0,0,,Apa Kentaro...
+Dialogue: 10,0:10:02.85,0:10:06.02,dialog,,0,0,0,,ingin melangkah sejauh ini?
+Dialogue: 10,0:10:06.93,0:10:10.98,dialog,,0,0,0,,Denganku? Rasanya kok agak aneh.
+Dialogue: 10,0:10:14.52,0:10:15.40,dialog,,0,0,0,,Kamu enggak suka, ya?
+Dialogue: 10,0:10:16.94,0:10:21.03,dialog,,0,0,0,,Bukannya aku enggak suka, sih.
+Dialogue: 10,0:10:21.41,0:10:22.53,dialog,,0,0,0,,Aku cuma merasa kurang yakin.
+Dialogue: 10,0:10:23.45,0:10:24.66,dialog,,0,0,0,,Selama ini,
+Dialogue: 10,0:10:24.74,0:10:26.87,dialog,,0,0,0,,aku selalu menolaknya kalau\Naku memang enggak berniat,
+Dialogue: 10,0:10:26.95,0:10:29.46,dialog,,0,0,0,,tapi ujung-ujungnya aku malah\Nmenyesali penolakanku sendiri,
+Dialogue: 10,0:10:29.54,0:10:32.42,dialog,,0,0,0,,lalu jadi bersikap terburu-buru.
+Dialogue: 10,0:10:33.13,0:10:37.38,dialog,,0,0,0,,Kalau aku menolaknya lagi kali ini,\Napa yang bakal dia pikirkan tentangku?
+Dialogue: 10,0:10:38.34,0:10:41.26,dialog,,0,0,0,,Bagaimana pandangannya terhadapku nantinya?
+Dialogue: 10,0:10:47.97,0:10:49.14,dialog,,0,0,0,,Enggak apa-apa, kok.
+Dialogue: 10,0:10:50.89,0:10:55.02,dialog,,0,0,0,,Kalau aku mengiyakannya,\Napa kamu bakal jadi lebih menyukaiku?
+Dialogue: 10,0:10:58.53,0:11:01.20,dialog,,0,0,0,,Apa yang sebenarnya ingin kamu lakukan?
+Dialogue: 10,0:11:18.51,0:11:19.67,dialog,,0,0,0,,Hampir saja!
+Dialogue: 10,0:11:19.76,0:11:21.51,dialog,,0,0,0,,Aku nyaris berhenti berpikir jernih tadi.
+Dialogue: 10,0:11:21.59,0:11:22.43,dialog,,0,0,0,,Ini terlalu rumit!
+Dialogue: 10,0:11:22.51,0:11:24.68,dialog,,0,0,0,,Jawaban macam apa itu tadi?
+Dialogue: 10,0:11:24.76,0:11:28.14,dialog,,0,0,0,,Kamu pikir ketertarikanku padamu bakal luntur\Nkalau kita enggak melakukannya?
+Dialogue: 10,0:11:28.93,0:11:30.85,dialog,,0,0,0,,Maafkan aku.
+Dialogue: 10,0:11:30.93,0:11:32.69,dialog,,0,0,0,,Enggak, hanya saja...
+Dialogue: 10,0:11:32.77,0:11:35.31,dialog,,0,0,0,,Seharusnya aku yang minta maaf.
+Dialogue: 10,0:11:35.86,0:11:39.40,dialog,,0,0,0,,Aku mengatakan itu bukan\Nkarena aku ragu padamu.
+Dialogue: 10,0:11:39.94,0:11:42.32,dialog,,0,0,0,,Rasanya hanya kurang tepat saja.
+Dialogue: 10,0:11:42.40,0:11:43.70,dialog,,0,0,0,,Aku bahkan enggak yakin\Ndengan perasaanku sendiri.
+Dialogue: 10,0:11:43.78,0:11:46.99,dialog,,0,0,0,,Aku terus-menerus memikirkan\Njawaban yang paling tepat,
+Dialogue: 10,0:11:47.49,0:11:50.87,dialog,,0,0,0,,makanya kupikir lebih baik aku\Nmembiarkanmu yang mengambil keputusan.
+Dialogue: 10,0:11:50.95,0:11:52.58,dialog,,0,0,0,,Kamu ini...
+Dialogue: 10,0:11:52.66,0:11:53.58,dialog,,0,0,0,,Dengarkan aku baik-baik.
+Dialogue: 10,0:11:53.67,0:11:54.62,dialog,,0,0,0,,Aku enggak pernah menuntutmu
+Dialogue: 10,0:11:54.71,0:11:56.17,dialog,,0,0,0,,untuk selalu memilih jawaban yang paling benar.
+Dialogue: 10,0:11:57.17,0:12:00.05,dialog,,0,0,0,,Aku bertanya kepadamu karena aku ingin\Nmendengar isi hatimu yang sejujurnya.
+Dialogue: 10,0:12:00.13,0:12:00.96,dialog,,0,0,0,,Sesederhana itu.
+Dialogue: 10,0:12:01.05,0:12:02.55,dialog,,0,0,0,,Sungguh, sesederhana itu saja.
+Dialogue: 10,0:12:03.09,0:12:05.72,dialog,,0,0,0,,Kamu sama sekali enggak perlu\Nmencemaskan reaksiku.
+Dialogue: 10,0:12:06.22,0:12:09.56,dialog,,0,0,0,,Kamu enggak perlu mencemaskan reaksiku.
+Dialogue: 10,0:12:11.22,0:12:15.15,dialog,,0,0,0,,Kamu benar. Aku memang selalu seperti ini.
+Dialogue: 10,0:12:15.23,0:12:17.52,dialog,,0,0,0,,Setiap kali aku merasa ragu\Ndengan pendirianku sendiri,
+Dialogue: 10,0:12:17.61,0:12:20.32,dialog,,0,0,0,,aku selalu menjadikan reaksi orang\Nlain sebagai patokan jawabanku.
+Dialogue: 10,0:12:20.86,0:12:23.61,dialog,,0,0,0,,Selama ini aku selalu berpura-pura\Nmenjadi gadis yang penurut,
+Dialogue: 10,0:12:23.70,0:12:27.78,dialog,,0,0,0,,tapi sebenarnya aku hanya takut\Nmengambil keputusan sendiri.
+Dialogue: 10,0:12:28.74,0:12:30.37,dialog,,0,0,0,,Menyedihkan sekali diriku ini.
+Dialogue: 10,0:12:31.33,0:12:32.54,dialog,,0,0,0,,Kentaro.
+Dialogue: 10,0:12:33.08,0:12:33.91,dialog,,0,0,0,,Ya?
+Dialogue: 10,0:12:34.58,0:12:36.54,dialog,,0,0,0,,Kurasa sekarang belum saat yang tepat.
+Dialogue: 10,0:12:37.75,0:12:38.88,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:12:40.00,0:12:41.92,dialog,,0,0,0,,Tapi ketahuilah aku sangat menyukaimu.
+Dialogue: 10,0:12:42.63,0:12:44.38,dialog,,0,0,0,,Sungguh. Karena aku sangat menyukaimu,
+Dialogue: 10,0:12:44.47,0:12:46.13,dialog,,0,0,0,,aku ingin kamu memercayaiku.
+Dialogue: 10,0:12:46.59,0:12:47.68,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:12:47.76,0:12:48.93,dialog,,0,0,0,,Lalu...
+Dialogue: 10,0:12:49.51,0:12:51.77,dialog,,0,0,0,,terima kasih karena sudah selalu menyukaiku.
+Dialogue: 10,0:12:54.14,0:12:55.77,dialog,,0,0,0,,Kamu bisa merasakannya?
+Dialogue: 10,0:12:57.35,0:12:59.02,dialog,,0,0,0,,Aku memang bukan tandingannya.
+Dialogue: 10,0:13:00.65,0:13:04.03,dialog,,0,0,0,,Kentaro, terima kasih banyak untuk hari ini.
+Dialogue: 10,0:13:04.11,0:13:06.11,dialog,,0,0,0,,Bukan, seharusnya aku yang berterima kasih.
+Dialogue: 10,0:13:06.20,0:13:08.37,dialog,,0,0,0,,Aku bakal terus berjuang keras mulai besok.
+Dialogue: 10,0:13:08.45,0:13:11.16,dialog,,0,0,0,,Jangan terlalu memaksakan dirimu.\NBerjuanglah sewajarnya saja.
+Dialogue: 10,0:13:11.58,0:13:12.79,dialog,,0,0,0,,Saranmu itu sangat kontradiktif, tahu.
+Dialogue: 10,0:13:14.70,0:13:17.29,dialog,,0,0,0,,Apa yang sebenarnya\Nmembuatku resah selama ini?
+Dialogue: 10,0:13:17.37,0:13:19.17,dialog,,0,0,0,,Kurasa aku mulai memahaminya sekarang.
+Dialogue: 10,0:13:20.38,0:13:24.05,dialog,,0,0,0,,Aku merasa resah bukan karena\Npendapatku enggak diindahkan.
+Dialogue: 10,0:13:24.13,0:13:28.68,dialog,,0,0,0,,Sebenarnya aku merasa resah karena aku\Nenggak yakin dengan pendirianku sendiri.
+Dialogue: 10,0:13:29.89,0:13:36.35,dialog,,0,0,0,,Aku ingin menumbuhkan keyakinan kalau\Nakulah yang menentukan pilihanku sendiri.
+Dialogue: 10,0:13:37.98,0:13:41.48,dialog,,0,0,0,,Satu-satunya pihak\Nyang ingin kuyakinkan saat ini,
+Dialogue: 10,0:13:41.57,0:13:43.28,dialog,,0,0,0,,pihak yang ingin kubuktikan,
+Dialogue: 10,0:13:43.94,0:13:47.36,dialog,,0,0,0,,bukanlah orang tuaku,\Nmelainkan diriku sendiri.
+Dialogue: 10,0:13:48.70,0:13:49.87,dialog,,0,0,0,,Kamu pasti bisa melakukannya.
+Dialogue: 10,0:13:58.63,0:14:00.51,dialog,,0,0,0,,Namaku Suzuki Miyu,
+Dialogue: 10,0:14:00.59,0:14:02.97,dialog,,0,0,0,,siswi SMA kelas 3 yang saat ini tengah\Nsibuk bersiap menghadapi ujian masuk.
+Dialogue: 10,0:14:03.39,0:14:05.26,dialog,,0,0,0,,Demi bisa menikmati kehidupan kampus
+Dialogue: 10,0:14:05.35,0:14:07.35,dialog,,0,0,0,,bersama pacarku tercinta, Yusuke,
+Dialogue: 10,0:14:07.43,0:14:09.39,dialog,,0,0,0,,aku sedang berjuang sekuat tenaga!
+Dialogue: 10,0:14:09.47,0:14:11.39,dialog,,0,0,0,,Biarpun begitu,
+Dialogue: 10,0:14:12.52,0:14:14.65,dialog,,0,0,0,,aku tetap rindu ingin\Nmenghabiskan waktu dengannya sesekali.
+Dialogue: 10,0:14:15.36,0:14:17.69,dialog,,0,0,0,,Makanya, kami memutuskan untuk mengadakan\Nsesi belajar bersama hari ini.
+Dialogue: 10,0:14:18.44,0:14:20.82,dialog,,0,0,0,,Walau dengan cara yang sedikit\Nenggak lazim, sih.
+Dialogue: 10,0:14:26.99,0:14:28.66,dialog,,0,0,0,,Waktunya istirahat sejenak.
+Dialogue: 10,0:14:28.74,0:14:30.25,dialog,,0,0,0,,Belajar pakai meja pendek\Nbegini pasti bikin pegal, kan?
+Dialogue: 10,0:14:31.08,0:14:32.12,dialog,,0,0,0,,Enggak masalah, kok.
+Dialogue: 10,0:14:32.21,0:14:34.62,dialog,,0,0,0,,Kursi pinjaman dari Nenek ini sangat nyaman.
+Dialogue: 10,0:14:35.13,0:14:37.29,dialog,,0,0,0,,Suara rintik hujan dari luar\Nterdengar menenangkan.
+Dialogue: 10,0:14:37.38,0:14:38.46,dialog,,0,0,0,,Suaranya sangat membantuku\Nlebih fokus belajar.
+Dialogue: 10,0:14:38.67,0:14:41.88,dialog,,0,0,0,,Seandainya saja kita bisa tetap belajar\Nbareng di ruang tamu seperti biasanya.
+Dialogue: 10,0:14:41.97,0:14:44.05,dialog,,0,0,0,,Sayangnya hari ini semua anggota\Nkeluargaku lagi di rumah.
+Dialogue: 10,0:14:44.13,0:14:47.22,dialog,,0,0,0,,Enggak apa-apa.\NLagi pula itu cuma permintaan egoisku belaka.
+Dialogue: 10,0:14:47.89,0:14:49.51,dialog,,0,0,0,,Boleh aku pindah duduk ke sebelahmu?
+Dialogue: 10,0:14:49.60,0:14:50.43,dialog,,0,0,0,,Tentu saja boleh.
+Dialogue: 10,0:14:51.06,0:14:52.35,dialog,,0,0,0,,Asyik!
+Dialogue: 10,0:15:05.20,0:15:06.03,dialog,,0,0,0,,Rasakan ini!
+Dialogue: 10,0:15:07.41,0:15:09.37,dialog,,0,0,0,,Aduh, maaf ya.
+Dialogue: 10,0:15:09.83,0:15:11.62,dialog,,0,0,0,,Kamu sampai menangis begitu.
+Dialogue: 10,0:15:11.70,0:15:14.12,dialog,,0,0,0,,Ini cuma air mata refleks gara-gara terbentur, tahu.
+Dialogue: 10,0:15:18.96,0:15:21.21,dialog,,0,0,0,,Universitas Nijigaoka?
+Dialogue: 10,0:15:21.88,0:15:22.84,dialog,,0,0,0,,Begini...
+Dialogue: 10,0:15:23.34,0:15:24.80,dialog,,0,0,0,,Itu lokasinya di sebelah mana, ya?
+Dialogue: 10,0:15:26.30,0:15:28.51,dialog,,0,0,0,,Itu nama universitas yang\Nada di Prefektur Ibaraki.
+Dialogue: 10,0:15:29.01,0:15:29.97,dialog,,0,0,0,,Lokasinya jauh banget.
+Dialogue: 10,0:15:30.35,0:15:31.60,dialog,,0,0,0,,Itu kampus swasta?
+Dialogue: 10,0:15:31.68,0:15:32.81,dialog,,0,0,0,,Kampus negeri.
+Dialogue: 10,0:15:33.35,0:15:35.89,dialog,,0,0,0,,Kamu kan berniat masuk Universitas Shirahama?
+Dialogue: 10,0:15:36.81,0:15:37.98,dialog,,0,0,0,,Kamu jadi berniat mendaftar ke sana?
+Dialogue: 10,0:15:38.86,0:15:39.73,dialog,,0,0,0,,Enggak jadi.
+Dialogue: 10,0:15:40.36,0:15:43.11,dialog,,0,0,0,,Aku memang sempat mempertimbangkannya,\Ntapi aku sudah menyerah.
+Dialogue: 10,0:15:45.15,0:15:46.24,dialog,,0,0,0,,Kamu serius?
+Dialogue: 10,0:15:48.20,0:15:50.87,dialog,,0,0,0,,Toh aku masih bisa mendapatkan\Nsertifikasi guru di Universitas Shirahama.
+Dialogue: 10,0:15:50.95,0:15:53.50,dialog,,0,0,0,,Malah aku bisa ambil kelas mata kuliah\Ndi bidang lain juga di sana.
+Dialogue: 10,0:15:53.58,0:15:55.58,dialog,,0,0,0,,Kurasa itu bakal sangat\Nmembantu memperluas wawasanku.
+Dialogue: 10,0:15:55.66,0:15:57.42,dialog,,0,0,0,,Dilihat dari kelebihannya,\Nitu sudah jadi opsi yang sangat bagus.
+Dialogue: 10,0:15:58.08,0:16:00.38,dialog,,0,0,0,,Jaraknya juga sangat ideal.
+Dialogue: 10,0:16:01.38,0:16:03.84,dialog,,0,0,0,,Poin plusnya aku bisa pulang pergi\Ndari rumah ke kampus.
+Dialogue: 10,0:16:06.01,0:16:07.13,dialog,,0,0,0,,Oh, begitu rupanya.
+Dialogue: 10,0:16:07.59,0:16:09.26,dialog,,0,0,0,,Walau begitu...
+Dialogue: 10,0:16:09.34,0:16:12.72,dialog,,0,0,0,,Fakta kalau dia sampai sengaja membeli\Nbuku bank soal untuk kampus negeri itu...
+Dialogue: 10,0:16:13.31,0:16:15.77,dialog,,0,0,0,,Kenapa kamu sampai mempertimbangkan\NUniversitas Nijigaoka sebegitunya?
+Dialogue: 10,0:16:16.60,0:16:19.02,dialog,,0,0,0,,Begini ceritanya, awalnya,
+Dialogue: 10,0:16:19.10,0:16:21.57,dialog,,0,0,0,,aku selalu yakin dengan pendirianku
+Dialogue: 10,0:16:21.65,0:16:24.23,dialog,,0,0,0,,kalau tujuan utamaku masuk kuliah\Nadalah demi bisa menjadi guru.
+Dialogue: 10,0:16:24.57,0:16:27.37,dialog,,0,0,0,,Tapi aku tiba-tiba mulai mempertanyakan\Nkembali, apakah aku harus membatasi diriku
+Dialogue: 10,0:16:27.37,0:16:28.74,dialog,,0,0,0,,pada satu-satunya tujuan itu.
+Dialogue: 10,0:16:29.20,0:16:31.20,dialog,,0,0,0,,Pas aku melihat-lihat materi kampusnya,
+Dialogue: 10,0:16:31.28,0:16:33.45,dialog,,0,0,0,,aku mendapati kampus itu menawarkan\Nbanyak pilihan mata kuliah elektif,
+Dialogue: 10,0:16:33.54,0:16:34.91,dialog,,0,0,0,,dan lambat laun aku jadi makin\Ntertarik dengan programnya.
+Dialogue: 10,0:16:35.33,0:16:37.62,dialog,,0,0,0,,Aku bahkan sempat mengunjungi\Nkampusnya saat libur musim panas.
+Dialogue: 10,0:16:37.71,0:16:39.88,dialog,,0,0,0,,Aku baru sadar kalau aku bisa mengejar peluang\Nlebih dari sekadar karier jadi guru pengajar.
+Dialogue: 10,0:16:39.96,0:16:42.71,dialog,,0,0,0,,Aku juga bisa mengambil sertifikasi\Nuntuk menjadi kurator museum.
+Dialogue: 10,0:16:43.17,0:16:46.88,dialog,,0,0,0,,Saat aku berkunjung, aku merasa sangat cocok\Ndengan atmosfer kampusnya.
+Dialogue: 10,0:16:48.01,0:16:50.51,dialog,,0,0,0,,Tapi itu kan cuma sekadar perasaanku semata.
+Dialogue: 10,0:16:50.59,0:16:52.60,dialog,,0,0,0,,Makanya, aku memutuskan untuk mencoretnya\Ndari daftar pilihanku untuk saat ini.
+Dialogue: 10,0:16:52.97,0:16:54.97,dialog,,0,0,0,,Walau aku sudah mantap mencoretnya,
+Dialogue: 10,0:16:55.60,0:16:57.98,dialog,,0,0,0,,entah kenapa,\Nkampus itu terus terbayang-bayang di benakku.
+Dialogue: 10,0:17:00.77,0:17:01.61,dialog,,0,0,0,,Waktu istirahat sudah selesai.
+Dialogue: 10,0:17:01.69,0:17:02.77,dialog,,0,0,0,,Tunggu sebentar, dong!
+Dialogue: 10,0:17:02.86,0:17:04.77,dialog,,0,0,0,,Kenapa obrolan kita\Ndipotong seenaknya begitu?
+Dialogue: 10,0:17:05.94,0:17:10.16,dialog,,0,0,0,,Sebenarnya, aku juga sempat menyinggung hal\Nitu sedikit saat berdiskusi dengan orang tuaku.
+Dialogue: 10,0:17:10.24,0:17:11.11,dialog,,0,0,0,,Pada akhirnya, pilihanku tetap jatuh pada
+Dialogue: 10,0:17:11.20,0:17:14.62,dialog,,0,0,0,,Universitas Shirahama, yang sekarang\Nsudah mutlak jadi tujuan utamaku.
+Dialogue: 10,0:17:21.46,0:17:23.17,dialog,,0,0,0,,Entah kenapa rasanya...
+Dialogue: 10,0:17:23.63,0:17:26.71,dialog,,0,0,0,,dia seperti menyederhanakan\Nproses pengambilan keputusannya.
+Dialogue: 10,0:17:27.05,0:17:28.97,dialog - atas,,0,0,0,,Dia bukan cuma nekat\Npergi jauh-jauh ke Ibaraki,
+Dialogue: 10,0:17:29.05,0:17:30.22,dialog - atas,,0,0,0,,bahkan sampai niat membeli buku bank soalnya.
+Dialogue: 10,0:17:30.30,0:17:31.55,dialog - atas,,0,0,0,,Dia bahkan sampai memikirkan dengan matang
+Dialogue: 10,0:17:31.64,0:17:32.80,dialog - atas,,0,0,0,,soal prospek mendapatkan kualifikasi baru.
+Dialogue: 10,0:17:32.89,0:17:34.55,dialog - atas,,0,0,0,,Tapi keputusannya malah berujung seperti ini.
+Dialogue: 10,0:17:34.64,0:17:37.89,dialog - atas,,0,0,0,,Bagi orang lain, keputusannya ini terasa kurang meyakinkan.
+Dialogue: 10,0:17:38.48,0:17:40.02,dialog,,0,0,0,,Keputusan gegabah seperti ini sama sekali\Nenggak mencerminkan sifat aslinya.
+Dialogue: 10,0:17:41.69,0:17:43.48,dialog,,0,0,0,,Omong-omong,
+Dialogue: 10,0:17:44.06,0:17:46.69,dialog,,0,0,0,,ini baru pertama kalinya aku\Nmendengar soal hal ini darimu.
+Dialogue: 10,0:17:46.78,0:17:49.36,dialog,,0,0,0,,Aku sama sekali enggak tahu kamu\Nsudah ragu sejak libur musim panas,
+Dialogue: 10,0:17:49.44,0:17:52.70,dialog,,0,0,0,,ataupun fakta kalau kamu\Nsempat mengunjungi kampus itu,
+Dialogue: 10,0:17:53.32,0:17:55.16,dialog,,0,0,0,,bahkan fakta kalau kamu sudah\Nmembahasnya dengan orang tuamu.
+Dialogue: 10,0:17:55.24,0:17:58.41,dialog,,0,0,0,,Kalau kamu serius ingin kuliah di sana,\Nkamu kan terpaksa harus merantau.
+Dialogue: 10,0:17:58.50,0:18:00.37,dialog,,0,0,0,,Wajar saja kamu harus\Nmendiskusikannya dengan mereka.
+Dialogue: 10,0:18:01.25,0:18:02.29,dialog,,0,0,0,,Tunggu sebentar...
+Dialogue: 10,0:18:09.21,0:18:11.05,dialog,,0,0,0,,Dilihat dari sudut pandang mana pun,
+Dialogue: 10,0:18:11.13,0:18:13.68,dialog,,0,0,0,,sikapkulah yang membuatmu merasa\Nsungkan untuk bercerita jujur kepadaku.
+Dialogue: 10,0:18:25.31,0:18:26.44,dialog,,0,0,0,,Cuacanya sedang memburuk.
+Dialogue: 10,0:18:26.52,0:18:28.15,dialog,,0,0,0,,Maaf ya aku jadi enggak bisa\Nmengantarmu sampai ke rumah.
+Dialogue: 10,0:18:28.23,0:18:31.28,dialog,,0,0,0,,Enggak apa-apa.\NToh hujannya juga sudah reda, kok.
+Dialogue: 10,0:18:31.36,0:18:32.86,dialog,,0,0,0,,Terima kasih sudah mengizinkanku\Nmampir ke rumahmu hari ini.
+Dialogue: 10,0:18:37.62,0:18:39.83,dialog,,0,0,0,,Udara di luar berubah jadi sejuk sekali, ya.
+Dialogue: 10,0:18:39.91,0:18:40.75,dialog,,0,0,0,,Iya.
+Dialogue: 10,0:18:42.91,0:18:46.13,dialog,,0,0,0,,Terima kasih karena sudah\Nmenyempatkan diri menemuiku hari ini.
+Dialogue: 10,0:18:48.92,0:18:51.84,dialog,,0,0,0,,Maafkan aku karena belakangan ini\Naku selalu mengucapkan hal-hal egois padamu.
+Dialogue: 10,0:18:51.92,0:18:53.38,dialog,,0,0,0,,Itu enggak benar, kok.
+Dialogue: 10,0:19:01.93,0:19:03.31,dialog,,0,0,0,,Embusan angin ini...
+Dialogue: 10,0:19:05.40,0:19:09.52,dialog,,0,0,0,,Yusuke, mari kita putus\Nuntuk sementara waktu.
+Dialogue: 10,0:19:23.96,0:19:26.96,dialog,,0,0,0,,Aku sama sekali enggak mau menjadi\Nbeban yang mengekang masa depanmu.
+Dialogue: 10,0:19:28.38,0:19:29.59,dialog,,0,0,0,,Yusuke.
+Dialogue: 10,0:19:30.17,0:19:32.14,dialog,,0,0,0,,Seandainya aku enggak ada di sisimu,
+Dialogue: 10,0:19:32.14,0:19:34.55,dialog,,0,0,0,,apa kamu tetap bakal mengambil keputusan\Nyang sama seperti sekarang?
+Dialogue: 10,0:19:39.01,0:19:41.81,dialog,,0,0,0,,Sudah pasti...
+Dialogue: 10,0:19:42.27,0:19:43.18,dialog,,0,0,0,,Tentu saja enggak.
+Dialogue: 10,0:19:43.98,0:19:46.39,dialog,,0,0,0,,Poin plusnya aku bisa pulang\Npergi dari rumah ke kampus.
+Dialogue: 10,0:19:47.23,0:19:50.44,dialog,,0,0,0,,Aku sengaja mengarang segudang alasan\Nyang kedengarannya sangat logis.
+Dialogue: 10,0:19:50.52,0:19:52.65,dialog,,0,0,0,,Tapi niat asliku yang sesungguhnya adalah...
+Dialogue: 10,0:19:53.49,0:19:56.61,dialog,,0,0,0,,aku hanya berusaha lari dari kenyataan pahit\Nbahwa jarak kami akan membentang jauh.
+Dialogue: 10,0:19:57.28,0:20:00.58,dialog,,0,0,0,,Aku mati-matian menyembunyikan perasaanku\Nyang sejujurnya darimu. Bukan cuma itu saja.
+Dialogue: 10,0:20:01.99,0:20:02.99,dialog,,0,0,0,,Maafkan aku.
+Dialogue: 10,0:20:03.50,0:20:05.75,dialog,,0,0,0,,Aku nyaris menjadikan Miyu\Nsebagai tameng alasanku
+Dialogue: 10,0:20:05.83,0:20:07.83,dialog,,0,0,0,,demi menghindari rasa sakit\Nkarena harus berpisah darinya.
+Dialogue: 10,0:20:08.83,0:20:13.46,dialog,,0,0,0,,Aku bakal memikirkan ulang soal\Npilihan kampusku secara matang.
+Dialogue: 10,0:20:14.21,0:20:18.01,dialog,,0,0,0,,Mulai detik ini, aku berjanji\Nenggak akan lari dari kenyataan lagi.
+Dialogue: 10,0:20:19.47,0:20:21.60,dialog,,0,0,0,,Kumohon jangan pernah\Nbilang kita harus putus.
+Dialogue: 10,0:20:26.27,0:20:29.48,dialog,,0,0,0,,Mari kita sama-sama berjuang\Nmelakukan yang terbaik.
+Dialogue: 10,0:20:31.57,0:20:32.77,dialog,,0,0,0,,Aku pulang!
+Dialogue: 10,0:20:32.86,0:20:34.23,dialog,,0,0,0,,Selamat datang.
+Dialogue: 10,0:20:34.32,0:20:35.94,dialog,,0,0,0,,Kami lagi mau menyiapkan makan malam.
+Dialogue: 10,0:20:36.03,0:20:38.53,dialog,,0,0,0,,Baiklah, aku segera menyusul ke sana.
+Dialogue: 10,0:20:47.83,0:20:50.75,dialog,,0,0,0,,Syukurlah!
+Dialogue: 10,0:20:50.83,0:20:54.55,dialog,,0,0,0,,Aku sama sekali enggak ada\Nniatan untuk minta putus.
+Dialogue: 10,0:20:54.63,0:20:56.30,dialog,,0,0,0,,Enggak pernah terlintas di kepalaku.
+Dialogue: 10,0:20:56.38,0:21:00.05,dialog,,0,0,0,,Tapi aku baru sadar\Nkalau ucapan "Aku ingin putus"
+Dialogue: 10,0:21:00.14,0:21:04.60,dialog,,0,0,0,,memiliki makna yang jauh berbeda\Ndengan "Lebih baik kita putus saja."
+Dialogue: 10,0:21:05.52,0:21:07.73,dialog,,0,0,0,,Mari kita putus untuk sementara waktu.
+Dialogue: 10,0:21:08.56,0:21:11.52,dialog,,0,0,0,,Seandainya saat itu dia mengiyakan ucapanku,
+Dialogue: 10,0:21:11.61,0:21:15.11,dialog,,0,0,0,,mungkin hari ini hubungan kami\Nbenar-benar akan resmi berakhir.
+Dialogue: 10,0:21:16.03,0:21:17.44,dialog,,0,0,0,,Aku sama sekali tak mau itu terjadi!
+Dialogue: 10,0:21:17.53,0:21:19.86,dialog,,0,0,0,,Aku sungguh lega kami tak jadi putus!
+Dialogue: 10,0:21:19.95,0:21:22.87,dialog,,0,0,0,,Sekalipun dia memilih kuliah\Ndi kampus yang jauh tanpa ragu,
+Dialogue: 10,0:21:22.95,0:21:24.99,dialog,,0,0,0,,aku pasti tetap bakal merasa sedih.
+Dialogue: 10,0:21:25.08,0:21:28.91,dialog,,0,0,0,,Tapi aku sama sekali tak ingin menjadi beban\Nyang mengekang dan menghalangi langkahnya.
+Dialogue: 10,0:21:29.00,0:21:33.17,dialog,,0,0,0,,Astaga, aku sendiri pun merasa\Ndiriku ini sangat merepotkan.
+Dialogue: 10,0:21:41.59,0:21:43.72,dialog,,0,0,0,,Mari kita putus untuk sementara waktu.
+Dialogue: 10,0:21:44.51,0:21:48.06,dialog,,0,0,0,,Menjalin sebuah hubungan\Nbukan hanya sekadar soal jarak fisik belaka.
+Dialogue: 10,0:21:48.14,0:21:49.89,dialog,,0,0,0,,Risiko untuk putus itu\Nakan selalu membayangi.
+Dialogue: 10,0:21:50.39,0:21:52.40,dialog,,0,0,0,,Seharusnya fakta itu sudah\Nsangat jelas dari awal,
+Dialogue: 10,0:21:52.48,0:21:56.19,dialog,,0,0,0,,tapi aku baru sungguh-sungguh\Nmenyadarinya saat ini.
+Dialogue: 10,0:21:56.65,0:21:57.81,dialog,,0,0,0,,Mungkin karena selama ini
+Dialogue: 10,0:21:57.82,0:22:00.24,dialog,,0,0,0,,dia sudah selalu bersikap baik\Ndan melakukan banyak hal untukku,
+Dialogue: 10,0:22:00.70,0:22:02.99,dialog,,0,0,0,,jadinya pikiran buruk semacam itu\Ntak pernah sekali pun terlintas di benakku.
+Dialogue: 10,0:22:04.16,0:22:06.74,dialog,,0,0,0,,Namun, sifatnya jauh berbeda dariku,
+Dialogue: 10,0:22:06.83,0:22:10.66,dialog,,0,0,0,,dia punya mental yang cukup kuat untuk\Nmemilih merelakan sebuah hubungan.
+Dialogue: 10,0:22:12.08,0:22:13.29,dialog,,0,0,0,,Hal itu sangat menyeramkan.
+Dialogue: 10,0:22:17.34,0:22:18.17,dialog,,0,0,0,,Menyeramkan!
+Dialogue: 10,0:22:18.26,0:22:19.17,dialog,,0,0,0,,Matamu bintitan?

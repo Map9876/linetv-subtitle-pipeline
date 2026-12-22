@@ -1,0 +1,41 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:04:52.06,0:04:55.02,5-normal,,0,0,0,,{\fad(240,0)\bord0\fs99\shad0\pos(960,80)\c&H000000&\b1}วิวาห์แห่งหิ่งห้อย
+Dialogue: 0,0:04:55.02,0:04:59.77,6-normal,,0,0,0,,{\bord0\fs80\shad0\c&HFEFFFF&\3c&H000000&\pos(1707,174.762)\b1}ความเจ็บปวด
+Dialogue: 0,0:06:04.09,0:06:06.59,tanda-6,signs,0,0,0,,{\bord3\fs85\shad0\c&H151011&\3c&HE8E5E5&\pos(1658,167)}วันที่สอง
+Dialogue: 0,0:06:12.10,0:06:14.10,tanda-5,signs,0,0,0,,{\fs80\bord4\shad0\c&H141715&\pos(888,104)\3c&H3F5A78&}นังจิ้งจอก, ไร้ประโยชน์,\Nนังเด็กใหม่, ไสหัวไปซะ
+Dialogue: 0,0:06:12.10,0:06:14.10,tanda-6,signs,0,0,0,,{\bord3\fs85\shad0\c&H151011&\3c&HE8E5E5&\pos(1618,167)}วันที่สาม
+Dialogue: 0,0:06:16.10,0:06:20.44,tanda-4,signs,0,0,0,,{\bord3\fs85\shad0\c&H151011&\3c&HE8E5E5&\pos(313.176,121)}วันที่สี่
+Dialogue: 0,0:06:20.44,0:06:22.44,tanda-6,signs,0,0,0,,{\bord3\fs85\shad0\c&H151011&\3c&HE8E5E5&\pos(1655,137)}วันที่ห้า
+Dialogue: 0,0:07:42.06,0:07:43.85,tanda-5,signs,0,0,0,,{\bord3\fad(100,0)\fs99\shad0\c&H8C8888&\3c&H181917&\pos(675.111,111.111)}ว่างเปล่า
+Dialogue: 0,0:10:34.23,0:10:38.57,tanda-5,signs,0,0,0,,{\fad(150,900)\bord4\fs75\shad0\c&H050606&\3c&HFFFFFF&\pos(1355,143.667)}ก็ใช่ว่าจะไม่เคย
+Dialogue: 0,0:13:09.05,0:13:13.06,4-normal,,0,0,0,,{\fad(0,1100)\blur0\bord0\fs80\shad0\c&HFFFDFF&\3c&H000000&\pos(33.889,471.444)\b1}วิวาห์แห่งหิ่งห้อย

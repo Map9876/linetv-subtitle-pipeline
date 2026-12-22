@@ -1,0 +1,402 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:02.41,0:01:13.09,5-normal,,0,0,0,,{\move(960,118.86,957.71,240,30,5369)\fs100\b1\bord4\c&HFFFFFF&\3c&HF8DA2C&\fad(1108,0)}Garda Belakang Terkuat di Dunia
+Dialogue: 0,0:01:02.41,0:01:13.09,5-normal,,0,0,0,,{\move(955.43,799.86,956.57,735.86,23,5362)\fs70\bord4\b1\3c&HB442E5&\fad(1108,0)\c&HFFFFFF&}~Penjelajah Pemula di Negeri Labirin~
+Dialogue: 0,0:02:20.99,0:02:26.00,5-normal,,0,0,0,,{\pos(960,665)\fs90\b1\bord3\c&H4C4440&\3c&HFFFFFF&}Kota yang Dilanda Kekacauan
+Dialogue: 0,0:03:45.87,0:03:48.24,5-normal,,0,0,0,,{\fs85\bord3\fad(180,0)\b1\c&H43629C&\3c&HDBEAEF&\pos(935.999,325.333)\frz7.782}Flying Doom x2\NMengubah target ke Elitia
+Dialogue: 0,0:04:05.55,0:04:08.06,4-normal,,0,0,0,,{\fs75\bord3\b1\c&H325077&\3c&HDDEC9B&\pos(685.332,789.334)\frz15.03}2 Flying Doom dan\N1 Demi Harpy mendekat
+Dialogue: 0,0:04:11.48,0:04:16.50,5-normal,,0,0,0,,{\fs80\bord3\b1\c&H5B6D9C&\3c&HE6EFF2&\frz11.13\move(904.381,98.475,907.429,150.665,21,4985)}Status saat ini
+Dialogue: 0,0:04:11.48,0:04:16.48,4-normal,,0,0,0,,{\fs70\bord3\b1\c&H3E5C96&\3c&HE6EFF2&\frz13.37\move(469.334,620.38,550,564,21,4985)}Arihito mengaktifkan Peningkatan Dukungan lv. 1\NMoral 5 anggota party meningkat +11
+Dialogue: 0,0:04:20.99,0:04:22.28,5-normal,,0,0,0,,{\fs90\bord3\fad(150,0)\b1\c&H46ADCD&\3c&H3F4828&\pos(818.666,353.333)\frz26.34}Sambaran Dahsyat
+Dialogue: 0,0:04:46.26,0:04:48.60,5-normal,,0,0,0,,{\fs95\bord3\c&H476291&\3c&HDEEDF1&\b1\pos(980,186)}Status saat ini
+Dialogue: 0,0:04:46.26,0:04:48.60,4-normal,,0,0,0,,{\fs85\bord0\c&H355592&\3c&HDEEDF1&\b1\pos(414.857,442.857)}Demi Harpy mengaktifkan lagu tidur\NElitia, Kyouka, Suzuna, dan Misaki tertidur
+Dialogue: 0,0:05:04.28,0:05:05.95,5-normal,,0,0,0,,{\fs95\bord3\c&H476291&\3c&HDEEDF1&\b1\pos(960,186)}Status saat ini
+Dialogue: 0,0:05:04.28,0:05:05.95,4-normal,,0,0,0,,{\fs85\bord0\c&H355592&\3c&HDEEDF1&\b1\pos(398.857,442.857)}Demi Harpy mengaktifkan pemanggilan sekutu\N2 Sweet Bird merespons panggilan
+Dialogue: 0,0:05:08.12,0:05:09.95,5-normal,,0,0,0,,{\fs95\bord3\c&H476291&\3c&HDEEDF1&\b1\pos(960,186)}Status saat ini
+Dialogue: 0,0:05:08.12,0:05:09.95,4-normal,,0,0,0,,{\fs80\bord0\c&H355592&\3c&HDEEDF1&\b1\pos(403.429,453)}Sweet Bird mengaktifkan pesta sayap\NAtk dan Def monster bersayap meningkat sementara
+Dialogue: 0,0:05:20.67,0:05:21.96,5-normal,,0,0,0,,{\fs90\bord3\shad3\c&H9B9038&\3c&HBBF3F5&\b1\frz0\4c&H414562&\pos(1383.8,468.8)}Berdiri di Belakang
+Dialogue: 0,0:06:51.18,0:06:55.51,4-normal,,0,0,0,,{\fs65\bord3\b1\c&H476291&\3c&HDEEDF1&\frz352\pos(719,577.333)}Informasi Delegasi Wewenang\NHak kepemilikan Shion dialihkan\Ndari Falma ke Arihito
+Dialogue: 0,0:09:30.42,0:09:32.88,5-normal,,0,0,0,,{\fs95\bord3\c&H47699A&\3c&HDEEDF1&\b1\frz5.227\pos(924,232.667)}Maut Langit
+Dialogue: 0,0:09:30.42,0:09:32.88,5-normal,,0,0,0,,{\fs80\bord3\c&H47699A&\3c&HDEEBF1&\b1\frz4.843\pos(950,344)}Mengaktifkan Kilau Api
+Dialogue: 0,0:09:30.42,0:09:32.88,5-normal,,0,0,0,,{\pos(973,629)\frz4.855\fs70\b1\bord0\c&H47699A&}Mengaktifkan Langkah Kilat\NMenghindar dari Kilau Api
+Dialogue: 0,0:10:05.04,0:10:07.04,5-normal,,0,0,0,,{\fs95\bord3\c&H325394&\3c&HDEEDF1&\b1\move(1042,524,880,236.286,23,1983)\frz11.6}Maut Langit\NMengaktifkan Menelan Utuh
+Dialogue: 0,0:10:29.73,0:10:30.02,5-normal,,0,0,0,,{\fs90\bord6.5\c&H314380&\3c&H849BC1&\b1\pos(986,282)}Penguasaan
+Dialogue: 0,0:10:29.73,0:10:30.02,5-normal,,0,0,0,,{\fs90\bord3.5\c&H314D88&\3c&HEDF5F9&\b1\pos(986,282)}Penguasaan
+Dialogue: 0,0:10:31.44,0:10:33.48,4-normal,,0,0,0,,{\move(473,369,473,243,24,2026)\fs80\b1\bord3\c&H4E6799&\3c&HE3F0F5&}Mengaktifkan Bantuan dari Luar
+Dialogue: 0,0:10:31.44,0:10:33.48,4-normal,,0,0,0,,{\move(473,556,473,429,24,2026)\fs80\b1\bord3\c&H4E6799&\3c&HE3F0F5&}Mengaktifkan Pertahanan Dukungan Lv. 1
+Dialogue: 0,0:10:32.73,0:10:33.48,4-normal,,0,0,0,,{\move(474,693,474,566,27,2026)\fs80\b1\bord3\c&H4E6799&\3c&HE3F0F5&}Target: Rival
+Dialogue: 0,0:11:02.76,0:11:05.72,5-normal,,0,0,0,,{\fs95\bord3\c&H476291&\3c&HDEEDF1&\b1\move(925,270,925,115)}Arihito
+Dialogue: 0,0:11:02.76,0:11:05.72,4-normal,,0,0,0,,{\move(338,493,338,342,17,2937)\fs80\b1\bord3\c&H4E6799&\3c&HE3F0F5&}Arihito meminta dukungan sementara kepada Ariadne
+Dialogue: 0,0:11:04.18,0:11:05.72,4-normal,,0,0,0,,{\move(338,605,338,454,27,2947)\fs80\b1\bord3\c&H4E6799&\3c&HE3F0F5&}Ariadne mengaktifkan skill
+Dialogue: 0,0:11:17.78,0:11:19.28,5-normal,,0,0,0,,{\fs100\bord0\c&H476291&\3c&HDEEDF1&\b1\pos(935,50)}Theresia
+Dialogue: 0,0:11:18.03,0:11:19.28,4-normal,,0,0,0,,{\pos(160,497)\fs80\b1\bord0\c&H4E6799&}Semangat tempur, mengaktifkan Triple Steal
+Dialogue: 0,0:11:18.28,0:11:19.28,4-normal,,0,0,0,,{\pos(160,680)\fs80\b1\bord0\c&H4E6799&}Memberikan efek ke seluruh anggota party
+Dialogue: 0,0:11:41.59,0:11:43.01,5-normal,,0,0,0,,{\fs85\bord3\c&H21FFFB&\3c&H0F6FE8&\b1\frz38.8\pos(816,332)}Berhasil menumpas 1 Maut Langit
+Dialogue: 0,0:11:58.98,0:12:03.99,5-normal,,0,0,0,,{\pos(472,200)\fs80\b1\bord4\c&HFDFAFC&\3c&HEFB634&\fad(0,0)}Garda Belakang Terkuat di Dunia
+Dialogue: 0,0:11:58.98,0:12:03.99,5-normal,,0,0,0,,{\pos(472,515)\fs65\b1\3c&H830FE2&\bord4\fad(0,0)}~Penjelajah Pemula di Negeri Labirin~
+Dialogue: 0,0:12:03.99,0:12:08.99,5-normal,,0,0,0,,{\pos(1375,200)\fad(0,0)\fs80\b1\bord4\c&HFDFAFC&\3c&HEFB634&}Garda Belakang Terkuat di Dunia
+Dialogue: 0,0:12:03.99,0:12:08.99,5-normal,,0,0,0,,{\pos(1375,515)\fad(0,0)\bord4\fs65\b1\3c&H830FE2&}~Penjelajah Pemula di Negeri Labirin~
+Dialogue: 0,0:16:00.68,0:16:04.61,4-normal,,0,0,0,,{\fs75\bord0\fad(180,400)\c&H425F95&\3c&HDEEDF1&\b1\pos(685,155.333)}Poin kontribusi penjelajah: 5.100
+Dialogue: 0,0:16:00.68,0:16:04.61,4-normal,,0,0,0,,{\fs75\bord0\fad(180,400)\c&H425F95&\3c&HDEEDF1&\b1\pos(586.889,289.333)}Peringkat distrik 8: 1
+Dialogue: 0,0:16:00.68,0:16:04.61,4-normal,,0,0,0,,{\fs75\bord3\fad(180,400)\c&H425F95&\3c&HDEEDF1&\b1\pos(606,420)}Peringkat distrik 7: 332
+Dialogue: 0,0:17:08.88,0:17:09.92,4-normal,,0,0,0,,{\fs75\bord3\fad(0,400)\b1\c&H3C568E&\3c&HDEEDF1&\frz359.2\pos(529,259)}Laporan pemotongan dari tempat jagal
+Dialogue: 0,0:19:47.41,0:19:55.84,4-normal,,0,0,0,,{\fs75\b1\bord0\c&H4F6C9F&\fad(350,1)\pos(919.2,50.4)}Lemparan Ganda
+Dialogue: 0,0:19:47.41,0:19:55.84,4-normal,,0,0,0,,{\fs65\b1\bord3\c&H4F6C9F&\fad(350,1)\pos(585.667,170)\3c&HE4EFF5&}Melempar dua senjata bersamaan
+Dialogue: 0,0:19:47.41,0:19:55.84,4-normal,,0,0,0,,{\fs75\b1\bord3\3c&HE4EFF5&\c&H4F6C9F&\fad(350,1)\pos(583.714,245.857)}Serangan Pukulan
+Dialogue: 0,0:19:47.41,0:19:55.84,4-normal,,0,0,0,,{\fs65\b1\bord3\c&H4F6C9F&\3c&HE1EEF4&\fad(350,1)\pos(586.556,383.889)}Menyerang tanpa ketahuan dan melipatgandakan Dmg
+Dialogue: 0,0:19:47.41,0:19:55.84,4-normal,,0,0,0,,{\fs75\b1\bord0\c&H4F6C9F&\fad(350,1)\pos(889.667,788.667)}Teknik Jari
+Dialogue: 0,0:19:47.41,0:19:55.84,4-normal,,0,0,0,,{\pos(584,843)\fs65\b1\bord3\c&H4F6C9F&\3c&HE1EEF4&\fad(350,1)}Membuka kunci dan melepaskan jebakan tingkat menengah
+Dialogue: 0,0:19:47.41,0:19:55.84,4-normal,,0,0,0,,{\pos(556,457)\fs75\b1\bord3\c&H4F6C9F&\3c&HE1EEF4&\fad(350,1)}Kantung Besar
+Dialogue: 0,0:19:47.41,0:19:55.84,4-normal,,0,0,0,,{\fs75\b1\bord3\3c&HE4EFF5&\c&H4F6C9F&\fad(350,1)\pos(548.429,572.143)}Bersembunyi
+Dialogue: 0,0:19:47.41,0:19:55.84,4-normal,,0,0,0,,{\pos(589,660)\fs65\b1\bord3\c&H4F6C9F&\3c&HE1EEF4&\fad(350,1)}Sama sekali tak terdeteksi sampai melakukan serangan
+Dialogue: 0,0:20:02.05,0:20:05.05,5-normal,,0,0,0,,{\fs80\b1\bord3\c&H4267A1&\2c&HE6F2F8&\3c&HDFECF2&\pos(947.2,162.4)}Skill yang didapat
+Dialogue: 0,0:20:05.05,0:20:06.56,4-normal,,0,0,0,,{\fs75\b1\bord3\c&H304E8F&\3c&HE3EEF4&\2c&HE6F2F8&\fad(644,1)\pos(876.2,501)}Komandan Belakang
+Dialogue: 0,0:20:05.05,0:20:06.56,4-normal,,0,0,0,,{\fs65\b1\bord3\c&H496CA0&\2c&HE6F2F8&\3c&HE6F2F8&\fad(644,1)\pos(610,700.667)}Makin banyak rekan di depan,\Nmakin meningkat kemampuan diri sendiri
+Dialogue: 0,0:20:08.56,0:20:09.31,4-normal,,0,0,0,,{\fs75\b1\bord0\c&H29498D&\2c&HE6F2F8&\pos(799.667,45.333)}Bantuan Pengisian
+Dialogue: 0,0:20:08.56,0:20:09.31,4-normal,,0,0,0,,{\fs65\b1\bord3\c&H4C6696&\2c&HE6F2F8&\3c&HE6F2F8&\pos(605.429,279.857)}Membagikan sebagian kecil mana ke rekan di depan
+Dialogue: 0,0:00:07.74,0:00:08.76,Default,,0,0,0,,Kamu tidak apa-apa?
+Dialogue: 0,0:00:10.37,0:00:11.62,Default,,0,0,0,,Mengungsilah ke Guild.
+Dialogue: 0,0:00:12.83,0:00:15.25,Default,,0,0,0,,Kenapa ada monster di luar labirin?
+Dialogue: 0,0:00:15.59,0:00:16.96,Default,,0,0,0,,Itu serbuan monster.
+Dialogue: 0,0:00:16.96,0:00:19.54,Default,,0,0,0,,Untuk menjaga labirin tetap stabil,
+Dialogue: 0,0:00:19.54,0:00:22.48,Default,,0,0,0,,monster yang terlalu banyak\Nakan dikeluarkan.
+Dialogue: 0,0:00:22.48,0:00:24.80,Default,,0,0,0,,Ini kelalaian kami.
+Dialogue: 0,0:00:25.13,0:00:28.97,Default,,0,0,0,,Jumlah perburuan monster\Ndi Rawa Kantuk menurun drastis.
+Dialogue: 0,0:00:28.97,0:00:32.04,Default,,0,0,0,,Sayangnya, penanganannya lamban\Nhingga jadi seperti ini.
+Dialogue: 0,0:00:32.04,0:00:33.89,Default,,0,0,0,,Para penjaga juga kewalahan,
+Dialogue: 0,0:00:33.89,0:00:36.18,Default,,0,0,0,,jadi tak bisa langsung datang ke sini.
+Dialogue: 0,0:00:36.18,0:00:39.27,Default,,0,0,0,,Suzuna, ambillah kemampuan Garam Pemurni.
+Dialogue: 0,0:00:39.27,0:00:40.21,Default,,0,0,0,,Baik.
+Dialogue: 0,0:00:40.21,0:00:41.52,Default,,0,0,0,,Apakah ada garam?
+Dialogue: 0,0:00:41.52,0:00:43.53,Default,,0,0,0,,Akan segera saya siapkan.
+Dialogue: 0,0:00:44.32,0:00:47.15,Default,,0,0,0,,Tuan Atobe, tolong lindungi kota ini.
+Dialogue: 0,0:00:47.94,0:00:50.04,Default,,0,0,0,,Aku pasti akan melindunginya.
+Dialogue: 0,0:02:31.09,0:02:33.97,Default,,0,0,0,,Suzuna sudah membuat penghalang\Ndengan Garam Pemurni,
+Dialogue: 0,0:02:33.97,0:02:35.72,Default,,0,0,0,,jadi di dalam sini aman.
+Dialogue: 0,0:02:36.05,0:02:38.73,Default,,0,0,0,,Jadikanlah ini sebagai tempat pengungsian.
+Dialogue: 0,0:02:38.73,0:02:39.89,Default,,0,0,0,,Saya mengerti.
+Dialogue: 0,0:02:39.89,0:02:42.76,Default,,0,0,0,,Arihito, tampilkan peta di lisensimu.
+Dialogue: 0,0:02:45.40,0:02:47.36,Default,,0,0,0,,Saat Serbuan Monster seperti ini,
+Dialogue: 0,0:02:47.36,0:02:50.40,Default,,0,0,0,,posisi monster di seluruh kota\Nbisa terdeteksi.
+Dialogue: 0,0:02:50.40,0:02:54.03,Default,,0,0,0,,Ada kawanan besar\Ndi pintu masuk Padang Fajar.
+Dialogue: 0,0:02:54.03,0:02:56.28,Default,,0,0,0,,Apakah yang di tengah itu monster bernama?
+Dialogue: 0,0:02:56.28,0:03:00.33,Default,,0,0,0,,Ayo kita ke arah Padang Fajar\Nsambil membereskan monster di jalan.
+Dialogue: 0,0:03:00.33,0:03:04.08,Default,,0,0,0,,Suzuna, pakai Garam Pemurni di bangunan\Nuntuk dijadikan tempat pengungsian
+Dialogue: 0,0:03:04.08,0:03:05.79,Default,,0,0,0,,dan perbanyak zona aman.
+Dialogue: 0,0:03:05.79,0:03:06.79,Default,,0,0,0,,Baik.
+Dialogue: 0,0:03:07.17,0:03:09.60,Default,,0,0,0,,Misaki, tolong kawal Suzuna.
+Dialogue: 0,0:03:10.29,0:03:12.67,Default,,0,0,0,,Elitia dan Igarashi di garis depan.
+Dialogue: 0,0:03:12.67,0:03:14.23,Default,,0,0,0,,Theresia fleksibel.
+Dialogue: 0,0:03:15.22,0:03:17.51,Default,,0,0,0,,Baiklah, ayo.
+Dialogue: 0,0:03:24.52,0:03:27.60,Default,,0,0,0,,Kami tak bisa apa-apa\Nkalau mereka tak menyerang duluan.
+Dialogue: 0,0:03:27.60,0:03:28.48,Default,,0,0,0,,Tunggu...
+Dialogue: 0,0:03:28.48,0:03:31.73,Default,,0,0,0,,Elitia, apa kamu bisa\Nmemancing perhatian musuh?
+Dialogue: 0,0:03:31.73,0:03:33.32,Default,,0,0,0,,Bukan masalah!
+Dialogue: 0,0:03:33.32,0:03:36.03,Default,,0,0,0,,Igarashi, gunakan Decoy pada Elitia!
+Dialogue: 0,0:03:36.03,0:03:37.21,Default,,0,0,0,,Ya.
+Dialogue: 0,0:03:37.21,0:03:40.45,Default,,0,0,0,,Wahai jiwa pemberani, pancinglah musuh.
+Dialogue: 0,0:03:40.45,0:03:41.41,Default,,0,0,0,,Decoy!
+Dialogue: 0,0:03:57.22,0:03:59.22,Default,,0,0,0,,Zona aman berhasil didapatkan!
+Dialogue: 0,0:04:06.31,0:04:08.06,Default,,0,0,0,,Demi Harpy?
+Dialogue: 0,0:04:08.06,0:04:10.01,Default,,0,0,0,,Ada musuh baru mendekat!
+Dialogue: 0,0:04:10.01,0:04:11.48,Default,,0,0,0,,Berhati-hatilah!
+Dialogue: 0,0:04:11.98,0:04:13.45,Default,,0,0,0,,Kalau bisa kumpulkan 100 sebelum
+Dialogue: 0,0:04:13.45,0:04:14.69,Default,,0,0,0,,lawan monster bernama,
+Dialogue: 0,0:04:14.69,0:04:16.49,Default,,0,0,0,,Semangat Tempur bisa diaktifkan.
+Dialogue: 0,0:04:18.57,0:04:20.57,Default,,0,0,0,,Rising Zapper!
+Dialogue: 0,0:04:35.67,0:04:37.36,Default,,0,0,0,,Apa? Lagu?
+Dialogue: 0,0:04:38.93,0:04:41.14,Default,,0,0,0,,Atobe...
+Dialogue: 0,0:04:49.89,0:04:52.12,Default,,0,0,0,,Semuanya, bertahanlah!
+Dialogue: 0,0:04:54.90,0:04:56.23,Default,,0,0,0,,Dia, ya.
+Dialogue: 0,0:04:58.49,0:04:59.45,Default,,0,0,0,,Sial.
+Dialogue: 0,0:05:15.34,0:05:16.98,Default,,0,0,0,,Theresia tidak akan sempat.
+Dialogue: 0,0:05:16.98,0:05:18.71,Default,,0,0,0,,Tak akan kubiarkan Elitia kena!
+Dialogue: 0,0:05:19.55,0:05:20.68,Default,,0,0,0,,Back Stand!
+Dialogue: 0,0:05:32.85,0:05:35.90,Default,,0,0,0,,Tuan Atobe, Anda baik-baik saja?
+Dialogue: 0,0:05:36.65,0:05:38.19,Default,,0,0,0,,Terima kasih banyak.
+Dialogue: 0,0:05:38.19,0:05:39.80,Default,,0,0,0,,Tolong jaga teman-temanku.
+Dialogue: 0,0:05:41.61,0:05:44.82,Default,,0,0,0,,Kalau mereka pakai Lagu Tidur lagi,\Nkami bisa tamat.
+Dialogue: 0,0:05:45.78,0:05:46.92,Default,,0,0,0,,Back Stand!
+Dialogue: 0,0:05:51.50,0:05:53.61,Default,,0,0,0,,Shion, tangkap mereka!
+Dialogue: 0,0:06:09.68,0:06:11.75,Default,,0,0,0,,Maaf sudah membuatmu khawatir.
+Dialogue: 0,0:06:11.75,0:06:13.56,Default,,0,0,0,,Aku tak bisa memikirkan cara lain.
+Dialogue: 0,0:06:20.07,0:06:22.70,Default,,0,0,0,,Aku tidak memikirkan efek\Ndari status abnormal.
+Dialogue: 0,0:06:23.24,0:06:26.04,Default,,0,0,0,,Karena kecerobohanku,\Nkalian jadi dalam bahaya.
+Dialogue: 0,0:06:29.91,0:06:31.04,Default,,0,0,0,,Falma.
+Dialogue: 0,0:06:32.75,0:06:35.01,Default,,0,0,0,,Theresia, ulurkan tanganmu.
+Dialogue: 0,0:06:36.17,0:06:38.34,Default,,0,0,0,,Dengan ini, efek tidur bisa dicegah.
+Dialogue: 0,0:06:38.34,0:06:40.76,Default,,0,0,0,,Terima kasih sudah banyak membantu.
+Dialogue: 0,0:06:40.76,0:06:43.25,Default,,0,0,0,,Tak apa, syukurlah tepat waktu.
+Dialogue: 0,0:06:43.25,0:06:47.43,Default,,0,0,0,,Shion menyadari Tuan Atobe\Nsedang bertarung dan langsung lari kemari.
+Dialogue: 0,0:06:47.43,0:06:50.01,Default,,0,0,0,,Tuan Atobe, lisensinya.
+Dialogue: 0,0:06:52.18,0:06:55.52,Default,,0,0,0,,Dia juga pasti berharap bisa berguna bagimu.
+Dialogue: 0,0:06:58.06,0:06:59.53,Default,,0,0,0,,Akan aku terima.
+Dialogue: 0,0:07:03.56,0:07:07.37,Default,,0,0,0,,Aku mendengar lagu aneh\Nlalu tiba-tiba mengantuk.
+Dialogue: 0,0:07:07.37,0:07:09.39,Default,,0,0,0,,Itu ulah monster.
+Dialogue: 0,0:07:09.39,0:07:13.20,Default,,0,0,0,,Dengan bantuan Shion dan induknya,\Nkami berhasil mengalahkannya.
+Dialogue: 0,0:07:14.91,0:07:16.12,Default,,0,0,0,,Dia, ya.
+Dialogue: 0,0:07:17.25,0:07:20.15,Default,,0,0,0,,Setelah ditangkap harus kita apakan?
+Dialogue: 0,0:07:20.15,0:07:22.30,Default,,0,0,0,,Kita tak bisa membiarkannya begini.
+Dialogue: 0,0:07:22.30,0:07:26.25,Default,,0,0,0,,Bagaimana kalau dimasukkan\Nke peternakan monster?
+Dialogue: 0,0:07:26.25,0:07:27.84,Default,,0,0,0,,Peternakan monster?
+Dialogue: 0,0:07:27.84,0:07:30.76,Default,,0,0,0,,Tempat memelihara monster\Nyang bisa dijinakkan.
+Dialogue: 0,0:07:30.76,0:07:34.10,Default,,0,0,0,,Nantinya bisa dipanggil pakai batu pemanggil.
+Dialogue: 0,0:07:34.10,0:07:37.05,Default,,0,0,0,,Maksudnya bisa dijadikan kekuatan tempur?
+Dialogue: 0,0:07:37.05,0:07:39.15,Default,,0,0,0,,Sepertinya akan berguna.
+Dialogue: 0,0:07:39.15,0:07:41.40,Default,,0,0,0,,Nanti akan kubantu bawa.
+Dialogue: 0,0:07:41.40,0:07:42.63,Default,,0,0,0,,Terima kasih.
+Dialogue: 0,0:07:46.70,0:07:49.23,Default,,0,0,0,,Sekarang tak perlu cemas akan tertidur.
+Dialogue: 0,0:07:49.23,0:07:51.49,Default,,0,0,0,,Tuan Atobe, yang ini juga.
+Dialogue: 0,0:07:51.49,0:07:53.74,Default,,0,0,0,,Perlengkapan untuk mencegah kebingungan.
+Dialogue: 0,0:07:53.74,0:07:56.40,Default,,0,0,0,,Sebaiknya Arihito sebagai pemimpin\Nyang memakainya.
+Dialogue: 0,0:07:56.40,0:07:58.40,Default,,0,0,0,,Selama kamu masih berdiri,
+Dialogue: 0,0:07:58.40,0:07:59.96,Default,,0,0,0,,kami pasti akan baik-baik saja.
+Dialogue: 0,0:08:02.84,0:08:06.25,Default,,0,0,0,,Penjelajah lain sudah menekan jumlah monster.
+Dialogue: 0,0:08:06.25,0:08:08.01,Default,,0,0,0,,Tinggal monster bernama saja.
+Dialogue: 0,0:08:08.01,0:08:09.14,Default,,0,0,0,,Ayo kita kalahkan.
+Dialogue: 0,0:08:22.44,0:08:23.86,Default,,0,0,0,,Sialan.
+Dialogue: 0,0:08:28.95,0:08:29.82,Default,,0,0,0,,Jangan ke sini!
+Dialogue: 0,0:08:29.82,0:08:32.16,Default,,0,0,0,,Arihito, jangan lihat ke arahnya!
+Dialogue: 0,0:08:42.84,0:08:43.75,Default,,0,0,0,,Tuan Rival!
+Dialogue: 0,0:08:43.75,0:08:45.17,Default,,0,0,0,,Berpencar dan lari!
+Dialogue: 0,0:08:48.38,0:08:49.76,Default,,0,0,0,,Shion, lakukan!
+Dialogue: 0,0:09:00.64,0:09:03.84,Default,,0,0,0,,Suzuna, Misaki, kita kalahkan dia dulu!
+Dialogue: 0,0:09:03.84,0:09:04.71,Default,,0,0,0,,Baik!
+Dialogue: 0,0:09:18.29,0:09:19.65,Default,,0,0,0,,Leila!
+Dialogue: 0,0:09:19.65,0:09:20.66,Default,,0,0,0,,Akan kubantu!
+Dialogue: 0,0:09:23.04,0:09:24.21,Default,,0,0,0,,Gawat.
+Dialogue: 0,0:09:24.21,0:09:25.38,Default,,0,0,0,,Serahkan padaku!
+Dialogue: 0,0:09:36.26,0:09:39.16,Default,,0,0,0,,Selama cooldown,\Ndia tidak menembakkan sinar panasnya?
+Dialogue: 0,0:09:39.16,0:09:41.39,Default,,0,0,0,,Kemungkinan sekitar 15 detik.
+Dialogue: 0,0:09:41.39,0:09:44.40,Default,,0,0,0,,Semuanya, bersembunyilah\Nbegitu aku beri aba-aba!
+Dialogue: 0,0:09:44.40,0:09:45.73,Default,,0,0,0,,Siap!
+Dialogue: 0,0:09:50.74,0:09:52.76,Default,,0,0,0,,Sisanya tinggal monster bernama itu!
+Dialogue: 0,0:09:52.76,0:09:55.12,Default,,0,0,0,,Sebentar lagi serangannya datang, sembunyi!
+Dialogue: 0,0:09:58.66,0:10:00.04,Default,,0,0,0,,Tidak menembak?
+Dialogue: 0,0:10:00.04,0:10:01.08,Default,,0,0,0,,Apa kehabisan mana?
+Dialogue: 0,0:10:02.08,0:10:02.92,Default,,0,0,0,,Jangan-jangan...
+Dialogue: 0,0:10:11.88,0:10:13.16,Default,,0,0,0,,Back Stand...
+Dialogue: 0,0:10:13.16,0:10:15.28,Default,,0,0,0,,Itu hanya akan membuat kami dimakan.
+Dialogue: 0,0:10:15.28,0:10:17.14,Default,,0,0,0,,Bagaimana ini? Aku ingin menolongnya!
+Dialogue: 0,0:10:17.14,0:10:20.02,Default,,0,0,0,,Aku ingin menolongnya!
+Dialogue: 0,0:10:23.31,0:10:24.31,Default,,0,0,0,,Ariadne!
+Dialogue: 0,0:10:24.73,0:10:27.48,Default,,0,0,0,,Lindungilah orang yang aku beri dukungan!
+Dialogue: 0,0:10:27.48,0:10:29.73,Default,,0,0,0,,Tuan Rival, akan kuberi dukungan!
+Dialogue: 0,0:10:35.57,0:10:38.12,Default,,0,0,0,,Pertahanan Dukungan\Ntak akan cukup menahannya.
+Dialogue: 0,0:10:38.12,0:10:40.33,Default,,0,0,0,,Ayolah, aku mohon!
+Dialogue: 0,0:10:42.75,0:10:44.65,Default,,0,0,0,,Namaku adalah Ariadne.
+Dialogue: 0,0:10:45.21,0:10:48.52,Default,,0,0,0,,Akan kuberikan berkah pada mereka
+Dialogue: 0,0:10:49.04,0:10:50.50,Default,,0,0,0,,yang mengikutiku.
+Dialogue: 0,0:11:10.11,0:11:11.44,Default,,0,0,0,,Sekarang waktunya!
+Dialogue: 0,0:11:11.44,0:11:12.61,Default,,0,0,0,,Kita habisi dia!
+Dialogue: 0,0:11:12.61,0:11:14.61,Default,,0,0,0,,Pelepasan Semangat Tempur, Soul Blink!
+Dialogue: 0,0:11:14.61,0:11:17.11,Default,,0,0,0,,Pelepasan Semangat Tempur, Fortune Roll!
+Dialogue: 0,0:11:21.58,0:11:25.37,Default,,0,0,0,,Gugurlah seperti bunga, Blossom Blade!
+Dialogue: 0,0:11:44.10,0:11:45.33,Default,,0,0,0,,Berhasil.
+Dialogue: 0,0:11:49.44,0:11:53.03,Default,,0,0,0,,Saat kamu ingin menyelamatkan seseorang,
+Dialogue: 0,0:11:53.03,0:11:55.27,Default,,0,0,0,,aku akan menjawab keinginanmu,
+Dialogue: 0,0:11:55.82,0:11:58.03,Default,,0,0,0,,wahai Garda Belakang yang teguh.
+Dialogue: 0,0:11:58.99,0:12:01.47,Default,,0,0,0,,Coba tebak, siapa namaku?
+Dialogue: 0,0:12:01.47,0:12:03.99,Default,,0,0,0,,Petunjuknya dimulai dari "Ma".
+Dialogue: 0,0:12:05.54,0:12:08.31,Default,,0,0,0,,Giliranku sudah selesai.
+Dialogue: 0,0:12:09.00,0:12:10.51,Default,,0,0,0,,Silakan.
+Dialogue: 0,0:12:10.51,0:12:12.00,Default,,0,0,0,,Pakailah ini.
+Dialogue: 0,0:12:12.00,0:12:14.00,Default,,0,0,0,,Hei, tolong bantu di sini.
+Dialogue: 0,0:12:15.42,0:12:19.55,Default,,0,0,0,,Harpy ini juga harus kita serahkan\Nke peternakan monster.
+Dialogue: 0,0:12:19.55,0:12:21.55,Default,,0,0,0,,Ini hasil tangkapan kita.
+Dialogue: 0,0:12:22.02,0:12:23.44,Default,,0,0,0,,Apa ini?
+Dialogue: 0,0:12:23.44,0:12:26.24,Default,,0,0,0,,Batu sihir yang drop dari monster bernama.
+Dialogue: 0,0:12:26.24,0:12:28.25,Default,,0,0,0,,Efeknya masih belum diketahui.
+Dialogue: 0,0:12:28.98,0:12:32.69,Default,,0,0,0,,Seingatku ada gulungan identifikasi\Nyang didapat dari kotak hitam.
+Dialogue: 0,0:12:38.45,0:12:40.41,Default,,0,0,0,,Batu Kebingungan?
+Dialogue: 0,0:12:40.41,0:12:44.08,Default,,0,0,0,,Berarti efek khususnya\Nbisa membuat kebingungan.
+Dialogue: 0,0:12:44.54,0:12:46.24,Default,,0,0,0,,Sepertinya begitu.
+Dialogue: 0,0:12:46.24,0:12:49.03,Default,,0,0,0,,Kalau tadi dipakai musuh,\Nkita pasti saling menyerang.
+Dialogue: 0,0:12:49.03,0:12:51.80,Default,,0,0,0,,Untung selesai duluan sebelum mereka pakai.
+Dialogue: 0,0:12:56.30,0:12:57.73,Default,,0,0,0,,Tuan Rival.
+Dialogue: 0,0:12:59.09,0:13:00.76,Default,,0,0,0,,Apa ada yang terluka?
+Dialogue: 0,0:13:00.76,0:13:02.01,Default,,0,0,0,,Tidak ada.
+Dialogue: 0,0:13:02.01,0:13:04.41,Default,,0,0,0,,Kamu memang hebat, ya.
+Dialogue: 0,0:13:04.41,0:13:07.43,Default,,0,0,0,,Sekarang aku malah jadi pihak yang ditolong.
+Dialogue: 0,0:13:07.98,0:13:10.69,Default,,0,0,0,,Kalau tadi kamu tak melindungiku\Ndari sinar panas,
+Dialogue: 0,0:13:10.69,0:13:13.23,Default,,0,0,0,,aku pasti sudah gosong.
+Dialogue: 0,0:13:14.19,0:13:16.01,Default,,0,0,0,,Yang jelas, terima kasih.
+Dialogue: 0,0:13:19.86,0:13:21.24,Default,,0,0,0,,Arihito.
+Dialogue: 0,0:13:22.07,0:13:24.45,Default,,0,0,0,,Lagi-lagi kamu dapat tangkapan besar.
+Dialogue: 0,0:13:24.45,0:13:27.87,Default,,0,0,0,,Melissa, Pak Rikerton,\Nsyukurlah kalian baik-baik saja.
+Dialogue: 0,0:13:27.87,0:13:33.03,Default,,0,0,0,,Meski yang bisa kulakukan hanya mengalahkan\Nmonster yang muncul di sekitar toko.
+Dialogue: 0,0:13:33.03,0:13:36.09,Default,,0,0,0,,Apa aku boleh memotong\Nmonster bernama yang kamu dapat?
+Dialogue: 0,0:13:36.09,0:13:38.80,Default,,0,0,0,,Oh, silakan.
+Dialogue: 0,0:13:42.34,0:13:45.33,Default,,0,0,0,,Leila, apa ada yang perlu dibantu?
+Dialogue: 0,0:13:45.33,0:13:47.35,Default,,0,0,0,,Tidak perlu repot-repot.
+Dialogue: 0,0:13:47.85,0:13:49.22,Default,,0,0,0,,Daripada itu, Arihito,
+Dialogue: 0,0:13:49.81,0:13:51.56,Default,,0,0,0,,kemampuan macam apa itu?
+Dialogue: 0,0:13:51.56,0:13:54.29,Default,,0,0,0,,Kamu bisa melakukan "pemanggilan"?
+Dialogue: 0,0:13:54.29,0:13:56.44,Default,,0,0,0,,Mungkin bisa dibilang begitu.
+Dialogue: 0,0:13:56.44,0:13:58.78,Default,,0,0,0,,Anggap saja itu kemampuan tipe pertahanan.
+Dialogue: 0,0:13:59.69,0:14:01.04,Default,,0,0,0,,Begitu, ya.
+Dialogue: 0,0:14:01.04,0:14:04.62,Default,,0,0,0,,Kalau memang rahasia party,\Naku tak akan menanyakannya lebih jauh.
+Dialogue: 0,0:14:04.92,0:14:06.47,Default,,0,0,0,,Terima kasih.
+Dialogue: 0,0:14:10.95,0:14:12.32,Default,,0,0,0,,Kamu tidak apa-apa?
+Dialogue: 0,0:14:13.29,0:14:15.29,Default,,0,0,0,,Kelihatannya kamu tidak terluka.
+Dialogue: 0,0:14:15.29,0:14:20.33,Default,,0,0,0,,Oh, abang yang waktu itu beli item.
+Dialogue: 0,0:14:20.84,0:14:22.97,Default,,0,0,0,,Biar aku bantu bereskan.
+Dialogue: 0,0:14:23.47,0:14:25.93,Default,,0,0,0,,Tidak apa-apa, terima kasih.
+Dialogue: 0,0:14:25.93,0:14:27.97,Default,,0,0,0,,Awalnya aku pun
+Dialogue: 0,0:14:27.97,0:14:32.03,Default,,0,0,0,,ingin menaikkan level\Ndan menguasai beberapa kemampuan.
+Dialogue: 0,0:14:32.03,0:14:36.56,Default,,0,0,0,,Tapi, di labirin pertama pun\Naku tak bisa menjelajah dengan baik.
+Dialogue: 0,0:14:36.56,0:14:39.32,Default,,0,0,0,,Setidaknya aku ingin\Nlakukan yang bisa kulakukan,
+Dialogue: 0,0:14:39.32,0:14:43.03,Default,,0,0,0,,jadi aku menjual senjata\Ndengan harga murah ke para pemula.
+Dialogue: 0,0:14:44.71,0:14:47.28,Default,,0,0,0,,Tapi itu pun sudah berakhir.
+Dialogue: 0,0:14:47.28,0:14:49.49,Default,,0,0,0,,Aku sudah tak punya apa-apa lagi.
+Dialogue: 0,0:14:52.04,0:14:53.64,Default,,0,0,0,,Kalau berkenan,
+Dialogue: 0,0:14:53.64,0:14:57.23,Default,,0,0,0,,apa kamu mau menjadi\Npedagang eksklusif party kami?
+Dialogue: 0,0:14:58.00,0:15:00.71,Default,,0,0,0,,Dengan membentuk party\Ndan saling membantu,
+Dialogue: 0,0:15:00.71,0:15:03.65,Default,,0,0,0,,kelas pekerjaan apa pun\Nbisa naik ke distrik atas.
+Dialogue: 0,0:15:03.65,0:15:05.49,Default,,0,0,0,,Anggotaku juga bertambah,
+Dialogue: 0,0:15:05.49,0:15:08.93,Default,,0,0,0,,jadi aku ingin orang yang bisa\Nbantu beli dan identifikasi item.
+Dialogue: 0,0:15:09.51,0:15:11.93,Default,,0,0,0,,Tapi, aku masih level 2.
+Dialogue: 0,0:15:11.93,0:15:14.18,Default,,0,0,0,,Aku juga masih level 2.
+Dialogue: 0,0:15:14.60,0:15:16.83,Default,,0,0,0,,Ayo kita sama-sama menjadi kuat.
+Dialogue: 0,0:15:16.83,0:15:20.27,Default,,0,0,0,,Bersama Arihito pasti akan menyenangkan.
+Dialogue: 0,0:15:20.67,0:15:25.71,Default,,0,0,0,,Tapi, kamu yakin dengan orang sepertiku?
+Dialogue: 0,0:15:27.82,0:15:29.70,Default,,0,0,0,,Aku Atobe Arihito.
+Dialogue: 0,0:15:31.96,0:15:35.75,Default,,0,0,0,,Aku Shinonogi Madoka, mohon bantuannya.
+Dialogue: 0,0:15:39.17,0:15:43.55,Default,,0,0,0,,Saya ucapkan terima kasih banyak\Ntelah menyelamatkan Distrik 8 ini.
+Dialogue: 0,0:15:43.55,0:15:46.04,Default,,0,0,0,,Syukurlah kita bisa melewatinya dengan aman.
+Dialogue: 0,0:15:46.04,0:15:50.39,Default,,0,0,0,,Aku harap orang-orang yang terluka\Nbisa pulih secepatnya.
+Dialogue: 0,0:15:50.39,0:15:54.02,Default,,0,0,0,,Terima kasih atas kata-kata hangatnya.
+Dialogue: 0,0:15:54.02,0:15:56.35,Default,,0,0,0,,Kalau begitu, ini lisensinya.
+Dialogue: 0,0:15:56.35,0:15:58.31,Default,,0,0,0,,Akan saya periksa.
+Dialogue: 0,0:16:00.98,0:16:02.65,Default,,0,0,0,,Oh, sudah kuduga.
+Dialogue: 0,0:16:02.65,0:16:04.52,Default,,0,0,0,,Ada apa?
+Dialogue: 0,0:16:04.52,0:16:07.64,Default,,0,0,0,,Karena Tuan Atobe telah memberikan\Nkontribusi yang sangat besar,
+Dialogue: 0,0:16:07.64,0:16:12.03,Default,,0,0,0,,Guild telah memasukkan Anda\Nke jajaran Distrik 7.
+Dialogue: 0,0:16:12.99,0:16:14.91,Default,,0,0,0,,Maksudnya aku naik tingkat?
+Dialogue: 0,0:16:14.91,0:16:17.96,Default,,0,0,0,,Ya, saya rasa itu hal yang wajar.
+Dialogue: 0,0:16:17.96,0:16:21.38,Default,,0,0,0,,Tapi, rasanya aneh kalau tanpa ujian.
+Dialogue: 0,0:16:21.38,0:16:26.05,Default,,0,0,0,,Aku ingin menjalani ujian bersama Polaris\Nyang satu penginapan denganku.
+Dialogue: 0,0:16:26.05,0:16:27.93,Default,,0,0,0,,Mengenai mereka,
+Dialogue: 0,0:16:27.93,0:16:31.89,Default,,0,0,0,,pagi-pagi sekali sudah mengikuti ujian\Ndi Hutan Panggilan.
+Dialogue: 0,0:16:31.89,0:16:34.81,Default,,0,0,0,,Pantas saja tidak kelihatan.
+Dialogue: 0,0:16:34.81,0:16:38.27,Default,,0,0,0,,Apakah ujiannya bisa\Nmemakan waktu berhari-hari?
+Dialogue: 0,0:16:38.27,0:16:39.44,Default,,0,0,0,,Benar.
+Dialogue: 0,0:16:39.44,0:16:43.69,Default,,0,0,0,,Di Distrik 7,\Nujiannya harus berkemah di dalam labirin,
+Dialogue: 0,0:16:43.69,0:16:45.99,Default,,0,0,0,,jadi sekalian untuk berlatih.
+Dialogue: 0,0:16:45.99,0:16:49.70,Default,,0,0,0,,Menghadapi monster di malam hari\Njuga termasuk ujian.
+Dialogue: 0,0:16:50.16,0:16:52.49,Default,,0,0,0,,Kelihatannya bisa jadi latihan yang bagus.
+Dialogue: 0,0:16:52.49,0:16:54.99,Default,,0,0,0,,Kalau teman-temanku setuju,
+Dialogue: 0,0:16:54.99,0:16:57.25,Default,,0,0,0,,apa kami boleh mengikuti ujian?
+Dialogue: 0,0:16:57.25,0:17:01.46,Default,,0,0,0,,Kalau itu yang diinginkan,\Nnanti saya urus prosedurnya.
+Dialogue: 0,0:17:03.50,0:17:06.41,Default,,0,0,0,,Laporan hasil pemotongan\Nmonsternya sudah tiba.
+Dialogue: 0,0:17:07.59,0:17:08.88,Default,,0,0,0,,Coba lihat.
+Dialogue: 0,0:17:09.84,0:17:11.59,Default,,0,0,0,,Praktis juga, ya.
+Dialogue: 0,0:17:11.59,0:17:14.76,Default,,0,0,0,,Karena aku terdaftar di serikat pedagang,
+Dialogue: 0,0:17:14.76,0:17:18.64,Default,,0,0,0,,aku bisa menghubungi toko-toko\Ndi Distrik 8 melalui lisensi.
+Dialogue: 0,0:17:18.64,0:17:21.14,Default,,0,0,0,,Keistimewaan seorang pedagang, ya.
+Dialogue: 0,0:17:21.14,0:17:23.98,Default,,0,0,0,,Aku juga bisa memberikan\Nperbandingan harga material.
+Dialogue: 0,0:17:23.98,0:17:27.57,Default,,0,0,0,,Jadi tidak perlu mampir\Nke toko satu per satu, ya.
+Dialogue: 0,0:17:30.15,0:17:32.49,Default,,0,0,0,,Elitia, ada apa?
+Dialogue: 0,0:17:32.93,0:17:36.83,Default,,0,0,0,,Arihito, kamu sudah menerima\Nhasil kita di guild, kan?
+Dialogue: 0,0:17:36.83,0:17:38.04,Default,,0,0,0,,Ya.
+Dialogue: 0,0:17:38.04,0:17:39.31,Default,,0,0,0,,Bagaimana hasilnya?
+Dialogue: 0,0:17:39.31,0:17:41.50,Default,,0,0,0,,Karena poin kontribusinya sangat tinggi,
+Dialogue: 0,0:17:41.50,0:17:44.29,Default,,0,0,0,,kita bisa naik ke Distrik 7 tanpa ujian.
+Dialogue: 0,0:17:45.84,0:17:48.46,Default,,0,0,0,,Tapi, aku merasa tetap harus ikut ujian.
+Dialogue: 0,0:17:48.46,0:17:50.84,Default,,0,0,0,,Bisa jadi latihan berkemah juga.
+Dialogue: 0,0:17:50.84,0:17:52.51,Default,,0,0,0,,Apa maksudmu?
+Dialogue: 0,0:17:52.51,0:17:54.43,Default,,0,0,0,,Kenapa harus ikut ujian?
+Dialogue: 0,0:17:54.43,0:17:56.29,Default,,0,0,0,,Eh? Soalnya...
+Dialogue: 0,0:17:56.29,0:18:00.10,Default,,0,0,0,,Aku rasa lebih baik melakukan\Nyang bisa kita lakukan di Distrik 8,
+Dialogue: 0,0:18:00.10,0:18:01.64,Default,,0,0,0,,sebelum naik ke atas.
+Dialogue: 0,0:18:01.64,0:18:05.03,Default,,0,0,0,,Aku tidak setuju kalau terlalu santai begini.
+Dialogue: 0,0:18:07.44,0:18:09.05,Default,,0,0,0,,Aku mau istirahat duluan.
+Dialogue: 0,0:18:13.78,0:18:15.78,Default,,0,0,0,,Menurutku bagus saja, sih.
+Dialogue: 0,0:18:15.78,0:18:18.40,Default,,0,0,0,,Mengikuti ujian sekalian latihan.
+Dialogue: 0,0:18:18.40,0:18:22.12,Default,,0,0,0,,Sepertinya Eli punya alasan tersendiri.
+Dialogue: 0,0:18:22.66,0:18:26.84,Default,,0,0,0,,Kita biarkan dia istirahat dulu,\Nbaru nanti dibicarakan.
+Dialogue: 0,0:18:27.88,0:18:29.55,Default,,0,0,0,,Benar.
+Dialogue: 0,0:18:34.84,0:18:37.79,Default,,0,0,0,,Theresia, kamu sudah bisa istirahat sekarang.
+Dialogue: 0,0:18:39.31,0:18:42.49,Default,,0,0,0,,Maaf sudah membuatmu khawatir.
+Dialogue: 0,0:18:43.93,0:18:46.32,Default,,0,0,0,,Wajar kalau kami semua sampai terbunuh.
+Dialogue: 0,0:18:46.81,0:18:49.69,Default,,0,0,0,,Sebagai pemimpin,\Naku harus lebih bisa diandalkan.
+Dialogue: 0,0:18:49.69,0:18:50.98,Default,,0,0,0,,Atobe.
+Dialogue: 0,0:18:50.98,0:18:51.69,Default,,0,0,0,,Iya?
+Dialogue: 0,0:18:52.24,0:18:53.78,Default,,0,0,0,,Belum tidur?
+Dialogue: 0,0:18:53.78,0:18:56.61,Default,,0,0,0,,Aku kepikiran ingin minum teh dulu.
+Dialogue: 0,0:18:56.61,0:18:59.28,Default,,0,0,0,,Atobe dan Theresia mau?
+Dialogue: 0,0:18:59.28,0:19:01.41,Default,,0,0,0,,Ya sudah, sekalian saja.
+Dialogue: 0,0:19:01.41,0:19:04.54,Default,,0,0,0,,Tidak usah, kamu duduk saja.
+Dialogue: 0,0:19:04.54,0:19:05.62,Default,,0,0,0,,Tapi,
+Dialogue: 0,0:19:05.62,0:19:08.13,Default,,0,0,0,,kenapa tidak minta tolong pelayan saja?
+Dialogue: 0,0:19:08.13,0:19:10.15,Default,,0,0,0,,Jangan.
+Dialogue: 0,0:19:10.15,0:19:14.13,Default,,0,0,0,,Eng, aku yang menggantikan pelayan.
+Dialogue: 0,0:19:17.14,0:19:18.76,Default,,0,0,0,,Ma-Maksudku...
+Dialogue: 0,0:19:18.76,0:19:21.52,Default,,0,0,0,,Berkatmu, hari ini kita semua selamat.
+Dialogue: 0,0:19:21.52,0:19:24.85,Default,,0,0,0,,Selain itu, aku belum pernah minta maaf\Nkarena dulu sering memaksa
+Dialogue: 0,0:19:24.85,0:19:26.85,Default,,0,0,0,,saat kita masih satu kantor.
+Dialogue: 0,0:19:26.85,0:19:29.73,Default,,0,0,0,,Pokoknya aku belum tenang\Nkalau belum berterima kasih.
+Dialogue: 0,0:19:29.73,0:19:32.32,Default,,0,0,0,,Dengan cara jadi pelayan?
+Dialogue: 0,0:19:32.32,0:19:35.86,Default,,0,0,0,,Tu-Tuan, saya ambilkan teh,
+Dialogue: 0,0:19:35.86,0:19:37.88,Default,,0,0,0,,jadi mohon tunggu sebentar.
+Dialogue: 0,0:19:41.16,0:19:43.41,Default,,0,0,0,,Kita periksa kemampuanmu saja, Theresia.
+Dialogue: 0,0:19:45.37,0:19:48.67,Default,,0,0,0,,{\pos(960,1057)}Sebaiknya kita ambil Double Throw\Ndan Assault Hit.
+Dialogue: 0,0:19:48.67,0:19:50.63,Default,,0,0,0,,Shadow Step bisa dipakai untuk kabur
+Dialogue: 0,0:19:50.63,0:19:52.65,Default,,0,0,0,,setelah pakai Assault Hit.
+Dialogue: 0,0:19:52.65,0:19:54.17,Default,,0,0,0,,Apa bisa kuserahkan membuka kunci
+Dialogue: 0,0:19:54.17,0:19:55.84,Default,,0,0,0,,dan mematikan jebakan padamu?
+Dialogue: 0,0:19:57.13,0:19:58.40,Default,,0,0,0,,Terima kasih.
+Dialogue: 0,0:19:58.40,0:20:02.06,Default,,0,0,0,,Kita ambil Teknik Jari satu dan dua.
+Dialogue: 0,0:20:02.06,0:20:04.80,Default,,0,0,0,,Baiklah, selanjutnya aku.
+Dialogue: 0,0:20:06.23,0:20:09.31,Default,,0,0,0,,Kemampuan yang aku inginkan akhirnya muncul.
+Dialogue: 0,0:20:14.83,0:20:16.96,Default,,0,0,0,,Komandan Belakang?
+Dialogue: 0,0:20:16.96,0:20:19.77,Default,,0,0,0,,Ini bisa menutupi kelemahanku,
+Dialogue: 0,0:20:19.77,0:20:23.44,Default,,0,0,0,,tapi untuk jaga-jaga,\Naku ingin ambil Assist Charge.
+Dialogue: 0,0:20:23.44,0:20:27.37,Default,,0,0,0,,Sinergi Dukungan juga sepertinya\Nbisa meningkatkan serangan party.
+Dialogue: 0,0:20:29.08,0:20:31.52,Default,,0,0,0,,Ambil Komandan Belakang?
+Dialogue: 0,0:20:33.13,0:20:34.89,Default,,0,0,0,,Baiklah.
+Dialogue: 0,0:20:34.89,0:20:37.37,Default,,0,0,0,,Meski bukan tugas utama garda belakang,
+Dialogue: 0,0:20:37.37,0:20:39.55,Default,,0,0,0,,suatu saat aku memang ingin mengambilnya.
+Dialogue: 0,0:20:40.84,0:20:43.31,Default,,0,0,0,,Maaf menunggu, Tuan.
+Dialogue: 0,0:20:48.23,0:20:51.94,Default,,0,0,0,,I-Ini yang dimaksud menggantikan pelayan?
+Dialogue: 0,0:20:51.94,0:20:53.82,Default,,0,0,0,,Pakaiannya aku pinjam.
+Dialogue: 0,0:20:53.82,0:20:56.77,Default,,0,0,0,,Aku pikir kamu akan menyukainya.
+Dialogue: 0,0:20:57.28,0:20:58.40,Default,,0,0,0,,Jelek, ya?
+Dialogue: 0,0:20:58.40,0:21:00.24,Default,,0,0,0,,Ti-Tidak.
+Dialogue: 0,0:21:00.24,0:21:03.20,Default,,0,0,0,,Eng, aku hanya tak tahu harus berkata apa.
+Dialogue: 0,0:21:03.20,0:21:06.91,Default,,0,0,0,,Tapi, aku bisa pastikan pakaiannya cocok.
+Dialogue: 0,0:21:06.91,0:21:09.50,Default,,0,0,0,,Begitu? Syukurlah.
+Dialogue: 0,0:21:09.50,0:21:12.41,Default,,0,0,0,,Tak kusangka akan seperti ini.
+Dialogue: 0,0:21:12.41,0:21:13.88,Default,,0,0,0,,Oh, iya.
+Dialogue: 0,0:21:13.88,0:21:16.80,Default,,0,0,0,,Igarashi, bisa coba membelakangiku?
+Dialogue: 0,0:21:16.80,0:21:19.01,Default,,0,0,0,,Eh? Kenapa?
+Dialogue: 0,0:21:19.01,0:21:20.26,Default,,0,0,0,,Seperti ini?
+Dialogue: 0,0:21:20.26,0:21:23.64,Default,,0,0,0,,Aku ingin coba kemampuan\Nyang baru saja kuambil.
+Dialogue: 0,0:21:25.39,0:21:27.01,Default,,0,0,0,,Assist Charge.
+Dialogue: 0,0:21:32.52,0:21:34.77,Default,,0,0,0,,Rasa lelahku terasa berkurang.
+Dialogue: 0,0:21:34.77,0:21:36.65,Default,,0,0,0,,Ini menggunakan mana milikku,
+Dialogue: 0,0:21:36.65,0:21:39.52,Default,,0,0,0,,untuk memulihkan mana garda depan.
+Dialogue: 0,0:21:39.52,0:21:43.66,Default,,0,0,0,,Aku jadi bisa mengisi mana-mu\Nsaat habis karena Blink Step.
+Dialogue: 0,0:21:43.66,0:21:46.95,Default,,0,0,0,,Kamu memilih kemampuan\Nsampai memikirkan sejauh itu untukku?
+Dialogue: 0,0:21:46.95,0:21:48.83,Default,,0,0,0,,Ya, seperti itulah.
+Dialogue: 0,0:21:48.83,0:21:52.54,Default,,0,0,0,,Dasar, padahal aku\Nbelum berterima kasih padamu.
+Dialogue: 0,0:21:52.54,0:21:55.21,Default,,0,0,0,,Kamu benar-benar susah menerima balas budi.
+Dialogue: 0,0:21:57.50,0:21:59.55,Default,,0,0,0,,Kita harus berjuang sama-sama.
+Dialogue: 0,0:22:01.73,0:22:06.01,Default,,0,0,0,,Theresia, kamu lebih mengerti Igarashi\Ndaripada aku?

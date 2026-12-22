@@ -1,0 +1,406 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:06:01.09,0:06:06.30,5-normal,,0,0,0,,{\pos(1638,605)\fs80\b1\bord4\c&H1C1C1C&\3c&HFFFFFF&\fad(450,0)}Hatsume no Tsubone
+Dialogue: 0,0:06:07.05,0:06:13.68,5-normal,,0,0,0,,{\pos(1640,866)\fs80\b1\bord4\c&H1C1C1C&\3c&HFFFFFF&\fad(450,0)}Mochizuki\NChiyome
+Dialogue: 0,0:06:14.43,0:06:16.68,5-normal,,0,0,0,,{\pos(1732,715)\fs80\b1\bord4\c&H1C1C1C&\3c&HFFFFFF&\fad(210,0)}Hattori Hanzo
+Dialogue: 0,0:06:15.06,0:06:16.68,4-normal,,0,0,0,,{\fs80\b1\bord4\c&H1C1C1C&\3c&HFFFFFF&\fad(210,0)\pos(299,804)}Ishikawa Goemon
+Dialogue: 0,0:06:29.11,0:06:31.49,5-normal,,0,0,0,,{\fs80\b1\bord4\c&H1C1C1C&\3c&HFFFFFF&\fad(210,0)\pos(1701.4,716)}Kirigakure Saizo
+Dialogue: 0,0:06:29.74,0:06:31.49,5-normal,,0,0,0,,{\fs80\b1\bord4\c&H1C1C1C&\3c&HFFFFFF&\fad(210,0)\pos(185.6,833)}Fuma Kotaro
+Dialogue: 0,0:06:36.83,0:06:38.84,5-normal,,0,0,0,,{\pos(1642,724)\fs80\b1\bord4\c&H1C1C1C&\3c&HFFFFFF&\fad(450,0)}Sarutobi Sasuke
+Dialogue: 0,0:06:50.47,0:06:52.47,4-normal,,0,0,0,,{\pos(1152,540)\fs100\b1\bord0\c&HEEEEEE&}A wanderer
+Dialogue: 0,0:10:35.44,0:10:36.94,4-normal,,0,0,0,,{\pos(1182,540)\fs100\b1\bord0\c&HEEEEEE&}A Japanese
+Dialogue: 0,0:11:53.98,0:11:58.98,5-normal,,0,0,0,,{\pos(960,390)\fs70\b1\bord0\c&HFEFEFF&}Episode 7
+Dialogue: 0,0:11:53.98,0:11:58.98,5-normal,,0,0,0,,{\pos(960,690)\fs80\b1\bord0\c&HFEFEFF&}Spirit of a Man Blooms in the Ninja Village
+Dialogue: 0,0:21:17.33,0:21:22.67,4-normal,,0,0,0,,{\pos(1245,733)\fs80\bord3\b1\c&H1F1719&\3c&HD9D9D9&}Great Fobnach Kingdom\NTagent
+Dialogue: 0,0:23:39.93,0:23:44.94,5-normal,,0,0,0,,{\pos(960,395)\fs70\b1\bord0\c&HFEFEFF&}Next Episode
+Dialogue: 0,0:23:39.93,0:23:44.94,5-normal,,0,0,0,,{\pos(960,690)\fs80\b1\bord0\c&HFEFEFF&}O Sound of the Waves, Hear the Grief of a Female Ninja
+Dialogue: 0,0:23:44.94,0:23:49.94,4-normal,,0,0,0,,{\fs70\bord3\b1\c&H8B00B9&\3c&HDAF0F4&\pos(280.998,298.001)}#PontaIs\NWanderingAgain
+Dialogue: 0,0:23:44.94,0:23:49.94,6-normal,,0,0,0,,{\fs70\bord3\b1\c&H8B00B9&\3c&HDAF0F4&\pos(1638.665,250)}A full-blown party\Nof eating and drinking
+Dialogue: 0,0:00:00.94,0:00:03.48,dialogue,,0,0,0,,I apologize for interrupting.
+Dialogue: 0,0:00:03.48,0:00:06.49,dialogue,,0,0,0,,Are you Sir Arc?
+Dialogue: 0,0:00:08.24,0:00:10.64,dialogue,,0,0,0,,Oh, it's Sir Goemon!
+Dialogue: 0,0:00:10.64,0:00:11.74,dialogue,,0,0,0,,And who?!
+Dialogue: 0,0:00:13.58,0:00:17.72,dialogue,,0,0,0,,Since he has animal ears, maybe he's\Nthe same species as Lady Chiyome?
+Dialogue: 0,0:00:17.72,0:00:21.30,dialogue,,0,0,0,,He looks like some kind of elder.
+Dialogue: 0,0:00:21.30,0:00:27.68,dialogue,,0,0,0,,Dragon Lord, we've successfully\Nestablished our new village.
+Dialogue: 0,0:00:27.68,0:00:31.39,dialogue,,0,0,0,,On behalf of our clan, I would like\Nto express my deepest gratitude.
+Dialogue: 0,0:00:31.95,0:00:34.76,dialogue,,0,0,0,,There's no need to thank me.
+Dialogue: 0,0:00:35.28,0:00:38.43,dialogue,,0,0,0,,Pleased to meet you, Sir Arc.
+Dialogue: 0,0:00:38.43,0:00:42.06,dialogue,,0,0,0,,Oh no!\NMy skeleton is totally exposed right now!
+Dialogue: 0,0:00:43.65,0:00:47.94,dialogue,,0,0,0,,I'm the 22nd Hanzo,\Nthe leader of the Jinshin clan.
+Dialogue: 0,0:00:47.94,0:00:51.32,dialogue,,0,0,0,,I've heard about your appearance\Nfrom Chiyome already.
+Dialogue: 0,0:00:51.32,0:00:56.58,dialogue,,0,0,0,,I'm sorry, I had to tell him\Nto explain the situation.
+Dialogue: 0,0:00:56.58,0:00:59.83,dialogue,,0,0,0,,No, I'm grateful to you, Lady Chiyome.
+Dialogue: 0,0:00:59.83,0:01:02.61,dialogue,,0,0,0,,It's been a while, my friend.
+Dialogue: 0,0:01:02.61,0:01:03.96,dialogue,,0,0,0,,Same here, Sir Goemon.
+Dialogue: 0,0:01:07.10,0:01:09.63,dialogue,,0,0,0,,Sir Arc and Lady Ariane.
+Dialogue: 0,0:01:09.63,0:01:13.48,dialogue,,0,0,0,,We are greatly indebted to both of you.
+Dialogue: 0,0:01:13.48,0:01:16.88,dialogue,,0,0,0,,I offer you my deepest gratitude\Non behalf of the Jinshin clan.
+Dialogue: 0,0:01:16.88,0:01:20.73,dialogue,,0,0,0,,You're welcome.\NWe were helped by Chiyome a lot as well.
+Dialogue: 0,0:01:21.52,0:01:25.36,dialogue,,0,0,0,,We helped her because she's our friend.
+Dialogue: 0,0:01:25.84,0:01:28.75,dialogue,,0,0,0,,We're going to hold\Na festival to celebrate
+Dialogue: 0,0:01:28.75,0:01:30.97,dialogue,,0,0,0,,the foundation of our\Nnew village in this land.
+Dialogue: 0,0:01:30.97,0:01:35.30,dialogue,,0,0,0,,I invite both of you as a thank-you.\NHow about it?
+Dialogue: 0,0:01:35.30,0:01:38.99,dialogue,,0,0,0,,Huh?!\NThat means a ninja village?!
+Dialogue: 0,0:01:39.62,0:01:45.50,dialogue,,0,0,0,,♪Hold love, dreams, and burning romance\Nclose to your heart♪
+Dialogue: 0,0:01:56.01,0:02:00.89,dialogue,,0,0,0,,♪When the morning sun rises,\Na new day begins once more♪
+Dialogue: 0,0:02:00.89,0:02:05.44,dialogue,,0,0,0,,♪Though I walk along beautiful country roads,\NI always come upon wicked deeds♪
+Dialogue: 0,0:02:05.44,0:02:10.53,dialogue,,0,0,0,,♪How could I ever allow the tears of\Nthe innocent to go unanswered?♪
+Dialogue: 0,0:02:10.53,0:02:16.03,dialogue,,0,0,0,,♪Until I unleash the power\Noverflowing in these hands♪
+Dialogue: 0,0:02:16.38,0:02:19.66,dialogue,,0,0,0,,Iga, Koga, Fuma...\NEven fictional ninjas!
+Dialogue: 0,0:02:19.92,0:02:23.08,dialogue,,0,0,0,,Is the Great Founder Japanese?
+Dialogue: 0,0:02:24.09,0:02:26.17,dialogue,,0,0,0,,Sarutobi Sasuke!
+Dialogue: 0,0:02:26.17,0:02:36.43,dialogue,,0,0,0,,♪Those who commit evil deserve no mercy♪
+Dialogue: 0,0:02:36.43,0:02:41.72,dialogue,,0,0,0,,♪That's right, my heart\Nis overflowing with dreams♪
+Dialogue: 0,0:02:41.72,0:02:46.77,dialogue,,0,0,0,,♪Come on, let's keep chasing it,\Ndown this endless road♪
+Dialogue: 0,0:02:46.77,0:02:51.36,dialogue,,0,0,0,,♪Wherever our wandering footsteps lead,♪
+Dialogue: 0,0:02:51.36,0:02:56.86,dialogue,,0,0,0,,♪let's make flowers of smiles bloom♪
+Dialogue: 0,0:02:56.86,0:03:01.62,dialogue,,0,0,0,,♪The journey goes on,\Nbeyond that distant sea♪
+Dialogue: 0,0:03:01.62,0:03:06.83,dialogue,,0,0,0,,♪Today, once again, I wander on,\Nwherever the wind may take me♪
+Dialogue: 0,0:03:10.77,0:03:13.01,dialogue,,0,0,0,,Hello there! This is Arc.
+Dialogue: 0,0:03:13.01,0:03:15.50,dialogue,,0,0,0,,I've finally arrived at\Na ninja village!
+Dialogue: 0,0:03:15.50,0:03:17.97,dialogue,,0,0,0,,I'm feeling so excited!
+Dialogue: 0,0:03:35.03,0:03:38.06,dialogue,,0,0,0,,All of this in a month?\NThat's incredible.
+Dialogue: 0,0:03:38.06,0:03:39.95,dialogue,,0,0,0,,Everyone's worked hard, after all.
+Dialogue: 0,0:03:55.71,0:03:59.69,dialogue,,0,0,0,,An elven village had\Na real fantasy vibe,
+Dialogue: 0,0:03:59.69,0:04:02.10,dialogue,,0,0,0,,but this place somehow felt\Nkind of ordinary...
+Dialogue: 0,0:04:02.10,0:04:04.16,dialogue,,0,0,0,,I'm leaving!
+Dialogue: 0,0:04:07.55,0:04:09.88,dialogue,,0,0,0,,...or so I thought, but look!\NA hidden door!
+Dialogue: 0,0:04:09.88,0:04:12.10,dialogue,,0,0,0,,As expected of a ninja village!
+Dialogue: 0,0:04:13.36,0:04:15.08,dialogue,,0,0,0,,- A kite.\N- Kite?
+Dialogue: 0,0:04:15.08,0:04:17.24,dialogue,,0,0,0,,It seems someone is playing.
+Dialogue: 0,0:04:17.24,0:04:18.99,dialogue,,0,0,0,,I often played that too\Nwhen I was a chi...
+Dialogue: 0,0:04:19.35,0:04:22.45,dialogue,,0,0,0,,Chiyome! Welcome back!
+Dialogue: 0,0:04:22.45,0:04:24.69,dialogue,,0,0,0,,You can ride that thing?
+Dialogue: 0,0:04:24.69,0:04:28.78,dialogue,,0,0,0,,It's been passed down through generations\Nsince the Great Founder Hanzo's time.
+Dialogue: 0,0:04:28.78,0:04:31.33,dialogue,,0,0,0,,I heard that it was originally a toy.
+Dialogue: 0,0:04:32.59,0:04:33.96,dialogue,,0,0,0,,Isn't that...
+Dialogue: 0,0:04:33.96,0:04:35.21,dialogue,,0,0,0,,Lady Chiyome!
+Dialogue: 0,0:04:35.21,0:04:38.55,dialogue,,0,0,0,,Welcome to our village,\Nour esteemed guests.
+Dialogue: 0,0:04:38.55,0:04:41.57,dialogue,,0,0,0,,As expected of a ninja!
+Dialogue: 0,0:04:41.57,0:04:42.97,dialogue,,0,0,0,,It's just as I imagined.
+Dialogue: 0,0:04:42.97,0:04:46.47,dialogue,,0,0,0,,That said, those actually\Noriginate from a manga.
+Dialogue: 0,0:04:46.47,0:04:49.98,dialogue,,0,0,0,,I read somewhere that ninjas weren't\Nactually wearing black clothes either.
+Dialogue: 0,0:04:50.78,0:04:53.26,dialogue,,0,0,0,,What is Sir Arc talking about?
+Dialogue: 0,0:04:53.26,0:04:56.15,dialogue,,0,0,0,,Don't mind it.\NHe gets like this sometimes.
+Dialogue: 0,0:05:02.37,0:05:04.53,dialogue,,0,0,0,,Are they the children of\Nthe Jinshin clan?
+Dialogue: 0,0:05:04.84,0:05:06.96,dialogue,,0,0,0,,Not all of them.
+Dialogue: 0,0:05:06.96,0:05:11.21,dialogue,,0,0,0,,Some of them were hunted by humans\Nand have nowhere to go.
+Dialogue: 0,0:05:11.21,0:05:12.73,dialogue,,0,0,0,,Just like me.
+Dialogue: 0,0:05:12.73,0:05:14.21,dialogue,,0,0,0,,You too?
+Dialogue: 0,0:05:14.87,0:05:15.79,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:05:16.25,0:05:19.67,dialogue,,0,0,0,,Our village was attacked by humans.
+Dialogue: 0,0:05:20.16,0:05:22.18,dialogue,,0,0,0,,So that's what happened.
+Dialogue: 0,0:05:25.57,0:05:29.68,dialogue,,0,0,0,,Are you the rumored knight\Nand the elven warrior?
+Dialogue: 0,0:05:29.68,0:05:31.25,dialogue,,0,0,0,,Who might she be?
+Dialogue: 0,0:05:31.25,0:05:33.52,dialogue,,0,0,0,,She's Tsubone, one of the Six Ninjas.
+Dialogue: 0,0:05:34.05,0:05:36.47,dialogue,,0,0,0,,Pleasure to meet you.\NMy name is Tsubone.
+Dialogue: 0,0:05:38.21,0:05:43.01,dialogue,,0,0,0,,I've heard the Six Ninjas are the most\Npowerful even among the Jinshin clan.
+Dialogue: 0,0:05:43.01,0:05:44.15,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:05:44.15,0:05:50.04,dialogue,,0,0,0,,The names are given to the most capable,\Npassed down from the Great Founder Hanzo.
+Dialogue: 0,0:05:50.04,0:05:53.45,dialogue,,0,0,0,,You have your own real name then?
+Dialogue: 0,0:05:53.45,0:05:55.54,dialogue,,0,0,0,,Yes, it's Mia.
+Dialogue: 0,0:05:55.54,0:05:58.09,dialogue,,0,0,0,,Tsubone... Tsubone...
+Dialogue: 0,0:05:58.09,0:06:00.30,dialogue,,0,0,0,,Oh! Hatsume no Tsubone!
+Dialogue: 0,0:06:01.05,0:06:04.06,dialogue,,0,0,0,,Hatsume no Tsubone is\NIshida Mitsunari's concubine,
+Dialogue: 0,0:06:04.06,0:06:06.30,dialogue,,0,0,0,,but she's actually an assassin sent by Ieyasu.
+Dialogue: 0,0:06:07.07,0:06:10.33,dialogue,,0,0,0,,Mochizuki Chiyome is the leader\Nof the wandering shrine maidens,
+Dialogue: 0,0:06:10.33,0:06:13.69,dialogue,,0,0,0,,but her true identity is\Na female spy for Takeda Shingen.
+Dialogue: 0,0:06:13.96,0:06:16.69,dialogue,,0,0,0,,Then, there's Hattori Hanzo and Ishikawa Goemon!
+Dialogue: 0,0:06:17.29,0:06:18.48,dialogue,,0,0,0,,Which means...
+Dialogue: 0,0:06:19.11,0:06:23.10,dialogue,,0,0,0,,Chiyome, since there are six of them,\Nthat means there are three others, right?
+Dialogue: 0,0:06:23.10,0:06:24.65,dialogue,,0,0,0,,Y-Yes.
+Dialogue: 0,0:06:24.65,0:06:26.30,dialogue,,0,0,0,,What are their names?
+Dialogue: 0,0:06:26.30,0:06:27.87,dialogue,,0,0,0,,Saizo and Kotaro.
+Dialogue: 0,0:06:28.17,0:06:31.50,dialogue,,0,0,0,,Kirigakure Saizo and Fuma Kotaro!
+Dialogue: 0,0:06:31.50,0:06:32.45,dialogue,,0,0,0,,And the last one is?
+Dialogue: 0,0:06:34.19,0:06:35.33,dialogue,,0,0,0,,Sasuke.
+Dialogue: 0,0:06:36.67,0:06:38.84,dialogue,,0,0,0,,Sarutobi Sasuke!
+Dialogue: 0,0:06:38.84,0:06:42.42,dialogue,,0,0,0,,Iga, Koga, Fuma...\NEven fictional ninjas!
+Dialogue: 0,0:06:42.42,0:06:45.47,dialogue,,0,0,0,,Who would pick names like that?\NIs the Great Founder Japanese?
+Dialogue: 0,0:06:45.47,0:06:47.93,dialogue,,0,0,0,,Or maybe a foreigner who loves ninjas?
+Dialogue: 0,0:06:47.93,0:06:50.47,dialogue,,0,0,0,,Anyway, the Great Founder Hanzo was...
+Dialogue: 0,0:06:52.47,0:06:53.82,dialogue,,0,0,0,,Sir Arc?
+Dialogue: 0,0:06:53.82,0:06:55.51,dialogue,,0,0,0,,Don't mind him.
+Dialogue: 0,0:06:55.51,0:06:58.61,dialogue,,0,0,0,,More importantly, Tsubone,\Nwhat about the rumors about us?
+Dialogue: 0,0:06:58.93,0:07:01.06,dialogue,,0,0,0,,Have you read this before?
+Dialogue: 0,0:07:01.97,0:07:03.80,dialogue,,0,0,0,,An elven warrior
+Dialogue: 0,0:07:03.80,0:07:06.75,dialogue,,0,0,0,,accidentally teams up with\Na human knight to defeat the Demon King.
+Dialogue: 0,0:07:06.75,0:07:08.12,dialogue,,0,0,0,,Accidentally?
+Dialogue: 0,0:07:08.12,0:07:09.44,dialogue,,0,0,0,,As the two, who are tasked
+Dialogue: 0,0:07:09.44,0:07:12.12,dialogue,,0,0,0,,by their respective lords with\Ndefeating the Demon King,
+Dialogue: 0,0:07:12.12,0:07:15.25,dialogue,,0,0,0,,compete against each other, and gradually\Ndevelop feelings for one another.
+Dialogue: 0,0:07:15.57,0:07:19.27,dialogue,,0,0,0,,An elf and a human...\NThe forbidden and unforgiven love.
+Dialogue: 0,0:07:19.27,0:07:22.25,dialogue,,0,0,0,,No, we are not like that.
+Dialogue: 0,0:07:22.50,0:07:26.81,dialogue,,0,0,0,,The elven warrior acts that way\Nat first, too.
+Dialogue: 0,0:07:26.81,0:07:29.01,dialogue,,0,0,0,,But at chapter three...
+Dialogue: 0,0:07:29.98,0:07:32.85,dialogue,,0,0,0,,The knight desperately\Nheals the elven warrior
+Dialogue: 0,0:07:32.85,0:07:34.97,dialogue,,0,0,0,,after getting poisoned by the enemy.
+Dialogue: 0,0:07:35.52,0:07:40.66,dialogue,,0,0,0,,After she woke up,\Nshe thanked the knight.
+Dialogue: 0,0:07:40.66,0:07:43.36,dialogue,,0,0,0,,And then during that night,\Nthey were...
+Dialogue: 0,0:07:48.36,0:07:50.09,dialogue,,0,0,0,,We are not like that at all!
+Dialogue: 0,0:07:50.09,0:07:51.77,dialogue,,0,0,0,,Don't project your own imagination\Nupon us!
+Dialogue: 0,0:07:51.77,0:07:53.62,dialogue,,0,0,0,,In the first place, Arc is a ske...
+Dialogue: 0,0:07:54.83,0:07:59.69,dialogue,,0,0,0,,Don't worry.\NI've heard about Arc from Chiyome.
+Dialogue: 0,0:07:59.69,0:08:01.21,dialogue,,0,0,0,,Then, what about this?
+Dialogue: 0,0:08:01.98,0:08:03.59,dialogue,,0,0,0,,"Flower and Bone."
+Dialogue: 0,0:08:03.59,0:08:08.09,dialogue,,0,0,0,,A love story between a man turned into\Na skeleton by a curse and a noblewoman.
+Dialogue: 0,0:08:08.09,0:08:12.36,dialogue,,0,0,0,,Appearance doesn't matter at all.\NWhat matters is the heart, right?
+Dialogue: 0,0:08:12.36,0:08:13.72,dialogue,,0,0,0,,Not that, either.
+Dialogue: 0,0:08:14.02,0:08:16.35,dialogue,,0,0,0,,Lady Tsubone, do you like books?
+Dialogue: 0,0:08:16.63,0:08:19.77,dialogue,,0,0,0,,Rather than books,\Nshe likes the outside world.
+Dialogue: 0,0:08:19.77,0:08:24.80,dialogue,,0,0,0,,Most of her duties are within the village,\Nso she longs to go outside.
+Dialogue: 0,0:08:25.93,0:08:30.22,dialogue,,0,0,0,,I asked my friends to bring me books\Nfrom outside when they came back.
+Dialogue: 0,0:08:30.22,0:08:31.84,dialogue,,0,0,0,,Lady Tsubone!
+Dialogue: 0,0:08:31.84,0:08:34.77,dialogue,,0,0,0,,Oh my, that's careless of me.\NI was in the middle of my work.
+Dialogue: 0,0:08:34.77,0:08:36.39,dialogue,,0,0,0,,I'll be going first.
+Dialogue: 0,0:08:36.39,0:08:38.91,dialogue,,0,0,0,,Please enjoy the festival.
+Dialogue: 0,0:08:38.91,0:08:40.87,dialogue,,0,0,0,,Yes, we'll do that.
+Dialogue: 0,0:08:41.91,0:08:44.75,dialogue,,0,0,0,,I wish Sasuke had come back.
+Dialogue: 0,0:08:44.75,0:08:47.26,dialogue,,0,0,0,,I wonder where he is\Nand what he is doing right now.
+Dialogue: 0,0:08:49.27,0:08:51.09,dialogue,,0,0,0,,What's wrong, Lady Chiyome?
+Dialogue: 0,0:08:51.09,0:08:53.39,dialogue,,0,0,0,,Ah, no. It's nothing.
+Dialogue: 0,0:09:10.20,0:09:12.85,dialogue,,0,0,0,,Oh, it's so lively!
+Dialogue: 0,0:09:12.85,0:09:13.57,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:09:13.57,0:09:17.28,dialogue,,0,0,0,,Hello, everyone!\NAre you enjoying the festival?
+Dialogue: 0,0:09:17.28,0:09:19.71,dialogue,,0,0,0,,Here's your liver and chicken skewer.
+Dialogue: 0,0:09:19.71,0:09:22.09,dialogue,,0,0,0,,Oh my, it looks tasty!
+Dialogue: 0,0:09:24.59,0:09:28.30,dialogue,,0,0,0,,It looks like you are having\Na great time too.
+Dialogue: 0,0:09:32.25,0:09:34.71,dialogue,,0,0,0,,You never change, huh?
+Dialogue: 0,0:09:34.71,0:09:37.19,dialogue,,0,0,0,,You never know what life\Nwill throw at you, after all.
+Dialogue: 0,0:09:37.19,0:09:38.97,dialogue,,0,0,0,,So enjoy yourself\Nwhen you've got the chance.
+Dialogue: 0,0:09:39.33,0:09:41.60,dialogue,,0,0,0,,Come on, Sir Knight.\NPlease eat this!
+Dialogue: 0,0:09:43.15,0:09:46.13,dialogue,,0,0,0,,Sir Knight? No need to hold back.
+Dialogue: 0,0:09:46.13,0:09:47.98,dialogue,,0,0,0,,I will just take your kindness.
+Dialogue: 0,0:09:47.98,0:09:50.52,dialogue,,0,0,0,,Are you a light drinker?
+Dialogue: 0,0:09:50.52,0:09:52.74,dialogue,,0,0,0,,No, that's not it.
+Dialogue: 0,0:09:52.74,0:09:55.24,dialogue,,0,0,0,,It must be tough for you, Arc.
+Dialogue: 0,0:09:55.24,0:09:56.46,dialogue,,0,0,0,,It's a tug-of-war!
+Dialogue: 0,0:09:56.46,0:09:58.12,dialogue,,0,0,0,,The tug-of-war is starting!
+Dialogue: 0,0:10:13.30,0:10:15.17,dialogue,,0,0,0,,What's tug-of-war?
+Dialogue: 0,0:10:15.17,0:10:17.43,dialogue,,0,0,0,,Basically, it's a test of strength.
+Dialogue: 0,0:10:17.43,0:10:22.15,dialogue,,0,0,0,,The winner is the one who pulls that rope\Nto drag the opponent into their territory.
+Dialogue: 0,0:10:22.15,0:10:23.77,dialogue,,0,0,0,,At the clan festival,
+Dialogue: 0,0:10:23.77,0:10:29.19,dialogue,,0,0,0,,a tug-of-war is held every time as\Na tribute to the Great Founder Hanzo.
+Dialogue: 0,0:10:29.83,0:10:33.20,dialogue,,0,0,0,,The torii gate, the judge's attire,\Nand a tribute.
+Dialogue: 0,0:10:33.20,0:10:35.45,dialogue,,0,0,0,,As I thought, the Great\NFounder Hanzo was...
+Dialogue: 0,0:10:37.25,0:10:40.08,dialogue,,0,0,0,,Now, we're about to\Nbegin the tug-of-war
+Dialogue: 0,0:10:40.08,0:10:43.43,dialogue,,0,0,0,,to celebrate the completion\Nof the new village.
+Dialogue: 0,0:10:43.43,0:10:45.21,dialogue,,0,0,0,,Are you ready?
+Dialogue: 0,0:10:53.63,0:10:55.14,dialogue,,0,0,0,,Set...
+Dialogue: 0,0:10:56.43,0:10:57.66,dialogue,,0,0,0,,Go!
+Dialogue: 0,0:11:10.07,0:11:12.02,dialogue,,0,0,0,,It's Goemon's victory!
+Dialogue: 0,0:11:14.55,0:11:15.32,dialogue,,0,0,0,,Next!
+Dialogue: 0,0:11:15.32,0:11:16.55,dialogue,,0,0,0,,Okay!
+Dialogue: 0,0:11:20.59,0:11:21.99,dialogue,,0,0,0,,It's Goemon's victory!
+Dialogue: 0,0:11:26.25,0:11:28.13,dialogue,,0,0,0,,It's Goemon's victory!
+Dialogue: 0,0:11:31.13,0:11:33.09,dialogue,,0,0,0,,It's Goemon's victory!
+Dialogue: 0,0:11:33.62,0:11:34.72,dialogue,,0,0,0,,Next!
+Dialogue: 0,0:11:35.31,0:11:37.97,dialogue,,0,0,0,,Is there anyone here who\Nwants to challenge me?
+Dialogue: 0,0:11:37.97,0:11:40.91,dialogue,,0,0,0,,It seems like Goemon will be\Nthe winner this time too.
+Dialogue: 0,0:11:40.91,0:11:42.64,dialogue,,0,0,0,,Can anyone participate?
+Dialogue: 0,0:11:42.64,0:11:43.49,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:11:43.49,0:11:46.46,dialogue,,0,0,0,,If you have confidence in your strength,\Nyou can freely participate.
+Dialogue: 0,0:11:47.47,0:11:49.23,dialogue,,0,0,0,,What's wrong, Goemon?
+Dialogue: 0,0:11:51.48,0:11:53.98,dialogue,,0,0,0,,Huh? Me?
+Dialogue: 0,0:11:59.70,0:12:02.80,dialogue,,0,0,0,,Ninjutsu and magic are not allowed.
+Dialogue: 0,0:12:02.80,0:12:06.37,dialogue,,0,0,0,,Only use your own strength\Nto compete against each other.
+Dialogue: 0,0:12:06.37,0:12:08.00,dialogue,,0,0,0,,- Okay.\N- Understood.
+Dialogue: 0,0:12:08.00,0:12:11.88,dialogue,,0,0,0,,I've wanted to have a serious fight\Nagainst you for once.
+Dialogue: 0,0:12:11.88,0:12:13.46,dialogue,,0,0,0,,Me too.
+Dialogue: 0,0:12:13.46,0:12:16.53,dialogue,,0,0,0,,Then, both participants,\Ngo to your positions.
+Dialogue: 0,0:12:18.43,0:12:20.25,dialogue,,0,0,0,,Do your best, Goemon!
+Dialogue: 0,0:12:20.25,0:12:22.41,dialogue,,0,0,0,,Don't lose against a human!
+Dialogue: 0,0:12:22.41,0:12:23.47,dialogue,,0,0,0,,You too, Sir Knight!
+Dialogue: 0,0:12:23.47,0:12:24.37,dialogue,,0,0,0,,Goemon!
+Dialogue: 0,0:12:24.37,0:12:25.85,dialogue,,0,0,0,,Show us a good fight!
+Dialogue: 0,0:12:28.82,0:12:30.83,dialogue,,0,0,0,,Things are heating up, aren't they?
+Dialogue: 0,0:12:30.83,0:12:32.65,dialogue,,0,0,0,,It's thanks to Sir Arc.
+Dialogue: 0,0:12:32.65,0:12:35.33,dialogue,,0,0,0,,I'm glad you two came here.
+Dialogue: 0,0:12:35.33,0:12:37.27,dialogue,,0,0,0,,That's good, but...
+Dialogue: 0,0:12:37.27,0:12:42.31,dialogue,,0,0,0,,As long as Goemon is here,\Nwon't everyone stand no chance?
+Dialogue: 0,0:12:42.31,0:12:43.46,dialogue,,0,0,0,,Well...
+Dialogue: 0,0:12:43.46,0:12:45.83,dialogue,,0,0,0,,Usually, there's Sasuke here\Nto balance things out.
+Dialogue: 0,0:12:45.83,0:12:47.08,dialogue,,0,0,0,,Sasuke?
+Dialogue: 0,0:12:47.08,0:12:49.56,dialogue,,0,0,0,,He's our colleague.
+Dialogue: 0,0:12:49.56,0:12:52.58,dialogue,,0,0,0,,And he'd always have\Na contest with Goemon.
+Dialogue: 0,0:12:52.58,0:12:55.54,dialogue,,0,0,0,,At the tug-of-war before last,\NSasuke was the winner.
+Dialogue: 0,0:12:55.54,0:12:57.14,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:12:57.14,0:12:59.84,dialogue,,0,0,0,,Amazing, he could win against Goemon.
+Dialogue: 0,0:13:02.05,0:13:04.55,dialogue,,0,0,0,,Sir Knight!\NPlease beat him!
+Dialogue: 0,0:13:04.84,0:13:08.61,dialogue,,0,0,0,,Rather than contesting with strength,\NSasuke is more of a tactical person.
+Dialogue: 0,0:13:08.61,0:13:09.96,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:13:09.96,0:13:12.81,dialogue,,0,0,0,,So, why doesn't he participate\Nthis time?
+Dialogue: 0,0:13:12.81,0:13:15.69,dialogue,,0,0,0,,He still hasn't come back\Nfrom his mission.
+Dialogue: 0,0:13:16.68,0:13:19.82,dialogue,,0,0,0,,It happens all the time,\Nso no need to worry.
+Dialogue: 0,0:13:23.16,0:13:25.82,dialogue,,0,0,0,,Okay, let's enjoy ourselves too!
+Dialogue: 0,0:13:25.83,0:13:28.05,dialogue,,0,0,0,,Here's for you, Ariane!
+Dialogue: 0,0:13:28.05,0:13:30.33,dialogue,,0,0,0,,Huh? T-Thank you.
+Dialogue: 0,0:13:30.33,0:13:32.91,dialogue,,0,0,0,,Both of you, in your position!
+Dialogue: 0,0:13:34.23,0:13:35.21,dialogue,,0,0,0,,Ready! Set...
+Dialogue: 0,0:13:35.21,0:13:36.80,dialogue,,0,0,0,,Go!
+Dialogue: 0,0:13:45.31,0:13:46.99,dialogue,,0,0,0,,This is a nice village.
+Dialogue: 0,0:13:46.99,0:13:52.34,dialogue,,0,0,0,,I'm starting to understand\Nwhat you want to protect.
+Dialogue: 0,0:13:54.23,0:13:58.50,dialogue,,0,0,0,,I just wanted to protect the things\Nthat person wanted to protect.
+Dialogue: 0,0:13:58.50,0:13:59.86,dialogue,,0,0,0,,That person?
+Dialogue: 0,0:14:01.14,0:14:02.74,dialogue,,0,0,0,,Are you awake?
+Dialogue: 0,0:14:05.85,0:14:08.99,dialogue,,0,0,0,,Just like that person\Nwho saved me back then.
+Dialogue: 0,0:14:22.05,0:14:23.00,dialogue,,0,0,0,,Pull it, Goemon!
+Dialogue: 0,0:14:23.00,0:14:25.05,dialogue,,0,0,0,,Don't lose to a human!
+Dialogue: 0,0:14:25.05,0:14:28.31,dialogue,,0,0,0,,Arc is not like those humans!
+Dialogue: 0,0:14:29.35,0:14:30.81,dialogue,,0,0,0,,Go for it, Arc!
+Dialogue: 0,0:14:30.81,0:14:33.31,dialogue,,0,0,0,,If you lose, I'll burn you!
+Dialogue: 0,0:14:33.63,0:14:37.19,dialogue,,0,0,0,,Oh no!\NSomeone gave her a sake!
+Dialogue: 0,0:14:58.38,0:15:02.34,dialogue,,0,0,0,,Come on, Arc! Pull harder!
+Dialogue: 0,0:15:03.89,0:15:06.51,dialogue,,0,0,0,,Sir Goemon! Let's finish this!
+Dialogue: 0,0:15:06.51,0:15:08.81,dialogue,,0,0,0,,As you wish!
+Dialogue: 0,0:15:50.39,0:15:53.76,dialogue,,0,0,0,,This contest is a draw!
+Dialogue: 0,0:15:55.39,0:15:58.50,dialogue,,0,0,0,,Damn it!\NWhy'd you let it end in a draw?
+Dialogue: 0,0:15:58.50,0:16:00.15,dialogue,,0,0,0,,Get it together, Arc!
+Dialogue: 0,0:16:00.42,0:16:04.65,dialogue,,0,0,0,,Lady Chiyome, don't let Lady Ariane\Ndrink any more sake!
+Dialogue: 0,0:16:04.65,0:16:06.49,dialogue,,0,0,0,,Y-Yes!
+Dialogue: 0,0:16:07.21,0:16:09.05,dialogue,,0,0,0,,Give back my sake!
+Dialogue: 0,0:16:09.05,0:16:10.11,dialogue,,0,0,0,,No.
+Dialogue: 0,0:16:10.11,0:16:12.37,dialogue,,0,0,0,,Chiyome, give it back!
+Dialogue: 0,0:16:12.37,0:16:14.01,dialogue,,0,0,0,,No.
+Dialogue: 0,0:16:14.01,0:16:15.67,dialogue,,0,0,0,,Chiyome, give my sake back!
+Dialogue: 0,0:16:15.67,0:16:17.23,dialogue,,0,0,0,,No!
+Dialogue: 0,0:16:17.23,0:16:19.98,dialogue,,0,0,0,,Don't be mean to me.
+Dialogue: 0,0:16:19.98,0:16:21.77,dialogue,,0,0,0,,Why are you so mean to me?
+Dialogue: 0,0:16:21.77,0:16:22.67,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:16:22.67,0:16:24.41,dialogue,,0,0,0,,- No, but...\N- No way, she swings that way?
+Dialogue: 0,0:16:24.41,0:16:28.75,dialogue,,0,0,0,,I thought it was Ariane and Arc,\Nbut actually it's Ariane and Chiyome?
+Dialogue: 0,0:16:28.75,0:16:31.91,dialogue,,0,0,0,,"I, the Animal Ears,\Nand you, the Long Ears."
+Dialogue: 0,0:16:31.91,0:16:38.23,dialogue,,0,0,0,,An elven girl and a beastman girl, during\Nthe journey of escape from humans...
+Dialogue: 0,0:16:38.23,0:16:41.13,dialogue,,0,0,0,,W-We aren't like that!
+Dialogue: 0,0:16:41.13,0:16:45.11,dialogue,,0,0,0,,Chiyome, you can't run anymore.
+Dialogue: 0,0:16:45.11,0:16:48.24,dialogue,,0,0,0,,Ts-Tsubone! Save me!
+Dialogue: 0,0:16:48.24,0:16:50.86,dialogue,,0,0,0,,Oh well, it can't be helped.
+Dialogue: 0,0:16:50.86,0:16:52.95,dialogue,,0,0,0,,Chiyome!
+Dialogue: 0,0:16:52.95,0:16:53.49,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:16:55.74,0:16:57.55,dialogue,,0,0,0,,Chiyome?
+Dialogue: 0,0:16:57.55,0:16:59.27,dialogue,,0,0,0,,Oh well.
+Dialogue: 0,0:17:00.04,0:17:02.43,dialogue,,0,0,0,,Oops, that was close, Lady Ariane!
+Dialogue: 0,0:17:02.43,0:17:04.55,dialogue,,0,0,0,,What are you doing, Arc?
+Dialogue: 0,0:17:04.55,0:17:08.61,dialogue,,0,0,0,,Anyway, what was that performance?\NA draw? That was pathetic!
+Dialogue: 0,0:17:08.61,0:17:10.80,dialogue,,0,0,0,,For a pathetic guy like you...\NO flames!
+Dialogue: 0,0:17:10.80,0:17:14.29,dialogue,,0,0,0,,Hold on, Lady Ariane!\NWe're in the middle of a festival!
+Dialogue: 0,0:17:14.29,0:17:18.56,dialogue,,0,0,0,,I don't think we should ruin\Na lively festival!
+Dialogue: 0,0:17:18.56,0:17:21.95,dialogue,,0,0,0,,Cast it into a sake cup...
+Dialogue: 0,0:17:22.69,0:17:24.71,dialogue,,0,0,0,,Oh no! Lady Ariane!
+Dialogue: 0,0:17:24.71,0:17:26.85,dialogue,,0,0,0,,Are you okay, Lady Ariane?
+Dialogue: 0,0:17:26.85,0:17:30.32,dialogue,,0,0,0,,Ariane is weak to alcohol, huh?
+Dialogue: 0,0:18:05.55,0:18:07.59,dialogue,,0,0,0,,Tamaya!
+Dialogue: 0,0:18:22.07,0:18:25.55,dialogue,,0,0,0,,What are you going to do next?
+Dialogue: 0,0:18:25.55,0:18:30.76,dialogue,,0,0,0,,Now you know that the spring's power\Ncouldn't get your body back.
+Dialogue: 0,0:18:33.79,0:18:40.55,dialogue,,0,0,0,,In the first place, "getting my body back"\Nwas a role-play that I created for myself.
+Dialogue: 0,0:18:40.55,0:18:45.02,dialogue,,0,0,0,,After all, I'm okay if I can go on\Nan adventure even with this body.
+Dialogue: 0,0:18:45.77,0:18:48.21,dialogue,,0,0,0,,Right, what should we do now?
+Dialogue: 0,0:18:49.33,0:18:51.25,dialogue,,0,0,0,,Hey, Arc...
+Dialogue: 0,0:18:51.97,0:18:55.41,dialogue,,0,0,0,,You know, I was just supposed to take\Nyou here as a token of appreciation.
+Dialogue: 0,0:18:56.35,0:18:59.91,dialogue,,0,0,0,,But if you want...
+Dialogue: 0,0:19:01.66,0:19:05.67,dialogue,,0,0,0,,Until we know how to return your body,
+Dialogue: 0,0:19:05.67,0:19:08.42,dialogue,,0,0,0,,I could stay with you for a...
+Dialogue: 0,0:19:12.01,0:19:16.11,dialogue,,0,0,0,,I'm going to roast that bird someday!
+Dialogue: 0,0:19:17.61,0:19:21.11,dialogue,,0,0,0,,Testing, testing!\NIs everyone doing okay?
+Dialogue: 0,0:19:21.11,0:19:22.89,dialogue,,0,0,0,,Oh, Madam Glenys!
+Dialogue: 0,0:19:22.89,0:19:29.09,dialogue,,0,0,0,,I heard that Arc was awake,\Nso I sent an express Whispering Fowl.
+Dialogue: 0,0:19:29.09,0:19:31.53,dialogue,,0,0,0,,That's why it looks out of breath.
+Dialogue: 0,0:19:31.53,0:19:33.85,dialogue,,0,0,0,,I've got two things I want to tell you.
+Dialogue: 0,0:19:33.85,0:19:35.65,dialogue,,0,0,0,,For the first one...
+Dialogue: 0,0:19:35.91,0:19:40.16,dialogue,,0,0,0,,Arc, from now on,\Ncall yourself Arc Lalatoya.
+Dialogue: 0,0:19:40.16,0:19:41.89,dialogue,,0,0,0,,But why?!
+Dialogue: 0,0:19:41.89,0:19:45.45,dialogue,,0,0,0,,Lady Ariane, it's just a recording.\NNo matter what you say...
+Dialogue: 0,0:19:46.51,0:19:51.38,dialogue,,0,0,0,,To keep it short, right now Arc is\Njust a wandering mercenary, right?
+Dialogue: 0,0:19:51.38,0:19:56.93,dialogue,,0,0,0,,Giving him a proper background\Nshould make his journey easier.
+Dialogue: 0,0:19:56.93,0:19:57.84,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:19:58.13,0:19:59.45,dialogue,,0,0,0,,As for the second thing...
+Dialogue: 0,0:19:59.45,0:20:04.39,dialogue,,0,0,0,,Danka was attacked by a dual sword user\Nin the southern continent.
+Dialogue: 0,0:20:04.81,0:20:05.61,dialogue,,0,0,0,,What?!
+Dialogue: 0,0:20:05.61,0:20:07.38,dialogue,,0,0,0,,- A dual sword user...\N- Oh my!
+Dialogue: 0,0:20:07.38,0:20:11.15,dialogue,,0,0,0,,He's in the middle of recovering,\Nso go to him immediately.
+Dialogue: 0,0:20:14.15,0:20:18.13,dialogue,,0,0,0,,Danka is one of the most capable\Nwarriors among us.
+Dialogue: 0,0:20:18.13,0:20:20.78,dialogue,,0,0,0,,I can't even imagine taking him\Nby surprise.
+Dialogue: 0,0:20:23.55,0:20:25.39,dialogue,,0,0,0,,Shall we go then?
+Dialogue: 0,0:20:25.39,0:20:26.29,dialogue,,0,0,0,,Arc!
+Dialogue: 0,0:20:26.68,0:20:29.79,dialogue,,0,0,0,,After all, I'm Arc Lalatoya now.
+Dialogue: 0,0:20:31.18,0:20:33.27,dialogue,,0,0,0,,Thank you, Arc.
+Dialogue: 0,0:20:34.28,0:20:37.46,dialogue,,0,0,0,,Well then, Dragon Lord,\Nthank you for everything.
+Dialogue: 0,0:20:37.46,0:20:39.29,dialogue,,0,0,0,,We're excusing ourselves now.
+Dialogue: 0,0:20:39.29,0:20:41.55,dialogue,,0,0,0,,Yeah, safe journey.
+Dialogue: 0,0:20:42.69,0:20:46.96,dialogue,,0,0,0,,Sir Arc, when you find the one\Nwho attacked Danka,
+Dialogue: 0,0:20:46.96,0:20:49.03,dialogue,,0,0,0,,would you let me know who it is?
+Dialogue: 0,0:20:49.03,0:20:50.66,dialogue,,0,0,0,,What do you mean by that?
+Dialogue: 0,0:20:50.66,0:20:55.32,dialogue,,0,0,0,,Actually, that description resembles\Nsomeone missing from our village.
+Dialogue: 0,0:20:55.32,0:20:57.05,dialogue,,0,0,0,,Is this about Sasuke?
+Dialogue: 0,0:20:57.05,0:20:58.03,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:20:58.03,0:21:01.43,dialogue,,0,0,0,,If it's a dual sword user who could\Nambush a skilled warrior like Sir Danka,
+Dialogue: 0,0:21:01.43,0:21:03.70,dialogue,,0,0,0,,it's possible that it's him.
+Dialogue: 0,0:21:03.99,0:21:06.60,dialogue,,0,0,0,,Why don't you go with us?
+Dialogue: 0,0:21:06.61,0:21:07.18,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:21:07.18,0:21:10.08,dialogue,,0,0,0,,Looking for people is better\Nwith more people.
+Dialogue: 0,0:21:11.03,0:21:13.84,dialogue,,0,0,0,,Sir Arc! Lady Ariane!
+Dialogue: 0,0:21:22.68,0:21:26.81,dialogue,,0,0,0,,Just when I got to the place\Nwhere I could do whatever I want...
+Dialogue: 0,0:21:30.91,0:21:35.23,dialogue,,0,0,0,,Seriously, I just don't get what\NHis Holiness is thinking.
+Dialogue: 0,0:21:36.13,0:21:41.38,dialogue,,0,0,0,,But if we're going to carry out the plan\Nwithout them realizing we're behind it,
+Dialogue: 0,0:21:41.38,0:21:44.66,dialogue,,0,0,0,,around 10,000 troops underground\Nwon't be enough.
+Dialogue: 0,0:21:44.66,0:21:46.26,dialogue,,0,0,0,,Don't worry.
+Dialogue: 0,0:21:46.26,0:21:47.88,dialogue,,0,0,0,,Are you sure?
+Dialogue: 0,0:21:47.88,0:21:48.91,dialogue,,0,0,0,,And who is he?
+Dialogue: 0,0:21:49.21,0:21:54.67,dialogue,,0,0,0,,In order to avoid suspicion,\Nwe should use as few people as possible.
+Dialogue: 0,0:21:54.67,0:21:56.79,dialogue,,0,0,0,,This is one of those pawns.
+Dialogue: 0,0:21:56.79,0:21:59.68,dialogue,,0,0,0,,Is he reliable?
+Dialogue: 0,0:22:00.84,0:22:03.40,dialogue,,0,0,0,,Oh, sure, he is.
+Dialogue: 0,0:22:03.40,0:22:08.57,dialogue,,0,0,0,,Since he was given to us\Ndirectly by His Holiness.
+Dialogue: 0,0:22:18.27,0:22:21.28,dialogue,,0,0,0,,♪"I wanted to become stronger."♪
+Dialogue: 0,0:22:21.28,0:22:25.11,dialogue,,0,0,0,,♪A promise, memories, wrapped in the wind♪
+Dialogue: 0,0:22:25.11,0:22:28.98,dialogue,,0,0,0,,♪It's okay, you're not alone anymore♪
+Dialogue: 0,0:22:28.98,0:22:32.60,dialogue,,0,0,0,,♪The rain merely brushed across my cheeks♪
+Dialogue: 0,0:22:32.60,0:22:34.73,dialogue,,0,0,0,,♪Today becomes tomorrow in an instant,\Nat the boundary between the two♪
+Dialogue: 0,0:22:34.73,0:22:37.78,dialogue,,0,0,0,,♪The moment when weakness becomes strength\Nis unlike any algorithm could explain♪
+Dialogue: 0,0:22:37.78,0:22:38.98,dialogue,,0,0,0,,♪Can you prove it?♪
+Dialogue: 0,0:22:38.98,0:22:40.82,dialogue,,0,0,0,,♪I wish these feelings could reach you♪
+Dialogue: 0,0:22:40.82,0:22:44.33,dialogue,,0,0,0,,♪In our next life, I hope things will\Nbe a little more peaceful♪
+Dialogue: 0,0:22:44.33,0:22:47.43,dialogue,,0,0,0,,♪Even if we can't use magic♪
+Dialogue: 0,0:22:47.43,0:22:49.27,dialogue,,0,0,0,,♪"Do something, empty shell"♪
+Dialogue: 0,0:22:49.27,0:22:52.96,dialogue,,0,0,0,,♪Why can't I hear the song\Nthat's meant to save us?♪
+Dialogue: 0,0:22:52.96,0:22:57.02,dialogue,,0,0,0,,♪Don't mess with me!\NThat should have been so simple♪
+Dialogue: 0,0:22:57.02,0:23:00.93,dialogue,,0,0,0,,♪But a miracle never comes♪
+Dialogue: 0,0:23:01.43,0:23:05.13,dialogue,,0,0,0,,♪Twisting, tangling,\Na multifaceted spectrum♪
+Dialogue: 0,0:23:05.13,0:23:08.56,dialogue,,0,0,0,,♪No, I want to turn back time♪
+Dialogue: 0,0:23:08.57,0:23:12.24,dialogue,,0,0,0,,♪No matter what,\NI hold close the hidden side♪
+Dialogue: 0,0:23:12.25,0:23:16.73,dialogue,,0,0,0,,♪of all the pain we're destined to carry♪
+Dialogue: 0,0:23:16.73,0:23:21.15,dialogue,,0,0,0,,♪Disappear, disappear\NEven if that wish can never come true♪
+Dialogue: 0,0:23:21.15,0:23:23.36,dialogue,,0,0,0,,♪Still, I want to live♪
+Dialogue: 0,0:23:23.36,0:23:28.37,dialogue,,0,0,0,,♪The wind that cuts is merciless,\Nswirling with absurdity♪
+Dialogue: 0,0:23:28.37,0:23:30.54,dialogue,,0,0,0,,♪Even so, you're still here♪
+Dialogue: 0,0:23:30.54,0:23:31.83,dialogue,,0,0,0,,♪The compass's tangled history♪
+Dialogue: 0,0:23:31.83,0:23:34.16,dialogue,,0,0,0,,♪A weather vane's scheme grieving\Nover old anecdotes♪
+Dialogue: 0,0:23:34.16,0:23:36.17,dialogue,,0,0,0,,♪While we keep going around\Nin circles like this♪
+Dialogue: 0,0:23:36.17,0:23:38.43,dialogue,,0,0,0,,♪Tomorrow has already arrived♪

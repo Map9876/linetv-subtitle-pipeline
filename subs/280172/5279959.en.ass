@@ -1,0 +1,255 @@
+﻿[Script Info]
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+ScriptType: v4.00+
+Title: Bilibili Subtitle
+WrapStyle: 0
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,75,&H00FFFFFF,&H0000FFF1,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+Style: FLIT - Dialogue,Noto Sans,85,&H00FFFFFF,&H0000FFF1,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: 大标题,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,65,1
+Style: 小标题,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,65,1
+Style: 屏幕-7,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,7,10,10,65,1
+Style: 屏幕-8,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,8,10,10,65,1
+Style: 屏幕-9,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,9,10,10,65,1
+Style: 对白,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: screen,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,96,96,65,1
+Style: 屏幕,Noto Sans,80,&H00FFFFFF,&H001A1BBC,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,0,0,7,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:16.62,0:00:21.42,screen,,0,0,0,,{\fad(1220,860)\fs80\pos(897.2,505.2)}Adaptation of China Literature's author\NMaoni's novel Ever Night
+Dialogue: 0,0:00:38.34,0:00:42.10,screen,,0,0,0,,{\fad(980,860)\fs90\c&HF6FBF9&\b1\pos(1548.866,116.925)}Huang Yang
+Dialogue: 0,0:03:07.70,0:03:11.02,screen,,0,0,0,,{\b1\fs120\fad(900,0)\c&HE1E4E1&\t(0,3300,\fs135)\pos(1296.356,462.4)}Ever Night\N{\3c&H271F82&\fs60\bord3}Season One
+Dialogue: 0,0:03:11.14,0:03:15.02,screen,,0,0,0,,{\fad(1340,1140)\pos(950,490.8)\c&HD9D3D4&}Episode 12
+Dialogue: 0,0:05:40.38,0:05:44.58,screen,,0,0,0,,{\bord4\b1\c&H121424&\3c&H152134&\move(741.399,113.432,741.399,496.863,20,4180)}Mathematics
+Dialogue: 0,0:05:41.34,0:05:44.06,screen,,0,0,0,,{\fad(620,580)\fs90\c&HEDF5FF&\b1\pos(1323.636,127.204)}Mathematics
+Dialogue: 0,0:05:59.94,0:06:02.18,screen,,0,0,0,,{\b1\c&H455057&\move(631.79,319.526,609.622,305.147,20,2220)\frz337.4}Don't know.
+Dialogue: 0,0:07:37.74,0:07:39.14,screen,,0,0,0,,{\bord4\fs70\c&H222C3E&\b1\3c&H3D557F&\pos(960.615,447.338)}Mathematics
+Dialogue: 0,0:07:39.34,0:07:41.94,screen,,0,0,0,,{\bord4\fs70\c&H222C3E&\b1\3c&H3D557F&\move(960.615,447.338,960.615,432.959,20,2580)}Literature
+Dialogue: 0,0:07:39.62,0:07:41.78,screen,,0,0,0,,{\fad(540,540)\fs90\c&HF6FBF9&\b1\pos(1329.025,135.919)}Literature
+Dialogue: 0,0:09:15.42,0:09:16.78,screen,,0,0,0,,{\bord4\fs70\c&H1C1D2C&\b1\3c&H4D6795&\move(950.764,397.811,949.308,371.377,20,1260)}Literature
+Dialogue: 0,0:09:16.98,0:09:19.62,screen,,0,0,0,,{\bord4\fs70\c&H1C1D2C&\b1\3c&H4D6795&\move(956.361,375.734,956.361,332.307,20,2620)}Rites
+Dialogue: 0,0:09:17.34,0:09:19.46,screen,,0,0,0,,{\fad(620,500)\fs90\c&HF6FBF9&\b1\pos(1328.003,136.645)}Rites
+Dialogue: 0,0:09:56.74,0:09:59.38,screen,,0,0,0,,{\bord4\fs90\c&H1C1D2C&\b1\3c&H213D56&\move(880.667,120.839,880.667,428.601,20,2620)}Music
+Dialogue: 0,0:09:57.42,0:09:59.22,screen,,0,0,0,,{\fad(500,420)\fs90\c&HF6FBF9&\b1\pos(1325.091,129.092)}Music
+Dialogue: 0,0:13:11.62,0:13:15.34,screen,,0,0,0,,{\fad(1060,780)\fs90\c&HE5EFFF&\b1\pos(1684.636,119.652)}Situ Yilan
+Dialogue: 0,0:13:16.86,0:13:20.62,screen,,0,0,0,,{\fad(1140,1060)\fs90\c&HF6FBF9&\b1\pos(316.327,123.428)}Jin Wucai
+Dialogue: 0,0:13:37.90,0:13:40.90,screen,,0,0,0,,{\fad(940,500)\fs90\c&HF6FBF9&\b1\pos(1374.583,115.876)}Xie Chengyun
+Dialogue: 0,0:13:41.94,0:13:44.22,screen,,0,0,0,,{\fad(740,740)\fs90\c&HF6FBF9&\b1\pos(1456.1,121.54)}Zhong Dajun
+Dialogue: 0,0:16:25.54,0:16:28.26,screen,,0,0,0,,{\fs50\bord4\c&H0C1A33&\b1\3c&H2B3B56&\frz8.341\move(973.536,361.384,987.083,347.005,20,2700)}Library Pavilion
+Dialogue: 0,0:16:36.94,0:16:40.70,screen,,0,0,0,,{\fad(740,580)\fs90\c&HF6FBF9&\b1\pos(260.032,116.747)}Yu Lian
+Dialogue: 0,0:16:53.82,0:16:56.70,screen,,0,0,0,,{\b1\c&H505E70&\move(536.96,704.556,636.716,661.42,20,2860)}Ning Que
+Dialogue: 0,0:00:35.45,0:00:36.63,对白,,0,0,0,,About Chao Xiaoshu,
+Dialogue: 0,0:00:36.92,0:00:37.89,对白,,0,0,0,,have you heard about it?
+Dialogue: 0,0:00:38.08,0:00:38.64,对白,,0,0,0,,Yes.
+Dialogue: 0,0:00:39.12,0:00:40.61,对白,,0,0,0,,He had a chance to enter the Academy.
+Dialogue: 0,0:00:42.52,0:00:43.95,对白,,0,0,0,,He could've been enlightened
+Dialogue: 0,0:00:44.24,0:00:45.42,对白,,0,0,0,,by Magister on the Second Floor,
+Dialogue: 0,0:00:46.60,0:00:48.66,对白,,0,0,0,,he would've entered the Fulfillment Realm over a decade ago.
+Dialogue: 0,0:00:50.28,0:00:51.32,对白,,0,0,0,,All courtiers say
+Dialogue: 0,0:00:51.32,0:00:53.76,对白,,0,0,0,,that you and I never meet each other.
+Dialogue: 0,0:00:55.39,0:00:56.28,对白,,0,0,0,,They have no idea
+Dialogue: 0,0:00:56.41,0:00:59.48,对白,,0,0,0,,that we can't meet the Academy.
+Dialogue: 0,0:01:01.44,0:01:02.12,对白,,0,0,0,,So,
+Dialogue: 0,0:01:03.33,0:01:05.38,对白,,0,0,0,,how high is Magister?
+Dialogue: 0,0:01:06.72,0:01:07.46,对白,,0,0,0,,Well,
+Dialogue: 0,0:01:07.76,0:01:09.40,对白,,0,0,0,,should be so high.
+Dialogue: 0,0:01:09.72,0:01:11.05,对白,,0,0,0,,As for how high he is,
+Dialogue: 0,0:01:13.88,0:01:15.20,对白,,0,0,0,,I don't know.
+Dialogue: 0,0:01:15.51,0:01:16.05,对白,,0,0,0,,You
+Dialogue: 0,0:01:16.57,0:01:18.94,对白,,0,0,0,,don't know it as the Tang's Imperial Preceptor?
+Dialogue: 0,0:01:19.15,0:01:20.58,对白,,0,0,0,,You are His Majesty's brother.
+Dialogue: 0,0:01:20.68,0:01:21.90,对白,,0,0,0,,Do you know it?
+Dialogue: 0,0:01:23.72,0:01:24.44,对白,,0,0,0,,Your turn.
+Dialogue: 0,0:03:26.24,0:03:26.92,对白,,0,0,0,,Young master.
+Dialogue: 0,0:03:27.12,0:03:28.12,对白,,0,0,0,,It's Her Highness.
+Dialogue: 0,0:03:28.44,0:03:29.28,对白,,0,0,0,,Stop watching.
+Dialogue: 0,0:03:48.68,0:03:50.02,对白,,0,0,0,,Chu Youxian?
+Dialogue: 0,0:03:51.12,0:03:51.91,对白,,0,0,0,,Sang Sang. Come.
+Dialogue: 0,0:03:52.88,0:03:53.52,对白,,0,0,0,,Mister Chu.
+Dialogue: 0,0:03:53.66,0:03:54.10,对白,,0,0,0,,Huh?
+Dialogue: 0,0:03:54.40,0:03:55.11,对白,,0,0,0,,Ning Que?
+Dialogue: 0,0:03:55.48,0:03:56.87,对白,,0,0,0,,You are here for the Academy's exam, too?
+Dialogue: 0,0:03:57.01,0:03:58.24,对白,,0,0,0,,You didn't talk about it before.
+Dialogue: 0,0:03:58.28,0:03:58.97,对白,,0,0,0,,Drop it.
+Dialogue: 0,0:03:59.34,0:04:00.92,对白,,0,0,0,,My old man forced me to do it,
+Dialogue: 0,0:04:01.04,0:04:01.84,对白,,0,0,0,,saying
+Dialogue: 0,0:04:02.39,0:04:03.88,对白,,0,0,0,,it'll be my good capital
+Dialogue: 0,0:04:03.88,0:04:05.52,对白,,0,0,0,,when I'm getting married.
+Dialogue: 0,0:04:06.08,0:04:07.64,对白,,0,0,0,,But the preliminary exam was over.
+Dialogue: 0,0:04:08.00,0:04:09.65,对白,,0,0,0,,We greased the wheels of the Ministry of War.
+Dialogue: 0,0:04:10.69,0:04:11.24,对白,,0,0,0,,Yeah?
+Dialogue: 0,0:04:13.16,0:04:13.96,对白,,0,0,0,,200 taels?
+Dialogue: 0,0:04:14.96,0:04:15.86,对白,,0,0,0,,2,000 taels?
+Dialogue: 0,0:04:17.16,0:04:18.72,对白,,0,0,0,,20,000 taels.
+Dialogue: 0,0:04:21.72,0:04:22.43,对白,,0,0,0,,And
+Dialogue: 0,0:04:22.64,0:04:24.40,对白,,0,0,0,,it was just for the exam eligibility,
+Dialogue: 0,0:04:24.92,0:04:26.53,对白,,0,0,0,,not for passing it.
+Dialogue: 0,0:04:29.51,0:04:30.24,对白,,0,0,0,,Young master.
+Dialogue: 0,0:04:30.54,0:04:30.88,对白,,0,0,0,,Yes?
+Dialogue: 0,0:04:30.88,0:04:31.59,对白,,0,0,0,,Ask him
+Dialogue: 0,0:04:31.84,0:04:33.28,对白,,0,0,0,,if his family still needs a maid.
+Dialogue: 0,0:04:33.56,0:04:34.39,对白,,0,0,0,,Huh?
+Dialogue: 0,0:04:43.68,0:04:44.72,对白,,0,0,0,,Congratulations, father.
+Dialogue: 0,0:04:45.04,0:04:46.04,对白,,0,0,0,,All gifted people
+Dialogue: 0,0:04:46.40,0:04:47.58,对白,,0,0,0,,are here for you.
+Dialogue: 0,0:04:49.08,0:04:50.56,对白,,0,0,0,,Haha.
+Dialogue: 0,0:04:57.84,0:04:58.56,对白,,0,0,0,,Magister
+Dialogue: 0,0:04:59.00,0:04:59.96,对白,,0,0,0,,still refuses to come?
+Dialogue: 0,0:05:02.04,0:05:03.35,对白,,0,0,0,,Magister sent a message,
+Dialogue: 0,0:05:03.80,0:05:06.29,对白,,0,0,0,,The entry exam of the Academy selects talents
+Dialogue: 0,0:05:06.29,0:05:07.87,对白,,0,0,0,,for Your Majesty and the Great Tang,
+Dialogue: 0,0:05:08.27,0:05:09.51,对白,,0,0,0,,so he doesn't have to show up.
+Dialogue: 0,0:05:10.24,0:05:12.12,对白,,0,0,0,,Besides, he is packing up
+Dialogue: 0,0:05:12.48,0:05:14.22,对白,,0,0,0,,and will depart in a few days.
+Dialogue: 0,0:05:16.56,0:05:17.55,对白,,0,0,0,,I almost forgot it.
+Dialogue: 0,0:05:19.20,0:05:20.93,对白,,0,0,0,,Magister will go
+Dialogue: 0,0:05:21.15,0:05:22.64,对白,,0,0,0,,on a tour earlier this year.
+Dialogue: 0,0:05:28.72,0:05:29.29,对白,,0,0,0,,Your Majesty.
+Dialogue: 0,0:05:29.76,0:05:30.92,对白,,0,0,0,,It's almost time.
+Dialogue: 0,0:05:31.44,0:05:31.92,对白,,0,0,0,,Yes.
+Dialogue: 0,0:05:32.24,0:05:32.83,对白,,0,0,0,,Let it begin.
+Dialogue: 0,0:05:33.56,0:05:33.96,对白,,0,0,0,,Right.
+Dialogue: 0,0:06:03.19,0:06:04.70,对白,,0,0,0,,That spring,
+Dialogue: 0,0:06:04.78,0:06:06.16,对白,,0,0,0,,Magister went on a tour
+Dialogue: 0,0:06:06.40,0:06:08.34,对白,,0,0,0,,when he saw a peach mountain and good liquor.
+Dialogue: 0,0:06:08.63,0:06:12.00,对白,,0,0,0,,So he climbed up to appreciate the blossoms and the liquor.
+Dialogue: 0,0:06:12.32,0:06:14.74,对白,,0,0,0,,He picked blossoms and drank on the way.
+Dialogue: 0,0:06:15.34,0:06:17.32,对白,,0,0,0,,At first, he cut off one jin of blossoms
+Dialogue: 0,0:06:17.32,0:06:18.33,对白,,0,0,0,,and drank one bottle of liquor.
+Dialogue: 0,0:06:18.68,0:06:20.31,对白,,0,0,0,,To save the liquor,
+Dialogue: 0,0:06:20.52,0:06:22.43,对白,,0,0,0,,he only drank half a bottle of it
+Dialogue: 0,0:06:22.43,0:06:23.66,对白,,0,0,0,,after cutting off one jin of blossoms.
+Dialogue: 0,0:06:24.30,0:06:25.77,对白,,0,0,0,,Then drank one quarter of the bottle
+Dialogue: 0,0:06:25.77,0:06:27.60,对白,,0,0,0,,after getting one jin of blossoms.
+Dialogue: 0,0:06:27.92,0:06:29.36,对白,,0,0,0,,He went on like that.
+Dialogue: 0,0:06:29.48,0:06:31.28,对白,,0,0,0,,Magister ran out of liquor
+Dialogue: 0,0:06:31.68,0:06:32.75,对白,,0,0,0,,when he peaked.
+Dialogue: 0,0:06:33.04,0:06:34.13,对白,,0,0,0,,Frustrated, he could only look around.
+Dialogue: 0,0:06:35.00,0:06:36.11,对白,,0,0,0,,Here is the question.
+Dialogue: 0,0:06:36.64,0:06:39.58,对白,,0,0,0,,How many jin of blossoms did he cut off?
+Dialogue: 0,0:06:39.77,0:06:41.03,对白,,0,0,0,,How many bottles of liquor did he drink?
+Dialogue: 0,0:06:43.16,0:06:44.00,对白,,0,0,0,,Which tutor
+Dialogue: 0,0:06:44.60,0:06:45.93,对白,,0,0,0,,set that question this year?
+Dialogue: 0,0:06:46.82,0:06:47.76,对白,,0,0,0,,Your Majesty.
+Dialogue: 0,0:06:48.24,0:06:50.67,对白,,0,0,0,,It's said to be the Second Tutor of the Second Floor.
+Dialogue: 0,0:06:51.40,0:06:52.24,对白,,0,0,0,,Great.
+Dialogue: 0,0:06:52.88,0:06:53.60,对白,,0,0,0,,What
+Dialogue: 0,0:06:54.52,0:06:55.77,对白,,0,0,0,,a question.
+Dialogue: 0,0:06:57.23,0:06:58.80,对白,,0,0,0,,This stupid question
+Dialogue: 0,0:06:59.16,0:07:00.60,对白,,0,0,0,,is second to nothing.
+Dialogue: 0,0:07:16.44,0:07:17.45,对白,,0,0,0,,What the Hell?
+Dialogue: 0,0:07:17.97,0:07:19.21,对白,,0,0,0,,The answer is just one sentence?
+Dialogue: 0,0:07:19.44,0:07:20.67,对白,,0,0,0,,Write it yourself then.
+Dialogue: 0,0:07:21.20,0:07:22.04,对白,,0,0,0,,No.
+Dialogue: 0,0:07:22.20,0:07:23.32,对白,,0,0,0,,Let me confirm it.
+Dialogue: 0,0:07:25.04,0:07:25.97,对白,,0,0,0,,Hey, you.
+Dialogue: 0,0:07:26.60,0:07:27.40,对白,,0,0,0,,What are you doing?
+Dialogue: 0,0:07:30.06,0:07:30.72,对白,,0,0,0,,I submit.
+Dialogue: 0,0:07:44.32,0:07:45.92,对白,,0,0,0,,Sang Sang.
+Dialogue: 0,0:07:46.03,0:07:47.19,对白,,0,0,0,,You should've forced me
+Dialogue: 0,0:07:47.20,0:07:49.15,对白,,0,0,0,,to read all the answers to those questions.
+Dialogue: 0,0:07:51.12,0:07:51.84,对白,,0,0,0,,Whatever.
+Dialogue: 0,0:07:52.08,0:07:53.56,对白,,0,0,0,,Let me fill the paper
+Dialogue: 0,0:07:55.03,0:07:58.01,对白,,0,0,0,,and leave the rest to destiny.
+Dialogue: 0,0:08:48.84,0:08:50.20,对白,,0,0,0,,Ning Que.
+Dialogue: 0,0:08:50.73,0:08:53.38,对白,,0,0,0,,Shouldn't you tell me that you gave up Mathematics?
+Dialogue: 0,0:08:53.97,0:08:55.20,对白,,0,0,0,,I knew it.
+Dialogue: 0,0:08:55.28,0:08:57.41,对白,,0,0,0,,How could the answer only be one sentence?
+Dialogue: 0,0:09:06.04,0:09:08.69,对白,,0,0,0,,Wow. What a floral regular script.
+Dialogue: 0,0:09:09.16,0:09:10.88,对白,,0,0,0,,Fortune and misfortune
+Dialogue: 0,0:09:11.02,0:09:12.83,对白,,0,0,0,,are caused by yourselves.
+Dialogue: 0,0:09:12.83,0:09:15.11,对白,,0,0,0,,Who are you fooling with the Supreme Sense?
+Dialogue: 0,0:09:27.00,0:09:27.82,对白,,0,0,0,,I'm done.
+Dialogue: 0,0:09:35.17,0:09:36.80,对白,,0,0,0,,What does that mean?
+Dialogue: 0,0:09:37.24,0:09:38.20,对白,,0,0,0,,I believe
+Dialogue: 0,0:09:38.28,0:09:39.32,对白,,0,0,0,,that rare things are precious.
+Dialogue: 0,0:09:39.44,0:09:41.18,对白,,0,0,0,,It's such a rare red flower in the desert.
+Dialogue: 0,0:09:41.18,0:09:43.04,对白,,0,0,0,,That gives it dazzling beauty.
+Dialogue: 0,0:09:43.92,0:09:44.80,对白,,0,0,0,,Nonsense.
+Dialogue: 0,0:09:46.20,0:09:47.16,对白,,0,0,0,,D minus!
+Dialogue: 0,0:10:03.31,0:10:05.92,对白,,0,0,0,,I haven't played it before.
+Dialogue: 0,0:10:06.49,0:10:09.20,对白,,0,0,0,,Doesn't matter. I've played quirky.
+Dialogue: 0,0:10:54.56,0:10:55.04,对白,,0,0,0,,Your Highness.
+Dialogue: 0,0:10:55.14,0:10:55.95,对白,,0,0,0,,I asked about it.
+Dialogue: 0,0:10:56.12,0:10:57.02,对白,,0,0,0,,It's Ning Que.
+Dialogue: 0,0:10:57.82,0:11:00.60,对白,,0,0,0,,That tyke is really going seed.
+Dialogue: 0,0:11:36.49,0:11:37.22,对白,,0,0,0,,Mister Ning.
+Dialogue: 0,0:11:37.88,0:11:39.81,对白,,0,0,0,,I just came to go through formalities.
+Dialogue: 0,0:11:40.08,0:11:40.96,对白,,0,0,0,,But are you really
+Dialogue: 0,0:11:41.36,0:11:42.85,对白,,0,0,0,,going to enter the Academy?
+Dialogue: 0,0:11:42.99,0:11:44.23,对白,,0,0,0,,Of course.
+Dialogue: 0,0:11:44.80,0:11:45.92,对白,,0,0,0,,Why couldn't I see that?
+Dialogue: 0,0:11:47.45,0:11:49.32,对白,,0,0,0,,I'm not good at Rites and Music.
+Dialogue: 0,0:11:49.80,0:11:50.56,对白,,0,0,0,,Whether I can enter depends
+Dialogue: 0,0:11:50.84,0:11:52.87,对白,,0,0,0,,on Equitation and Archery this afternoon.
+Dialogue: 0,0:11:53.20,0:11:54.16,对白,,0,0,0,,You are so confident.
+Dialogue: 0,0:11:54.79,0:11:55.96,对白,,0,0,0,,You'll be impressed.
+Dialogue: 0,0:11:59.45,0:12:00.40,对白,,0,0,0,,Such a mad horse.
+Dialogue: 0,0:12:00.65,0:12:01.35,对白,,0,0,0,,How are you holding up?
+Dialogue: 0,0:12:02.56,0:12:03.88,对白,,0,0,0,,Alas. Blac.
+Dialogue: 0,0:12:03.88,0:12:04.45,对白,,0,0,0,,Come here.
+Dialogue: 0,0:12:06.99,0:12:07.72,对白,,0,0,0,,Excuse me.
+Dialogue: 0,0:12:07.72,0:12:08.55,对白,,0,0,0,,Let me give it a try.
+Dialogue: 0,0:12:09.84,0:12:10.60,对白,,0,0,0,,Look,
+Dialogue: 0,0:12:10.88,0:12:12.00,对白,,0,0,0,,it's rutting.
+Dialogue: 0,0:12:12.00,0:12:13.13,对白,,0,0,0,,You watch yourself.
+Dialogue: 0,0:12:13.32,0:12:14.40,对白,,0,0,0,,All right.
+Dialogue: 0,0:12:16.81,0:12:18.60,对白,,0,0,0,,Blac.
+Dialogue: 0,0:12:19.16,0:12:19.88,对白,,0,0,0,,Come here.
+Dialogue: 0,0:12:21.41,0:12:22.33,对白,,0,0,0,,Can't recognize me?
+Dialogue: 0,0:12:22.33,0:12:23.52,对白,,0,0,0,,It's been so long.
+Dialogue: 0,0:12:23.59,0:12:24.60,对白,,0,0,0,,You've come here.
+Dialogue: 0,0:12:26.85,0:12:27.74,对白,,0,0,0,,Still mad at me?
+Dialogue: 0,0:12:29.16,0:12:30.13,对白,,0,0,0,,Listen up,
+Dialogue: 0,0:12:30.13,0:12:31.63,对白,,0,0,0,,it was Sang Sang who sold you,
+Dialogue: 0,0:12:31.63,0:12:32.55,对白,,0,0,0,,not me.
+Dialogue: 0,0:12:33.20,0:12:35.51,对白,,0,0,0,,Turned out she only sold you for 70 taels.
+Dialogue: 0,0:12:36.15,0:12:37.08,对白,,0,0,0,,You are worth 700 taels
+Dialogue: 0,0:12:37.48,0:12:38.72,对白,,0,0,0,,in my heart.
+Dialogue: 0,0:12:40.32,0:12:41.76,对白,,0,0,0,,All right. There, there.
+Dialogue: 0,0:12:41.76,0:12:42.67,对白,,0,0,0,,Calm down.
+Dialogue: 0,0:12:43.05,0:12:45.29,对白,,0,0,0,,The exam matters so much to me.
+Dialogue: 0,0:12:47.17,0:12:49.00,对白,,0,0,0,,I'll castrate you if I fail.
+Dialogue: 0,0:12:55.26,0:12:55.87,对白,,0,0,0,,All right.
+Dialogue: 0,0:12:56.21,0:12:57.48,对白,,0,0,0,,We have business to do.
+Dialogue: 0,0:13:06.28,0:13:08.06,对白,,0,0,0,,Looks like you pay much attention to him.
+Dialogue: 0,0:13:09.54,0:13:12.19,对白,,0,0,0,,Wucai, have you heard about something?
+Dialogue: 0,0:13:13.24,0:13:14.52,对白,,0,0,0,,The man is Ning Que.
+Dialogue: 0,0:13:14.52,0:13:15.60,对白,,0,0,0,,Recommended by the Ministry of War.
+Dialogue: 0,0:13:16.18,0:13:17.92,对白,,0,0,0,,It's said he also has a young maid.
+Dialogue: 0,0:13:18.92,0:13:20.00,对白,,0,0,0,,Maybe he is
+Dialogue: 0,0:13:20.00,0:13:21.94,对白,,0,0,0,,from a large house in Qinghe County.
+Dialogue: 0,0:13:23.18,0:13:24.59,对白,,0,0,0,,What's the big deal?
+Dialogue: 0,0:13:25.68,0:13:27.16,对白,,0,0,0,,It's not the time of the Founder of the Tang.
+Dialogue: 0,0:13:28.67,0:13:30.20,对白,,0,0,0,,Since he hasn't joined the border army,
+Dialogue: 0,0:13:30.68,0:13:32.00,对白,,0,0,0,,he must have some tricks.
+Dialogue: 0,0:13:33.70,0:13:36.12,对白,,0,0,0,,I'd like to see what he is made of.
+Dialogue: 0,0:13:37.36,0:13:39.26,对白,,0,0,0,,That's the third young master of the Xies\Nfrom the Southern Jin.
+Dialogue: 0,0:13:39.73,0:13:41.10,对白,,0,0,0,,What an imposing man.
+Dialogue: 0,0:13:42.00,0:13:44.46,对白,,0,0,0,,And that idiot from Qinghe County.
+Dialogue: 0,0:14:01.51,0:14:03.90,对白,,0,0,0,,Ning Que. Your horse is so big.
+Dialogue: 0,0:15:18.50,0:15:20.65,对白,,0,0,0,,Why am I suffering here?
+Dialogue: 0,0:15:27.23,0:15:28.03,对白,,0,0,0,,Ning Que.
+Dialogue: 0,0:16:16.88,0:16:17.82,对白,,0,0,0,,Excellent.
+Dialogue: 0,0:16:20.32,0:16:21.08,对白,,0,0,0,,A plus.
+Dialogue: 0,0:16:21.42,0:16:22.69,对白,,0,0,0,,Top A plus.
+Dialogue: 0,0:16:23.93,0:16:24.48,对白,,0,0,0,,A plus.
+Dialogue: 0,0:16:35.40,0:16:37.56,对白,,0,0,0,,Twelfth Tutor corrected the papers
+Dialogue: 0,0:16:38.15,0:16:40.42,对白,,0,0,0,,and gave that man an A plus in Mathematics.
+Dialogue: 0,0:16:40.63,0:16:44.00,对白,,0,0,0,,Nin Que wrote, Cut off all the peach blossoms of the mountain.
+Dialogue: 0,0:16:44.44,0:16:46.44,对白,,0,0,0,,But what does the word second mean?
+Dialogue: 0,0:16:47.72,0:16:49.12,对白,,0,0,0,,According to Twelfth Tutor,
+Dialogue: 0,0:16:49.53,0:16:51.18,对白,,0,0,0,,the word second is tremendous.
+Dialogue: 0,0:16:51.44,0:16:52.92,对白,,0,0,0,,So he gave him an A plus.
+Dialogue: 0,0:16:53.90,0:16:57.24,对白,,0,0,0,,Looks like there are many capable people this year.
+Dialogue: 0,0:16:59.00,0:16:59.72,对白,,0,0,0,,Capable people?
+Dialogue: 0,0:17:01.09,0:17:03.11,对白,,0,0,0,,I think there is just one more wretch.
+Dialogue: 0,0:17:04.38,0:17:05.08,对白,,0,0,0,,Ning Que
+Dialogue: 0,0:17:05.83,0:17:07.01,对白,,0,0,0,,got a D minus in Literature.
+Dialogue: 0,0:17:07.56,0:17:09.41,对白,,0,0,0,,Yes, Tutor.

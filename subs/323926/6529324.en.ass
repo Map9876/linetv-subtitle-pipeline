@@ -1,0 +1,459 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.71,0:00:09.96,5-normal,,0,0,0,,{\fs90\bord3\b1\3c&HC85F52&\c&HFFFFFF&\pos(970,826)}Lunamist Witch, Marlireen
+Dialogue: 0,0:00:59.35,0:01:05.60,5-normal,,0,0,0,,{\fs100\fad(300,0)\bord0\b1\3c&HC05445&\c&H020202&\pos(936,196)}The World's {\c&H0300F0&}Strongest Witch
+Dialogue: 0,0:02:00.03,0:02:05.03,4-normal,,0,0,0,,{\fs85\bord3\fad(170,0)\b1\3c&HFFFFFF&\c&H02060F&\pos(908,824)}Episode 10: I Tried Fighting\N{\c&H1955FC&}the Sealed Abomination!
+Dialogue: 0,0:04:13.50,0:04:14.00,5-normal,,0,0,0,,{\fs85\bord3\b1\3c&H222222&\c&HFFFFFF&\pos(966,726)}Petit Thunder
+Dialogue: 0,0:06:27.80,0:06:29.34,5-normal,,0,0,0,,{\fs90\bord3\fad(100,0)\b1\3c&HC85F52&\c&HFFFFFF&\pos(956,826)}Lorna never knew about Marlireen's appearance!
+Dialogue: 0,0:06:31.34,0:06:39.60,4-normal,,0,0,0,,{\fs70\bord3\b1\3c&HFFFFFF&\c&H000000&\pos(56,150)}Lunamist Witch, Marlireen / Boss. Spawn Location: Undersea Kingdom of Atlan - Level 60\NWeaknesses: Lightning, Ice.     Details: A witch obsessed with getting revenge\Nagainst the Undersea Kingdom of Atlan. Uses a number of tactics such as illusions, clones,\Nand invisibility to make for a tricky fight. But since she only attacks using magic...
+Dialogue: 0,0:07:15.68,0:07:17.10,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Jelly-hee!
+Dialogue: 0,0:07:17.10,0:07:19.48,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Jelly-hee-hee!
+Dialogue: 0,0:07:19.48,0:07:21.14,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Jelly-hee-hee-hee!
+Dialogue: 0,0:07:50.07,0:07:50.67,5-normal,,0,0,0,,{\fs85\bord3\b1\3c&H222222&\c&HFFFFFF&\pos(966,744)}Reflection
+Dialogue: 0,0:08:25.50,0:08:27.34,4-normal,,0,0,0,,{\fs70\bord0\b1\3c&H222222&\c&H080808&\pos(558,166)}Strategy: Since she can only use magic, you can defeat her easily\Nby using magic reflection skills and draining her MP to zero.\NYou can use skills that seal magic, \Nunique skills and also equipped skills. 
+Dialogue: 0,0:08:48.92,0:08:52.49,5-normal,,0,0,0,,{\fs90\bord3\fad(100,0)\b1\3c&HC85F52&\c&HFFFFFF&\pos(956,826)}Ocean King, Enalios Le Rilyeh
+Dialogue: 0,0:13:53.62,0:13:57.62,4-normal,,0,0,0,,{\fs80\bord0\b1\3c&HE6E6E6&\c&H080808&\pos(532,114)}Crystal Eve of the Primordial Water / Boss\NSpawn Location: Undersea (Kingdom of Atlan), Level 160 
+Dialogue: 0,0:19:01.82,0:19:03.95,5-normal,,0,0,0,,{\fs85\bord3\b1\3c&H222222&\c&HFFFFFF&\pos(970,750)}Petit Thunder
+Dialogue: 0,0:19:18.45,0:19:19.78,5-normal,,0,0,0,,{\fs85\bord3\b1\3c&H222222&\c&HFFFFFF&\pos(966,744)}Petit Thunder
+Dialogue: 0,0:19:21.60,0:19:22.83,5-normal,,0,0,0,,{\fs85\bord3\b1\3c&H222222&\c&HFFFFFF&\pos(966,744)}Petit Thunder
+Dialogue: 0,0:19:24.28,0:19:25.49,5-normal,,0,0,0,,{\fs85\bord3\b1\3c&H222222&\c&HFFFFFF&\pos(966,744)}Petit Thunder
+Dialogue: 0,0:19:38.09,0:19:39.09,5-normal,,0,0,0,,{\fs85\bord3\b1\3c&H222222&\c&HFFFFFF&\pos(966,744)}Petit Thunder
+Dialogue: 0,0:20:27.76,0:20:28.89,5-normal,,0,0,0,,{\fs85\bord3\b1\3c&H222222&\c&HFFFFFF&\pos(966,744)}Reflection
+Dialogue: 0,0:20:32.77,0:20:34.10,5-normal,,0,0,0,,{\fs85\bord3\b1\3c&H222222&\c&HFFFFFF&\pos(976,748)}Petit Thunder
+Dialogue: 0,0:21:26.70,0:21:28.15,4-normal,,0,0,0,,{\fs70\bord0\b1\3c&H222222&\c&H080808&\pos(100,184)}Details: A high-difficulty boss unlocked after clearing Part 2 of the main story.\NThe first life-form created by the Seven Goddesses when the world was created.\NGranted the powers of evolution, proliferation, and regeneration, this "water" is said\Nto have turned 70% of the planet into ocean.
+Dialogue: 0,0:21:28.15,0:21:29.95,4-normal,,0,0,0,,{\fs70\bord0\b1\3c&H222222&\c&H080808&\pos(76,218)}Strategy: It transforms the water surrounding its core into four different forms: \Ndragon, sword, star, and human as it attacks. Each form has different characteristics,\Nrequiring well-rounded combat abilities. However, since the entrance to the boss room\Nhas no collision detection, you can attack the boss from outside the area\Nwithout retaliation.
+Dialogue: 0,0:21:54.39,0:21:55.49,5-normal,,0,0,0,,{\fs90\an8\bord7\b1\3c&HC85F52&\c&HFFFFFF&}Defeated Crystal Eve of the Primordial Water!\N You gained 111,111 EXP!\NSKILL UP! Giant Killer III >Giant Killer IV 
+Dialogue: 0,0:21:55.49,0:21:56.27,5-normal,,0,0,0,,{\fs90\an8\bord7\b1\3c&HC85F52&\c&HFFFFFF&}Item Box slots have been expanded by 50!\NObtained Title: "Primordial Conqueror"
+Dialogue: 0,0:00:01.75,0:00:05.54,dialogue,,0,0,0,,I visited the Undersea Kingdom\Nof Atlan with Lulu.
+Dialogue: 0,0:00:06.25,0:00:09.13,dialogue,,0,0,0,,{\pos(960,1025)}But I sense more trouble brewing!
+Dialogue: 0,0:00:09.96,0:00:11.59,dialogue,,0,0,0,,I warned you already!
+Dialogue: 0,0:00:11.59,0:00:14.22,dialogue,,0,0,0,,Trouble would happen\Nif you got involved with humans!
+Dialogue: 0,0:00:14.22,0:00:17.01,dialogue,,0,0,0,,You wicked witch\Nwho beguiled the Ocean King!
+Dialogue: 0,0:00:17.45,0:00:23.56,dialogue,,0,0,0,,Right. Water dragons and humans\Ncould never understand each other.
+Dialogue: 0,0:00:24.73,0:00:28.23,dialogue,,0,0,0,,I will break that seal\Nand have my revenge!
+Dialogue: 0,0:00:30.78,0:00:32.44,dialogue,,0,0,0,,♪A cute hairstyle (Cute)♪
+Dialogue: 0,0:00:32.44,0:00:33.82,dialogue,,0,0,0,,♪Tell me, oh God (God)♪
+Dialogue: 0,0:00:33.82,0:00:35.66,dialogue,,0,0,0,,♪No matter how much I dig or ignore,\Nit keeps coming♪
+Dialogue: 0,0:00:35.66,0:00:37.16,dialogue,,0,0,0,,♪We are the Internet (Net)♪
+Dialogue: 0,0:00:37.16,0:00:38.74,dialogue,,0,0,0,,♪Freaky at efficiency (Meat's so juicy)♪
+Dialogue: 0,0:00:38.74,0:00:40.24,dialogue,,0,0,0,,♪Baby tooth's falling out\N(Ow-wow-wow!)♪
+Dialogue: 0,0:00:40.24,0:00:43.50,dialogue,,0,0,0,,♪Wanna see something\Nunedited like magic? Oh-so-cute!♪
+Dialogue: 0,0:00:43.50,0:00:46.63,dialogue,,0,0,0,,♪I'm the strongest, it's my turn (Turn)♪
+Dialogue: 0,0:00:46.63,0:00:49.63,dialogue,,0,0,0,,♪Too much power and I'll get a ban? (Ban)♪
+Dialogue: 0,0:00:49.63,0:00:52.88,dialogue,,0,0,0,,♪It might be a cheat, but this is reality♪
+Dialogue: 0,0:00:52.88,0:00:55.34,dialogue,,0,0,0,,♪Let's treat each other with\Nmore love and care, 'kay?♪
+Dialogue: 0,0:00:55.34,0:00:58.68,dialogue,,0,0,0,,♪Stand up! Bow! Sit down!♪
+Dialogue: 0,0:01:05.60,0:01:08.77,dialogue,,0,0,0,,♪There's no one below me, anyway♪
+Dialogue: 0,0:01:08.77,0:01:11.94,dialogue,,0,0,0,,♪I have zero influence, too♪
+Dialogue: 0,0:01:11.94,0:01:15.03,dialogue,,0,0,0,,♪But even so, this whole\Nworld still goes on♪
+Dialogue: 0,0:01:15.03,0:01:18.28,dialogue,,0,0,0,,♪It's all thanks to you\Nthat I could change myself♪
+Dialogue: 0,0:01:18.28,0:01:19.83,dialogue,,0,0,0,,♪Emergency quest (Whaat?)♪
+Dialogue: 0,0:01:19.83,0:01:21.33,dialogue,,0,0,0,,♪Alone makes me question (Question)♪
+Dialogue: 0,0:01:21.33,0:01:23.00,dialogue,,0,0,0,,♪Do whatever I want,\Nmake mistakes and regret them♪
+Dialogue: 0,0:01:23.00,0:01:24.58,dialogue,,0,0,0,,♪We are the Internet (Net)♪
+Dialogue: 0,0:01:24.58,0:01:26.12,dialogue,,0,0,0,,♪Innocent and carefree\N(Like penguin in shorts?)♪
+Dialogue: 0,0:01:26.12,0:01:27.67,dialogue,,0,0,0,,♪One punch cuteness\N(Ow-wow-wow!)♪
+Dialogue: 0,0:01:27.67,0:01:29.38,dialogue,,0,0,0,,♪Picturesque face,\Nmelting at your old phase♪
+Dialogue: 0,0:01:29.38,0:01:30.88,dialogue,,0,0,0,,♪Happy-go-lucky, yes!♪
+Dialogue: 0,0:01:30.88,0:01:34.05,dialogue,,0,0,0,,♪The shortest way to level up\Nthrough giant killing♪
+Dialogue: 0,0:01:34.05,0:01:37.09,dialogue,,0,0,0,,♪Got me a bug exploit\Nand skipped levels ahead♪
+Dialogue: 0,0:01:37.09,0:01:40.39,dialogue,,0,0,0,,♪Oblivious and an airhead,\Nand that makes me cute♪
+Dialogue: 0,0:01:40.39,0:01:42.51,dialogue,,0,0,0,,♪Time to gain more rep in the slyest way♪
+Dialogue: 0,0:01:42.51,0:01:43.52,dialogue,,0,0,0,,♪Here we go!♪
+Dialogue: 0,0:01:43.52,0:01:46.64,dialogue,,0,0,0,,♪I'm the strongest, it's my turn (Turn)♪
+Dialogue: 0,0:01:46.64,0:01:49.61,dialogue,,0,0,0,,♪Too much power and I'll get a ban? (Ban)♪
+Dialogue: 0,0:01:49.61,0:01:52.94,dialogue,,0,0,0,,♪It might be a cheat, but this is reality♪
+Dialogue: 0,0:01:52.94,0:01:55.36,dialogue,,0,0,0,,♪Let's treat each other with\Nmore love and care, 'kay?♪
+Dialogue: 0,0:01:55.36,0:01:58.86,dialogue,,0,0,0,,♪Stand up! Bow! Sit down!♪
+Dialogue: 0,0:02:04.06,0:02:05.06,dialogue,,0,0,0,,{\pos(453.333,999)}Ocean King Enalios.
+Dialogue: 0,0:02:05.06,0:02:06.04,dialogue,,0,0,0,,Ocean King Enalios.
+Dialogue: 0,0:02:09.07,0:02:12.17,dialogue,,0,0,0,,Have a taste of my thousand-year grudge!
+Dialogue: 0,0:02:12.57,0:02:15.17,dialogue,,0,0,0,,A thousand years? It cannot be...
+Dialogue: 0,0:02:17.02,0:02:18.81,dialogue,,0,0,0,,You are...!
+Dialogue: 0,0:02:21.89,0:02:26.31,dialogue,,0,0,0,,It'll be okay. No matter how\Nknowledgeable Lorna Hermit might be,
+Dialogue: 0,0:02:26.31,0:02:30.19,dialogue,,0,0,0,,she can't possibly find out that\NI'm posing as the Ocean King.
+Dialogue: 0,0:02:30.69,0:02:32.11,dialogue,,0,0,0,,No way she can tell.
+Dialogue: 0,0:02:33.19,0:02:39.86,dialogue,,0,0,0,,The Ocean King has been much stricter,\Nas if he were no longer himself lately...
+Dialogue: 0,0:02:39.86,0:02:43.78,dialogue,,0,0,0,,Oh, that's because the current Ocean King
+Dialogue: 0,0:02:43.78,0:02:48.04,dialogue,,0,0,0,,is actually the Lunamist Witch, Marlireen,\Nposing as the Ocean King.
+Dialogue: 0,0:02:48.33,0:02:51.42,dialogue,,0,0,0,,No, she found out!
+Dialogue: 0,0:02:51.42,0:02:53.79,dialogue,,0,0,0,,How come I never noticed until now?!
+Dialogue: 0,0:02:53.79,0:02:57.92,dialogue,,0,0,0,,Lorna Hermit had planned\Nall of this from the very beginning!
+Dialogue: 0,0:02:58.51,0:03:00.76,dialogue,,0,0,0,,She voluntarily imprisoned\Nherself in the dungeon
+Dialogue: 0,0:03:00.76,0:03:04.68,dialogue,,0,0,0,,in order to gain access to the interior\Nof the castle as efficiently as possible.
+Dialogue: 0,0:03:04.68,0:03:08.23,dialogue,,0,0,0,,After winning over\Nthe water dragon officials and soldiers,
+Dialogue: 0,0:03:08.23,0:03:12.81,dialogue,,0,0,0,,and using her deductive skills to convince\Nthem that what she's telling is the truth...
+Dialogue: 0,0:03:13.40,0:03:16.32,dialogue,,0,0,0,,She'll reveal who I am!
+Dialogue: 0,0:03:16.69,0:03:17.86,dialogue,,0,0,0,,If that happens,
+Dialogue: 0,0:03:17.86,0:03:20.15,dialogue,,0,0,0,,even the words of a human,\Ndespite their hatred of humans,
+Dialogue: 0,0:03:20.15,0:03:22.99,dialogue,,0,0,0,,should raise doubts\Namong the water dragons.
+Dialogue: 0,0:03:23.54,0:03:27.79,dialogue,,0,0,0,,B-But my cover is still not blown yet.
+Dialogue: 0,0:03:27.79,0:03:30.25,dialogue,,0,0,0,,As long as I'm disguised\Nas the Ocean King,
+Dialogue: 0,0:03:30.25,0:03:33.17,dialogue,,0,0,0,,no one can lay a finger on me.
+Dialogue: 0,0:03:33.17,0:03:40.30,dialogue,,0,0,0,,Also, you can undo her disguise by saying\Nthe magic word, "keshoka mashoka".
+Dialogue: 0,0:03:41.63,0:03:44.89,dialogue,,0,0,0,,Nooooo!!\NMy disguise?!
+Dialogue: 0,0:03:45.43,0:03:49.06,dialogue,,0,0,0,,D-Don't tell me\Nshe knows I'm watching her,
+Dialogue: 0,0:03:49.06,0:03:51.39,dialogue,,0,0,0,,and undid my disguise remotely?!
+Dialogue: 0,0:03:52.06,0:03:56.11,dialogue,,0,0,0,,Even if I redo the disguise, it'll just be\Na waste of MP if she undoes it again.
+Dialogue: 0,0:03:56.82,0:04:00.65,dialogue,,0,0,0,,Since it's come to this, I'll make\Nthe monsters destroy this country!
+Dialogue: 0,0:04:01.36,0:04:04.99,dialogue,,0,0,0,,You're up now!\NCommence attack right this instant!
+Dialogue: 0,0:04:09.45,0:04:11.00,dialogue,,0,0,0,,Impossible!
+Dialogue: 0,0:04:11.00,0:04:15.54,dialogue,,0,0,0,,That intense thunder before Lorna Hermit appeared...
+Dialogue: 0,0:04:15.54,0:04:17.46,dialogue,,0,0,0,,Was that meant to defeat the monsters?!
+Dialogue: 0,0:04:18.21,0:04:22.13,dialogue,,0,0,0,,All my plans had already fallen apart\Nbefore I knew it!
+Dialogue: 0,0:04:22.84,0:04:24.22,dialogue,,0,0,0,,Just how far...
+Dialogue: 0,0:04:24.22,0:04:28.60,dialogue,,0,0,0,,How many steps ahead\Nis Lorna Hermit, anyway?!
+Dialogue: 0,0:04:28.60,0:04:30.64,dialogue,,0,0,0,,You monster!
+Dialogue: 0,0:04:32.23,0:04:36.69,dialogue,,0,0,0,,Lady Lorna, it's time for the royal trial.\NThis way.
+Dialogue: 0,0:04:36.69,0:04:38.44,dialogue,,0,0,0,,Royal trial?
+Dialogue: 0,0:04:38.44,0:04:40.69,dialogue,,0,0,0,,Crap! They're heading this way!
+Dialogue: 0,0:04:40.69,0:04:41.82,dialogue,,0,0,0,,I must escape...
+Dialogue: 0,0:04:42.78,0:04:45.95,dialogue,,0,0,0,,It's futile.\NNo matter where I run off to...
+Dialogue: 0,0:04:46.53,0:04:48.99,dialogue,,0,0,0,,I can't escape Lorna Hermit.
+Dialogue: 0,0:04:52.33,0:04:55.79,dialogue,,0,0,0,,Ocean King,\Nwe have brought Lorna Hermit.
+Dialogue: 0,0:04:57.50,0:04:58.92,dialogue,,0,0,0,,Ocean King...?
+Dialogue: 0,0:05:00.00,0:05:00.87,dialogue,,0,0,0,,Luu?!
+Dialogue: 0,0:05:00.87,0:05:02.21,dialogue,,0,0,0,,Who's she?!
+Dialogue: 0,0:05:02.21,0:05:04.01,dialogue,,0,0,0,,Where's the Ocean King?!
+Dialogue: 0,0:05:04.59,0:05:06.89,dialogue,,0,0,0,,Well done, Lorna Hermit.
+Dialogue: 0,0:05:07.51,0:05:10.81,dialogue,,0,0,0,,I never would have thought\Nyou would be so smart.
+Dialogue: 0,0:05:10.81,0:05:13.02,dialogue,,0,0,0,,I'm truly impressed.
+Dialogue: 0,0:05:14.82,0:05:18.15,dialogue,,0,0,0,,I guess I don't have to\Nintroduce myself, do I?
+Dialogue: 0,0:05:18.15,0:05:19.85,dialogue,,0,0,0,,Yes, indeed.
+Dialogue: 0,0:05:19.85,0:05:24.55,dialogue,,0,0,0,,I disguised myself as the Ocean King to\Ntake revenge on the water dragons,
+Dialogue: 0,0:05:24.55,0:05:28.22,dialogue,,0,0,0,,attempting to unleash\NCrystal Eve of the Primordial Water,
+Dialogue: 0,0:05:28.22,0:05:29.57,dialogue,,0,0,0,,which is sealed here.
+Dialogue: 0,0:05:29.58,0:05:30.83,dialogue,,0,0,0,,Luu?
+Dialogue: 0,0:05:30.83,0:05:35.83,dialogue,,0,0,0,,Then again, since you've even\Nfound the spell to dispel the illusion,
+Dialogue: 0,0:05:35.83,0:05:38.38,dialogue,,0,0,0,,you probably figured it out\Na long time ago, didn't you?
+Dialogue: 0,0:05:39.54,0:05:43.46,dialogue,,0,0,0,,Very well. I will\Nacknowledge your strength.
+Dialogue: 0,0:05:43.46,0:05:47.05,dialogue,,0,0,0,,But I haven't lost yet.
+Dialogue: 0,0:05:47.97,0:05:50.89,dialogue,,0,0,0,,My revenge isn't over yet.
+Dialogue: 0,0:05:50.89,0:05:55.48,dialogue,,0,0,0,,Humans, water dragons, all of them...
+Dialogue: 0,0:05:55.48,0:05:57.64,dialogue,,0,0,0,,I'll destroy every single one!
+Dialogue: 0,0:06:00.48,0:06:04.23,dialogue,,0,0,0,,Why is this woman suddenly\Nmaking a confession?
+Dialogue: 0,0:06:04.23,0:06:08.24,dialogue,,0,0,0,,L-Luu... I don't really get\Nwhat's going on.
+Dialogue: 0,0:06:08.24,0:06:11.58,dialogue,,0,0,0,,W-Well, anyone other than me\Nshould understand.
+Dialogue: 0,0:06:11.58,0:06:14.24,dialogue,,0,0,0,,What's happening right now?
+Dialogue: 0,0:06:14.24,0:06:17.50,dialogue,,0,0,0,,I-I don't know, but right now...
+Dialogue: 0,0:06:18.04,0:06:21.08,dialogue,,0,0,0,,We're just standing here\Nfor no reason!
+Dialogue: 0,0:06:21.08,0:06:24.71,dialogue,,0,0,0,,Can someone explain it to me again?
+Dialogue: 0,0:06:24.71,0:06:27.80,dialogue,,0,0,0,,Who is she, anyway?
+Dialogue: 0,0:06:29.34,0:06:31.34,dialogue,,0,0,0,,Jelly-hee-hee-hee!
+Dialogue: 0,0:06:31.34,0:06:33.01,dialogue,,0,0,0,,I see...
+Dialogue: 0,0:06:33.01,0:06:36.52,dialogue,,0,0,0,,This person is the Lunamist Witch, Marlireen...
+Dialogue: 0,0:06:36.52,0:06:39.60,dialogue,,0,0,0,,But why would she undo her disguise?
+Dialogue: 0,0:06:39.60,0:06:44.11,dialogue,,0,0,0,,You can no longer escape\Nfrom my prison of illusions.
+Dialogue: 0,0:06:44.69,0:06:47.49,dialogue,,0,0,0,,Heavenmist Magic: Mist Direction!
+Dialogue: 0,0:06:49.89,0:06:52.78,dialogue,,0,0,0,,Perhaps you might also\Nbear the moniker of witch.
+Dialogue: 0,0:06:52.78,0:06:53.91,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:06:53.91,0:06:58.41,dialogue,,0,0,0,,But that alone won't be enough to beat me,
+Dialogue: 0,0:06:58.41,0:07:00.46,dialogue,,0,0,0,,Lorna Hermit.
+Dialogue: 0,0:07:00.46,0:07:01.96,dialogue,,0,0,0,,Jelly-hee-hee-hee!
+Dialogue: 0,0:07:01.96,0:07:06.13,dialogue,,0,0,0,,Even someone as clever as you surely\Ncan't tell which one is the real me.
+Dialogue: 0,0:07:06.13,0:07:08.38,dialogue,,0,0,0,,Jelly-hee-hee-hee!
+Dialogue: 0,0:07:08.92,0:07:13.14,dialogue,,0,0,0,,Um, what's going on here, really?
+Dialogue: 0,0:07:13.14,0:07:15.18,dialogue,,0,0,0,,What about the royal trial?
+Dialogue: 0,0:07:16.81,0:07:19.57,dialogue,,0,0,0,,What even is jelly-hee-hee?
+Dialogue: 0,0:07:20.89,0:07:23.56,dialogue,,0,0,0,,Does she normally laugh like that?
+Dialogue: 0,0:07:23.56,0:07:29.03,dialogue,,0,0,0,,I even sold my soul to the Demon Lord\Nto get my revenge on this world.
+Dialogue: 0,0:07:29.03,0:07:32.28,dialogue,,0,0,0,,I am beyond human now.
+Dialogue: 0,0:07:32.86,0:07:36.99,dialogue,,0,0,0,,No matter how powerful you\Nmay be, you're still only human.
+Dialogue: 0,0:07:36.99,0:07:40.29,dialogue,,0,0,0,,I definitely won't lose to you now!
+Dialogue: 0,0:07:40.75,0:07:44.88,dialogue,,0,0,0,,Drown in my Ultimate Heavenmist Magic!
+Dialogue: 0,0:07:44.88,0:07:46.38,dialogue,,0,0,0,,Aqua Ray!
+Dialogue: 0,0:07:47.25,0:07:48.25,dialogue,,0,0,0,,Uhh...
+Dialogue: 0,0:07:48.25,0:07:50.07,dialogue,,0,0,0,,I'll just use Reflection for now.
+Dialogue: 0,0:07:54.80,0:07:56.68,dialogue,,0,0,0,,Followed by...
+Dialogue: 0,0:07:56.68,0:07:57.85,dialogue,,0,0,0,,Terra Drain!
+Dialogue: 0,0:07:59.51,0:08:00.51,dialogue,,0,0,0,,Terra Drain!
+Dialogue: 0,0:08:01.43,0:08:02.48,dialogue,,0,0,0,,Terra Drain!
+Dialogue: 0,0:08:03.40,0:08:04.65,dialogue,,0,0,0,,Terra Drain!
+Dialogue: 0,0:08:04.65,0:08:05.90,dialogue,,0,0,0,,Eeeek!
+Dialogue: 0,0:08:06.23,0:08:07.29,dialogue,,0,0,0,,Terra Drain!
+Dialogue: 0,0:08:08.42,0:08:09.43,dialogue,,0,0,0,,Terra Drain!
+Dialogue: 0,0:08:10.78,0:08:11.95,dialogue,,0,0,0,,Terra Drain!
+Dialogue: 0,0:08:14.32,0:08:16.99,dialogue,,0,0,0,,I-I lost...
+Dialogue: 0,0:08:16.99,0:08:19.15,dialogue,,0,0,0,,It was all over in an instant...
+Dialogue: 0,0:08:19.15,0:08:20.15,dialogue,,0,0,0,,Let's go home.
+Dialogue: 0,0:08:23.33,0:08:26.67,dialogue,,0,0,0,,I didn't really get what was going on after all...
+Dialogue: 0,0:08:35.51,0:08:38.76,dialogue,,0,0,0,,According to the Internet,\NI can use this key
+Dialogue: 0,0:08:38.76,0:08:41.64,dialogue,,0,0,0,,to unlock\Nthis treasure chest right here...
+Dialogue: 0,0:08:44.73,0:08:45.94,dialogue,,0,0,0,,Whoa!
+Dialogue: 0,0:08:49.90,0:08:52.49,dialogue,,0,0,0,,{\pos(960,1029)}Ohh! I am free!
+Dialogue: 0,0:08:52.49,0:08:53.65,dialogue,,0,0,0,,Daddy! 
+Dialogue: 0,0:08:53.65,0:08:54.65,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:08:55.57,0:08:57.95,dialogue,,0,0,0,,Why are there two of my daughters?
+Dialogue: 0,0:08:57.95,0:08:59.87,dialogue,,0,0,0,,Oh, yeah. I forgot.
+Dialogue: 0,0:09:01.96,0:09:03.20,dialogue,,0,0,0,,And that's the gist of it.
+Dialogue: 0,0:09:03.21,0:09:06.54,dialogue,,0,0,0,,After summoning Lulu\Nand she somehow became two people,
+Dialogue: 0,0:09:06.54,0:09:13.15,dialogue,,0,0,0,,I defeated the Lunamist Witch,\NMarlireen, posing as you, and we're here.
+Dialogue: 0,0:09:13.88,0:09:18.68,dialogue,,0,0,0,,Aren't there too many things\Nthat happened while I was sealed here?
+Dialogue: 0,0:09:19.26,0:09:21.06,dialogue,,0,0,0,,But I get it now.
+Dialogue: 0,0:09:21.06,0:09:25.81,dialogue,,0,0,0,,An artifact has gone haywire, so it's no\Nsurprise that my daughter became two.
+Dialogue: 0,0:09:25.81,0:09:29.06,dialogue,,0,0,0,,Um, are you sure about this?
+Dialogue: 0,0:09:29.06,0:09:32.69,dialogue,,0,0,0,,I think having a clone\Nof your daughter is a huge deal...
+Dialogue: 0,0:09:32.69,0:09:35.61,dialogue,,0,0,0,,Well, you can call this\Na natural disaster.
+Dialogue: 0,0:09:35.61,0:09:37.16,dialogue,,0,0,0,,No one is at fault,
+Dialogue: 0,0:09:37.16,0:09:41.79,dialogue,,0,0,0,,and I'm lucky that my daughter,\Nwho got caught up in it, came out safe.
+Dialogue: 0,0:09:41.79,0:09:43.33,dialogue,,0,0,0,,Besides...
+Dialogue: 0,0:09:43.33,0:09:46.54,dialogue,,0,0,0,,My cute daughter has become two...
+Dialogue: 0,0:09:46.54,0:09:49.00,dialogue,,0,0,0,,It's the best thing I could have hoped for!
+Dialogue: 0,0:09:49.00,0:09:50.59,dialogue,,0,0,0,,O-Okay...
+Dialogue: 0,0:09:50.59,0:09:54.59,dialogue,,0,0,0,,Lulu! Were you lonely?!
+Dialogue: 0,0:09:54.59,0:09:55.97,dialogue,,0,0,0,,It's your daddy!
+Dialogue: 0,0:09:57.47,0:09:58.84,dialogue,,0,0,0,,Daddy, you stink!
+Dialogue: 0,0:09:58.84,0:10:00.14,dialogue,,0,0,0,,Get off me.
+Dialogue: 0,0:10:04.89,0:10:06.61,dialogue,,0,0,0,,Ahem...
+Dialogue: 0,0:10:06.61,0:10:10.94,dialogue,,0,0,0,,Anyway, I want to thank you,\NLady Lorna, for saving the country.
+Dialogue: 0,0:10:11.61,0:10:12.65,dialogue,,0,0,0,,Also...
+Dialogue: 0,0:10:15.19,0:10:17.07,dialogue,,0,0,0,,I knew it...
+Dialogue: 0,0:10:17.07,0:10:21.07,dialogue,,0,0,0,,You are the ancient shrine priestess\Nfrom the past, Marlireen.
+Dialogue: 0,0:10:21.07,0:10:23.24,dialogue,,0,0,0,,Luu? Daddy, do you know her?
+Dialogue: 0,0:10:25.58,0:10:27.91,dialogue,,0,0,0,,Back in the day,\Nthe water dragons and humans
+Dialogue: 0,0:10:27.92,0:10:29.83,dialogue,,0,0,0,,used to interact with one another.
+Dialogue: 0,0:10:29.83,0:10:31.38,dialogue,,0,0,0,,Interact?
+Dialogue: 0,0:10:32.65,0:10:34.80,dialogue,,0,0,0,,It wasn't all sunshine and rainbows.
+Dialogue: 0,0:10:36.64,0:10:40.26,dialogue,,0,0,0,,The water dragons would bestow\Ntreasures upon humans,
+Dialogue: 0,0:10:40.26,0:10:45.68,dialogue,,0,0,0,,and in return, receive a human priestess\Nendowed with special powers.
+Dialogue: 0,0:10:45.68,0:10:51.40,dialogue,,0,0,0,,Then, they would sacrifice the priestess\Nto the abomination in this country.
+Dialogue: 0,0:10:51.40,0:10:52.86,dialogue,,0,0,0,,Sacrifice?
+Dialogue: 0,0:10:52.86,0:10:54.52,dialogue,,0,0,0,,Is that true, Daddy?
+Dialogue: 0,0:10:55.36,0:10:59.65,dialogue,,0,0,0,,It's true that there was a time\Nwhen such things were done...
+Dialogue: 0,0:10:59.65,0:11:01.45,dialogue,,0,0,0,,No way...
+Dialogue: 0,0:11:02.20,0:11:06.08,dialogue,,0,0,0,,I've heard that the water dragons\Nand humans once tried to join forces.
+Dialogue: 0,0:11:07.04,0:11:11.12,dialogue,,0,0,0,,But it failed and led to war.
+Dialogue: 0,0:11:11.12,0:11:12.63,dialogue,,0,0,0,,War?
+Dialogue: 0,0:11:12.63,0:11:13.71,dialogue,,0,0,0,,Why?
+Dialogue: 0,0:11:15.80,0:11:21.59,dialogue,,0,0,0,,Because, as a mere sacrifice, I ended up\Nharboring feelings I shouldn't have.
+Dialogue: 0,0:11:23.60,0:11:26.43,dialogue,,0,0,0,,You wicked witch who\Nbeguiled the Ocean King!
+Dialogue: 0,0:11:26.43,0:11:28.59,dialogue,,0,0,0,,Wait! Don't let her escape!
+Dialogue: 0,0:11:48.41,0:11:50.29,dialogue,,0,0,0,,Then I was put in an artifact
+Dialogue: 0,0:11:50.29,0:11:54.71,dialogue,,0,0,0,,called the Treasure Box,\Nwhich isolates space and time,
+Dialogue: 0,0:11:54.71,0:11:56.46,dialogue,,0,0,0,,and left adrift in the ocean.
+Dialogue: 0,0:11:57.88,0:12:00.92,dialogue,,0,0,0,,And when I came to...
+Dialogue: 0,0:12:08.81,0:12:11.43,dialogue,,0,0,0,,A thousand years had passed.
+Dialogue: 0,0:12:13.48,0:12:16.19,dialogue,,0,0,0,,Meanwhile, the oceans\Nhad rejected humanity,
+Dialogue: 0,0:12:16.19,0:12:19.03,dialogue,,0,0,0,,and the water dragons had become\Nthe stuff of fairy tales.
+Dialogue: 0,0:12:19.53,0:12:24.61,dialogue,,0,0,0,,As for me, I had become\Nknown as the ancient evil witch.
+Dialogue: 0,0:12:24.61,0:12:27.95,dialogue,,0,0,0,,But none of that matters anymore.
+Dialogue: 0,0:12:27.95,0:12:30.45,dialogue,,0,0,0,,You're all destined to perish here.
+Dialogue: 0,0:12:30.70,0:12:31.70,dialogue,,0,0,0,,Luu?
+Dialogue: 0,0:12:31.70,0:12:32.71,dialogue,,0,0,0,,What the?
+Dialogue: 0,0:12:39.50,0:12:41.30,dialogue,,0,0,0,,You can't be!
+Dialogue: 0,0:12:41.30,0:12:43.38,dialogue,,0,0,0,,That's right!
+Dialogue: 0,0:12:43.38,0:12:46.05,dialogue,,0,0,0,,I scratched the seal of the abomination,
+Dialogue: 0,0:12:46.59,0:12:51.10,dialogue,,0,0,0,,Crystal Eve of the Primordial Water,\Nwhich is sealed in this country.
+Dialogue: 0,0:12:51.10,0:12:53.77,dialogue,,0,0,0,,I couldn't completely destroy it,
+Dialogue: 0,0:12:53.77,0:12:57.77,dialogue,,0,0,0,,but at this rate,\NI bet it won't last long!
+Dialogue: 0,0:12:57.77,0:13:00.44,dialogue,,0,0,0,,What's your end game?!
+Dialogue: 0,0:13:00.44,0:13:03.61,dialogue,,0,0,0,,That creature is a mythical abomination
+Dialogue: 0,0:13:03.61,0:13:07.32,dialogue,,0,0,0,,that the seven goddesses were only able\Nto seal by pooling all their strength.
+Dialogue: 0,0:13:07.32,0:13:10.03,dialogue,,0,0,0,,It's not something a person can control!
+Dialogue: 0,0:13:10.03,0:13:12.79,dialogue,,0,0,0,,If the seal breaks,\Nthis world will sink!
+Dialogue: 0,0:13:12.79,0:13:15.33,dialogue,,0,0,0,,You won't make it out either!
+Dialogue: 0,0:13:15.33,0:13:17.79,dialogue,,0,0,0,,That's why you're all so naive.
+Dialogue: 0,0:13:17.79,0:13:18.92,dialogue,,0,0,0,,What?!
+Dialogue: 0,0:13:18.92,0:13:20.65,dialogue,,0,0,0,,Jelly-hee-hee...
+Dialogue: 0,0:13:20.65,0:13:25.01,dialogue,,0,0,0,,Did you think defeating me would\Nbe enough to save the country?
+Dialogue: 0,0:13:25.01,0:13:29.68,dialogue,,0,0,0,,This is my revenge!\NHumans, water dragons, whatever...
+Dialogue: 0,0:13:29.68,0:13:33.89,dialogue,,0,0,0,,All of you can just vanish\Ninto the oceans!
+Dialogue: 0,0:13:33.91,0:13:36.92,dialogue,,0,0,0,,Jelly-hee-hee-hee-hee!
+Dialogue: 0,0:13:37.69,0:13:39.65,dialogue,,0,0,0,,Why would you do this?!
+Dialogue: 0,0:13:39.65,0:13:42.73,dialogue,,0,0,0,,Servant, can't we do something?!
+Dialogue: 0,0:13:43.74,0:13:47.53,dialogue,,0,0,0,,What do I do...\NI don't really follow.
+Dialogue: 0,0:13:47.53,0:13:51.24,dialogue,,0,0,0,,What even is Crystal Eve\Nof the Primordial Water?
+Dialogue: 0,0:13:51.24,0:13:53.62,dialogue,,0,0,0,,Is it really that strong?
+Dialogue: 0,0:13:54.37,0:13:57.62,dialogue,,0,0,0,,L-Level 160...
+Dialogue: 0,0:13:58.17,0:14:00.63,dialogue,,0,0,0,,Nope, I can't handle this one.
+Dialogue: 0,0:14:00.63,0:14:02.59,dialogue,,0,0,0,,Is there a way to defeat it?
+Dialogue: 0,0:14:04.38,0:14:07.30,dialogue,,0,0,0,,Ocean King, the seal on the shrine!
+Dialogue: 0,0:14:08.51,0:14:10.30,dialogue,,0,0,0,,The oceans are screaming!
+Dialogue: 0,0:14:10.30,0:14:12.95,dialogue,,0,0,0,,It's only a matter of time\Nbefore they crumble!
+Dialogue: 0,0:14:12.95,0:14:14.18,dialogue,,0,0,0,,Huh?!
+Dialogue: 0,0:14:14.18,0:14:20.40,dialogue,,0,0,0,,Someone from the Ocean King's bloodline\Nmust be sacrificed to maintain the seal.
+Dialogue: 0,0:14:20.40,0:14:22.40,dialogue,,0,0,0,,U-Um...
+Dialogue: 0,0:14:22.40,0:14:24.73,dialogue,,0,0,0,,Then I'll become a sacrifice!
+Dialogue: 0,0:14:24.73,0:14:26.15,dialogue,,0,0,0,,Um, hello?
+Dialogue: 0,0:14:26.15,0:14:30.07,dialogue,,0,0,0,,You will not.\NThis is the king's order.
+Dialogue: 0,0:14:30.07,0:14:33.58,dialogue,,0,0,0,,Why?!\NYou're the king the oceans need!
+Dialogue: 0,0:14:33.58,0:14:37.08,dialogue,,0,0,0,,And I'm just a failure of a princess...
+Dialogue: 0,0:14:39.08,0:14:44.13,dialogue,,0,0,0,,Listen, Lulu.\NYou are the future of these oceans.
+Dialogue: 0,0:14:44.13,0:14:46.59,dialogue,,0,0,0,,Become a great ruler of the oceans.
+Dialogue: 0,0:14:50.30,0:14:51.72,dialogue,,0,0,0,,I wish...
+Dialogue: 0,0:14:52.10,0:14:56.43,dialogue,,0,0,0,,I could have seen you\Nbecome a great ruler.
+Dialogue: 0,0:15:01.15,0:15:02.61,dialogue,,0,0,0,,Daddy!
+Dialogue: 0,0:15:04.91,0:15:06.86,dialogue,,0,0,0,,Ocean King...
+Dialogue: 0,0:15:10.97,0:15:12.99,dialogue,,0,0,0,,U-Um...
+Dialogue: 0,0:15:15.02,0:15:17.29,dialogue,,0,0,0,,Should I defeat that thing?
+Dialogue: 0,0:15:18.71,0:15:19.71,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:15:20.56,0:15:21.92,dialogue,,0,0,0,,Defeat?
+Dialogue: 0,0:15:21.92,0:15:24.79,dialogue,,0,0,0,,You mean Crystal Eve\Nof the Primordial Water?
+Dialogue: 0,0:15:24.79,0:15:26.55,dialogue,,0,0,0,,Yes, correct.
+Dialogue: 0,0:15:26.55,0:15:30.05,dialogue,,0,0,0,,What? Huh? 
+Dialogue: 0,0:15:30.05,0:15:34.60,dialogue,,0,0,0,,But before that,\Ncould you give me some time?
+Dialogue: 0,0:15:43.67,0:15:46.43,dialogue,,0,0,0,,W-Will you really be okay?
+Dialogue: 0,0:15:46.43,0:15:48.94,dialogue,,0,0,0,,Even if you're so strong,\Nyou can't face the creature!
+Dialogue: 0,0:15:48.94,0:15:51.65,dialogue,,0,0,0,,The enemy is an abomination\Ncapable of destroying the world! 
+Dialogue: 0,0:15:53.90,0:15:58.62,dialogue,,0,0,0,,They're right. My enemy is\Nan abomination straight out of a myth.
+Dialogue: 0,0:15:58.62,0:16:01.46,dialogue,,0,0,0,,A powerful enemy\Nthat could even defeat the gods
+Dialogue: 0,0:16:01.46,0:16:04.33,dialogue,,0,0,0,,from the walkthrough site\Nif they tried to take it on.
+Dialogue: 0,0:16:04.33,0:16:08.92,dialogue,,0,0,0,,If I get hit, even with my current stats,\NI won't make it out alive.
+Dialogue: 0,0:16:08.92,0:16:10.09,dialogue,,0,0,0,,But...
+Dialogue: 0,0:16:11.01,0:16:12.43,dialogue,,0,0,0,,I'll be fine.
+Dialogue: 0,0:16:12.43,0:16:14.59,dialogue,,0,0,0,,I understand it now.
+Dialogue: 0,0:16:17.68,0:16:21.10,dialogue,,0,0,0,,I'm no longer who I used to be.
+Dialogue: 0,0:16:21.98,0:16:25.48,dialogue,,0,0,0,,I've learned so many things\Nfrom the Internet so far.
+Dialogue: 0,0:16:27.36,0:16:31.74,dialogue,,0,0,0,,I'm no longer who I was back when I\Nfought the Apocalypse Dragon Ragnadrek.
+Dialogue: 0,0:16:33.26,0:16:36.03,dialogue,,0,0,0,,I've looked up information on this boss,
+Dialogue: 0,0:16:36.03,0:16:38.46,dialogue,,0,0,0,,studied the boss's\Nweaknesses and resistances,
+Dialogue: 0,0:16:38.46,0:16:40.16,dialogue,,0,0,0,,and mentally rehearsed\Nthe fight many times
+Dialogue: 0,0:16:40.16,0:16:43.50,dialogue,,0,0,0,,for the boss battle while watching\Nwalkthrough videos.
+Dialogue: 0,0:16:43.50,0:16:48.34,dialogue,,0,0,0,,That's why I can stand here confidently.
+Dialogue: 0,0:16:49.09,0:16:50.21,dialogue,,0,0,0,,Lady Lorna.
+Dialogue: 0,0:16:51.49,0:16:54.51,dialogue,,0,0,0,,You can enter the barrier\Nthrough this gate.
+Dialogue: 0,0:16:54.51,0:16:57.14,dialogue,,0,0,0,,But once you're in, that's it.
+Dialogue: 0,0:16:57.14,0:16:59.85,dialogue,,0,0,0,,There's no turning back.
+Dialogue: 0,0:16:59.85,0:17:06.52,dialogue,,0,0,0,,And we can't lift this barrier until\Nwe're sure the creature has been defeated.
+Dialogue: 0,0:17:06.52,0:17:07.86,dialogue,,0,0,0,,It's okay.
+Dialogue: 0,0:17:07.86,0:17:11.19,dialogue,,0,0,0,,For me, that makes it easier to fight.
+Dialogue: 0,0:17:11.19,0:17:12.65,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:17:13.61,0:17:14.65,dialogue,,0,0,0,,I'm sorry.
+Dialogue: 0,0:17:18.91,0:17:20.83,dialogue,,0,0,0,,I pray for your success.
+Dialogue: 0,0:17:22.87,0:17:27.17,dialogue,,0,0,0,,Huh? Please, stand up!
+Dialogue: 0,0:17:27.17,0:17:29.54,dialogue,,0,0,0,,We can't just let\Nthe Ocean King kneel by himself!
+Dialogue: 0,0:17:31.34,0:17:32.88,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:17:33.59,0:17:36.34,dialogue,,0,0,0,,Humans and the water dragons\Nare incompatible.
+Dialogue: 0,0:17:36.34,0:17:39.47,dialogue,,0,0,0,,That's what we were always taught.
+Dialogue: 0,0:17:39.47,0:17:41.81,dialogue,,0,0,0,,Humans are terrifying creatures.
+Dialogue: 0,0:17:41.81,0:17:45.10,dialogue,,0,0,0,,If they enter our country,\Ndisaster will strike...
+Dialogue: 0,0:17:45.10,0:17:49.52,dialogue,,0,0,0,,But while many are paralyzed\Nby the abomination's killing intent,
+Dialogue: 0,0:17:50.31,0:17:53.57,dialogue,,0,0,0,,you alone are determined to fight.
+Dialogue: 0,0:17:53.57,0:17:56.36,dialogue,,0,0,0,,This shouldn't be a human's business,
+Dialogue: 0,0:17:56.36,0:17:58.86,dialogue,,0,0,0,,but you're doing this\Nfor the water dragons...
+Dialogue: 0,0:17:58.86,0:18:03.87,dialogue,,0,0,0,,No, none of that matters anymore.
+Dialogue: 0,0:18:04.53,0:18:05.75,dialogue,,0,0,0,,Be safe...
+Dialogue: 0,0:18:05.75,0:18:06.91,dialogue,,0,0,0,,And good hunting.
+Dialogue: 0,0:18:10.13,0:18:11.17,dialogue,,0,0,0,,Okay.
+Dialogue: 0,0:18:12.00,0:18:13.01,dialogue,,0,0,0,,Servant! 
+Dialogue: 0,0:18:14.34,0:18:16.30,dialogue,,0,0,0,,You can't go!
+Dialogue: 0,0:18:16.30,0:18:18.01,dialogue,,0,0,0,,You'll die a pointless death!
+Dialogue: 0,0:18:20.01,0:18:21.22,dialogue,,0,0,0,,I don't want that!
+Dialogue: 0,0:18:21.22,0:18:22.40,dialogue,,0,0,0,,And I've finally...
+Dialogue: 0,0:18:23.14,0:18:25.39,dialogue,,0,0,0,,Made my first friend... 
+Dialogue: 0,0:18:26.56,0:18:27.94,dialogue,,0,0,0,,You're my...
+Dialogue: 0,0:18:29.11,0:18:31.03,dialogue,,0,0,0,,first friend...
+Dialogue: 0,0:18:32.27,0:18:33.50,dialogue,,0,0,0,,Lulu...
+Dialogue: 0,0:18:38.84,0:18:40.16,dialogue,,0,0,0,,It's okay.
+Dialogue: 0,0:18:40.16,0:18:42.78,dialogue,,0,0,0,,I'm not going anywhere.
+Dialogue: 0,0:18:42.78,0:18:45.45,dialogue,,0,0,0,,I won't leave your side, either.
+Dialogue: 0,0:18:46.87,0:18:49.54,dialogue,,0,0,0,,R-Really? 
+Dialogue: 0,0:18:49.54,0:18:50.54,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:18:51.29,0:18:55.80,dialogue,,0,0,0,,I mean... this spot is fine.
+Dialogue: 0,0:18:57.42,0:19:00.43,dialogue,,0,0,0,,Okay, time to bring this thing down!
+Dialogue: 0,0:19:00.43,0:19:01.82,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:19:04.31,0:19:05.40,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:19:05.40,0:19:06.40,dialogue,,0,0,0,,What?
+Dialogue: 0,0:19:07.18,0:19:08.85,dialogue,,0,0,0,,Heh?
+Dialogue: 0,0:19:08.85,0:19:11.90,dialogue,,0,0,0,,Okay, my attack actually hits!
+Dialogue: 0,0:19:11.90,0:19:14.23,dialogue,,0,0,0,,Just like the Internet said!
+Dialogue: 0,0:19:14.73,0:19:18.36,dialogue,,0,0,0,,Well then,\Nlet's get a little closer first...
+Dialogue: 0,0:19:18.36,0:19:19.78,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:19:21.60,0:19:22.90,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:19:24.28,0:19:25.49,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:19:30.00,0:19:32.96,dialogue,,0,0,0,,Bad news!\NAn extraordinary attack is coming!
+Dialogue: 0,0:19:33.29,0:19:34.54,dialogue,,0,0,0,,Everyone, run!
+Dialogue: 0,0:19:35.71,0:19:37.51,dialogue,,0,0,0,,Lady Lorna, that's enough...
+Dialogue: 0,0:19:38.09,0:19:39.09,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:19:42.51,0:19:43.51,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:19:44.02,0:19:45.22,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:19:45.22,0:19:47.18,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:19:47.18,0:19:51.94,dialogue,,0,0,0,,Oh, yeah. I had a chair.\NTime to take it out of my item box...
+Dialogue: 0,0:19:55.19,0:19:57.57,dialogue,,0,0,0,,Phew... That should do it.
+Dialogue: 0,0:19:57.57,0:19:59.23,dialogue,,0,0,0,,Petit Thu...
+Dialogue: 0,0:20:03.41,0:20:06.20,dialogue,,0,0,0,,This sound... It's changing forms!
+Dialogue: 0,0:20:06.20,0:20:07.58,dialogue,,0,0,0,,Forms?
+Dialogue: 0,0:20:07.58,0:20:08.58,dialogue,,0,0,0,,Change?!
+Dialogue: 0,0:20:09.04,0:20:12.75,dialogue,,0,0,0,,I heard it changes\Nbetween forms when it attacks.
+Dialogue: 0,0:20:12.75,0:20:16.09,dialogue,,0,0,0,,I don't know exactly\Nhow many forms there are, though.
+Dialogue: 0,0:20:16.09,0:20:21.09,dialogue,,0,0,0,,This is probably the star form\Nthat has a self-healing ability.
+Dialogue: 0,0:20:21.09,0:20:23.18,dialogue,,0,0,0,,Self-healing?!
+Dialogue: 0,0:20:23.18,0:20:25.22,dialogue,,0,0,0,,How do we defeat it?!
+Dialogue: 0,0:20:25.22,0:20:27.18,dialogue,,0,0,0,,Let's use this here...
+Dialogue: 0,0:20:27.76,0:20:28.86,dialogue,,0,0,0,,Reflection!
+Dialogue: 0,0:20:30.10,0:20:32.76,dialogue,,0,0,0,,And followed by a twofold...
+Dialogue: 0,0:20:32.77,0:20:34.10,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:20:37.86,0:20:39.07,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:20:39.40,0:20:40.44,dialogue,,0,0,0,,Terra Drain!
+Dialogue: 0,0:20:41.02,0:20:42.32,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:20:42.83,0:20:43.96,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:20:44.53,0:20:45.66,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:20:48.20,0:20:51.12,dialogue,,0,0,0,,I-Is it changing forms again?!
+Dialogue: 0,0:20:51.52,0:20:52.62,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:20:54.92,0:20:56.08,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:20:56.79,0:20:58.29,dialogue,,0,0,0,,Terra Drain!
+Dialogue: 0,0:20:58.29,0:20:59.55,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:21:01.55,0:21:03.30,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:21:03.30,0:21:04.55,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:21:05.27,0:21:06.64,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:21:08.01,0:21:09.81,dialogue,,0,0,0,,Sh-She's still at it?!
+Dialogue: 0,0:21:10.73,0:21:11.76,dialogue,,0,0,0,,What the heck?
+Dialogue: 0,0:21:12.71,0:21:16.44,dialogue,,0,0,0,,It's not what I expected... 
+Dialogue: 0,0:21:16.44,0:21:18.81,dialogue,,0,0,0,,Wh-What's going on here?
+Dialogue: 0,0:21:18.81,0:21:23.19,dialogue,,0,0,0,,I-Is this even allowed?
+Dialogue: 0,0:21:23.61,0:21:26.70,dialogue,,0,0,0,,Yep. I can see the patterns now.
+Dialogue: 0,0:21:27.28,0:21:29.95,dialogue,,0,0,0,,Just like the Internet said.
+Dialogue: 0,0:21:30.95,0:21:35.50,dialogue,,0,0,0,,Attacking the boss without any retaliation\Nor having to enter the boss area...
+Dialogue: 0,0:21:35.50,0:21:40.17,dialogue,,0,0,0,,In the words of the gods,\Nit's called a "cheese strat".
+Dialogue: 0,0:21:40.50,0:21:45.02,dialogue,,0,0,0,,Now, to top it off, an all-out...
+Dialogue: 0,0:21:45.03,0:21:46.97,dialogue,,0,0,0,,Petit Thunder!
+Dialogue: 0,0:21:56.96,0:22:00.02,dialogue,,0,0,0,,Oh, looks like I took it down!
+Dialogue: 0,0:22:00.02,0:22:02.78,dialogue,,0,0,0,,Now the world should be safe, right?
+Dialogue: 0,0:22:05.15,0:22:09.28,dialogue,,0,0,0,,Wait... Huh???
+Dialogue: 0,0:22:10.97,0:22:14.18,dialogue,,0,0,0,,♪Your voice, saying "I love you"♪
+Dialogue: 0,0:22:14.18,0:22:17.81,dialogue,,0,0,0,,♪Like the repeating waves,\Nit grows dear to me♪
+Dialogue: 0,0:22:17.81,0:22:21.40,dialogue,,0,0,0,,♪A gentle song, like magic♪
+Dialogue: 0,0:22:21.40,0:22:26.47,dialogue,,0,0,0,,♪Let me hear it by your side,\Nat the end of this journey♪
+Dialogue: 0,0:22:32.70,0:22:35.91,dialogue,,0,0,0,,♪Hey, I want to save you♪
+Dialogue: 0,0:22:35.91,0:22:39.42,dialogue,,0,0,0,,♪But I want to be saved too♪
+Dialogue: 0,0:22:39.42,0:22:42.88,dialogue,,0,0,0,,♪Searching for a reason to exist♪
+Dialogue: 0,0:22:42.88,0:22:45.17,dialogue,,0,0,0,,♪A solo session of self-reflection♪
+Dialogue: 0,0:22:46.42,0:22:50.30,dialogue,,0,0,0,,♪Before this world comes to an end♪
+Dialogue: 0,0:22:50.30,0:22:53.89,dialogue,,0,0,0,,♪I have to find you soon♪
+Dialogue: 0,0:22:53.89,0:22:57.35,dialogue,,0,0,0,,♪Toward the tomorrow I've held onto♪
+Dialogue: 0,0:22:57.35,0:22:59.73,dialogue,,0,0,0,,♪Please, keep moving forward♪
+Dialogue: 0,0:23:01.56,0:23:04.73,dialogue,,0,0,0,,♪A lazy wish,\NI don't even have any certainty♪
+Dialogue: 0,0:23:04.73,0:23:06.57,dialogue,,0,0,0,,♪We don't need winners or losers♪
+Dialogue: 0,0:23:06.57,0:23:08.74,dialogue,,0,0,0,,♪Let's turn the switch off♪
+Dialogue: 0,0:23:08.74,0:23:11.91,dialogue,,0,0,0,,♪Need to be early tomorrow,\Nbut I can't sleep from overthinking♪
+Dialogue: 0,0:23:11.91,0:23:14.33,dialogue,,0,0,0,,♪Ah, time to say goodbye to today♪
+Dialogue: 0,0:23:16.04,0:23:19.20,dialogue,,0,0,0,,♪Your voice, saying "I love you"♪
+Dialogue: 0,0:23:19.20,0:23:22.79,dialogue,,0,0,0,,♪Like the repeating waves,\Nit grows dear to me♪
+Dialogue: 0,0:23:22.79,0:23:26.38,dialogue,,0,0,0,,♪I recall it, like magic♪
+Dialogue: 0,0:23:26.38,0:23:31.30,dialogue,,0,0,0,,♪That warmth, halfway\Nthrough my journey♪

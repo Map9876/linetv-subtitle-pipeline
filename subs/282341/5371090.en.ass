@@ -1,0 +1,439 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.97,0:00:05.31,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Huh?! It's me!
+Dialogue: 0,0:00:11.44,0:00:12.82,5-normal,,0,0,0,,{\fs85\fad(330,0)\bord3\b1\c&H344324&\3c&HEDECE7&\frz28.43\pos(178.331,179.501)}Bring of Wind
+Dialogue: 0,0:00:22.29,0:00:23.50,5-normal,,0,0,0,,{\fs85\bord6\fad(330,180)\b1\c&H2B2025&\3c&H2B2025&\pos(960,518.668)}Rock Fang
+Dialogue: 0,0:00:22.29,0:00:23.50,5-normal,,0,0,0,,{\fs85\bord3\fad(330,180)\b1\c&H2B2025&\3c&HF9E4F4&\pos(960,518.668)}Rock Fang
+Dialogue: 0,0:07:48.74,0:07:50.53,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- No! Let me go!
+Dialogue: 0,0:07:50.75,0:07:54.47,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Bart! Bart! Bart!
+Dialogue: 0,0:07:54.90,0:07:57.03,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Please wake up!
+Dialogue: 0,0:09:22.50,0:09:24.58,5-normal,,0,0,0,,{\fs90\bord3\fad(510,0)\b1\c&H54C1C8&\3c&HEAEDF2&\pos(960,98.668)}Over Heal
+Dialogue: 0,0:10:45.04,0:10:50.04,5-normal,,0,0,0,,{\pos(960,390)\fs70\b1\bord0\c&HF0EFF1&}Episode 5
+Dialogue: 0,0:10:45.04,0:10:50.04,5-normal,,0,0,0,,{\pos(960,690)\fs80\b1\bord0\c&HF0EFF1&}The Horror! The Shadow of the Dead Stirring Beneath the Earth
+Dialogue: 0,0:13:53.81,0:13:55.27,5-normal,,0,0,0,,{\fs85\fad(300,390)\bord8\b1\c&H423ABC&\3c&H8A4B3F&\pos(779.711,604.572)\frz19.59}Double Armor Lariat
+Dialogue: 0,0:13:53.81,0:13:55.27,5-normal,,0,0,0,,{\fs85\fad(300,390)\bord4\b1\c&H423ABC&\3c&HE8E8EA&\pos(779.711,604.572)\frz19.59}Double Armor Lariat
+Dialogue: 0,0:16:07.44,0:16:10.82,5-normal,,0,0,0,,{\fs100\bord12\b1\c&H0B19D4&\3c&H93583F&\pos(960,436.668)}Dai-Golem
+Dialogue: 0,0:16:07.44,0:16:10.82,5-normal,,0,0,0,,{\fs100\bord7\b1\c&H0B19D4&\3c&HB3C2C5&\pos(960,436.668)}Dai-Golem
+Dialogue: 0,0:16:07.44,0:16:10.82,5-normal,,0,0,0,,{\fs100\bord3\b1\c&H0B19D4&\3c&H161B4D&\pos(960,436.668)}Dai-Golem
+Dialogue: 0,0:16:37.89,0:16:39.35,6-normal,,0,0,0,,{\fs80\bord3\b1\fad(270,0)\c&H54C1C8&\3c&HEAEDF2&\pos(1377.731,203.735)}Judgment
+Dialogue: 0,0:17:44.45,0:17:45.66,5-normal,,0,0,0,,{\fs85\fad(300,0)\bord6\b1\c&H3E363A&\3c&H3E363A&\pos(496.931,128.801)}Rock Fang
+Dialogue: 0,0:17:44.45,0:17:45.66,5-normal,,0,0,0,,{\fs85\fad(300,0)\bord3\b1\c&H452C3F&\3c&HFFF4FF&\pos(496.931,128.801)}Rock Fang
+Dialogue: 0,0:18:07.56,0:18:08.65,5-normal,,0,0,0,,{\fs100\bord5\frz7.126\fad(210,0)\b1\c&H071BE1&\3c&H232227&\pos(1002.797,550.402)}Flame Viper
+Dialogue: 0,0:19:44.95,0:19:47.41,4-normal,,0,0,0,,{\fs80\fad(450,0)\bord0\b1\c&HF3EDEA&\3c&H352F24&\pos(166.731,391.201)}Holy Hilk Kingdom\NHoly Capital Fehrbio Alsus
+Dialogue: 0,0:19:47.70,0:19:51.42,5-normal,,0,0,0,,{\fs80\fad(450,0)\bord3\b1\c&HF3EDEA&\3c&H141716&\pos(413.4,92)}Alsus Central Cathedral
+Dialogue: 0,0:23:40.02,0:23:45.02,5-normal,,0,0,0,,{\pos(960,395)\fs70\b1\bord0\c&HF0EFF1&}Next Episode
+Dialogue: 0,0:23:40.02,0:23:45.02,5-normal,,0,0,0,,{\pos(960,720)\fs80\b1\bord0\c&HF0EFF1&}What Floats Upon the Dragon King's Spring\Nis the Truth of This Other World
+Dialogue: 0,0:23:45.02,0:23:50.03,4-normal,,0,0,0,,{\fs70\bord3\b1\c&H8B00B9&\3c&HDAF0F4&\pos(280.998,298.001)}#PontaIs\NWanderingAgain
+Dialogue: 0,0:23:45.02,0:23:50.03,6-normal,,0,0,0,,{\fs70\bord3\b1\c&H8B00B9&\3c&HDAF0F4&\pos(1638.665,227)}Using earth magic inside caves\Nis strictly prohibited!
+Dialogue: 0,0:00:00.43,0:00:02.06,dialogue,,0,0,0,,Hello there. This is Arc.
+Dialogue: 0,0:00:02.06,0:00:05.31,dialogue,,0,0,0,,What awaited us as we came to\Ninvestigate this mysterious facility...
+Dialogue: 0,0:00:06.69,0:00:09.28,dialogue,,0,0,0,,Everyone, stay back!
+Dialogue: 0,0:00:09.28,0:00:11.11,dialogue,,0,0,0,,Bring of Wind!
+Dialogue: 0,0:00:16.45,0:00:17.61,dialogue,,0,0,0,,Not bad.
+Dialogue: 0,0:00:17.61,0:00:18.74,dialogue,,0,0,0,,Good job, Arc!
+Dialogue: 0,0:00:18.74,0:00:20.83,dialogue,,0,0,0,,I'm gonna finish the rest all at once!
+Dialogue: 0,0:00:20.83,0:00:22.95,dialogue,,0,0,0,,Rock Fang!
+Dialogue: 0,0:00:24.25,0:00:24.75,dialogue,,0,0,0,,Eh?
+Dialogue: 0,0:00:24.75,0:00:25.96,dialogue,,0,0,0,,Wait, Arc!
+Dialogue: 0,0:00:28.71,0:00:30.47,dialogue,,0,0,0,,Hey, Arc?
+Dialogue: 0,0:00:30.47,0:00:33.09,dialogue,,0,0,0,,If you use earth magic\Nin this kind of place...
+Dialogue: 0,0:00:42.64,0:00:48.52,dialogue,,0,0,0,,♪Hold love, dreams, and burning romance\Nclose to your heart♪
+Dialogue: 0,0:00:59.03,0:01:03.91,dialogue,,0,0,0,,♪When the morning sun rises,\Na new day begins once more♪
+Dialogue: 0,0:01:03.91,0:01:08.46,dialogue,,0,0,0,,♪Though I walk along beautiful country roads,\NI always come upon wicked deeds♪
+Dialogue: 0,0:01:08.46,0:01:13.55,dialogue,,0,0,0,,♪How could I ever allow the tears of\Nthe innocent to go unanswered?♪
+Dialogue: 0,0:01:13.55,0:01:19.05,dialogue,,0,0,0,,♪Until I unleash the power\Noverflowing in these hands♪
+Dialogue: 0,0:01:19.70,0:01:21.35,dialogue,,0,0,0,,But when it's that big...
+Dialogue: 0,0:01:21.75,0:01:24.10,dialogue,,0,0,0,,The Mightiest Giant God Dai-Golem!
+Dialogue: 0,0:01:24.42,0:01:26.10,dialogue,,0,0,0,,That's how it looks to me!
+Dialogue: 0,0:01:26.11,0:01:27.19,dialogue,,0,0,0,,This is intense!
+Dialogue: 0,0:01:29.19,0:01:39.45,dialogue,,0,0,0,,♪Those who commit evil deserve no mercy♪
+Dialogue: 0,0:01:39.45,0:01:44.75,dialogue,,0,0,0,,♪That's right, my heart\Nis overflowing with dreams♪
+Dialogue: 0,0:01:44.75,0:01:49.79,dialogue,,0,0,0,,♪Come on, let's keep chasing it,\Ndown this endless road♪
+Dialogue: 0,0:01:49.79,0:01:54.38,dialogue,,0,0,0,,♪Wherever our wandering footsteps lead,♪
+Dialogue: 0,0:01:54.38,0:01:59.89,dialogue,,0,0,0,,♪let's make flowers of smiles bloom♪
+Dialogue: 0,0:01:59.89,0:02:04.64,dialogue,,0,0,0,,♪The journey goes on,\Nbeyond that distant sea♪
+Dialogue: 0,0:02:04.64,0:02:09.85,dialogue,,0,0,0,,♪Today, once again, I wander on,\Nwherever the wind may take me♪
+Dialogue: 0,0:02:14.30,0:02:15.99,dialogue,,0,0,0,,Intruders?
+Dialogue: 0,0:02:15.99,0:02:18.17,dialogue,,0,0,0,,Who are they?
+Dialogue: 0,0:02:18.17,0:02:20.99,dialogue,,0,0,0,,It seems they're the elven warriors.
+Dialogue: 0,0:02:21.24,0:02:23.62,dialogue,,0,0,0,,But there's no need to worry.
+Dialogue: 0,0:02:23.62,0:02:26.50,dialogue,,0,0,0,,I think this might be good fortune.
+Dialogue: 0,0:02:29.89,0:02:32.51,dialogue,,0,0,0,,What situation am I in right now?
+Dialogue: 0,0:02:33.69,0:02:36.76,dialogue,,0,0,0,,Lady Ariane, are you okay?
+Dialogue: 0,0:02:38.82,0:02:40.20,dialogue,,0,0,0,,Chiyome?
+Dialogue: 0,0:02:41.33,0:02:43.69,dialogue,,0,0,0,,I see, so it was Sir Arc.
+Dialogue: 0,0:02:43.69,0:02:45.99,dialogue,,0,0,0,,Thank you for saving me.
+Dialogue: 0,0:02:46.00,0:02:47.64,dialogue,,0,0,0,,But why are you here?
+Dialogue: 0,0:02:47.98,0:02:51.96,dialogue,,0,0,0,,When we, the Jinshin clan,\Nheard about Lieza Village,
+Dialogue: 0,0:02:51.97,0:02:53.86,dialogue,,0,0,0,,we felt nothing but doubt.
+Dialogue: 0,0:02:54.23,0:02:56.67,dialogue,,0,0,0,,So when I investigated this place,
+Dialogue: 0,0:02:56.67,0:02:59.62,dialogue,,0,0,0,,not only did I sense\Nthe malevolence of death,
+Dialogue: 0,0:02:59.62,0:03:02.12,dialogue,,0,0,0,,I also heard your voices.
+Dialogue: 0,0:03:03.19,0:03:07.79,dialogue,,0,0,0,,The beastmen can also sense\Nthe malevolence of death, I see.
+Dialogue: 0,0:03:07.79,0:03:08.79,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:03:08.80,0:03:11.98,dialogue,,0,0,0,,But unlike the elves,\Nwe cannot see them.
+Dialogue: 0,0:03:11.98,0:03:13.21,dialogue,,0,0,0,,Ponta.
+Dialogue: 0,0:03:13.21,0:03:15.63,dialogue,,0,0,0,,Do you know the location\Nof Arc and Big Sis?
+Dialogue: 0,0:03:20.22,0:03:23.06,dialogue,,0,0,0,,Oh well, there's no need to worry\Nif it's them.
+Dialogue: 0,0:03:23.06,0:03:24.64,dialogue,,0,0,0,,Anyway, let's move now.
+Dialogue: 0,0:03:24.64,0:03:25.67,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:03:27.67,0:03:30.71,dialogue,,0,0,0,,Weren't you taught not to use\Nearth magic in caves
+Dialogue: 0,0:03:30.71,0:03:34.27,dialogue,,0,0,0,,or enclosed spaces because\Nit can weaken the ground?
+Dialogue: 0,0:03:34.27,0:03:38.78,dialogue,,0,0,0,,Come to think of it, I think Lady Ariane\Nwarned me about that before.
+Dialogue: 0,0:03:38.78,0:03:40.53,dialogue,,0,0,0,,How embarrassing of me.
+Dialogue: 0,0:03:40.53,0:03:44.65,dialogue,,0,0,0,,Anyway, why are there undead\Nin a place like this?
+Dialogue: 0,0:03:46.29,0:03:49.29,dialogue,,0,0,0,,Looks like we'll need to investigate.
+Dialogue: 0,0:03:51.65,0:03:54.29,dialogue,,0,0,0,,I wonder if Lady Ariane\Nand Ponta are okay.
+Dialogue: 0,0:03:54.29,0:03:57.04,dialogue,,0,0,0,,You don't need to worry about Arin.
+Dialogue: 0,0:03:57.04,0:03:59.50,dialogue,,0,0,0,,After all, I'm the one who trained her.
+Dialogue: 0,0:03:59.50,0:04:01.88,dialogue,,0,0,0,,You clearly trust her quite a lot.
+Dialogue: 0,0:04:01.88,0:04:06.80,dialogue,,0,0,0,,Though I was really looking forward to\Nseeing just how much she's grown.
+Dialogue: 0,0:04:06.80,0:04:11.81,dialogue,,0,0,0,,You seemed to have completely read\NLady Ariane's moves back then.
+Dialogue: 0,0:04:11.81,0:04:14.31,dialogue,,0,0,0,,Arin is a straightforward person.
+Dialogue: 0,0:04:14.31,0:04:16.43,dialogue,,0,0,0,,She always sticks to the basics.
+Dialogue: 0,0:04:16.43,0:04:19.07,dialogue,,0,0,0,,I wonder if she'll be okay\Non her own like that.
+Dialogue: 0,0:04:19.07,0:04:21.94,dialogue,,0,0,0,,And that's why you called her to do\Nthis mission together?
+Dialogue: 0,0:04:21.95,0:04:26.20,dialogue,,0,0,0,,No, I called her to check if some\Nweirdo might latch onto her.
+Dialogue: 0,0:04:28.65,0:04:30.92,dialogue,,0,0,0,,After we parted ways,
+Dialogue: 0,0:04:30.92,0:04:33.97,dialogue,,0,0,0,,I returned to the village\Nand gathered some information.
+Dialogue: 0,0:04:33.97,0:04:36.21,dialogue,,0,0,0,,Did you find out anything?
+Dialogue: 0,0:04:36.21,0:04:39.48,dialogue,,0,0,0,,Remember when Udolan\Nwas using demon beasts?
+Dialogue: 0,0:04:39.48,0:04:45.52,dialogue,,0,0,0,,It seems others used demon beasts to\Nabduct elves, beastmen, and humans.
+Dialogue: 0,0:04:46.30,0:04:50.07,dialogue,,0,0,0,,And it appears the victims are\Nnot being taken abroad,
+Dialogue: 0,0:04:50.08,0:04:53.85,dialogue,,0,0,0,,but are being gathered at a certain\Nlocation within the Rhoden Kingdom.
+Dialogue: 0,0:04:53.85,0:04:55.27,dialogue,,0,0,0,,Is that here?
+Dialogue: 0,0:04:55.27,0:04:56.67,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:04:56.67,0:05:01.09,dialogue,,0,0,0,,Yakoff, who founded Lieza Village,\Nseems to have been a foreign merchant.
+Dialogue: 0,0:05:01.09,0:05:03.21,dialogue,,0,0,0,,I know about that, too.
+Dialogue: 0,0:05:03.21,0:05:06.41,dialogue,,0,0,0,,But which country's merchant was he?
+Dialogue: 0,0:05:06.41,0:05:10.05,dialogue,,0,0,0,,That's the thing. No matter how much\NI investigate, I can't figure it out.
+Dialogue: 0,0:05:10.05,0:05:12.24,dialogue,,0,0,0,,I can't find any clues at all.
+Dialogue: 0,0:05:20.63,0:05:22.66,dialogue,,0,0,0,,What does Lord Fangas say?
+Dialogue: 0,0:05:22.66,0:05:27.09,dialogue,,0,0,0,,It seems the rescue and liberation\Nof the elves aren't going well.
+Dialogue: 0,0:05:27.49,0:05:30.31,dialogue,,0,0,0,,Even after being freed from\Nnobles and merchants,
+Dialogue: 0,0:05:30.31,0:05:34.34,dialogue,,0,0,0,,some are being kidnapped by different\Ngroups almost immediately afterward.
+Dialogue: 0,0:05:34.34,0:05:35.60,dialogue,,0,0,0,,Is that so?
+Dialogue: 0,0:05:35.60,0:05:38.26,dialogue,,0,0,0,,I don't know if it's related,
+Dialogue: 0,0:05:38.26,0:05:41.23,dialogue,,0,0,0,,but there's one more thing that\Nhas been on my mind.
+Dialogue: 0,0:05:41.23,0:05:43.32,dialogue,,0,0,0,,Do you know about the Hilk Church?
+Dialogue: 0,0:05:43.32,0:05:44.43,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:05:44.83,0:05:49.32,dialogue,,0,0,0,,I've heard their followers have been\Nincreasing even in the Rhoden Kingdom.
+Dialogue: 0,0:05:49.63,0:05:53.20,dialogue,,0,0,0,,It's supposedly a religion\Nwith common teachings,
+Dialogue: 0,0:05:53.20,0:05:56.33,dialogue,,0,0,0,,praying to god and wishing\Nfor peace, but...
+Dialogue: 0,0:05:56.69,0:05:59.34,dialogue,,0,0,0,,It apparently teaches that\Nelves and beastmen
+Dialogue: 0,0:05:59.34,0:06:02.72,dialogue,,0,0,0,,are inferior to humans,\Nand should be driven out.
+Dialogue: 0,0:06:12.37,0:06:14.14,dialogue,,0,0,0,,What's wrong, Lady Eevin?
+Dialogue: 0,0:06:14.74,0:06:16.14,dialogue,,0,0,0,,This is...
+Dialogue: 0,0:06:30.33,0:06:31.61,dialogue,,0,0,0,,Wow...
+Dialogue: 0,0:06:31.61,0:06:32.66,dialogue,,0,0,0,,What is this place?
+Dialogue: 0,0:06:32.66,0:06:35.32,dialogue,,0,0,0,,Looks like a runestone mine.
+Dialogue: 0,0:06:35.32,0:06:36.37,dialogue,,0,0,0,,Runestone?
+Dialogue: 0,0:06:36.37,0:06:37.65,dialogue,,0,0,0,,You don't know about them?
+Dialogue: 0,0:06:37.65,0:06:40.16,dialogue,,0,0,0,,How have you lived all this time?
+Dialogue: 0,0:06:40.16,0:06:42.04,dialogue,,0,0,0,,Well...
+Dialogue: 0,0:06:42.77,0:06:44.55,dialogue,,0,0,0,,Light this on fire.
+Dialogue: 0,0:06:50.51,0:06:51.55,dialogue,,0,0,0,,What the...!
+Dialogue: 0,0:06:51.56,0:06:54.56,dialogue,,0,0,0,,Runestones are used as fuel.
+Dialogue: 0,0:06:55.00,0:07:00.31,dialogue,,0,0,0,,With this much, a country's coffers\Nwill be filled through trade.
+Dialogue: 0,0:07:04.58,0:07:06.32,dialogue,,0,0,0,,You there! Don't stop!
+Dialogue: 0,0:07:06.32,0:07:08.44,dialogue,,0,0,0,,Come back to work!
+Dialogue: 0,0:07:08.44,0:07:09.99,dialogue,,0,0,0,,How awful!
+Dialogue: 0,0:07:11.20,0:07:12.49,dialogue,,0,0,0,,Isn't she...
+Dialogue: 0,0:07:21.21,0:07:23.69,dialogue,,0,0,0,,So this is where those two are.
+Dialogue: 0,0:07:23.69,0:07:24.86,dialogue,,0,0,0,,Do you know them?
+Dialogue: 0,0:07:24.86,0:07:26.51,dialogue,,0,0,0,,The elves who went missing.
+Dialogue: 0,0:07:26.51,0:07:27.71,dialogue,,0,0,0,,What?!
+Dialogue: 0,0:07:29.09,0:07:31.18,dialogue,,0,0,0,,Watch out!\NIt's going to fall apart!
+Dialogue: 0,0:07:39.05,0:07:40.18,dialogue,,0,0,0,,No!
+Dialogue: 0,0:07:41.07,0:07:43.52,dialogue,,0,0,0,,Bart! Bart!
+Dialogue: 0,0:07:43.52,0:07:45.55,dialogue,,0,0,0,,Please get a hold of yourself, Bart!
+Dialogue: 0,0:07:45.55,0:07:47.02,dialogue,,0,0,0,,Get out of the way!
+Dialogue: 0,0:07:47.42,0:07:50.29,dialogue,,0,0,0,,Ah, he's no hope.
+Dialogue: 0,0:07:50.53,0:07:54.47,dialogue,,0,0,0,,Even though he's a new addition.\NHow useless...
+Dialogue: 0,0:07:54.47,0:07:57.03,dialogue,,0,0,0,,Hey! Take this one to\Nthe experimental site!
+Dialogue: 0,0:08:00.93,0:08:03.15,dialogue,,0,0,0,,Bart! Bart!
+Dialogue: 0,0:08:03.15,0:08:06.46,dialogue,,0,0,0,,No! Bart!
+Dialogue: 0,0:08:06.46,0:08:08.65,dialogue,,0,0,0,,I can't forgive them.
+Dialogue: 0,0:08:08.65,0:08:10.82,dialogue,,0,0,0,,We have to do something quickly.
+Dialogue: 0,0:08:10.82,0:08:13.18,dialogue,,0,0,0,,They said something about\Nthe experimental site.
+Dialogue: 0,0:08:13.52,0:08:15.24,dialogue,,0,0,0,,Let's find out!
+Dialogue: 0,0:08:24.03,0:08:25.52,dialogue,,0,0,0,,Is this the experimental site?
+Dialogue: 0,0:08:25.52,0:08:27.33,dialogue,,0,0,0,,It's like a morgue.
+Dialogue: 0,0:08:29.15,0:08:30.15,dialogue,,0,0,0,,Ponta!
+Dialogue: 0,0:08:30.15,0:08:31.99,dialogue,,0,0,0,,Arc! Big Sis!
+Dialogue: 0,0:08:31.99,0:08:33.28,dialogue,,0,0,0,,Arin!
+Dialogue: 0,0:08:34.51,0:08:37.27,dialogue,,0,0,0,,Oh, Lady Chiyome.\NYou're back.
+Dialogue: 0,0:08:37.27,0:08:40.09,dialogue,,0,0,0,,Yes, I'm glad to see you safe.
+Dialogue: 0,0:08:40.09,0:08:41.16,dialogue,,0,0,0,,Who is this girl?
+Dialogue: 0,0:08:41.48,0:08:44.04,dialogue,,0,0,0,,She's Chiyome of the Jinshin clan.
+Dialogue: 0,0:08:44.04,0:08:45.99,dialogue,,0,0,0,,That's my older sister, Eevin.
+Dialogue: 0,0:08:45.99,0:08:48.29,dialogue,,0,0,0,,I'm Chiyome.\NPleased to make your acquaintance
+Dialogue: 0,0:08:48.29,0:08:50.13,dialogue,,0,0,0,,Nice to meet you, too.
+Dialogue: 0,0:08:50.13,0:08:52.30,dialogue,,0,0,0,,More importantly, where's the "Big Sis"?
+Dialogue: 0,0:08:52.30,0:08:53.84,dialogue,,0,0,0,,Yes, yes...
+Dialogue: 0,0:08:53.84,0:08:55.30,dialogue,,0,0,0,,So what is this place?
+Dialogue: 0,0:08:55.79,0:08:58.35,dialogue,,0,0,0,,A mortuary?
+Dialogue: 0,0:08:58.35,0:08:59.57,dialogue,,0,0,0,,I don't know.
+Dialogue: 0,0:08:59.57,0:09:01.91,dialogue,,0,0,0,,But those guys called this place\Nan experimental site.
+Dialogue: 0,0:09:01.91,0:09:03.35,dialogue,,0,0,0,,Experimental site?
+Dialogue: 0,0:09:09.15,0:09:11.15,dialogue,,0,0,0,,Oh! He's still alive.
+Dialogue: 0,0:09:11.44,0:09:12.99,dialogue,,0,0,0,,This person is still alive, too.
+Dialogue: 0,0:09:12.99,0:09:14.54,dialogue,,0,0,0,,This one, too.
+Dialogue: 0,0:09:14.54,0:09:17.03,dialogue,,0,0,0,,Some of them are still breathing.
+Dialogue: 0,0:09:17.36,0:09:18.29,dialogue,,0,0,0,,All right!
+Dialogue: 0,0:09:20.58,0:09:22.29,dialogue,,0,0,0,,Over Heal!
+Dialogue: 0,0:09:38.84,0:09:40.55,dialogue,,0,0,0,,Thank goodness.
+Dialogue: 0,0:09:40.55,0:09:41.75,dialogue,,0,0,0,,I'm alive.
+Dialogue: 0,0:09:43.55,0:09:44.39,dialogue,,0,0,0,,No way.
+Dialogue: 0,0:09:44.83,0:09:47.25,dialogue,,0,0,0,,Anything goes with Sir Arc, after all.
+Dialogue: 0,0:09:49.15,0:09:50.35,dialogue,,0,0,0,,Thank you!
+Dialogue: 0,0:09:50.35,0:09:51.65,dialogue,,0,0,0,,We are saved!
+Dialogue: 0,0:09:51.65,0:09:53.44,dialogue,,0,0,0,,You're here to save us?
+Dialogue: 0,0:09:53.45,0:09:55.07,dialogue,,0,0,0,,Who are you people?
+Dialogue: 0,0:09:55.41,0:09:57.78,dialogue,,0,0,0,,We are warriors from Maple.
+Dialogue: 0,0:09:57.78,0:09:59.57,dialogue,,0,0,0,,What's actually going on here?
+Dialogue: 0,0:09:59.57,0:10:03.79,dialogue,,0,0,0,,Apparently we've been\Ndeceived by Yakoff.
+Dialogue: 0,0:10:05.06,0:10:06.79,dialogue,,0,0,0,,Huh? What's wrong, Ponta?
+Dialogue: 0,0:10:15.05,0:10:16.38,dialogue,,0,0,0,,Some people are still alive?!
+Dialogue: 0,0:10:16.38,0:10:18.26,dialogue,,0,0,0,,No, they are undead!
+Dialogue: 0,0:10:18.26,0:10:19.89,dialogue,,0,0,0,,This is Yakoff's work!
+Dialogue: 0,0:10:19.89,0:10:23.47,dialogue,,0,0,0,,Yakoff gathered us here\Nto work until we die.
+Dialogue: 0,0:10:23.47,0:10:28.23,dialogue,,0,0,0,,After that, he's using our corpses as\Nan experiment to create the undead.
+Dialogue: 0,0:10:28.23,0:10:29.33,dialogue,,0,0,0,,What?!
+Dialogue: 0,0:10:29.33,0:10:32.24,dialogue,,0,0,0,,He's creating undead artificially?
+Dialogue: 0,0:10:32.24,0:10:34.91,dialogue,,0,0,0,,Then, the undead that\Nwas chasing us earlier...
+Dialogue: 0,0:10:34.91,0:10:36.48,dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:10:37.53,0:10:38.83,dialogue,,0,0,0,,Yakoff!
+Dialogue: 0,0:10:39.99,0:10:43.64,dialogue,,0,0,0,,Welcome, elven warriors.
+Dialogue: 0,0:10:52.33,0:10:57.16,dialogue,,0,0,0,,Yakoff, so you used Lieza Village to\Ngather workers for the mine.
+Dialogue: 0,0:10:57.16,0:11:00.09,dialogue,,0,0,0,,How did you find a vein this big?
+Dialogue: 0,0:11:00.43,0:11:04.04,dialogue,,0,0,0,,This is a secret that\Nmy wife's family kept
+Dialogue: 0,0:11:04.04,0:11:07.22,dialogue,,0,0,0,,even from the royal family\Nfor generations.
+Dialogue: 0,0:11:07.22,0:11:08.60,dialogue,,0,0,0,,What did you say?
+Dialogue: 0,0:11:08.61,0:11:13.11,dialogue,,0,0,0,,They were making a fortune by\Nsmuggling runestones.
+Dialogue: 0,0:11:13.42,0:11:15.33,dialogue,,0,0,0,,To protect this secret,
+Dialogue: 0,0:11:15.33,0:11:18.86,dialogue,,0,0,0,,they forbid the villagers to make\Ncontact with the outside, yes?
+Dialogue: 0,0:11:18.86,0:11:23.87,dialogue,,0,0,0,,Most of the villagers seemed not to\Nknow about this vein as well.
+Dialogue: 0,0:11:23.87,0:11:27.37,dialogue,,0,0,0,,Then, how did you know that?
+Dialogue: 0,0:11:27.37,0:11:29.70,dialogue,,0,0,0,,It's not me.
+Dialogue: 0,0:11:29.70,0:11:31.75,dialogue,,0,0,0,,But the Great One.
+Dialogue: 0,0:11:31.75,0:11:33.38,dialogue,,0,0,0,,The Great One?
+Dialogue: 0,0:11:33.82,0:11:38.87,dialogue,,0,0,0,,The Great One realized it\Nand ordered me to obtain it.
+Dialogue: 0,0:11:38.88,0:11:42.01,dialogue,,0,0,0,,How were you, an outsider,\Nable to come into this village?
+Dialogue: 0,0:11:42.01,0:11:43.83,dialogue,,0,0,0,,Even a village deep in the mountains
+Dialogue: 0,0:11:43.83,0:11:47.51,dialogue,,0,0,0,,can't totally cut itself off\Nfrom the outside world.
+Dialogue: 0,0:11:47.90,0:11:49.90,dialogue,,0,0,0,,Medicines, tools...
+Dialogue: 0,0:11:49.91,0:11:53.52,dialogue,,0,0,0,,There are a lot of things that\Nmust be obtained from the outside.
+Dialogue: 0,0:11:53.52,0:11:56.52,dialogue,,0,0,0,,So that's how you got close\Nto Mrs. Lieza.
+Dialogue: 0,0:11:56.90,0:12:01.90,dialogue,,0,0,0,,It's easy to win a naive\Ncountry girl's heart.
+Dialogue: 0,0:12:02.41,0:12:05.24,dialogue,,0,0,0,,You used Mrs. Lieza\Nto explore the village,
+Dialogue: 0,0:12:05.24,0:12:07.85,dialogue,,0,0,0,,pinpointed the location of\Nthe runestone vein,
+Dialogue: 0,0:12:07.85,0:12:11.36,dialogue,,0,0,0,,then, by making it look like\Nthe work of demon beasts,
+Dialogue: 0,0:12:11.36,0:12:14.29,dialogue,,0,0,0,,you assassinated the village head\Nand the villagers.
+Dialogue: 0,0:12:14.74,0:12:16.83,dialogue,,0,0,0,,I suppose you kept Mrs. Lieza alive
+Dialogue: 0,0:12:16.83,0:12:22.80,dialogue,,0,0,0,,so you could marry her and seize her\Nfamily wealth and authority, right?
+Dialogue: 0,0:12:22.80,0:12:27.04,dialogue,,0,0,0,,When I suggested creating a facility\Nto protect elves and beastmen,
+Dialogue: 0,0:12:27.04,0:12:30.31,dialogue,,0,0,0,,Lieza was absolutely delighted.
+Dialogue: 0,0:12:30.31,0:12:32.85,dialogue,,0,0,0,,What a scum!\NI can't believe it!
+Dialogue: 0,0:12:32.85,0:12:38.08,dialogue,,0,0,0,,So, you're sending runestones to\Nthat Great One person, right?
+Dialogue: 0,0:12:38.08,0:12:40.00,dialogue,,0,0,0,,Who is this Great One?
+Dialogue: 0,0:12:40.00,0:12:42.82,dialogue,,0,0,0,,What do you all intend to do that\Nyou even need to create the undead?
+Dialogue: 0,0:12:42.82,0:12:45.95,dialogue,,0,0,0,,It's too sacred to even speak His name.
+Dialogue: 0,0:12:45.95,0:12:50.33,dialogue,,0,0,0,,An existence that you lot are not\Npermitted to even know about.
+Dialogue: 0,0:12:50.79,0:12:52.33,dialogue,,0,0,0,,However,
+Dialogue: 0,0:12:52.33,0:12:57.67,dialogue,,0,0,0,,given your power that could go this far,\NI will use you lot as test subjects,
+Dialogue: 0,0:12:57.67,0:12:59.87,dialogue,,0,0,0,,create top-quality undead,
+Dialogue: 0,0:12:59.87,0:13:02.34,dialogue,,0,0,0,,and offer them to the Great One.
+Dialogue: 0,0:13:02.66,0:13:04.09,dialogue,,0,0,0,,What did you say?!
+Dialogue: 0,0:13:04.09,0:13:06.88,dialogue,,0,0,0,,Now! Kill them!
+Dialogue: 0,0:13:06.88,0:13:10.59,dialogue,,0,0,0,,Turn them into corpses\Nand make them your companions!
+Dialogue: 0,0:13:14.35,0:13:16.23,dialogue,,0,0,0,,The undead listened to his order?
+Dialogue: 0,0:13:16.23,0:13:17.23,dialogue,,0,0,0,,Save that for later!
+Dialogue: 0,0:13:17.23,0:13:18.10,dialogue,,0,0,0,,Here I come!
+Dialogue: 0,0:13:18.11,0:13:21.24,dialogue,,0,0,0,,Water Style: Water Shuriken!\NFull Power!
+Dialogue: 0,0:13:25.45,0:13:28.20,dialogue,,0,0,0,,O wind, burst forth and run with me!
+Dialogue: 0,0:13:31.83,0:13:36.28,dialogue,,0,0,0,,O Mother Earth, grant peace to\Nall who lie upon the earth.
+Dialogue: 0,0:13:36.28,0:13:38.25,dialogue,,0,0,0,,Return them to your bountiful land!
+Dialogue: 0,0:13:45.87,0:13:46.97,dialogue,,0,0,0,,I'm sorry.
+Dialogue: 0,0:13:52.31,0:13:55.31,dialogue,,0,0,0,,Double Armor Lariat!
+Dialogue: 0,0:14:03.73,0:14:04.99,dialogue,,0,0,0,,What's that?
+Dialogue: 0,0:14:11.99,0:14:13.74,dialogue,,0,0,0,,Isn't that Mrs. Lieza?
+Dialogue: 0,0:14:13.74,0:14:14.87,dialogue,,0,0,0,,What?!
+Dialogue: 0,0:14:14.88,0:14:18.25,dialogue,,0,0,0,,So that's where you were, my wife.
+Dialogue: 0,0:14:18.87,0:14:21.42,dialogue,,0,0,0,,I was wondering where you fell,
+Dialogue: 0,0:14:21.42,0:14:24.17,dialogue,,0,0,0,,but to think it would be inside\Nthe wall of the experimental site.
+Dialogue: 0,0:14:24.17,0:14:27.11,dialogue,,0,0,0,,It's the perfect resting place for you.
+Dialogue: 0,0:14:30.11,0:14:33.18,dialogue,,0,0,0,,I was thinking of turning you in\Nto the authorities.
+Dialogue: 0,0:14:33.18,0:14:35.93,dialogue,,0,0,0,,But that wouldn't be enough\Nto satisfy me!
+Dialogue: 0,0:14:35.93,0:14:37.93,dialogue,,0,0,0,,Me too, Arc.
+Dialogue: 0,0:14:39.02,0:14:41.11,dialogue,,0,0,0,,Do you think you've won?
+Dialogue: 0,0:14:41.11,0:14:43.64,dialogue,,0,0,0,,I still have some power left.
+Dialogue: 0,0:14:43.65,0:14:47.44,dialogue,,0,0,0,,The Great One bestowed\Nthis power directly on me!
+Dialogue: 0,0:14:47.97,0:14:50.28,dialogue,,0,0,0,,Golem!
+Dialogue: 0,0:15:01.10,0:15:02.83,dialogue,,0,0,0,,Everyone, be careful!
+Dialogue: 0,0:15:05.78,0:15:07.09,dialogue,,0,0,0,,Yakoff is running away!
+Dialogue: 0,0:15:07.09,0:15:08.67,dialogue,,0,0,0,,Chiyome! Ponta!
+Dialogue: 0,0:15:08.67,0:15:10.79,dialogue,,0,0,0,,Please evacuate everyone\Nin the mining site outside!
+Dialogue: 0,0:15:10.79,0:15:12.00,dialogue,,0,0,0,,Yes!
+Dialogue: 0,0:15:12.00,0:15:13.84,dialogue,,0,0,0,,We're going to chase after Yakoff!
+Dialogue: 0,0:15:13.84,0:15:14.93,dialogue,,0,0,0,,Yeah!
+Dialogue: 0,0:15:37.45,0:15:39.08,dialogue,,0,0,0,,Hurry up, everyone!
+Dialogue: 0,0:15:39.08,0:15:40.95,dialogue,,0,0,0,,Please move quickly!
+Dialogue: 0,0:15:40.95,0:15:41.96,dialogue,,0,0,0,,Bart!
+Dialogue: 0,0:15:41.96,0:15:42.97,dialogue,,0,0,0,,Pamela!
+Dialogue: 0,0:15:42.97,0:15:44.32,dialogue,,0,0,0,,You're alive.
+Dialogue: 0,0:15:44.32,0:15:45.33,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:15:48.11,0:15:49.30,dialogue,,0,0,0,,Damn it, Yakoff!
+Dialogue: 0,0:15:49.30,0:15:50.63,dialogue,,0,0,0,,Where did he go?
+Dialogue: 0,0:15:54.18,0:15:56.94,dialogue,,0,0,0,,Wow! It's huge!
+Dialogue: 0,0:15:56.94,0:16:00.31,dialogue,,0,0,0,,I'm pretty sure a golem is\Nsupposed to be a clay puppet.
+Dialogue: 0,0:16:00.31,0:16:04.56,dialogue,,0,0,0,,But when it's that big,\Nit's less like a clay puppet, but...
+Dialogue: 0,0:16:04.56,0:16:07.32,dialogue,,0,0,0,,The Mightiest Giant God Dai-Golem!
+Dialogue: 0,0:16:07.63,0:16:09.45,dialogue,,0,0,0,,That's how it looks to me!
+Dialogue: 0,0:16:09.45,0:16:10.84,dialogue,,0,0,0,,This is intense!
+Dialogue: 0,0:16:11.16,0:16:13.77,dialogue,,0,0,0,,What are you mumbling about?\NLet's go!
+Dialogue: 0,0:16:13.77,0:16:14.79,dialogue,,0,0,0,,Yeah!
+Dialogue: 0,0:16:14.79,0:16:15.91,dialogue,,0,0,0,,Y-Yeah!
+Dialogue: 0,0:16:16.22,0:16:19.12,dialogue,,0,0,0,,O Hell flames!\NBurn everything to the ground!
+Dialogue: 0,0:16:22.08,0:16:23.83,dialogue,,0,0,0,,O Spirit of Water!
+Dialogue: 0,0:16:23.84,0:16:27.79,dialogue,,0,0,0,,Let the torrent roar, drown,\Nand trample all things underfoot!
+Dialogue: 0,0:16:31.59,0:16:33.09,dialogue,,0,0,0,,Holy Knight's combat skill!
+Dialogue: 0,0:16:35.22,0:16:37.53,dialogue,,0,0,0,,Judgment!
+Dialogue: 0,0:16:39.35,0:16:40.52,dialogue,,0,0,0,,We did it!
+Dialogue: 0,0:16:44.85,0:16:45.73,dialogue,,0,0,0,,It's not working?!
+Dialogue: 0,0:16:45.73,0:16:47.23,dialogue,,0,0,0,,It's still able to fight?
+Dialogue: 0,0:16:50.28,0:16:54.18,dialogue,,0,0,0,,Do you see that? This is the power the\NGreat One bestowed on me directly!
+Dialogue: 0,0:16:54.18,0:16:57.62,dialogue,,0,0,0,,Golem, turn them into ashes!
+Dialogue: 0,0:17:01.62,0:17:04.11,dialogue,,0,0,0,,Oh no!\NIf things keep going like this...
+Dialogue: 0,0:17:04.11,0:17:06.71,dialogue,,0,0,0,,I've evacuated everyone\Nin the mining site.
+Dialogue: 0,0:17:06.71,0:17:08.45,dialogue,,0,0,0,,Mining site?
+Dialogue: 0,0:17:09.46,0:17:12.45,dialogue,,0,0,0,,Arc, lead the golem into\Nthe runestone vein!
+Dialogue: 0,0:17:12.46,0:17:13.84,dialogue,,0,0,0,,Runestone vein?
+Dialogue: 0,0:17:13.84,0:17:16.22,dialogue,,0,0,0,,I get it! Let's do it!
+Dialogue: 0,0:17:16.22,0:17:19.91,dialogue,,0,0,0,,Big Sis and Chiyome,\Nplease put the fire out in the mansion!
+Dialogue: 0,0:17:19.91,0:17:21.01,dialogue,,0,0,0,,Arin?!
+Dialogue: 0,0:17:24.15,0:17:25.27,dialogue,,0,0,0,,What's wrong?
+Dialogue: 0,0:17:25.27,0:17:26.88,dialogue,,0,0,0,,I am here!
+Dialogue: 0,0:17:27.52,0:17:31.32,dialogue,,0,0,0,,O water, follow my will\Nand wipe out the enemy!
+Dialogue: 0,0:17:31.32,0:17:34.15,dialogue,,0,0,0,,Water Style: Water Spear Thrust!
+Dialogue: 0,0:17:41.16,0:17:42.96,dialogue,,0,0,0,,I believe it's around here.
+Dialogue: 0,0:17:42.96,0:17:45.04,dialogue,,0,0,0,,Rock Fang!
+Dialogue: 0,0:17:55.75,0:17:57.29,dialogue,,0,0,0,,Now, Lady Ariane!
+Dialogue: 0,0:17:57.29,0:17:57.88,dialogue,,0,0,0,,Yes!
+Dialogue: 0,0:17:58.53,0:18:02.56,dialogue,,0,0,0,,O fire, burn all our enemies in sight!
+Dialogue: 0,0:18:05.56,0:18:07.14,dialogue,,0,0,0,,Flame Viper!
+Dialogue: 0,0:18:24.61,0:18:26.31,dialogue,,0,0,0,,We did it, Arc!
+Dialogue: 0,0:18:26.31,0:18:27.46,dialogue,,0,0,0,,Yeah!
+Dialogue: 0,0:18:27.46,0:18:32.29,dialogue,,0,0,0,,And with that, everything's settled!
+Dialogue: 0,0:18:34.24,0:18:35.80,dialogue,,0,0,0,,They did it.
+Dialogue: 0,0:18:35.80,0:18:39.90,dialogue,,0,0,0,,So she's able to do it\Nif she's with Arc, huh?
+Dialogue: 0,0:18:39.90,0:18:42.02,dialogue,,0,0,0,,Big Sister is going to get jealous.
+Dialogue: 0,0:18:43.92,0:18:46.14,dialogue,,0,0,0,,Golem! Stand up!
+Dialogue: 0,0:18:46.14,0:18:49.27,dialogue,,0,0,0,,Dispose of those scoundrels who\Ndare to oppose the Great One!
+Dialogue: 0,0:18:59.28,0:19:00.54,dialogue,,0,0,0,,That's right!
+Dialogue: 0,0:19:00.54,0:19:02.68,dialogue,,0,0,0,,Kill! Kill them all!
+Dialogue: 0,0:19:04.08,0:19:06.55,dialogue,,0,0,0,,What's wrong?\NWhat are you doing?
+Dialogue: 0,0:19:06.55,0:19:08.25,dialogue,,0,0,0,,Hurry up and dispose of them!
+Dialogue: 0,0:19:11.50,0:19:13.27,dialogue,,0,0,0,,N-No way...
+Dialogue: 0,0:19:13.82,0:19:15.38,dialogue,,0,0,0,,You are...
+Dialogue: 0,0:19:18.36,0:19:19.45,dialogue,,0,0,0,,Lieza!
+Dialogue: 0,0:19:28.39,0:19:30.64,dialogue,,0,0,0,,What?\NWhat's happening?
+Dialogue: 0,0:19:48.63,0:19:53.44,dialogue,,0,0,0,,It seems Baltord has lost the base\Nwithin the Rhoden Kingdom.
+Dialogue: 0,0:19:53.89,0:19:56.67,dialogue,,0,0,0,,It won't make much difference.
+Dialogue: 0,0:19:56.67,0:20:01.05,dialogue,,0,0,0,,Palurumo, inform Charros that\Nwe're moving forward with the plan.
+Dialogue: 0,0:20:01.62,0:20:03.19,dialogue,,0,0,0,,Understood.
+Dialogue: 0,0:20:03.19,0:20:04.45,dialogue,,0,0,0,,Pontiff Thanatos.
+Dialogue: 0,0:20:07.60,0:20:09.25,dialogue,,0,0,0,,Goodbye!
+Dialogue: 0,0:20:09.25,0:20:10.48,dialogue,,0,0,0,,Take care!
+Dialogue: 0,0:20:10.48,0:20:11.65,dialogue,,0,0,0,,Thank you!
+Dialogue: 0,0:20:11.65,0:20:13.27,dialogue,,0,0,0,,Thank you for your help!
+Dialogue: 0,0:20:13.62,0:20:16.50,dialogue,,0,0,0,,Thank you so much!
+Dialogue: 0,0:20:18.67,0:20:22.74,dialogue,,0,0,0,,Everyone will return to\Neach of their homelands.
+Dialogue: 0,0:20:22.74,0:20:23.69,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:20:23.69,0:20:29.04,dialogue,,0,0,0,,But we still can't figure out\Nthe one behind this incident.
+Dialogue: 0,0:20:29.04,0:20:31.00,dialogue,,0,0,0,,There's still a next time.
+Dialogue: 0,0:20:31.00,0:20:34.07,dialogue,,0,0,0,,I'm wondering what that was.
+Dialogue: 0,0:20:34.07,0:20:37.38,dialogue,,0,0,0,,The golem's last moment, right?\NI wonder about that too.
+Dialogue: 0,0:20:37.38,0:20:38.85,dialogue,,0,0,0,,Are you still talking about that?
+Dialogue: 0,0:20:38.85,0:20:40.01,dialogue,,0,0,0,,That was just a coincidence.
+Dialogue: 0,0:20:40.01,0:20:43.68,dialogue,,0,0,0,,The golem was out of energy\Nand fell on Yakoff.
+Dialogue: 0,0:20:44.93,0:20:46.39,dialogue,,0,0,0,,Makes sense.
+Dialogue: 0,0:20:46.39,0:20:47.72,dialogue,,0,0,0,,Of course it is.
+Dialogue: 0,0:20:53.14,0:20:55.90,dialogue,,0,0,0,,I will go this way\Nbecause I have another mission.
+Dialogue: 0,0:20:55.90,0:20:57.14,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:20:57.14,0:20:58.41,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:20:58.41,0:21:00.40,dialogue,,0,0,0,,Let's meet again, Lady Eevin.
+Dialogue: 0,0:21:00.40,0:21:01.65,dialogue,,0,0,0,,See you!
+Dialogue: 0,0:21:03.25,0:21:04.36,dialogue,,0,0,0,,Take care.
+Dialogue: 0,0:21:04.36,0:21:06.07,dialogue,,0,0,0,,B-Big Sis!
+Dialogue: 0,0:21:07.60,0:21:11.29,dialogue,,0,0,0,,So, what do you think?
+Dialogue: 0,0:21:11.29,0:21:13.54,dialogue,,0,0,0,,About what?
+Dialogue: 0,0:21:13.54,0:21:17.78,dialogue,,0,0,0,,About Arc, I want to know\Nwhat you think of him.
+Dialogue: 0,0:21:18.29,0:21:22.16,dialogue,,0,0,0,,I told you, I don't know because\Nyou interrupted our fight partway.
+Dialogue: 0,0:21:22.16,0:21:23.17,dialogue,,0,0,0,,See you later.
+Dialogue: 0,0:21:23.88,0:21:26.40,dialogue,,0,0,0,,Ah, Big Sis!
+Dialogue: 0,0:21:26.40,0:21:27.93,dialogue,,0,0,0,,Good grief.
+Dialogue: 0,0:21:28.39,0:21:31.76,dialogue,,0,0,0,,She didn't realize that Arc\Nwas holding back.
+Dialogue: 0,0:21:31.76,0:21:34.18,dialogue,,0,0,0,,You still have a long way to go, Arin.
+Dialogue: 0,0:21:34.52,0:21:37.98,dialogue,,0,0,0,,If he went serious back then...
+Dialogue: 0,0:21:39.27,0:21:41.53,dialogue,,0,0,0,,I need to train harder.
+Dialogue: 0,0:21:42.17,0:21:45.40,dialogue,,0,0,0,,I don't want to hand Arin over just yet.
+Dialogue: 0,0:21:50.27,0:21:51.95,dialogue,,0,0,0,,What are you two talking about?
+Dialogue: 0,0:21:51.95,0:21:54.72,dialogue,,0,0,0,,N-No, it's nothing.
+Dialogue: 0,0:21:54.72,0:21:56.71,dialogue,,0,0,0,,We should be going too.
+Dialogue: 0,0:21:56.71,0:21:57.87,dialogue,,0,0,0,,You're right.
+Dialogue: 0,0:21:57.87,0:22:00.19,dialogue,,0,0,0,,We ended up taking quite\Na detour, after all.
+Dialogue: 0,0:22:00.19,0:22:02.28,dialogue,,0,0,0,,All right, then shall we go...
+Dialogue: 0,0:22:03.50,0:22:06.55,dialogue,,0,0,0,,To the spring that can break any curse!
+Dialogue: 0,0:22:18.29,0:22:21.30,dialogue,,0,0,0,,♪"I wanted to become stronger."♪
+Dialogue: 0,0:22:21.30,0:22:25.13,dialogue,,0,0,0,,♪A promise, memories, wrapped in the wind♪
+Dialogue: 0,0:22:25.13,0:22:29.00,dialogue,,0,0,0,,♪It's okay, you're not alone anymore♪
+Dialogue: 0,0:22:29.00,0:22:32.62,dialogue,,0,0,0,,♪The rain merely brushed across my cheeks♪
+Dialogue: 0,0:22:32.62,0:22:34.75,dialogue,,0,0,0,,♪Today becomes tomorrow in an instant,\Nat the boundary between the two♪
+Dialogue: 0,0:22:34.75,0:22:37.80,dialogue,,0,0,0,,♪The moment when weakness becomes strength\Nis unlike any algorithm could explain♪
+Dialogue: 0,0:22:37.80,0:22:39.00,dialogue,,0,0,0,,♪Can you prove it?♪
+Dialogue: 0,0:22:39.00,0:22:40.84,dialogue,,0,0,0,,♪I wish these feelings could reach you♪
+Dialogue: 0,0:22:40.84,0:22:44.35,dialogue,,0,0,0,,♪In our next life, I hope things will\Nbe a little more peaceful♪
+Dialogue: 0,0:22:44.35,0:22:47.45,dialogue,,0,0,0,,♪Even if we can't use magic♪
+Dialogue: 0,0:22:47.45,0:22:49.29,dialogue,,0,0,0,,♪"Do something, empty shell"♪
+Dialogue: 0,0:22:49.29,0:22:52.98,dialogue,,0,0,0,,♪Why can't I hear the song\Nthat's meant to save us?♪
+Dialogue: 0,0:22:52.98,0:22:57.04,dialogue,,0,0,0,,♪Don't mess with me!\NThat should have been so simple♪
+Dialogue: 0,0:22:57.04,0:23:00.95,dialogue,,0,0,0,,♪But a miracle never comes♪
+Dialogue: 0,0:23:01.45,0:23:05.15,dialogue,,0,0,0,,♪Twisting, tangling,\Na multifaceted spectrum♪
+Dialogue: 0,0:23:05.15,0:23:08.58,dialogue,,0,0,0,,♪No, I want to turn back time♪
+Dialogue: 0,0:23:08.59,0:23:12.26,dialogue,,0,0,0,,♪No matter what,\NI hold close the hidden side♪
+Dialogue: 0,0:23:12.27,0:23:16.75,dialogue,,0,0,0,,♪of all the pain we're destined to carry♪
+Dialogue: 0,0:23:16.75,0:23:21.17,dialogue,,0,0,0,,♪Disappear, disappear\NEven if that wish can never come true♪
+Dialogue: 0,0:23:21.17,0:23:23.38,dialogue,,0,0,0,,♪Still, I want to live♪
+Dialogue: 0,0:23:23.38,0:23:28.39,dialogue,,0,0,0,,♪The wind that cuts is merciless,\Nswirling with absurdity♪
+Dialogue: 0,0:23:28.39,0:23:30.56,dialogue,,0,0,0,,♪Even so, you're still here♪
+Dialogue: 0,0:23:30.56,0:23:31.85,dialogue,,0,0,0,,♪The compass's tangled history♪
+Dialogue: 0,0:23:31.85,0:23:34.18,dialogue,,0,0,0,,♪A weather vane's scheme grieving\Nover old anecdotes♪
+Dialogue: 0,0:23:34.18,0:23:36.19,dialogue,,0,0,0,,♪While we keep going around\Nin circles like this♪
+Dialogue: 0,0:23:36.19,0:23:38.45,dialogue,,0,0,0,,♪Tomorrow has already arrived♪

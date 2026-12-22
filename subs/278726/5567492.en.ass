@@ -1,0 +1,483 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 3840
+PlayResY: 2160
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,200,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,8,6,2,20,20,20,1
+Style: 4-normal,Noto Sans,130,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,0,4,20,20,20,1
+Style: 5-normal,Noto Sans,130,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,0,5,20,20,20,1
+Style: 6-normal,Noto Sans,130,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,0,6,20,20,20,1
+Style: 6-exlight,Noto Sans ExtraLight,130,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,20,20,20,1
+Style: 5-exlight,Noto Sans ExtraLight,130,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,20,20,20,1
+Style: 4-exlight,Noto Sans ExtraLight,130,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,20,20,20,1
+Style: 4-black,Noto Sans Black,130,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,0,4,20,20,20,1
+Style: 5-black,Noto Sans Black,130,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,0,5,20,20,20,1
+Style: 6-black,Noto Sans Black,130,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,0,6,20,20,20,1
+Style: 4-light,Noto Sans Light,130,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,0,4,20,20,20,1
+Style: 5-light,Noto Sans Light,130,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,0,5,20,20,20,1
+Style: 6-light,Noto Sans Light,130,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,0,6,20,20,20,1
+Style: dialogue,Noto Sans,200,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,10,3,2,192,192,130,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:21.79,0:00:27.00,4-normal,,0,0,0,,{\fs150\bord8\c&H66E6DF&\b1\3c&H38352B&\move(1386,96,1336,-26,2234,5195)}Gagaga Buko
+Dialogue: 0,0:00:21.79,0:00:27.00,4-normal,,0,0,0,,{\fs150\bord8\frz\c&H7F46E0&\b1\move(1386,216,1336,96,2234,5195)\3c&H38352B&}Top 100 Books of Summer
+Dialogue: 0,0:00:21.79,0:00:27.00,5-normal,,0,0,0,,{\fs130\bord8\c&H282920&\3c&HE0DCDA&\b1\move(1562,1152,1531.333,1166,2234,5195)}Top 4~30
+Dialogue: 0,0:00:21.79,0:00:27.00,5-normal,,0,0,0,,{\fs130\bord8\c&H282920&\3c&HE0DCDA&\b1\move(1004,1376,908,1416,2234,5195)}Top 31~100
+Dialogue: 0,0:00:21.79,0:00:27.00,5-normal,,0,0,0,,{\fs130\bord8\c&H312D2C&\3c&HE0DCDA&\b1\move(1902.667,948,1905.333,937.333,2234,5195)}Top 1~3
+Comment: 0,0:03:21.25,0:03:23.70,5-normal,,0,0,0,,{\fs150\bord4\c&H3E2825&\3c&HA0A19C&\frz7.731\pos(1580,976)}Registered Trademark
+Comment: 0,0:03:21.25,0:03:23.70,5-normal,,0,0,0,,{\fs170\bord4\frz7.731\c&H3E2825&\3c&HA0A19C&\pos(1620,1096)}Soba No Ito
+Comment: 0,0:03:21.25,0:03:23.70,5-normal,,0,0,0,,{\fs150\bord4\frz7.731\c&H3E2825&\3c&HA0A19C&\pos(1704,1216)}Handmade Somen Noodles
+Comment: 0,0:03:48.16,0:03:48.59,5-normal,,0,0,0,,{\fs160\bord0\frz34.98\c&H1F0F97&\pos(2296,932)}Recording
+Dialogue: 0,0:05:44.57,0:05:47.03,5-normal,,0,0,0,,{\fs110\bord0\c&H191919&\b1\frz16.4\pos(1332,1390)}Absent Today
+Dialogue: 0,0:06:21.44,0:06:23.07,5-normal,,0,0,0,,{\fs150\bord5\c&HD8E6E4&\pos(1760,192)\b1}Is It Harder to Be the One Waiting, or the One Sleeping Alone?
+Dialogue: 0,0:06:21.44,0:06:23.07,5-normal,,0,0,0,,{\fs130\bord5\c&HCEDAD8&\b1\pos(1828,1628)}All-ages Version
+Dialogue: 0,0:06:32.73,0:06:34.20,5-normal,,0,0,0,,{\fs150\bord0\fad(150,0)\c&H3D3B42&\b1\pos(1930.667,1097.333)}I'll write a new title.
+Dialogue: 0,0:08:20.02,0:08:22.56,4-normal,,0,0,0,,{\fs130\bord6\c&H165264&\3c&H77C6DC&\b1\pos(2464,312)}108 Magical Words
+Dialogue: 0,0:08:20.02,0:08:22.56,4-normal,,0,0,0,,{\fs130\bord6\c&H165264&\3c&H77C6DC&\b1\pos(2464,422)}To Lose the Burden of Mind
+Dialogue: 0,0:08:20.02,0:08:22.56,4-normal,,0,0,0,,{\fs130\bord6\c&H165264&\3c&H77C6DC&\b1\pos(2464,532)}By Hokoru Majima
+Comment: 0,0:09:13.32,0:09:28.79,5-normal,,0,0,0,,{\fs130\bord6\c&H2D3840&\3c&HA0AFB8&\pos(2232,1692)}Classroom Library
+Comment: 0,0:09:28.79,0:09:31.75,5-normal,,0,0,0,,{\fs130\bord6\c&H314149&\3c&H9CBFCF&\pos(2960,224)}To Sort Out the Principles Behind This World
+Dialogue: 0,0:09:28.79,0:09:31.75,6-normal,,0,0,0,,{\fs100\bord5\c&H1B191A&\3c&H95A4AD&\b1\pos(3810,451.333)}Tsuwabuki High School Library
+Dialogue: 0,0:09:28.79,0:09:31.75,5-normal,,0,0,0,,{\fs120\bord5\c&H1B191A&\3c&H95A4AD&\b1\pos(3477.333,777.333)}Classroom Library
+Dialogue: 0,0:09:31.75,0:09:35.22,6-normal,,0,0,0,,{\fs120\bord6\frz7.014\c&HDA9471&\3c&HE9EBED&\pos(1368,56)}Contract Through Lips
+Dialogue: 0,0:09:31.75,0:09:35.22,6-normal,,0,0,0,,{\fs120\bord6\frz7.014\c&H9D9FA1&\3c&HE9EBED&\pos(1381.333,161.333)}Guts Justice [Battle]
+Dialogue: 0,0:09:31.75,0:09:35.22,4-normal,,0,0,0,,{\fs120\bord6\c&HDA9471&\3c&HE9EBED&\frz6.262\pos(2238,212)}Silent Tonic
+Dialogue: 0,0:09:31.75,0:09:35.22,4-normal,,0,0,0,,{\fs120\bord6\frz7.014\c&H9D9FA1&\3c&HE9EBED&\pos(2462,310)}Shinji Matsushita [Suspense]
+Dialogue: 0,0:09:31.75,0:09:35.22,4-normal,,0,0,0,,{\fs120\bord6\frz7.014\c&HDA9471&\3c&HE9EBED&\pos(2502,440)}46 ~Forty-Six~
+Dialogue: 0,0:09:31.75,0:09:35.22,4-normal,,0,0,0,,{\fs120\bord6\frz7.014\c&H9D9FA1&\3c&HE9EBED&\pos(2696,536)}HandlerFido [Robot]
+Dialogue: 0,0:09:31.75,0:09:35.22,4-normal,,0,0,0,,{\fs120\bord6\c&HDA9471&\3c&HE9EBED&\pos(2054,754)\frz7.582}Warning
+Dialogue: 0,0:09:31.75,0:09:35.22,4-normal,,0,0,0,,{\fs120\bord6\c&H9D9FA1&\3c&HE9EBED&\pos(2484,822)\frz7.614}Yamada [Comedy]
+Dialogue: 0,0:09:31.75,0:09:35.22,4-normal,,0,0,0,,{\fs120\bord6\frz7.014\c&HDA9471&\3c&HE9EBED&\pos(2324,980)}Break Engagement Boldly
+Dialogue: 0,0:09:31.75,0:09:35.22,4-normal,,0,0,0,,{\fs120\bord6\c&H9D9FA1&\3c&HE9EBED&\pos(2388,1096)\frz7.608}Usagi Kuon [Love Story]
+Dialogue: 0,0:09:31.75,0:09:35.22,4-normal,,0,0,0,,{\fs120\bord6\c&HDA9471&\3c&HE9EBED&\frz7.836\pos(2696,1181.333)}Violet Operation
+Dialogue: 0,0:09:31.75,0:09:35.22,4-normal,,0,0,0,,{\fs120\bord6\c&H9D9FA1&\3c&HE9EBED&\frz8.303\pos(2387.333,1334.667)}Kenjiro Hyakushiki [SF]
+Dialogue: 0,0:09:31.75,0:09:35.22,4-normal,,0,0,0,,{\fs120\bord6\c&HDA9471&\3c&HE9EBED&\frz7.65\pos(2318.667,1429.333)}Mikado-sama: Love War of the Buffed
+Dialogue: 0,0:09:31.75,0:09:35.22,4-normal,,0,0,0,,{\fs120\bord6\c&H9D9FA1&\3c&HE9EBED&\frz8.136\pos(2454.667,1606.667)}Shiro Odajima [Love Story]
+Dialogue: 0,0:09:31.75,0:09:35.22,4-normal,,0,0,0,,{\fs120\bord6\c&HDA9471&\3c&HE9EBED&\pos(2137.333,1786.667)\frz8.865}Personal
+Dialogue: 0,0:09:31.75,0:09:35.22,4-normal,,0,0,0,,{\fs120\bord6\c&H9D9FA1&\3c&HE9EBED&\pos(2520,1766.667)\frz8.131}Master Velvet [Suspense]
+Dialogue: 0,0:09:50.73,0:09:53.69,5-normal,,0,0,0,,{\fs110\fax-0.35\bord0\c&H615546&\pos(2900,178.667)\frz354}\h\h\h4:45 PM\h\h\h
+Dialogue: 0,0:09:50.73,0:09:53.69,5-normal,,0,0,0,,{\fs110\fax-0.35\bord0\c&H5D6D60&\frz353.5\pos(3249.333,285.333)}\h\h\hGot it.\h\h\h
+Dialogue: 0,0:09:50.73,0:09:53.69,4-normal,,0,0,0,,{\fs110\fax-0.35\bord5\c&H615546&\frz353.8\pos(1218,366)\3c&HDCDCCA&}\h\h\h\h\h\h\hTraining is finally over.\h\h\h\N\h\h\h\h\h\hSorry for being absent again.\h\h\h\N\h\h\h\h\hI've got other things today,\h\h\h\N\h\h\h\hso let's run again another time.\h\h\h
+Comment: 0,0:09:50.73,0:09:53.69,5-normal,,0,0,0,,{\fs160\bord0\c&H5C5A4C&\frz354.3\pos(1968,444)}Sorry for being absent again.
+Comment: 0,0:09:50.73,0:09:53.69,5-normal,,0,0,0,,{\fs160\bord0\c&H5C5A4C&\frz354.3\pos(1928,556)}I've got other things today,
+Comment: 0,0:09:50.73,0:09:53.69,5-normal,,0,0,0,,{\fs160\bord0\c&H5C5A4C&\frz353.7\pos(1988,672)}so let's run again another time.
+Dialogue: 0,0:09:50.73,0:09:53.69,5-normal,,0,0,0,,{\fs110\fax-0.35\bord0\c&H5A4C4C&\frz353.5\pos(2730.667,1322.667)}\h\h\h5:31 PM\h\h\h
+Dialogue: 0,0:10:52.67,0:10:55.80,5-normal,,0,0,0,,{\fs150\fax0.1\bord0\fad(0,1000)\c&H111117&\b1\frz329.2\pos(2316,276)}\h\h\hYou Are the Pen!\h\h\h
+Dialogue: 0,0:12:18.30,0:12:19.92,4-normal,,0,0,0,,{\fs140\fad(200,0)\bord6\c&H363133&\3c&HD5D3D8&\pos(248,390)}Yanami-Chan:
+Dialogue: 0,0:12:18.30,0:12:19.92,4-normal,,0,0,0,,{\fs140\fad(200,0)\bord6\c&H363133&\3c&HD5D3D8&\pos(248,500)}Awake now? Wanna have some tea?
+Dialogue: 0,0:12:18.30,0:12:19.92,4-normal,,0,0,0,,{\fs140\fad(200,0)\bord6\c&H363133&\3c&HD5D3D8&\pos(248,660)}You Have A Habit Report
+Dialogue: 0,0:12:18.30,0:12:19.92,4-normal,,0,0,0,,{\fs140\fad(200,0)\bord6\c&H363133&\3c&HD5D3D8&\pos(248,770)}Your screen time has increased compared to last week.
+Dialogue: 0,0:12:18.30,0:12:19.92,4-normal,,0,0,0,,{\fs140\fad(200,0)\bord6\c&H363133&\3c&HD5D3D8&\pos(248,930)}Program Update Available
+Dialogue: 0,0:12:31.89,0:12:33.10,4-normal,,0,0,0,,{\fs120\fad(0,150)\bord0\c&H454238&\3c&HD5D3D8&\pos(1025.333,1045.333)}Awake now? Wanna have some tea?
+Dialogue: 0,0:12:31.89,0:12:33.10,5-normal,,0,0,0,,{\fs110\fad(0,150)\bord0\c&H4C4529&\3c&H634D2E&\pos(2812,997.333)}1:24 PM
+Dialogue: 0,0:12:31.89,0:12:33.10,5-normal,,0,0,0,,{\fs120\fad(0,150)\bord0\c&H334335&\3c&HD5D3D8&\pos(2917.333,1536)}Alright.
+Dialogue: 0,0:12:31.89,0:12:33.10,5-normal,,0,0,0,,{\fs110\fad(0,150)\bord0\c&H4C4529&\3c&H634D2E&\pos(2434,1430)}1:32 PM
+Dialogue: 0,0:15:12.80,0:15:16.31,5-normal,,0,0,0,,{\fs140\bord6\c&H242D42&\3c&H4A6053&\pos(1884,460)\b1}Bread Cake Bono Senga
+Dialogue: 0,0:18:58.03,0:18:59.36,4-normal,,0,0,0,,{\fs110\bord5\c&H282323&\3c&HD6D4DB&\frz359.1\b0\pos(1745.333,1441.333)}Chihaya Asagumo:
+Dialogue: 0,0:18:58.03,0:18:59.36,4-normal,,0,0,0,,{\fs110\bord5\c&H282323&\3c&HD6D4DB&\frz359.1\b0\pos(1745.333,1521.333)}Please come to
+Dialogue: 0,0:18:58.03,0:18:59.36,4-normal,,0,0,0,,{\fs110\bord5\c&H282323&\3c&HD6D4DB&\frz359.1\b0\pos(1745.333,1601.333)}Toyohashi Station.
+Comment: 0,0:20:03.93,0:20:05.51,5-normal,,0,0,0,,{\fs160\bord6\frz32.07\c&H8B816F&\3c&HEBDCCC&\pos(2324,1548)}Toyohasisi
+Comment: 0,0:20:03.93,0:20:05.51,5-normal,,0,0,0,,{\fs160\bord6\frz32.07\c&H8B816F&\3c&HEBDCCC&\pos(2560,1776)}Book Cover
+Dialogue: 0,0:22:27.45,0:22:29.95,5-normal,,0,0,0,,{\an5\blur0\fs160\bord0\b1\c&HB7B7B7&\pos(1924,430)}Episode 5
+Dialogue: 0,0:22:27.45,0:22:29.95,5-normal,,0,0,0,,{\an5\blur0\fs160\bord0\b1\c&HB7B7B7&\pos(1936,1536)}Bewildering Chihaya Asagumo
+Dialogue: 0,0:00:12.97,0:00:16.80,dialogue,,0,0,0,,"Those Who Call Me\NFlat-chested Shall Step in Dog Poop!"
+Dialogue: 0,0:00:17.00,0:00:18.80,dialogue,,0,0,0,,The long-awaited new release is finally here.
+Dialogue: 0,0:00:19.10,0:00:20.90,dialogue,,0,0,0,,With only a little bit of summer break left,
+Dialogue: 0,0:00:20.90,0:00:25.47,dialogue,,0,0,0,,I'd better head home now and \Nenjoy it in my air-conditioned room.
+Dialogue: 0,0:01:58.45,0:02:01.60,dialogue,,0,0,0,,Welcome home! Big Brother! Not good.
+Dialogue: 0,0:02:01.60,0:02:02.92,dialogue,,0,0,0,,What's wrong, Kaju?
+Dialogue: 0,0:02:02.92,0:02:03.97,dialogue,,0,0,0,,What are you fretting over?
+Dialogue: 0,0:02:03.97,0:02:05.27,dialogue,,0,0,0,,It's an emergency!
+Dialogue: 0,0:02:05.27,0:02:07.80,dialogue,,0,0,0,,I need to finalize the interview schedule right away!
+Dialogue: 0,0:02:07.80,0:02:09.92,dialogue,,0,0,0,,No, I might as well do it now!
+Dialogue: 0,0:02:10.32,0:02:12.82,dialogue,,0,0,0,,OK. Just calm down first.
+Dialogue: 0,0:02:12.82,0:02:15.37,dialogue,,0,0,0,,Calm down and tell me what happened.
+Dialogue: 0,0:02:15.37,0:02:16.97,dialogue,,0,0,0,,OK! I'm calm now!
+Dialogue: 0,0:02:16.97,0:02:18.57,dialogue,,0,0,0,,I was preparing lunch
+Dialogue: 0,0:02:18.57,0:02:19.92,dialogue,,0,0,0,,and suddenly here came...
+Dialogue: 0,0:02:20.50,0:02:22.95,dialogue,,0,0,0,,And I could only serve the curry rice from yesterday.
+Dialogue: 0,0:02:23.80,0:02:25.42,dialogue,,0,0,0,,Not looking calm at all.
+Dialogue: 0,0:02:25.97,0:02:29.05,dialogue,,0,0,0,,Anyway, I'm fine with \Nthe leftover curry being the lunch.
+Dialogue: 0,0:02:32.17,0:02:33.87,dialogue,,0,0,0,,You gotta be kidding.
+Dialogue: 0,0:02:35.17,0:02:37.60,dialogue,,0,0,0,,Oh, Nukumizu-kun, it's been a while.
+Dialogue: 0,0:02:37.60,0:02:39.17,dialogue,,0,0,0,,This curry is tasty.
+Dialogue: 0,0:02:39.17,0:02:41.82,dialogue,,0,0,0,,Just like they say, \N"The curry from yesterday is the best curry."
+Dialogue: 0,0:02:41.82,0:02:45.60,dialogue,,0,0,0,,Could you please tell me why you\N are eating curry at my place?
+Dialogue: 0,0:02:45.60,0:02:46.60,dialogue,,0,0,0,,Thatz bocoz...
+Dialogue: 0,0:02:46.60,0:02:48.17,dialogue,,0,0,0,,Stop talking with your mouth full.
+Dialogue: 0,0:02:50.00,0:02:50.92,dialogue,,0,0,0,,Well.
+Dialogue: 0,0:02:50.92,0:02:54.05,dialogue,,0,0,0,,I'm in the middle of giving out \Nsomen noodles to all my friends.
+Dialogue: 0,0:02:55.95,0:02:58.10,dialogue,,0,0,0,,How did you get yourself\N so many somen noodles?
+Dialogue: 0,0:02:59.15,0:03:02.55,dialogue,,0,0,0,,My dad's salary this month\N was paid in somen noodles.
+Dialogue: 0,0:03:05.12,0:03:07.40,dialogue,,0,0,0,,Salary? What happened?
+Dialogue: 0,0:03:07.40,0:03:08.75,dialogue,,0,0,0,,Like I said, due to some circumstances,
+Dialogue: 0,0:03:08.75,0:03:12.47,dialogue,,0,0,0,,Dad's entire July salary \Nwas paid in somen noodles.
+Dialogue: 0,0:03:12.95,0:03:16.82,dialogue,,0,0,0,,We now have 300,000 yen worth \Nof somen noodles at home.
+Dialogue: 0,0:03:16.82,0:03:19.65,dialogue,,0,0,0,,Somen is not some sort of code name, isn't it?\NIt's legal, right?
+Dialogue: 0,0:03:19.65,0:03:21.25,dialogue,,0,0,0,,Of course, it is.
+Dialogue: 0,0:03:21.25,0:03:23.70,dialogue,,0,0,0,,{\an8}What do you think of our family?
+Dialogue: 0,0:03:25.00,0:03:26.22,dialogue,,0,0,0,,I've eaten a lot.
+Dialogue: 0,0:03:26.22,0:03:27.85,dialogue,,0,0,0,,Enough for a lifetime...
+Dialogue: 0,0:03:27.85,0:03:29.85,dialogue,,0,0,0,,I don't really get it, but I get it.
+Dialogue: 0,0:03:30.40,0:03:31.52,dialogue,,0,0,0,,Want some more curry?
+Dialogue: 0,0:03:31.52,0:03:33.75,dialogue,,0,0,0,,It's my third bowl, so I'm good now.
+Dialogue: 0,0:03:33.75,0:03:35.42,dialogue,,0,0,0,,Already the third bowl...
+Dialogue: 0,0:03:40.82,0:03:42.65,dialogue,,0,0,0,,So, Yanami-san.
+Dialogue: 0,0:03:43.00,0:03:45.37,dialogue,,0,0,0,,May I ask a few questions?
+Dialogue: 0,0:03:45.37,0:03:47.27,dialogue,,0,0,0,,Sure. What is it?
+Dialogue: 0,0:03:50.16,0:03:52.37,dialogue,,0,0,0,,First, let's start with\Nyour date of birth and blood type
+Dialogue: 0,0:03:52.37,0:03:54.40,dialogue,,0,0,0,,family structure, hobbies, and special skills.
+Dialogue: 0,0:03:54.40,0:03:56.20,dialogue,,0,0,0,,How did you and my brother meet?
+Dialogue: 0,0:03:56.20,0:03:59.05,dialogue,,0,0,0,,Well, you see, Yanami-san is busy.
+Dialogue: 0,0:03:59.05,0:04:00.45,dialogue,,0,0,0,,We can save those questions \Nfor another time.
+Dialogue: 0,0:04:00.45,0:04:04.80,dialogue,,0,0,0,,But I haven't heard the stories\N about you in school from her. Big Brother.
+Dialogue: 0,0:04:05.20,0:04:09.65,dialogue,,0,0,0,,Making your sister \Ncall you "Big Brother," cool. Nukumizu-kun.
+Dialogue: 0,0:04:09.65,0:04:12.47,dialogue,,0,0,0,,I didn't make her do so! That's important!
+Dialogue: 0,0:04:21.75,0:04:25.02,dialogue,,0,0,0,,The pleasant lukewarmness and\N just the right hint of chlorine.
+Dialogue: 0,0:04:25.02,0:04:28.20,dialogue,,0,0,0,,There's something special \Nabout tap water during summer break.
+Dialogue: 0,0:04:33.47,0:04:35.92,dialogue,,0,0,0,,Eh!? Shikiya-senpai?
+Dialogue: 0,0:04:36.37,0:04:38.37,dialogue,,0,0,0,,Oh, you are
+Dialogue: 0,0:04:38.37,0:04:39.85,dialogue,,0,0,0,,the boy from the literature club.
+Dialogue: 0,0:04:39.85,0:04:43.40,dialogue,,0,0,0,,Well, what are you doing in such a place?
+Dialogue: 0,0:04:44.05,0:04:46.42,dialogue,,0,0,0,,I came to buy a drink,
+Dialogue: 0,0:04:46.42,0:04:48.42,dialogue,,0,0,0,,but I ran out of energy...
+Dialogue: 0,0:04:52.35,0:04:53.05,dialogue,,0,0,0,,Here you are.
+Dialogue: 0,0:04:56.05,0:04:57.07,dialogue,,0,0,0,,Feed me.
+Dialogue: 0,0:04:57.07,0:04:57.67,dialogue,,0,0,0,,What?
+Dialogue: 0,0:05:01.57,0:05:03.82,dialogue,,0,0,0,,Quickly...
+Dialogue: 0,0:05:14.00,0:05:17.10,dialogue,,0,0,0,,What on earth am I doing here?
+Dialogue: 0,0:05:19.27,0:05:20.45,dialogue,,0,0,0,,Thanks.
+Dialogue: 0,0:05:20.97,0:05:22.17,dialogue,,0,0,0,,I'm back to myself.
+Dialogue: 0,0:05:24.30,0:05:25.85,dialogue,,0,0,0,,By the way,
+Dialogue: 0,0:05:26.25,0:05:29.87,dialogue,,0,0,0,,is it true that Koto-san and Tamaki-san
+Dialogue: 0,0:05:29.87,0:05:30.67,dialogue,,0,0,0,,are dating now?
+Dialogue: 0,0:05:32.05,0:05:34.37,dialogue,,0,0,0,,Well, yeah. That's true.
+Dialogue: 0,0:05:35.52,0:05:37.52,dialogue,,0,0,0,,I see...
+Dialogue: 0,0:05:42.10,0:05:44.45,dialogue,,0,0,0,,She's indeed a creepy one.
+Dialogue: 0,0:05:44.87,0:05:47.32,dialogue,,0,0,0,,Alright, let's get straight to the point.
+Dialogue: 0,0:05:47.32,0:05:50.02,dialogue,,0,0,0,,There's actually been a notification\N from the student council.
+Dialogue: 0,0:05:50.02,0:05:51.17,dialogue,,0,0,0,,A notification?
+Dialogue: 0,0:05:51.17,0:05:56.87,dialogue,,0,0,0,,Starting this year, all clubs are required to\N report their summer activity records.
+Dialogue: 0,0:05:56.87,0:06:00.00,dialogue,,0,0,0,,I want to discuss \Nthat matter with everyone today.
+Dialogue: 0,0:06:00.42,0:06:02.70,dialogue,,0,0,0,,But summer break is almost over.
+Dialogue: 0,0:06:02.70,0:06:04.12,dialogue,,0,0,0,,Why the sudden change?
+Dialogue: 0,0:06:04.12,0:06:06.80,dialogue,,0,0,0,,It's not actually sudden though.
+Dialogue: 0,0:06:06.80,0:06:08.52,dialogue,,0,0,0,,I couldn't help it.
+Dialogue: 0,0:06:08.52,0:06:11.35,dialogue,,0,0,0,,I was so busy with driving school \Nthat I completely forgot.
+Dialogue: 0,0:06:11.35,0:06:12.77,dialogue,,0,0,0,,What about your entrance exam studies then?
+Dialogue: 0,0:06:12.77,0:06:13.87,dialogue,,0,0,0,,So here's the idea.
+Dialogue: 0,0:06:13.87,0:06:18.73,dialogue,,0,0,0,,I was thinking of printing the web novel \Neveryone wrote together and turning it into a book.
+Dialogue: 0,0:06:18.73,0:06:19.47,dialogue,,0,0,0,,What do you think?
+Dialogue: 0,0:06:19.47,0:06:20.85,dialogue,,0,0,0,,There's a sample here.
+Dialogue: 0,0:06:21.95,0:06:22.95,dialogue,,0,0,0,,What kind of sample is that?
+Dialogue: 0,0:06:23.25,0:06:27.27,dialogue,,0,0,0,,OK! I'll continue the story I started\N during the training camp!
+Dialogue: 0,0:06:27.27,0:06:29.15,dialogue,,0,0,0,,So, Komari-chan, what about you?
+Dialogue: 0,0:06:33.30,0:06:34.42,dialogue,,0,0,0,,A new title?
+Dialogue: 0,0:06:34.42,0:06:36.20,dialogue,,0,0,0,,You're so diligent, Komari-chan.
+Dialogue: 0,0:06:36.37,0:06:37.87,dialogue,,0,0,0,,What about you, Nukumizu-kun?
+Dialogue: 0,0:06:38.25,0:06:39.55,dialogue,,0,0,0,,Oh, I guess
+Dialogue: 0,0:06:39.95,0:06:44.10,dialogue,,0,0,0,,I'll revise the first chapter of A Half-Baked\NFirst Love, and submit that.
+Dialogue: 0,0:06:44.10,0:06:46.10,dialogue,,0,0,0,,OK, that's a deal then.
+Dialogue: 0,0:06:46.10,0:06:49.12,dialogue,,0,0,0,,Send me the manuscript when it's ready.
+Dialogue: 0,0:06:49.12,0:06:51.52,dialogue,,0,0,0,,And also, later today,
+Dialogue: 0,0:06:51.52,0:06:54.05,dialogue,,0,0,0,,could anyone help out in the library?
+Dialogue: 0,0:06:54.05,0:06:56.05,dialogue,,0,0,0,,Help out? With what?
+Dialogue: 0,0:06:56.05,0:06:58.05,dialogue,,0,0,0,,Every year during the book inventory,
+Dialogue: 0,0:06:58.05,0:07:00.32,dialogue,,0,0,0,,the literature club \Nsends someone to help out.
+Dialogue: 0,0:07:00.32,0:07:05.15,dialogue,,0,0,0,,In return, they let us suggest\N titles when new books are being ordered.
+Dialogue: 0,0:07:05.15,0:07:08.60,dialogue,,0,0,0,,Well, sort of a give-and-take relationship.
+Dialogue: 0,0:07:15.62,0:07:18.27,dialogue,,0,0,0,,You're going to \Nthe middle school reunion later today, right?
+Dialogue: 0,0:07:19.02,0:07:20.77,dialogue,,0,0,0,,So can it be that Hakamada also will...
+Dialogue: 0,0:07:20.77,0:07:23.97,dialogue,,0,0,0,,Of course. And so will Karen-chan.
+Dialogue: 0,0:07:24.32,0:07:26.47,dialogue,,0,0,0,,Why? Himemiya-san is a transfer student, no?
+Dialogue: 0,0:07:26.77,0:07:28.40,dialogue,,0,0,0,,In our group,
+Dialogue: 0,0:07:28.40,0:07:31.90,dialogue,,0,0,0,,we agreed to introduce \Nour boyfriend or girlfriend to the rest.
+Dialogue: 0,0:07:31.90,0:07:34.15,dialogue,,0,0,0,,Is that OK for you?
+Dialogue: 0,0:07:34.15,0:07:35.60,dialogue,,0,0,0,,No worries.
+Dialogue: 0,0:07:35.95,0:07:38.55,dialogue,,0,0,0,,I'm no longer the old self in the first term.
+Dialogue: 0,0:07:38.87,0:07:42.25,dialogue,,0,0,0,,Yeah... I've awakened to a gentle heart,
+Dialogue: 0,0:07:42.25,0:07:46.82,dialogue,,0,0,0,,filled with gratitude for everything\N around me, for the entire world.
+Dialogue: 0,0:07:46.82,0:07:47.57,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:07:49.12,0:07:52.50,dialogue,,0,0,0,,Let me explain it in a way \Nthat even you can understand.
+Dialogue: 0,0:07:52.50,0:07:54.20,dialogue,,0,0,0,,Don't think you can do it\N but go ahead, please.
+Dialogue: 0,0:07:54.37,0:07:55.72,dialogue,,0,0,0,,You see.
+Dialogue: 0,0:07:55.72,0:07:58.97,dialogue,,0,0,0,,Sosuke and Karen-chan \Nare both my best friends, right?
+Dialogue: 0,0:07:59.30,0:08:02.08,dialogue,,0,0,0,,When my best friends find happiness,
+Dialogue: 0,0:08:02.08,0:08:04.65,dialogue,,0,0,0,,it's like happiness for me too, right?
+Dialogue: 0,0:08:05.12,0:08:11.17,dialogue,,0,0,0,,In other words, by dating each other, \Nthose two made me happy.
+Dialogue: 0,0:08:11.17,0:08:14.70,dialogue,,0,0,0,,Now, all I can feel is\N gratitude towards them.
+Dialogue: 0,0:08:15.47,0:08:17.67,dialogue,,0,0,0,,As long as you're fine with it.
+Dialogue: 0,0:08:17.67,0:08:20.37,dialogue,,0,0,0,,I recommend this book, Nukumizu-kun.
+Dialogue: 0,0:08:20.77,0:08:22.52,dialogue,,0,0,0,,What kind of book is that?
+Dialogue: 0,0:08:23.30,0:08:24.70,dialogue,,0,0,0,,Well, it's about
+Dialogue: 0,0:08:24.70,0:08:27.27,dialogue,,0,0,0,,feeling great to be as you are.
+Dialogue: 0,0:08:27.52,0:08:30.57,dialogue,,0,0,0,,Just eat BBQ without taking meat off the sticks.
+Dialogue: 0,0:08:30.57,0:08:32.75,dialogue,,0,0,0,,And nothing wrong with eating meat \Nin one chunk with a bite.
+Dialogue: 0,0:08:32.75,0:08:34.87,dialogue,,0,0,0,,Kinds of stuff.
+Dialogue: 0,0:08:35.35,0:08:38.17,dialogue,,0,0,0,,I see. A book to read\Nwhen you're about to break down.
+Dialogue: 0,0:08:39.07,0:08:40.25,dialogue,,0,0,0,,Nukumizu.
+Dialogue: 0,0:08:40.82,0:08:42.00,dialogue,,0,0,0,,It's your duty today?
+Dialogue: 0,0:08:42.00,0:08:43.70,dialogue,,0,0,0,,Well, yeah...
+Dialogue: 0,0:08:45.85,0:08:48.45,dialogue,,0,0,0,,Huh, this surely stands out, doesn't it?
+Dialogue: 0,0:08:48.45,0:08:49.95,dialogue,,0,0,0,,It surely does.
+Dialogue: 0,0:08:50.25,0:08:52.12,dialogue,,0,0,0,,It's a present from Chihaya.
+Dialogue: 0,0:08:52.12,0:08:56.10,dialogue,,0,0,0,,And she told me to wear it all the time.
+Dialogue: 0,0:08:56.10,0:09:00.75,dialogue,,0,0,0,,She went like "surprise!" \Nwhen she gave me this.
+Dialogue: 0,0:09:01.25,0:09:02.27,dialogue,,0,0,0,,Haha...
+Dialogue: 0,0:09:03.40,0:09:06.37,dialogue,,0,0,0,,So that's what they call\Na self-deprecating humblebrag about love, huh?
+Dialogue: 0,0:09:06.72,0:09:09.55,dialogue,,0,0,0,,Given everyone around me is usually getting dumped,
+Dialogue: 0,0:09:09.55,0:09:11.02,dialogue,,0,0,0,,it's actually kinda refreshing.
+Dialogue: 0,0:09:14.75,0:09:15.27,dialogue,,0,0,0,,What is it?
+Dialogue: 0,0:09:15.50,0:09:17.62,dialogue,,0,0,0,,Nothing... By the way, Komari,
+Dialogue: 0,0:09:18.05,0:09:19.72,dialogue,,0,0,0,,You said you'd write a new title.
+Dialogue: 0,0:09:19.72,0:09:20.65,dialogue,,0,0,0,,What is it about?
+Dialogue: 0,0:09:21.37,0:09:23.25,dialogue,,0,0,0,,An-Another World...
+Dialogue: 0,0:09:23.25,0:09:25.05,dialogue,,0,0,0,,Love Story Genre.
+Dialogue: 0,0:09:25.05,0:09:28.22,dialogue,,0,0,0,,A-Actually, I started writing it during the summer break.
+Dialogue: 0,0:09:28.22,0:09:28.87,dialogue,,0,0,0,,Really?
+Dialogue: 0,0:09:29.60,0:09:31.75,dialogue,,0,0,0,,I've also submitted it... \Nto "Become a Literary Master."
+Dialogue: 0,0:09:32.90,0:09:34.67,dialogue,,0,0,0,,That's your pen name?
+Dialogue: 0,0:09:34.97,0:09:36.97,dialogue,,0,0,0,,What? 8th in the overall ranking!?
+Dialogue: 0,0:09:39.17,0:09:40.97,dialogue,,0,0,0,,Every time, I post a new chapter...
+Dialogue: 0,0:09:41.67,0:09:43.12,dialogue,,0,0,0,,I get so many points.
+Dialogue: 0,0:09:44.25,0:09:46.00,dialogue,,0,0,0,,You've grown quite popular\Nbefore I noticed it...
+Dialogue: 0,0:09:51.35,0:09:53.65,dialogue,,0,0,0,,A message from Yakishio...
+Dialogue: 0,0:09:54.40,0:09:56.70,dialogue,,0,0,0,,So you're keeping in contact with her.
+Dialogue: 0,0:09:56.70,0:10:00.50,dialogue,,0,0,0,,It's just we run sometimes recently.
+Dialogue: 0,0:10:00.50,0:10:03.20,dialogue,,0,0,0,,Oh, you've talked about it before.
+Dialogue: 0,0:10:04.67,0:10:06.05,dialogue,,0,0,0,,It's all your fault...
+Dialogue: 0,0:10:06.05,0:10:08.05,dialogue,,0,0,0,,Yeah. Sorry.
+Dialogue: 0,0:10:08.55,0:10:11.07,dialogue,,0,0,0,,But you can always turn her down\N since you don't like it.
+Dialogue: 0,0:10:11.35,0:10:16.62,dialogue,,0,0,0,,When someone pushes me so assertively, \NI-I just can't seem to say no...
+Dialogue: 0,0:10:16.62,0:10:19.12,dialogue,,0,0,0,,That character of you is like\N from an erotic manga.
+Dialogue: 0,0:10:19.12,0:10:22.32,dialogue,,0,0,0,,Tell me more about pushing you...\NNo, not that.
+Dialogue: 0,0:10:22.32,0:10:25.55,dialogue,,0,0,0,,If you don't like it, I can talk to \NYakishio and handle it for you.
+Dialogue: 0,0:10:25.55,0:10:28.20,dialogue,,0,0,0,,I-It's not that I don't like it or anything...
+Dialogue: 0,0:10:28.20,0:10:33.32,dialogue,,0,0,0,,S-She matches my pace, and\N if I get tired, she carries me on her back...
+Dialogue: 0,0:10:33.32,0:10:35.32,dialogue,,0,0,0,,
+Dialogue: 0,0:10:37.52,0:10:39.02,dialogue,,0,0,0,,Ya-Yakishio,
+Dialogue: 0,0:10:39.02,0:10:41.52,dialogue,,0,0,0,,does she have any male siblings?
+Dialogue: 0,0:10:42.40,0:10:43.42,dialogue,,0,0,0,,Dunno.
+Dialogue: 0,0:10:43.42,0:10:45.92,dialogue,,0,0,0,,Does that matter here?
+Dialogue: 0,0:10:45.92,0:10:47.75,dialogue,,0,0,0,,Recently, Yakishio is...
+Dialogue: 0,0:10:48.15,0:10:50.27,dialogue,,0,0,0,,No... Never mind.
+Dialogue: 0,0:11:05.65,0:11:07.15,dialogue,,0,0,0,,Oh? Nu-kun.
+Dialogue: 0,0:11:08.27,0:11:09.60,dialogue,,0,0,0,,Yakishio.
+Dialogue: 0,0:11:09.60,0:11:11.17,dialogue,,0,0,0,,Couldn't you lock the door?
+Dialogue: 0,0:11:11.17,0:11:13.30,dialogue,,0,0,0,,I'm wearing my underwear. It's fine.
+Dialogue: 0,0:11:13.30,0:11:14.97,dialogue,,0,0,0,,You're being over-sensitive. Nu-kun.
+Dialogue: 0,0:11:15.45,0:11:18.00,dialogue,,0,0,0,,That ribbon.\NThis is how she wears it.
+Dialogue: 0,0:11:18.00,0:11:20.92,dialogue,,0,0,0,,The track club's room is so cramped.
+Dialogue: 0,0:11:20.92,0:11:23.65,dialogue,,0,0,0,,I'm really glad I can use this space.
+Dialogue: 0,0:11:23.65,0:11:26.45,dialogue,,0,0,0,,You take off your hairpin \Nduring club activities, huh?
+Dialogue: 0,0:11:26.45,0:11:28.12,dialogue,,0,0,0,,Usually, I'd wear it.
+Dialogue: 0,0:11:28.12,0:11:32.12,dialogue,,0,0,0,,I just polished it yesterday, \Nso I didn't want it to get dirty so soon.
+Dialogue: 0,0:11:36.92,0:11:38.17,dialogue,,0,0,0,,Something wrong?
+Dialogue: 0,0:11:39.02,0:11:40.95,dialogue,,0,0,0,,It's nothing.
+Dialogue: 0,0:11:42.15,0:11:43.37,dialogue,,0,0,0,,See ya.
+Dialogue: 0,0:11:48.90,0:11:52.40,dialogue,,0,0,0,,Was Yanami-san with you \Nat yesterday's club activity as well?
+Dialogue: 0,0:11:52.82,0:11:54.25,dialogue,,0,0,0,,Yes, what?
+Dialogue: 0,0:11:54.25,0:11:55.80,dialogue,,0,0,0,,That's wonderful.
+Dialogue: 0,0:11:55.80,0:11:59.90,dialogue,,0,0,0,,So the new friend you mentioned\N recently was Yanami-san?
+Dialogue: 0,0:11:59.90,0:12:00.95,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:12:00.95,0:12:04.02,dialogue,,0,0,0,,Why don't you formally invite her next time?
+Dialogue: 0,0:12:04.02,0:12:06.20,dialogue,,0,0,0,,I need to do the interview as well.
+Dialogue: 0,0:12:06.20,0:12:07.92,dialogue,,0,0,0,,We can skip the interview part...
+Dialogue: 0,0:12:08.87,0:12:12.47,dialogue,,0,0,0,,Even though I said "friend," \Nit's not that big of a deal.
+Dialogue: 0,0:12:12.47,0:12:13.77,dialogue,,0,0,0,,It's not like we're close enough to\N go out together or anything.
+Dialogue: 0,0:12:13.77,0:12:15.77,dialogue,,0,0,0,,That's what it is like at the beginning!
+Dialogue: 0,0:12:15.77,0:12:18.70,dialogue,,0,0,0,,She's really pretty upon a closer look!
+Dialogue: 0,0:12:20.45,0:12:23.42,dialogue,,0,0,0,,Brother. Is this Yanami-san?
+Dialogue: 0,0:12:23.75,0:12:26.05,dialogue,,0,0,0,,Um... Probably...
+Dialogue: 0,0:12:26.05,0:12:27.60,dialogue,,0,0,0,,It's an invitation for tea!
+Dialogue: 0,0:12:27.60,0:12:29.39,dialogue,,0,0,0,,Having tea with a girl, just the two of you,
+Dialogue: 0,0:12:29.39,0:12:30.80,dialogue,,0,0,0,,it's almost like a date!
+Dialogue: 0,0:12:30.80,0:12:32.10,dialogue,,0,0,0,,It's not like that...
+Dialogue: 0,0:12:34.45,0:12:36.32,dialogue,,0,0,0,,I've explained to Kaju that it's not a date but...
+Dialogue: 0,0:12:36.72,0:12:39.97,dialogue,,0,0,0,,Going to a cafe with a girl \Nduring the summer break...
+Dialogue: 0,0:12:41.57,0:12:45.25,dialogue,,0,0,0,,Can you really not call this a date?
+Dialogue: 0,0:12:46.92,0:12:49.37,dialogue,,0,0,0,,According to the light novels \Nand manga I've read,
+Dialogue: 0,0:12:49.37,0:12:52.02,dialogue,,0,0,0,,a date can still count as a date\N even if you're not officially going on.
+Dialogue: 0,0:12:52.52,0:12:55.20,dialogue,,0,0,0,,So, does that mean Yanami
+Dialogue: 0,0:12:55.75,0:12:57.95,dialogue,,0,0,0,,invited me on a date?
+Dialogue: 0,0:13:00.52,0:13:03.15,dialogue,,0,0,0,,The world can just go to hell.
+Dialogue: 0,0:13:03.15,0:13:05.15,dialogue,,0,0,0,,Great. This is not a date.
+Dialogue: 0,0:13:05.42,0:13:07.30,dialogue,,0,0,0,,I knew it.
+Dialogue: 0,0:13:07.55,0:13:12.95,dialogue,,0,0,0,,I knew this was going to happen,\N but seeing it with my own eyes still...
+Dialogue: 0,0:13:13.42,0:13:16.02,dialogue,,0,0,0,,Did they start getting all lovey-dovey right\N in front of you or something?
+Dialogue: 0,0:13:16.02,0:13:19.85,dialogue,,0,0,0,,They don't do that in front of others now.
+Dialogue: 0,0:13:19.85,0:13:21.05,dialogue,,0,0,0,,Good news, isn't it?
+Dialogue: 0,0:13:21.05,0:13:23.25,dialogue,,0,0,0,,That's not the point.
+Dialogue: 0,0:13:23.25,0:13:26.20,dialogue,,0,0,0,,They'd help clean up\N each other's table after the meal.
+Dialogue: 0,0:13:26.20,0:13:28.65,dialogue,,0,0,0,,And he'd naturally hold her bag for her.
+Dialogue: 0,0:13:28.65,0:13:31.80,dialogue,,0,0,0,,I'm talking about this tacit connection \Nand coordination, you know?
+Dialogue: 0,0:13:31.80,0:13:34.65,dialogue,,0,0,0,,They'd communicate with eyes at times.
+Dialogue: 0,0:13:34.65,0:13:36.27,dialogue,,0,0,0,,And they share their point cards.
+Dialogue: 0,0:13:36.27,0:13:38.27,dialogue,,0,0,0,,Also, share the same ringtone.
+Dialogue: 0,0:13:38.27,0:13:42.22,dialogue,,0,0,0,,They went home together \Nwithout saying anything in the end.
+Dialogue: 0,0:13:45.05,0:13:49.87,dialogue,,0,0,0,,What? Are they some new couple\N on a honeymoon travel!?
+Dialogue: 0,0:13:50.70,0:13:52.95,dialogue,,0,0,0,,Your orders are all set here.
+Dialogue: 0,0:13:53.00,0:13:54.15,dialogue,,0,0,0,,Got it. Thanks!
+Dialogue: 0,0:13:55.67,0:13:57.32,dialogue,,0,0,0,,- Ha, looking nice.\N- Yanami-san...
+Dialogue: 0,0:13:57.35,0:13:58.92,dialogue,,0,0,0,,A Cream Soda is everything you're gonna order?
+Dialogue: 0,0:13:59.62,0:14:00.97,dialogue,,0,0,0,,No food or anything?
+Dialogue: 0,0:14:05.60,0:14:07.97,dialogue,,0,0,0,,Nukumizu-kun. Now listen carefully.
+Dialogue: 0,0:14:08.40,0:14:12.15,dialogue,,0,0,0,,Somen are carbohydrates.\N In other words, they're sugar.
+Dialogue: 0,0:14:12.15,0:14:13.42,dialogue,,0,0,0,,Yeah, I knew it.
+Dialogue: 0,0:14:13.42,0:14:15.60,dialogue,,0,0,0,,Those noodles are cold and slippery.
+Dialogue: 0,0:14:15.60,0:14:17.00,dialogue,,0,0,0,,Also, they look thin.
+Dialogue: 0,0:14:17.00,0:14:19.55,dialogue,,0,0,0,,It makes you feel like they're safe\N to eat as many as you want, no?
+Dialogue: 0,0:14:19.55,0:14:22.30,dialogue,,0,0,0,,Um, so you mean, you're getting fat due to\N eating too many somen noodles...
+Dialogue: 0,0:14:22.30,0:14:24.40,dialogue,,0,0,0,,I'm not getting fat!
+Dialogue: 0,0:14:24.40,0:14:27.10,dialogue,,0,0,0,,But the Cream Soda is also a sugar bomb...
+Dialogue: 0,0:14:27.10,0:14:29.09,dialogue,,0,0,0,,Drinks don't count!
+Dialogue: 0,0:14:29.09,0:14:32.60,dialogue,,0,0,0,,There's a theory that eating ice cream \Ndoesn't make you gain weight.
+Dialogue: 0,0:14:35.20,0:14:36.30,dialogue,,0,0,0,,I'm gonna show it off.
+Dialogue: 0,0:14:36.30,0:14:37.57,dialogue,,0,0,0,,Huh? What did you just say?
+Dialogue: 0,0:14:37.57,0:14:40.15,dialogue,,0,0,0,,Nukumizu-kun, people all\N want to show off sometimes, including me.
+Dialogue: 0,0:14:40.15,0:14:43.15,dialogue,,0,0,0,,Scattering hints on social media\Nabout being seen with guys,
+Dialogue: 0,0:14:43.15,0:14:46.55,dialogue,,0,0,0,,would somehow deter those two.
+Dialogue: 0,0:14:46.55,0:14:48.42,dialogue,,0,0,0,,How is that supposed to deter them?
+Dialogue: 0,0:14:55.17,0:14:57.00,dialogue,,0,0,0,,Ayano and Yakishio?
+Dialogue: 0,0:14:57.00,0:14:58.72,dialogue,,0,0,0,,Why are they two here?
+Dialogue: 0,0:14:58.72,0:15:01.02,dialogue,,0,0,0,,Nukumizu-kun, are they having an affair?
+Dialogue: 0,0:15:01.02,0:15:04.55,dialogue,,0,0,0,,But they've been friends since before...
+Dialogue: 0,0:15:04.90,0:15:05.82,dialogue,,0,0,0,,They're having an affair.
+Dialogue: 0,0:15:05.82,0:15:06.85,dialogue,,0,0,0,,Let me put it this way...
+Dialogue: 0,0:15:07.10,0:15:10.02,dialogue,,0,0,0,,If you and Hakamada went out one day,
+Dialogue: 0,0:15:10.02,0:15:11.22,dialogue,,0,0,0,,you wouldn't say \Nyou're having an affair, would you?
+Dialogue: 0,0:15:11.22,0:15:12.62,dialogue,,0,0,0,,I would!
+Dialogue: 0,0:15:16.90,0:15:18.95,dialogue,,0,0,0,,They've gone far...
+Dialogue: 0,0:15:18.95,0:15:22.07,dialogue,,0,0,0,,Let's call it a day then. Bye.
+Dialogue: 0,0:15:22.07,0:15:24.17,dialogue,,0,0,0,,Wait, you gave up just so quickly!
+Dialogue: 0,0:15:33.37,0:15:35.50,dialogue,,0,0,0,,I say, Nukumizu-kun.
+Dialogue: 0,0:15:35.95,0:15:37.35,dialogue,,0,0,0,,Do you know that girl?
+Dialogue: 0,0:15:39.17,0:15:42.15,dialogue,,0,0,0,,Good day. Do you remember me?
+Dialogue: 0,0:15:43.50,0:15:44.75,dialogue,,0,0,0,,Well...
+Dialogue: 0,0:15:45.75,0:15:47.55,dialogue,,0,0,0,,I'm Chihaya Asagumo.
+Dialogue: 0,0:15:48.92,0:15:51.82,dialogue,,0,0,0,,Oh, I know. Ayano's girlfriend, right?
+Dialogue: 0,0:15:51.82,0:15:56.00,dialogue,,0,0,0,,Yes. Have you seen Mitsuki-san \Nand Yakishio-san around here?
+Dialogue: 0,0:15:56.50,0:15:57.17,dialogue,,0,0,0,,They were...
+Dialogue: 0,0:15:57.17,0:15:59.97,dialogue,,0,0,0,,So-Sorry. We didn't see them.
+Dialogue: 0,0:16:01.60,0:16:02.82,dialogue,,0,0,0,,You saw them, right?
+Dialogue: 0,0:16:03.17,0:16:05.60,dialogue,,0,0,0,,Um, it's not like seeing them. It's like...
+Dialogue: 0,0:16:06.10,0:16:06.95,dialogue,,0,0,0,,Would you like
+Dialogue: 0,0:16:08.30,0:16:10.90,dialogue,,0,0,0,,to have a talk in a better place?
+Dialogue: 0,0:16:14.62,0:16:17.90,dialogue,,0,0,0,,But why are we at my home now?
+Dialogue: 0,0:16:19.15,0:16:21.70,dialogue,,0,0,0,,Wow. This poster is made of fabric.
+Dialogue: 0,0:16:21.70,0:16:23.55,dialogue,,0,0,0,,Stop it, Yanami-san.
+Dialogue: 0,0:16:23.55,0:16:27.12,dialogue,,0,0,0,,The right etiquette is\N to pretend not to have seen such things.
+Dialogue: 0,0:16:28.67,0:16:31.75,dialogue,,0,0,0,,Is it really something \Nnot to be seen by others?
+Dialogue: 0,0:16:31.75,0:16:33.84,dialogue,,0,0,0,,To let girls in the same class know
+Dialogue: 0,0:16:33.84,0:16:36.15,dialogue,,0,0,0,,you've got a poster about girls in lingerie tapestry.
+Dialogue: 0,0:16:36.15,0:16:38.02,dialogue,,0,0,0,,That'd be really embarrassing for me.
+Dialogue: 0,0:16:38.02,0:16:41.02,dialogue,,0,0,0,,No, those are not underwear or something\N but battle suits!
+Dialogue: 0,0:16:41.02,0:16:44.12,dialogue,,0,0,0,,Battle suits? But why are they so revealing?
+Dialogue: 0,0:16:44.12,0:16:45.62,dialogue,,0,0,0,,They need to exert magic power
+Dialogue: 0,0:16:45.62,0:16:47.62,dialogue,,0,0,0,,through the bare skin
+Dialogue: 0,0:16:47.87,0:16:50.45,dialogue,,0,0,0,,to activate Sigma Drive.
+Dialogue: 0,0:16:50.45,0:16:52.10,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:16:52.10,0:16:55.92,dialogue,,0,0,0,,Then why are they hugging\N each other on the bed?
+Dialogue: 0,0:16:57.10,0:16:59.30,dialogue,,0,0,0,,Just kill me.
+Dialogue: 0,0:17:00.02,0:17:02.25,dialogue,,0,0,0,,When the five Awakened Ones come together,
+Dialogue: 0,0:17:02.25,0:17:04.25,dialogue,,0,0,0,,the Sigma Drive resonates and
+Dialogue: 0,0:17:04.25,0:17:08.10,dialogue,,0,0,0,,the seal on the legendary weapon,\NBashparastra, will be broken.
+Dialogue: 0,0:17:08.52,0:17:14.40,dialogue,,0,0,0,,So there's a good reason for girls\Nin battle suits hugging each other.
+Dialogue: 0,0:17:14.40,0:17:16.40,dialogue,,0,0,0,,You're spoiling the plot.
+Dialogue: 0,0:17:16.40,0:17:18.15,dialogue,,0,0,0,,- I haven't read that far yet.\N- Here are some drinks.
+Dialogue: 0,0:17:18.15,0:17:20.00,dialogue,,0,0,0,,- Wow! Thanks!\N- Sorry for intruding.
+Dialogue: 0,0:17:24.12,0:17:26.65,dialogue,,0,0,0,,So, you said you needed to talk to us?
+Dialogue: 0,0:17:27.27,0:17:29.05,dialogue,,0,0,0,,Yes. I said so.
+Dialogue: 0,0:17:29.05,0:17:31.05,dialogue,,0,0,0,,Let's be open and honest.
+Dialogue: 0,0:17:31.92,0:17:34.75,dialogue,,0,0,0,,I suspect that Mitsuki-san might be cheating.
+Dialogue: 0,0:17:34.92,0:17:38.47,dialogue,,0,0,0,,That's why I've been searching \Neverywhere to catch them in the act.
+Dialogue: 0,0:17:38.47,0:17:42.57,dialogue,,0,0,0,,If you don't mind,\N I'd like to ask for your help as well.
+Dialogue: 0,0:17:43.47,0:17:44.50,dialogue,,0,0,0,,Sorry, but I...
+Dialogue: 0,0:17:44.50,0:17:47.22,dialogue,,0,0,0,,Sure. I can help out.
+Dialogue: 0,0:17:47.22,0:17:48.22,dialogue,,0,0,0,,Yanami-san!?
+Dialogue: 0,0:17:48.85,0:17:52.02,dialogue,,0,0,0,,I know that they two are childhood friends.
+Dialogue: 0,0:17:52.02,0:17:53.47,dialogue,,0,0,0,,And she
+Dialogue: 0,0:17:54.40,0:17:56.57,dialogue,,0,0,0,,likes Mitsuki-san.
+Dialogue: 0,0:17:57.42,0:18:00.00,dialogue,,0,0,0,,I like Mitsuki-san, too.
+Dialogue: 0,0:18:00.00,0:18:03.07,dialogue,,0,0,0,,And I wish him to be happy.
+Dialogue: 0,0:18:03.60,0:18:06.10,dialogue,,0,0,0,,Even if it means to be with someone else but me.
+Dialogue: 0,0:18:06.35,0:18:07.55,dialogue,,0,0,0,,That means...
+Dialogue: 0,0:18:08.75,0:18:11.35,dialogue,,0,0,0,,I've been having this thought for quite a while
+Dialogue: 0,0:18:11.35,0:18:15.22,dialogue,,0,0,0,,that if we two really should start dating.
+Dialogue: 0,0:18:15.22,0:18:20.50,dialogue,,0,0,0,,Did I just pop out from nowhere and\N take Mitsuki-san away from her?
+Dialogue: 0,0:18:21.37,0:18:25.60,dialogue,,0,0,0,,So, I want to understand\N Mitsuki-san's true feelings.
+Dialogue: 0,0:18:25.60,0:18:29.17,dialogue,,0,0,0,,If his true feelings \Nare with Yakishio-san, then...
+Dialogue: 0,0:18:30.30,0:18:31.32,dialogue,,0,0,0,,I'm ready to
+Dialogue: 0,0:18:32.55,0:18:33.95,dialogue,,0,0,0,,disappear from their world.
+Dialogue: 0,0:18:36.00,0:18:37.80,dialogue,,0,0,0,,Big Brother.
+Dialogue: 0,0:18:37.80,0:18:39.75,dialogue,,0,0,0,,He's going somewhere far away.
+Dialogue: 0,0:18:41.65,0:18:45.52,dialogue,,0,0,0,,When it's ready,\N I'll take you as mine, Nuku-chan.
+Dialogue: 0,0:18:45.80,0:18:47.77,dialogue,,0,0,0,,But I favor my brother.
+Dialogue: 0,0:18:47.77,0:18:49.77,dialogue,,0,0,0,,You're such a cutie, Nuku-chan.
+Dialogue: 0,0:18:49.77,0:18:51.97,dialogue,,0,0,0,,Be my bride, won't you?
+Dialogue: 0,0:18:51.97,0:18:53.45,dialogue,,0,0,0,,No, I won't.
+Dialogue: 0,0:19:01.32,0:19:04.60,dialogue,,0,0,0,,Why did you agree to help out, Yanami-san?
+Dialogue: 0,0:19:04.90,0:19:06.66,dialogue,,0,0,0,,Did you see the look on Remon-chan's face
+Dialogue: 0,0:19:06.66,0:19:08.95,dialogue,,0,0,0,,when walking \Nwith Ayano-kun the other day?
+Dialogue: 0,0:19:09.70,0:19:13.17,dialogue,,0,0,0,,She could show that face\N in front of who she's given up on.
+Dialogue: 0,0:19:13.17,0:19:14.62,dialogue,,0,0,0,,When it comes down to it,
+Dialogue: 0,0:19:14.62,0:19:16.85,dialogue,,0,0,0,,we're the only ones\N who can protect Lemon-chan
+Dialogue: 0,0:19:16.85,0:19:19.55,dialogue,,0,0,0,,and scold her when necessary, right?
+Dialogue: 0,0:19:24.37,0:19:27.00,dialogue,,0,0,0,,Did Remon-chan come here?
+Dialogue: 0,0:19:27.47,0:19:30.55,dialogue,,0,0,0,,Yes. It looks like \Nthey're going around the stalls in order,
+Dialogue: 0,0:19:30.55,0:19:32.35,dialogue,,0,0,0,,so let's wait around here.
+Dialogue: 0,0:19:32.70,0:19:35.57,dialogue,,0,0,0,,But how do you know they two are here?
+Dialogue: 0,0:19:36.92,0:19:38.07,dialogue,,0,0,0,,With GPS.
+Dialogue: 0,0:19:38.07,0:19:40.20,dialogue,,0,0,0,,She just casually said something terrifying.
+Dialogue: 0,0:19:40.42,0:19:41.17,dialogue,,0,0,0,,That's a little.
+Dialogue: 0,0:19:41.17,0:19:43.05,dialogue,,0,0,0,,Quite, please! They're coming!
+Dialogue: 0,0:19:43.05,0:19:44.65,dialogue,,0,0,0,,In front of an Italian gelato stall.
+Dialogue: 0,0:20:11.55,0:20:12.82,dialogue,,0,0,0,,Asagumo-san?
+Dialogue: 0,0:20:14.12,0:20:16.20,dialogue,,0,0,0,,This is a really nice book cover.
+Dialogue: 0,0:20:16.20,0:20:18.55,dialogue,,0,0,0,,It quite fits him, don't you think?
+Dialogue: 0,0:20:18.55,0:20:20.10,dialogue,,0,0,0,,Oh, yeah. Sure.
+Dialogue: 0,0:20:20.10,0:20:21.75,dialogue,,0,0,0,,He loves books after all.
+Dialogue: 0,0:20:21.75,0:20:22.92,dialogue,,0,0,0,,He once said,
+Dialogue: 0,0:20:23.12,0:20:26.17,dialogue,,0,0,0,,he's aiming for a job related to books.
+Dialogue: 0,0:20:27.05,0:20:30.45,dialogue,,0,0,0,,I was surprised when I first heard that.
+Dialogue: 0,0:20:30.70,0:20:35.20,dialogue,,0,0,0,,To think there was someone \Nso close to me with a similar dream.
+Dialogue: 0,0:20:40.00,0:20:43.12,dialogue,,0,0,0,,He doesn't like sweets.
+Dialogue: 0,0:20:43.65,0:20:47.17,dialogue,,0,0,0,,Knowing that, I rarely invite him\N to have sweets.
+Dialogue: 0,0:20:48.00,0:20:51.37,dialogue,,0,0,0,,So we never really had sweets together.
+Dialogue: 0,0:20:51.75,0:20:52.90,dialogue,,0,0,0,,Like gelato...
+Dialogue: 0,0:20:52.90,0:20:56.72,dialogue,,0,0,0,,Well, you know, \Nthere are savory crepes, right?
+Dialogue: 0,0:20:56.92,0:21:00.00,dialogue,,0,0,0,,The gelato Ayano was eating \Nmight have been a savory flavor, too.
+Dialogue: 0,0:21:00.30,0:21:01.42,dialogue,,0,0,0,,Like tuna mayo or something.
+Dialogue: 0,0:21:01.42,0:21:04.30,dialogue,,0,0,0,,Just tuna mayo alone might be a bit heavy.
+Dialogue: 0,0:21:04.80,0:21:07.40,dialogue,,0,0,0,,I should make a salad for Mitsuki-san.
+Dialogue: 0,0:21:10.82,0:21:13.07,dialogue,,0,0,0,,I envy Yakishio-san.
+Dialogue: 0,0:21:13.50,0:21:17.02,dialogue,,0,0,0,,Straightforward.\N Can clearly express her feelings.
+Dialogue: 0,0:21:17.72,0:21:20.38,dialogue,,0,0,0,,While I keep worrying\N about not wanting to be a burden
+Dialogue: 0,0:21:20.38,0:21:22.10,dialogue,,0,0,0,,to Mitsuki-san and things like that.
+Dialogue: 0,0:21:22.10,0:21:23.80,dialogue,,0,0,0,,You might be worrying too much.
+Dialogue: 0,0:21:23.80,0:21:25.80,dialogue,,0,0,0,,Mitsuki-san doesn't seem like the type to
+Dialogue: 0,0:21:26.02,0:21:29.52,dialogue,,0,0,0,,mind a little selfishness,\N like wanting to eat ice cream together.
+Dialogue: 0,0:21:30.57,0:21:33.57,dialogue,,0,0,0,,You're really nice. Nukumizu-san.
+Dialogue: 0,0:21:33.57,0:21:35.60,dialogue,,0,0,0,,My old impression of you was wrong.
+Dialogue: 0,0:21:35.60,0:21:38.82,dialogue,,0,0,0,,Seems the misunderstanding about me\N is spreading in school.
+Dialogue: 0,0:21:42.57,0:21:43.40,dialogue,,0,0,0,,This way!
+Dialogue: 0,0:21:44.10,0:21:44.72,dialogue,,0,0,0,,Wait!
+Dialogue: 0,0:21:47.82,0:21:49.15,dialogue,,0,0,0,,Ayano!?
+Dialogue: 0,0:21:49.50,0:21:50.67,dialogue,,0,0,0,,Wasn't he with Yakishio?
+Dialogue: 0,0:21:50.67,0:21:52.10,dialogue,,0,0,0,,Mitsuki-san just came here on his own.
+Dialogue: 0,0:21:52.72,0:21:55.00,dialogue,,0,0,0,,Let me check what's going on out there.
+Dialogue: 0,0:22:00.22,0:22:01.55,dialogue,,0,0,0,,Nukumizu-san.
+Dialogue: 0,0:22:01.55,0:22:04.12,dialogue,,0,0,0,,It pains me to say this but...
+Dialogue: 0,0:22:04.12,0:22:04.95,dialogue,,0,0,0,,What?
+Dialogue: 0,0:22:05.77,0:22:08.10,dialogue,,0,0,0,,We are spotted by Mitsuki-san.
+Dialogue: 0,0:22:11.82,0:22:13.32,dialogue,,0,0,0,,What are you two doing here?
+Dialogue: 0,0:22:13.50,0:22:15.10,dialogue,,0,0,0,,Umm... We...
+Dialogue: 0,0:22:15.65,0:22:18.67,dialogue,,0,0,0,,Mitsuki-san.\NAbout what's going on.
+Dialogue: 0,0:22:21.05,0:22:23.30,dialogue,,0,0,0,,I think Nukumizu-san can explain it.

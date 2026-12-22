@@ -1,0 +1,342 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:00.68,0:02:03.89,tanda-5,signs,0,0,0,,{\fad(450,180)\fs70\bord3\shad0\pos(960,592)\c&H070402&\3c&HFAF3ED&}Guy, Gift: Pendekar Pedang Tingkat Lanjut
+Dialogue: 0,0:02:08.19,0:02:12.23,tanda-5,signs,0,0,0,,{\fad(450,0)\fs70\bord3\shad0\c&H070402&\3c&HFAF3ED&\pos(960,752)}Misa, Gift: Penyihir Tingkat Lanjut
+Dialogue: 0,0:02:20.28,0:02:23.74,tanda-5,signs,0,0,0,,{\fad(450,0)\fs70\bord3\shad0\c&H070402&\3c&HFAF3ED&\pos(960,752)}Elle, Gift: Penyembuh Tingkat Lanjut
+Dialogue: 0,0:02:40.05,0:02:44.51,tanda-5,signs,0,0,0,,{\fad(450,0)\fs70\bord3\shad0\c&H070402&\3c&HFAF3ED&\pos(761,752)}Lent, Gift:
+Dialogue: 0,0:02:42.30,0:02:44.51,tanda-5,signs,0,0,0,,{\fad(510,0)\fs70\bord3\shad0\c&H230AD8&\3c&HFAF3ED&\pos(1071,752)}Penyimpanan Sihir
+Dialogue: 0,0:03:08.41,0:03:11.04,tanda-5,signs,0,0,0,,{\fad(1000,0)\fs80\bord3\shad0\pos(960,402)\c&H1F07EB&}Daya Sihir {\c&HFCFBFD&}yang Dipinjam Akan Ditagih Paksa dengan {\c&H1F07EB&}Sistem Cicilan
+Dialogue: 0,0:04:24.53,0:04:27.99,tanda-5,signs,0,0,0,,{\fad(450,0)\fs70\bord3\shad0\c&H070402&\3c&HFAF3ED&\pos(960,714)}5 Tahun Lalu\NDesa Alto
+Dialogue: 0,0:04:27.99,0:04:32.25,tanda-5,signs,0,0,0,,{\fs65\bord3\shad0\c&H000000&\pos(1284,391.5)\frz359.2\3c&HB8D0E1&}Guy, 15 tahun\NPendekar Pedang "D"
+Dialogue: 0,0:04:29.24,0:04:32.25,tanda-5,signs,0,0,0,,{\fad(540,0)\fs80\bord3\shad0\3c&H666062&\pos(1658,830)}Pengusiran
+Dialogue: 0,0:04:39.55,0:04:43.97,tanda-4,signs,0,0,0,,{\fs65\fad(0,400)\bord3\shad0\c&H000000&\frz359.2\3c&H9AB1C4&\pos(1109.6,924.8)}Gorou, 15 tahun\NPandai Besi "E"
+Dialogue: 0,0:06:36.04,0:06:41.67,tanda-5,signs,0,0,0,,{\fs65\bord3\shad0\c&H000000&\frz359.2\pos(1202,845)\3c&HACC5D3&}Lent, 15 tahun\NPenyimpanan Sihir "S"
+Dialogue: 0,0:06:41.67,0:06:43.67,tanda-5,signs,0,0,0,,{\fs100\bord0\shad0\c&H010101&\pos(960,52)}Lent
+Dialogue: 0,0:06:41.67,0:06:43.67,tanda-5,signs,0,0,0,,{\fs80\bord0\shad0\c&H010101&\pos(557.6,431.6)}15 tahun
+Dialogue: 0,0:06:41.67,0:06:43.67,tanda-5,signs,0,0,0,,{\fs90\bord0\shad0\c&H010101&\pos(800,827)}Penyimpanan Sihir "S"
+Dialogue: 0,0:06:41.67,0:06:43.67,tanda-5,signs,0,0,0,,{\fs90\bord0\shad0\c&H010101&\pos(994,1026)}Daya Sihir: 1200/1200
+Dialogue: 0,0:08:05.54,0:08:07.55,tanda-5,signs,0,0,0,,{\fs70\bord3\shad0\c&H070402&\3c&HFAF3ED&\pos(688,126)}Pendekar Pedang Tingkat Bawah, Rank D
+Dialogue: 0,0:12:06.24,0:12:10.25,tanda-5,signs,0,0,0,,{\fs90\bord0\shad0\c&H010101&\frz11.25\pos(818,46)}Lent
+Dialogue: 0,0:12:06.24,0:12:10.25,tanda-5,signs,0,0,0,,{\fs70\bord0\shad0\c&H010101&\pos(603.333,328.889)\frz13.77}15 tahun
+Dialogue: 0,0:12:06.24,0:12:10.25,tanda-5,signs,0,0,0,,{\fs80\bord0\shad0\c&H010101&\frz12.65\pos(1056,662)}Penyimpanan Sihir "S"\NDaya Sihir: 1200/1200
+Dialogue: 0,0:12:06.24,0:12:10.25,tanda-5,signs,0,0,0,,{\fs70\bord3\shad0\c&H010101&\frz13.65\3c&HB6D2E4&\pos(1034.4,861.2)}Rank Petualang: F
+Dialogue: 0,0:12:08.29,0:12:10.25,tanda-5,signs,0,0,0,,{\fad(500,0)\fs70\bord0\shad0\c&H010101&\frz12.65\pos(1137.6,978.8)}Party: Pedang Pemecah Langit
+Dialogue: 0,0:12:49.08,0:12:51.04,tanda-5,signs,0,0,0,,{\fad(450,0)\fs70\bord3\shad0\c&H070402&\3c&HFFFFFF&\pos(960,804)}Dua tahun setelah Pedang Pemecah Langit dibentuk
+Dialogue: 0,0:13:17.48,0:13:22.94,tanda-5,signs,0,0,0,,{\fad(900,0)\fs70\bord3\shad0\c&H070402&\3c&HFFFFFF&\pos(960,694)}Guy: Pendekar Pedang Tingkat Menengah "C"\NRank Petualang: C
+Dialogue: 0,0:13:22.94,0:13:26.20,tanda-5,signs,0,0,0,,{\fad(0,210)\fs70\bord3\shad0\c&H070402&\3c&HFFFFFF&\pos(460,687)}Elle: Penyembuh Tingkat Menengah "C"\NRank Petualang C
+Dialogue: 0,0:13:22.94,0:13:26.20,tanda-5,signs,0,0,0,,{\fad(0,210)\fs70\bord3\shad0\c&H070402&\3c&HFFFFFF&\pos(1520,687)}Misa: Penyihir Tingkat Menengah "C"\NRank Petualang C
+Dialogue: 0,0:13:51.31,0:13:54.52,tanda-5,signs,0,0,0,,{\fad(461,210)\fs70\bord3\shad0\c&H070402&\3c&HFFFFFF&\pos(960,682)}Lent: Penyimpanan Sihir "S"\NRank Petualang: E
+Dialogue: 0,0:15:55.89,0:16:04.86,tanda-5,signs,0,0,0,,{\fad(461,210)\fs60\bord3\shad0\c&H070402&\3c&HFFFAF6&\pos(326.667,726)}Penyihir Tingkat Lanjut "B"\NRank Petualang: B\NDaya Sihir: 510/1500
+Dialogue: 0,0:15:55.89,0:16:04.86,tanda-5,signs,0,0,0,,{\fad(461,210)\fs60\bord3\shad0\c&H070402&\3c&HFFFAF6&\pos(950,726)}Penyembuh Tingkat Lanjut "B"\NRank Petualang: B\NDaya Sihir: 510/1200
+Dialogue: 0,0:15:55.89,0:16:04.86,tanda-5,signs,0,0,0,,{\fad(461,210)\fs60\bord3\shad0\c&H070402&\3c&HFFFAF6&\pos(1584,726)}Pendekar Pedang Tingkat Lanjut "B"\NRank Petualang: B\NDaya Sihir: 0/1500
+Dialogue: 0,0:16:05.15,0:16:08.11,tanda-5,signs,0,0,0,,{\fad(461,0)\fs65\bord3\shad0\c&H070402&\3c&HFFFAF6&\pos(1160,78)}Penyimpanan Sihir "S", Rank Petualang: E\NDaya Sihir: 50/1210, Penyimpanan: 0/1210
+Dialogue: 10,0:00:47.98,0:00:51.10,dialog,,0,0,0,,Aku bukan attacker yang mengandalkan\Npedang maupun sihir.
+Dialogue: 10,0:00:51.32,0:00:52.77,dialog,,0,0,0,,Fireball!
+Dialogue: 10,0:00:55.70,0:00:58.03,dialog,,0,0,0,,Bukan pula healer yang menyembuhkan luka.
+Dialogue: 10,0:01:02.02,0:01:03.00,dialog,,0,0,0,,Lent!
+Dialogue: 10,0:01:05.07,0:01:07.46,dialog,,0,0,0,,Skill: Peminjaman Daya Sihir!
+Dialogue: 10,0:01:12.66,0:01:13.44,dialog,,0,0,0,,Pergi dari sini!
+Dialogue: 10,0:01:20.22,0:01:21.58,dialog,,0,0,0,,Lent, cepat!
+Dialogue: 10,0:01:38.64,0:01:40.45,dialog,,0,0,0,,Mulai panas, nih.
+Dialogue: 10,0:01:41.96,0:01:46.34,dialog,,0,0,0,,Keluarkan semua daya sihirnya!
+Dialogue: 10,0:01:48.14,0:01:49.70,dialog,,0,0,0,,Tebasan Ledakan!
+Dialogue: 10,0:02:06.96,0:02:09.87,dialog - atas,,0,0,0,,Sepertinya perburuan kali ini bakal gampang.
+Dialogue: 10,0:02:14.74,0:02:15.53,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:02:15.53,0:02:16.90,dialog,,0,0,0,,Guy!
+Dialogue: 10,0:02:17.47,0:02:19.63,dialog,,0,0,0,,Kau luar biasa!
+Dialogue: 10,0:02:24.78,0:02:26.42,dialog,,0,0,0,,Sekali serang doang.
+Dialogue: 10,0:02:26.75,0:02:28.02,dialog,,0,0,0,,Gila.
+Dialogue: 10,0:02:27.38,0:02:30.80,dialog - atas,,0,0,0,,Baiklah, ayo kita habisi bosnya.
+Dialogue: 10,0:02:30.80,0:02:32.13,dialog - atas,,0,0,0,,- Ya!\N- Ayo!
+Dialogue: 10,0:02:37.58,0:02:39.70,dialog,,0,0,0,,Dan nama Gift milikku adalah
+Dialogue: 10,0:02:41.41,0:02:42.43,dialog - atas,,0,0,0,,Penyimpanan Sihir.
+Dialogue: 10,0:02:44.52,0:02:46.94,dialog,,0,0,0,,Kemampuan meminjamkan\Ndaya sihir pada orang lain.
+Dialogue: 10,0:04:28.00,0:04:29.46,dialog,,0,0,0,,Bagaimana?
+Dialogue: 10,0:04:29.62,0:04:32.05,dialog,,0,0,0,,Gift-ku Pendekar Pedang, lo!
+Dialogue: 10,0:04:32.25,0:04:33.57,dialog,,0,0,0,,Mantap, Guy!
+Dialogue: 10,0:04:33.57,0:04:35.54,dialog,,0,0,0,,Itu kelas petualang rank D!
+Dialogue: 10,0:04:35.54,0:04:39.17,dialog,,0,0,0,,Aku memang ditakdirkan jadi petualang.
+Dialogue: 10,0:04:39.17,0:04:41.72,dialog - atas,,0,0,0,,Gift-ku dapatnya malah Pandai Besi.
+Dialogue: 10,0:04:41.72,0:04:43.46,dialog - atas,,0,0,0,,Rank E pula.
+Dialogue: 10,0:04:43.46,0:04:45.18,dialog - atas,,0,0,0,,Bagus, dong?
+Dialogue: 10,0:04:45.18,0:04:46.38,dialog,,0,0,0,,Aku tidak mau!
+Dialogue: 10,0:04:46.38,0:04:47.70,dialog,,0,0,0,,Tenang saja.
+Dialogue: 10,0:04:47.70,0:04:50.26,dialog,,0,0,0,,Akan kukalahkan musuh\Ndengan senjata yang kau tempa.
+Dialogue: 10,0:04:50.26,0:04:51.90,dialog,,0,0,0,,Guy jadi Pendekar Pedang, ya.
+Dialogue: 10,0:04:51.90,0:04:54.53,dialog,,0,0,0,,Aku juga ingin dapat Gift kelas petualang.
+Dialogue: 10,0:04:55.49,0:04:58.83,dialog,,0,0,0,,Di dunia ini,\Nsetiap orang yang menginjak usia 15 tahun
+Dialogue: 10,0:04:58.83,0:05:00.98,dialog,,0,0,0,,akan menjalani Upacara Kedewasaan
+Dialogue: 10,0:05:01.18,0:05:03.32,dialog,,0,0,0,,untuk mendapatkan Gift dari sang Pencipta.
+Dialogue: 10,0:05:04.19,0:05:07.75,dialog,,0,0,0,,Gift adalah kemampuan yang sesuai\Ndengan bakat seseorang
+Dialogue: 10,0:05:07.75,0:05:09.18,dialog,,0,0,0,,untuk menentukan pekerjaannya.
+Dialogue: 10,0:05:10.46,0:05:12.08,dialog,,0,0,0,,Jadi Pendekar Pedang kayaknya keren.
+Dialogue: 10,0:05:13.36,0:05:14.24,dialog,,0,0,0,,Lent.
+Dialogue: 10,0:05:15.81,0:05:17.09,dialog,,0,0,0,,Misa?!
+Dialogue: 10,0:05:19.50,0:05:20.92,dialog,,0,0,0,,Namamu dipanggil, tuh.
+Dialogue: 10,0:05:21.59,0:05:23.26,dialog,,0,0,0,,Eh, serius?
+Dialogue: 10,0:05:23.59,0:05:25.23,dialog,,0,0,0,,Semoga dapat Pendekar Pedang.
+Dialogue: 10,0:05:25.60,0:05:26.34,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:05:39.36,0:05:42.61,dialog,,0,0,0,,Suasananya berbeda dari gereja yang biasa.
+Dialogue: 10,0:05:47.42,0:05:49.15,dialog,,0,0,0,,Selamat datang, Lent.
+Dialogue: 10,0:05:49.15,0:05:50.29,dialog,,0,0,0,,Tuan Orphes.
+Dialogue: 10,0:05:50.62,0:05:52.54,dialog,,0,0,0,,Peganglah perkamen ini,
+Dialogue: 10,0:05:52.83,0:05:55.50,dialog,,0,0,0,,lalu berdoalah di dalam cahaya altar.
+Dialogue: 10,0:05:55.50,0:05:59.23,dialog,,0,0,0,,Dengan begitu, sang Pencipta\Nakan menurunkan wahyu kepadamu.
+Dialogue: 10,0:05:59.51,0:06:00.46,dialog,,0,0,0,,Baik.
+Dialogue: 10,0:06:26.24,0:06:27.98,dialog,,0,0,0,,Oh, sepertinya sudah selesai.
+Dialogue: 10,0:06:29.49,0:06:30.45,dialog,,0,0,0,,Lent.
+Dialogue: 10,0:06:32.21,0:06:33.50,dialog,,0,0,0,,Bagaimana hasilnya?
+Dialogue: 10,0:06:36.21,0:06:39.06,dialog,,0,0,0,,Aku dapat Gift rank S.
+Dialogue: 10,0:06:39.42,0:06:41.41,dialog,,0,0,0,,Tuan Orphes juga sampai terkejut.
+Dialogue: 10,0:06:46.89,0:06:48.18,dialog,,0,0,0,,Rank S?
+Dialogue: 10,0:06:49.89,0:06:50.89,dialog,,0,0,0,,Coba lihat!
+Dialogue: 10,0:06:52.34,0:06:53.63,dialog,,0,0,0,,Betulan rank S!
+Dialogue: 10,0:06:53.63,0:06:54.31,dialog,,0,0,0,,Demi apa?
+Dialogue: 10,0:06:55.10,0:06:56.80,dialog,,0,0,0,,Penyimpanan Sihir?
+Dialogue: 10,0:06:56.80,0:06:59.02,dialog,,0,0,0,,Mungkin itu Gift Unik?
+Dialogue: 10,0:06:59.31,0:07:02.10,dialog,,0,0,0,,Buset, daya sihirnya 1.200?
+Dialogue: 10,0:07:02.32,0:07:03.54,dialog,,0,0,0,,Tidak mungkin!
+Dialogue: 10,0:07:03.54,0:07:05.38,dialog,,0,0,0,,Daya sihirku saja cuma 20.
+Dialogue: 10,0:07:05.38,0:07:06.67,dialog,,0,0,0,,Aku malah 13.
+Dialogue: 10,0:07:06.67,0:07:08.45,dialog,,0,0,0,,Aku nol.
+Dialogue: 10,0:07:14.16,0:07:16.22,dialog,,0,0,0,,Jadi, apa kemampuanmu?
+Dialogue: 10,0:07:16.61,0:07:20.09,dialog,,0,0,0,,Eng, semacam meminjamkan daya sihir.
+Dialogue: 10,0:07:20.09,0:07:21.14,dialog,,0,0,0,,Meminjamkan?
+Dialogue: 10,0:07:21.81,0:07:23.01,dialog,,0,0,0,,Maksudnya,
+Dialogue: 10,0:07:23.01,0:07:27.38,dialog,,0,0,0,,sama seperti meminjamkan uang,\Naku bisa meminjamkan daya sihirku.
+Dialogue: 10,0:07:30.72,0:07:32.98,dialog,,0,0,0,,Untuk Guy, akan kupinjamkan...
+Dialogue: 10,0:07:33.26,0:07:35.81,dialog,,0,0,0,,(Daya Sihir)\NMagic Point!
+Dialogue: 10,0:07:35.81,0:07:36.98,dialog,,0,0,0,,Terima kasih!
+Dialogue: 10,0:07:39.36,0:07:41.77,dialog,,0,0,0,,Berarti kalau aku pinjam daya sihir darimu,
+Dialogue: 10,0:07:41.94,0:07:44.53,dialog,,0,0,0,,aku bisa pakai sihir dan skill sesukaku?
+Dialogue: 10,0:07:45.94,0:07:47.40,dialog,,0,0,0,,Lent, kau hebat!
+Dialogue: 10,0:07:47.78,0:07:48.53,dialog,,0,0,0,,Misa!
+Dialogue: 10,0:07:48.53,0:07:51.50,dialog,,0,0,0,,Dapat Gift rank S itu beruntung banget!
+Dialogue: 10,0:07:51.70,0:07:53.79,dialog,,0,0,0,,Begitukah...?
+Dialogue: 10,0:07:54.75,0:07:55.70,dialog,,0,0,0,,Selamat.
+Dialogue: 10,0:07:58.72,0:07:59.66,dialog,,0,0,0,,Terima kasih.
+Dialogue: 10,0:08:00.04,0:08:01.34,dialog,,0,0,0,,Tepatnya,
+Dialogue: 10,0:08:01.50,0:08:04.80,dialog,,0,0,0,,peminjaman daya sihir hanyalah\Nsalah satu dari skill yang aku punya.
+Dialogue: 10,0:08:07.55,0:08:09.06,dialog,,0,0,0,,Sebenarnya,
+Dialogue: 10,0:08:09.06,0:08:11.39,dialog,,0,0,0,,ini adalah kekuatan\Nuntuk menyimpan daya sihir.
+Dialogue: 10,0:08:12.53,0:08:13.97,dialog,,0,0,0,,Pada dasarnya,
+Dialogue: 10,0:08:13.97,0:08:18.18,dialog,,0,0,0,,daya sihir adalah sebutan untuk energi\Nyang dikonsumsi saat memakai sihir atau skill.
+Dialogue: 10,0:08:19.07,0:08:22.83,dialog,,0,0,0,,Daya sihir yang terpakai akan pulih otomatis\Ndengan istirahat atau tidur.
+Dialogue: 10,0:08:22.83,0:08:25.26,dialog,,0,0,0,,Namun, ada batas maksimal\Nyang dapat disimpan,
+Dialogue: 10,0:08:25.26,0:08:27.54,dialog,,0,0,0,,sehingga tidak bisa pulih\Nmelebihi batas tersebut.
+Dialogue: 10,0:08:28.05,0:08:31.84,dialog,,0,0,0,,Tapi, aku bisa menyimpan kelebihannya itu\Nke dalam Penyimpanan Sihir.
+Dialogue: 10,0:08:32.58,0:08:35.42,dialog,,0,0,0,,Kapasitasnya sama\Ndengan jumlah maksimal daya sihirku.
+Dialogue: 10,0:08:35.70,0:08:37.54,dialog,,0,0,0,,Jadi totalnya 2.400.
+Dialogue: 10,0:08:39.79,0:08:41.26,dialog,,0,0,0,,Penyimpanan Sihir, ya.
+Dialogue: 10,0:08:41.58,0:08:44.83,dialog,,0,0,0,,Bagaimana cara memanfaatkan Gift seperti ini?
+Dialogue: 10,0:08:45.28,0:08:49.34,dialog,,0,0,0,,Katanya, kunci menggunakan sihir\Nadalah membayangkannya dengan jelas.
+Dialogue: 10,0:08:54.02,0:08:55.31,dialog,,0,0,0,,Celengan.
+Dialogue: 10,0:09:00.64,0:09:01.86,dialog,,0,0,0,,Misalnya...
+Dialogue: 10,0:09:02.22,0:09:04.75,dialog,,0,0,0,,Memasukkan kelebihan daya sihirnya ke sini.
+Dialogue: 10,0:09:07.42,0:09:09.66,dialog,,0,0,0,,Benar juga! Ide bagus!
+Dialogue: 10,0:09:09.66,0:09:11.71,dialog,,0,0,0,,Apalagi aku punya pengalaman menabung.
+Dialogue: 10,0:09:12.16,0:09:13.47,dialog,,0,0,0,,Bukan uang,
+Dialogue: 10,0:09:13.89,0:09:16.74,dialog,,0,0,0,,tapi membayangkan\Nmenyimpan daya sihir ke sini.
+Dialogue: 10,0:09:34.27,0:09:35.74,dialog,,0,0,0,,Fireball!
+Dialogue: 10,0:09:38.56,0:09:41.65,dialog,,0,0,0,,Percuma, aku tidak bisa mengontrolnya.
+Dialogue: 10,0:09:41.84,0:09:42.80,dialog,,0,0,0,,Tenang saja.
+Dialogue: 10,0:09:43.02,0:09:46.48,dialog,,0,0,0,,Akan kupinjamkan daya sihirku,\Njadi kau bisa berlatih sampai berhasil.
+Dialogue: 10,0:09:47.39,0:09:48.37,dialog,,0,0,0,,Terima kasih.
+Dialogue: 10,0:09:51.25,0:09:52.50,dialog,,0,0,0,,Peminjaman Daya Sihir.
+Dialogue: 10,0:09:58.12,0:10:00.70,dialog,,0,0,0,,Aku merasakan kekuatan mengalir ke tubuhku.
+Dialogue: 10,0:10:01.02,0:10:02.71,dialog,,0,0,0,,Ayo, dicoba lagi!
+Dialogue: 10,0:10:02.71,0:10:04.74,dialog,,0,0,0,,Ya, kali ini pasti bisa!
+Dialogue: 10,0:10:07.71,0:10:09.17,dialog,,0,0,0,,Fireball!
+Dialogue: 10,0:10:12.32,0:10:13.51,dialog,,0,0,0,,Kena!
+Dialogue: 10,0:10:13.68,0:10:14.78,dialog,,0,0,0,,Berhasil!
+Dialogue: 10,0:10:14.78,0:10:16.86,dialog,,0,0,0,,Aku berhasil karena kau, Lent!
+Dialogue: 10,0:10:16.86,0:10:18.11,dialog,,0,0,0,,Aku cuma diam saja.
+Dialogue: 10,0:10:18.32,0:10:19.74,dialog,,0,0,0,,Oh iya!
+Dialogue: 10,0:10:20.27,0:10:22.70,dialog,,0,0,0,,Bagaimana cara mengembalikan daya sihirnya?
+Dialogue: 10,0:10:23.25,0:10:26.70,dialog,,0,0,0,,Arahkan saja tanganmu ke sini,\Nlalu alirkan daya sihirmu.
+Dialogue: 10,0:10:27.42,0:10:28.26,dialog,,0,0,0,,Begini?
+Dialogue: 10,0:10:28.26,0:10:29.26,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:10:37.50,0:10:40.10,dialog,,0,0,0,,Terima kasih sudah meminjamkan daya sihirmu.
+Dialogue: 10,0:10:42.45,0:10:43.81,dialog,,0,0,0,,I-Iya.
+Dialogue: 10,0:10:44.08,0:10:47.44,dialog,,0,0,0,,Hei, hei, jangan bermesraan\Ndi siang bolong begini.
+Dialogue: 10,0:10:47.44,0:10:49.36,dialog,,0,0,0,,Bu-Bukan begitu!
+Dialogue: 10,0:10:49.59,0:10:51.22,dialog,,0,0,0,,Rasanya bikin kesal,
+Dialogue: 10,0:10:51.79,0:10:54.74,dialog,,0,0,0,,tapi harus aku akui,\NGift-mu memang luar biasa.
+Dialogue: 10,0:10:55.05,0:10:56.70,dialog,,0,0,0,,Be-Benarkah?
+Dialogue: 10,0:10:57.33,0:10:58.51,dialog,,0,0,0,,Hei, Lent.
+Dialogue: 10,0:10:59.62,0:11:02.34,dialog,,0,0,0,,Mau ikut bertualang bersama kami?
+Dialogue: 10,0:11:04.08,0:11:08.37,dialog,,0,0,0,,Besok, aku mau mendaftarkan party\Ndi guild kota.
+Dialogue: 10,0:11:08.86,0:11:11.15,dialog,,0,0,0,,Aku, Lent, dan Guy.
+Dialogue: 10,0:11:11.58,0:11:13.30,dialog,,0,0,0,,Terus kita cari satu orang lagi.
+Dialogue: 10,0:11:14.15,0:11:16.66,dialog,,0,0,0,,Apa tidak masalah aku ikut?
+Dialogue: 10,0:11:16.82,0:11:18.75,dialog,,0,0,0,,Tentu saja.
+Dialogue: 10,0:11:19.06,0:11:21.42,dialog,,0,0,0,,Apalagi aku jadi bisa pakai\Ndaya sihir sesukaku.
+Dialogue: 10,0:11:21.42,0:11:24.13,dialog,,0,0,0,,Sudah kubilang, tidak bisa dipakai sesukanya.
+Dialogue: 10,0:11:24.42,0:11:27.06,dialog,,0,0,0,,Dan juga, daya sihir yang dipinjam\Nharus dikembalikan.
+Dialogue: 10,0:11:27.06,0:11:29.06,dialog,,0,0,0,,Iya, aku tahu.
+Dialogue: 10,0:11:29.29,0:11:31.49,dialog,,0,0,0,,Lent kan suka banget bilang begini,
+Dialogue: 10,0:11:31.49,0:11:34.74,dialog,,0,0,0,,"Ingin bertualang dan menjalani hari\Nyang menyenangkan."
+Dialogue: 10,0:11:34.96,0:11:35.66,dialog,,0,0,0,,Iya.
+Dialogue: 10,0:11:35.66,0:11:37.07,dialog,,0,0,0,,Berarti sudah diputuskan.
+Dialogue: 10,0:11:37.07,0:11:39.05,dialog,,0,0,0,,Nama party-nya sudah ditentukan?
+Dialogue: 10,0:11:39.05,0:11:40.18,dialog,,0,0,0,,Tentu saja!
+Dialogue: 10,0:11:43.42,0:11:44.86,dialog,,0,0,0,,Pedang Pemecah Langit!
+Dialogue: 10,0:11:45.93,0:11:49.23,dialog,,0,0,0,,Suatu hari nanti,\Npedang ini akan mampu membelah langit!
+Dialogue: 10,0:11:49.48,0:11:51.40,dialog,,0,0,0,,Aduh, Guy.
+Dialogue: 10,0:11:51.40,0:11:53.81,dialog,,0,0,0,,Bagaimana kalau dipikirkan lagi?
+Dialogue: 10,0:11:53.81,0:11:55.44,dialog,,0,0,0,,Jelek banget.
+Dialogue: 10,0:11:53.98,0:11:56.58,dialog - atas,,0,0,0,,Bagus, tuh!\NKeren banget!
+Dialogue: 10,0:11:56.58,0:11:57.49,dialog - atas,,0,0,0,,Iya, 'kan?
+Dialogue: 10,0:11:57.49,0:11:58.96,dialog,,0,0,0,,Kalian seriusan?
+Dialogue: 10,0:11:57.50,0:11:59.38,dialog - atas,,0,0,0,,Banget!
+Dialogue: 10,0:12:00.74,0:12:04.22,dialog,,0,0,0,,Setelah itu, kami merekrut Elle,\Nseorang penyembuh.
+Dialogue: 10,0:12:06.25,0:12:09.63,dialog - atas,,0,0,0,,Petualangan Pedang Pemecah Langit\Npun dimulai.
+Dialogue: 10,0:12:10.42,0:12:13.90,dialog,,0,0,0,,Kami pun berkembang pesat\Ndan terus meraih prestasi.
+Dialogue: 10,0:12:14.76,0:12:17.86,dialog,,0,0,0,,Aku meminjamkan daya sihirku\Nyang berlimpah ke semua anggota,
+Dialogue: 10,0:12:18.11,0:12:21.50,dialog,,0,0,0,,dan mengalahkan monster kuat\Ndengan mengaktifkan skill terus-menerus.
+Dialogue: 10,0:12:21.84,0:12:24.97,dialog,,0,0,0,,Jumlah daya sihir yang dimiliki
+Dialogue: 10,0:12:24.97,0:12:27.18,dialog,,0,0,0,,benar-benar menentukan kekuatan tempur party.
+Dialogue: 10,0:12:33.20,0:12:34.65,dialog,,0,0,0,,Tebasan Angin!
+Dialogue: 10,0:12:39.78,0:12:41.10,dialog,,0,0,0,,Saat itu, aku
+Dialogue: 10,0:12:41.70,0:12:44.37,dialog,,0,0,0,,percaya bahwa kami berempat\Nakan terus bersama.
+Dialogue: 10,0:12:46.48,0:12:47.49,dialog,,0,0,0,,Namun...
+Dialogue: 10,0:12:53.33,0:12:56.42,dialog,,0,0,0,,Kau tahu Pedang Pemecah Langit?
+Dialogue: 10,0:12:56.59,0:12:59.30,dialog,,0,0,0,,Oh, yang katanya rank petualangnya naik
+Dialogue: 10,0:12:59.30,0:13:03.30,dialog,,0,0,0,,dari F ke C cuma dalam dua tahun itu, 'kan?
+Dialogue: 10,0:13:03.47,0:13:05.49,dialog,,0,0,0,,Katanya mereka yang paling cepat\Nnaik di sini.
+Dialogue: 10,0:13:05.84,0:13:09.79,dialog,,0,0,0,,Mungkin saja mereka bisa jadi party\Nyang menyaingi Gugus Meteor.
+Dialogue: 10,0:13:10.37,0:13:13.23,dialog,,0,0,0,,Oh? Pedang Pemecah Langit, ya?
+Dialogue: 10,0:13:15.41,0:13:17.28,dialog,,0,0,0,,Bagaimana zirahku ini?
+Dialogue: 10,0:13:17.48,0:13:19.82,dialog - atas,,0,0,0,,Karena sudah naik ke rank C,
+Dialogue: 10,0:13:19.97,0:13:22.42,dialog - atas,,0,0,0,,penampilanku juga harus keren, dong?
+Dialogue: 10,0:13:22.95,0:13:25.14,dialog,,0,0,0,,Ya, keren banget.
+Dialogue: 10,0:13:26.03,0:13:28.66,dialog,,0,0,0,,Lihat, penampilanku juga manis, 'kan?
+Dialogue: 10,0:13:28.66,0:13:30.80,dialog,,0,0,0,,Aku suka banget ini!
+Dialogue: 10,0:13:32.27,0:13:34.10,dialog,,0,0,0,,Kalian berdua cocok banget.
+Dialogue: 10,0:13:34.10,0:13:35.22,dialog,,0,0,0,,Anu...
+Dialogue: 10,0:13:35.88,0:13:38.26,dialog,,0,0,0,,Aku doang yang belum ganti perlengkapan.
+Dialogue: 10,0:13:38.26,0:13:40.17,dialog,,0,0,0,,Kau begitu saja sudah cukup.
+Dialogue: 10,0:13:40.66,0:13:42.08,dialog,,0,0,0,,Cuma meminjamkan daya sihir
+Dialogue: 10,0:13:42.34,0:13:44.14,dialog,,0,0,0,,dan tidak bertarung pula.
+Dialogue: 10,0:13:44.30,0:13:46.18,dialog,,0,0,0,,Lent, daripada memikirkan itu,
+Dialogue: 10,0:13:46.18,0:13:48.22,dialog,,0,0,0,,mending kau cuci bajumu.
+Dialogue: 10,0:13:48.22,0:13:50.99,dialog,,0,0,0,,Baunya agak kecut.
+Dialogue: 10,0:13:51.27,0:13:53.38,dialog - atas,,0,0,0,,Jadi ini baunya Lent?
+Dialogue: 10,0:13:53.38,0:13:56.27,dialog - atas,,0,0,0,,- Bau banget!\N- Awas saja kalau baunya menempel ke aku.
+Dialogue: 10,0:13:56.27,0:13:58.38,dialog,,0,0,0,,Mengenai skill milikku,
+Dialogue: 10,0:13:58.38,0:14:00.78,dialog,,0,0,0,,ada prinsip dasar "Peminjaman Daya Sihir".
+Dialogue: 10,0:14:01.20,0:14:02.82,dialog,,0,0,0,,Mereka yang dipinjami daya sihir
+Dialogue: 10,0:14:02.82,0:14:05.03,dialog,,0,0,0,,punya kewajiban untuk mengembalikannya.
+Dialogue: 10,0:14:05.47,0:14:08.77,dialog,,0,0,0,,Jika tidak dikembalikan,\Nskill milikku tidak akan berkembang.
+Dialogue: 10,0:14:10.04,0:14:11.00,dialog,,0,0,0,,Tapi...
+Dialogue: 10,0:14:12.80,0:14:14.16,dialog,,0,0,0,,Hei, kalian.
+Dialogue: 10,0:14:14.16,0:14:16.90,dialog,,0,0,0,,Tolong kembalikan daya sihir
+Dialogue: 10,0:14:17.47,0:14:18.59,dialog,,0,0,0,,yang kalian pinjam...
+Dialogue: 10,0:14:18.59,0:14:20.09,dialog,,0,0,0,,- Hah?\N- Hah?
+Dialogue: 10,0:14:20.09,0:14:22.97,dialog,,0,0,0,,Tidak, bukan apa-apa.
+Dialogue: 10,0:14:23.54,0:14:25.86,dialog,,0,0,0,,Aku tidak bisa mengatakannya.
+Dialogue: 10,0:14:26.85,0:14:31.12,dialog,,0,0,0,,Kalimat yang dulu bisa kukatakan sesuka hati\Nketika kami masih setara...
+Dialogue: 10,0:14:32.58,0:14:34.85,dialog,,0,0,0,,Pastikan daya sihirnya dikembalikan, ya.
+Dialogue: 10,0:14:36.86,0:14:40.45,dialog,,0,0,0,,Ketika seseorang berkembang,\Npemandangan yang dilihatnya pun berubah.
+Dialogue: 10,0:14:40.78,0:14:43.26,dialog,,0,0,0,,Begitu pula dengan cara berpikirnya.
+Dialogue: 10,0:14:53.74,0:14:55.07,dialog,,0,0,0,,Baiklah, semuanya,
+Dialogue: 10,0:14:55.07,0:14:57.29,dialog,,0,0,0,,ayo cepat kita bereskan bosnya.
+Dialogue: 10,0:14:57.46,0:14:58.80,dialog,,0,0,0,,- Ya!\N- Iya.
+Dialogue: 10,0:15:16.37,0:15:20.35,dialog,,0,0,0,,Ini dia, sihir penguatan!
+Dialogue: 10,0:15:23.65,0:15:25.65,dialog,,0,0,0,,Dual Boost!
+Dialogue: 10,0:15:32.19,0:15:34.05,dialog,,0,0,0,,Fire Tornado!
+Dialogue: 10,0:15:41.78,0:15:43.82,dialog,,0,0,0,,Tebasan Angin!
+Dialogue: 10,0:15:55.89,0:15:58.81,dialog - atas,,0,0,0,,Formasi andalan\Nyang selalu membawa kemenangan!
+Dialogue: 10,0:15:59.76,0:16:00.70,dialog - atas,,0,0,0,,Dasar lemah.
+Dialogue: 10,0:16:00.70,0:16:03.06,dialog - atas,,0,0,0,,Katanya bos, tapi tidak ada apa-apanya.
+Dialogue: 10,0:16:03.46,0:16:05.41,dialog - atas,,0,0,0,,Kalian semua memang hebat.
+Dialogue: 10,0:16:09.61,0:16:12.00,dialog,,0,0,0,,Daya sihirku sampai habis.
+Dialogue: 10,0:16:12.00,0:16:14.75,dialog,,0,0,0,,Baiklah, ayo pulang dan lapor ke guild.
+Dialogue: 10,0:16:14.75,0:16:16.69,dialog,,0,0,0,,Bakal dapat imbalan berapa, ya?
+Dialogue: 10,0:16:16.69,0:16:18.64,dialog,,0,0,0,,Aku jadi tidak sabar!
+Dialogue: 10,0:16:19.62,0:16:20.90,dialog,,0,0,0,,Hei, kalian tahu?
+Dialogue: 10,0:16:20.90,0:16:25.28,dialog,,0,0,0,,Katanya, party rank B kita ini\Nyang paling mendekati rank A, lo.
+Dialogue: 10,0:16:25.28,0:16:27.20,dialog,,0,0,0,,Hah! Jelas, lah!
+Dialogue: 10,0:16:31.14,0:16:33.87,dialog,,0,0,0,,Hei, semuanya, di sana ada peti harta.
+Dialogue: 10,0:16:34.31,0:16:35.26,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:16:37.17,0:16:37.97,dialog,,0,0,0,,Minggir!
+Dialogue: 10,0:16:39.46,0:16:40.91,dialog,,0,0,0,,Aduh, duh.
+Dialogue: 10,0:17:01.71,0:17:04.34,dialog,,0,0,0,,Kau bilang... apa?
+Dialogue: 10,0:17:04.71,0:17:06.62,dialog,,0,0,0,,Jangan buat aku mengatakannya lagi.
+Dialogue: 10,0:17:07.12,0:17:09.65,dialog,,0,0,0,,Agar bisa mencapai\Ntingkat yang lebih tinggi lagi,
+Dialogue: 10,0:17:09.97,0:17:12.02,dialog,,0,0,0,,kami akan merekrut petualang baru
+Dialogue: 10,0:17:12.02,0:17:15.26,dialog,,0,0,0,,dan membentuk Pedang Pemecah Langit Versi 2.
+Dialogue: 10,0:17:19.48,0:17:21.60,dialog,,0,0,0,,Tentu, kau harus keluar.
+Dialogue: 10,0:17:21.60,0:17:23.22,dialog,,0,0,0,,Eh, tapi...
+Dialogue: 10,0:17:23.49,0:17:25.68,dialog,,0,0,0,,Apa aku masih kurang?
+Dialogue: 10,0:17:25.87,0:17:27.41,dialog,,0,0,0,,Kenapa tiba-tiba sekali?
+Dialogue: 10,0:17:30.74,0:17:34.99,dialog,,0,0,0,,Itu... gelang yang dari peti harta...
+Dialogue: 10,0:17:34.99,0:17:38.11,dialog,,0,0,0,,Tadi kami minta toko\Nuntuk mengidentifikasinya.
+Dialogue: 10,0:17:38.78,0:17:40.85,dialog,,0,0,0,,Pemiliknya bahkan sampai terkejut.
+Dialogue: 10,0:17:40.85,0:17:42.90,dialog,,0,0,0,,Katanya, gelang ini sangat langka.
+Dialogue: 10,0:17:43.20,0:17:46.21,dialog,,0,0,0,,Gelang ini bisa memulihkan\Ndaya sihir penggunanya.
+Dialogue: 10,0:17:46.46,0:17:50.05,dialog,,0,0,0,,Dia bilang seribu daya sihir per hari.
+Dialogue: 10,0:17:50.24,0:17:51.88,dialog,,0,0,0,,Dan kita dapat tiga gelang.
+Dialogue: 10,0:17:53.26,0:17:56.42,dialog,,0,0,0,,Kalau digabung, jumlahnya melebihi\Ndaya sihir yang bisa kau pinjamkan.
+Dialogue: 10,0:17:56.42,0:17:59.23,dialog,,0,0,0,,Yang kami butuhkan hanyalah daya sihir.
+Dialogue: 10,0:17:59.23,0:18:01.31,dialog,,0,0,0,,Jadi kau tidak dibutuhkan.
+Dialogue: 10,0:18:02.06,0:18:03.58,dialog,,0,0,0,,Jadi bagus, dong?
+Dialogue: 10,0:18:03.58,0:18:05.46,dialog,,0,0,0,,Kalau ditambah dengan aku,
+Dialogue: 10,0:18:05.46,0:18:08.18,dialog,,0,0,0,,totalnya jadi 5.000 daya sihir.
+Dialogue: 10,0:18:08.18,0:18:10.27,dialog,,0,0,0,,Kita bisa pakai sihir sepuasnya.
+Dialogue: 10,0:18:10.90,0:18:14.26,dialog,,0,0,0,,Karena itu, jangan keluarkan aku\Ndari Pedang Pemecah Langit.
+Dialogue: 10,0:18:16.32,0:18:18.03,dialog,,0,0,0,,Akan kutes kau.
+Dialogue: 10,0:18:18.24,0:18:20.40,dialog,,0,0,0,,Cobalah untuk lepas dari situasi ini.
+Dialogue: 10,0:18:21.16,0:18:25.18,dialog,,0,0,0,,Pecundang yang cuma bisa meminjamkan\Ndaya sihir, tidak usah belagu.
+Dialogue: 10,0:18:25.67,0:18:27.46,dialog,,0,0,0,,Hentikan.
+Dialogue: 10,0:18:28.11,0:18:30.80,dialog,,0,0,0,,Se-Sesak.
+Dialogue: 10,0:18:36.66,0:18:40.14,dialog,,0,0,0,,Aku... bisa... mati.
+Dialogue: 10,0:18:48.30,0:18:50.32,dialog,,0,0,0,,Dia memang pecundang.
+Dialogue: 10,0:19:01.33,0:19:02.46,dialog,,0,0,0,,Menjijikkan.
+Dialogue: 10,0:19:02.82,0:19:04.19,dialog,,0,0,0,,Apa-apaan wajahmu itu?
+Dialogue: 10,0:19:04.45,0:19:06.33,dialog,,0,0,0,,Mau dikasihani olehku?
+Dialogue: 10,0:19:06.80,0:19:08.00,dialog,,0,0,0,,Tidak berguna.
+Dialogue: 10,0:19:12.30,0:19:13.52,dialog,,0,0,0,,Hei, Lent.
+Dialogue: 10,0:19:13.94,0:19:16.51,dialog,,0,0,0,,Mau ikut bertualang bersama kami?
+Dialogue: 10,0:19:26.30,0:19:28.61,dialog,,0,0,0,,Selamat tinggal.
+Dialogue: 10,0:19:32.00,0:19:34.24,dialog,,0,0,0,,Akhirnya bisa menyingkirkan si beban itu.
+Dialogue: 10,0:19:34.40,0:19:38.58,dialog,,0,0,0,,Harusnya orang seperti dia\Nsudah diusir sejak dulu.
+Dialogue: 10,0:19:42.20,0:19:44.58,dialog,,0,0,0,,Padahal kalian satu kampung,\Ntapi kejam banget.
+Dialogue: 10,0:19:49.41,0:19:52.75,dialog,,0,0,0,,Saat itu, aku tidak bisa berbuat apa-apa.
+Dialogue: 10,0:19:53.41,0:19:55.30,dialog,,0,0,0,,Gift yang aku dapatkan,
+Dialogue: 10,0:19:55.71,0:19:56.67,dialog,,0,0,0,,Penyimpanan Sihir,
+Dialogue: 10,0:19:57.46,0:19:59.63,dialog,,0,0,0,,merupakan Gift Unik rank S
+Dialogue: 10,0:20:00.01,0:20:02.37,dialog,,0,0,0,,yang membuat siapa pun terpukau.
+Dialogue: 10,0:20:03.15,0:20:06.73,dialog,,0,0,0,,Aku hanya bisa berdiri di belakang\Ndan meminjamkan daya sihir.
+Dialogue: 10,0:20:10.50,0:20:13.98,dialog,,0,0,0,,Aku juga tidak menginginkan Gift ini.
+Dialogue: 10,0:20:15.28,0:20:17.82,dialog,,0,0,0,,Tapi, mereka...
+Dialogue: 10,0:20:18.40,0:20:21.46,dialog,,0,0,0,,Tidak berguna?\NMakanya aku dikeluarkan?
+Dialogue: 10,0:20:21.98,0:20:24.41,dialog,,0,0,0,,Kalau begitu, setidaknya...
+Dialogue: 10,0:20:24.66,0:20:26.66,dialog,,0,0,0,,Kembalikan semua daya sihir
+Dialogue: 10,0:20:27.29,0:20:31.67,dialog,,0,0,0,,yang selama ini aku pinjamkan!
+Dialogue: 10,0:20:44.35,0:20:45.58,dialog,,0,0,0,,Petir?
+Dialogue: 10,0:20:45.98,0:20:48.02,dialog,,0,0,0,,Palingan petirnya menyambar dia.
+Dialogue: 10,0:20:49.26,0:20:50.86,dialog,,0,0,0,,Kualat, tuh.
+Dialogue: 10,0:20:53.50,0:20:55.38,dialog,,0,0,0,,Aku tidak peduli juga, sih.
+Dialogue: 10,0:20:56.62,0:20:59.07,dialog,,0,0,0,,Gift telah memenuhi syarat untuk berevolusi.
+Dialogue: 10,0:20:59.90,0:21:03.36,dialog,,0,0,0,,Penyimpanan Sihir telah berevolusi menjadi\NPenyimpanan Sihir Tanpa Batas.
+Dialogue: 10,0:21:03.36,0:21:04.99,dialog,,0,0,0,,Suara apa ini?
+Dialogue: 10,0:21:06.49,0:21:10.50,dialog,,0,0,0,,Selamat atas evolusi Gift Anda, Master.
+Dialogue: 10,0:21:16.19,0:21:17.04,dialog,,0,0,0,,Siapa?

@@ -1,0 +1,448 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:02.41,0:01:13.09,5-normal,,0,0,0,,{\move(960,118.86,957.71,240,30,5369)\fs100\b1\bord4\c&HFFFFFF&\3c&HF7EF34&\fad(1108,0)}The World's Strongest {\3c&HE200EE&}Rearguard:
+Dialogue: 0,0:01:02.41,0:01:13.09,5-normal,,0,0,0,,{\move(955.43,799.86,956.57,735.86,23,5362)\fs70\bord4\b1\3c&HE200EE&\fad(1108,0)\c&HFFFFFF&}Labyrinth Country's Novice {\3c&HF7EF34&}Seeker
+Dialogue: 0,0:02:20.99,0:02:26.00,5-normal,,0,0,0,,{\pos(960,665)\fs90\b1\bord3\c&H4C4440&\3c&HFFFFFF&}The City in Turmoil and Chaos
+Dialogue: 0,0:03:45.87,0:03:48.24,5-normal,,0,0,0,,{\fs85\bord3\fad(180,0)\b1\c&H43629C&\3c&HDBEAEF&\pos(935.999,325.333)\frz7.782}2 Flying Doom\Nchanged its target to Elitia
+Dialogue: 0,0:04:05.55,0:04:08.06,4-normal,,0,0,0,,{\fs75\bord3\b1\c&H325077&\3c&HEDFFB7&\pos(685.332,789.334)\frz14.93}Monsters Approaching\N2 Flying Doom - 1 Demi-Harpy
+Dialogue: 0,0:04:11.48,0:04:16.50,5-normal,,0,0,0,,{\fs80\bord3\b1\c&H5B6D9C&\3c&HE6EFF2&\frz11.13\move(904.381,98.475,907.429,150.665,21,4985)}Current Situation
+Dialogue: 0,0:04:11.48,0:04:16.48,4-normal,,0,0,0,,{\fs70\bord3\b1\c&H3E5C96&\3c&HE6EFF2&\frz13.37\move(469.334,620.38,550,564,21,4985)}Arihito activates Morale Support 1\NThe morale of all 5 party members increases by 11
+Dialogue: 0,0:04:20.99,0:04:22.28,5-normal,,0,0,0,,{\fs90\bord3\fad(150,0)\b1\c&H46ADCD&\3c&H3F4828&\pos(818.666,353.333)\frz26.34}Rising Bolt
+Dialogue: 0,0:04:46.26,0:04:48.60,5-normal,,0,0,0,,{\fs95\bord3\c&H476291&\3c&HDEEDF1&\b1\pos(980,186)}Current Situation
+Dialogue: 0,0:04:46.26,0:04:48.60,4-normal,,0,0,0,,{\fs85\bord0\c&H476291&\3c&HDEEDF1&\b1\pos(414.857,442.857)}Demi-Harpy activates Lullaby\NElitia, Kyouka, Suzuna and Misaki have fallen asleep
+Comment: 0,0:04:46.26,0:04:48.60,5-normal,,0,0,0,,{\fs85\bord3\c&H476291&\3c&HDEEDF1&\b1\pos(1006,754)}Elitia, Kyouka, Suzuna and Misaki have fallen asleep
+Dialogue: 0,0:05:04.28,0:05:05.95,5-normal,,0,0,0,,{\fs95\bord3\c&H476291&\3c&HDEEDF1&\b1\pos(960,186)}Current Situation
+Dialogue: 0,0:05:04.28,0:05:05.95,4-normal,,0,0,0,,{\fs85\bord0\c&H476291&\3c&HDEEDF1&\b1\pos(398.857,442.857)}Demi-Harpy activates Call Reinforcements\N2 Sweet Birds responding to the calls
+Comment: 0,0:05:04.28,0:05:05.95,5-normal,,0,0,0,,{\fs85\bord3\c&H476291&\3c&HDEEDF1&\b1\pos(784,754)}2 Sweet Birds responding to the calls
+Dialogue: 0,0:05:08.12,0:05:09.95,5-normal,,0,0,0,,{\fs95\bord3\c&H476291&\3c&HDEEDF1&\b1\pos(960,186)}Current Situation
+Dialogue: 0,0:05:08.12,0:05:09.95,4-normal,,0,0,0,,{\fs80\bord0\c&H476291&\3c&HDEEDF1&\b1\pos(403.429,487.143)}Sweet Bird activates Flurry of Wings
+Dialogue: 0,0:05:08.12,0:05:09.95,4-normal,,0,0,0,,{\fs80\bord0\c&H476291&\3c&HDEEDF1&\b1\pos(601.6,709)}The attack and defense stats of\Nwinged monsters are temporarily increased
+Dialogue: 0,0:05:20.67,0:05:21.96,5-normal,,0,0,0,,{\fs90\bord3\shad3\c&HA5A346&\3c&HBBF3F5&\b1\frz0\4c&H414562&\pos(1466.8,468.8)}Rear Stance
+Dialogue: 0,0:06:51.18,0:06:55.51,4-normal,,0,0,0,,{\fs65\bord3\b1\c&H476291&\3c&HDEEDF1&\frz352\pos(719,577.333)}Delegation of Authority Information\NThe authority over Cion\Nwill be delegated from Falma to Arihito.
+Dialogue: 0,0:09:30.42,0:09:32.88,5-normal,,0,0,0,,{\fs95\bord3\c&H47699A&\3c&HDEEDF1&\b1\frz5.227\pos(924,232.667)}Death from Above
+Dialogue: 0,0:09:30.42,0:09:32.88,5-normal,,0,0,0,,{\fs80\bord3\c&H47699A&\3c&HDEEBF1&\b1\frz4.843\pos(950,344)}[Brilliant Flame] Activated
+Dialogue: 0,0:09:30.42,0:09:32.88,4-normal,,0,0,0,,{\fs75\bord0\c&H47699A&\3c&HDEEDF1&\b1\frz4.843\pos(1146,650)}Kyouka\N[Mirage Step] Activated\N[Brilliant Flame] Evaded
+Dialogue: 0,0:10:05.04,0:10:07.04,5-normal,,0,0,0,,{\fs95\bord3\c&H314988&\3c&HDEEDF1&\b1\move(1042,524,880,236.286,23,1983)\frz11.6}Death from Above\NSwallow Whole - Activated
+Dialogue: 0,0:10:29.73,0:10:30.02,5-normal,,0,0,0,,{\fs90\bord6.5\c&H314380&\3c&H849BC1&\b1\pos(986,282)}Acquired
+Dialogue: 0,0:10:29.73,0:10:30.02,5-normal,,0,0,0,,{\fs90\bord3.5\c&H314380&\3c&HEDF5F9&\b1\pos(986,282)}Acquired
+Dialogue: 0,0:10:31.19,0:10:32.73,4-normal,,0,0,0,,{\fs85\an7\fad(150,0)\bord3\c&H344F8D&\3c&HDEEDF1&\b1\pos(473,56)}Outside Assist - Activated\NDefense Support Lv. 1 - Activated
+Dialogue: 0,0:10:32.73,0:10:33.48,4-normal,,0,0,0,,{\fs85\an7\bord3\c&H344F8D&\3c&HDEEDF1&\b1\pos(473,56)}Outside Assist - Activated\NDefense Support Lv. 1 - Activated\NTarget: Ribault
+Dialogue: 0,0:11:02.76,0:11:05.72,5-normal,,0,0,0,,{\fs95\bord3\c&H476291&\3c&HDEEDF1&\b1\move(925,270,925,115)}Arihito
+Dialogue: 0,0:11:02.76,0:11:05.72,4-normal,,0,0,0,,{\fs85\bord3\c&H415A92&\3c&HDEEDF1&\b1\move(336,488,336,333,27,2947)}Request temporary support from Ariadne
+Dialogue: 0,0:11:04.20,0:11:05.72,4-normal,,0,0,0,,{\fs85\bord3\c&H415A92&\3c&HDEEDF1&\b1\move(336,783,336,628,27,2947)}Ariadne activates Guard Arm
+Dialogue: 0,0:11:17.78,0:11:19.28,5-normal,,0,0,0,,{\fs100\bord0\c&H476291&\3c&HDEEDF1&\b1\pos(935,50)}Theresia
+Dialogue: 0,0:11:18.03,0:11:19.28,4-normal,,0,0,0,,{\fs85\bord0\c&H415A92&\3c&HDEEDF1&\b1\pos(155,453)}Morale Discharge, Triple Steal activated\NAll party members gain the Triple Steal effect
+Dialogue: 0,0:11:41.59,0:11:43.01,5-normal,,0,0,0,,{\fs85\bord3\c&H21FFFB&\3c&H0F6FE8&\b1\frz38.8\pos(816,332)}Defeated 1 Death from Above
+Dialogue: 0,0:11:58.98,0:12:03.99,5-normal,,0,0,0,,{\pos(472,200)\fad(0,0)\fs80\b1\bord4\c&HFDFAFC&\3c&HD7A715&}The World's Strongest {\3c&H7F00D1&}Rearguard:
+Dialogue: 0,0:11:58.98,0:12:03.99,5-normal,,0,0,0,,{\pos(472,515)\fad(0,0)\fs65\b1\3c&H7F00D1&\bord4}Labyrinth Country's Novice {\3c&HD7A715&}Seeker
+Dialogue: 0,0:12:03.99,0:12:08.99,5-normal,,0,0,0,,{\pos(1375,200)\fad(0,0)\fs80\b1\bord4\c&HFDFAFC&\3c&HD7A715&}The World's Strongest {\3c&H7F00D1&}Rearguard:
+Dialogue: 0,0:12:03.99,0:12:08.99,5-normal,,0,0,0,,{\pos(1375,515)\fad(0,360)\bord4\fs65\b1\3c&H7F00D1&}Labyrinth Country's Novice {\3c&HD7A715&}Seeker
+Dialogue: 0,0:15:58.31,0:15:58.68,5-normal,,0,0,0,,{\fs80\bord3\fad(0,180)\c&H3E578E&\3c&HDEEDF1&\b1\pos(960,210)}Results of This Expedition
+Dialogue: 0,0:16:00.68,0:16:04.61,4-normal,,0,0,0,,{\fs75\bord0\fad(180,400)\c&H425F95&\3c&HDEEDF1&\b1\pos(685,155.333)}Seeker Contribution: 5100
+Dialogue: 0,0:16:00.68,0:16:04.61,4-normal,,0,0,0,,{\fs75\bord0\fad(180,400)\c&H425F95&\3c&HDEEDF1&\b1\pos(586.889,289.333)}District 8 All-Time Contribution Ranking: 1
+Dialogue: 0,0:16:00.68,0:16:04.61,4-normal,,0,0,0,,{\fs75\bord3\fad(180,400)\c&H425F95&\3c&HDEEDF1&\b1\pos(606,420)}District 7 Contribution Ranking: 332
+Dialogue: 0,0:17:08.88,0:17:09.92,5-normal,,0,0,0,,{\fs75\bord3\fad(0,400)\b1\c&H3C568E&\3c&HDEEDF1&\frz359.2\pos(973.429,33.714)}Madoka
+Dialogue: 0,0:17:08.88,0:17:09.92,4-normal,,0,0,0,,{\fs70\bord3\fad(0,400)\b1\c&H3C568E&\3c&HDEEDF1&\frz358.9\pos(529,229)}A report for Arihito Atobe\Nfrom the Monster Dissection Center
+Dialogue: 0,0:19:45.37,0:19:47.74,4-normal,,0,0,0,,{\fs75\bord3\b1\c&H38538F&\3c&HDDEBF0&\pos(36,383.333)}Disclosure of Subordinate's Skills\N"Theresia"\NLizard Skin Lv.1\NAccel Dash\NSearch Expansion Lv.1\NVigilance Lv.1\NSilent Walk (or Silent Step)
+Dialogue: 0,0:19:47.74,0:19:55.84,4-normal,,0,0,0,,{\fs75\bord3\b1\c&H496599&\3c&HDEEDF1&\pos(33,55)}Double Throw
+Dialogue: 0,0:19:47.74,0:19:55.84,4-normal,,0,0,0,,{\fs65\bord3\c&H496599&\3c&HDEEDF1&\b1\pos(33,115)}Throw two throwing weapons simultaneously.
+Dialogue: 0,0:19:47.74,0:19:55.84,4-normal,,0,0,0,,{\fs75\bord3\b1\c&H496599&\3c&HDEEDF1&\pos(33,175)}Sneak Attack
+Dialogue: 0,0:19:47.74,0:19:55.84,4-normal,,0,0,0,,{\fs65\bord3\c&H496599&\3c&HDEEDF1&\pos(33,235)\b1}Damage is doubled when attacking an enemy without being noticed.
+Dialogue: 0,0:19:47.74,0:19:55.84,4-normal,,0,0,0,,{\fs75\bord3\b1\c&H496599&\3c&HDEEDF1&\pos(33,295)}Pickpocket Lv.1
+Dialogue: 0,0:19:47.74,0:19:55.84,4-normal,,0,0,0,,{\fs65\bord3\c&H496599&\3c&HDEEDF1&\pos(33,355)\b1}Can sometimes steal a specified item without the target noticing.
+Dialogue: 0,0:19:47.74,0:19:55.84,4-normal,,0,0,0,,{\fs75\bord3\b1\c&H496599&\3c&HDEEDF1&\pos(33,415)}Escapology
+Dialogue: 0,0:19:47.74,0:19:55.84,4-normal,,0,0,0,,{\fs65\bord3\c&H496599&\3c&HDEEDF1&\pos(33,475)\b1}Can escape even when in a restrained state.
+Dialogue: 0,0:19:47.74,0:19:55.84,4-normal,,0,0,0,,{\fs75\bord3\b1\c&H496599&\3c&HDEEDF1&\pos(33,535)}Sleight of Hand Lv.1
+Dialogue: 0,0:19:47.74,0:19:55.84,4-normal,,0,0,0,,{\fs70\bord3\c&H496599&\3c&HDEEDF1&\pos(33,595)\b1}Can pick low-difficulty locks and disarm traps.
+Dialogue: 0,0:20:02.05,0:20:05.35,4-normal,,0,0,0,,{\fs75\bord3\fad(0,210)\c&H3A5695&\3c&HDEEDF1&\b1\pos(40,518)}Acquired Skills\NDefense Support Lv.1\NAttack Support Lv.1\NAttack Support Lv.2\NRecovery Support Lv.1\NSupport Morale Lv.1\NHawk Eye\NCharge Assist\NRear Stance\N\NAvailable Skills\NSkill Level 2
+Dialogue: 0,0:20:14.15,0:20:27.37,5-normal,,0,0,0,,{\fs100\bord0\c&H2C447F&\3c&HDEEDF1&\b1\frz339.4\move(925.6,259.2,730,186,21,13201)}Rearguard General
+Dialogue: 0,0:20:14.15,0:20:27.37,4-normal,,0,0,0,,{\fs80\bord3\c&H3C5690&\3c&HDEEDF1&\b1\frz339.1\move(351.2,466.4,328.4,321.2,21,13201)}The more allies in front of you,\Nthe more your abilities improve.
+Comment: 0,0:16:02.67,0:16:04.17,5-normal,,0,0,0,,What do you mean?
+Dialogue: 0,0:00:07.83,0:00:08.92,dialogue,,0,0,0,,Are you okay?
+Dialogue: 0,0:00:10.21,0:00:11.63,dialogue,,0,0,0,,Head to the guild for shelter!
+Dialogue: 0,0:00:12.88,0:00:15.26,dialogue,,0,0,0,,Why are there monsters\Noutside the labyrinth?
+Dialogue: 0,0:00:15.26,0:00:16.97,dialogue,,0,0,0,,It's a stampede!
+Dialogue: 0,0:00:16.97,0:00:19.64,dialogue,,0,0,0,,To preserve its internal environment,
+Dialogue: 0,0:00:19.64,0:00:21.98,dialogue,,0,0,0,,the labyrinth sometimes\Nexpels excess monsters.
+Dialogue: 0,0:00:22.59,0:00:24.81,dialogue,,0,0,0,,This is completely our fault.
+Dialogue: 0,0:00:24.81,0:00:29.02,dialogue,,0,0,0,,The number of monster exterminations in\NSleeping Marshes had dropped drastically,
+Dialogue: 0,0:00:29.02,0:00:32.19,dialogue,,0,0,0,,but we were late in taking action,\Nwhich led to this situation...
+Dialogue: 0,0:00:32.19,0:00:36.20,dialogue,,0,0,0,,Our defenders are already stretched thin\Nand can't come over here right away.
+Dialogue: 0,0:00:36.20,0:00:39.27,dialogue,,0,0,0,,Please learn the skill\Nof Salt Laying, Suzuna!
+Dialogue: 0,0:00:39.27,0:00:40.19,dialogue,,0,0,0,,Yes!
+Dialogue: 0,0:00:40.19,0:00:41.54,dialogue,,0,0,0,,Do you have any salt?
+Dialogue: 0,0:00:41.89,0:00:43.46,dialogue,,0,0,0,,I'll prepare it right away.
+Dialogue: 0,0:00:44.41,0:00:47.17,dialogue,,0,0,0,,Mr. Atobe, please save this town...
+Dialogue: 0,0:00:48.07,0:00:49.85,dialogue,,0,0,0,,I'll definitely protect it.
+Dialogue: 0,0:00:51.55,0:00:53.75,dialogue,,0,0,0,,♪Slumbering in the labyrinth♪
+Dialogue: 0,0:00:53.75,0:00:57.01,dialogue,,0,0,0,,♪A treasure that no one knows♪
+Dialogue: 0,0:00:57.01,0:00:59.14,dialogue,,0,0,0,,♪I want to find it with you♪
+Dialogue: 0,0:00:59.14,0:01:02.35,dialogue,,0,0,0,,♪I have no hesitation at all♪
+Dialogue: 0,0:01:02.35,0:01:05.04,dialogue,,0,0,0,,♪Even down in the deep levels♪
+Dialogue: 0,0:01:05.04,0:01:08.36,dialogue,,0,0,0,,♪Your voice reached me♪
+Dialogue: 0,0:01:08.36,0:01:13.11,dialogue,,0,0,0,,♪I've got your back now♪
+Dialogue: 0,0:01:16.95,0:01:20.41,dialogue,,0,0,0,,♪We are in this together♪
+Dialogue: 0,0:01:20.41,0:01:24.16,dialogue,,0,0,0,,♪Because we already have\None license in our hands♪
+Dialogue: 0,0:01:27.29,0:01:30.29,dialogue,,0,0,0,,♪If I rank up with you♪
+Dialogue: 0,0:01:30.29,0:01:32.88,dialogue,,0,0,0,,♪There is nothing to fear♪
+Dialogue: 0,0:01:32.88,0:01:35.55,dialogue,,0,0,0,,♪Matching our strides♪
+Dialogue: 0,0:01:35.55,0:01:38.51,dialogue,,0,0,0,,♪With our breathing in sync♪
+Dialogue: 0,0:01:38.51,0:01:43.77,dialogue,,0,0,0,,♪I've got your back now♪
+Dialogue: 0,0:01:43.77,0:01:46.31,dialogue,,0,0,0,,♪Entrusting my back to you♪
+Dialogue: 0,0:01:46.31,0:01:50.44,dialogue,,0,0,0,,♪A magic that no one knows♪
+Dialogue: 0,0:01:50.44,0:01:56.11,dialogue,,0,0,0,,♪Is now illuminating the one and only path♪
+Dialogue: 0,0:01:56.11,0:01:58.99,dialogue,,0,0,0,,♪Shall we go together?♪
+Dialogue: 0,0:01:58.99,0:02:01.18,dialogue,,0,0,0,,♪Slumbering in the labyrinth♪
+Dialogue: 0,0:02:01.18,0:02:04.08,dialogue,,0,0,0,,♪A treasure that no one knows♪
+Dialogue: 0,0:02:04.08,0:02:06.66,dialogue,,0,0,0,,♪I want to find it with you♪
+Dialogue: 0,0:02:06.66,0:02:09.54,dialogue,,0,0,0,,♪I have no hesitation at all♪
+Dialogue: 0,0:02:09.54,0:02:12.44,dialogue,,0,0,0,,♪Even down in the deep levels♪
+Dialogue: 0,0:02:12.44,0:02:15.92,dialogue,,0,0,0,,♪Your voice reached me♪
+Dialogue: 0,0:02:15.92,0:02:21.01,dialogue,,0,0,0,,♪I've got your back now♪
+Dialogue: 0,0:02:31.23,0:02:35.73,dialogue,,0,0,0,,Suzuna has set up a protective barrier\Nwith Salt Laying, so it's safe here.
+Dialogue: 0,0:02:35.73,0:02:38.72,dialogue,,0,0,0,,Please use this place as a shelter\Nfor those who can't fight.
+Dialogue: 0,0:02:38.73,0:02:39.86,dialogue,,0,0,0,,Understood.
+Dialogue: 0,0:02:39.86,0:02:42.66,dialogue,,0,0,0,,Arihito, display the map on your license.
+Dialogue: 0,0:02:45.45,0:02:47.41,dialogue,,0,0,0,,You can track the locations of monsters
+Dialogue: 0,0:02:47.41,0:02:50.38,dialogue,,0,0,0,,throughout the city\Nonly when a stampede occurs.
+Dialogue: 0,0:02:50.38,0:02:54.00,dialogue,,0,0,0,,There's a huge flock near\Nthe entrance to Field of Dawn...
+Dialogue: 0,0:02:54.00,0:02:56.30,dialogue,,0,0,0,,Is the one in the middle\Na Named Monster?
+Dialogue: 0,0:02:56.30,0:02:59.97,dialogue,,0,0,0,,Let's head toward Field of Dawn\Nwhile clearing out the nearby monsters.
+Dialogue: 0,0:03:00.51,0:03:04.14,dialogue,,0,0,0,,Suzuna, use Salt Laying around\Nbuildings that could serve as shelters
+Dialogue: 0,0:03:04.14,0:03:05.81,dialogue,,0,0,0,,along the way to create\Nmore safe zones.
+Dialogue: 0,0:03:05.81,0:03:06.82,dialogue,,0,0,0,,Yes!
+Dialogue: 0,0:03:07.42,0:03:09.41,dialogue,,0,0,0,,Please protect Suzuna, Misaki.
+Dialogue: 0,0:03:09.41,0:03:10.44,dialogue,,0,0,0,,Yeah!
+Dialogue: 0,0:03:10.44,0:03:14.23,dialogue,,0,0,0,,Elitia and Igarashi will be the frontline,\Nwhile Theresia will cover our flanks.
+Dialogue: 0,0:03:14.23,0:03:15.23,dialogue,,0,0,0,,Okay!
+Dialogue: 0,0:03:15.23,0:03:17.19,dialogue,,0,0,0,,All right. Let's go!
+Dialogue: 0,0:03:24.55,0:03:27.49,dialogue,,0,0,0,,I can't make a move\Nunless they attack first...
+Dialogue: 0,0:03:27.50,0:03:28.50,dialogue,,0,0,0,,No!
+Dialogue: 0,0:03:28.50,0:03:31.75,dialogue,,0,0,0,,Is it okay if you draw\Nthe enemy's attention, Elitia?!
+Dialogue: 0,0:03:31.75,0:03:33.33,dialogue,,0,0,0,,There's no problem!
+Dialogue: 0,0:03:33.68,0:03:36.04,dialogue,,0,0,0,,Igarashi, cast Decoy on Elitia!
+Dialogue: 0,0:03:36.04,0:03:37.29,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:03:37.29,0:03:40.42,dialogue,,0,0,0,,O brave soul, draw forth the enemy...
+Dialogue: 0,0:03:40.42,0:03:41.47,dialogue,,0,0,0,,Decoy!
+Dialogue: 0,0:03:57.32,0:03:59.23,dialogue,,0,0,0,,Safe zone secured!
+Dialogue: 0,0:04:06.45,0:04:08.08,dialogue,,0,0,0,,Demi-Harpy?
+Dialogue: 0,0:04:08.08,0:04:11.50,dialogue,,0,0,0,,A new enemy is incoming!\NBe very careful!
+Dialogue: 0,0:04:12.16,0:04:14.79,dialogue,,0,0,0,,{\pos(957.333,1015)}If we can build up to 100 before facing the Named Monster,
+Dialogue: 0,0:04:14.79,0:04:16.50,dialogue,,0,0,0,,we'll be able to use\NMorale Discharge, but...
+Dialogue: 0,0:04:18.59,0:04:20.59,dialogue,,0,0,0,,Rising Bolt!
+Dialogue: 0,0:04:35.73,0:04:37.32,dialogue,,0,0,0,,What? A song?
+Dialogue: 0,0:04:38.95,0:04:40.58,dialogue,,0,0,0,,Atobe...
+Dialogue: 0,0:04:50.02,0:04:52.21,dialogue,,0,0,0,,Everyone, stay strong!
+Dialogue: 0,0:04:54.92,0:04:56.25,dialogue,,0,0,0,,Did she do this?
+Dialogue: 0,0:04:58.50,0:04:59.46,dialogue,,0,0,0,,Damn it!
+Dialogue: 0,0:05:15.28,0:05:16.81,dialogue,,0,0,0,,Theresia won't make it in time!
+Dialogue: 0,0:05:16.81,0:05:18.73,dialogue,,0,0,0,,Better that than letting Elitia die!
+Dialogue: 0,0:05:19.50,0:05:20.73,dialogue,,0,0,0,,Rear Stance!
+Dialogue: 0,0:05:32.94,0:05:33.99,dialogue,,0,0,0,,Mr. Atobe!
+Dialogue: 0,0:05:34.70,0:05:35.91,dialogue,,0,0,0,,Are you okay?
+Dialogue: 0,0:05:36.62,0:05:39.59,dialogue,,0,0,0,,Thank you very much!\NPlease look after my friends!
+Dialogue: 0,0:05:41.67,0:05:44.84,dialogue,,0,0,0,,If she uses Lullaby again,\Nwe might all be wiped out.
+Dialogue: 0,0:05:45.84,0:05:46.84,dialogue,,0,0,0,,Rear Stance!
+Dialogue: 0,0:05:51.51,0:05:53.47,dialogue,,0,0,0,,Cion, break our fall!
+Dialogue: 0,0:06:09.74,0:06:11.66,dialogue,,0,0,0,,I'm sorry for scaring you.
+Dialogue: 0,0:06:11.66,0:06:13.58,dialogue,,0,0,0,,I just couldn't think of any other way.
+Dialogue: 0,0:06:20.15,0:06:22.71,dialogue,,0,0,0,,I didn't account for status effects.
+Dialogue: 0,0:06:23.38,0:06:26.05,dialogue,,0,0,0,,Because of my carelessness,\NI put everyone in danger...
+Dialogue: 0,0:06:30.02,0:06:31.06,dialogue,,0,0,0,,Mrs. Falma.
+Dialogue: 0,0:06:32.93,0:06:34.76,dialogue,,0,0,0,,Your hands, please, Theresia.
+Dialogue: 0,0:06:36.31,0:06:38.35,dialogue,,0,0,0,,This will keep you from falling asleep.
+Dialogue: 0,0:06:38.35,0:06:40.90,dialogue,,0,0,0,,I'm sorry to trouble you with everything.
+Dialogue: 0,0:06:40.90,0:06:42.94,dialogue,,0,0,0,,No, I'm glad I made it in time.
+Dialogue: 0,0:06:43.44,0:06:47.44,dialogue,,0,0,0,,Cion sensed that you were fighting\Nand rushed over, Mr. Atobe.
+Dialogue: 0,0:06:47.81,0:06:49.97,dialogue,,0,0,0,,Mr. Atobe, your license, please.
+Dialogue: 0,0:06:52.35,0:06:55.54,dialogue,,0,0,0,,I'm sure she also wants to be of help.
+Dialogue: 0,0:06:58.20,0:06:59.50,dialogue,,0,0,0,,I'll take care of her.
+Dialogue: 0,0:07:02.13,0:07:03.59,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:07:03.59,0:07:06.88,dialogue,,0,0,0,,I heard a weird song,\Nand suddenly felt sleepy...
+Dialogue: 0,0:07:07.73,0:07:09.51,dialogue,,0,0,0,,It was a monster's attack.
+Dialogue: 0,0:07:09.51,0:07:13.22,dialogue,,0,0,0,,With both Cion's and the mother dog's\Nhelp, we managed to defeat it.
+Dialogue: 0,0:07:15.01,0:07:16.14,dialogue,,0,0,0,,It must be her!
+Dialogue: 0,0:07:17.36,0:07:20.23,dialogue,,0,0,0,,I managed to capture her,\Nbut what now?
+Dialogue: 0,0:07:20.23,0:07:21.94,dialogue,,0,0,0,,We can't just leave her like this.
+Dialogue: 0,0:07:22.48,0:07:26.27,dialogue,,0,0,0,,In that case, how about putting\Nher in the Monster Ranch?
+Dialogue: 0,0:07:26.27,0:07:27.86,dialogue,,0,0,0,,Monster Ranch?
+Dialogue: 0,0:07:27.86,0:07:30.74,dialogue,,0,0,0,,It's a place where you can\Nkeep monsters that can be trained.
+Dialogue: 0,0:07:30.74,0:07:34.12,dialogue,,0,0,0,,Later on, they can be summoned\Nusing summoning stones.
+Dialogue: 0,0:07:34.12,0:07:36.70,dialogue,,0,0,0,,So they can be used as combat forces, huh.
+Dialogue: 0,0:07:37.25,0:07:39.16,dialogue,,0,0,0,,It looks like they'll\Nprove quite useful.
+Dialogue: 0,0:07:39.16,0:07:41.50,dialogue,,0,0,0,,I'll send her over later.
+Dialogue: 0,0:07:41.50,0:07:42.50,dialogue,,0,0,0,,Please do.
+Dialogue: 0,0:07:46.71,0:07:49.26,dialogue,,0,0,0,,There's no need to worry\Nabout falling asleep now.
+Dialogue: 0,0:07:49.26,0:07:51.05,dialogue,,0,0,0,,You can have this as well, Mr. Atobe.
+Dialogue: 0,0:07:51.51,0:07:53.76,dialogue,,0,0,0,,This gear will prevent confusion.
+Dialogue: 0,0:07:53.76,0:07:56.30,dialogue,,0,0,0,,As the leader, you should be\Nthe one to equip it, Arihito.
+Dialogue: 0,0:07:56.30,0:07:59.98,dialogue,,0,0,0,,As long as you stand firm,\Nwe'll be fine.
+Dialogue: 0,0:08:02.98,0:08:06.19,dialogue,,0,0,0,,The other Seekers have\Nthinned out the monsters,
+Dialogue: 0,0:08:06.19,0:08:07.92,dialogue,,0,0,0,,leaving only the Named Monster behind.
+Dialogue: 0,0:08:07.92,0:08:09.15,dialogue,,0,0,0,,We're going to take them down.
+Dialogue: 0,0:08:09.40,0:08:10.49,dialogue,,0,0,0,,Yeah!
+Dialogue: 0,0:08:22.50,0:08:23.87,dialogue,,0,0,0,,That damn monster!
+Dialogue: 0,0:08:28.67,0:08:29.84,dialogue,,0,0,0,,Don't come here!
+Dialogue: 0,0:08:29.84,0:08:32.17,dialogue,,0,0,0,,Arihito! Stay out of its sight!
+Dialogue: 0,0:08:42.68,0:08:43.77,dialogue,,0,0,0,,Mr. Ribault!
+Dialogue: 0,0:08:43.77,0:08:45.19,dialogue,,0,0,0,,Spread out and run!
+Dialogue: 0,0:08:48.52,0:08:49.77,dialogue,,0,0,0,,I'm counting on you, Cion!
+Dialogue: 0,0:09:00.66,0:09:02.25,dialogue,,0,0,0,,Suzuna, Misaki!
+Dialogue: 0,0:09:02.25,0:09:03.83,dialogue,,0,0,0,,We'll take them down first!
+Dialogue: 0,0:09:03.83,0:09:04.85,dialogue,,0,0,0,,Yes!
+Dialogue: 0,0:09:18.41,0:09:19.52,dialogue,,0,0,0,,Leila!
+Dialogue: 0,0:09:19.52,0:09:20.68,dialogue,,0,0,0,,I'll lend a hand!
+Dialogue: 0,0:09:23.14,0:09:24.23,dialogue,,0,0,0,,This is bad!
+Dialogue: 0,0:09:24.23,0:09:25.39,dialogue,,0,0,0,,Leave it to me!
+Dialogue: 0,0:09:36.26,0:09:39.23,dialogue,,0,0,0,,It can't fire heat rays\Nwhile cooling down.
+Dialogue: 0,0:09:39.24,0:09:41.41,dialogue,,0,0,0,,It probably lasts about 15 seconds.
+Dialogue: 0,0:09:41.41,0:09:44.54,dialogue,,0,0,0,,Everyone! When I give the sign,\Ntake cover behind something!
+Dialogue: 0,0:09:44.55,0:09:45.75,dialogue,,0,0,0,,Understood!
+Dialogue: 0,0:09:50.70,0:09:52.71,dialogue,,0,0,0,,The only thing left is that Named Monster!
+Dialogue: 0,0:09:52.71,0:09:54.74,dialogue,,0,0,0,,It's going to attack! Hide!
+Dialogue: 0,0:09:58.62,0:10:01.10,dialogue,,0,0,0,,It's not attacking?\NIs it out of magic power?
+Dialogue: 0,0:10:02.10,0:10:02.93,dialogue,,0,0,0,,Don't tell me!
+Dialogue: 0,0:10:11.98,0:10:15.32,dialogue,,0,0,0,,Should I use Rear Stance?!\NNo, I'll just get eaten together!
+Dialogue: 0,0:10:15.32,0:10:17.32,dialogue,,0,0,0,,What should I do?\NI want to save him!
+Dialogue: 0,0:10:17.32,0:10:19.53,dialogue,,0,0,0,,I... want to save him!
+Dialogue: 0,0:10:23.31,0:10:24.33,dialogue,,0,0,0,,Ariadne!
+Dialogue: 0,0:10:24.81,0:10:27.50,dialogue,,0,0,0,,Please protect the person\NI'm about to support!
+Dialogue: 0,0:10:27.87,0:10:29.75,dialogue,,0,0,0,,I will support you, Ribault!
+Dialogue: 0,0:10:35.59,0:10:38.13,dialogue,,0,0,0,,Defense Support alone\Nisn't enough to stop it!
+Dialogue: 0,0:10:38.13,0:10:40.34,dialogue,,0,0,0,,Please... I beg of you!
+Dialogue: 0,0:10:42.85,0:10:44.31,dialogue,,0,0,0,,I, Ariadne,
+Dialogue: 0,0:10:45.31,0:10:48.18,dialogue,,0,0,0,,grant my devotee and his allies
+Dialogue: 0,0:10:49.14,0:10:50.48,dialogue,,0,0,0,,my protection!
+Dialogue: 0,0:11:10.46,0:11:12.63,dialogue,,0,0,0,,Now's our only chance!\NLet's take it down!
+Dialogue: 0,0:11:12.63,0:11:14.63,dialogue,,0,0,0,,Morale Discharge, Soul Mirage!
+Dialogue: 0,0:11:14.63,0:11:17.13,dialogue,,0,0,0,,Morale Discharge, Fortune Roll!
+Dialogue: 0,0:11:21.59,0:11:23.01,dialogue,,0,0,0,,Bloom in splendor!
+Dialogue: 0,0:11:23.68,0:11:25.26,dialogue,,0,0,0,,Blossom Blade!
+Dialogue: 0,0:11:44.12,0:11:45.20,dialogue,,0,0,0,,We did it...
+Dialogue: 0,0:11:49.52,0:11:52.37,dialogue,,0,0,0,,If you wish to save someone,
+Dialogue: 0,0:11:53.17,0:11:55.08,dialogue,,0,0,0,,I shall answer your call...
+Dialogue: 0,0:11:55.92,0:11:57.71,dialogue,,0,0,0,,O Unwavering Rearguard!
+Dialogue: 0,0:11:59.01,0:12:01.55,dialogue,,0,0,0,,What's my name?
+Dialogue: 0,0:12:01.55,0:12:03.51,dialogue,,0,0,0,,The hint is that it starts with "Ma".
+Dialogue: 0,0:12:05.68,0:12:08.10,dialogue,,0,0,0,,My scene is already over.
+Dialogue: 0,0:12:09.02,0:12:10.18,dialogue,,0,0,0,,Here.
+Dialogue: 0,0:12:10.18,0:12:12.02,dialogue,,0,0,0,,Thank you very much.
+Dialogue: 0,0:12:12.02,0:12:13.56,dialogue,,0,0,0,,Hey, please help me over here.
+Dialogue: 0,0:12:15.55,0:12:19.10,dialogue,,0,0,0,,We'll need to leave\Nthese Harpies at the ranch, too.
+Dialogue: 0,0:12:19.66,0:12:20.98,dialogue,,0,0,0,,This is also a good pick.
+Dialogue: 0,0:12:22.39,0:12:23.56,dialogue,,0,0,0,,What is that?
+Dialogue: 0,0:12:23.56,0:12:26.32,dialogue,,0,0,0,,A magic stone dropped\Nby a Named Monster.
+Dialogue: 0,0:12:26.32,0:12:28.11,dialogue,,0,0,0,,I don't know what its effect is, though.
+Dialogue: 0,0:12:28.11,0:12:29.14,dialogue,,0,0,0,,Ah.
+Dialogue: 0,0:12:29.14,0:12:32.71,dialogue,,0,0,0,,There should've been a Novice Appraisal\NScroll that came out of the black chest.
+Dialogue: 0,0:12:38.60,0:12:40.01,dialogue,,0,0,0,,Confusion stone?
+Dialogue: 0,0:12:40.42,0:12:44.09,dialogue,,0,0,0,,So that means its special attack\Nalso included a confusion effect.
+Dialogue: 0,0:12:44.68,0:12:45.89,dialogue,,0,0,0,,Probably.
+Dialogue: 0,0:12:46.39,0:12:48.64,dialogue,,0,0,0,,If it was used, friendly fire\Nwould have been inevitable.
+Dialogue: 0,0:12:49.18,0:12:51.56,dialogue,,0,0,0,,I'm glad we dealt with it\Nbefore it came to that.
+Dialogue: 0,0:12:56.49,0:12:57.65,dialogue,,0,0,0,,Mr. Ribault!
+Dialogue: 0,0:12:59.23,0:13:00.78,dialogue,,0,0,0,,Were you hurt?
+Dialogue: 0,0:13:00.78,0:13:04.36,dialogue,,0,0,0,,Yeah. But you're quite something.
+Dialogue: 0,0:13:04.36,0:13:07.45,dialogue,,0,0,0,,I can't believe I ended up needing\Nyour help before I knew it.
+Dialogue: 0,0:13:08.12,0:13:13.25,dialogue,,0,0,0,,If you hadn't blocked the heat rays for me\Nat the start, I'd have vaporized by now.
+Dialogue: 0,0:13:14.29,0:13:15.79,dialogue,,0,0,0,,Anyway, thanks for the help.
+Dialogue: 0,0:13:20.00,0:13:21.17,dialogue,,0,0,0,,Arihito!
+Dialogue: 0,0:13:22.17,0:13:24.51,dialogue,,0,0,0,,You've bagged another big one, huh?
+Dialogue: 0,0:13:24.51,0:13:27.89,dialogue,,0,0,0,,I'm glad you're both safe,\NMelissa, Rikerton.
+Dialogue: 0,0:13:27.89,0:13:32.72,dialogue,,0,0,0,,All I could do was defeat the monsters\Nthat appeared near my shop.
+Dialogue: 0,0:13:33.11,0:13:36.10,dialogue,,0,0,0,,Is it okay if I\Ndissect this Named Monster?
+Dialogue: 0,0:13:36.45,0:13:38.53,dialogue,,0,0,0,,It's fine. I'll leave it to you.
+Dialogue: 0,0:13:42.40,0:13:45.38,dialogue,,0,0,0,,Is there anything\NI can help you with, Leila?
+Dialogue: 0,0:13:45.38,0:13:47.36,dialogue,,0,0,0,,No, you don't need to worry.
+Dialogue: 0,0:13:47.92,0:13:49.24,dialogue,,0,0,0,,Rather, Arihito,
+Dialogue: 0,0:13:49.91,0:13:51.58,dialogue,,0,0,0,,what's that skill?
+Dialogue: 0,0:13:51.58,0:13:54.41,dialogue,,0,0,0,,Can you summon things?
+Dialogue: 0,0:13:54.41,0:13:58.79,dialogue,,0,0,0,,It's probably something like that.\NThink of it as a defensive skill.
+Dialogue: 0,0:13:59.76,0:14:00.77,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:14:01.21,0:14:04.63,dialogue,,0,0,0,,If it's your party secret,\NI won't pry too deeply.
+Dialogue: 0,0:14:05.23,0:14:06.38,dialogue,,0,0,0,,Thanks.
+Dialogue: 0,0:14:11.11,0:14:12.36,dialogue,,0,0,0,,Are you okay?
+Dialogue: 0,0:14:13.34,0:14:15.31,dialogue,,0,0,0,,It doesn't look like you're injured...
+Dialogue: 0,0:14:15.31,0:14:16.65,dialogue,,0,0,0,,Oh...
+Dialogue: 0,0:14:16.65,0:14:20.15,dialogue,,0,0,0,,You're the guy who bought\Nthe item from me the other day.
+Dialogue: 0,0:14:21.15,0:14:22.90,dialogue,,0,0,0,,I'll help you with the cleanup.
+Dialogue: 0,0:14:23.57,0:14:25.63,dialogue,,0,0,0,,No, it's okay.
+Dialogue: 0,0:14:25.94,0:14:31.91,dialogue,,0,0,0,,At first, I wanted to level up\Nand learn new skills, too.
+Dialogue: 0,0:14:31.92,0:14:32.91,dialogue,,0,0,0,,But...
+Dialogue: 0,0:14:32.91,0:14:36.75,dialogue,,0,0,0,,I couldn't even make it very\Nfar in my first dungeon...
+Dialogue: 0,0:14:36.75,0:14:39.33,dialogue,,0,0,0,,So I figured I'd at least do what I could,
+Dialogue: 0,0:14:39.33,0:14:43.04,dialogue,,0,0,0,,and started selling weapons\Nto other novices at a discount.
+Dialogue: 0,0:14:44.80,0:14:46.80,dialogue,,0,0,0,,But that's over now...
+Dialogue: 0,0:14:47.47,0:14:49.51,dialogue,,0,0,0,,I've lost everything.
+Dialogue: 0,0:14:52.14,0:14:57.14,dialogue,,0,0,0,,If you're up for it, would you like\Nto be our party's personal merchant?
+Dialogue: 0,0:14:57.14,0:14:58.02,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:14:58.02,0:15:00.69,dialogue,,0,0,0,,By forming a party and helping each other,
+Dialogue: 0,0:15:00.69,0:15:03.73,dialogue,,0,0,0,,regardless of your job, you can\Nmove up to the next district.
+Dialogue: 0,0:15:03.73,0:15:05.57,dialogue,,0,0,0,,Our group has been growing,
+Dialogue: 0,0:15:05.57,0:15:08.95,dialogue,,0,0,0,,and I wanted some members I could trust\Nto buy items and appraise them for me.
+Dialogue: 0,0:15:09.65,0:15:12.24,dialogue,,0,0,0,,But I'm still at Level 2,\Nso I'm not even...
+Dialogue: 0,0:15:12.24,0:15:14.20,dialogue,,0,0,0,,I, too, am still Level 2, you know?
+Dialogue: 0,0:15:14.78,0:15:16.91,dialogue,,0,0,0,,Let's grow stronger together, okay?
+Dialogue: 0,0:15:16.91,0:15:20.29,dialogue,,0,0,0,,I think you'll have fun\Nworking with Arihito.
+Dialogue: 0,0:15:20.29,0:15:25.42,dialogue,,0,0,0,,Um, are you sure someone\Nlike me is good enough...?
+Dialogue: 0,0:15:25.42,0:15:26.25,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:15:26.50,0:15:27.50,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:15:28.01,0:15:29.72,dialogue,,0,0,0,,I'm Arihito Atobe.
+Dialogue: 0,0:15:32.26,0:15:33.89,dialogue,,0,0,0,,I'm Madoka Shinonogi!
+Dialogue: 0,0:15:33.89,0:15:35.43,dialogue,,0,0,0,,Please take care of me!
+Dialogue: 0,0:15:39.23,0:15:43.56,dialogue,,0,0,0,,I sincerely thank you\Nfor saving District 8.
+Dialogue: 0,0:15:43.56,0:15:46.27,dialogue,,0,0,0,,I'm glad everyone made it out safely.
+Dialogue: 0,0:15:46.27,0:15:50.40,dialogue,,0,0,0,,I'm hoping those who were injured will\Nbe able to return as soon as possible.
+Dialogue: 0,0:15:50.90,0:15:54.03,dialogue,,0,0,0,,Thank you for your kind words.
+Dialogue: 0,0:15:54.03,0:15:55.99,dialogue,,0,0,0,,Then, here's my license.
+Dialogue: 0,0:15:56.58,0:15:58.33,dialogue,,0,0,0,,Allow me to verify it.
+Dialogue: 0,0:16:01.08,0:16:02.67,dialogue,,0,0,0,,Yeah, as expected.
+Dialogue: 0,0:16:02.67,0:16:04.17,dialogue,,0,0,0,,What do you mean?
+Dialogue: 0,0:16:04.67,0:16:07.63,dialogue,,0,0,0,,Due to your significant contributions,
+Dialogue: 0,0:16:07.63,0:16:12.05,dialogue,,0,0,0,,the guild has admitted you into the\NDistrict 7 ranks without testing you.
+Dialogue: 0,0:16:13.06,0:16:14.93,dialogue,,0,0,0,,You mean we're skipping ahead?
+Dialogue: 0,0:16:14.93,0:16:16.14,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:16:16.14,0:16:18.01,dialogue,,0,0,0,,I believe it is a fitting measure.
+Dialogue: 0,0:16:18.01,0:16:21.56,dialogue,,0,0,0,,Still, it's a bit sad\Nnot to take the exam.
+Dialogue: 0,0:16:21.56,0:16:26.06,dialogue,,0,0,0,,I really wanted to take the exam together\Nwith the Polaris party, if possible...
+Dialogue: 0,0:16:26.06,0:16:31.90,dialogue,,0,0,0,,As for those people, they began their exam\Nearly this morning at the Shrieking Wood.
+Dialogue: 0,0:16:31.90,0:16:34.95,dialogue,,0,0,0,,So that's why I didn't see them...
+Dialogue: 0,0:16:34.95,0:16:38.28,dialogue,,0,0,0,,Do exams sometimes take several days?
+Dialogue: 0,0:16:38.28,0:16:39.70,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:16:39.70,0:16:43.79,dialogue,,0,0,0,,Since camping within the labyrinth\Nwill be necessary in District 7,
+Dialogue: 0,0:16:43.79,0:16:46.04,dialogue,,0,0,0,,this also serves as training for that.
+Dialogue: 0,0:16:46.04,0:16:49.71,dialogue,,0,0,0,,Dealing with nighttime monster attacks\Nis also included in the exam.
+Dialogue: 0,0:16:50.24,0:16:52.49,dialogue,,0,0,0,,That sounds like\Na good learning experience.
+Dialogue: 0,0:16:52.49,0:16:57.26,dialogue,,0,0,0,,If my teammates and I can agree on it,\Nwould it be okay for us to take the test?
+Dialogue: 0,0:16:57.26,0:17:00.90,dialogue,,0,0,0,,If you'd like, I can handle\Nthe arrangements for you.
+Dialogue: 0,0:17:03.57,0:17:06.31,dialogue,,0,0,0,,I've received a report from\Nthe Monster Dissection Center.
+Dialogue: 0,0:17:07.68,0:17:08.90,dialogue,,0,0,0,,Let's see...
+Dialogue: 0,0:17:09.98,0:17:11.61,dialogue,,0,0,0,,This is convenient...
+Dialogue: 0,0:17:11.61,0:17:14.86,dialogue,,0,0,0,,Since I'm a member of the Merchants Guild,
+Dialogue: 0,0:17:14.86,0:17:18.66,dialogue,,0,0,0,,I can contact affiliated stores\Nin District 8 through the licenses.
+Dialogue: 0,0:17:18.66,0:17:21.23,dialogue,,0,0,0,,It feels like a merchant's privilege.
+Dialogue: 0,0:17:21.23,0:17:24.00,dialogue,,0,0,0,,I can also provide cost estimates\Nfor material processing.
+Dialogue: 0,0:17:24.35,0:17:27.42,dialogue,,0,0,0,,So we don't have to go\Nto each store one by one, huh?
+Dialogue: 0,0:17:30.28,0:17:32.51,dialogue,,0,0,0,,Did something bother you, Elitia?
+Dialogue: 0,0:17:33.05,0:17:36.84,dialogue,,0,0,0,,Arihito, you checked\Nthe battle results in the guild, right?
+Dialogue: 0,0:17:37.15,0:17:38.26,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:17:38.26,0:17:39.43,dialogue,,0,0,0,,How is it?
+Dialogue: 0,0:17:39.43,0:17:41.51,dialogue,,0,0,0,,Since our contributions\Nwere so significant,
+Dialogue: 0,0:17:41.51,0:17:44.31,dialogue,,0,0,0,,we can be promoted to District 7\Nwithout taking the exam.
+Dialogue: 0,0:17:45.85,0:17:47.94,dialogue,,0,0,0,,Even so, I think we should\Ntake the exam.
+Dialogue: 0,0:17:47.94,0:17:48.56,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:17:48.56,0:17:51.07,dialogue,,0,0,0,,It'll also serve as training\Nfor camping in the labyrinth.
+Dialogue: 0,0:17:51.07,0:17:54.44,dialogue,,0,0,0,,What are you thinking? You went\Nout of your way to take the exam...
+Dialogue: 0,0:17:54.44,0:17:56.36,dialogue,,0,0,0,,Well, I mean...
+Dialogue: 0,0:17:56.36,0:18:00.12,dialogue,,0,0,0,,I think it's safer to do what we can while\Nwe're still in the rather safe District 8
+Dialogue: 0,0:18:00.12,0:18:01.66,dialogue,,0,0,0,,before we move up.
+Dialogue: 0,0:18:01.66,0:18:04.83,dialogue,,0,0,0,,I can't agree with being too laid-back...!
+Dialogue: 0,0:18:07.54,0:18:09.05,dialogue,,0,0,0,,I'm going to rest first.
+Dialogue: 0,0:18:14.01,0:18:18.34,dialogue,,0,0,0,,I think it's actually great to\Ntake the exam as a way to train.
+Dialogue: 0,0:18:18.34,0:18:22.14,dialogue,,0,0,0,,I think Ellie has her own reasons too.
+Dialogue: 0,0:18:22.77,0:18:26.85,dialogue,,0,0,0,,We should probably rest now\Nand talk about it later.
+Dialogue: 0,0:18:28.09,0:18:29.20,dialogue,,0,0,0,,You're right.
+Dialogue: 0,0:18:35.17,0:18:37.60,dialogue,,0,0,0,,You can rest now, Theresia.
+Dialogue: 0,0:18:39.63,0:18:42.28,dialogue,,0,0,0,,I'm sorry for making you worry today.
+Dialogue: 0,0:18:43.98,0:18:46.25,dialogue,,0,0,0,,We could easily have been wiped out.
+Dialogue: 0,0:18:46.91,0:18:49.25,dialogue,,0,0,0,,As the leader, I need\Nto pull myself together...
+Dialogue: 0,0:18:49.75,0:18:51.04,dialogue,,0,0,0,,Atobe.
+Dialogue: 0,0:18:51.04,0:18:51.71,dialogue,,0,0,0,,Yes?
+Dialogue: 0,0:18:52.36,0:18:53.79,dialogue,,0,0,0,,Aren't you going to sleep?
+Dialogue: 0,0:18:53.79,0:18:56.62,dialogue,,0,0,0,,I was thinking of having some tea.
+Dialogue: 0,0:18:56.62,0:18:59.30,dialogue,,0,0,0,,Would you two like to join me,\NAtobe, Theresia?
+Dialogue: 0,0:18:59.30,0:19:01.47,dialogue,,0,0,0,,Then, I'll go brew some now.
+Dialogue: 0,0:19:01.48,0:19:02.97,dialogue,,0,0,0,,No, it's fine!
+Dialogue: 0,0:19:02.97,0:19:04.68,dialogue,,0,0,0,,Just sit there, Atobe.
+Dialogue: 0,0:19:04.68,0:19:08.14,dialogue,,0,0,0,,Then, shall we ask\Nthe maid to do it?
+Dialogue: 0,0:19:08.48,0:19:10.15,dialogue,,0,0,0,,It's okay.
+Dialogue: 0,0:19:10.16,0:19:11.20,dialogue,,0,0,0,,Um...
+Dialogue: 0,0:19:11.20,0:19:14.15,dialogue,,0,0,0,,I will serve as the maid's substitute...
+Dialogue: 0,0:19:14.15,0:19:15.07,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:19:17.15,0:19:18.78,dialogue,,0,0,0,,I-I mean...
+Dialogue: 0,0:19:18.78,0:19:22.62,dialogue,,0,0,0,,Thanks to you, we survived\Nagain today, and besides,
+Dialogue: 0,0:19:22.62,0:19:24.96,dialogue,,0,0,0,,I still haven't fully apologized\Nfor pushing you too hard
+Dialogue: 0,0:19:24.96,0:19:26.79,dialogue,,0,0,0,,when we were at the company...
+Dialogue: 0,0:19:26.79,0:19:29.75,dialogue,,0,0,0,,I just can't let it go without expressing\Nmy gratitude and apologizing.
+Dialogue: 0,0:19:29.75,0:19:32.33,dialogue,,0,0,0,,Is that why you want\Nto be the maid's substitute?
+Dialogue: 0,0:19:32.33,0:19:37.67,dialogue,,0,0,0,,M-Master, I'll bring you some tea,\Nso please wait a moment.
+Dialogue: 0,0:19:41.23,0:19:43.43,dialogue,,0,0,0,,I guess we should\Ncheck your skill, Theresia.
+Dialogue: 0,0:19:45.64,0:19:48.88,dialogue,,0,0,0,,Let's get Double Throw and Sneak Attack.
+Dialogue: 0,0:19:48.88,0:19:52.35,dialogue,,0,0,0,,You can use Shadow Step to retreat\Nafter using Sneak Attack.
+Dialogue: 0,0:19:52.75,0:19:55.86,dialogue,,0,0,0,,Is it okay to leave lockpicking and\Ntrap disarming to you, Theresia?
+Dialogue: 0,0:19:57.25,0:19:58.20,dialogue,,0,0,0,,Thanks.
+Dialogue: 0,0:19:58.62,0:20:01.57,dialogue,,0,0,0,,Let's acquire Sleight\Nof Hand 1 and 2 together.
+Dialogue: 0,0:20:02.47,0:20:04.53,dialogue,,0,0,0,,Well, I guess I'm next...
+Dialogue: 0,0:20:06.08,0:20:09.33,dialogue,,0,0,0,,Finally, these are the skills\NI've been hoping for...
+Dialogue: 0,0:20:14.85,0:20:16.63,dialogue,,0,0,0,,Rearguard General, huh?
+Dialogue: 0,0:20:17.12,0:20:19.80,dialogue,,0,0,0,,It's true that it can offset my weaknesses,
+Dialogue: 0,0:20:19.80,0:20:23.01,dialogue,,0,0,0,,but first, I want to take Charge Assist just in case.
+Dialogue: 0,0:20:23.57,0:20:27.39,dialogue,,0,0,0,,Cooperation Support 1 also looks like\Nit could boost our party's attack power.
+Dialogue: 0,0:20:29.06,0:20:31.43,dialogue,,0,0,0,,You want me to take\Nthe Rearguard General?
+Dialogue: 0,0:20:33.49,0:20:34.91,dialogue,,0,0,0,,Well, all right.
+Dialogue: 0,0:20:34.91,0:20:37.44,dialogue,,0,0,0,,I don't think that's\Nreally a rearguard's job,
+Dialogue: 0,0:20:37.44,0:20:39.57,dialogue,,0,0,0,,but I definitely want to get it someday.
+Dialogue: 0,0:20:40.99,0:20:43.32,dialogue,,0,0,0,,Sorry to keep you waiting, Master.
+Dialogue: 0,0:20:48.95,0:20:51.95,dialogue,,0,0,0,,T-That's what you mean by\Nbeing the maid's substitute?!
+Dialogue: 0,0:20:51.95,0:20:56.71,dialogue,,0,0,0,,I borrowed the clothes,\Nhoping you'd like them, Atobe...
+Dialogue: 0,0:20:57.33,0:20:58.42,dialogue,,0,0,0,,Was that bad?
+Dialogue: 0,0:20:58.42,0:21:00.26,dialogue,,0,0,0,,N-Not at all...
+Dialogue: 0,0:21:00.26,0:21:03.38,dialogue,,0,0,0,,Um, how should I put this...
+Dialogue: 0,0:21:03.38,0:21:06.93,dialogue,,0,0,0,,Well, there's no doubt\Nthat you look good in it...
+Dialogue: 0,0:21:06.93,0:21:09.51,dialogue,,0,0,0,,I see! I'm glad!
+Dialogue: 0,0:21:09.51,0:21:12.22,dialogue,,0,0,0,,I never thought it would come to this...
+Dialogue: 0,0:21:12.67,0:21:16.81,dialogue,,0,0,0,,Oh, right, Igarashi, could you\Nturn your back to me, please?
+Dialogue: 0,0:21:16.81,0:21:18.73,dialogue,,0,0,0,,Huh? What?
+Dialogue: 0,0:21:19.21,0:21:20.27,dialogue,,0,0,0,,Like this?
+Dialogue: 0,0:21:20.27,0:21:23.28,dialogue,,0,0,0,,I wanted to try out\Nthe skill I just acquired.
+Dialogue: 0,0:21:25.49,0:21:26.86,dialogue,,0,0,0,,Charge Assist.
+Dialogue: 0,0:21:32.66,0:21:34.83,dialogue,,0,0,0,,It seems like my fatigue\Nhas eased up a bit.
+Dialogue: 0,0:21:34.83,0:21:39.54,dialogue,,0,0,0,,This skill uses my magic\Nto restore the magic of the Vanguard.
+Dialogue: 0,0:21:39.55,0:21:43.76,dialogue,,0,0,0,,Even if you run out of magic while\Nusing Mirage Step, I can recharge it.
+Dialogue: 0,0:21:43.76,0:21:47.05,dialogue,,0,0,0,,You're actually choosing skills\Nafter considering that much?!
+Dialogue: 0,0:21:47.05,0:21:48.84,dialogue,,0,0,0,,Well, I suppose...
+Dialogue: 0,0:21:48.84,0:21:52.60,dialogue,,0,0,0,,Geez, I still owe you so many\Nthanks and apologies.
+Dialogue: 0,0:21:52.60,0:21:55.23,dialogue,,0,0,0,,But you just won't let me repay you.
+Dialogue: 0,0:21:57.69,0:21:59.40,dialogue,,0,0,0,,Let's do our best together, okay?
+Dialogue: 0,0:22:00.80,0:22:01.81,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:22:01.81,0:22:06.03,dialogue,,0,0,0,,Do you understand Igarashi better\Nthan you understand me, Theresia?
+Dialogue: 0,0:22:24.59,0:22:29.43,dialogue,,0,0,0,,♪Hey, what is this place?♪
+Dialogue: 0,0:22:29.43,0:22:39.02,dialogue,,0,0,0,,♪I've searched for a long time\Nfor a piece of you♪
+Dialogue: 0,0:22:39.02,0:22:41.40,dialogue,,0,0,0,,♪Finally found it♪
+Dialogue: 0,0:22:41.40,0:22:44.82,dialogue,,0,0,0,,♪Tracing the map of memory♪
+Dialogue: 0,0:22:44.82,0:22:48.99,dialogue,,0,0,0,,♪Even if reborn♪
+Dialogue: 0,0:22:48.99,0:22:52.53,dialogue,,0,0,0,,♪I knew we'd meet someday♪
+Dialogue: 0,0:22:52.53,0:22:56.25,dialogue,,0,0,0,,♪I'll take your sorrow with me, too♪
+Dialogue: 0,0:22:56.25,0:22:59.54,dialogue,,0,0,0,,♪I'll take your joy with me, too♪
+Dialogue: 0,0:22:59.54,0:23:03.17,dialogue,,0,0,0,,♪I won't leave a single person behind♪
+Dialogue: 0,0:23:03.17,0:23:06.38,dialogue,,0,0,0,,♪Don't you forget♪
+Dialogue: 0,0:23:07.05,0:23:12.93,dialogue,,0,0,0,,♪Beyond the endless nights♪
+Dialogue: 0,0:23:12.93,0:23:21.19,dialogue,,0,0,0,,♪We're still alive, breathing right now♪
+Dialogue: 0,0:23:21.19,0:23:26.98,dialogue,,0,0,0,,♪The way to guard the endless nights♪
+Dialogue: 0,0:23:26.98,0:23:37.49,dialogue,,0,0,0,,♪The feelings I've poured into\Nyour back float through the air♪

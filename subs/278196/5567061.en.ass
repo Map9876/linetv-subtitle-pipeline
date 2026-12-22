@@ -1,0 +1,399 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 3840
+PlayResY: 2160
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,4,2,20,20,20,1
+Style: DefaultB,Noto Sans,200,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,10,3,2,20,20,130,1
+Style: Effect,Noto Sans,200,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,4,4,2,20,20,130,1
+Style: Places,Noto Sans,200,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,4,12,2,20,20,130,1
+Style: EffectB,Noto Sans,200,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,0,0,2,20,20,130,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.81,0:00:11.99,Effect,,0,0,0,,{\fad(1550,0)\fs130\bord0\an5\pos(1920,370)\b1\c&HF2F2F2&}You have a right only to your labor, and not to its fruits.
+Dialogue: 0,0:00:05.74,0:00:11.99,Effect,,0,0,0,,{\fad(1050,0)\fs130\an3\bord0\pos(3460,1078)\b1\c&HF2F2F2&}Unknown Author, Bhagavad Gita
+Dialogue: 0,0:00:18.49,0:00:21.95,EffectB,,0,0,0,,{\fs120\bord5\c&HE4DFD5&\fax-0.03\frz347.6\3c&H5F4136&\move(1872.667,1363.333,1879.333,573.333,28,3449)\b1}\h\hMissed Call\h\h
+Dialogue: 0,0:00:26.92,0:00:28.46,EffectB,,0,0,0,,{\fs110\an5\c&HECE367&\pos(1912,598)\frz346.5\b1}Send?
+Dialogue: 0,0:00:26.92,0:00:27.92,EffectB,,0,0,0,,{\an5\fs110\c&H9D8576&\frz347.7\pos(2083.333,1078.666)}Yes
+Dialogue: 0,0:00:26.92,0:00:28.46,EffectB,,0,0,0,,{\an5\fs110\c&H9D8576&\pos(1541.333,958.666)\frz347.7}No
+Dialogue: 0,0:00:28.46,0:00:29.85,EffectB,,0,0,0,,{\an5\fs110\c&HE3D86A&\frz346.2\pos(1912,616)\b1}Sending…
+Dialogue: 0,0:00:29.85,0:00:30.42,EffectB,,0,0,0,,{\an5\fs110\c&HE5E64D&\frz346.2\pos(1912,616)\b1}Sent
+Dialogue: 0,0:00:58.57,0:01:05.21,4-normal,,0,0,0,,{\fs120\bord0\fax0.45\an4\c&HD8CCC7&\b1\frz7.948\pos(2058,362)}\h\hNothing important,\h\h
+Dialogue: 0,0:00:58.57,0:01:05.21,4-normal,,0,0,0,,{\fs120\bord0\fax0.45\an4\c&HD8CCC7&\b1\frz7.948\pos(2108,452)}\h\hso forget it.\h\h
+Dialogue: 0,0:00:58.57,0:01:05.21,EffectB,,0,0,0,,{\fax0.45\fs120\an1\c&HDADADA&\b1\frz4.717\pos(961.6,182.4)}\h\hNo Subject\h\h
+Dialogue: 0,0:00:59.20,0:01:03.87,EffectB,,0,0,0,,{\frz9\fad(400,400)\fax0.45\fs120\an4\c&HD6CAC3&\b1\pos(2026.667,825.333)}\h\hAnyway, I don't mind meeting up,\h\h
+Dialogue: 0,0:01:00.12,0:01:03.87,EffectB,,0,0,0,,{\frz9\fad(400,400)\fax0.45\fs120\an4\c&HD6CAC3&\b1\pos(2077.333,917.333)}\h\hbut can we do it\h\h
+Dialogue: 0,0:01:01.04,0:01:03.87,EffectB,,0,0,0,,{\frz9\fad(400,400)\fax0.45\fs120\an4\c&HD6CAC3&\b1\pos(2122.667,1004)}\h\has early as possible?\h\h
+Dialogue: 0,0:01:03.74,0:01:05.21,EffectB,,0,0,0,,{\fs120\fax0.3\an5\c&HF8FA33&\b1\frz5.946\pos(2021.333,1092)}\h\hSending…\h\h
+Dialogue: 0,0:12:22.63,0:12:27.03,Effect,,0,0,0,,{\bord10\fad(2000,0)\an5\fs200\shad0\b1\c&H600DF1&\pos(2840,540)}Classroom {\c&HFFFFFF&}of {\c&H600CEB&}the {\c&HFFFFFF&}Elite
+Dialogue: 0,0:12:22.63,0:12:27.03,Effect,,0,0,0,,{\bord10\fad(2000,0)\an5\fs200\shad0\b1\c&HFFFFFF&\pos(2840,1360)}3rd Season
+Dialogue: 0,0:19:43.78,0:19:46.03,EffectB,,0,0,0,,{\fs120\frz20.5\an5\b1\move(2000,480,2000,495)\c&HCBB7B6&}Ayanokouji has feelings for Karuizawa
+Dialogue: 0,0:19:46.03,0:19:48.29,EffectB,,0,0,0,,{\fs120\an5\fax-0.3\b1\c&HAA9493&\frz354.8\move(1946.667,821.333,1946.667,841.333)}\h\hHondou only likes fat girls\h\h
+Dialogue: 0,0:19:48.30,0:19:50.54,EffectB,,0,0,0,,{\fs120\frz12.8\move(1900,910,1900,930)\fax0.1\b1\c&H9C8A89&}\h\hShinohara was a prostitute at her old school\h\h
+Dialogue: 0,0:19:50.54,0:19:52.79,EffectB,,0,0,0,,{\fs120\an5\b1\c&HB4A09E&\frz0.4415\move(2104,821.333,2104,841.333)}Satou actually hates Onodera
+Dialogue: 0,0:00:41.45,0:00:44.73,DefaultB,,0,0,0,,"I want to meet up and talk after school today."
+Dialogue: 0,0:00:45.03,0:00:47.85,DefaultB,,0,0,0,,"Anyway, why did you call me?"
+Dialogue: 0,0:00:48.11,0:00:50.68,DefaultB,,0,0,0,,Do you, like, not know what day it is?
+Dialogue: 0,0:00:54.15,0:00:58.39,DefaultB,,0,0,0,,"Nothing important, so forget it."
+Dialogue: 0,0:00:59.14,0:01:03.33,DefaultB,,0,0,0,,"Anyway, I don't mind meeting up,\Nbut can we do it as early as possible?"
+Dialogue: 0,0:02:49.73,0:02:51.27,DefaultB,,0,0,0,,Hey, Ayanokouji!
+Dialogue: 0,0:02:51.50,0:02:53.77,DefaultB,,0,0,0,,Did anyone give you chocolate?!
+Dialogue: 0,0:02:53.91,0:02:54.62,DefaultB,,0,0,0,,Chocolates?
+Dialogue: 0,0:02:54.95,0:02:59.88,DefaultB,,0,0,0,,Let me translate. He's asking\Nif Horikita gave you any.
+Dialogue: 0,0:03:00.28,0:03:02.70,DefaultB,,0,0,0,,Shut it! This ain't about Suzune!
+Dialogue: 0,0:03:03.41,0:03:05.49,DefaultB,,0,0,0,,Well? Did anyone?
+Dialogue: 0,0:03:06.37,0:03:09.45,DefaultB,,0,0,0,,No. And no one will.
+Dialogue: 0,0:03:11.48,0:03:12.76,DefaultB,,0,0,0,,For real?
+Dialogue: 0,0:03:12.93,0:03:13.59,DefaultB,,0,0,0,,Yeah.
+Dialogue: 0,0:03:14.92,0:03:18.77,DefaultB,,0,0,0,,Right, makes sense. Not like you'd get any.
+Dialogue: 0,0:03:20.89,0:03:24.45,DefaultB,,0,0,0,,I don't care for lowly chocolates, myself.
+Dialogue: 0,0:03:24.65,0:03:26.02,DefaultB,,0,0,0,,Cope harder.
+Dialogue: 0,0:03:26.66,0:03:29.95,DefaultB,,0,0,0,,Wait, Sotomura, don't you usually\Ntalk more old-fashioned?
+Dialogue: 0,0:03:30.41,0:03:32.14,DefaultB,,0,0,0,,So you've noticed.
+Dialogue: 0,0:03:32.63,0:03:37.52,DefaultB,,0,0,0,,I convened with my true self while we were\Nmeditating, and now I no longer need…
+Dialogue: 0,0:03:37.53,0:03:38.51,DefaultB,,0,0,0,,Any luck, Hondou?
+Dialogue: 0,0:03:38.62,0:03:40.33,DefaultB,,0,0,0,,Hey, I was talking!
+Dialogue: 0,0:03:40.45,0:03:41.64,DefaultB,,0,0,0,,Zero for me.
+Dialogue: 0,0:03:41.88,0:03:44.09,DefaultB,,0,0,0,,It'd be nice to get even one, you know?
+Dialogue: 0,0:03:44.44,0:03:46.07,DefaultB,,0,0,0,,One from Shinohara, you mean.
+Dialogue: 0,0:03:46.17,0:03:50.37,DefaultB,,0,0,0,,Huh? W-What do you mean? Why bring up Shinohara?!
+Dialogue: 0,0:03:50.72,0:03:53.45,DefaultB,,0,0,0,,Because! You're always chatting her up,
+Dialogue: 0,0:03:53.71,0:03:56.09,DefaultB,,0,0,0,,and she's extra sweet to you.
+Dialogue: 0,0:03:56.19,0:03:58.99,DefaultB,,0,0,0,,I do not chat her up! And I don't care.
+Dialogue: 0,0:03:59.27,0:04:01.59,DefaultB,,0,0,0,,Come on, just admit it already.
+Dialogue: 0,0:04:01.91,0:04:02.65,DefaultB,,0,0,0,,You like her.
+Dialogue: 0,0:04:02.67,0:04:04.37,DefaultB,,0,0,0,,N-No, I don't!
+Dialogue: 0,0:04:04.45,0:04:09.07,DefaultB,,0,0,0,,Wait, I know! Girls are shy. They need to\Nwork up the nerve to hand out chocolates.
+Dialogue: 0,0:04:09.14,0:04:09.77,DefaultB,,0,0,0,,Could be!
+Dialogue: 0,0:04:09.92,0:04:12.34,DefaultB,,0,0,0,,So we might still have a chance!
+Dialogue: 0,0:04:13.65,0:04:14.00,DefaultB,,0,0,0,,Oops!
+Dialogue: 0,0:04:16.36,0:04:17.66,DefaultB,,0,0,0,,Good morning, everyone.
+Dialogue: 0,0:04:20.77,0:04:22.17,DefaultB,,0,0,0,,No way…
+Dialogue: 0,0:04:22.45,0:04:25.57,DefaultB,,0,0,0,,So much for the "too shy" theory, then…
+Dialogue: 0,0:04:25.86,0:04:29.38,DefaultB,,0,0,0,,The second he splits with Karuizawa,\Nhe gets flooded like this?
+Dialogue: 0,0:04:33.75,0:04:34.41,DefaultB,,0,0,0,,What is it?
+Dialogue: 0,0:04:35.02,0:04:37.59,DefaultB,,0,0,0,,How have things been with Kushida lately?
+Dialogue: 0,0:04:38.06,0:04:38.99,DefaultB,,0,0,0,,In what way?
+Dialogue: 0,0:04:39.60,0:04:41.66,DefaultB,,0,0,0,,I'm asking if you're getting along.
+Dialogue: 0,0:04:42.20,0:04:43.20,DefaultB,,0,0,0,,It's hard to say.
+Dialogue: 0,0:04:43.91,0:04:46.62,DefaultB,,0,0,0,,I'm doing my best to improve our relations.
+Dialogue: 0,0:04:47.43,0:04:49.08,DefaultB,,0,0,0,,Are you offering to help?
+Dialogue: 0,0:04:49.98,0:04:51.41,DefaultB,,0,0,0,,Just asking.
+Dialogue: 0,0:04:51.71,0:04:52.71,DefaultB,,0,0,0,,As I thought.
+Dialogue: 0,0:04:53.25,0:04:53.98,DefaultB,,0,0,0,,In any case…
+Dialogue: 0,0:04:54.86,0:04:57.74,DefaultB,,0,0,0,,There has been a gradual change in Kushida.
+Dialogue: 0,0:04:58.38,0:05:01.91,DefaultB,,0,0,0,,I'm meeting her for tea at the\NKeyaki Mall after school today.
+Dialogue: 0,0:05:02.51,0:05:05.06,DefaultB,,0,0,0,,Before, she'd have refused without a thought.
+Dialogue: 0,0:05:05.55,0:05:06.47,DefaultB,,0,0,0,,I see.
+Dialogue: 0,0:05:07.27,0:05:09.56,DefaultB,,0,0,0,,We'll reach an understanding if we talk.
+Dialogue: 0,0:05:10.61,0:05:11.81,DefaultB,,0,0,0,,Good for you.
+Dialogue: 0,0:05:11.99,0:05:13.56,DefaultB,,0,0,0,,There's that tone again.
+Dialogue: 0,0:05:13.88,0:05:15.11,DefaultB,,0,0,0,,No concern of yours?
+Dialogue: 0,0:05:17.49,0:05:18.57,DefaultB,,0,0,0,,Suzune.
+Dialogue: 0,0:05:19.45,0:05:20.25,DefaultB,,0,0,0,,What is it?
+Dialogue: 0,0:05:20.94,0:05:22.43,DefaultB,,0,0,0,,I, uh…
+Dialogue: 0,0:05:22.78,0:05:26.49,DefaultB,,0,0,0,,When's our next tutoring session?
+Dialogue: 0,0:05:27.05,0:05:29.56,DefaultB,,0,0,0,,How unusual for you to take the initiative.
+Dialogue: 0,0:05:29.90,0:05:33.13,DefaultB,,0,0,0,,Well, you know. I don't wanna get kicked out.
+Dialogue: 0,0:05:33.49,0:05:35.66,DefaultB,,0,0,0,,I could even do today, if you…
+Dialogue: 0,0:05:35.68,0:05:36.26,DefaultB,,0,0,0,,No.
+Dialogue: 0,0:05:36.99,0:05:39.79,DefaultB,,0,0,0,,We'll have time after club activities go on break.
+Dialogue: 0,0:05:41.79,0:05:42.86,DefaultB,,0,0,0,,Guess you're right…
+Dialogue: 0,0:05:54.48,0:05:58.70,DefaultB,,0,0,0,,Karuizawa's report says Ichinose\Nwas absent again today.
+Dialogue: 0,0:06:09.51,0:06:11.34,DefaultB,,0,0,0,,Well, look who it is.
+Dialogue: 0,0:06:11.72,0:06:14.61,DefaultB,,0,0,0,,Isn't it a little late for first-years to be out?
+Dialogue: 0,0:06:20.13,0:06:21.12,DefaultB,,0,0,0,,Move it.
+Dialogue: 0,0:06:21.52,0:06:24.56,DefaultB,,0,0,0,,You know, I'm a bit fond of guys like you.
+Dialogue: 0,0:06:25.35,0:06:28.45,DefaultB,,0,0,0,,No room for them on my council, though.
+Dialogue: 0,0:06:34.87,0:06:38.77,DefaultB,,0,0,0,,Well, Horikita, let's cut right to the chase.
+Dialogue: 0,0:06:38.88,0:06:41.50,DefaultB,,0,0,0,,We're discussing it with an underclassman here?
+Dialogue: 0,0:06:43.56,0:06:45.26,DefaultB,,0,0,0,,I don't see why not.
+Dialogue: 0,0:06:45.80,0:06:49.63,DefaultB,,0,0,0,,The thing is, I'd like you to withdraw\Nfrom the exam tomorrow.
+Dialogue: 0,0:06:49.92,0:06:52.48,DefaultB,,0,0,0,,An absurd request, which goes without saying.
+Dialogue: 0,0:06:53.19,0:06:56.47,DefaultB,,0,0,0,,You have no idea what I have in store.
+Dialogue: 0,0:06:56.64,0:07:02.45,DefaultB,,0,0,0,,For that matter, there isn't a single\Nstudent at this school who does.
+Dialogue: 0,0:07:03.16,0:07:05.91,DefaultB,,0,0,0,,Not even your little favorites.
+Dialogue: 0,0:07:06.99,0:07:11.47,DefaultB,,0,0,0,,Oh, right, you've got one in the\Nsame group as this gentleman here.
+Dialogue: 0,0:07:12.13,0:07:14.47,DefaultB,,0,0,0,,Ayanokouji Kiyotaka.
+Dialogue: 0,0:07:14.64,0:07:15.32,DefaultB,,0,0,0,,Huh?
+Dialogue: 0,0:07:18.40,0:07:21.37,DefaultB,,0,0,0,,The one Horikita Manabu values above all the rest.
+Dialogue: 0,0:07:22.04,0:07:27.17,DefaultB,,0,0,0,,Wasn't he involved in Ryuuen getting disqualified?
+Dialogue: 0,0:07:28.76,0:07:30.67,DefaultB,,0,0,0,,Am I just overthinking this?
+Dialogue: 0,0:07:31.63,0:07:33.98,DefaultB,,0,0,0,,It doesn't seem like there's much to him.
+Dialogue: 0,0:07:41.60,0:07:43.67,DefaultB,,0,0,0,,Ugh, I'm freezing!
+Dialogue: 0,0:07:43.99,0:07:47.07,DefaultB,,0,0,0,,What do we have to meet out here for?
+Dialogue: 0,0:07:47.40,0:07:49.30,DefaultB,,0,0,0,,There's gotta be someplace warmer!
+Dialogue: 0,0:07:52.93,0:07:53.93,DefaultB,,0,0,0,,Karuizawa?
+Dialogue: 0,0:07:54.62,0:07:57.12,DefaultB,,0,0,0,,It's not like we can just meet in the lobby.
+Dialogue: 0,0:07:57.50,0:08:01.25,DefaultB,,0,0,0,,Sure, you dumped Hirata, but\Nit might get weird rumors going.
+Dialogue: 0,0:08:01.88,0:08:03.63,DefaultB,,0,0,0,,I don't think you want that.
+Dialogue: 0,0:08:04.10,0:08:05.25,DefaultB,,0,0,0,,Well, no.
+Dialogue: 0,0:08:05.81,0:08:08.59,DefaultB,,0,0,0,,But like, isn't meeting in secret more suspicious?
+Dialogue: 0,0:08:09.15,0:08:12.41,DefaultB,,0,0,0,,I mean, that's what'll get rumors\Ngoing, if someone sees.
+Dialogue: 0,0:08:12.90,0:08:14.07,DefaultB,,0,0,0,,Don't worry about it.
+Dialogue: 0,0:08:14.46,0:08:18.07,DefaultB,,0,0,0,,It's like, we're kinda being\Ncautious, but kinda not.
+Dialogue: 0,0:08:18.31,0:08:19.45,DefaultB,,0,0,0,,But, whatever.
+Dialogue: 0,0:08:19.63,0:08:23.73,DefaultB,,0,0,0,,I'm gonna like, freeze to death, though!\NCan't summer come back already?!
+Dialogue: 0,0:08:23.90,0:08:27.62,DefaultB,,0,0,0,,Won't you just be wishing for winter\Nonce it's summer again?
+Dialogue: 0,0:08:28.79,0:08:30.95,DefaultB,,0,0,0,,That's my right as a girl.
+Dialogue: 0,0:08:31.70,0:08:33.35,DefaultB,,0,0,0,,What are they talking about?
+Dialogue: 0,0:08:33.95,0:08:38.42,DefaultB,,0,0,0,,Karuizawa's the one who called\NAyanokouji here in secret?
+Dialogue: 0,0:08:39.47,0:08:43.51,DefaultB,,0,0,0,,So? What did you need from me, today of all days?
+Dialogue: 0,0:08:44.02,0:08:46.29,DefaultB,,0,0,0,,It didn't have to be today, I guess.
+Dialogue: 0,0:08:46.61,0:08:47.88,DefaultB,,0,0,0,,Wait, really?
+Dialogue: 0,0:08:48.74,0:08:52.73,DefaultB,,0,0,0,,Well, excuse me for thinking that\Nyou just had to see me today.
+Dialogue: 0,0:08:53.59,0:08:57.72,DefaultB,,0,0,0,,Well, there's just something I wanted\Nto check on sooner rather than later.
+Dialogue: 0,0:08:58.77,0:09:00.19,DefaultB,,0,0,0,,Huh…
+Dialogue: 0,0:09:01.02,0:09:03.59,DefaultB,,0,0,0,,Do you recognize this number?
+Dialogue: 0,0:09:06.88,0:09:08.87,DefaultB,,0,0,0,,Huh, who could it be?
+Dialogue: 0,0:09:11.00,0:09:13.54,DefaultB,,0,0,0,,No one in my contacts, anyway.
+Dialogue: 0,0:09:13.85,0:09:16.04,DefaultB,,0,0,0,,Why don't you just call them back?
+Dialogue: 0,0:09:16.28,0:09:19.81,DefaultB,,0,0,0,,I tried several times, but it didn't go through.
+Dialogue: 0,0:09:20.21,0:09:22.89,DefaultB,,0,0,0,,Well, if it's important, I can try and find out.
+Dialogue: 0,0:09:23.18,0:09:26.65,DefaultB,,0,0,0,,Yeah. That's what I wanted to ask.
+Dialogue: 0,0:09:26.99,0:09:29.77,DefaultB,,0,0,0,,Careful, though. Don't get hasty.
+Dialogue: 0,0:09:29.98,0:09:31.34,DefaultB,,0,0,0,,Roger that!
+Dialogue: 0,0:09:32.45,0:09:34.20,DefaultB,,0,0,0,,Is that all?
+Dialogue: 0,0:09:34.54,0:09:35.78,DefaultB,,0,0,0,,Well, actually…
+Dialogue: 0,0:09:37.20,0:09:38.41,DefaultB,,0,0,0,,What's up?
+Dialogue: 0,0:09:38.93,0:09:41.58,DefaultB,,0,0,0,,Are you ready for final exams?
+Dialogue: 0,0:09:41.90,0:09:43.96,DefaultB,,0,0,0,,It should be the hardest yet.
+Dialogue: 0,0:09:44.20,0:09:45.93,DefaultB,,0,0,0,,Wait, seriously?
+Dialogue: 0,0:09:46.35,0:09:48.92,DefaultB,,0,0,0,,Hey, can't you help me study or something?
+Dialogue: 0,0:09:51.35,0:09:52.32,DefaultB,,0,0,0,,Is that a no?
+Dialogue: 0,0:09:52.93,0:09:56.39,DefaultB,,0,0,0,,Well, you can't exactly join our study group.
+Dialogue: 0,0:09:57.04,0:09:59.85,DefaultB,,0,0,0,,It'd have to be at night. Is that okay?
+Dialogue: 0,0:10:00.22,0:10:02.54,DefaultB,,0,0,0,,Duh, it's better than getting expelled.
+Dialogue: 0,0:10:02.73,0:10:06.01,DefaultB,,0,0,0,,Yeah, okay. We'll make plans later.
+Dialogue: 0,0:10:06.98,0:10:08.19,DefaultB,,0,0,0,,I owe you one!
+Dialogue: 0,0:10:08.29,0:10:10.02,DefaultB,,0,0,0,,Yeah. See you.
+Dialogue: 0,0:10:10.02,0:10:11.54,DefaultB,,0,0,0,,Hey, wait a sec!
+Dialogue: 0,0:10:12.40,0:10:13.38,DefaultB,,0,0,0,,Um, so…
+Dialogue: 0,0:10:14.60,0:10:17.17,DefaultB,,0,0,0,,Hey, wanna try answering a riddle?
+Dialogue: 0,0:10:17.45,0:10:18.48,DefaultB,,0,0,0,,A riddle?
+Dialogue: 0,0:10:18.88,0:10:21.18,DefaultB,,0,0,0,,What day is it today?
+Dialogue: 0,0:10:23.38,0:10:28.17,DefaultB,,0,0,0,,This is so easy, it feels like a trick question.
+Dialogue: 0,0:10:29.51,0:10:32.51,DefaultB,,0,0,0,,Don't overthink it, just answer already.
+Dialogue: 0,0:10:33.09,0:10:35.21,DefaultB,,0,0,0,,- Valenti…\N- Yup, right answer.
+Dialogue: 0,0:10:35.62,0:10:37.26,DefaultB,,0,0,0,,This is for me?
+Dialogue: 0,0:10:37.42,0:10:41.09,DefaultB,,0,0,0,,I mean, it was supposed to be\Nfor Yousuke, originally.
+Dialogue: 0,0:10:41.67,0:10:43.62,DefaultB,,0,0,0,,I just ended up not needing it.
+Dialogue: 0,0:10:44.09,0:10:46.60,DefaultB,,0,0,0,,This was for Hirata, huh.
+Dialogue: 0,0:10:46.82,0:10:48.61,DefaultB,,0,0,0,,Got a problem with that?
+Dialogue: 0,0:10:48.64,0:10:54.34,DefaultB,,0,0,0,,No, I was just thinking you prepared for\NValentine's Day pretty far in advance.
+Dialogue: 0,0:10:54.42,0:10:57.11,DefaultB,,0,0,0,,I-I'm always prepared!
+Dialogue: 0,0:10:57.90,0:11:03.26,DefaultB,,0,0,0,,And breakup or not, you never know if\Nit might come in handy, you know?
+Dialogue: 0,0:11:04.09,0:11:06.06,DefaultB,,0,0,0,,Oh, I see now.
+Dialogue: 0,0:11:06.24,0:11:10.56,DefaultB,,0,0,0,,Well, I wouldn't expect you to know,\Nsince you have no romantic experience.
+Dialogue: 0,0:11:11.35,0:11:12.52,DefaultB,,0,0,0,,Sure, yeah.
+Dialogue: 0,0:11:12.86,0:11:17.61,DefaultB,,0,0,0,,I actually thought you chose today because\Nyou thought I might give you something.
+Dialogue: 0,0:11:17.90,0:11:21.26,DefaultB,,0,0,0,,Sorry. It didn't even occur to me.
+Dialogue: 0,0:11:21.58,0:11:24.51,DefaultB,,0,0,0,,Hey, did you get anything from any other girls?
+Dialogue: 0,0:11:24.84,0:11:26.47,DefaultB,,0,0,0,,No, nothing.
+Dialogue: 0,0:11:26.70,0:11:27.93,DefaultB,,0,0,0,,Zero, huh?
+Dialogue: 0,0:11:28.33,0:11:31.00,DefaultB,,0,0,0,,Too bad! But you're a zero score kind of guy.
+Dialogue: 0,0:11:31.56,0:11:32.82,DefaultB,,0,0,0,,I guess.
+Dialogue: 0,0:11:33.12,0:11:37.28,DefaultB,,0,0,0,,Do you still want me to have this?\NMy score won't be zero anymore.
+Dialogue: 0,0:11:37.37,0:11:39.79,DefaultB,,0,0,0,,Yeah, I feel super sorry for you,
+Dialogue: 0,0:11:39.89,0:11:42.67,DefaultB,,0,0,0,,so I just had to give you some emergency aid.
+Dialogue: 0,0:11:43.08,0:11:46.96,DefaultB,,0,0,0,,Oh, and don't forget to give me\Ntwice as much in return.
+Dialogue: 0,0:11:47.05,0:11:48.92,DefaultB,,0,0,0,,Is that how it works?
+Dialogue: 0,0:11:49.38,0:11:51.49,DefaultB,,0,0,0,,That's how it's always worked.
+Dialogue: 0,0:11:52.01,0:11:54.07,DefaultB,,0,0,0,,Valentine's chocolates…
+Dialogue: 0,0:11:54.69,0:11:59.01,DefaultB,,0,0,0,,If it's just a romance thing, I guess\Nthere's nothing that big going on.
+Dialogue: 0,0:11:59.40,0:12:00.45,DefaultB,,0,0,0,,No, wait…
+Dialogue: 0,0:12:04.97,0:12:06.14,DefaultB,,0,0,0,,Hey, by the way.
+Dialogue: 0,0:12:12.14,0:12:14.88,DefaultB,,0,0,0,,N-Never mind! See you around.
+Dialogue: 0,0:12:15.21,0:12:16.52,DefaultB,,0,0,0,,Hey!
+Dialogue: 0,0:12:17.26,0:12:18.74,DefaultB,,0,0,0,,What's up, you two?
+Dialogue: 0,0:12:30.24,0:12:32.62,DefaultB,,0,0,0,,Uh, who is that?
+Dialogue: 0,0:12:32.71,0:12:37.84,DefaultB,,0,0,0,,It's Hashimoto from Class A.\NHe was in my training camp group.
+Dialogue: 0,0:12:38.42,0:12:40.89,DefaultB,,0,0,0,,Funny place for a rendezvous, no?
+Dialogue: 0,0:12:40.97,0:12:43.81,DefaultB,,0,0,0,,You're really something, Ayanokouji.
+Dialogue: 0,0:12:44.17,0:12:46.05,DefaultB,,0,0,0,,Rendezvous? We were just…
+Dialogue: 0,0:12:46.15,0:12:49.46,DefaultB,,0,0,0,,No need to hide it. It's Valentine's Day!
+Dialogue: 0,0:12:50.48,0:12:53.10,DefaultB,,0,0,0,,We're not meeting because it's Valentine's Day.
+Dialogue: 0,0:12:53.31,0:12:56.37,DefaultB,,0,0,0,,Oh, really? Then what's with the chocolates?
+Dialogue: 0,0:12:57.65,0:13:02.78,DefaultB,,0,0,0,,I was just on my way to the library,\Nand Karuizawa called me over.
+Dialogue: 0,0:13:03.49,0:13:06.16,DefaultB,,0,0,0,,Whatever. Same difference.
+Dialogue: 0,0:13:06.70,0:13:10.83,DefaultB,,0,0,0,,I'm not sure what you mean. Is there a problem?
+Dialogue: 0,0:13:11.37,0:13:13.05,DefaultB,,0,0,0,,You gotta admit it's weird,
+Dialogue: 0,0:13:13.42,0:13:16.29,DefaultB,,0,0,0,,considering Karuizawa's ex\Nis Hirata, of all people.
+Dialogue: 0,0:13:16.75,0:13:22.92,DefaultB,,0,0,0,,I find it interesting that she'd\Ndump Hirata just to go after you.
+Dialogue: 0,0:13:23.46,0:13:27.72,DefaultB,,0,0,0,,Oh, sorry, my bad. You've got the wrong idea.
+Dialogue: 0,0:13:28.05,0:13:29.01,DefaultB,,0,0,0,,The wrong idea?
+Dialogue: 0,0:13:29.34,0:13:35.77,DefaultB,,0,0,0,,Yeah. I was originally gonna give those to Hirata,\Nand like, it'd be a waste to just throw them out.
+Dialogue: 0,0:13:36.02,0:13:39.19,DefaultB,,0,0,0,,So I just picked Ayanokouji at random.
+Dialogue: 0,0:13:39.49,0:13:42.98,DefaultB,,0,0,0,,That looked a little too intimate to be random!
+Dialogue: 0,0:13:43.29,0:13:45.22,DefaultB,,0,0,0,,Sorry, but I'm not buying it.
+Dialogue: 0,0:13:45.57,0:13:49.32,DefaultB,,0,0,0,,What? You can't just pop up\Nand start spewing nonsense!
+Dialogue: 0,0:13:49.41,0:13:51.01,DefaultB,,0,0,0,,What's your damage, anyway?
+Dialogue: 0,0:13:51.09,0:13:54.21,DefaultB,,0,0,0,,I just want the truth, that's all.
+Dialogue: 0,0:13:54.83,0:13:58.00,DefaultB,,0,0,0,,Listen, why don't we tell him?
+Dialogue: 0,0:13:58.08,0:14:02.31,DefaultB,,0,0,0,,Trying to be secretive right now\Nmight lead to more trouble later.
+Dialogue: 0,0:14:02.93,0:14:06.71,DefaultB,,0,0,0,,It'd be worse if people thought\Nwe were a couple, right?
+Dialogue: 0,0:14:09.05,0:14:12.52,DefaultB,,0,0,0,,On one condition. Don't you go\Nspreading this around, hear me?
+Dialogue: 0,0:14:12.64,0:14:13.64,DefaultB,,0,0,0,,You got it.
+Dialogue: 0,0:14:14.35,0:14:17.57,DefaultB,,0,0,0,,Ayanokouji is just the messenger here.
+Dialogue: 0,0:14:17.85,0:14:20.75,DefaultB,,0,0,0,,He's passing those on to the person I really like.
+Dialogue: 0,0:14:21.09,0:14:24.19,DefaultB,,0,0,0,,So, what, Ayanokouji's playing matchmaker?
+Dialogue: 0,0:14:24.36,0:14:26.94,DefaultB,,0,0,0,,Exactly. Clear enough?
+Dialogue: 0,0:14:27.15,0:14:29.73,DefaultB,,0,0,0,,Then who is that chocolate actually meant for?
+Dialogue: 0,0:14:29.81,0:14:33.46,DefaultB,,0,0,0,,What, you really think I'd tell\Nsome guy I just met?
+Dialogue: 0,0:14:33.54,0:14:34.51,DefaultB,,0,0,0,,Are you slow?
+Dialogue: 0,0:14:34.83,0:14:37.79,DefaultB,,0,0,0,,Hey, that's… fair enough, I guess.
+Dialogue: 0,0:14:37.99,0:14:40.12,DefaultB,,0,0,0,,Seriously, give me a break.
+Dialogue: 0,0:14:41.96,0:14:44.50,DefaultB,,0,0,0,,Seems like I jumped to conclusions.
+Dialogue: 0,0:14:45.30,0:14:48.51,DefaultB,,0,0,0,,I really thought something\Nwas going on between you two.
+Dialogue: 0,0:14:48.59,0:14:52.60,DefaultB,,0,0,0,,Why are you sticking your nose\Nwhere it doesn't belong anyway?
+Dialogue: 0,0:14:54.45,0:14:59.02,DefaultB,,0,0,0,,Well, I'm afraid it does belong, so to speak.
+Dialogue: 0,0:14:59.10,0:15:00.31,DefaultB,,0,0,0,,What do you want?
+Dialogue: 0,0:15:02.44,0:15:08.15,DefaultB,,0,0,0,,I've been into you for a while now.\NGo out with me, Karuizawa.
+Dialogue: 0,0:15:08.69,0:15:09.53,DefaultB,,0,0,0,,Huh?
+Dialogue: 0,0:15:10.03,0:15:12.87,DefaultB,,0,0,0,,I'm not sure who you've\Ngot your eyes on right now,
+Dialogue: 0,0:15:13.18,0:15:15.74,DefaultB,,0,0,0,,but they don't know how you feel yet, right?
+Dialogue: 0,0:15:16.66,0:15:20.83,DefaultB,,0,0,0,,What's your problem? You really\Nthink this is gonna make me say yes?
+Dialogue: 0,0:15:21.21,0:15:25.50,DefaultB,,0,0,0,,Don't you know that unpredictability\Nis what makes love so exciting?
+Dialogue: 0,0:15:25.80,0:15:27.96,DefaultB,,0,0,0,,Alright, I'll just be going.
+Dialogue: 0,0:15:28.52,0:15:32.01,DefaultB,,0,0,0,,- Wha… Hey!\N- Huh? Wait, I'm going home, too!
+Dialogue: 0,0:15:33.51,0:15:34.95,DefaultB,,0,0,0,,So cold…
+Dialogue: 0,0:15:35.10,0:15:36.56,DefaultB,,0,0,0,,What a scumbag.
+Dialogue: 0,0:15:38.21,0:15:42.40,DefaultB,,0,0,0,,Sorry about the timing there, Ayanokouji.
+Dialogue: 0,0:15:42.77,0:15:43.98,DefaultB,,0,0,0,,I don't really care.
+Dialogue: 0,0:15:44.52,0:15:49.26,DefaultB,,0,0,0,,I've got things I want to ask you,\Nso let me get your number real quick.
+Dialogue: 0,0:15:50.59,0:15:51.42,DefaultB,,0,0,0,,Fine.
+Dialogue: 0,0:15:56.49,0:16:01.12,DefaultB,,0,0,0,,Thanks, man. I guess that's it for now.
+Dialogue: 0,0:16:02.01,0:16:03.88,DefaultB,,0,0,0,,See ya, Ayanokouji.
+Dialogue: 0,0:16:04.38,0:16:05.21,DefaultB,,0,0,0,,Sure.
+Dialogue: 0,0:16:12.50,0:16:15.36,DefaultB,,0,0,0,,How'd I end up with five of these?
+Dialogue: 0,0:16:18.76,0:16:20.04,DefaultB,,0,0,0,,It's about time.
+Dialogue: 0,0:16:41.37,0:16:42.20,DefaultB,,0,0,0,,Yes?
+Dialogue: 0,0:16:42.50,0:16:45.17,DefaultB,,0,0,0,,It's me, Ichinose. It's Ayanokouji.
+Dialogue: 0,0:16:45.83,0:16:48.84,DefaultB,,0,0,0,,Ayanokouji? But why…
+Dialogue: 0,0:16:49.92,0:16:52.65,DefaultB,,0,0,0,,That sounds terrible. Do you have a cold?
+Dialogue: 0,0:16:53.01,0:16:56.58,DefaultB,,0,0,0,,Yes, so it's not a great day for visitors…
+Dialogue: 0,0:16:57.18,0:17:00.18,DefaultB,,0,0,0,,I figured you weren't eating properly.
+Dialogue: 0,0:17:00.70,0:17:02.86,DefaultB,,0,0,0,,Think you can stomach some porridge?
+Dialogue: 0,0:17:03.10,0:17:04.10,DefaultB,,0,0,0,,But…
+Dialogue: 0,0:17:04.60,0:17:09.65,DefaultB,,0,0,0,,I won't be good if someone sees me here.\NPlease at least take the food.
+Dialogue: 0,0:17:10.82,0:17:11.97,DefaultB,,0,0,0,,Give me a second.
+Dialogue: 0,0:17:15.28,0:17:18.91,DefaultB,,0,0,0,,You're being kind of pushy, Ayanokouji.
+Dialogue: 0,0:17:19.50,0:17:21.95,DefaultB,,0,0,0,,Sorry. Here.
+Dialogue: 0,0:17:22.50,0:17:24.21,DefaultB,,0,0,0,,Oh, thanks…
+Dialogue: 0,0:17:27.38,0:17:28.33,DefaultB,,0,0,0,,Sorry.
+Dialogue: 0,0:17:28.42,0:17:29.51,DefaultB,,0,0,0,,Are you alright?
+Dialogue: 0,0:17:29.78,0:17:34.34,DefaultB,,0,0,0,,Yeah. Do you want to\Ncome in for a minute?
+Dialogue: 0,0:17:39.93,0:17:41.13,DefaultB,,0,0,0,,Feeling better?
+Dialogue: 0,0:17:41.68,0:17:44.35,DefaultB,,0,0,0,,Thanks, I'm okay now.
+Dialogue: 0,0:17:44.93,0:17:47.94,DefaultB,,0,0,0,,You could have called me, you know.
+Dialogue: 0,0:17:48.40,0:17:52.86,DefaultB,,0,0,0,,I wanted to talk to you in person.\NSorry for coming at a bad time.
+Dialogue: 0,0:17:54.07,0:17:55.44,DefaultB,,0,0,0,,Did you see a doctor?
+Dialogue: 0,0:17:55.53,0:17:57.66,DefaultB,,0,0,0,,Yeah, they said it's a cold.
+Dialogue: 0,0:17:57.78,0:17:58.81,DefaultB,,0,0,0,,I see.
+Dialogue: 0,0:17:59.53,0:18:03.12,DefaultB,,0,0,0,,Sorry to make you mask up.
+Dialogue: 0,0:18:04.16,0:18:07.00,DefaultB,,0,0,0,,I can't risk you catching my cold.
+Dialogue: 0,0:18:08.29,0:18:10.60,DefaultB,,0,0,0,,I'm feeling better physically.
+Dialogue: 0,0:18:10.85,0:18:15.82,DefaultB,,0,0,0,,Right now, it's mostly the hunger and\Nsleeping too much that's getting to me.
+Dialogue: 0,0:18:17.09,0:18:20.43,DefaultB,,0,0,0,,Is this the porridge? Did you make this?
+Dialogue: 0,0:18:20.62,0:18:21.52,DefaultB,,0,0,0,,Yeah.
+Dialogue: 0,0:18:21.93,0:18:25.68,DefaultB,,0,0,0,,Oh, wow. It's been a while since I've eaten.
+Dialogue: 0,0:18:26.03,0:18:28.25,DefaultB,,0,0,0,,You have to eat properly.
+Dialogue: 0,0:18:28.39,0:18:29.23,DefaultB,,0,0,0,,Yeah…
+Dialogue: 0,0:18:29.81,0:18:32.86,DefaultB,,0,0,0,,I haven't even seen anyone for a while.
+Dialogue: 0,0:18:33.23,0:18:34.53,DefaultB,,0,0,0,,Oh, really?
+Dialogue: 0,0:18:35.36,0:18:39.32,DefaultB,,0,0,0,,I turned away everyone who came to see me.
+Dialogue: 0,0:18:39.57,0:18:43.56,DefaultB,,0,0,0,,Everyone seemed to think I was in a bad mood,
+Dialogue: 0,0:18:43.74,0:18:45.45,DefaultB,,0,0,0,,so they stopped coming.
+Dialogue: 0,0:18:46.52,0:18:50.06,DefaultB,,0,0,0,,You wanted to talk to me in person\Nbecause you were worried that
+Dialogue: 0,0:18:50.14,0:18:54.50,DefaultB,,0,0,0,,I was staying home because of the rumors, right?
+Dialogue: 0,0:18:54.95,0:18:56.09,DefaultB,,0,0,0,,Thank you.
+Dialogue: 0,0:18:57.34,0:19:01.22,DefaultB,,0,0,0,,But I wouldn't let a little thing\Nlike that trap me in here.
+Dialogue: 0,0:19:01.97,0:19:03.30,DefaultB,,0,0,0,,You're tough.
+Dialogue: 0,0:19:04.31,0:19:06.47,DefaultB,,0,0,0,,I wouldn't say tough…
+Dialogue: 0,0:19:07.48,0:19:13.71,DefaultB,,0,0,0,,She puts on a tough front, but the emotional\Nstress has taken a toll on her immune system.
+Dialogue: 0,0:19:17.00,0:19:20.49,DefaultB,,0,0,0,,If you stick around me\Ntoo long, you'll catch it too.
+Dialogue: 0,0:19:21.36,0:19:24.62,DefaultB,,0,0,0,,Sorry for barging in while\Nyou're still recovering.
+Dialogue: 0,0:19:25.03,0:19:28.00,DefaultB,,0,0,0,,No, thank you for coming to see me.
+Dialogue: 0,0:19:28.24,0:19:30.74,DefaultB,,0,0,0,,Sure. Don't push yourself too hard.
+Dialogue: 0,0:19:34.60,0:19:35.64,DefaultB,,0,0,0,,That should do.
+Dialogue: 0,0:19:36.14,0:19:38.48,DefaultB,,0,0,0,,- You're kidding me, right?\N- What is this?
+Dialogue: 0,0:19:38.51,0:19:40.91,DefaultB,,0,0,0,,- Did everyone get it?\N- Who would do this?
+Dialogue: 0,0:19:41.43,0:19:43.11,DefaultB,,0,0,0,,Wait, is this for real?
+Dialogue: 0,0:19:43.30,0:19:43.81,DefaultB,,0,0,0,,This is big news!
+Dialogue: 0,0:19:43.81,0:19:44.24,DefaultB,,0,0,0,,This is big news!
+Dialogue: 0,0:19:44.25,0:19:45.91,DefaultB,,0,0,0,,Wow, I had no idea.
+Dialogue: 0,0:19:45.91,0:19:47.42,DefaultB,,0,0,0,,That's just creepy!
+Dialogue: 0,0:19:47.42,0:19:50.37,DefaultB,,0,0,0,,By the time I got here, it was already spreading…
+Dialogue: 0,0:19:55.43,0:19:56.82,DefaultB,,0,0,0,,This is messed up…
+Dialogue: 0,0:19:57.01,0:20:00.08,DefaultB,,0,0,0,,Satou, I didn't know you hated Onodera.
+Dialogue: 0,0:20:00.11,0:20:01.74,DefaultB,,0,0,0,,I-I don't!
+Dialogue: 0,0:20:01.78,0:20:03.70,DefaultB,,0,0,0,,It's obviously a lie!
+Dialogue: 0,0:20:03.72,0:20:08.29,DefaultB,,0,0,0,,Then you won't mind if I ask Onodera\Nto see if anything sounds familiar.
+Dialogue: 0,0:20:08.35,0:20:09.52,DefaultB,,0,0,0,,No! Stop!
+Dialogue: 0,0:20:09.55,0:20:13.09,DefaultB,,0,0,0,,What's the problem with\Nasking if it's just a lie?
+Dialogue: 0,0:20:13.12,0:20:14.57,DefaultB,,0,0,0,,Yamauchi, that's so mean!
+Dialogue: 0,0:20:14.60,0:20:15.09,DefaultB,,0,0,0,,Shut it!
+Dialogue: 0,0:20:15.11,0:20:16.72,DefaultB,,0,0,0,,That's enough, man!
+Dialogue: 0,0:20:16.74,0:20:19.84,DefaultB,,0,0,0,,All I'm doing is\Ndouble-checking if it's a lie or not.
+Dialogue: 0,0:20:20.43,0:20:21.85,DefaultB,,0,0,0,,Right, Hondou?
+Dialogue: 0,0:20:22.51,0:20:24.16,DefaultB,,0,0,0,,Is it true?
+Dialogue: 0,0:20:24.99,0:20:27.10,DefaultB,,0,0,0,,Hey! Ayanokouji!
+Dialogue: 0,0:20:27.39,0:20:30.17,DefaultB,,0,0,0,,I heard you have a thing for Karuizawa.
+Dialogue: 0,0:20:30.41,0:20:31.33,DefaultB,,0,0,0,,Nope.
+Dialogue: 0,0:20:31.59,0:20:35.31,DefaultB,,0,0,0,,What, you don't? That's no fun.
+Dialogue: 0,0:20:37.32,0:20:40.06,DefaultB,,0,0,0,,Some terrible rumors have been posted on the BBS.
+Dialogue: 0,0:20:40.60,0:20:41.98,DefaultB,,0,0,0,,You're a target, too.
+Dialogue: 0,0:20:42.52,0:20:47.24,DefaultB,,0,0,0,,Shinohara, you were a prostitute?!
+Dialogue: 0,0:20:47.27,0:20:48.41,DefaultB,,0,0,0,,I was not!
+Dialogue: 0,0:20:48.43,0:20:50.95,DefaultB,,0,0,0,,Damn it, Yamauchi, give it a rest!
+Dialogue: 0,0:20:50.97,0:20:52.29,DefaultB,,0,0,0,,C'mon, own it.
+Dialogue: 0,0:20:52.35,0:20:55.78,DefaultB,,0,0,0,,You're such an idiot! Taking\Nrandom rumors at face value.
+Dialogue: 0,0:20:55.90,0:20:58.17,DefaultB,,0,0,0,,I bet you're the one who wrote them!
+Dialogue: 0,0:20:58.19,0:21:00.34,DefaultB,,0,0,0,,What?! It wasn't me!
+Dialogue: 0,0:21:00.60,0:21:03.96,DefaultB,,0,0,0,,I'm so fed up with this! Tell me the truth!
+Dialogue: 0,0:21:04.11,0:21:06.52,DefaultB,,0,0,0,,Who the heck wrote all these lies?!
+Dialogue: 0,0:21:06.56,0:21:09.74,DefaultB,,0,0,0,,They say where there's smoke, there's fire.
+Dialogue: 0,0:21:09.76,0:21:10.69,DefaultB,,0,0,0,,Shut up!
+Dialogue: 0,0:21:10.79,0:21:15.64,DefaultB,,0,0,0,,If you get rumors like this written\Nabout you, isn't that your problem?
+Dialogue: 0,0:21:15.75,0:21:20.12,DefaultB,,0,0,0,,Come on, everybody, just own up to it already.
+Dialogue: 0,0:21:20.14,0:21:20.98,DefaultB,,0,0,0,,Yamauchi!
+Dialogue: 0,0:21:21.00,0:21:24.63,DefaultB,,0,0,0,,Hold it! But seriously, that's enough, Yamauchi!
+Dialogue: 0,0:21:24.82,0:21:29.74,DefaultB,,0,0,0,,What? This is our chance to get back\Nat arrogant little Shinohara for once.
+Dialogue: 0,0:21:30.03,0:21:33.42,DefaultB,,0,0,0,,Get back at her? It's all lies!
+Dialogue: 0,0:21:33.82,0:21:35.42,DefaultB,,0,0,0,,You don't know that.
+Dialogue: 0,0:21:35.51,0:21:39.42,DefaultB,,0,0,0,,They say the quiet ones always have a wild side.
+Dialogue: 0,0:21:39.51,0:21:41.10,DefaultB,,0,0,0,,You're full of shit!
+Dialogue: 0,0:21:41.24,0:21:42.86,DefaultB,,0,0,0,,I would never…
+Dialogue: 0,0:21:42.93,0:21:44.61,DefaultB,,0,0,0,,Just stop it.
+Dialogue: 0,0:21:44.68,0:21:47.26,DefaultB,,0,0,0,,You guys are so boring.
+Dialogue: 0,0:21:47.35,0:21:52.78,DefaultB,,0,0,0,,But the part about Satou not liking\NOnodera is true, isn't it?
+Dialogue: 0,0:21:52.87,0:21:56.04,DefaultB,,0,0,0,,W-What? Leave me alone, Miyamoto!
+Dialogue: 0,0:21:56.07,0:22:00.32,DefaultB,,0,0,0,,You know, I've never seen Satou\Nand Onodera hanging out together.
+Dialogue: 0,0:22:00.48,0:22:02.73,DefaultB,,0,0,0,,T-That's just because…
+Dialogue: 0,0:22:03.11,0:22:07.51,DefaultB,,0,0,0,,This is a disaster. And right when\Nwe were finally coming together.
+Comment: 0,0:00:02.00,0:00:11.90,Effect,,0,0,0,,{\fad(1550,0)\fs120\bord0\an5\pos(1920,360)\b1\c&HF2F2F2&}You have a right only to your labor, and not to its fruits.
+Comment: 0,0:00:05.74,0:00:11.90,Effect,,0,0,0,,{\fad(1550,0)\fs120\bord0\an5\pos(2820,1020)\b1\c&HF2F2F2&}Unknown Author, Bhagavad Gita
+Comment: 0,0:12:22.03,0:12:27.03,Effect,,0,0,0,,{\bord10\fad(3000,0)\an5\fs200\shad0\b1\c&H600DF1&\pos(2840,540)}Classroom {\c&HFFFFFF&}of {\c&H600CEB&}the {\c&HFFFFFF&}Elite
+Comment: 0,0:12:22.03,0:12:27.03,Effect,,0,0,0,,{\bord10\fad(3000,0)\an5\fs200\shad0\b1\c&HFFFFFF&\pos(2840,1360)}3rd Season
+Comment: 0,0:00:18.53,0:00:21.95,EffectB,,0,0,0,,{\move(1920,1320,1920,560)\fs140\fr-11}Missed Call
+Comment: 0,0:00:26.96,0:00:28.46,EffectB,,0,0,0,,{\pos(1860,840)\fs120\frz-12\c&HE3D86A&}Send?
+Comment: 0,0:00:26.96,0:00:27.52,EffectB,,0,0,0,,{\pos(2100,1020)\fs120\frz-12\c&HA6958E&}Yes
+Comment: 0,0:00:26.96,0:00:28.46,EffectB,,0,0,0,,{\pos(1560,900)\fs120\frz-12\c&HA6958E&}No
+Comment: 0,0:00:28.46,0:00:29.85,EffectB,,0,0,0,,{\pos(1920,680)\fs120\frz-12\c&HE3D86A&}Sending…
+Comment: 0,0:00:29.85,0:00:30.34,EffectB,,0,0,0,,{\pos(1920,680)\fs120\frz-12\c&HE3D86A&}Sent
+Comment: 0,0:00:58.57,0:01:03.50,EffectB,,0,0,0,,{\pos(2200,580)\frz9\fs120\an1\c&H969696&}Nothing important,\Nso forget it.
+Comment: 0,0:00:58.57,0:01:05.30,EffectB,,0,0,0,,{\pos(1000,200)\frz7\fs120\an1\c&HDADADA&}No Subject
+Comment: 0,0:00:59.16,0:01:03.50,EffectB,,0,0,0,,{\pos(2300,1100)\frz9\fs120\an1\c&H969696&}Anyway, I don't mind meeting up,\Nbut can we do it\Nas early as possible?
+Comment: 0,0:01:03.74,0:01:05.30,EffectB,,0,0,0,,{\pos(2040,1140)\fs120\frz8\c&HE3D86A&}Sending…
+Comment: 0,0:19:43.82,0:19:46.00,EffectB,,0,0,0,,{\fs120\frz20\pos(2000,560)}Ayanokouji has feelings for Karuizawa
+Comment: 0,0:19:46.10,0:19:48.25,EffectB,,0,0,0,,{\fs120\frz-4\pos(2240,880)}Hondou only likes fat girls
+Comment: 0,0:19:48.30,0:19:50.37,EffectB,,0,0,0,,{\fs120\frz12\pos(1900,920)}Shinohara was a prostitute at her old school
+Comment: 0,0:19:50.50,0:19:52.70,EffectB,,0,0,0,,{\fs120\pos(2240,880)}Satou actually hates Onodera

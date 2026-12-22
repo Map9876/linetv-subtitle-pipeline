@@ -1,0 +1,353 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.73,0:00:08.36,5-normal,,0,0,0,,{\pos(1114,200)\fs65\b1\bord0\c&H514E48&}Shinkansen Limited Express Ticket
+Dialogue: 1,0:00:05.73,0:00:08.36,5-normal,,0,0,0,,{\fs70\b1\bord3\c&H514E48&\3c&HFAFCEB&\pos(1134,303)}Maibara to Tokyo
+Dialogue: 0,0:01:36.24,0:01:45.16,5-normal,,0,0,0,,{\pos(960,63)\fs100\b1\bord0\shad4\c&H0E97ED&\4c&HFFFFFF&}Chitose{\c&H000000&\3c&HFFFFFF&} Is in the {\c&HFFB602&}Ramune {\c&H0E97ED&}Bottle
+Dialogue: 0,0:02:24.58,0:02:27.96,5-normal,,0,0,0,,{\fs100\b1\bord3.5\c&H93DCBD&\pos(399,138)\3c&H5E4E4D&}Next Stop: {\c&H71B2FB&}Maibara
+Dialogue: 0,0:03:54.08,0:03:56.84,5-normal,,0,0,0,,{\frz4.707\fax0.1\fs80\b1\bord3\c&H514949&\fad(551,0)\3c&H706BE2&\pos(931.889,365.333)}\h\h\hWaseda University - Literature Dept.\h\h\h
+Dialogue: 0,0:03:54.13,0:03:56.84,5-normal,,0,0,0,,{\fax0.1\fs70\b1\bord3\c&HF3FBF7&\fad(551,0)\3c&H76835A&\pos(944,423)\frz4.595}\h\h\hEntrance Exam Past Papers\h\h\h
+Dialogue: 0,0:05:32.18,0:05:34.56,5-normal,,0,0,0,,{\move(1153,727,995,344,27,2363)\fs65\b1\3c&H775096&\bord3}Sorano\NCoffee
+Dialogue: 0,0:05:32.18,0:05:34.56,5-normal,,0,0,0,,{\move(1028,585,873,192,27,2363)\bord3\fs70\b1\c&H684D4A&\3c&HD6D8E0&}Charcoal Yakiniku\NRyoryo
+Dialogue: 0,0:05:32.18,0:05:34.56,5-normal,,0,0,0,,{\move(1379,353,1238,1,27,2363)\fs75\b1\bord3\shad3\c&H90A8BE&\3c&HD6D8E0&\4c&H855D9E&}Pachinko\NParlor
+Dialogue: 0,0:05:38.56,0:05:40.82,5-normal,,0,0,0,,{\frz349.6\fs65\b1\bord3\c&H3C2B26&\3c&HD7D4CD&\pos(1142.667,766.667)}Marumi Secondhand\NClothing Store
+Dialogue: 0,0:09:28.13,0:09:32.96,5-normal,,0,0,0,,{\fax0.08\fs70\b1\bord3\c&H73516E&\3c&HAF9E8F&\pos(276.333,388.778)\frz354.7}\h\h\hLottery\h\h\h
+Dialogue: 0,0:09:32.96,0:09:35.34,5-normal,,0,0,0,,{\move(524,149,524,320,29,2365)\frz348.4\fax0.1\fs70\b1\bord0\shad3\c&HFFE8E1&\4c&H603F39&}\h\h\hShogakukan\h\h\h
+Dialogue: 0,0:09:35.34,0:09:37.47,5-normal,,0,0,0,,{\frz7.502\fs70\b1\bord0\shad0\c&H5F515B&\4c&H4D3D4A&\pos(1399.4,166.8)}Kanda Used Bookstore
+Dialogue: 0,0:15:26.07,0:15:28.32,5-normal,,0,0,0,,{\frz0\fs70\b1\bord0\c&H1F3B36&\pos(882.6,543.2)}Shinjuku Station
+Dialogue: 0,0:15:26.07,0:15:28.32,5-normal,,0,0,0,,{\frz0\fs70\b1\bord0\c&H5DBFAF&\pos(885.6,541.2)}Shinjuku Station
+Dialogue: 0,0:16:38.72,0:16:40.22,5-normal,,0,0,0,,{\fax-0.1\fs65\b1\bord3\c&HFCF9FB&\pos(1055.364,186.727)\frz348.9\3c&H9C7B57&}\h\h\hIncoming Call from Kura\h\h\h
+Dialogue: 0,0:19:30.48,0:19:39.36,5-normal,,0,0,0,,{\move(997,492,1140,491,23,8865)\fs75\b1\bord0\c&H4C4CA3&}Izakaya
+Dialogue: 0,0:19:39.36,0:19:44.62,5-normal,,0,0,0,,{\move(651,325,638,304,27,5240)\fs70\b1\bord3\c&HAE8EC6&\3c&HFFE7EE&}Karaoke
+Dialogue: 0,0:19:44.62,0:19:46.49,5-normal,,0,0,0,,{\move(1703,310,1325,310,22,1857)\frz4.002\fax-0.05\fs70\b1\bord3\c&H4F82E8&\3c&HEFFAFE&}\h\h\hKabukicho Ichibangai\h\h\h
+Dialogue: 0,0:23:35.76,0:23:40.10,5-normal,,0,0,0,,{\pos(837,812)\fad(500,0)\fs65\blur0\bord3\shad0\c&HFEAE38&\3c&HFFFFFF&\b1}Next Episode
+Dialogue: 0,0:23:35.64,0:23:40.10,6-normal,,0,0,0,,{\pos(1814,1035)\fad(600,0)\fs75\blur0\bord3\shad0\c&HFEAE38&\3c&HFFFFFF&\b1}Reminiscing About a Youthful Night Under a Distant Sky
+Dialogue: 0,0:00:00.98,0:00:03.19,Default,,0,0,0,,Fukui. We have arrived at Fukui.
+Dialogue: 0,0:00:03.19,0:00:05.74,Default,,0,0,0,,Thank you for traveling with us.
+Dialogue: 0,0:00:05.74,0:00:08.36,Default,,0,0,0,,Please transfer here for the Kuzuryu Line.
+Dialogue: 0,0:00:08.36,0:00:10.29,Default,,0,0,0,,Attention, please.
+Dialogue: 0,0:00:10.29,0:00:13.36,Default,,0,0,0,,Please do not board the limited express\Nthrough the reserved-seat cars
+Dialogue: 0,0:00:13.36,0:00:15.50,Default,,0,0,0,,and move to the non-reserved cars,
+Dialogue: 0,0:00:15.50,0:00:19.75,Default,,0,0,0,,as this may inconvenience\Npassengers waiting in line.
+Dialogue: 0,0:02:07.61,0:02:09.69,Default,,0,0,0,,When the colors eventually fade,
+Dialogue: 0,0:02:09.69,0:02:13.20,Default,,0,0,0,,will I look back on this moment\Nwith longing?
+Dialogue: 0,0:02:13.99,0:02:16.41,Default,,0,0,0,,Clack-clack, rumble-rumble.
+Dialogue: 0,0:02:16.41,0:02:17.78,Default,,0,0,0,,The train sways back and forth,
+Dialogue: 0,0:02:18.62,0:02:20.29,Default,,0,0,0,,carrying two people and their dreams
+Dialogue: 0,0:02:20.29,0:02:22.66,Default,,0,0,0,,to a city far away.
+Dialogue: 0,0:02:24.58,0:02:26.25,Default,,0,0,0,,Maibara. We have arrived at Maibara.
+Dialogue: 0,0:02:26.25,0:02:29.13,Default,,0,0,0,,Please remember to take\Nall your belongings with you.
+Dialogue: 0,0:02:29.13,0:02:32.26,Default,,0,0,0,,Please watch your step\Nwhen getting on and off the train.
+Dialogue: 0,0:02:32.26,0:02:34.68,Default,,0,0,0,,A basic fare ticket\Nand a limited express ticket
+Dialogue: 0,0:02:34.68,0:02:36.09,Default,,0,0,0,,are required for this train.
+Dialogue: 0,0:02:36.09,0:02:37.89,Default,,0,0,0,,Asuka, wake up.
+Dialogue: 0,0:02:39.10,0:02:40.31,Default,,0,0,0,,Satsukigase?
+Dialogue: 0,0:02:40.31,0:02:42.52,Default,,0,0,0,,Not the Fukui specialty pastry.
+Dialogue: 0,0:02:53.95,0:02:54.95,Default,,0,0,0,,Wait…
+Dialogue: 0,0:02:54.95,0:02:57.41,Default,,0,0,0,,Wait a minute!
+Dialogue: 0,0:02:58.53,0:02:59.41,Default,,0,0,0,,Asuka,
+Dialogue: 0,0:02:59.83,0:03:01.87,Default,,0,0,0,,did you tell your parents?
+Dialogue: 0,0:03:02.37,0:03:04.41,Default,,0,0,0,,I left a note
+Dialogue: 0,0:03:04.41,0:03:06.29,Default,,0,0,0,,saying I was going to see Tokyo.
+Dialogue: 0,0:03:06.29,0:03:08.46,Default,,0,0,0,,And that I'd be back tomorrow.
+Dialogue: 0,0:03:08.46,0:03:11.42,Default,,0,0,0,,I originally planned\Nto make it a day trip, but…
+Dialogue: 0,0:03:12.80,0:03:14.97,Default,,0,0,0,,Sorry for being so reckless.
+Dialogue: 0,0:03:16.13,0:03:19.47,Default,,0,0,0,,You just picked up\Non my SOS signal.
+Dialogue: 0,0:03:20.22,0:03:21.14,Default,,0,0,0,,Right?
+Dialogue: 0,0:03:21.60,0:03:23.47,Default,,0,0,0,,That was all I could do.
+Dialogue: 0,0:03:25.98,0:03:27.31,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:03:27.94,0:03:30.48,Default,,0,0,0,,The "me" you taught me to be.
+Dialogue: 0,0:03:30.48,0:03:32.78,Default,,0,0,0,,This time, I'll try to find her myself.
+Dialogue: 0,0:03:34.36,0:03:36.49,Default,,0,0,0,,The air feels a bit thin here.
+Dialogue: 0,0:03:36.49,0:03:40.49,Default,,0,0,0,,All sorts of scents are intertwined\Nand mixed together.
+Dialogue: 0,0:03:42.86,0:03:46.96,Default,,0,0,0,,I'm starting to understand\Nwhy your dad's so worried.
+Dialogue: 0,0:03:49.96,0:03:52.50,Default,,0,0,0,,So, what's next?
+Dialogue: 0,0:03:52.50,0:03:53.50,Default,,0,0,0,,Let's see.
+Dialogue: 0,0:03:54.10,0:03:56.84,Default,,0,0,0,,I want to go here.
+Dialogue: 0,0:03:57.60,0:04:01.26,Default,,0,0,0,,The doors are closing. Please be careful.
+Dialogue: 0,0:04:05.85,0:04:10.21,Default,,0,0,0,,Asuka might end up\Nliving in a city like this.
+Dialogue: 0,0:04:15.66,0:04:19.95,Default,,0,0,0,,It's as if I'm holding something precious,
+Dialogue: 0,0:04:19.95,0:04:22.45,Default,,0,0,0,,praying she won't go far away.
+Dialogue: 0,0:04:22.95,0:04:25.87,Default,,0,0,0,,Tightly, tightly, I pull her closer.
+Dialogue: 0,0:04:27.33,0:04:29.22,Default,,0,0,0,,Sorry. Should I let go?
+Dialogue: 0,0:04:29.79,0:04:31.06,Default,,0,0,0,,Let's stay like this.
+Dialogue: 0,0:04:31.88,0:04:32.96,Default,,0,0,0,,No.
+Dialogue: 0,0:04:34.37,0:04:36.71,Default,,0,0,0,,I want to stay like this.
+Dialogue: 0,0:04:37.89,0:04:41.10,Default,,0,0,0,,I'd be happy if you could hold me.
+Dialogue: 0,0:04:43.35,0:04:45.60,Default,,0,0,0,,Look outside.
+Dialogue: 0,0:04:48.14,0:04:50.56,Default,,0,0,0,,Tokyo stretches out endlessly\Noutside the window.
+Dialogue: 0,0:04:50.56,0:04:52.98,Default,,0,0,0,,No matter how I look at it,\Nit doesn't feel real.
+Dialogue: 0,0:04:53.69,0:04:56.58,Default,,0,0,0,,It feels like nothing more than\Nan exquisite miniature city.
+Dialogue: 0,0:04:57.86,0:05:01.55,Default,,0,0,0,,I think I'm getting a little excited.
+Dialogue: 0,0:05:07.04,0:05:09.18,Default,,0,0,0,,I think I get it.
+Dialogue: 0,0:05:10.42,0:05:11.75,Default,,0,0,0,,In this city,
+Dialogue: 0,0:05:11.75,0:05:15.49,Default,,0,0,0,,there must be many things\Nyou can't experience in Fukui.
+Dialogue: 0,0:05:16.70,0:05:19.80,Default,,0,0,0,,When this short trip is over,
+Dialogue: 0,0:05:19.80,0:05:24.35,Default,,0,0,0,,she'll surely make up her mind\Nto live in this city.
+Dialogue: 0,0:05:28.35,0:05:32.19,Default,,0,0,0,,Anyway, we just need to go\Nstraight down this main road.
+Dialogue: 0,0:05:34.56,0:05:36.44,Default,,0,0,0,,What should we have for lunch?
+Dialogue: 0,0:05:38.57,0:05:40.82,Default Above,,0,0,0,,There's a unique shop over there.
+Dialogue: 0,0:05:41.23,0:05:42.70,Default,,0,0,0,,Want to check it out?
+Dialogue: 0,0:05:53.92,0:05:55.71,Default,,0,0,0,,How do I look?
+Dialogue: 0,0:05:58.63,0:06:01.51,Default,,0,0,0,,Like Ingrid Bergman in "Casablanca."
+Dialogue: 0,0:06:02.34,0:06:04.09,Default,,0,0,0,,Does that mean I look old?
+Dialogue: 0,0:06:04.09,0:06:08.10,Default,,0,0,0,,I mean, dressed like that, you could\Neven be in a black-and-white movie.
+Dialogue: 0,0:06:08.10,0:06:09.89,Default,,0,0,0,,Wear that next time.
+Dialogue: 0,0:06:09.89,0:06:12.27,Default,,0,0,0,,Let's go on a more elegant date.
+Dialogue: 0,0:06:14.35,0:06:15.35,Default,,0,0,0,,I'd love to.
+Dialogue: 0,0:06:16.62,0:06:20.11,Default,,0,0,0,,Then it's my turn\Nto pick an outfit for you.
+Dialogue: 0,0:06:20.53,0:06:22.86,Default,,0,0,0,,How about we buy each other gifts?
+Dialogue: 0,0:06:22.86,0:06:24.28,Default,,0,0,0,,I'll pass.
+Dialogue: 0,0:06:24.28,0:06:26.24,Default,,0,0,0,,Fashionable clothes don't suit me.
+Dialogue: 0,0:06:26.24,0:06:28.49,Default,,0,0,0,,Leave it to big sis.
+Dialogue: 0,0:06:28.49,0:06:31.16,Default,,0,0,0,,I'll turn you into Humphrey Bogart.
+Dialogue: 0,0:06:31.16,0:06:32.62,Default,,0,0,0,,What's that supposed to mean?
+Dialogue: 0,0:06:33.08,0:06:36.13,Default,,0,0,0,,An old-fashioned, flirtatious poser.
+Dialogue: 0,0:06:36.13,0:06:38.44,Default,,0,0,0,,What do you mean by that?
+Dialogue: 0,0:06:45.38,0:06:48.39,Default,,0,0,0,,The atmosphere\Nis more relaxed than I expected.
+Dialogue: 0,0:06:48.82,0:06:53.14,Default,,0,0,0,,Now I can better imagine myself\Ngoing to school here.
+Dialogue: 0,0:07:05.82,0:07:07.53,Default,,0,0,0,,Just imagine.
+Dialogue: 0,0:07:07.53,0:07:08.99,Default,,0,0,0,,The two of us are college students.
+Dialogue: 0,0:07:09.45,0:07:12.87,Default,,0,0,0,,I'd be wearing the dress you bought me,
+Dialogue: 0,0:07:13.29,0:07:16.19,Default,,0,0,0,,and you'd be wearing\Nthe shirt I bought you.
+Dialogue: 0,0:07:17.41,0:07:19.63,Default,,0,0,0,,Should I dye my hair?
+Dialogue: 0,0:07:20.17,0:07:21.88,Default,,0,0,0,,It's a little hard to imagine.
+Dialogue: 0,0:07:22.55,0:07:25.88,Default,,0,0,0,,I think you look great just as you are.
+Dialogue: 0,0:07:34.38,0:07:36.77,Default,,0,0,0,,I bet you'd be\Nin the Literature Department too.
+Dialogue: 0,0:07:37.27,0:07:40.58,Default,,0,0,0,,We'd decide\Nwhich classes to take together.
+Dialogue: 0,0:07:41.82,0:07:43.48,Default,,0,0,0,,And we'd have to choose a club.
+Dialogue: 0,0:07:44.36,0:07:47.49,Default,,0,0,0,,You wouldn't be able to leave me be,
+Dialogue: 0,0:07:47.49,0:07:49.74,Default,,0,0,0,,so you'd join the same club as me.
+Dialogue: 0,0:07:49.74,0:07:52.91,Default,,0,0,0,,Just so no one could easily\Nwhisk you away at a party.
+Dialogue: 0,0:07:52.91,0:07:55.25,Default,,0,0,0,,I'm not that naive!
+Dialogue: 0,0:07:59.31,0:08:02.00,Default,,0,0,0,,I wish I could work part-time\Nat a publishing company.
+Dialogue: 0,0:08:02.92,0:08:05.30,Default,,0,0,0,,What should we do on our days off?
+Dialogue: 0,0:08:05.80,0:08:08.93,Default,,0,0,0,,Let's stroll through the streets\Nlike we just did.
+Dialogue: 0,0:08:08.93,0:08:13.18,Default,,0,0,0,,Or we could practice making dishes\Nwe're not used to in a tiny kitchen.
+Dialogue: 0,0:08:13.18,0:08:16.10,Default,,0,0,0,,I'm used to it because I can cook.
+Dialogue: 0,0:08:16.10,0:08:18.44,Default,,0,0,0,,Maybe I'd start with nikujaga.
+Dialogue: 0,0:08:18.44,0:08:20.40,Default,,0,0,0,,Don't pretend you didn't hear me.
+Dialogue: 0,0:08:20.86,0:08:21.65,Default,,0,0,0,,But…
+Dialogue: 0,0:08:23.15,0:08:25.11,Default,,0,0,0,,that kind of future won't come.
+Dialogue: 0,0:08:26.24,0:08:28.98,Default,,0,0,0,,Because I'm your upperclassman,\Nand you're my underclassman.
+Dialogue: 0,0:08:35.28,0:08:38.58,Default,,0,0,0,,Even if I choose the same university,
+Dialogue: 0,0:08:38.58,0:08:39.82,Default,,0,0,0,,by then, Asuka,
+Dialogue: 0,0:08:39.82,0:08:42.05,Default,,0,0,0,,you'll already be working hard,\Nstudying literature
+Dialogue: 0,0:08:42.05,0:08:43.92,Default,,0,0,0,,and working part-time at a publishing house.
+Dialogue: 0,0:08:43.92,0:08:47.80,Default,,0,0,0,,You'll have new friends from your club,
+Dialogue: 0,0:08:47.80,0:08:50.64,Default,,0,0,0,,and be an expert at making nikujaga.
+Dialogue: 0,0:08:51.76,0:08:55.23,Default,,0,0,0,,You might even have a boyfriend.
+Dialogue: 0,0:08:56.39,0:08:59.52,Default,,0,0,0,,We're really so far apart.
+Dialogue: 0,0:08:59.52,0:09:01.98,Default,,0,0,0,,We're so far apart.
+Dialogue: 0,0:09:03.68,0:09:05.90,Default,,0,0,0,,Even though we're so close right now.
+Dialogue: 0,0:09:07.15,0:09:11.41,Default,,0,0,0,,For high schoolers like us,\Na year is far too long.
+Dialogue: 0,0:09:12.03,0:09:16.04,Default,,0,0,0,,In that time,\Nso many things are bound to change.
+Dialogue: 0,0:09:16.04,0:09:18.29,Default,,0,0,0,,They'll become unrecognizable.
+Dialogue: 0,0:09:19.54,0:09:23.42,Default,,0,0,0,,But we still have to keep running forward.
+Dialogue: 0,0:09:23.42,0:09:25.44,Default,,0,0,0,,Otherwise, we'll never catch up.
+Dialogue: 0,0:09:29.09,0:09:32.97,Default,,0,0,0,,Asuka said she wanted to see Jinbocho.
+Dialogue: 0,0:09:32.97,0:09:37.47,Default,,0,0,0,,I hear there are lots of publishers\Nand bookstores there.
+Dialogue: 0,0:09:46.88,0:09:48.86,Default,,0,0,0,,I guess we can eat it\Nhowever we like.
+Dialogue: 0,0:09:52.78,0:09:54.59,Default,,0,0,0,,It's delicious!
+Dialogue: 0,0:09:57.87,0:09:59.06,Default,,0,0,0,,What's this for?
+Dialogue: 0,0:10:00.08,0:10:04.00,Default,,0,0,0,,This is what they call "feeding."
+Dialogue: 0,0:10:04.00,0:10:07.42,Default,,0,0,0,,Why does it sound like\Nyou're talking to royalty?
+Dialogue: 0,0:10:16.05,0:10:19.25,Default,,0,0,0,,It's so good.\NThe chicken is so crispy.
+Dialogue: 0,0:10:20.35,0:10:22.02,Default,,0,0,0,,That doesn't feel right.
+Dialogue: 0,0:10:22.02,0:10:23.96,Default,,0,0,0,,Look, you have to do it like this.
+Dialogue: 0,0:10:31.15,0:10:33.57,Default,,0,0,0,,Hurry up and give it to me.
+Dialogue: 0,0:10:47.20,0:10:48.42,Default,,0,0,0,,It's really good!
+Dialogue: 0,0:10:53.34,0:10:55.80,Default,,0,0,0,,How many times\Nhas this been rejected now?
+Dialogue: 0,0:10:55.80,0:10:56.98,Default,,0,0,0,,For this work,
+Dialogue: 0,0:10:56.98,0:10:59.85,Default,,0,0,0,,I've also carefully studied\Npast masterpieces and current trends.
+Dialogue: 0,0:11:00.68,0:11:04.81,Default,,0,0,0,,True, there are many similar\Nyouth novels out there.
+Dialogue: 0,0:11:06.27,0:11:10.36,Default,,0,0,0,,Some writers capitalize on market trends\Nand keep churning out bestsellers.
+Dialogue: 0,0:11:10.36,0:11:14.24,Default,,0,0,0,,But you're not the type\Nto be that flexible, are you?
+Dialogue: 0,0:11:20.30,0:11:22.75,Default,,0,0,0,,I can't write anything.
+Dialogue: 0,0:11:23.87,0:11:27.28,Default,,0,0,0,,My debut work happened to be\Nabout the unique job I had at the time.
+Dialogue: 0,0:11:27.28,0:11:29.60,Default,,0,0,0,,It became popular\Nbecause the subject matter was rare.
+Dialogue: 0,0:11:30.50,0:11:33.34,Default,,0,0,0,,In truth, my life has been quite boring.
+Dialogue: 0,0:11:34.14,0:11:38.34,Default,,0,0,0,,I'm not cut out to be a writer.
+Dialogue: 0,0:11:39.85,0:11:41.89,Default,,0,0,0,,Please don't decide on your limits
+Dialogue: 0,0:11:41.89,0:11:43.81,Default,,0,0,0,,without talking to your editor first.
+Dialogue: 0,0:11:45.10,0:11:46.94,Default,,0,0,0,,On the contrary, I think your talent
+Dialogue: 0,0:11:46.94,0:11:50.19,Default,,0,0,0,,lies in using your unique sensibility\Nto dissect ordinary everyday life
+Dialogue: 0,0:11:50.19,0:11:53.44,Default,,0,0,0,,and turn it into evocative prose.
+Dialogue: 0,0:11:54.11,0:11:56.28,Default,,0,0,0,,That's why this proposal won't work.
+Dialogue: 0,0:11:56.28,0:11:58.58,Default,,0,0,0,,If that's what you think,\Ndo it yourself…
+Dialogue: 0,0:12:02.91,0:12:07.25,Default,,0,0,0,,Why don't you try telling me\Nabout that boring life of yours?
+Dialogue: 0,0:12:17.30,0:12:20.51,Default,,0,0,0,,It's an incredible sight.
+Dialogue: 0,0:12:20.97,0:12:23.93,Default,,0,0,0,,The experiences he shares\Nare very ordinary.
+Dialogue: 0,0:12:23.93,0:12:27.60,Default,,0,0,0,,But as the editor keeps nodding\Nand asking questions,
+Dialogue: 0,0:12:27.60,0:12:30.02,Default,,0,0,0,,the writer becomes more and more absorbed
+Dialogue: 0,0:12:30.02,0:12:32.40,Default,,0,0,0,,in the conversation as he answers.
+Dialogue: 0,0:12:33.12,0:12:36.65,Default,,0,0,0,,Pain, struggle, sadness.
+Dialogue: 0,0:12:37.49,0:12:40.49,Default,,0,0,0,,But before I know it,
+Dialogue: 0,0:12:40.49,0:12:44.06,Default,,0,0,0,,it has become a one-of-a-kind story.
+Dialogue: 0,0:12:49.46,0:12:53.29,Default,,0,0,0,,That's the story you should be writing.
+Dialogue: 0,0:12:56.05,0:12:58.42,Default,,0,0,0,,I don't have the confidence.
+Dialogue: 0,0:12:59.18,0:13:01.64,Default,,0,0,0,,Can the words of someone\Nas insignificant as me,
+Dialogue: 0,0:13:01.64,0:13:04.01,Default,,0,0,0,,such an ordinary story,
+Dialogue: 0,0:13:04.01,0:13:06.56,Default,,0,0,0,,really reach someone out there
+Dialogue: 0,0:13:06.56,0:13:09.31,Default,,0,0,0,,who's suffering just like I was?
+Dialogue: 0,0:13:10.31,0:13:15.94,Default,,0,0,0,,Can it really lead a life like that\Na little closer to the light?
+Dialogue: 0,0:13:18.35,0:13:20.61,Default,,0,0,0,,If you pour your whole heart\Ninto writing it,
+Dialogue: 0,0:13:20.61,0:13:21.70,Default,,0,0,0,,I'm sure it can.
+Dialogue: 0,0:13:21.70,0:13:26.58,Default,,0,0,0,,I can't write brilliant stories myself,
+Dialogue: 0,0:13:26.58,0:13:29.20,Default,,0,0,0,,but I can find them\Nand pass them on.
+Dialogue: 0,0:13:30.04,0:13:31.42,Default,,0,0,0,,Because I'm an editor.
+Dialogue: 0,0:13:37.30,0:13:38.59,Default,,0,0,0,,I'll try writing it.
+Dialogue: 0,0:13:39.01,0:13:40.47,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:13:40.47,0:13:41.59,Default,,0,0,0,,I believe in your words.
+Dialogue: 0,0:13:41.59,0:13:44.18,Default,,0,0,0,,So please, believe in me.
+Dialogue: 0,0:13:46.22,0:13:48.22,Default,,0,0,0,,That was amazing just now.
+Dialogue: 0,0:13:48.22,0:13:51.06,Default,,0,0,0,,It was almost too perfect.
+Dialogue: 0,0:13:51.06,0:13:52.48,Default,,0,0,0,,What did you think?
+Dialogue: 0,0:13:52.48,0:13:55.40,Default,,0,0,0,,I used to think being an editor\Nwas more about championing writers
+Dialogue: 0,0:13:55.40,0:13:57.94,Default,,0,0,0,,and supporting them behind the scenes.
+Dialogue: 0,0:13:58.57,0:13:59.86,Default,,0,0,0,,But
+Dialogue: 0,0:13:59.86,0:14:03.78,Default,,0,0,0,,to uncover untold stories\Nand pass them on to someone,
+Dialogue: 0,0:14:03.78,0:14:06.74,Default,,0,0,0,,they were both so earnest and serious.
+Dialogue: 0,0:14:06.74,0:14:09.24,Default,,0,0,0,,Full of passion and so sincere.
+Dialogue: 0,0:14:09.81,0:14:13.25,Default,,0,0,0,,I didn't realize they were the kind\Nto give their hearts like that.
+Dialogue: 0,0:14:17.25,0:14:19.88,Default,,0,0,0,,So I wasn't the only one
+Dialogue: 0,0:14:19.88,0:14:21.88,Default,,0,0,0,,who loved all of this so deeply.
+Dialogue: 0,0:14:24.30,0:14:27.20,Default,,0,0,0,,She must've been so anxious.
+Dialogue: 0,0:14:27.71,0:14:29.89,Default,,0,0,0,,Living in a rural place like Fukui,
+Dialogue: 0,0:14:29.89,0:14:33.02,Default,,0,0,0,,harboring a dream of becoming an editor,
+Dialogue: 0,0:14:33.02,0:14:36.52,Default,,0,0,0,,yet unable to find anyone\Nshe could truly connect with.
+Dialogue: 0,0:14:37.40,0:14:40.40,Default,,0,0,0,,Now, for the first time,\Nshe's found a peer.
+Dialogue: 0,0:14:41.15,0:14:43.57,Default,,0,0,0,,A dream that was\Nonce vague and blurry
+Dialogue: 0,0:14:43.57,0:14:45.84,Default,,0,0,0,,has finally been connected to reality.
+Dialogue: 0,0:14:48.86,0:14:50.45,Default,,0,0,0,,I knew it…
+Dialogue: 0,0:14:51.37,0:14:53.21,Default,,0,0,0,,I still want to be an editor.
+Dialogue: 0,0:14:53.79,0:14:56.46,Default,,0,0,0,,I don't know why,\Nbut at that moment,
+Dialogue: 0,0:14:56.46,0:15:01.13,Default,,0,0,0,,I could see Asuka in this city,\Nclashing fiercely with a stubborn writer.
+Dialogue: 0,0:15:02.34,0:15:05.01,Default,,0,0,0,,Her hair was a little longer\Nthan it is now,
+Dialogue: 0,0:15:05.01,0:15:07.72,Default,,0,0,0,,and she wore pants\Nto make it easier to move around.
+Dialogue: 0,0:15:07.72,0:15:09.68,Default,,0,0,0,,In that curry shop earlier,
+Dialogue: 0,0:15:09.68,0:15:12.31,Default,,0,0,0,,she got even more worked up\Nthan the editor,
+Dialogue: 0,0:15:12.31,0:15:15.63,Default,,0,0,0,,passionately voicing her opinions.
+Dialogue: 0,0:15:16.77,0:15:20.32,Default,,0,0,0,,So, quietly in my heart,
+Dialogue: 0,0:15:21.15,0:15:23.90,Default,,0,0,0,,I began preparing to say goodbye to her.
+Dialogue: 0,0:15:31.45,0:15:36.00,Default,,0,0,0,,Next, I want to check out Kabukicho\NI've heard so much about.
+Dialogue: 0,0:15:36.00,0:15:39.17,Default,,0,0,0,,But it's almost time\Nto go to Tokyo Station.
+Dialogue: 0,0:15:39.17,0:15:41.09,Default,,0,0,0,,Otherwise, we'll miss the last Shinkansen.
+Dialogue: 0,0:15:41.09,0:15:42.74,Default,,0,0,0,,Didn't I tell you?
+Dialogue: 0,0:15:43.30,0:15:46.13,Default,,0,0,0,,I left a note saying I'd be back tomorrow.
+Dialogue: 0,0:15:46.61,0:15:48.39,Default,,0,0,0,,Have your parents contacted you?
+Dialogue: 0,0:15:48.39,0:15:49.76,Default,,0,0,0,,No, they haven't.
+Dialogue: 0,0:15:49.76,0:15:51.81,Default,,0,0,0,,Even so…
+Dialogue: 0,0:15:51.81,0:15:54.02,Default,,0,0,0,,We've come all the way to Tokyo.
+Dialogue: 0,0:15:54.98,0:15:55.95,Default,,0,0,0,,Besides,
+Dialogue: 0,0:15:56.56,0:16:00.77,Default,,0,0,0,,this might be\Nour first and last trip together.
+Dialogue: 0,0:16:01.36,0:16:03.78,Default,,0,0,0,,Don't say that with that expression.
+Dialogue: 0,0:16:03.78,0:16:05.28,Default,,0,0,0,,I won't have the heart to refuse.
+Dialogue: 0,0:16:06.07,0:16:08.41,Default,,0,0,0,,I want to stay in this dream a bit longer,
+Dialogue: 0,0:16:09.20,0:16:11.33,Default,,0,0,0,,traveling with you like this,
+Dialogue: 0,0:16:11.33,0:16:14.18,Default,,0,0,0,,something that could never happen\Non a school trip or field trip.
+Dialogue: 0,0:16:15.66,0:16:17.16,Default,,0,0,0,,Got it.
+Dialogue: 0,0:16:17.16,0:16:19.71,Default,,0,0,0,,I'm the one who said we should run away.
+Dialogue: 0,0:16:20.59,0:16:22.17,Default,,0,0,0,,That's the spirit!
+Dialogue: 0,0:16:53.70,0:16:54.66,Default,,0,0,0,,Hello?
+Dialogue: 0,0:16:54.66,0:16:57.41,Default,,0,0,0,,Chitose, game over.
+Dialogue: 0,0:16:57.87,0:17:00.96,Default,,0,0,0,,I could try to play dumb\Nand ask what you're talking about.
+Dialogue: 0,0:17:00.96,0:17:03.20,Default,,0,0,0,,Do you think that'd work?
+Dialogue: 0,0:17:03.71,0:17:04.84,Default,,0,0,0,,Look, Nishi.
+Dialogue: 0,0:17:04.84,0:17:06.42,Default,,0,0,0,,I finally caught him.
+Dialogue: 0,0:17:06.88,0:17:08.34,Default,,0,0,0,,What do you mean "finally"?
+Dialogue: 0,0:17:08.34,0:17:12.43,Default,,0,0,0,,This is the first time\NKura called me today.
+Dialogue: 0,0:17:12.43,0:17:17.43,Default,,0,0,0,,He probably spent the whole day trying\Nto stall him, dragging it out until this late.
+Dialogue: 0,0:17:17.43,0:17:20.44,Default,,0,0,0,,Hello, this is Asuka's father.
+Dialogue: 0,0:17:21.10,0:17:23.36,Default,,0,0,0,,Can you put my daughter on the phone?
+Dialogue: 0,0:17:30.49,0:17:35.08,Default,,0,0,0,,Death is better than an unbeautiful life.
+Dialogue: 0,0:17:35.70,0:17:37.33,Default,,0,0,0,,Right?
+Dialogue: 0,0:17:37.33,0:17:40.29,Default,,0,0,0,,You old-fashioned, flirtatious poser.
+Dialogue: 0,0:17:40.96,0:17:44.84,Default,,0,0,0,,I'm on a date with a cute girl in Tokyo.
+Dialogue: 0,0:17:44.84,0:17:47.38,Default,,0,0,0,,Put that date on the phone.
+Dialogue: 0,0:17:47.38,0:17:50.46,Default,,0,0,0,,As soon as you hear "cute girl,"\Nyou assume it's your daughter.
+Dialogue: 0,0:17:50.46,0:17:52.68,Default,,0,0,0,,Mr. Nishino, are you\None of those over-doting dads?
+Dialogue: 0,0:17:53.76,0:17:56.93,Default,,0,0,0,,You really are an interesting person.
+Dialogue: 0,0:17:57.39,0:17:59.56,Default,,0,0,0,,You remind me of Kura back in the day.
+Dialogue: 0,0:18:00.31,0:18:04.27,Default,,0,0,0,,So? Do you plan to keep arguing with me?
+Dialogue: 0,0:18:08.03,0:18:12.11,Default,,0,0,0,,The Shirasagi arrives in Fukui\Nat noon tomorrow.
+Dialogue: 0,0:18:12.11,0:18:16.20,Default,,0,0,0,,Just wait at the ticket gate,\Nand you'll know the answer.
+Dialogue: 0,0:18:16.20,0:18:18.37,Default,,0,0,0,,If Asuka isn't there,
+Dialogue: 0,0:18:18.37,0:18:21.58,Default,,0,0,0,,I'll report her missing to the police.
+Dialogue: 0,0:18:23.71,0:18:26.75,Default,,0,0,0,,Hypothetically,\Nif I were with Asuka,
+Dialogue: 0,0:18:26.75,0:18:30.34,Default,,0,0,0,,it'd be hard to find us\Nin one night, right?
+Dialogue: 0,0:18:31.01,0:18:33.22,Default,,0,0,0,,And once we're back in Fukui,
+Dialogue: 0,0:18:33.22,0:18:37.85,Default,,0,0,0,,I'm sure Asuka would tell the police\Nthat she ran away on her own.
+Dialogue: 0,0:18:41.35,0:18:44.85,Default,,0,0,0,,The Shirasagi arriving\Nat noon tomorrow, right?
+Dialogue: 0,0:18:44.85,0:18:46.06,Default,,0,0,0,,Yes.
+Dialogue: 0,0:18:46.06,0:18:50.15,Default,,0,0,0,,It seems I'll need to have\Na long talk with you.
+Dialogue: 0,0:18:50.64,0:18:53.47,Default,,0,0,0,,Can I make it up to you\Nwith some Tokyo Banana?
+Dialogue: 0,0:18:54.14,0:18:56.07,Default,,0,0,0,,I hate bananas.
+Dialogue: 0,0:19:04.54,0:19:05.42,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:19:05.42,0:19:08.38,Default,,0,0,0,,Looks like it'll be hard to marry you.
+Dialogue: 0,0:19:10.17,0:19:13.13,Default,,0,0,0,,I think your dad completely hates me.
+Dialogue: 0,0:19:13.13,0:19:14.38,Default,,0,0,0,,So…
+Dialogue: 0,0:19:14.38,0:19:16.64,Default,,0,0,0,,We've only got until tomorrow morning.
+Dialogue: 0,0:19:17.68,0:19:20.78,Default,,0,0,0,,Remember to keep your phone on.
+Dialogue: 0,0:19:27.27,0:19:30.48,Default,,0,0,0,,The usually chaotic,\Ncrowded streets of Shinjuku
+Dialogue: 0,0:19:31.15,0:19:34.53,Default,,0,0,0,,sparkle beneath colorful neon lights.
+Dialogue: 0,0:19:34.53,0:19:38.66,Default,,0,0,0,,It's as if I've stepped into a dream.
+Dialogue: 0,0:19:39.37,0:19:41.08,Default,,0,0,0,,This is the first time
+Dialogue: 0,0:19:41.08,0:19:43.41,Default,,0,0,0,,I've found Tokyo beautiful.
+Dialogue: 0,0:19:48.96,0:19:50.25,Default,,0,0,0,,Incredible.
+Dialogue: 0,0:19:50.71,0:19:52.61,Default,,0,0,0,,The street feels alive.
+Dialogue: 0,0:19:53.02,0:19:56.09,Default,,0,0,0,,I can almost hear its heart beating.
+Dialogue: 0,0:19:57.97,0:20:00.64,Default,,0,0,0,,It's a bit plain for the end of a trip,
+Dialogue: 0,0:20:00.64,0:20:02.81,Default,,0,0,0,,but should we buy dinner\Nto eat at the hotel?
+Dialogue: 0,0:20:02.81,0:20:04.85,Default,,0,0,0,,Can I leave that to you?
+Dialogue: 0,0:20:04.85,0:20:07.95,Default,,0,0,0,,I want to soak in\Nthe atmosphere a bit longer.
+Dialogue: 0,0:20:07.95,0:20:09.06,Default,,0,0,0,,Got it.
+Dialogue: 0,0:20:17.45,0:20:18.78,Default,,0,0,0,,What's the harm?
+Dialogue: 0,0:20:19.28,0:20:20.77,Default,,0,0,0,,You'd be really popular.
+Dialogue: 0,0:20:20.77,0:20:23.37,Default,,0,0,0,,I'm not going. Let go of me!
+Dialogue: 0,0:20:28.67,0:20:29.75,Default,,0,0,0,,Oh, no.
+Dialogue: 0,0:20:30.50,0:20:31.50,Default,,0,0,0,,Asuka!
+Dialogue: 0,0:20:31.50,0:20:32.96,Default,,0,0,0,,That hurts!
+Dialogue: 0,0:20:32.96,0:20:35.31,Default,,0,0,0,,Are you kidding me, you brat?
+Dialogue: 0,0:20:50.15,0:20:50.90,Default,,0,0,0,,Wait!
+Dialogue: 0,0:20:50.90,0:20:52.11,Default,,0,0,0,,This way!
+Dialogue: 0,0:20:59.03,0:21:00.50,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:21:00.50,0:21:02.49,Default,,0,0,0,,He said, "Excuse me,"
+Dialogue: 0,0:21:02.49,0:21:04.91,Default,,0,0,0,,so I thought he was asking for directions.
+Dialogue: 0,0:21:05.58,0:21:09.46,Default,,0,0,0,,But he asked if I was interested\Nin the adult entertainment industry.
+Dialogue: 0,0:21:09.46,0:21:11.17,Default,,0,0,0,,I'm the one who should apologize.
+Dialogue: 0,0:21:11.17,0:21:12.54,Default,,0,0,0,,I lost my temper.
+Dialogue: 0,0:21:13.84,0:21:19.01,Default,,0,0,0,,I didn't know you could get\Nso fired up for my sake.
+Dialogue: 0,0:21:19.01,0:21:20.93,Default,,0,0,0,,Of course I would.
+Dialogue: 0,0:21:20.93,0:21:22.22,Default,,0,0,0,,Never mind that.
+Dialogue: 0,0:21:22.70,0:21:24.47,Default,,0,0,0,,Asuka, is this a love…
+Dialogue: 0,0:21:25.06,0:21:26.93,Default,,0,0,0,,Don't say it.
+Dialogue: 0,0:21:26.93,0:21:29.02,Default,,0,0,0,,If you say it,\NI won't be able to stay.
+Dialogue: 0,0:21:30.48,0:21:33.31,Default,,0,0,0,,That guy might still be wandering around.
+Dialogue: 0,0:21:34.11,0:21:36.36,Default,,0,0,0,,Staying here is the right choice.
+Dialogue: 0,0:21:37.82,0:21:38.90,Default,,0,0,0,,But…
+Dialogue: 0,0:21:39.82,0:21:42.99,Default,,0,0,0,,I can't keep causing you trouble\Nbecause of my naivety,
+Dialogue: 0,0:21:42.99,0:21:46.58,Default,,0,0,0,,or putting you in danger.
+Dialogue: 0,0:21:48.41,0:21:50.91,Default,,0,0,0,,Asuka, I won't hurt you.
+Dialogue: 0,0:21:52.60,0:21:53.83,Default,,0,0,0,,Gosh.
+Dialogue: 0,0:21:59.09,0:22:00.30,Default,,0,0,0,,Sure.
+Dialogue: 0,0:22:00.30,0:22:01.34,Default,,0,0,0,,If it's with you,
+Dialogue: 0,0:22:02.51,0:22:03.87,Default,,0,0,0,,I don't mind if it's a mistake.
+Dialogue: 0,0:23:35.98,0:23:37.73,Default Above,,0,0,0,,Reminiscing About
+Dialogue: 0,0:23:37.73,0:23:41.70,Default Above,,0,0,0,,a Youthful Night Under a Distant Sky.

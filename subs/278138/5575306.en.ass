@@ -1,0 +1,448 @@
+﻿[Script Info]
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: no
+ScriptType: v4.00+
+Synch Point: 1
+WrapStyle: 0
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,75,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+Style: FLIT - Dialogue,Noto Sans,85,&H00FFFFFF,&H0000FFFF,&H00082200,&H7F000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: FLIT - FN,Noto Sans,100,&H00FFFFFF,&H0000FFFF,&H00082200,&H7F000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: FLIT - WhiteBrdr,Noto Sans,100,&H00000000,&H0000FFFF,&H00FFFFFF,&H7F000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: FLIT- Thin,Noto Sans Light,100,&H00FFFFFF,&H0000FFFF,&H00082200,&H7F000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: screen,Noto Sans,100,&H00FEFEFF,&H0000FFFF,&H00000000,&H7F000000,-1,0,0,0,100,100,0,0,1,0,0,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:10.78,0:02:16.78,screen,,0,0,0,,{\fad(1500,1200)\bord3\pos(927.47,198)\c&HA0D4E2&\3c&H253C4B&}My Heroic Husband
+Dialogue: 0,0:02:17.14,0:02:21.42,screen,,0,0,0,,{\b0\fad(1200,1000)\pos(970.487,392)}Based on My Heroic Husband,\Na novel published by China Literature's Qidian.\N{\fs70}Created by The Angry Banana
+Dialogue: 0,0:02:22.14,0:02:26.02,screen,,0,0,0,,{\fad(600,1000)\pos(994.043,236)\c&H1D2224&}Chapter 6: {\c&H130C80&} Dark Pool
+Dialogue: 0,0:02:52.30,0:02:55.70,screen,,0,0,0,,{\fs50\fay0.1\fry-8\fax0.2\blur1\c&H060006&\move(1257.305,828,1260.331,658,20,3380)\frz-1.8\t(\frz3.53)}Su Residence
+Dialogue: 0,0:02:55.70,0:02:57.62,screen,,0,0,0,,{\fs22\shad1\c&H261714&\frz0.4767\4c&HFFFFFF&\move(957.227,474.267,957.227,461.467,20,1900)}Su Residence
+Dialogue: 0,0:03:16.66,0:03:33.50,screen,,0,0,0,,{\fs20\shad1\c&H261714&\frz0.4767\4c&HFFFFFF&\pos(968.122,519.067)}Su Residence
+Dialogue: 0,0:06:01.66,0:06:01.86,screen,,0,0,0,,{=8}{\fscy100\fscx100\fry3\fs50\frx-5\bord2\shad3\blur2\c&H282A33&\3c&H4B4B57&\pos(1040.95,200)\frz346.3}Su's Fabrics
+Dialogue: 0,0:06:10.14,0:06:11.62,screen,,0,0,0,,{\fs70\bord3\pos(1204.35,420)\c&H18162B&\3c&HBABBD8&}For Tan'er
+Dialogue: 0,0:06:11.62,0:06:13.46,screen,,0,0,0,,{\fs70\bord3\c&H18162B&\3c&HBABBD8&\pos(977.4,84)}For Tan'er
+Dialogue: 0,0:06:14.46,0:06:16.58,screen,,0,0,0,,{\fs70\bord3\c&H18162B&\3c&HBABBD8&\pos(1151.395,426)}For Tan'er
+Dialogue: 0,0:06:16.58,0:06:17.74,screen,,0,0,0,,{\fs70\bord3\c&H18162B&\3c&HBABBD8&\pos(1296.644,318)}For Tan'er
+Dialogue: 0,0:16:11.22,0:16:16.30,screen,,0,0,0,,{\fscy98.05\frz0.46\fscx98.05\fs60\bord2.94\blur0.98\c&H010003&\3c&H37353A&\pos(1123.74,130.78)}Luo's Agilawood
+Dialogue: 0,0:20:03.22,0:20:06.10,screen,,0,0,0,,{\fs50\t(\fs52)\fry-5\frx30\fax0.2\blur1.7\c&HA49DA3&\frz24.91\b0\move(622.843,241.334,602.654,225.334,20,2860)}Recording
+Dialogue: 0,0:02:43.11,0:02:43.89,FLIT - Dialogue,,0,0,0,,Miss!
+Dialogue: 0,0:02:43.97,0:02:44.82,FLIT - Dialogue,,0,0,0,,Wait for me!
+Dialogue: 0,0:02:45.52,0:02:47.10,FLIT - Dialogue,,0,0,0,,Anything? Did you find Mr. Ning?
+Dialogue: 0,0:02:47.56,0:02:48.85,FLIT - Dialogue,,0,0,0,,Not yet, Miss.
+Dialogue: 0,0:02:49.54,0:02:50.67,FLIT - Dialogue,,0,0,0,,Mr. Xi is also looking for him.
+Dialogue: 0,0:02:50.82,0:02:51.42,FLIT - Dialogue,,0,0,0,,Should we
+Dialogue: 0,0:02:51.57,0:02:52.79,FLIT - Dialogue,,0,0,0,,send more help?
+Dialogue: 0,0:03:04.08,0:03:05.37,FLIT - Dialogue,,0,0,0,,We mustn't alarm Grandfather.
+Dialogue: 0,0:03:06.18,0:03:06.67,FLIT - Dialogue,,0,0,0,,Understood.
+Dialogue: 0,0:03:06.73,0:03:07.34,FLIT - Dialogue,,0,0,0,,I'll go by myself.
+Dialogue: 0,0:03:08.95,0:03:09.86,FLIT - Dialogue,,0,0,0,,Miss.
+Dialogue: 0,0:03:09.97,0:03:10.77,FLIT - Dialogue,,0,0,0,,Slow down.
+Dialogue: 0,0:03:10.84,0:03:12.24,FLIT - Dialogue,,0,0,0,,Don't get drenched.
+Dialogue: 0,0:03:12.26,0:03:13.00,FLIT - Dialogue,,0,0,0,,Miss!
+Dialogue: 0,0:03:13.85,0:03:14.68,FLIT - Dialogue,,0,0,0,,Mr. Ning is back.
+Dialogue: 0,0:03:27.71,0:03:28.81,FLIT - Dialogue,,0,0,0,,Three male bodies were found
+Dialogue: 0,0:03:28.88,0:03:30.43,FLIT - Dialogue,,0,0,0,,by the river outside of the city last night!
+Dialogue: 0,0:03:30.60,0:03:31.69,FLIT - Dialogue,,0,0,0,,Read Jiang Ling bulletin
+Dialogue: 0,0:03:31.72,0:03:33.55,FLIT - Dialogue,,0,0,0,,for the latest updates on the murder!
+Dialogue: 0,0:03:41.34,0:03:42.40,FLIT - Dialogue,,0,0,0,,I'm afraid
+Dialogue: 0,0:03:42.56,0:03:44.46,FLIT - Dialogue,,0,0,0,,we won't find anything after the heavy rain.
+Dialogue: 0,0:03:49.30,0:03:50.03,FLIT - Dialogue,,0,0,0,,Yes, we will.
+Dialogue: 0,0:03:52.32,0:03:53.29,FLIT - Dialogue,,0,0,0,,They will always
+Dialogue: 0,0:03:53.98,0:03:55.18,FLIT - Dialogue,,0,0,0,,leave traces behind.
+Dialogue: 0,0:04:36.73,0:04:37.77,FLIT - Dialogue,,0,0,0,,Where were you?
+Dialogue: 0,0:04:38.96,0:04:40.01,FLIT - Dialogue,,0,0,0,,Last night, around 3 AM,
+Dialogue: 0,0:04:40.53,0:04:42.57,FLIT - Dialogue,,0,0,0,,Mr. Xi found you unconscious outside the gate.
+Dialogue: 0,0:04:44.38,0:04:45.28,FLIT - Dialogue,,0,0,0,,You were covered in wounds.
+Dialogue: 0,0:05:01.23,0:05:02.32,FLIT - Dialogue,,0,0,0,,What happened?
+Dialogue: 0,0:05:06.71,0:05:07.36,FLIT - Dialogue,,0,0,0,,Nothing.
+Dialogue: 0,0:05:08.77,0:05:09.32,FLIT - Dialogue,,0,0,0,,Nothing.
+Dialogue: 0,0:05:11.57,0:05:12.08,FLIT - Dialogue,,0,0,0,,Careful.
+Dialogue: 0,0:05:17.36,0:05:18.21,FLIT - Dialogue,,0,0,0,,Yi.
+Dialogue: 0,0:05:59.94,0:06:00.54,FLIT - Dialogue,,0,0,0,,Here you go.
+Dialogue: 0,0:06:00.75,0:06:01.57,FLIT - Dialogue,,0,0,0,,Okay, thanks.
+Dialogue: 0,0:06:03.08,0:06:04.08,FLIT - Dialogue,,0,0,0,,Please come again.
+Dialogue: 0,0:06:04.44,0:06:05.07,FLIT - Dialogue,,0,0,0,,Please take care.
+Dialogue: 0,0:06:20.26,0:06:21.20,FLIT - Dialogue,,0,0,0,,We're really busy today.
+Dialogue: 0,0:06:21.23,0:06:21.99,FLIT - Dialogue,,0,0,0,,Sorry for the oversight.
+Dialogue: 0,0:06:24.48,0:06:25.14,FLIT - Dialogue,,0,0,0,,Take care.
+Dialogue: 0,0:06:25.44,0:06:26.41,FLIT - Dialogue,,0,0,0,,Please come again, Mr. Zhao.
+Dialogue: 0,0:06:50.75,0:06:51.86,FLIT - Dialogue,,0,0,0,,You can't even do that?
+Dialogue: 0,0:06:52.35,0:06:54.32,FLIT - Dialogue,,0,0,0,,I knew you wouldn't be a top fighter.
+Dialogue: 0,0:06:55.93,0:06:57.50,FLIT - Dialogue,,0,0,0,,My wounds haven't recovered yet.
+Dialogue: 0,0:07:07.79,0:07:08.85,FLIT - Dialogue,,0,0,0,,What's in the bag?
+Dialogue: 0,0:07:10.58,0:07:11.35,FLIT - Dialogue,,0,0,0,,It's for you.
+Dialogue: 0,0:07:17.25,0:07:18.67,FLIT - Dialogue,,0,0,0,,Wow, there are a lot of them.
+Dialogue: 0,0:07:22.03,0:07:23.74,FLIT - Dialogue,,0,0,0,,I didn't think I'd return alive.
+Dialogue: 0,0:07:24.64,0:07:25.40,FLIT - Dialogue,,0,0,0,,Master, thank you
+Dialogue: 0,0:07:25.58,0:07:26.35,FLIT - Dialogue,,0,0,0,,for saving my life.
+Dialogue: 0,0:07:28.72,0:07:30.34,FLIT - Dialogue,,0,0,0,,Sending you home is just a small favor.
+Dialogue: 0,0:07:31.95,0:07:33.99,FLIT - Dialogue,,0,0,0,,You're still out on the street after killing people.
+Dialogue: 0,0:07:34.36,0:07:35.68,FLIT - Dialogue,,0,0,0,,How audacious.
+Dialogue: 0,0:07:37.20,0:07:37.98,FLIT - Dialogue,,0,0,0,,It was pouring that night.
+Dialogue: 0,0:07:38.49,0:07:39.55,FLIT - Dialogue,,0,0,0,,All traces were washed away.
+Dialogue: 0,0:07:42.71,0:07:43.67,FLIT - Dialogue,,0,0,0,,Are you sure?
+Dialogue: 0,0:07:49.51,0:07:50.20,FLIT - Dialogue,,0,0,0,,Oh no.
+Dialogue: 0,0:07:50.97,0:07:52.04,FLIT - Dialogue,,0,0,0,,Did you take away the arrow
+Dialogue: 0,0:07:52.18,0:07:52.96,FLIT - Dialogue,,0,0,0,,that shot Gu Yanzhen?
+Dialogue: 0,0:07:55.82,0:07:57.96,FLIT - Dialogue,,0,0,0,,May I ask why you're here at my store,
+Dialogue: 0,0:07:58.26,0:07:59.31,FLIT - Dialogue,,0,0,0,,Mr. Chen?
+Dialogue: 0,0:08:03.23,0:08:04.25,FLIT - Dialogue,,0,0,0,,I heard
+Dialogue: 0,0:08:05.22,0:08:07.29,FLIT - Dialogue,,0,0,0,,that Mr. Ning was wounded half a month ago.
+Dialogue: 0,0:08:13.43,0:08:14.66,FLIT - Dialogue,,0,0,0,,Thanks for your concern, Mr. Chen.
+Dialogue: 0,0:08:15.55,0:08:16.96,FLIT - Dialogue,,0,0,0,,My husband just fell by accident.
+Dialogue: 0,0:08:17.71,0:08:18.41,FLIT - Dialogue,,0,0,0,,Now,
+Dialogue: 0,0:08:18.71,0:08:19.85,FLIT - Dialogue,,0,0,0,,he's almost fully recovered.
+Dialogue: 0,0:08:21.27,0:08:21.97,FLIT - Dialogue,,0,0,0,,Is that so?
+Dialogue: 0,0:08:23.71,0:08:24.80,FLIT - Dialogue,,0,0,0,,I wonder
+Dialogue: 0,0:08:25.35,0:08:27.25,FLIT - Dialogue,,0,0,0,,if you have heard about a murder on the outskirts
+Dialogue: 0,0:08:27.42,0:08:28.86,FLIT - Dialogue,,0,0,0,,around half a month ago?
+Dialogue: 0,0:08:32.82,0:08:33.94,FLIT - Dialogue,,0,0,0,,I did read about it
+Dialogue: 0,0:08:34.11,0:08:34.96,FLIT - Dialogue,,0,0,0,,in Jiang Ling bulletin.
+Dialogue: 0,0:08:37.03,0:08:38.02,FLIT - Dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:08:38.95,0:08:40.68,FLIT - Dialogue,,0,0,0,,Killing three people in a row on one night.
+Dialogue: 0,0:08:44.63,0:08:46.24,FLIT - Dialogue,,0,0,0,,The suspect is cruel.
+Dialogue: 0,0:08:47.07,0:08:49.50,FLIT - Dialogue,,0,0,0,,He even chewed tree leaves while killing them
+Dialogue: 0,0:08:50.39,0:08:52.10,FLIT - Dialogue,,0,0,0,,to keep a clear mind.
+Dialogue: 0,0:08:58.12,0:08:59.44,FLIT - Dialogue,,0,0,0,,Doctor, how is he?
+Dialogue: 0,0:09:00.69,0:09:01.54,FLIT - Dialogue,,0,0,0,,Miss Su,
+Dialogue: 0,0:09:02.15,0:09:04.18,FLIT - Dialogue,,0,0,0,,Mr. Ning's tongue looks green.
+Dialogue: 0,0:09:05.15,0:09:08.61,FLIT - Dialogue,,0,0,0,,I presume he might have chewed some grass and leaves.
+Dialogue: 0,0:09:11.67,0:09:12.86,FLIT - Dialogue,,0,0,0,,According to the autopsy,
+Dialogue: 0,0:09:13.99,0:09:14.78,FLIT - Dialogue,,0,0,0,,Gu Yanzhen
+Dialogue: 0,0:09:15.19,0:09:16.38,FLIT - Dialogue,,0,0,0,,was shot with two arrows
+Dialogue: 0,0:09:17.03,0:09:18.10,FLIT - Dialogue,,0,0,0,,respectively on his leg
+Dialogue: 0,0:09:18.55,0:09:19.18,FLIT - Dialogue,,0,0,0,,and his chest.
+Dialogue: 0,0:09:25.47,0:09:26.86,FLIT - Dialogue,,0,0,0,,Are you suspecting my husband, sir?
+Dialogue: 0,0:09:28.99,0:09:30.02,FLIT - Dialogue,,0,0,0,,I'll be frank with you then.
+Dialogue: 0,0:09:31.87,0:09:33.14,FLIT - Dialogue,,0,0,0,,One of the three deceased
+Dialogue: 0,0:09:33.95,0:09:35.18,FLIT - Dialogue,,0,0,0,,is Gu Yanzhen.
+Dialogue: 0,0:09:36.67,0:09:38.42,FLIT - Dialogue,,0,0,0,,Mr. Ning and Mr. Gu
+Dialogue: 0,0:09:38.83,0:09:40.18,FLIT - Dialogue,,0,0,0,,were known for their feuds with each other.
+Dialogue: 0,0:09:41.51,0:09:43.34,FLIT - Dialogue,,0,0,0,,And Mr. Ning happened to be wounded that night.
+Dialogue: 0,0:09:46.07,0:09:47.54,FLIT - Dialogue,,0,0,0,,Quite a coincidence, huh?
+Dialogue: 0,0:09:52.55,0:09:53.16,FLIT - Dialogue,,0,0,0,,Please accept this.
+Dialogue: 0,0:09:53.51,0:09:54.14,FLIT - Dialogue,,0,0,0,,Thank you for your help, sir.
+Dialogue: 0,0:09:59.79,0:10:00.94,FLIT - Dialogue,,0,0,0,,I'm quite curious.
+Dialogue: 0,0:10:02.63,0:10:03.66,FLIT - Dialogue,,0,0,0,,I wonder what
+Dialogue: 0,0:10:04.35,0:10:05.10,FLIT - Dialogue,,0,0,0,,you've discovered.
+Dialogue: 0,0:10:08.63,0:10:09.70,FLIT - Dialogue,,0,0,0,,I forgot about that arrow.
+Dialogue: 0,0:10:11.55,0:10:12.52,FLIT - Dialogue,,0,0,0,,If they examine the body
+Dialogue: 0,0:10:13.15,0:10:14.14,FLIT - Dialogue,,0,0,0,,and find the evidence,
+Dialogue: 0,0:10:15.27,0:10:15.92,FLIT - Dialogue,,0,0,0,,I'll plead guilty.
+Dialogue: 0,0:10:19.75,0:10:20.46,FLIT - Dialogue,,0,0,0,,Then tell me.
+Dialogue: 0,0:10:21.09,0:10:21.98,FLIT - Dialogue,,0,0,0,,How did you kill him?
+Dialogue: 0,0:10:24.44,0:10:25.29,FLIT - Dialogue,,0,0,0,,That night,
+Dialogue: 0,0:10:40.79,0:10:42.38,FLIT - Dialogue,,0,0,0,,Gu Yanzhen hired two killers.
+Dialogue: 0,0:10:42.95,0:10:44.00,FLIT - Dialogue,,0,0,0,,And they wanted to harm Tan'er.
+Dialogue: 0,0:10:44.83,0:10:45.85,FLIT - Dialogue,,0,0,0,,He deserves to die.
+Dialogue: 0,0:10:47.11,0:10:48.37,FLIT - Dialogue,,0,0,0,,You're right about him.
+Dialogue: 0,0:10:50.14,0:10:50.89,FLIT - Dialogue,,0,0,0,,However,
+Dialogue: 0,0:10:52.07,0:10:53.95,FLIT - Dialogue,,0,0,0,,Gu Yanzhen wasn't killed by you.
+Dialogue: 0,0:10:54.79,0:10:55.33,FLIT - Dialogue,,0,0,0,,What did you say?
+Dialogue: 0,0:10:56.23,0:10:57.01,FLIT - Dialogue,,0,0,0,,I didn't kill him?
+Dialogue: 0,0:11:00.15,0:11:01.70,FLIT - Dialogue,,0,0,0,,There were actually
+Dialogue: 0,0:11:02.11,0:11:03.63,FLIT - Dialogue,,0,0,0,,two suspects there.
+Dialogue: 0,0:11:08.23,0:11:10.77,FLIT - Dialogue,,0,0,0,,Gu Yanzhen was killed by the arrow penetrating his heart.
+Dialogue: 0,0:11:11.67,0:11:12.82,FLIT - Dialogue,,0,0,0,,Regular people would think
+Dialogue: 0,0:11:13.43,0:11:15.14,FLIT - Dialogue,,0,0,0,,that the shot must be the fatal blow.
+Dialogue: 0,0:11:15.87,0:11:17.85,FLIT - Dialogue,,0,0,0,,But based on my experience through the years,
+Dialogue: 0,0:11:18.23,0:11:19.17,FLIT - Dialogue,,0,0,0,,that's not true.
+Dialogue: 0,0:11:20.91,0:11:22.30,FLIT - Dialogue,,0,0,0,,Even top crossbowmen of the Wu
+Dialogue: 0,0:11:22.59,0:11:24.22,FLIT - Dialogue,,0,0,0,,can only hit five out of ten targets
+Dialogue: 0,0:11:24.31,0:11:25.21,FLIT - Dialogue,,0,0,0,,from a hundred steps away.
+Dialogue: 0,0:11:26.19,0:11:27.22,FLIT - Dialogue,,0,0,0,,But on the night of the murder,
+Dialogue: 0,0:11:27.43,0:11:28.20,FLIT - Dialogue,,0,0,0,,it was pouring.
+Dialogue: 0,0:11:28.95,0:11:29.65,FLIT - Dialogue,,0,0,0,,You should know
+Dialogue: 0,0:11:29.91,0:11:31.82,FLIT - Dialogue,,0,0,0,,that if the string is soaked by rainwater,
+Dialogue: 0,0:11:31.99,0:11:32.95,FLIT - Dialogue,,0,0,0,,its elasticity will decrease significantly.
+Dialogue: 0,0:11:34.15,0:11:35.30,FLIT - Dialogue,,0,0,0,,Where you fell unconscious
+Dialogue: 0,0:11:35.31,0:11:36.94,FLIT - Dialogue,,0,0,0,,was over a hundred steps from the body.
+Dialogue: 0,0:11:37.83,0:11:38.59,FLIT - Dialogue,,0,0,0,,Think about it.
+Dialogue: 0,0:11:38.87,0:11:39.99,FLIT - Dialogue,,0,0,0,,Wasn't he out of range?
+Dialogue: 0,0:11:42.75,0:11:44.66,FLIT - Dialogue,,0,0,0,,So, someone else
+Dialogue: 0,0:11:44.95,0:11:46.08,FLIT - Dialogue,,0,0,0,,finished him for me?
+Dialogue: 0,0:11:49.47,0:11:51.02,FLIT - Dialogue,,0,0,0,,The arrow that killed Gu Yanzhen
+Dialogue: 0,0:11:52.19,0:11:53.98,FLIT - Dialogue,,0,0,0,,was stabbed into his chest.
+Dialogue: 0,0:11:55.59,0:11:56.35,FLIT - Dialogue,,0,0,0,,How can you tell?
+Dialogue: 0,0:11:58.55,0:12:00.02,FLIT - Dialogue,,0,0,0,,If it's shot by a crossbow,
+Dialogue: 0,0:12:00.19,0:12:01.16,FLIT - Dialogue,,0,0,0,,the end of the arrow
+Dialogue: 0,0:12:01.71,0:12:02.74,FLIT - Dialogue,,0,0,0,,is usually oblique.
+Dialogue: 0,0:12:03.87,0:12:05.47,FLIT - Dialogue,,0,0,0,,But the end of the arrow on Gu's back
+Dialogue: 0,0:12:06.03,0:12:07.63,FLIT - Dialogue,,0,0,0,,is pointing straightly to the sky.
+Dialogue: 0,0:12:08.31,0:12:09.73,FLIT - Dialogue,,0,0,0,,So, the killer stabbed him with the arrow.
+Dialogue: 0,0:12:16.27,0:12:17.42,FLIT - Dialogue,,0,0,0,,According to my inference,
+Dialogue: 0,0:12:18.15,0:12:19.31,FLIT - Dialogue,,0,0,0,,that was what killed the victim.
+Dialogue: 0,0:12:19.99,0:12:21.58,FLIT - Dialogue,,0,0,0,,And the killer has formidable strength.
+Dialogue: 0,0:12:22.19,0:12:23.08,FLIT - Dialogue,,0,0,0,,He's likely
+Dialogue: 0,0:12:23.27,0:12:24.45,FLIT - Dialogue,,0,0,0,,a top fighter.
+Dialogue: 0,0:12:27.71,0:12:30.30,FLIT - Dialogue,,0,0,0,,Ning Liheng ganged up with criminals\Nto assassinate government officials!
+Dialogue: 0,0:12:32.43,0:12:33.57,FLIT - Dialogue,,0,0,0,,Will this implicate Tan'er?
+Dialogue: 0,0:12:35.31,0:12:36.06,FLIT - Dialogue,,0,0,0,,Government officials
+Dialogue: 0,0:12:36.63,0:12:38.94,FLIT - Dialogue,,0,0,0,,are already having tea with your wife.
+Dialogue: 0,0:12:48.07,0:12:50.70,FLIT - Dialogue,,0,0,0,,Gu Yanzhen was a government official after all.
+Dialogue: 0,0:12:51.75,0:12:53.06,FLIT - Dialogue,,0,0,0,,But something like this actually happened.
+Dialogue: 0,0:12:55.27,0:12:58.20,FLIT - Dialogue,,0,0,0,,It's quite tricky for me to handle.
+Dialogue: 0,0:12:59.99,0:13:01.94,FLIT - Dialogue,,0,0,0,,Mr. Chen, you've worked hard on this case.
+Dialogue: 0,0:13:03.07,0:13:04.28,FLIT - Dialogue,,0,0,0,,In my humble opinion,
+Dialogue: 0,0:13:05.35,0:13:06.59,FLIT - Dialogue,,0,0,0,,maybe Mr. Gu
+Dialogue: 0,0:13:07.39,0:13:09.57,FLIT - Dialogue,,0,0,0,,killed the two robbers first
+Dialogue: 0,0:13:10.75,0:13:12.65,FLIT - Dialogue,,0,0,0,,and then died of severe injury in the woods.
+Dialogue: 0,0:13:13.71,0:13:14.46,FLIT - Dialogue,,0,0,0,,Therefore,
+Dialogue: 0,0:13:15.59,0:13:17.49,FLIT - Dialogue,,0,0,0,,the three of them died together.
+Dialogue: 0,0:13:29.23,0:13:30.97,FLIT - Dialogue,,0,0,0,,Don't underestimate your wife.
+Dialogue: 0,0:13:31.87,0:13:33.46,FLIT - Dialogue,,0,0,0,,She's way better at dealing with
+Dialogue: 0,0:13:33.91,0:13:35.88,FLIT - Dialogue,,0,0,0,,the government than you are.
+Dialogue: 0,0:13:36.87,0:13:38.37,FLIT - Dialogue,,0,0,0,,They went to your wife
+Dialogue: 0,0:13:38.63,0:13:39.64,FLIT - Dialogue,,0,0,0,,just for bribes
+Dialogue: 0,0:13:39.87,0:13:40.99,FLIT - Dialogue,,0,0,0,,so that they could buy liquor.
+Dialogue: 0,0:13:43.31,0:13:44.95,FLIT - Dialogue,,0,0,0,,I totally agree with you.
+Dialogue: 0,0:13:46.23,0:13:48.02,FLIT - Dialogue,,0,0,0,,Both Yang Yi and Yang Heng
+Dialogue: 0,0:13:48.35,0:13:50.59,FLIT - Dialogue,,0,0,0,,were wanted by the government after all.
+Dialogue: 0,0:13:51.23,0:13:52.68,FLIT - Dialogue,,0,0,0,,Killing for money
+Dialogue: 0,0:13:52.91,0:13:54.16,FLIT - Dialogue,,0,0,0,,is exactly what they would do.
+Dialogue: 0,0:13:56.23,0:13:57.36,FLIT - Dialogue,,0,0,0,,Take care, Mr. Chen.
+Dialogue: 0,0:14:02.72,0:14:03.40,FLIT - Dialogue,,0,0,0,,Tan'er,
+Dialogue: 0,0:14:03.79,0:14:05.33,FLIT - Dialogue,,0,0,0,,Mr. Ning has been suspected multiple times.
+Dialogue: 0,0:14:06.19,0:14:07.78,FLIT - Dialogue,,0,0,0,,You may be able to make up stories for him this time,
+Dialogue: 0,0:14:08.03,0:14:08.84,FLIT - Dialogue,,0,0,0,,but next time...
+Dialogue: 0,0:14:09.47,0:14:10.11,FLIT - Dialogue,,0,0,0,,Enough.
+Dialogue: 0,0:14:10.59,0:14:11.51,FLIT - Dialogue,,0,0,0,,Don't mention this again.
+Dialogue: 0,0:14:12.43,0:14:13.13,FLIT - Dialogue,,0,0,0,,Tan'er?
+Dialogue: 0,0:14:17.43,0:14:18.65,FLIT - Dialogue,,0,0,0,,Tan'er would definitely think
+Dialogue: 0,0:14:18.95,0:14:20.10,FLIT - Dialogue,,0,0,0,,that I colluded with the killer.
+Dialogue: 0,0:14:21.23,0:14:22.19,FLIT - Dialogue,,0,0,0,,When they close the case,
+Dialogue: 0,0:14:22.51,0:14:23.83,FLIT - Dialogue,,0,0,0,,it'll be difficult to find the real killer.
+Dialogue: 0,0:14:25.99,0:14:27.32,FLIT - Dialogue,,0,0,0,,Here's another piece of good news for you.
+Dialogue: 0,0:14:28.43,0:14:29.39,FLIT - Dialogue,,0,0,0,,Gu Yanzhen
+Dialogue: 0,0:14:29.83,0:14:31.41,FLIT - Dialogue,,0,0,0,,often hung out with the Wu family
+Dialogue: 0,0:14:31.52,0:14:32.61,FLIT - Dialogue,,0,0,0,,and Song Xian.
+Dialogue: 0,0:14:34.75,0:14:35.97,FLIT - Dialogue,,0,0,0,,Wu Qilong?
+Dialogue: 0,0:14:37.63,0:14:40.10,FLIT - Dialogue,,0,0,0,,So, Gu Yanzhen was the middleman\Nbetween the Wu family and Song Xian?
+Dialogue: 0,0:14:41.91,0:14:43.65,FLIT - Dialogue,,0,0,0,,If Wu Qilong and Song Xian
+Dialogue: 0,0:14:43.83,0:14:45.13,FLIT - Dialogue,,0,0,0,,know the whereabouts of Gu Yanzhen,
+Dialogue: 0,0:14:45.83,0:14:47.24,FLIT - Dialogue,,0,0,0,,and if they take the opportunity
+Dialogue: 0,0:14:47.75,0:14:49.14,FLIT - Dialogue,,0,0,0,,to make it look like I killed him,
+Dialogue: 0,0:14:50.11,0:14:51.64,FLIT - Dialogue,,0,0,0,,they'll be able to frame the Su family.
+Dialogue: 0,0:14:52.88,0:14:53.55,FLIT - Dialogue,,0,0,0,,Correct.
+Dialogue: 0,0:14:55.19,0:14:57.51,FLIT - Dialogue,,0,0,0,,This is a serious deal.
+Dialogue: 0,0:14:58.59,0:15:00.12,FLIT - Dialogue,,0,0,0,,You're doing business with Mr. Kang,
+Dialogue: 0,0:15:00.47,0:15:02.18,FLIT - Dialogue,,0,0,0,,and Wu Qilong is in cahoots with Song Xian.
+Dialogue: 0,0:15:02.99,0:15:05.25,FLIT - Dialogue,,0,0,0,,The magistrate can't offend either of you.
+Dialogue: 0,0:15:06.85,0:15:09.37,FLIT - Dialogue,,0,0,0,,So he told the constable to ask Tan'er for a bribe.
+Dialogue: 0,0:15:10.35,0:15:11.40,FLIT - Dialogue,,0,0,0,,At least he won't return empty-handed.
+Dialogue: 0,0:15:12.31,0:15:13.33,FLIT - Dialogue,,0,0,0,,And he also did us a favor.
+Dialogue: 0,0:15:14.59,0:15:15.31,FLIT - Dialogue,,0,0,0,,You're clever.
+Dialogue: 0,0:15:15.75,0:15:16.63,FLIT - Dialogue,,0,0,0,,This thing happened
+Dialogue: 0,0:15:17.03,0:15:18.05,FLIT - Dialogue,,0,0,0,,because of me after all.
+Dialogue: 0,0:15:18.83,0:15:19.82,FLIT - Dialogue,,0,0,0,,I have to turn the table.
+Dialogue: 0,0:15:21.02,0:15:21.83,FLIT - Dialogue,,0,0,0,,If so,
+Dialogue: 0,0:15:22.23,0:15:22.83,FLIT - Dialogue,,0,0,0,,why don't we team up?
+Dialogue: 0,0:15:23.31,0:15:24.26,FLIT - Dialogue,,0,0,0,,Song Xian happens to be
+Dialogue: 0,0:15:24.35,0:15:25.61,FLIT - Dialogue,,0,0,0,,in Jiang Ling today.
+Dialogue: 0,0:15:26.51,0:15:27.88,FLIT - Dialogue,,0,0,0,,This is an escape tool.
+Dialogue: 0,0:15:28.27,0:15:29.16,FLIT - Dialogue,,0,0,0,,It'll come in handy when you're in danger.
+Dialogue: 0,0:15:32.83,0:15:35.06,FLIT - Dialogue,,0,0,0,,What kind of place is White Horse Art House?
+Dialogue: 0,0:15:36.03,0:15:37.02,FLIT - Dialogue,,0,0,0,,Why do I need this?
+Dialogue: 0,0:15:38.71,0:15:40.21,FLIT - Dialogue,,0,0,0,,White Horse Art House?
+Dialogue: 0,0:15:41.31,0:15:42.34,FLIT - Dialogue,,0,0,0,,Art House?
+Dialogue: 0,0:15:43.47,0:15:44.90,FLIT - Dialogue,,0,0,0,,Could it be that kind of place?
+Dialogue: 0,0:15:47.51,0:15:48.30,FLIT - Dialogue,,0,0,0,,It's fine.
+Dialogue: 0,0:15:51.18,0:15:52.55,FLIT - Dialogue,,0,0,0,,Steamed buns for sale!
+Dialogue: 0,0:15:56.93,0:15:58.38,FLIT - Dialogue,,0,0,0,,White Horse Art House?
+Dialogue: 0,0:15:59.73,0:16:00.97,FLIT - Dialogue,,0,0,0,,Would it be dangerous?
+Dialogue: 0,0:16:03.52,0:16:04.89,FLIT - Dialogue,,0,0,0,,Just one escape tool?
+Dialogue: 0,0:16:05.99,0:16:08.31,FLIT - Dialogue,,0,0,0,,- Will it work? - Premium spices from the Western Regions!
+Dialogue: 0,0:16:10.06,0:16:10.66,FLIT - Dialogue,,0,0,0,,Spices?
+Dialogue: 0,0:16:11.22,0:16:14.02,FLIT - Dialogue,,0,0,0,,- Top spices from the Western Regions!\N- I have to come up with a Plan B.
+Dialogue: 0,0:16:15.17,0:16:15.86,FLIT - Dialogue,,0,0,0,,Sir, come on in!
+Dialogue: 0,0:16:15.87,0:16:17.51,FLIT - Dialogue,,0,0,0,,I like your compliments. I'll take it.
+Dialogue: 0,0:16:17.64,0:16:18.48,FLIT - Dialogue,,0,0,0,,You got it!
+Dialogue: 0,0:16:18.79,0:16:20.72,FLIT - Dialogue,,0,0,0,,Do you have the same design as the one Mr. Sun used?
+Dialogue: 0,0:16:20.92,0:16:21.40,FLIT - Dialogue,,0,0,0,,Mr. Sun?
+Dialogue: 0,0:16:21.41,0:16:22.13,FLIT - Dialogue,,0,0,0,,Yeah!
+Dialogue: 0,0:16:22.20,0:16:22.82,FLIT - Dialogue,,0,0,0,,Allow me to find it for you.
+Dialogue: 0,0:16:22.83,0:16:23.23,FLIT - Dialogue,,0,0,0,,Okay.
+Dialogue: 0,0:16:23.25,0:16:23.78,FLIT - Dialogue,,0,0,0,,Take care.
+Dialogue: 0,0:16:24.32,0:16:25.34,FLIT - Dialogue,,0,0,0,,This will work.
+Dialogue: 0,0:16:29.94,0:16:31.18,FLIT - Dialogue,,0,0,0,,Ning Liheng!
+Dialogue: 0,0:16:44.34,0:16:45.17,FLIT - Dialogue,,0,0,0,,Miss,
+Dialogue: 0,0:16:45.55,0:16:48.44,FLIT - Dialogue,,0,0,0,,judging by your husband's peculiar walking manner,
+Dialogue: 0,0:16:49.05,0:16:50.65,FLIT - Dialogue,,0,0,0,,I think he's heading towards...
+Dialogue: 0,0:16:50.73,0:16:51.87,FLIT - Dialogue,,0,0,0,,I shouldn't say it out loud.
+Dialogue: 0,0:16:52.83,0:16:53.57,FLIT - Dialogue,,0,0,0,,Where can I buy knives?
+Dialogue: 0,0:16:54.87,0:16:55.97,FLIT - Dialogue,,0,0,0,,Why do you need...
+Dialogue: 0,0:16:56.45,0:16:57.25,FLIT - Dialogue,,0,0,0,,I need to chop some meat
+Dialogue: 0,0:16:58.26,0:16:58.99,FLIT - Dialogue,,0,0,0,,for my dumplings.
+Dialogue: 0,0:17:00.79,0:17:02.40,FLIT - Dialogue,,0,0,0,,Oh my god.
+Dialogue: 0,0:17:03.07,0:17:05.02,FLIT - Dialogue,,0,0,0,,This is ruining my well-preserved reputation!
+Dialogue: 0,0:17:08.03,0:17:10.54,FLIT - Dialogue,,0,0,0,,Mr. Wang, you wrote this stroke so well!
+Dialogue: 0,0:17:13.64,0:17:18.91,FLIT - Dialogue,,0,0,0,,Gee! It's so adorable! I want to eat it so much!
+Dialogue: 0,0:17:18.91,0:17:21.38,FLIT - Dialogue,,0,0,0,,Why can't I touch him after giving him tips?
+Dialogue: 0,0:17:22.13,0:17:23.44,FLIT - Dialogue,,0,0,0,,You should be content that you can see him.
+Dialogue: 0,0:17:23.71,0:17:26.00,FLIT - Dialogue,,0,0,0,,Mr. Wu wrote a character! It's my name!
+Dialogue: 0,0:17:26.03,0:17:27.10,FLIT - Dialogue,,0,0,0,,Sir,
+Dialogue: 0,0:17:27.11,0:17:28.98,FLIT - Dialogue,,0,0,0,,your calligraphy is so classy!
+Dialogue: 0,0:17:29.15,0:17:30.22,FLIT - Dialogue,,0,0,0,,Mr. Su!
+Dialogue: 0,0:17:30.35,0:17:33.42,FLIT - Dialogue,,0,0,0,,Mr. Su's sword dance is so manly!
+Dialogue: 0,0:17:36.43,0:17:38.91,FLIT - Dialogue,,0,0,0,,Mr. Miao, your tweedle sounds so pleasing!
+Dialogue: 0,0:17:39.55,0:17:40.70,FLIT - Dialogue,,0,0,0,,Geez, I don't know what to say.
+Dialogue: 0,0:17:40.74,0:17:41.68,FLIT - Dialogue,,0,0,0,,My dream came true today.
+Dialogue: 0,0:17:41.70,0:17:42.90,FLIT - Dialogue,,0,0,0,,Are the fans of the Wu
+Dialogue: 0,0:17:43.59,0:17:45.18,FLIT - Dialogue,,0,0,0,,just as fanatical?
+Dialogue: 0,0:17:45.75,0:17:47.50,FLIT - Dialogue,,0,0,0,,Your painting looks great!
+Dialogue: 0,0:17:47.79,0:17:50.26,FLIT - Dialogue,,0,0,0,,I love you! You're awesome!
+Dialogue: 0,0:18:12.43,0:18:13.77,FLIT - Dialogue,,0,0,0,,This is my tribute to you.
+Dialogue: 0,0:18:15.15,0:18:16.36,FLIT - Dialogue,,0,0,0,,Please accept it.
+Dialogue: 0,0:18:37.83,0:18:39.00,FLIT - Dialogue,,0,0,0,,Mr. Wu,
+Dialogue: 0,0:18:39.70,0:18:41.75,FLIT - Dialogue,,0,0,0,,there's no need to be nervous.
+Dialogue: 0,0:18:44.67,0:18:45.61,FLIT - Dialogue,,0,0,0,,Mr. Song, meeting you
+Dialogue: 0,0:18:45.63,0:18:46.86,FLIT - Dialogue,,0,0,0,,at this place
+Dialogue: 0,0:18:47.39,0:18:48.10,FLIT - Dialogue,,0,0,0,,is somewhat
+Dialogue: 0,0:18:48.95,0:18:49.87,FLIT - Dialogue,,0,0,0,,uncomfortable.
+Dialogue: 0,0:18:53.60,0:18:55.91,FLIT - Dialogue,,0,0,0,,This is all because of that Ning Yi.
+Dialogue: 0,0:18:58.27,0:19:00.27,FLIT - Dialogue,,0,0,0,,Is it related to the Disaster Relief Manual?
+Dialogue: 0,0:19:03.87,0:19:05.61,FLIT - Dialogue,,0,0,0,,The manual was submitted to the capital.
+Dialogue: 0,0:19:06.19,0:19:07.11,FLIT - Dialogue,,0,0,0,,The court ordered the Wulie Army
+Dialogue: 0,0:19:07.59,0:19:10.45,FLIT - Dialogue,,0,0,0,,to be stationed outside the city every day
+Dialogue: 0,0:19:10.79,0:19:12.34,FLIT - Dialogue,,0,0,0,,to keep an eye on those stinky beggars!
+Dialogue: 0,0:19:13.46,0:19:14.72,FLIT - Dialogue,,0,0,0,,I feel sorry for you, Mr. Song.
+Dialogue: 0,0:19:15.25,0:19:16.48,FLIT - Dialogue,,0,0,0,,It's right for you
+Dialogue: 0,0:19:17.07,0:19:18.57,FLIT - Dialogue,,0,0,0,,to be cautious in summoning me.
+Dialogue: 0,0:19:19.85,0:19:20.91,FLIT - Dialogue,,0,0,0,,There will always be
+Dialogue: 0,0:19:21.15,0:19:23.16,FLIT - Dialogue,,0,0,0,,officials and businessmen in other restaurants.
+Dialogue: 0,0:19:24.11,0:19:26.36,FLIT - Dialogue,,0,0,0,,But this place is unique.
+Dialogue: 0,0:19:26.75,0:19:28.38,FLIT - Dialogue,,0,0,0,,There's nobody else here
+Dialogue: 0,0:19:29.07,0:19:30.62,FLIT - Dialogue,,0,0,0,,except for adopted sons-in-law and pretty ladies.
+Dialogue: 0,0:19:38.64,0:19:39.25,FLIT - Dialogue,,0,0,0,,Hold on.
+Dialogue: 0,0:19:39.31,0:19:39.95,FLIT - Dialogue,,0,0,0,,Sir!
+Dialogue: 0,0:19:40.11,0:19:41.31,FLIT - Dialogue,,0,0,0,,- Aren't you... - I'm not.
+Dialogue: 0,0:19:41.33,0:19:41.99,FLIT - Dialogue,,0,0,0,,What's your name again?
+Dialogue: 0,0:19:42.31,0:19:43.40,FLIT - Dialogue,,0,0,0,,You didn't see me.
+Dialogue: 0,0:19:47.51,0:19:49.38,FLIT - Dialogue,,0,0,0,,Mr. Song is really considerate.
+Dialogue: 0,0:19:50.27,0:19:52.60,FLIT - Dialogue,,0,0,0,,Things used to be easy when we had Gu Yanzhen
+Dialogue: 0,0:19:52.75,0:19:53.71,FLIT - Dialogue,,0,0,0,,as the go-between.
+Dialogue: 0,0:19:55.31,0:19:56.45,FLIT - Dialogue,,0,0,0,,But now...
+Dialogue: 0,0:20:03.29,0:20:04.61,FLIT - Dialogue,,0,0,0,,Do you know
+Dialogue: 0,0:20:04.82,0:20:06.72,FLIT - Dialogue,,0,0,0,,who exactly killed Gu Yanzhen?
+Dialogue: 0,0:20:08.09,0:20:10.48,FLIT - Dialogue,,0,0,0,,The magistrate said it was a robbery.
+Dialogue: 0,0:20:11.63,0:20:12.92,FLIT - Dialogue,,0,0,0,,You think I'd buy that?
+Dialogue: 0,0:20:14.07,0:20:15.72,FLIT - Dialogue,,0,0,0,,I've also been collecting information lately.
+Dialogue: 0,0:20:16.63,0:20:17.93,FLIT - Dialogue,,0,0,0,,The government kept their mouths shut.
+Dialogue: 0,0:20:19.03,0:20:20.08,FLIT - Dialogue,,0,0,0,,And nothing
+Dialogue: 0,0:20:20.43,0:20:21.64,FLIT - Dialogue,,0,0,0,,came from the streets.
+Dialogue: 0,0:20:24.99,0:20:26.66,FLIT - Dialogue,,0,0,0,,The one who killed Gu Yanzhen
+Dialogue: 0,0:20:26.79,0:20:28.62,FLIT - Dialogue,,0,0,0,,is hiding pretty well, huh?
+Dialogue: 0,0:20:30.43,0:20:32.11,FLIT - Dialogue,,0,0,0,,Looks like they didn't kill him.
+Dialogue: 0,0:20:33.03,0:20:33.94,FLIT - Dialogue,,0,0,0,,However,
+Dialogue: 0,0:20:33.97,0:20:35.90,FLIT - Dialogue,,0,0,0,,you've been his patron for years.
+Dialogue: 0,0:20:36.31,0:20:38.52,FLIT - Dialogue,,0,0,0,,This is a great loss for you.
+Dialogue: 0,0:20:40.91,0:20:41.66,FLIT - Dialogue,,0,0,0,,Forget it.
+Dialogue: 0,0:20:42.79,0:20:44.89,FLIT - Dialogue,,0,0,0,,It's normal to gain or lose
+Dialogue: 0,0:20:45.03,0:20:46.10,FLIT - Dialogue,,0,0,0,,when it comes to business.
+Dialogue: 0,0:20:47.27,0:20:48.30,FLIT - Dialogue,,0,0,0,,I've always been
+Dialogue: 0,0:20:48.43,0:20:50.08,FLIT - Dialogue,,0,0,0,,a fair player.
+Dialogue: 0,0:20:53.47,0:20:54.38,FLIT - Dialogue,,0,0,0,,Mr. Wu,
+Dialogue: 0,0:20:56.75,0:20:59.91,FLIT - Dialogue,,0,0,0,,what about the sea goods that I deposited at Gu's house?
+Dialogue: 0,0:21:00.83,0:21:02.20,FLIT - Dialogue,,0,0,0,,Once everything settles down,
+Dialogue: 0,0:21:03.31,0:21:05.25,FLIT - Dialogue,,0,0,0,,I'll send someone to fetch them.
+Dialogue: 0,0:21:16.35,0:21:17.22,FLIT - Dialogue,,0,0,0,,Sir, please take a look.
+Dialogue: 0,0:21:19.23,0:21:20.37,FLIT - Dialogue,,0,0,0,,Previously, our situation
+Dialogue: 0,0:21:20.59,0:21:22.27,FLIT - Dialogue,,0,0,0,,was like the divinatory symbol Gen (bound).
+Dialogue: 0,0:21:23.15,0:21:24.45,FLIT - Dialogue,,0,0,0,,We're surrounded by two mountains.
+Dialogue: 0,0:21:24.59,0:21:25.87,FLIT - Dialogue,,0,0,0,,The way ahead
+Dialogue: 0,0:21:27.15,0:21:28.47,FLIT - Dialogue,,0,0,0,,is blocked off.
+Dialogue: 0,0:21:28.87,0:21:30.52,FLIT - Dialogue,,0,0,0,,We can only move step by step.
+Dialogue: 0,0:21:31.87,0:21:33.62,FLIT - Dialogue,,0,0,0,,Gu Yanzhen was so compulsive
+Dialogue: 0,0:21:33.87,0:21:35.19,FLIT - Dialogue,,0,0,0,,that he almost ruined our plan.
+Dialogue: 0,0:21:37.67,0:21:39.46,FLIT - Dialogue,,0,0,0,,But now,
+Dialogue: 0,0:21:41.47,0:21:42.54,FLIT - Dialogue,,0,0,0,,he's dead.
+Dialogue: 0,0:21:44.75,0:21:45.97,FLIT - Dialogue,,0,0,0,,The divinatory symbol has become...
+Dialogue: 0,0:21:46.52,0:21:47.48,FLIT - Dialogue,,0,0,0,,Mountain and earth.
+Dialogue: 0,0:21:48.07,0:21:49.10,FLIT - Dialogue,,0,0,0,,This is the hexagram Bo (stripping).
+Dialogue: 0,0:21:50.03,0:21:51.34,FLIT - Dialogue,,0,0,0,,Yin will prevail over Yang.
+Dialogue: 0,0:21:51.71,0:21:53.16,FLIT - Dialogue,,0,0,0,,The old will be replaced by the new.
+Dialogue: 0,0:21:57.23,0:21:58.70,FLIT - Dialogue,,0,0,0,,I admire your strategy,
+Dialogue: 0,0:21:59.03,0:22:00.14,FLIT - Dialogue,,0,0,0,,Mr. Wu!
+Dialogue: 0,0:22:00.86,0:22:02.62,FLIT - Dialogue,,0,0,0,,I guess what you want
+Dialogue: 0,0:22:02.95,0:22:06.43,FLIT - Dialogue,,0,0,0,,is more than just defeating Su Tan'er, right?
+Dialogue: 0,0:22:06.99,0:22:09.15,FLIT - Dialogue,,0,0,0,,You do read my mind, Mr. Song.
+Dialogue: 0,0:22:10.99,0:22:12.30,FLIT - Dialogue,,0,0,0,,He's trying to swallow up the Su family.
+Dialogue: 0,0:22:12.83,0:22:14.26,FLIT - Dialogue,,0,0,0,,You would make plans
+Dialogue: 0,0:22:14.43,0:22:16.13,FLIT - Dialogue,,0,0,0,,before launching a military action.
+Dialogue: 0,0:22:16.87,0:22:18.02,FLIT - Dialogue,,0,0,0,,Commercial wars are no different.
+Dialogue: 0,0:22:19.23,0:22:20.65,FLIT - Dialogue,,0,0,0,,I have more chess pieces
+Dialogue: 0,0:22:20.95,0:22:22.92,FLIT - Dialogue,,0,0,0,,other than Gu Yanzhen.
+Dialogue: 0,0:22:26.87,0:22:28.61,FLIT - Dialogue,,0,0,0,,If this chess piece can work,
+Dialogue: 0,0:22:29.07,0:22:30.57,FLIT - Dialogue,,0,0,0,,to Su Tan'er,
+Dialogue: 0,0:22:31.11,0:22:33.08,FLIT - Dialogue,,0,0,0,,it'll be a fatal blow.
+Dialogue: 0,0:22:34.11,0:22:34.93,FLIT - Dialogue,,0,0,0,,Cheers, Mr. Song.
+Dialogue: 0,0:22:35.11,0:22:36.28,FLIT - Dialogue,,0,0,0,,Cheers, Mr. Wu.
+Dialogue: 0,0:22:51.70,0:22:52.26,FLIT - Dialogue,,0,0,0,,Sir,
+Dialogue: 0,0:22:52.35,0:22:53.30,FLIT - Dialogue,,0,0,0,,he was eavesdropping on us outside.
+Dialogue: 0,0:22:54.93,0:22:55.73,FLIT - Dialogue,,0,0,0,,Who are you?
+Dialogue: 0,0:22:58.27,0:22:59.20,FLIT - Dialogue,,0,0,0,,It's a misunderstanding.
+Dialogue: 0,0:22:59.59,0:23:02.30,FLIT - Dialogue,,0,0,0,,I'm here to deliver wine for you two.
+Dialogue: 0,0:23:04.11,0:23:05.14,FLIT - Dialogue,,0,0,0,,Ning Yi?
+Dialogue: 0,0:23:05.79,0:23:06.59,FLIT - Dialogue,,0,0,0,,Why are you here?
+Dialogue: 0,0:23:08.02,0:23:08.78,FLIT - Dialogue,,0,0,0,,See you later!
+Dialogue: 0,0:23:09.02,0:23:09.94,FLIT - Dialogue,,0,0,0,,You have a death wish!
+Dialogue: 0,0:23:12.76,0:23:13.36,FLIT - Dialogue,,0,0,0,,No, you won't!
+Dialogue: 0,0:23:17.23,0:23:17.86,FLIT - Dialogue,,0,0,0,,There's no escape!
+Dialogue: 0,0:23:23.91,0:23:24.78,FLIT - Dialogue,,0,0,0,,Catch him!
+Dialogue: 0,0:23:29.67,0:23:30.33,FLIT - Dialogue,,0,0,0,,So much smoke!
+Dialogue: 0,0:23:30.51,0:23:31.22,FLIT - Dialogue,,0,0,0,,Mr. Song!
+Dialogue: 0,0:23:32.59,0:23:33.40,FLIT - Dialogue,,0,0,0,,After him!
+Dialogue: 0,0:23:33.43,0:23:34.38,FLIT - Dialogue,,0,0,0,,Don't let him get away!
+Dialogue: 0,0:23:42.18,0:23:42.78,FLIT - Dialogue,,0,0,0,,Where is he?
+Dialogue: 0,0:23:42.80,0:23:45.13,FLIT - Dialogue,,0,0,0,,Lu Hongti, your escape tool is affecting me too!
+Dialogue: 0,0:23:45.95,0:23:46.46,FLIT - Dialogue,,0,0,0,,Is this the place?
+Dialogue: 0,0:23:51.55,0:23:52.52,FLIT - Dialogue,,0,0,0,,Get him!
+Dialogue: 0,0:24:00.75,0:24:01.74,FLIT - Dialogue,,0,0,0,,Try this!
+Dialogue: 0,0:24:03.63,0:24:05.03,FLIT - Dialogue,,0,0,0,,Premium chili powder from the Western Region!
+Dialogue: 0,0:24:05.04,0:24:05.91,FLIT - Dialogue,,0,0,0,,What the hell is this?
+Dialogue: 0,0:24:05.94,0:24:07.14,FLIT - Dialogue,,0,0,0,,- What's this? - For distinguished guests only!
+Dialogue: 0,0:24:07.15,0:24:08.34,FLIT - Dialogue,,0,0,0,,- It hurts! - Feel good, huh?
+Dialogue: 0,0:24:08.36,0:24:09.26,FLIT - Dialogue,,0,0,0,,Get him!
+Dialogue: 0,0:24:10.03,0:24:11.14,FLIT - Dialogue,,0,0,0,,Get him now!
+Dialogue: 0,0:24:12.79,0:24:15.18,FLIT - Dialogue,,0,0,0,,Don't let that brat get away!
+Dialogue: 0,0:24:16.43,0:24:17.63,FLIT - Dialogue,,0,0,0,,Bought tools are much better.
+Dialogue: 0,0:24:17.64,0:24:18.58,FLIT - Dialogue,,0,0,0,,Get him!
+Dialogue: 0,0:24:48.03,0:24:48.86,FLIT - Dialogue,,0,0,0,,Oh my gosh.
+Dialogue: 0,0:24:49.07,0:24:51.18,FLIT - Dialogue,,0,0,0,,Our house actually hid a surprise like this?
+Dialogue: 0,0:24:51.99,0:24:54.10,FLIT - Dialogue,,0,0,0,,It's beautiful!
+Dialogue: 0,0:24:56.11,0:24:57.02,FLIT - Dialogue,,0,0,0,,Now I remember!
+Dialogue: 0,0:24:57.35,0:24:57.86,FLIT - Dialogue,,0,0,0,,You are
+Dialogue: 0,0:24:58.07,0:24:59.58,FLIT - Dialogue,,0,0,0,,the adopted son-in-law of the Su family!
+Dialogue: 0,0:25:03.99,0:25:04.98,FLIT - Dialogue,,0,0,0,,It's indeed beautiful.
+Dialogue: 0,0:25:05.31,0:25:07.06,FLIT - Dialogue,,0,0,0,,But my eyes hurt.
+Dialogue: 0,0:25:14.39,0:25:15.26,FLIT - Dialogue,,0,0,0,,That was fun.
+Dialogue: 0,0:25:17.03,0:25:17.84,FLIT - Dialogue,,0,0,0,,Sorry, guys.
+Dialogue: 0,0:25:21.11,0:25:21.87,FLIT - Dialogue,,0,0,0,,Tan'er?
+Dialogue: 0,0:25:22.22,0:25:22.75,FLIT - Dialogue,,0,0,0,,Yi,
+Dialogue: 0,0:25:24.27,0:25:25.31,FLIT - Dialogue,,0,0,0,,you have a lot of free time, huh?
+Dialogue: 0,0:25:28.75,0:25:29.66,FLIT - Dialogue,,0,0,0,,I told you before.
+Dialogue: 0,0:25:29.95,0:25:31.92,FLIT - Dialogue,,0,0,0,,All adopted sons-in-law come here.
+Dialogue: 0,0:25:37.75,0:25:38.57,FLIT - Dialogue,,0,0,0,,My reputation
+Dialogue: 0,0:25:39.43,0:25:40.69,FLIT - Dialogue,,0,0,0,,is now totally ruined.
+Dialogue: 0,0:25:43.99,0:25:46.06,FLIT - Dialogue,,0,0,0,,Some say that Hongti the Peacekeeper
+Dialogue: 0,0:25:46.39,0:25:47.67,FLIT - Dialogue,,0,0,0,,is formidable in the martial arts world.
+Dialogue: 0,0:25:49.47,0:25:50.26,FLIT - Dialogue,,0,0,0,,I'll put it this way.
+Dialogue: 0,0:25:50.75,0:25:52.20,FLIT - Dialogue,,0,0,0,,The real top fighters,
+Dialogue: 0,0:25:55.15,0:25:56.10,FLIT - Dialogue,,0,0,0,,in my eyes,
+Dialogue: 0,0:25:56.23,0:25:57.46,FLIT - Dialogue,,0,0,0,,there are only a handful of them.
+Dialogue: 0,0:25:58.27,0:25:59.26,FLIT - Dialogue,,0,0,0,,As for the nickname,
+Dialogue: 0,0:26:00.15,0:26:01.42,FLIT - Dialogue,,0,0,0,,my disciple, Ning Yi, came up with it.
+Dialogue: 0,0:26:02.51,0:26:03.74,FLIT - Dialogue,,0,0,0,,If you're willing to spare some coins,
+Dialogue: 0,0:26:04.51,0:26:05.50,FLIT - Dialogue,,0,0,0,,I'll consider
+Dialogue: 0,0:26:05.83,0:26:07.41,FLIT - Dialogue,,0,0,0,,taking you in as my disciple.
+
+[Aegisub Extradata]
+Data: 7,a-mo,e{"uuid"#3A"7bb65cfe-4d4f-4ea2-a006-4df0547c4212"#2C"originalText"#3A"{\\fs36\\fax0.1\\bord2\\frz346.1\\c&H140B20&\\3c&HA29BAF&\\pos(953.948#2C611.2)}Su's Account Book"}
+Data: 8,a-mo,e{"uuid"#3A"876ddef9-11da-4e1e-9bf3-83012ca5314b"#2C"originalText"#3A"{\\fry3\\fs50\\frx-5\\bord2\\shad3\\blur2\\c&H282A33&\\3c&H4B4B57&\\pos(1040.946#2C200)\\frz346.3}Su's Fabrics Flagship Store"}
+Data: 9,a-mo,e{"uuid"#3A"270ec830-5fe0-46e9-96b1-37a11e67f76f"#2C"originalText"#3A"{\\fs60\\bord3\\blur1\\c&H010003&\\3c&H37353A&\\pos(1066.667#2C194)}Luo's Agilawood"}

@@ -1,0 +1,419 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.73,0:00:12.65,5-normal,signs,0,0,0,,{\fad(600,1300)\fs55\bord0\shad0\c&H1B1B1B&\b0\pos(1262,808.8)}Goethe
+Dialogue: 0,0:00:06.81,0:00:12.65,5-normal,signs,0,0,0,,{\fad(900,1300)\fs55\bord0\shad0\c&H1B1B1B&\b0\pos(851.333,851.333)}Ginpachi Sakata
+Dialogue: 0,0:00:09.15,0:00:12.65,6-normal,signs,0,0,0,,{\fad(900,1300)\fs55\bord3\shad0\c&H1B1B1B&\pos(528,851.333)\b0\3c&HC5EFF6&}Shinpachi Shimura
+Comment: 0,0:00:18.80,0:00:21.03,5-normal,,0,0,0,,{\fs80\bord3\frz15.02\c&H353535&\3c&HFFFFFF&\pos(356,146)}Mr. Ginpachi
+Comment: 0,0:00:32.24,0:00:36.53,5-normal,,0,0,0,,{\fs95\bord1\fad(500,0)\c&HFFFFFF&\b1\pos(942,206)\3c&HF6C866&}GINTAMA - Mr.Ginpachi's Zany Class
+Comment: 0,0:00:36.53,0:00:38.53,5-normal,,0,0,0,,{\fs95\bord0\c&HCEAC52&\b1\3c&HF6C866&\pos(948,116)}GINTAMA - Mr.Ginpachi's Zany Class
+Dialogue: 0,0:01:51.00,0:01:55.34,5-normal,signs,0,0,0,,{\blur0\bord3\fs85\shad3\pos(960,106)\c&HA50040&\3c&HFFFFFF&\4c&H4A1199&\b1}It's a School Ghost Story This Time\NShinpachi and the Others Sneak Into School at Night
+Dialogue: 0,0:01:55.34,0:02:00.97,5-normal,signs,0,0,0,,{\blur0\bord3\fs85\shad3\pos(960,106)\c&HA50040&\3c&HFFFFFF&\4c&H4A1199&\b1}They Plan to Solve Gintama High School's\NSeven Mysteries, But...
+Dialogue: 0,0:02:01.43,0:02:05.98,4-normal,,0,0,0,,{\fad(1800,0)\fs85\blur0\bord3\shad0\c&HF8F8F9&\b1\pos(571.2,100.067)\3c&H335834&}Episode 4: There's Only a Fine Line\NBetween Horror and Comedy
+Dialogue: 0,0:02:12.23,0:02:15.86,4-normal,signs,0,0,0,,{\fad(400,450)\blur0\bord3\fs70\shad0\b1\pos(324.143,850)}When Watching Mr. Ginpachi, Maintain Appropriate Light and Distance
+Dialogue: 0,0:02:31.63,0:02:33.59,5-normal,signs,0,0,0,,{\fad(180,210)\blur0\bord3\fs65\shad0\frz357.6\c&H8A5BDC&\3c&HDDF7F4&\pos(827.6,672.8)\b1}Tsuu Terakado's New Single
+Dialogue: 0,0:04:47.93,0:04:50.99,5-normal,signs,0,0,0,,{\blur0\fad(180,0)\bord3\shad0\c&H674162&\fs70\3c&H42211E&\frz0.857\b1\pos(844,131)}Relief and Safety
+Dialogue: 0,0:04:47.93,0:04:50.99,4-normal,signs,0,0,0,,{\blur0\fad(180,0)\bord3\shad0\c&H674162&\fs70\3c&H130331&\frz0.857\b1\pos(1218.667,240)}Kabukicho Crime\NPrevention Week
+Dialogue: 0,0:04:48.14,0:04:50.99,5-normal,signs,0,0,0,,{\blur0\fad(180,0)\bord3\shad0\c&H674162&\fs70\3c&H341818&\b1\pos(874,764)\frz0.4592}Let the Town Smile
+Dialogue: 0,0:06:28.57,0:06:30.45,4-normal,signs,0,0,0,,{\blur0\fs85\bord4\shad0\frz\c&H0E030B&\3c&H6B2B55&\move(836,202,836,261,27,1862)\b1}Teachers' Office
+Dialogue: 0,0:06:55.97,0:06:58.23,5-normal,signs,0,0,0,,{\fs85\fad(0,0)\bord3\shad0\pos(960,52)\c&H130072&\3c&HEEEEF2&\b1}Eerie! Sobbing From the Teachers' Office
+Dialogue: 0,0:08:25.27,0:08:27.98,5-normal,signs,0,0,0,,{\fad(450,0)\fs90\bord4\shad0\c&H1D1917&\3c&HE2E2E2&\pos(525,710)\b1}Japanese History Teacher
+Dialogue: 0,0:08:25.65,0:08:27.98,6-normal,signs,0,0,0,,{\fad(450,0)\fs90\bord4\shad0\c&H1D1917&\3c&HE2E2E2&\pos(1528,164.667)\b1}Zenzou Hattori
+Dialogue: 0,0:08:35.74,0:08:41.50,6-normal,signs,0,0,0,,{\blur0\fs70\bord3\shad0\c&H27101D&\3c&HAC6C9F&\move(460,173.714,630,276.54,25,5739)\b1}Boraginol
+Dialogue: 0,0:09:00.60,0:09:02.52,5-normal,signs,0,0,0,,{\blur0\bord4\fs95\shad0\c&H612122&\3c&H34041A&\frz271\pos(1502,176)\b1}Jump
+Dialogue: 0,0:09:19.16,0:09:20.66,5-normal,signs,0,0,0,,{\fs85\bord3\shad0\pos(960,52)\c&H130072&\3c&HEEEEF2&\b1}Eerie! Strange Sounds in the Middle of the Night
+Dialogue: 0,0:12:40.78,0:12:42.78,5-normal,signs,0,0,0,,{\fs85\bord3\shad0\pos(960,52)\c&H130072&\3c&HEEEEF2&\b1}Eerie! Piano Sounds From the Music Room at Night
+Dialogue: 0,0:13:02.55,0:13:04.55,5-normal,signs,0,0,0,,{\fs85\bord3\shad0\pos(960,52)\c&H130072&\3c&HEEEEF2&\b1}Eerie! The Dark Magician of the Home Economics Room
+Dialogue: 0,0:13:18.31,0:13:20.32,5-normal,signs,0,0,0,,{\fs85\bord3\shad0\pos(960,52)\c&H130072&\3c&HEEEEF2&\b1}Eerie! The Killer Hiding in the Gym
+Dialogue: 0,0:13:33.83,0:13:35.83,5-normal,signs,0,0,0,,{\fs85\bord3\shad0\pos(960,52)\c&H130072&\3c&HEEEEF2&\b1}Eerie! The Giant Monster in the Pet Shed!
+Dialogue: 0,0:14:11.24,0:14:13.24,5-normal,signs,0,0,0,,{\fs85\bord3\shad0\pos(960,52)\c&H130072&\3c&HEEEEF2&\b1}Eerie! A Male Student's Student on the Rooftop!
+Comment: 0,0:14:53.49,0:14:56.02,5-normal,,0,0,0,,{\fs95\bord0\c&HCEAC52&\b1\3c&HF6C866&\pos(948,116)}GINTAMA - Mr.Ginpachi's Zany Class
+Dialogue: 0,0:15:53.97,0:15:58.39,4-normal,signs,0,0,0,,{\fad(900,950)\fs60\blur0\bord3\shad0\c&H111111&\3c&HF4F3F3&\frz16\pos(339.6,285.6)\b1}Desired University Admission Notice
+Dialogue: 0,0:23:18.00,0:23:21.00,5-normal,signs,0,0,0,,{\blur0\bord3\fax-0.18\fs85\shad0\c&H424345&\3c&HE6EAEC&\pos(883,323)\frz11\b1}\h\h\hTeachers' Office\h\h\h
+Comment: 0,0:19:27.05,0:19:30.90,5-normal,,0,0,0,,{\fs85\bord3\c&H6D491A&\3c&HB7DEE3&\b1\pos(1380,656)}Weekly Shonen Jump
+Comment: 0,0:19:27.05,0:19:30.90,5-normal,,0,0,0,,{\fs85\bord2\c&H442D73&\3c&HB7DEE3&\b1\pos(1368,774)}The victory we won\N alongside our friends!!
+Comment: 0,0:20:01.90,0:20:05.03,5-normal,,0,0,0,,{\fs85\bord2\c&H442D73&\3c&HB7DEE3&\b1\frz340\pos(1312,484)}The victory we won alongside our friends!!
+Dialogue: 0,0:23:21.00,0:23:21.37,5-normal,signs,0,0,0,,{\blur0.5\fs65\bord0\shad0\c&H1D1D1D&\frz18.58\pos(254,337.556)\b1}Class 3-B
+Dialogue: 0,0:23:21.37,0:23:23.00,5-normal,signs,0,0,0,,{\blur0.5\fs65\bord0\shad0\c&H1D1D1D&\frz18.58\pos(254,337.556)\b1}Class 3-D
+Dialogue: 0,0:23:55.62,0:24:00.04,4-normal,signs,0,0,0,,{\fad(1800,0)\fs85\blur0\bord3\frz0\shad0\c&HF8F8F9&\b1\3c&H335834&\pos(86,347)}Episode 5
+Dialogue: 0,0:23:55.62,0:24:00.04,4-normal,signs,0,0,0,,{\fad(1800,0)\fs85\blur0\bord3\shad0\c&HF8F8F9&\b1\3c&H335834&\pos(442.667,494)\frz13.4}It's Quite Convenient to Have a Team Member
+Dialogue: 0,0:23:55.62,0:24:00.04,4-normal,signs,0,0,0,,{\fad(1800,0)\fs85\blur0\bord3\shad0\c&HF8F8F9&\b1\3c&H335834&\frz13.4\pos(464,795.6)}Who Can Walk Without Injury
+Dialogue: 0,0:24:00.04,0:24:04.54,5-normal,signs,0,0,0,,{\blur0\bord3.5\fs85\shad0\pos(960,106)\3c&HFD6629&\b1}Next Time, Gintama High School Teachers\NWill Appear One After Another
+Dialogue: 0,0:24:04.54,0:24:09.96,5-normal,signs,0,0,0,,{\blur0\bord3.5\fs85\shad0\pos(960,66)\3c&HFD6629&\b1}The Two of Them Are Teachers, After All
+Dialogue: 0,0:00:01.83,0:00:04.96,dialogue,,0,0,0,,What's important in life is life itself,
+Dialogue: 0,0:00:05.04,0:00:06.75,dialogue,,0,0,0,,not the result of life.
+Dialogue: 0,0:00:06.84,0:00:08.17,dialogue,,0,0,0,,I agree.
+Dialogue: 0,0:00:08.25,0:00:11.38,dialogue,,0,0,0,,{\pos(1050,1023)}No, can't you use your brain?
+Dialogue: 0,0:00:13.76,0:00:16.47,dialogue,,0,0,0,,Class 3-Z.
+Dialogue: 0,0:00:17.05,0:00:20.31,dialogue,,0,0,0,,- Mr. Ginpachi.\N- Mr. Ginpachi.
+Dialogue: 0,0:02:14.30,0:02:16.84,dialogue,,0,0,0,,{\an8}At night, the school suddenly
+Dialogue: 0,0:02:17.67,0:02:21.80,dialogue,,0,0,0,,feels like the Last Boss\Nis about to appear.
+Dialogue: 0,0:02:23.51,0:02:25.06,dialogue,,0,0,0,,However,
+Dialogue: 0,0:02:26.60,0:02:27.77,dialogue,,0,0,0,,I have to go.
+Dialogue: 0,0:02:28.64,0:02:31.61,dialogue,,0,0,0,,No matter what hardships await me.
+Dialogue: 0,0:02:33.65,0:02:34.73,dialogue,,0,0,0,,I was so careless.
+Dialogue: 0,0:02:34.82,0:02:39.11,dialogue,,0,0,0,,I actually left Otsuu's new CD\Nin my drawer.
+Dialogue: 0,0:02:39.53,0:02:41.95,dialogue,,0,0,0,,Here I, Shinpachi Shimura, come!
+Dialogue: 0,0:02:42.95,0:02:44.95,dialogue,,0,0,0,,What are you doing, idiot?
+Dialogue: 0,0:02:48.08,0:02:49.33,dialogue,,0,0,0,,Kagura!
+Dialogue: 0,0:02:49.41,0:02:51.67,dialogue,,0,0,0,,Trespassing is a crime.
+Dialogue: 0,0:02:51.88,0:02:54.46,dialogue,,0,0,0,,I just came to get something I left...
+Dialogue: 0,0:02:54.55,0:02:55.38,dialogue,,0,0,0,,Hey.
+Dialogue: 0,0:02:55.55,0:02:58.01,dialogue,,0,0,0,,Kagura, you're trespassing too!
+Dialogue: 0,0:02:58.38,0:03:00.84,dialogue,,0,0,0,,Because I forgot something too.
+Dialogue: 0,0:03:00.93,0:03:02.01,dialogue,,0,0,0,,You too?
+Dialogue: 0,0:03:02.64,0:03:05.14,dialogue,,0,0,0,,Then let's go get it together.
+Dialogue: 0,0:03:05.22,0:03:08.39,dialogue,,0,0,0,,After all, the school\Nis a bit scary at night.
+Dialogue: 0,0:03:08.48,0:03:09.31,dialogue,,0,0,0,,I don't want to.
+Dialogue: 0,0:03:09.39,0:03:12.31,dialogue,,0,0,0,,Why are you dragging a girl\Ninto the gym storage at night?
+Dialogue: 0,0:03:12.40,0:03:15.07,dialogue,,0,0,0,,Hey, I didn't say anything\Nabout the gym storage, okay?
+Dialogue: 0,0:03:15.15,0:03:17.69,dialogue,,0,0,0,,All men are perverts in wolf's clothing.
+Dialogue: 0,0:03:17.78,0:03:19.49,dialogue,,0,0,0,,There's no need for that clothing!
+Dialogue: 0,0:03:19.57,0:03:22.41,dialogue,,0,0,0,,The school is not a motel, idiot!
+Dialogue: 0,0:03:23.74,0:03:25.53,dialogue,,0,0,0,,There's someone else again? Who?
+Dialogue: 0,0:03:25.95,0:03:27.74,dialogue,,0,0,0,,Hey, Shinpachi.
+Dialogue: 0,0:03:27.83,0:03:31.04,dialogue,,0,0,0,,Why are you having impure relations\Nin school at night?
+Dialogue: 0,0:03:31.12,0:03:33.13,dialogue,,0,0,0,,Yutaka Ozaki is going to cry.
+Dialogue: 0,0:03:33.21,0:03:34.96,dialogue,,0,0,0,,I didn't do anything like that.
+Dialogue: 0,0:03:35.04,0:03:36.84,dialogue,,0,0,0,,And don't suddenly scare people, okay?
+Dialogue: 0,0:03:36.92,0:03:39.59,dialogue,,0,0,0,,Exactly. I thought I was going\Nto have a heart attack.
+Dialogue: 0,0:03:40.17,0:03:43.22,dialogue,,0,0,0,,Anyway, what are you two doing?
+Dialogue: 0,0:03:44.97,0:03:46.93,dialogue,,0,0,0,,What? You actually forgot something?
+Dialogue: 0,0:03:47.01,0:03:48.31,dialogue,,0,0,0,,That's just like me.
+Dialogue: 0,0:03:48.39,0:03:49.73,dialogue,,0,0,0,,You too, sir?
+Dialogue: 0,0:03:49.81,0:03:51.19,dialogue,,0,0,0,,Seriously.
+Dialogue: 0,0:03:51.27,0:03:52.48,dialogue,,0,0,0,,I was too careless.
+Dialogue: 0,0:03:52.56,0:03:55.52,dialogue,,0,0,0,,I forgot the "Jump" I bought at the co-op.
+Dialogue: 0,0:03:55.61,0:03:57.77,dialogue,,0,0,0,,I was planning to read it at home.
+Dialogue: 0,0:03:57.86,0:04:01.86,dialogue,,0,0,0,,I left seven pieces\Nof vinegared kombu in the Art Room.
+Dialogue: 0,0:04:01.95,0:04:04.41,dialogue,,0,0,0,,Why did you bring so many?
+Dialogue: 0,0:04:16.25,0:04:20.09,dialogue,,0,0,0,,The school is really spooky at night.
+Dialogue: 0,0:04:20.17,0:04:21.67,dialogue,,0,0,0,,Is it?
+Dialogue: 0,0:04:21.76,0:04:24.55,dialogue,,0,0,0,,I actually quite like this feeling.
+Dialogue: 0,0:04:24.64,0:04:26.35,dialogue,,0,0,0,,It's like being back in your hometown?
+Dialogue: 0,0:04:26.43,0:04:28.01,dialogue,,0,0,0,,It's kind of therapeutic.
+Dialogue: 0,0:04:28.10,0:04:29.81,dialogue,,0,0,0,,I think someone's over there.
+Dialogue: 0,0:04:35.94,0:04:37.73,dialogue,,0,0,0,,No!
+Dialogue: 0,0:04:37.81,0:04:42.03,dialogue,,0,0,0,,Why are you luring me into the Science\NPreparation Room at night?
+Dialogue: 0,0:04:42.11,0:04:44.07,dialogue,,0,0,0,,Idiot, it's not like that.
+Dialogue: 0,0:04:44.15,0:04:45.11,dialogue,,0,0,0,,I just happened to trip.
+Dialogue: 0,0:04:45.20,0:04:47.66,dialogue,,0,0,0,,And you happened to be in my way.
+Dialogue: 0,0:04:49.49,0:04:50.95,dialogue,,0,0,0,,So it's a poster?
+Dialogue: 0,0:04:51.50,0:04:53.50,dialogue,,0,0,0,,I knew that.
+Dialogue: 0,0:04:53.58,0:04:55.54,dialogue,,0,0,0,,Hasn't this poster been here for a while?
+Dialogue: 0,0:04:55.62,0:04:58.29,dialogue,,0,0,0,,Then why did you scream along just now?
+Dialogue: 0,0:04:58.38,0:05:00.92,dialogue,,0,0,0,,I don't know what to do with you two.
+Dialogue: 0,0:05:01.00,0:05:04.38,dialogue,,0,0,0,,Are you so scared that you started\Nhallucinating as soon as you came in?
+Dialogue: 0,0:05:04.47,0:05:07.34,dialogue,,0,0,0,,All right, let's finish\Nour mission quickly.
+Dialogue: 0,0:05:15.60,0:05:17.48,dialogue,,0,0,0,,There's no one here, right?
+Dialogue: 0,0:05:17.56,0:05:18.77,dialogue,,0,0,0,,Of course.
+Dialogue: 0,0:05:18.86,0:05:20.27,dialogue,,0,0,0,,No one's here at this hour.
+Dialogue: 0,0:05:24.99,0:05:26.11,dialogue,,0,0,0,,What's the matter?
+Dialogue: 0,0:05:28.20,0:05:31.62,dialogue,,0,0,0,,I'm just reminded of a bad memory.
+Dialogue: 0,0:05:31.70,0:05:35.83,dialogue,,0,0,0,,Is it the memory of you pooping your pants\Non Parents' Day in first grade?
+Dialogue: 0,0:05:35.91,0:05:39.25,dialogue,,0,0,0,,Don't make up non-existent\Ndark history like that.
+Dialogue: 0,0:05:39.33,0:05:41.09,dialogue,,0,0,0,,I'm referring to that.
+Dialogue: 0,0:05:42.46,0:05:44.88,dialogue,,0,0,0,,"The Seven Mysteries\Nof Gintama High School."
+Dialogue: 0,0:05:46.51,0:05:47.80,dialogue,,0,0,0,,Seven Mysteries?
+Dialogue: 0,0:05:49.64,0:05:51.72,dialogue,,0,0,0,,You're probably not aware, Kagura.
+Dialogue: 0,0:05:52.56,0:05:55.18,dialogue,,0,0,0,,Actually... there are some.
+Dialogue: 0,0:05:56.64,0:05:58.52,dialogue,,0,0,0,,There are some in this school too.
+Dialogue: 0,0:06:01.65,0:06:03.40,dialogue,,0,0,0,,Like Hanako in the toilet,
+Dialogue: 0,0:06:03.48,0:06:05.53,dialogue,,0,0,0,,the scary 13-step stairs.
+Dialogue: 0,0:06:05.61,0:06:07.78,dialogue,,0,0,0,,In short, it's that kind of ghost story.
+Dialogue: 0,0:06:09.24,0:06:12.28,dialogue,,0,0,0,,There are seven such ghost stories.
+Dialogue: 0,0:06:12.37,0:06:14.49,dialogue,,0,0,0,,That's why they're called\Nthe Seven Mysteries.
+Dialogue: 0,0:06:15.16,0:06:17.37,dialogue,,0,0,0,,And one of them is about\Nthe Teachers' Office...
+Dialogue: 0,0:06:17.46,0:06:18.54,dialogue,,0,0,0,,Shut up, idiot.
+Dialogue: 0,0:06:18.62,0:06:20.83,dialogue,,0,0,0,,Who wants to hear that kind of story?
+Dialogue: 0,0:06:21.34,0:06:23.25,dialogue,,0,0,0,,You're not actually scared, are you?
+Dialogue: 0,0:06:23.34,0:06:25.67,dialogue,,0,0,0,,How is that possible? I'll listen to it!
+Dialogue: 0,0:06:25.76,0:06:27.97,dialogue,,0,0,0,,Tell me about\Nthe Nanamagari Police Station now!
+Dialogue: 0,0:06:28.05,0:06:30.43,dialogue,,0,0,0,,It's the Seven Mysteries!
+Dialogue: 0,0:06:30.97,0:06:32.05,dialogue,,0,0,0,,Late at night...
+Dialogue: 0,0:06:32.14,0:06:34.52,dialogue,,0,0,0,,there should be no one\Nin the Teachers' Office.
+Dialogue: 0,0:06:36.39,0:06:40.85,dialogue,,0,0,0,,Yet someone is crying inside
+Dialogue: 0,0:06:42.15,0:06:44.98,dialogue,,0,0,0,,saying, "I hate it..."
+Dialogue: 0,0:06:45.86,0:06:48.07,dialogue,,0,0,0,,It's probably the vengeful spirit
+Dialogue: 0,0:06:48.15,0:06:51.91,dialogue,,0,0,0,,of a teacher who committed suicide due\Nto bullying by colleagues 10 years ago.
+Dialogue: 0,0:06:58.79,0:07:00.75,dialogue,,0,0,0,,That's the story.
+Dialogue: 0,0:07:03.21,0:07:05.55,dialogue,,0,0,0,,What moaning, idiot?
+Dialogue: 0,0:07:05.63,0:07:06.96,dialogue,,0,0,0,,I said sobbing, okay?
+Dialogue: 0,0:07:07.05,0:07:11.01,dialogue,,0,0,0,,Anyway, who exactly heard the sobbing?
+Dialogue: 0,0:07:11.09,0:07:13.22,dialogue,,0,0,0,,- Which grade and section is he, what time\N- Sir, you are
+Dialogue: 0,0:07:13.30,0:07:15.18,dialogue,,0,0,0,,- and year was it heard?\N- sweating profusely.
+Dialogue: 0,0:07:15.26,0:07:16.35,dialogue,,0,0,0,,Show me the proof.
+Dialogue: 0,0:07:16.43,0:07:17.89,dialogue,,0,0,0,,See? No one saw it.
+Dialogue: 0,0:07:17.98,0:07:19.02,dialogue,,0,0,0,,Look, I won!
+Dialogue: 0,0:07:19.10,0:07:20.39,dialogue,,0,0,0,,That's a kid's way of refuting.
+Dialogue: 0,0:07:20.89,0:07:23.40,dialogue,,0,0,0,,Anyway, if no one saw it, it's all a lie.
+Dialogue: 0,0:07:23.48,0:07:24.94,dialogue,,0,0,0,,Fake news...
+Dialogue: 0,0:07:25.02,0:07:28.53,dialogue,,0,0,0,,It's false. There's no such\Nsupernatural phenomenon.
+Dialogue: 0,0:07:38.75,0:07:41.21,dialogue,,0,0,0,,I think there's someone\Nin the Teachers' Office.
+Dialogue: 0,0:07:41.29,0:07:44.08,dialogue,,0,0,0,,Sir, this is...
+Dialogue: 0,0:07:44.17,0:07:48.92,dialogue,,0,0,0,,You idiot. It's that thing.
+Dialogue: 0,0:07:49.01,0:07:50.05,dialogue,,0,0,0,,What thing?
+Dialogue: 0,0:07:50.59,0:07:52.68,dialogue,,0,0,0,,You must have misheard it.
+Dialogue: 0,0:07:55.26,0:07:57.22,dialogue,,0,0,0,,As if. I really heard it!
+Dialogue: 0,0:07:57.64,0:07:59.35,dialogue,,0,0,0,,Is someone in there?
+Dialogue: 0,0:07:59.43,0:08:00.98,dialogue,,0,0,0,,- She actually opened the door!\N- She actually opened the door!
+Dialogue: 0,0:08:16.24,0:08:17.53,dialogue,,0,0,0,,Sir, that's...
+Dialogue: 0,0:08:23.12,0:08:25.33,dialogue,,0,0,0,,What are you doing, Mr. Hattori?
+Dialogue: 0,0:08:28.42,0:08:29.76,dialogue,,0,0,0,,I'm sorry.
+Dialogue: 0,0:08:29.84,0:08:32.22,dialogue,,0,0,0,,I just wanted to apply\Nhemorrhoid medicine.
+Dialogue: 0,0:08:32.30,0:08:35.64,dialogue,,0,0,0,,My hemorrhoids are killing me.
+Dialogue: 0,0:08:36.18,0:08:39.85,dialogue,,0,0,0,,Actually, I have hemorrhoids.
+Dialogue: 0,0:08:39.93,0:08:42.31,dialogue,,0,0,0,,But I didn't tell my family.
+Dialogue: 0,0:08:42.39,0:08:46.10,dialogue,,0,0,0,,That's why I put the hemorrhoid medicine\Nin my desk drawer.
+Dialogue: 0,0:08:46.19,0:08:47.77,dialogue,,0,0,0,,Did I scare you?
+Dialogue: 0,0:08:50.15,0:08:51.86,dialogue,,0,0,0,,It's a different kind of surprise!
+Dialogue: 0,0:08:51.94,0:08:53.45,dialogue,,0,0,0,,Why are you crying, jerk?
+Dialogue: 0,0:08:53.53,0:08:54.66,dialogue,,0,0,0,,- You scared me for nothing!\N- Stop it!
+Dialogue: 0,0:08:54.74,0:08:56.03,dialogue,,0,0,0,,Don't put the measuring tube in!
+Dialogue: 0,0:08:56.11,0:08:57.66,dialogue,,0,0,0,,No, it won't go in\Neven if you turn it around.
+Dialogue: 0,0:08:57.74,0:09:00.62,dialogue,,0,0,0,,Wait, it really won't work!
+Dialogue: 0,0:09:01.29,0:09:02.45,dialogue,,0,0,0,,I can't stand this.
+Dialogue: 0,0:09:02.79,0:09:04.67,dialogue,,0,0,0,,"Seven Mysteries?"
+Dialogue: 0,0:09:04.75,0:09:07.79,dialogue,,0,0,0,,The truth is, it was just\Na teacher with hemorrhoids.
+Dialogue: 0,0:09:07.88,0:09:08.88,dialogue,,0,0,0,,But...
+Dialogue: 0,0:09:09.29,0:09:12.26,dialogue,,0,0,0,,maybe this was just a coincidence.
+Dialogue: 0,0:09:12.34,0:09:14.51,dialogue,,0,0,0,,After all, there are six left.
+Dialogue: 0,0:09:14.59,0:09:17.34,dialogue,,0,0,0,,What other mysterious stories\Nare there, Shinpachi?
+Dialogue: 0,0:09:17.43,0:09:18.60,dialogue,,0,0,0,,For example...
+Dialogue: 0,0:09:22.98,0:09:26.27,dialogue,,0,0,0,,Strange noises from an empty classroom.
+Dialogue: 0,0:09:26.35,0:09:27.90,dialogue,,0,0,0,,Is it a poltergeist,
+Dialogue: 0,0:09:27.98,0:09:30.73,dialogue,,0,0,0,,or a sign of a natural disaster?
+Dialogue: 0,0:09:32.94,0:09:35.90,dialogue,,0,0,0,,Who cares if it's a strange sound\Nor a burp?
+Dialogue: 0,0:09:35.99,0:09:37.57,dialogue,,0,0,0,,It's just a sound.
+Dialogue: 0,0:09:37.66,0:09:39.91,dialogue,,0,0,0,,It won't hurt to hear it.
+Dialogue: 0,0:09:46.37,0:09:48.42,dialogue,,0,0,0,,We'll leave you to it then.
+Dialogue: 0,0:09:48.50,0:09:49.71,dialogue,,0,0,0,,I'll go with you too.
+Dialogue: 0,0:09:49.79,0:09:50.63,dialogue,,0,0,0,,Wait!
+Dialogue: 0,0:09:50.71,0:09:52.13,dialogue,,0,0,0,,Didn't I go with you to get the "Jump"?
+Dialogue: 0,0:09:52.21,0:09:54.76,dialogue,,0,0,0,,You must come with me\Nto get what I forgot too.
+Dialogue: 0,0:09:54.84,0:09:58.14,dialogue,,0,0,0,,I'd love to,
+Dialogue: 0,0:09:58.22,0:10:00.76,dialogue,,0,0,0,,but I just came up\Nwith some super trendy lyrics.
+Dialogue: 0,0:10:00.85,0:10:02.68,dialogue,,0,0,0,,I must go home\Nand write them down quickly.
+Dialogue: 0,0:10:02.76,0:10:04.77,dialogue,,0,0,0,,He's right, we must get busy
+Dialogue: 0,0:10:04.85,0:10:08.90,dialogue,,0,0,0,,You're all brawn but no brains\NIf you want to go, go alone
+Dialogue: 0,0:10:08.98,0:10:10.77,dialogue,,0,0,0,,Stop it, you fake rappers!
+Dialogue: 0,0:10:10.86,0:10:12.98,dialogue,,0,0,0,,You must stay with me until the end!
+Dialogue: 0,0:10:23.62,0:10:26.16,dialogue,,0,0,0,,Strange sound ON, fear OFF
+Dialogue: 0,0:10:26.25,0:10:27.71,dialogue,,0,0,0,,It's just a normal sound anyway
+Dialogue: 0,0:10:27.79,0:10:28.92,dialogue,,0,0,0,,Get into the classroom quickly
+Dialogue: 0,0:10:29.00,0:10:29.83,dialogue,,0,0,0,,Get CD
+Dialogue: 0,0:10:29.92,0:10:32.63,dialogue,,0,0,0,,Dash and run, there's hope
+Dialogue: 0,0:10:32.71,0:10:33.55,dialogue,,0,0,0,,Hey.
+Dialogue: 0,0:10:33.63,0:10:34.76,dialogue,,0,0,0,,I'm starting to rap too.
+Dialogue: 0,0:10:34.96,0:10:36.38,dialogue,,0,0,0,,Yo!
+Dialogue: 0,0:10:46.23,0:10:48.23,dialogue,,0,0,0,,Ms. Tae.
+Dialogue: 0,0:10:50.10,0:10:51.69,dialogue,,0,0,0,,What are you doing, jerk?
+Dialogue: 0,0:10:52.36,0:10:53.40,dialogue,,0,0,0,,Sir.
+Dialogue: 0,0:10:53.48,0:10:55.03,dialogue,,0,0,0,,Why are you guys here too?
+Dialogue: 0,0:10:55.11,0:10:56.49,dialogue,,0,0,0,,How dare you even ask that?
+Dialogue: 0,0:10:56.57,0:10:59.03,dialogue,,0,0,0,,You come to the classroom at night\Nto rub against a girl's chair.
+Dialogue: 0,0:10:59.11,0:11:00.74,dialogue,,0,0,0,,Is it okay to waste your youth here?
+Dialogue: 0,0:11:00.82,0:11:02.70,dialogue,,0,0,0,,No... it's not like that.
+Dialogue: 0,0:11:02.78,0:11:06.50,dialogue,,0,0,0,,Actually, I want to be\Na chair craftsman in the future.
+Dialogue: 0,0:11:06.58,0:11:08.50,dialogue,,0,0,0,,I was just checking\Nthe material of the chair.
+Dialogue: 0,0:11:08.75,0:11:12.54,dialogue,,0,0,0,,- Check the material of your brain first!\N- Check the material of your brain first!
+Dialogue: 0,0:11:12.96,0:11:15.25,dialogue,,0,0,0,,Need... to consider... the school...
+Dialogue: 0,0:11:16.13,0:11:22.93,dialogue,,0,0,0,,Need... to consider... the school...
+Dialogue: 0,0:11:25.06,0:11:28.85,dialogue,,0,0,0,,In the end, the truth is,\Nit's just a pervert.
+Dialogue: 0,0:11:28.93,0:11:32.31,dialogue,,0,0,0,,You didn't even hesitate to gnaw\Non unwrapped vinegared konbu.
+Dialogue: 0,0:11:33.06,0:11:36.57,dialogue,,0,0,0,,Anyway, all our goals have been achieved.
+Dialogue: 0,0:11:36.65,0:11:38.07,dialogue,,0,0,0,,Let's get out of here.
+Dialogue: 0,0:11:38.15,0:11:38.99,dialogue,,0,0,0,,You're right.
+Dialogue: 0,0:11:39.07,0:11:40.11,dialogue,,0,0,0,,Wait.
+Dialogue: 0,0:11:40.70,0:11:42.20,dialogue,,0,0,0,,We can't go back yet.
+Dialogue: 0,0:11:42.28,0:11:44.78,dialogue,,0,0,0,,There are still five mysteries left.
+Dialogue: 0,0:11:44.87,0:11:45.70,dialogue,,0,0,0,,Since we've come this far,
+Dialogue: 0,0:11:45.78,0:11:48.12,dialogue,,0,0,0,,let's just solve all the mysteries.
+Dialogue: 0,0:11:48.20,0:11:49.66,dialogue,,0,0,0,,Come on, young men.
+Dialogue: 0,0:11:50.71,0:11:51.62,dialogue,,0,0,0,,- I refuse.\N- I refuse.
+Dialogue: 0,0:11:51.83,0:11:53.50,dialogue,,0,0,0,,Maybe one of the remaining five
+Dialogue: 0,0:11:53.58,0:11:56.30,dialogue,,0,0,0,,is a real supernatural phenomenon.
+Dialogue: 0,0:11:56.38,0:11:58.30,dialogue,,0,0,0,,If it's real, I must experience it.
+Dialogue: 0,0:11:58.38,0:11:59.46,dialogue,,0,0,0,,There's no real supernatural phenomenon.
+Dialogue: 0,0:11:59.55,0:12:00.38,dialogue,,0,0,0,,Yes, there is!
+Dialogue: 0,0:12:00.47,0:12:02.26,dialogue,,0,0,0,,I say there isn't. We can even make a bet.
+Dialogue: 0,0:12:02.34,0:12:03.68,dialogue,,0,0,0,,Really?
+Dialogue: 0,0:12:03.76,0:12:07.51,dialogue,,0,0,0,,All right, sir. Let's make a bet.
+Dialogue: 0,0:12:07.60,0:12:11.64,dialogue,,0,0,0,,If one of the remaining five\Nis a real supernatural phenomenon...
+Dialogue: 0,0:12:11.73,0:12:12.85,dialogue,,0,0,0,,So what if it is?
+Dialogue: 0,0:12:13.23,0:12:15.86,dialogue,,0,0,0,,You'll buy me three pieces\Nof vinegared konbu.
+Dialogue: 0,0:12:15.94,0:12:16.94,dialogue,,0,0,0,,That's it?
+Dialogue: 0,0:12:17.02,0:12:20.28,dialogue,,0,0,0,,Conversely, if the other five\Nare nothing...
+Dialogue: 0,0:12:20.36,0:12:21.53,dialogue,,0,0,0,,What do you want?
+Dialogue: 0,0:12:21.99,0:12:24.70,dialogue,,0,0,0,,Pay for half of next week's "Jump".
+Dialogue: 0,0:12:24.78,0:12:25.91,dialogue,,0,0,0,,That's it?
+Dialogue: 0,0:12:25.99,0:12:26.83,dialogue,,0,0,0,,Sure.
+Dialogue: 0,0:12:26.91,0:12:28.12,dialogue,,0,0,0,,It's decided then.
+Dialogue: 0,0:12:28.20,0:12:29.62,dialogue,,0,0,0,,Then let's all go.
+Dialogue: 0,0:12:29.70,0:12:31.66,dialogue,,0,0,0,,Wait, this has nothing to do with me!
+Dialogue: 0,0:12:31.75,0:12:32.71,dialogue,,0,0,0,,Shinpachi.
+Dialogue: 0,0:12:32.79,0:12:35.46,dialogue,,0,0,0,,Weren't you born into this world to solve
+Dialogue: 0,0:12:35.54,0:12:37.25,dialogue,,0,0,0,,Gintama High School's Seven Mysteries?
+Dialogue: 0,0:12:37.34,0:12:40.21,dialogue,,0,0,0,,Who would have such a regional mission?
+Dialogue: 0,0:12:56.06,0:12:57.61,dialogue,,0,0,0,,What exactly are you two doing?
+Dialogue: 0,0:12:57.69,0:13:00.07,dialogue,,0,0,0,,And your four-handed playing\Nis just noise.
+Dialogue: 0,0:13:15.67,0:13:17.04,dialogue,,0,0,0,,Practice at home.
+Dialogue: 0,0:13:24.63,0:13:26.47,dialogue,,0,0,0,,Red bean buns...
+Dialogue: 0,0:13:26.93,0:13:30.64,dialogue,,0,0,0,,Red bean buns...
+Dialogue: 0,0:13:30.72,0:13:33.31,dialogue,,0,0,0,,- Can't you just practice at home?\N- Red bean buns...
+Dialogue: 0,0:13:57.58,0:13:59.92,dialogue,,0,0,0,,In a way, the last one...
+Dialogue: 0,0:14:00.00,0:14:02.30,dialogue,,0,0,0,,is creepy in every sense.
+Dialogue: 0,0:14:02.80,0:14:05.47,dialogue,,0,0,0,,No, this is the last one.
+Dialogue: 0,0:14:05.55,0:14:06.80,dialogue,,0,0,0,,The main event is just beginning.
+Dialogue: 0,0:14:06.88,0:14:08.97,dialogue,,0,0,0,,It's the very last ghost story.
+Dialogue: 0,0:14:09.05,0:14:10.80,dialogue,,0,0,0,,The Final Boss is about to appear.
+Dialogue: 0,0:14:20.98,0:14:23.44,dialogue,,0,0,0,,That's right. Only one left.
+Dialogue: 0,0:14:23.53,0:14:25.28,dialogue,,0,0,0,,The vinegared konbu is mine.
+Dialogue: 0,0:14:25.36,0:14:27.78,dialogue,,0,0,0,,A Chinese girl\Nwho doesn't know when to give up.
+Dialogue: 0,0:14:27.86,0:14:30.45,dialogue,,0,0,0,,You'd better prepare\Nthe full price of "Jump" now.
+Dialogue: 0,0:14:30.53,0:14:32.91,dialogue,,0,0,0,,Didn't you say half earlier?
+Dialogue: 0,0:14:34.83,0:14:36.16,dialogue,,0,0,0,,I'm going to open it now.
+Dialogue: 0,0:14:43.71,0:14:47.93,dialogue,,0,0,0,,Need... to consider... the school...
+Dialogue: 0,0:14:49.05,0:14:53.06,dialogue,,0,0,0,,It's here!
+Dialogue: 0,0:15:00.73,0:15:01.73,dialogue,,0,0,0,,It's...
+Dialogue: 0,0:15:02.40,0:15:03.98,dialogue,,0,0,0,,It's a real...
+Dialogue: 0,0:15:04.07,0:15:06.78,dialogue,,0,0,0,,Ghost.
+Dialogue: 0,0:15:09.28,0:15:10.70,dialogue,,0,0,0,,Idiot, he's still alive.
+Dialogue: 0,0:15:10.78,0:15:11.74,dialogue,,0,0,0,,Hey.
+Dialogue: 0,0:15:11.82,0:15:13.08,dialogue,,0,0,0,,Don't come near me!
+Dialogue: 0,0:15:14.87,0:15:16.83,dialogue,,0,0,0,,If you dare to come over, I'll jump!
+Dialogue: 0,0:15:21.58,0:15:24.29,dialogue,,0,0,0,,I've won this bet then.
+Dialogue: 0,0:15:24.38,0:15:26.38,dialogue,,0,0,0,,He's not a ghost, but a living person.
+Dialogue: 0,0:15:26.46,0:15:28.38,dialogue,,0,0,0,,- Darn it!\N- There's no time to argue!
+Dialogue: 0,0:15:28.47,0:15:29.84,dialogue,,0,0,0,,If we don't stop him,
+Dialogue: 0,0:15:29.93,0:15:31.43,dialogue,,0,0,0,,he'll die.
+Dialogue: 0,0:15:31.97,0:15:33.47,dialogue,,0,0,0,,All right.
+Dialogue: 0,0:15:33.68,0:15:35.76,dialogue,,0,0,0,,Stop it. Jumping will hurt.
+Dialogue: 0,0:15:35.85,0:15:37.89,dialogue,,0,0,0,,Shut up! Don't get in my way!
+Dialogue: 0,0:15:42.48,0:15:44.48,dialogue,,0,0,0,,Let me ask you something.
+Dialogue: 0,0:15:44.57,0:15:47.61,dialogue,,0,0,0,,Why do you want to die?
+Dialogue: 0,0:15:48.90,0:15:50.57,dialogue,,0,0,0,,You're asking me why?
+Dialogue: 0,0:15:54.16,0:15:57.79,dialogue,,0,0,0,,Need to reconsider desired school...
+Dialogue: 0,0:15:57.87,0:16:01.00,dialogue,,0,0,0,,Need to reconsider desired school...
+Dialogue: 0,0:16:01.08,0:16:07.25,dialogue,,0,0,0,,Need to reconsider desired school...
+Dialogue: 0,0:16:08.92,0:16:11.80,dialogue,,0,0,0,,You need to reconsider\Nyour desired school.
+Dialogue: 0,0:16:18.64,0:16:20.10,dialogue,,0,0,0,,My T-score didn't improve.
+Dialogue: 0,0:16:20.18,0:16:22.23,dialogue,,0,0,0,,The pressure from my rivals.
+Dialogue: 0,0:16:22.31,0:16:23.73,dialogue,,0,0,0,,My parents have no expectations of me too.
+Dialogue: 0,0:16:23.81,0:16:26.57,dialogue,,0,0,0,,My teacher even gave me an ultimatum.
+Dialogue: 0,0:16:26.65,0:16:27.65,dialogue,,0,0,0,,That's what it sounds like.
+Dialogue: 0,0:16:27.73,0:16:28.82,dialogue,,0,0,0,,Such cliché reasons.
+Dialogue: 0,0:16:28.90,0:16:29.74,dialogue,,0,0,0,,Shut up!
+Dialogue: 0,0:16:29.82,0:16:31.07,dialogue,,0,0,0,,No, those are serious reasons.
+Dialogue: 0,0:16:31.15,0:16:32.32,dialogue,,0,0,0,,Shut up!
+Dialogue: 0,0:16:32.78,0:16:34.03,dialogue,,0,0,0,,Anyway,
+Dialogue: 0,0:16:34.11,0:16:35.24,dialogue,,0,0,0,,if you die in front of me,
+Dialogue: 0,0:16:35.32,0:16:37.70,dialogue,,0,0,0,,I'll be held responsible.
+Dialogue: 0,0:16:37.78,0:16:38.99,dialogue,,0,0,0,,Give up and come here.
+Dialogue: 0,0:16:39.08,0:16:40.79,dialogue,,0,0,0,,Didn't I tell you not to come near me?
+Dialogue: 0,0:16:40.87,0:16:42.83,dialogue,,0,0,0,,I'm tired.
+Dialogue: 0,0:16:42.92,0:16:44.88,dialogue,,0,0,0,,I want to die!
+Dialogue: 0,0:16:53.47,0:16:55.14,dialogue,,0,0,0,,Then die.
+Dialogue: 0,0:16:59.89,0:17:01.73,dialogue,,0,0,0,,Wait, what are you saying?
+Dialogue: 0,0:17:01.81,0:17:03.85,dialogue,,0,0,0,,No, this might be more effective.
+Dialogue: 0,0:17:03.94,0:17:04.77,dialogue,,0,0,0,,What?
+Dialogue: 0,0:17:04.85,0:17:07.69,dialogue,,0,0,0,,It worked in the police drama\NI watched last time.
+Dialogue: 0,0:17:07.94,0:17:09.15,dialogue,,0,0,0,,Then I'll go and die.
+Dialogue: 0,0:17:10.40,0:17:12.95,dialogue,,0,0,0,,- Reverse psychology backfired!\N- Reverse psychology backfired!
+Dialogue: 0,0:17:13.49,0:17:16.78,dialogue,,0,0,0,,Well, why did he react that way?
+Dialogue: 0,0:17:16.87,0:17:18.49,dialogue,,0,0,0,,Sir, what should we do now?
+Dialogue: 0,0:17:18.58,0:17:19.62,dialogue,,0,0,0,,Do something now!
+Dialogue: 0,0:17:19.70,0:17:21.50,dialogue,,0,0,0,,Shut up! Of course I know that!
+Dialogue: 0,0:17:23.16,0:17:24.54,dialogue,,0,0,0,,You're not thinking of jumping, are you?
+Dialogue: 0,0:17:24.62,0:17:26.25,dialogue,,0,0,0,,Then jump from there.
+Dialogue: 0,0:17:26.33,0:17:27.71,dialogue,,0,0,0,,- I told you, this trick...\N- We're doomed!
+Dialogue: 0,0:17:31.55,0:17:33.13,dialogue,,0,0,0,,However,
+Dialogue: 0,0:17:33.22,0:17:36.64,dialogue,,0,0,0,,you probably won't die\Neven if you jump from there.
+Dialogue: 0,0:17:36.72,0:17:38.76,dialogue,,0,0,0,,There's a cushion down there.
+Dialogue: 0,0:17:38.85,0:17:40.43,dialogue,,0,0,0,,So you'll be saved.
+Dialogue: 0,0:17:41.39,0:17:43.93,dialogue,,0,0,0,,There can't possibly be\Nsuch a coincidence.
+Dialogue: 0,0:17:44.02,0:17:45.39,dialogue,,0,0,0,,No, it's true.
+Dialogue: 0,0:17:47.06,0:17:48.90,dialogue,,0,0,0,,You know it too, right?
+Dialogue: 0,0:17:48.98,0:17:50.15,dialogue,,0,0,0,,In this school,
+Dialogue: 0,0:17:50.23,0:17:53.15,dialogue,,0,0,0,,there's a big dog named Sadaharu\Nwho likes to wander around.
+Dialogue: 0,0:17:53.24,0:17:55.28,dialogue,,0,0,0,,At this time,
+Dialogue: 0,0:17:55.36,0:17:59.16,dialogue,,0,0,0,,he's sleeping right below\Nwhere you're going to jump.
+Dialogue: 0,0:18:00.53,0:18:04.45,dialogue,,0,0,0,,You're lying. I didn't see\Nthat dog just now.
+Dialogue: 0,0:18:04.79,0:18:08.17,dialogue,,0,0,0,,I'm sure it's there now.
+Dialogue: 0,0:18:08.25,0:18:10.34,dialogue,,0,0,0,,Do you think these eyes can lie?
+Dialogue: 0,0:18:14.42,0:18:15.80,dialogue,,0,0,0,,Your eyes are full of lies.
+Dialogue: 0,0:18:16.43,0:18:19.05,dialogue,,0,0,0,,That look seems to be a portrayal of lies.
+Dialogue: 0,0:18:19.60,0:18:20.60,dialogue,,0,0,0,,I'm very sorry then.
+Dialogue: 0,0:18:21.05,0:18:21.97,dialogue,,0,0,0,,Let me tell you.
+Dialogue: 0,0:18:22.06,0:18:23.89,dialogue,,0,0,0,,This is how my eyes look.
+Dialogue: 0,0:18:25.14,0:18:26.39,dialogue,,0,0,0,,However,
+Dialogue: 0,0:18:26.48,0:18:28.48,dialogue,,0,0,0,,just trust me for now.
+Dialogue: 0,0:18:30.40,0:18:31.77,dialogue,,0,0,0,,There's definitely
+Dialogue: 0,0:18:31.86,0:18:34.28,dialogue,,0,0,0,,something white and fluffy\Nright below you.
+Dialogue: 0,0:18:56.51,0:18:58.76,dialogue,,0,0,0,,Gotcha.
+Dialogue: 0,0:19:05.06,0:19:06.98,dialogue,,0,0,0,,It was a lie indeed.
+Dialogue: 0,0:19:07.06,0:19:08.14,dialogue,,0,0,0,,I'm so sorry.
+Dialogue: 0,0:19:08.23,0:19:10.73,dialogue,,0,0,0,,The one below you\Nisn't a fluffy white dog,
+Dialogue: 0,0:19:10.81,0:19:12.81,dialogue,,0,0,0,,but messy white hair.
+Dialogue: 0,0:19:12.90,0:19:13.73,dialogue,,0,0,0,,Hey.
+Dialogue: 0,0:19:13.82,0:19:15.65,dialogue,,0,0,0,,Are you two okay?
+Dialogue: 0,0:19:16.11,0:19:17.53,dialogue,,0,0,0,,How dare you lie to me?
+Dialogue: 0,0:19:36.05,0:19:38.34,dialogue,,0,0,0,,Do you read "Jump"?
+Dialogue: 0,0:19:40.88,0:19:41.89,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:19:45.01,0:19:47.77,dialogue,,0,0,0,,"Jump" is really good.
+Dialogue: 0,0:19:52.73,0:19:54.40,dialogue,,0,0,0,,Did you read this week's?
+Dialogue: 0,0:19:55.48,0:19:57.94,dialogue,,0,0,0,,Not yet.
+Dialogue: 0,0:19:58.94,0:20:01.11,dialogue,,0,0,0,,Then you can have this.
+Dialogue: 0,0:20:02.07,0:20:03.45,dialogue,,0,0,0,,It's this week's.
+Dialogue: 0,0:20:07.83,0:20:09.62,dialogue,,0,0,0,,How should I put it?
+Dialogue: 0,0:20:11.04,0:20:14.13,dialogue,,0,0,0,,For example, manga and movies.
+Dialogue: 0,0:20:14.21,0:20:16.88,dialogue,,0,0,0,,As long as you still\Nfind them interesting...
+Dialogue: 0,0:20:16.96,0:20:20.09,dialogue,,0,0,0,,If you still find them interesting,
+Dialogue: 0,0:20:20.17,0:20:22.76,dialogue,,0,0,0,,then maybe it's better not to die yet.
+Dialogue: 0,0:20:25.97,0:20:27.47,dialogue,,0,0,0,,Because
+Dialogue: 0,0:20:28.31,0:20:31.98,dialogue,,0,0,0,,you might find something\Nmore interesting in the future.
+Dialogue: 0,0:20:42.70,0:20:44.66,dialogue,,0,0,0,,Someday,
+Dialogue: 0,0:20:44.74,0:20:49.29,dialogue,,0,0,0,,if I stop finding manga\Nor movies interesting,
+Dialogue: 0,0:20:50.33,0:20:52.58,dialogue,,0,0,0,,what should I do then?
+Dialogue: 0,0:20:53.50,0:20:55.63,dialogue,,0,0,0,,When that happens,
+Dialogue: 0,0:20:55.71,0:20:58.38,dialogue,,0,0,0,,just come to Class 3-Z first.
+Dialogue: 0,0:21:01.55,0:21:04.84,dialogue,,0,0,0,,It's full of interesting idiots.
+Dialogue: 0,0:21:40.25,0:21:41.55,dialogue,,0,0,0,,That's not right.
+Dialogue: 0,0:21:41.63,0:21:42.46,dialogue,,0,0,0,,Does that mean
+Dialogue: 0,0:21:42.55,0:21:45.43,dialogue,,0,0,0,,I have to buy another "Jump" now?
+Dialogue: 0,0:23:19.52,0:23:20.94,dialogue,,0,0,0,,Not here...
+Dialogue: 0,0:23:21.02,0:23:22.98,dialogue,,0,0,0,,Not here...
+Dialogue: 0,0:23:23.27,0:23:24.57,dialogue,,0,0,0,,That's impossible.
+Dialogue: 0,0:23:24.65,0:23:26.36,dialogue,,0,0,0,,Look more carefully!
+Dialogue: 0,0:23:26.44,0:23:28.11,dialogue,,0,0,0,,It's this student.
+Dialogue: 0,0:23:28.20,0:23:29.86,dialogue,,0,0,0,,- No way!\N- No way!
+Dialogue: 0,0:23:30.41,0:23:32.12,dialogue,,0,0,0,,He's not here indeed.
+Dialogue: 0,0:23:33.62,0:23:35.20,dialogue,,0,0,0,,In the student booklet...
+Dialogue: 0,0:23:35.29,0:23:36.91,dialogue,,0,0,0,,we can't find that student from yesterday.
+Dialogue: 0,0:23:37.91,0:23:39.54,dialogue,,0,0,0,,Which means...
+Dialogue: 0,0:23:51.84,0:23:54.93,dialogue,,0,0,0,,The noise is making my hemorrhoids\Nhurt even more.

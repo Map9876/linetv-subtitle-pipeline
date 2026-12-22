@@ -1,0 +1,594 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:22.37,0:00:27.00,tanda-4,signs,0,0,0,,{\fs70\bord3\b1\c&H2D2D2D&\3c&HFFFFFF&\frz5.244\pos(762,915.334)}Look at this fried egg
+Dialogue: 0,0:01:49.04,0:01:55.55,5-normal,,0,0,0,,{\fs90\bord3\b1\c&H2A11B9&\3c&HFFFFFF&\pos(980,400.667)}Even the Student Council Has Its Holes{\c&H000074&}!
+Dialogue: 0,0:01:57.01,0:02:00.01,tanda-5,signs,0,0,0,,{\fs80\bord0\b1\c&H1868E2&\3c&HFFFFFF&\pos(390,635)}Episode 2
+Dialogue: 0,0:01:57.01,0:02:00.01,tanda-5,signs,0,0,0,,{\fs85\bord0\b1\c&H558697&\3c&HFFFFFF&\pos(388.001,805.334)}Tan the Messiah
+Dialogue: 0,0:02:00.01,0:02:06.89,tanda-5,signs,0,0,0,,{\fs80\bord3\b1\c&H545454&\3c&HFFFFFF&\pos(594.668,88.667)}The Swim Club Is So Much Fun!!
+Dialogue: 0,0:02:00.01,0:02:06.89,tanda-5,signs,0,0,0,,{\fs70\bord3\b1\c&HA6B9CF&\3c&H433950&\pos(1075.335,450.668)}Tea Ceremony Club
+Dialogue: 0,0:02:00.01,0:02:06.89,tanda-5,signs,0,0,0,,{\fs70\bord3\b1\c&H494A55&\3c&HFFFFFF&\pos(965.868,726.134)}Handicrafts Club
+Dialogue: 0,0:02:11.06,0:02:12.82,tanda-5,signs,0,0,0,,{\fs85\bord3\b1\c&H000000&\3c&HFFFFFF&\frz20.53\pos(1148,881.333)}The Student Council Has Me Too!\N{\c&HFFFFFF&\3c&H191316&}Tan Otori
+Dialogue: 0,0:02:25.37,0:02:32.17,tanda-6,signs,0,0,0,,{\fs70\fad(210,0)\bord3\b1\c&H000000&\3c&HFFFFFF&\pos(1086.667,645.333)}The Student Council\NHas Me Too!
+Dialogue: 0,0:02:32.34,0:02:33.84,tanda-5,signs,0,0,0,,{\fs95\bord5\b1\c&HFFFFFF&\3c&H000000&\pos(604,384)}Poke
+Dialogue: 0,0:02:38.05,0:02:40.01,tanda-5,signs,0,0,0,,{\fs95\bord4\b1\c&H40727A&\3c&HFFFFFF&\pos(1390,593)}Working
+Dialogue: 0,0:03:00.11,0:03:02.12,tanda-5,signs,0,0,0,,{\fs95\bord4\b1\c&H40727A&\3c&HFFFFFF&\pos(730,605)}Notice Board Done
+Dialogue: 0,0:03:21.80,0:03:23.80,tanda-5,signs,0,0,0,,{\fs95\bord4\b1\c&H40727A&\3c&HFFFFFF&\pos(478,60)}After School
+Dialogue: 0,0:03:42.99,0:03:43.49,tanda-5,signs,0,0,0,,{\fs85\bord4\b1\c&H000000&\3c&HFFFFFF&\pos(954,782)}Thud
+Dialogue: 0,0:03:52.79,0:03:58.59,tanda-5,signs,0,0,0,,{\fad(960,0)\fs85\bord0\b1\c&H000000&\3c&HFFFFFF&\pos(1334,125.6)}Dejected
+Dialogue: 0,0:04:06.01,0:04:09.43,tanda-5,signs,0,0,0,,{\fad(180,0)\fs80\bord4\b1\c&H000000&\3c&HFFFFFF&\pos(848.286,374.286)}Smile
+Dialogue: 0,0:04:08.14,0:04:09.43,tanda-5,signs,0,0,0,,{\fad(150,0)\fs85\bord4\b1\c&H000000&\3c&HFFFFFF&\pos(168.333,232.667)}Flustered
+Dialogue: 0,0:04:16.36,0:04:16.90,tanda-5,signs,0,0,0,,{\fs95\bord0\b1\c&H40656B&\3c&HEFF1F3&\pos(1385.599,684.799)}Today's Pattern
+Dialogue: 0,0:04:33.29,0:04:34.79,tanda-5,signs,0,0,0,,{\fad(50,0)\fs85\bord4\b1\c&H000000&\3c&HFFFFFF&\pos(1261.333,134.133)}Poke
+Dialogue: 0,0:05:05.99,0:05:08.41,tanda-5,signs,0,0,0,,{\fad(150,0)\fs90\bord4\b1\c&H000000&\3c&HFFFFFF&\frz26.91\pos(175,392)}Destroyed
+Dialogue: 0,0:05:12.41,0:05:14.87,tanda-5,signs,0,0,0,,{\fs85\bord0\b1\c&HAFAFB1&\3c&HFFFFFF&\frz9.548\pos(579.534,393.38)}Student Council Room
+Dialogue: 0,0:05:37.77,0:05:41.69,tanda-5,signs,0,0,0,,{\fad(300,0)\fs90\bord6\b1\c&H000000&\3c&HFEFDFE&\frz13.08\pos(379.81,71.237)}Leans in...
+Dialogue: 0,0:06:11.39,0:06:15.60,tanda-5,signs,0,0,0,,{\fs90\bord4\b1\c&H000000&\3c&HFFFFFF&\pos(960,120)}Bang
+Dialogue: 0,0:06:15.60,0:06:17.60,tanda-5,signs,0,0,0,,{\fs85\bord4\b1\c&H3B6667&\3c&HFEFEFE&\pos(1420,577)}Everyone Minus One Pitches In
+Dialogue: 0,0:06:35.70,0:06:38.66,tanda-5,signs,0,0,0,,{\fad(0,1000)\fs90\bord4\b1\c&H000000&\3c&HFFFFFF&\pos(1312.533,698.8)}Splash!
+Dialogue: 0,0:06:40.08,0:06:43.09,tanda-5,signs,0,0,0,,{\fs75\bord3\b1\c&H4A8A8D&\3c&HFEFEFE&\pos(432.223,418.889)}Graphics Lead
+Dialogue: 0,0:06:40.08,0:06:43.09,tanda-5,signs,0,0,0,,{\fs75\bord3\b1\c&H4A8A8D&\3c&HFEFEFE&\pos(937.047,225.857)}Content Lead
+Dialogue: 0,0:06:40.08,0:06:43.09,tanda-5,signs,0,0,0,,{\fs75\bord3\b1\c&H4A8A8D&\3c&HFEFEFE&\pos(1445.333,398.667)}Editing Lead
+Dialogue: 0,0:06:41.71,0:06:42.54,tanda-5,signs,0,0,0,,{\fs85\bord0\b1\c&H1B1E20&\3c&HFEFEFE&\move(2154,66,-454,66,25,817)}Yeah!
+Dialogue: 0,0:06:50.72,0:06:52.14,tanda-4,signs,0,0,0,,{\fs90\bord0\b1\c&H000000&\3c&HFFFFFF&\frz0\pos(682,84)}Tap Tap
+Dialogue: 0,0:06:50.72,0:06:52.14,tanda-4,signs,0,0,0,,{\fs80\bord0\b1\c&H000000&\3c&HFFFFFF&\frz12.91\pos(554,369)}First...
+Dialogue: 0,0:06:51.47,0:06:52.14,tanda-4,signs,0,0,0,,{\fs85\bord0\b1\c&H000000&\3c&HFFFFFF&\frz13.91\pos(980,902)}Does your first time really hurt?\NWhen was your first time?\NThe Garden of Shyness Novel
+Dialogue: 0,0:07:05.82,0:07:07.44,tanda-5,signs,0,0,0,,{\fs85\bord3\b1\c&H000000&\3c&HFFFFFF&\pos(394,212)}First Time
+Dialogue: 0,0:07:06.69,0:07:07.44,tanda-5,signs,0,0,0,,{\fs95\bord3\b1\c&H000000&\3c&HFFFFFF&\pos(190,664.667)}Flinch
+Dialogue: 0,0:07:10.53,0:07:13.24,tanda-5,signs,0,0,0,,{\fs90\bord4\b1\c&H000000&\3c&HFFFFFF&\pos(960,116)}Bang
+Dialogue: 0,0:07:19.08,0:07:23.04,tanda-5,signs,0,0,0,,{\fs75\bord3\b1\c&HAF8F70&\3c&HFFFFFF&\pos(587.467,107.467)}The Student Council Has Me Too!
+Dialogue: 0,0:07:19.08,0:07:23.04,tanda-5,signs,0,0,0,,{\fs85\bord4\b1\c&HFFFFFF&\3c&HA78967&\pos(706.286,748.714)}Tan Otori
+Dialogue: 0,0:07:19.08,0:07:23.04,tanda-5,signs,0,0,0,,{\fs80\bord3\b1\c&H876A5A&\3c&HFFFFFF&\pos(1407.143,120)}Bringing You Dreams and Love
+Dialogue: 0,0:07:35.47,0:07:41.52,tanda-4,signs,0,0,0,,{\fs65\bord3\b1\c&H737373&\3c&HFFFFFF&\pos(525,797.333)}How to Delete
+Dialogue: 0,0:07:51.78,0:07:52.86,tanda-5,signs,0,0,0,,{\fs95\bord5\fad(0,1000)\b1\c&H000000&\3c&HFFFFFF&\pos(358.4,426.4)}Wink
+Dialogue: 0,0:08:05.38,0:08:08.80,tanda-5,signs,0,0,0,,{\fad(180,0)\fs85\bord4\b1\c&H46828E&\3c&HFEFEFE&\pos(1309.333,692)}Too Shocked and Frustrated to Speak
+Dialogue: 0,0:08:08.80,0:08:10.80,tanda-5,signs,0,0,0,,{\fs100\bord4\b1\c&H42717A&\3c&HFEFEFE&\pos(1520,672)}30 Minutes Later
+Dialogue: 0,0:08:16.22,0:08:22.98,tanda-5,signs,0,0,0,,{\fs85\bord4\b1\c&H1A1C1E&\3c&HE2E7FB&\pos(960,60)}Pat Pat Pat
+Dialogue: 0,0:08:27.44,0:08:29.78,tanda-4,signs,0,0,0,,{\fs95\bord0\shad4\b1\c&HFFFDFE&\3c&HFFFFFF&\4c&HC7BF5A&\pos(1184,815.667)}For Sale
+Dialogue: 0,0:08:56.09,0:08:58.10,tanda-5,signs,0,0,0,,{\fs95\bord4\b1\c&H477377&\3c&HFFFFFF&\pos(454,76)}The Next Day
+Dialogue: 0,0:09:00.43,0:09:01.93,tanda-5,signs,0,0,0,,{\fs80\bord4\b1\c&HF0EFE9&\frz356.9\3c&HB3B2AE&\pos(1354.19,52.476)}100 Yen Per Photo
+Dialogue: 0,0:09:00.43,0:09:01.93,tanda-5,signs,0,0,0,,{\fs80\bord4\b1\c&HF0EFE9&\3c&HB3B2AE&\pos(1358.857,257.714)\frz356.2}10,000 Yen Per Punch
+Dialogue: 0,0:09:30.04,0:09:32.96,tanda-5,signs,0,0,0,,{\fad(150,0)\fs85\bord4\b1\c&H356E74&\3c&HFEFEFE&\pos(445,610)}Disciplinary Committee Member,\NYoka Hojo
+Dialogue: 0,0:09:30.17,0:09:32.96,tanda-5,signs,0,0,0,,{\fs95\fad(75,0)\bord4\b1\c&H000000&\3c&HFEFEFE&\pos(1536,384)}Thud!
+Dialogue: 0,0:09:32.96,0:09:38.84,tanda-5,signs,0,0,0,,{\fs95\bord4\b1\c&H000000&\3c&HFFFFFF&\frz15.64\pos(207.904,268.096)}Glare!
+Dialogue: 0,0:09:38.84,0:09:44.06,tanda-5,signs,0,0,0,,{\fs95\bord4\b1\c&H000000&\3c&HFFFFFF&\pos(988,58)}Mer...
+Dialogue: 0,0:09:45.60,0:09:55.78,tanda-5,signs,0,0,0,,{\fad(150,0)\fs85\bord4\b1\c&H1B1B1B&\3c&HFFFFFF&\frz36.4\pos(190.762,258.286)}Limited Edition
+Dialogue: 0,0:09:45.60,0:09:55.78,tanda-5,signs,0,0,0,,{\fad(150,0)\fs85\bord4\b1\c&H1B1B1B&\3c&HFFFFFF&\frz9.87\pos(648.133,787.867)}Poku Poku Macaron
+Dialogue: 0,0:09:55.78,0:09:57.78,tanda-5,signs,0,0,0,,{\fs85\bord4\b1\c&H3C6D78&\3c&HFFFFFF&\pos(1456.667,647)}School Front Gate,\N8:00 PM
+Dialogue: 0,0:10:22.89,0:10:25.47,tanda-5,signs,0,0,0,,{\fad(75,0)\fs85\bord4\b1\c&H3F7279&\3c&HFFFFFF&\pos(1608.4,258.4)}Evil-Spirit Repellent
+Dialogue: 0,0:10:41.57,0:10:46.08,tanda-6,signs,0,0,0,,{\fs90\bord4\b1\c&H42727A&\3c&HFFFFFF&\pos(1880,824.933)}Now on the Second Floor
+Dialogue: 0,0:10:53.04,0:10:55.55,tanda-5,signs,0,0,0,,{\fs90\bord4\b1\c&H000000&\3c&HFFFFFF&\pos(1572,842)}Flash
+Dialogue: 0,0:11:12.35,0:11:14.86,tanda-5,signs,0,0,0,,{\fs90\bord4\b1\c&H000000&\3c&HFFFFFF&\pos(1572,842)}Flash
+Dialogue: 0,0:11:17.61,0:11:19.57,tanda-5,signs,0,0,0,,{\fs85\bord4\b1\c&H44737A&\3c&HFFFFFF&\pos(375.333,677)}Forgot the Other Two
+Dialogue: 0,0:11:46.22,0:11:47.72,tanda-6,signs,0,0,0,,{\fs85\bord4\b1\c&H43717A&\3c&HFFFFFF&\pos(1615.867,140.733)}Tan Gets Left Behind
+Dialogue: 0,0:11:54.44,0:11:57.57,tanda-5,signs,0,0,0,,{\fs85\bord4\b1\c&H000000&\3c&HFFFFFF&\pos(1358.667,805.333)}Squeeze
+Dialogue: 0,0:12:09.41,0:12:10.91,tanda-4,signs,0,0,0,,{\fs90\bord4\b1\c&H43717A&\3c&HFFFFFF&\pos(55.333,722.667)}Elsewhere on\Nthe Third Floor
+Dialogue: 0,0:12:12.37,0:12:13.87,tanda-5,signs,0,0,0,,{\fs85\bord4\b1\c&H000002&\3c&HFFFFFF&\pos(776,848.4)}Sneaking Around to Ambush Them
+Dialogue: 0,0:12:48.62,0:12:50.54,tanda-5,signs,0,0,0,,{\fs80\bord4\fad(870,0)\b1\c&H000000&\3c&HD6D6D6&\pos(360,837.333)}Flying Into the Night
+Dialogue: 0,0:13:40.54,0:13:41.55,tanda-5,signs,0,0,0,,{\fs90\bord4\b1\c&H1A1D20&\3c&HFFFFFF&\move(802.933,647.067,802.933,1215.4,30,989)}Everything's Huge
+Dialogue: 0,0:13:42.13,0:13:44.05,tanda-6,signs,0,0,0,,{\fs65\fad(500,0)\bord3\b1\c&H333433&\3c&HFFFFFF&\pos(1073.333,151.333)}193 cm Tall
+Dialogue: 0,0:13:42.13,0:13:44.05,tanda-4,signs,0,0,0,,{\fs65\fad(500,0)\bord3\b1\c&H333433&\3c&HFFFFFF&\pos(1028.667,460.667)}So She Usually Wears\NHer Uniform Even on Days Off
+Dialogue: 0,0:14:02.36,0:14:05.15,tanda-5,signs,0,0,0,,{\fs80\bord4\fad(1000,0)\b1\c&H41727E&\3c&HFFFFFF&\pos(1506,548.667)}First-Year High School Student,\NKomaro Michinoku
+Dialogue: 0,0:14:09.24,0:14:12.24,tanda-5,signs,0,0,0,,{\fs80\bord0\b1\c&H1868E2&\3c&HFFFFFF&\pos(390,635)}Episode 2
+Dialogue: 0,0:14:09.24,0:14:12.24,tanda-5,signs,0,0,0,,{\fs90\bord0\b1\c&H3C7180&\3c&HFFFFFF&\pos(390,806)}Komaro Appears!!
+Dialogue: 0,0:14:12.24,0:14:13.87,tanda-5,signs,0,0,0,,{\fs85\bord4\b1\c&H376E6D&\3c&HFFFFFF&\pos(1705,752.667)}School,\N7:30 AM
+Dialogue: 0,0:14:38.85,0:14:41.06,tanda-5,signs,0,0,0,,{\fs90\bord4\b1\c&H000000&\3c&HFFFFFF&\pos(830,130)}Locked-Room Murder Mystery\NEvidence, Culprit
+Dialogue: 0,0:15:18.85,0:15:22.98,tanda-5,signs,0,0,0,,{\fs85\bord4\b1\c&H226068&\3c&HFFFFFF&\pos(1557.334,730)}30 Minutes Earlier
+Dialogue: 0,0:15:38.29,0:15:42.00,tanda-5,signs,0,0,0,,{\fad(360,0)\fs75\bord4\b1\c&H366D70&\3c&HFFFFFF&\pos(536.333,250.667)}First-Year High School Student, General Affairs\N{\fs85}Komaro Michinoku
+Dialogue: 0,0:15:50.17,0:15:57.26,tanda-5,signs,0,0,0,,{\fad(180,0)\fs90\bord4\b1\c&HFFFFFF&\3c&H1E1F1D&\pos(284,120)}Hehe...
+Dialogue: 0,0:17:08.71,0:17:10.71,tanda-5,signs,0,0,0,,{\fs90\bord0\b1\c&HAFA5A7&\3c&HFFFFFF&\frz9.41\pos(1217.733,478.667)}First-Year, Class 2
+Dialogue: 0,0:17:10.71,0:17:20.60,tanda-5,signs,0,0,0,,{\fs70\bord0\b1\c&H000102&\3c&HFFFFFF&\pos(994,262)}Tiny
+Dialogue: 0,0:17:20.60,0:17:23.60,tanda-5,signs,0,0,0,,{\fs65\bord3\b0\c&H42413D&\3c&HEDEBE4&\pos(777.333,168.444)}130-Yen Bread, Split\NBetween Two Meals
+Dialogue: 0,0:17:20.60,0:17:23.60,tanda-5,signs,0,0,0,,{\fs65\bord3\b0\c&H333032&\3c&HF9F3F6&\pos(645.334,796.667)}Hand Plate: Bad Manners\NBoob Plate: Good Manners
+Dialogue: 0,0:17:23.60,0:17:26.94,tanda-5,signs,0,0,0,,{\fs85\bord0\b1\c&HBBBBBB&\3c&HFFFFFF&\pos(577.555,392.889)\frz9.466}Student Council Room
+Dialogue: 0,0:18:37.47,0:18:41.51,tanda-5,signs,0,0,0,,{\fad(600,1700)\fs90\bord4\move(580,258,525,258)\b1\c&H000000&\3c&HE6E6E6&}Gloom
+Dialogue: 0,0:20:00.34,0:20:05.97,tanda-5,signs,0,0,0,,{\fs70\bord3\b1\c&H020202&\3c&HFFFFFF&\pos(1286,272)}Komaro is right here
+Comment: 0,0:23:27.23,0:23:34.90,5-normal,,0,0,0,,{\fs90\bord3\b1\c&H2A11B9&\3c&HFFFFFF&\pos(1002,331.334)}Even the Student Council Has Its Holes{\c&H010070&}!
+Dialogue: 0,0:23:35.01,0:23:36.01,5-normal,,0,0,0,,{\bord3\fs80\shad0\pos(960,848)\c&H310097&\3c&HFFFFFF&\b1}Next Episode Preview
+Dialogue: 0,0:23:36.01,0:23:40.02,5-normal,,0,0,0,,{\fs80\bord3\b1\c&H4F8391&\3c&HFEFEFE&\pos(461.334,488.221)}Pool Cleaning\Nin Swimsuits!
+Dialogue: 0,0:23:36.01,0:23:40.02,5-normal,,0,0,0,,{\fs80\bord0\b1\c&H558596&\3c&HEFF1F3&\pos(1446.267,553.465)}What a Relief
+Dialogue: 0,0:23:36.01,0:23:40.02,6-normal,,0,0,0,,{\fs75\bord3\b1\c&H548597&\3c&HFFFFFF&\pos(1855,882.332)}More Student Council Next Time♪
+Dialogue: 0,0:00:02.29,0:00:05.30,dialogue,,0,0,0,,Today, we're doing some student council PR!
+Dialogue: 0,0:00:05.37,0:00:07.67,dialogue,,0,0,0,,PR? What are we doing?
+Dialogue: 0,0:00:07.78,0:00:10.64,dialogue,,0,0,0,,I made some new posters.\NWe're replacing the old ones.
+Dialogue: 0,0:00:11.04,0:00:11.98,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:00:12.28,0:00:15.01,dialogue,,0,0,0,,Looks like Otori, the guy in charge, isn't here.
+Dialogue: 0,0:00:15.03,0:00:16.07,dialogue,,0,0,0,,He's in charge of PR, right?
+Dialogue: 0,0:00:16.33,0:00:18.89,dialogue,,0,0,0,,Yeah. He just texted me.\NHe only just woke up.
+Dialogue: 0,0:00:18.91,0:00:20.27,dialogue,,0,0,0,,What a bum.
+Dialogue: 0,0:00:20.51,0:00:22.23,dialogue,,0,0,0,,Oh, he replied.
+Dialogue: 0,0:00:22.61,0:00:23.80,dialogue,,0,0,0,,{\an8}He's even worse.
+Dialogue: 0,0:00:23.82,0:00:26.49,dialogue,,0,0,0,,{\an8}Why is he taking his sweet\Ntime having breakfast?
+Dialogue: 0,0:02:00.40,0:02:02.75,dialogue,,0,0,0,,Alright, let's put these up.
+Dialogue: 0,0:02:02.86,0:02:04.73,dialogue,,0,0,0,,We need to take down the old posters first.
+Dialogue: 0,0:02:04.76,0:02:05.94,dialogue,,0,0,0,,Got it.
+Dialogue: 0,0:02:06.18,0:02:06.92,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:02:07.18,0:02:09.36,dialogue,,0,0,0,,Uh... You mean this old one?
+Dialogue: 0,0:02:09.50,0:02:10.67,dialogue,,0,0,0,,Yeah...
+Dialogue: 0,0:02:13.24,0:02:15.64,dialogue,,0,0,0,,His ego is seriously overflowing.
+Dialogue: 0,0:02:15.67,0:02:17.82,dialogue,,0,0,0,,I left it all to him last time.
+Dialogue: 0,0:02:18.00,0:02:19.54,dialogue,,0,0,0,,But people actually liked it.
+Dialogue: 0,0:02:19.86,0:02:21.66,dialogue,,0,0,0,,Sorry, I'm late!
+Dialogue: 0,0:02:21.68,0:02:24.02,dialogue,,0,0,0,,What's this? Admiring my poster?
+Dialogue: 0,0:02:24.15,0:02:25.10,dialogue,,0,0,0,,The idiot's here.
+Dialogue: 0,0:02:25.17,0:02:27.73,dialogue,,0,0,0,,Come on, it's amazing, isn't it?
+Dialogue: 0,0:02:27.75,0:02:29.32,dialogue,,0,0,0,,{\pos(672,1004.333)}You can almost see it,\Nbut not quite!
+Dialogue: 0,0:02:29.32,0:02:30.04,dialogue,,0,0,0,,{\pos(613.334,943)}That's what makes it sexy!
+Dialogue: 0,0:02:30.08,0:02:32.12,dialogue,,0,0,0,,{\pos(693.333,983)}Wanna play\N"Guess the Nipple"?
+Dialogue: 0,0:02:32.25,0:02:34.05,dialogue,,0,0,0,,Me?!
+Dialogue: 0,0:02:34.13,0:02:36.11,dialogue,,0,0,0,,This is your punishment for being late.
+Dialogue: 0,0:02:36.14,0:02:37.72,dialogue,,0,0,0,,So loud...
+Dialogue: 0,0:02:40.16,0:02:42.34,dialogue,,0,0,0,,Tan, don't be so rough.
+Dialogue: 0,0:02:42.37,0:02:43.69,dialogue,,0,0,0,,You'll damage the wall.
+Dialogue: 0,0:02:43.71,0:02:44.39,dialogue,,0,0,0,,Tch.
+Dialogue: 0,0:02:44.43,0:02:45.47,dialogue,,0,0,0,,Oh?
+Dialogue: 0,0:02:45.50,0:02:47.76,dialogue,,0,0,0,,So walls get the gentle treatment, huh?
+Dialogue: 0,0:02:48.44,0:02:49.57,dialogue,,0,0,0,,What do you mean?
+Dialogue: 0,0:02:49.84,0:02:51.06,dialogue,,0,0,0,,Well...
+Dialogue: 0,0:02:51.63,0:02:54.12,dialogue,,0,0,0,,You're pretty flat yourself, aren't you?
+Dialogue: 0,0:02:56.96,0:02:57.71,dialogue,,0,0,0,,Flat...
+Dialogue: 0,0:02:57.73,0:02:59.56,dialogue,,0,0,0,,Let's move on to the next board.
+Dialogue: 0,0:03:02.15,0:03:04.57,dialogue,,0,0,0,,Ah, finally done.
+Dialogue: 0,0:03:04.80,0:03:06.36,dialogue,,0,0,0,,That's taken care of.
+Dialogue: 0,0:03:06.62,0:03:07.67,dialogue,,0,0,0,,By the way,
+Dialogue: 0,0:03:08.42,0:03:09.59,dialogue,,0,0,0,,Ume,
+Dialogue: 0,0:03:09.62,0:03:12.42,dialogue,,0,0,0,,which do you prefer, "with" or "without"?
+Dialogue: 0,0:03:12.51,0:03:13.54,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:03:15.28,0:03:16.98,dialogue,,0,0,0,,Without, I guess...
+Dialogue: 0,0:03:17.02,0:03:18.90,dialogue,,0,0,0,,Oh! What a coincidence!
+Dialogue: 0,0:03:19.35,0:03:21.54,dialogue,,0,0,0,,What, are you two talking philosophy now?
+Dialogue: 0,0:03:24.00,0:03:26.08,dialogue,,0,0,0,,Sorry for making you help out.
+Dialogue: 0,0:03:26.10,0:03:28.48,dialogue,,0,0,0,,Not at all. You sure\Nyou can handle all that?
+Dialogue: 0,0:03:28.77,0:03:31.89,dialogue,,0,0,0,,Hey, I'm the president! This is nothing!
+Dialogue: 0,0:03:31.92,0:03:32.96,dialogue,,0,0,0,,That's reassuring.
+Dialogue: 0,0:03:32.99,0:03:36.19,dialogue,,0,0,0,,Mizunoe, I've got one more favor to ask.
+Dialogue: 0,0:03:36.22,0:03:37.47,dialogue,,0,0,0,,So you prefer "with" after all?
+Dialogue: 0,0:03:37.70,0:03:38.85,dialogue,,0,0,0,,What?! No, that's not what I meant!
+Dialogue: 0,0:03:39.15,0:03:41.41,dialogue,,0,0,0,,Oh, look at you two hard at work!
+Dialogue: 0,0:03:41.45,0:03:42.61,dialogue,,0,0,0,,Ms. Hiratsuka!
+Dialogue: 0,0:03:42.74,0:03:44.80,dialogue,,0,0,0,,Good work! These are for Class 3.
+Dialogue: 0,0:03:44.82,0:03:46.41,dialogue,,0,0,0,,What are you piling on me?!
+Dialogue: 0,0:03:46.44,0:03:47.56,dialogue,,0,0,0,,Reports.
+Dialogue: 0,0:03:47.58,0:03:48.96,dialogue,,0,0,0,,Guess I have no choice.
+Dialogue: 0,0:03:49.90,0:03:51.26,dialogue,,0,0,0,,So you prefer "with" after all!
+Dialogue: 0,0:03:51.28,0:03:52.57,dialogue,,0,0,0,,I said that's not it!
+Dialogue: 0,0:03:52.76,0:03:55.50,dialogue,,0,0,0,,I knew it. You're definitely a "with" guy.
+Dialogue: 0,0:03:55.53,0:03:57.24,dialogue,,0,0,0,,Should I get breast implants?
+Dialogue: 0,0:03:57.27,0:03:58.67,dialogue,,0,0,0,,No, no, no.
+Dialogue: 0,0:03:58.71,0:04:01.61,dialogue,,0,0,0,,Why do you care so much about me anyway?
+Dialogue: 0,0:04:01.66,0:04:03.22,dialogue,,0,0,0,,I'm just your junior.
+Dialogue: 0,0:04:03.24,0:04:04.00,dialogue,,0,0,0,,Oh, my!
+Dialogue: 0,0:04:06.07,0:04:08.16,dialogue,,0,0,0,,Because you're cute, I suppose.
+Dialogue: 0,0:04:09.34,0:04:11.71,dialogue,,0,0,0,,Well, I was only half joking.
+Dialogue: 0,0:04:11.82,0:04:12.78,dialogue,,0,0,0,,Only half?!
+Dialogue: 0,0:04:12.81,0:04:16.41,dialogue,,0,0,0,,Honestly, it's because\Nyou're my first real junior.
+Dialogue: 0,0:04:17.00,0:04:20.43,dialogue,,0,0,0,,For some reason, younger students\Nhave always been scared of me.
+Dialogue: 0,0:04:20.49,0:04:22.40,dialogue,,0,0,0,,And Tan is... well, Tan.
+Dialogue: 0,0:04:22.95,0:04:27.14,dialogue,,0,0,0,,So I hope you and I can stay close, Ume.
+Dialogue: 0,0:04:28.23,0:04:29.77,dialogue,,0,0,0,,O-oh... I see.
+Dialogue: 0,0:04:29.83,0:04:31.15,dialogue,,0,0,0,,But...
+Dialogue: 0,0:04:31.44,0:04:33.42,dialogue,,0,0,0,,if you get too carried away,
+Dialogue: 0,0:04:33.44,0:04:34.66,dialogue,,0,0,0,,You'll be in trouble, okay?
+Dialogue: 0,0:04:34.95,0:04:35.87,dialogue,,0,0,0,,R-right...
+Dialogue: 0,0:04:36.83,0:04:38.48,dialogue,,0,0,0,,Oh! Look at the time.
+Dialogue: 0,0:04:38.62,0:04:40.30,dialogue,,0,0,0,,I should get going.\NSee you tomorrow.
+Dialogue: 0,0:04:40.32,0:04:41.33,dialogue,,0,0,0,,See you.
+Dialogue: 0,0:04:41.42,0:04:43.57,dialogue,,0,0,0,,She really is scary...
+Dialogue: 0,0:04:46.20,0:04:47.78,dialogue,,0,0,0,,Whew!
+Dialogue: 0,0:04:47.98,0:04:50.76,dialogue,,0,0,0,,That was a great chat!
+Dialogue: 0,0:04:51.30,0:04:56.32,dialogue,,0,0,0,,I showed some authority while still\Ncoming off as a fun, approachable senior!
+Dialogue: 0,0:04:56.49,0:04:58.55,dialogue,,0,0,0,,No matter how I look at it,\Nthat was a thousand out of ten!
+Dialogue: 0,0:04:58.57,0:05:00.39,dialogue,,0,0,0,,Arisu! Dinner's ready!
+Dialogue: 0,0:05:00.47,0:05:04.65,dialogue,,0,0,0,,The lobster bisque and sole meunière\Nare getting cold!
+Dialogue: 0,0:05:05.65,0:05:07.19,dialogue,,0,0,0,,No...
+Dialogue: 0,0:05:07.30,0:05:08.31,dialogue,,0,0,0,,Zero points.
+Dialogue: 0,0:05:08.33,0:05:10.27,dialogue,,0,0,0,,Got a crush on someone?
+Dialogue: 0,0:05:10.33,0:05:12.22,dialogue,,0,0,0,,N-No, I don't!
+Dialogue: 0,0:05:14.96,0:05:16.64,dialogue,,0,0,0,,- Good work!\N- Good work!
+Dialogue: 0,0:05:16.67,0:05:18.15,dialogue,,0,0,0,,We're done! We're done!
+Dialogue: 0,0:05:18.28,0:05:19.78,dialogue,,0,0,0,,Yeah, good work.
+Dialogue: 0,0:05:20.00,0:05:22.46,dialogue,,0,0,0,,Huh? President, you're staying late?
+Dialogue: 0,0:05:22.49,0:05:26.90,dialogue,,0,0,0,,Yeah. I have to finish the Swimming Club's\Ntraining camp brochure today.
+Dialogue: 0,0:05:27.24,0:05:29.10,dialogue,,0,0,0,,They asked me yesterday.
+Dialogue: 0,0:05:29.45,0:05:33.00,dialogue,,0,0,0,,Well, it should only take about an hour.\NYou guys can head home.
+Dialogue: 0,0:05:33.28,0:05:35.60,dialogue,,0,0,0,,You even stocked up on fresh coffee.
+Dialogue: 0,0:05:35.62,0:05:36.92,dialogue,,0,0,0,,And you're only staying another hour?
+Dialogue: 0,0:05:38.04,0:05:39.87,dialogue,,0,0,0,,Are you sure?
+Dialogue: 0,0:05:39.89,0:05:41.65,dialogue,,0,0,0,,Well, you see...
+Dialogue: 0,0:05:42.66,0:05:45.31,dialogue,,0,0,0,,I'll have it done by\Nthe time school starts tomorrow.
+Dialogue: 0,0:05:45.42,0:05:46.77,dialogue,,0,0,0,,That's basically all night!
+Dialogue: 0,0:05:46.87,0:05:49.07,dialogue,,0,0,0,,Why'd you take on so much work?
+Dialogue: 0,0:05:49.89,0:05:52.73,dialogue,,0,0,0,,They were really struggling.\NI couldn't just ignore them...
+Dialogue: 0,0:05:52.76,0:05:55.56,dialogue,,0,0,0,,Come on, you're taking it all\Non yourself again.
+Dialogue: 0,0:05:56.79,0:05:59.54,dialogue,,0,0,0,,You're always taking on\Neveryone else's work.
+Dialogue: 0,0:05:59.66,0:06:01.75,dialogue,,0,0,0,,I guess that's just like you, President.
+Dialogue: 0,0:06:01.81,0:06:04.09,dialogue,,0,0,0,,But you didn't have to hide it from us.
+Dialogue: 0,0:06:04.38,0:06:05.88,dialogue,,0,0,0,,W-Well...
+Dialogue: 0,0:06:06.53,0:06:09.88,dialogue,,0,0,0,,If I'd told you, you would've\Nfelt bad about going home.
+Dialogue: 0,0:06:09.91,0:06:11.23,dialogue,,0,0,0,,You're too nice...
+Dialogue: 0,0:06:11.38,0:06:13.06,dialogue,,0,0,0,,Oh, then I'm heading home!
+Dialogue: 0,0:06:13.09,0:06:14.38,dialogue,,0,0,0,,See ya!
+Dialogue: 0,0:06:14.48,0:06:15.87,dialogue,,0,0,0,,What a scumbag.
+Dialogue: 0,0:06:17.92,0:06:20.52,dialogue,,0,0,0,,What?! Thirty full-color pages?!
+Dialogue: 0,0:06:20.55,0:06:22.23,dialogue,,0,0,0,,Why'd they make it so elaborate?
+Dialogue: 0,0:06:22.34,0:06:24.17,dialogue,,0,0,0,,Well, you see...
+Dialogue: 0,0:06:24.38,0:06:27.72,dialogue,,0,0,0,,Apparently they got a new computer\Nand got a little carried away.
+Dialogue: 0,0:06:27.75,0:06:30.86,dialogue,,0,0,0,,Then why don't they use it\Nand do it themselves?
+Dialogue: 0,0:06:30.92,0:06:32.02,dialogue,,0,0,0,,Well...
+Dialogue: 0,0:06:32.17,0:06:35.61,dialogue,,0,0,0,,They forgot to plug it in,\Nso they thought it was broken.
+Dialogue: 0,0:06:35.64,0:06:38.43,dialogue,,0,0,0,,Then they actually broke it.
+Dialogue: 0,0:06:38.46,0:06:40.04,dialogue,,0,0,0,,That's way beyond being bad with computers!
+Dialogue: 0,0:06:40.15,0:06:41.68,dialogue,,0,0,0,,All right, let's get to work!
+Dialogue: 0,0:06:41.71,0:06:42.95,dialogue,,0,0,0,,Yeah!
+Dialogue: 0,0:06:43.35,0:06:44.80,dialogue,,0,0,0,,For the opening...
+Dialogue: 0,0:06:44.88,0:06:47.30,dialogue,,0,0,0,,do people usually just write "Introduction"?
+Dialogue: 0,0:06:47.42,0:06:50.23,dialogue,,0,0,0,,Hmm, it'd be faster to look it up.
+Dialogue: 0,0:06:52.91,0:06:55.66,dialogue,,0,0,0,,Oh, the signal's terrible.
+Dialogue: 0,0:06:57.81,0:07:00.36,dialogue,,0,0,0,,Huh? That's weird.
+Dialogue: 0,0:07:00.38,0:07:03.98,dialogue,,0,0,0,,I can't come up with an opening at all.
+Dialogue: 0,0:07:04.78,0:07:05.85,dialogue,,0,0,0,,Um... about getting started...
+Dialogue: 0,0:07:05.85,0:07:07.51,dialogue,,0,0,0,,Um... about getting started...
+Dialogue: 0,0:07:07.67,0:07:09.75,dialogue,,0,0,0,,Ah! No, not that kind of "first time"!
+Dialogue: 0,0:07:11.54,0:07:13.41,dialogue,,0,0,0,,President!
+Dialogue: 0,0:07:16.60,0:07:19.30,dialogue,,0,0,0,,Whoa, it's getting pretty late.
+Dialogue: 0,0:07:19.32,0:07:21.48,dialogue,,0,0,0,,Terui, how's it coming along?
+Dialogue: 0,0:07:21.69,0:07:23.14,dialogue,,0,0,0,,You haven't made any progress!
+Dialogue: 0,0:07:23.51,0:07:25.30,dialogue,,0,0,0,,Oh, Ume...
+Dialogue: 0,0:07:25.33,0:07:26.69,dialogue,,0,0,0,,Your eyes are totally dead!
+Dialogue: 0,0:07:26.72,0:07:29.76,dialogue,,0,0,0,,I don't know why, but looking at\Nthese pictures is making me feel...
+Dialogue: 0,0:07:29.79,0:07:30.53,dialogue,,0,0,0,,Oh.
+Dialogue: 0,0:07:31.20,0:07:33.24,dialogue,,0,0,0,,Too much exposure to huge boobs
+Dialogue: 0,0:07:33.27,0:07:35.38,dialogue,,0,0,0,,has cut her productivity\Ndown to ten percent.
+Dialogue: 0,0:07:35.81,0:07:38.72,dialogue,,0,0,0,,The President's gone, and Terui's barely alive.
+Dialogue: 0,0:07:38.78,0:07:41.46,dialogue,,0,0,0,,That basically leaves me as\Nour only fighting force.
+Dialogue: 0,0:07:41.69,0:07:43.37,dialogue,,0,0,0,,And on top of that,\NI barely know this software!
+Dialogue: 0,0:07:43.40,0:07:44.76,dialogue,,0,0,0,,I only know how to use Word!
+Dialogue: 0,0:07:44.95,0:07:47.40,dialogue,,0,0,0,,Am I seriously gonna be here all night?
+Dialogue: 0,0:07:47.86,0:07:50.34,dialogue,,0,0,0,,Somebody! Anybody!
+Dialogue: 0,0:07:51.93,0:07:53.18,dialogue,,0,0,0,,Did someone call me?
+Dialogue: 0,0:07:53.21,0:07:54.10,dialogue,,0,0,0,,You little creep!
+Dialogue: 0,0:07:54.44,0:07:56.13,dialogue,,0,0,0,,I thought you went home!
+Dialogue: 0,0:07:56.20,0:07:58.67,dialogue,,0,0,0,,I just remembered something I wanted to do.
+Dialogue: 0,0:07:58.70,0:08:00.91,dialogue,,0,0,0,,I'll help out. What are you working on?
+Dialogue: 0,0:08:01.25,0:08:02.80,dialogue,,0,0,0,,Uh, the table of contents...
+Dialogue: 0,0:08:03.40,0:08:05.18,dialogue,,0,0,0,,There. Take a look.
+Dialogue: 0,0:08:07.28,0:08:08.58,dialogue,,0,0,0,,{\pos(645.333,999)}Huh? What's with\Nthat creepy look?
+Dialogue: 0,0:08:11.09,0:08:13.42,dialogue,,0,0,0,,W-We actually finished!
+Dialogue: 0,0:08:14.35,0:08:16.13,dialogue,,0,0,0,,Heh. Piece of cake.
+Dialogue: 0,0:08:16.24,0:08:18.60,dialogue,,0,0,0,,I hate to admit it, but you really saved us.
+Dialogue: 0,0:08:18.63,0:08:19.77,dialogue,,0,0,0,,Don't mention it.
+Dialogue: 0,0:08:19.88,0:08:22.70,dialogue,,0,0,0,,Of course I'd come running\Nif a friend was in trouble.
+Dialogue: 0,0:08:23.10,0:08:24.00,dialogue,,0,0,0,,You...
+Dialogue: 0,0:08:24.03,0:08:26.01,dialogue,,0,0,0,,Now worship me and sing my prases!
+Dialogue: 0,0:08:26.04,0:08:27.43,dialogue,,0,0,0,,It's "praises"!
+Dialogue: 0,0:08:28.51,0:08:29.62,dialogue,,0,0,0,,"For sale"?
+Dialogue: 0,0:08:30.23,0:08:31.61,dialogue,,0,0,0,,What's this supposed to be?
+Dialogue: 0,0:08:31.75,0:08:32.95,dialogue,,0,0,0,,Oh, that?
+Dialogue: 0,0:08:33.13,0:08:35.32,dialogue,,0,0,0,,I just thought of it!
+Dialogue: 0,0:08:35.34,0:08:39.52,dialogue,,0,0,0,,Why not sell swimsuit photos of\Nthe Swimming Club girls on my fan site?
+Dialogue: 0,0:08:39.83,0:08:40.56,dialogue,,0,0,0,,What?
+Dialogue: 0,0:08:40.74,0:08:43.52,dialogue,,0,0,0,,Hey, I'd blur their faces, of course!
+Dialogue: 0,0:08:43.54,0:08:45.65,dialogue,,0,0,0,,I'm very privacy-conscious!
+Dialogue: 0,0:08:46.23,0:08:48.77,dialogue,,0,0,0,,The Swimming Club gets their brochure,
+Dialogue: 0,0:08:48.79,0:08:51.68,dialogue,,0,0,0,,my fans get to see high school girls in swimsuits,
+Dialogue: 0,0:08:51.70,0:08:53.98,dialogue,,0,0,0,,and I get paid!
+Dialogue: 0,0:08:54.00,0:08:55.70,dialogue,,0,0,0,,I'm a total genius!
+Dialogue: 0,0:08:59.02,0:09:00.42,dialogue,,0,0,0,,W-Wait! Hold on!
+Dialogue: 0,0:09:00.44,0:09:02.01,dialogue,,0,0,0,,What the heck is this?
+Dialogue: 0,0:09:02.13,0:09:04.96,dialogue,,0,0,0,,I had such a brilliant idea!\NWhy am I the one getting humiliated?
+Dialogue: 0,0:09:04.99,0:09:06.18,dialogue,,0,0,0,,Exactly!
+Dialogue: 0,0:09:06.20,0:09:08.97,dialogue,,0,0,0,,Having people stare at you in a swimsuit\Nis embarrassing!
+Dialogue: 0,0:09:09.00,0:09:12.02,dialogue,,0,0,0,,Maybe use that big brain of yours\Nto learn some manners!
+Dialogue: 0,0:09:12.33,0:09:15.65,dialogue,,0,0,0,,The tips went straight\Ninto the Swimming Club's budget.
+Dialogue: 0,0:09:16.67,0:09:19.07,dialogue,,0,0,0,,Hey, Arisu! I'm bored!
+Dialogue: 0,0:09:19.13,0:09:21.83,dialogue,,0,0,0,,Yeah, yeah. Just give me a sec.
+Dialogue: 0,0:09:23.93,0:09:26.57,dialogue,,0,0,0,,You want me to help with the night patrol?
+Dialogue: 0,0:09:26.72,0:09:29.23,dialogue,,0,0,0,,Yeah. There's no one else I can ask.
+Dialogue: 0,0:09:29.25,0:09:30.04,dialogue,,0,0,0,,She's intense...
+Dialogue: 0,0:09:33.69,0:09:35.72,dialogue,,0,0,0,,I'll be back as soon as I finish my errand.
+Dialogue: 0,0:09:35.74,0:09:38.58,dialogue,,0,0,0,,An errand? You going\Nto beat up some punks or something?
+Dialogue: 0,0:09:39.21,0:09:40.16,dialogue,,0,0,0,,"Mer..."
+Dialogue: 0,0:09:40.42,0:09:42.07,dialogue,,0,0,0,,"Mer..."
+Dialogue: 0,0:09:44.47,0:09:45.95,dialogue,,0,0,0,,There's a merch sale.
+Dialogue: 0,0:09:46.53,0:09:48.43,dialogue,,0,0,0,,{\an8}For Poku Poku Macaron.
+Dialogue: 0,0:09:48.58,0:09:51.73,dialogue,,0,0,0,,{\an8}Yoka may look scary\Nand stand 193 cm tall,
+Dialogue: 0,0:09:51.75,0:09:53.87,dialogue,,0,0,0,,{\an8}but she absolutely loves cute things!
+Dialogue: 0,0:09:54.30,0:09:55.55,dialogue,,0,0,0,,{\an8\pos(776,43.667)}- That's adorable!\N- So cute!
+Dialogue: 0,0:09:57.91,0:10:00.62,dialogue,,0,0,0,,All right, let's start our patrol.
+Dialogue: 0,0:10:00.87,0:10:04.83,dialogue,,0,0,0,,The school really does feel\Npretty creepy at night.
+Dialogue: 0,0:10:04.95,0:10:06.24,dialogue,,0,0,0,,Yeah, it does.
+Dialogue: 0,0:10:06.33,0:10:07.89,dialogue,,0,0,0,,If you get scared, you can rely on me...
+Dialogue: 0,0:10:07.94,0:10:08.72,dialogue,,0,0,0,,What?
+Dialogue: 0,0:10:08.74,0:10:10.91,dialogue,,0,0,0,,Wait, are you scared?
+Dialogue: 0,0:10:10.94,0:10:13.12,dialogue,,0,0,0,,Even I'm not scared,\Nand I'm younger than you!
+Dialogue: 0,0:10:13.79,0:10:14.91,dialogue,,0,0,0,,I can't help it!
+Dialogue: 0,0:10:14.93,0:10:17.35,dialogue,,0,0,0,,I've got an overactive imagination!
+Dialogue: 0,0:10:17.79,0:10:21.14,dialogue,,0,0,0,,Fine, fine. You can rely on me!
+Dialogue: 0,0:10:21.18,0:10:23.60,dialogue,,0,0,0,,My cuteness can ward off evil, you know!
+Dialogue: 0,0:10:23.88,0:10:25.37,dialogue,,0,0,0,,Must be nice being an idiot.
+Dialogue: 0,0:10:33.70,0:10:35.28,dialogue,,0,0,0,,W-W-What's wrong?!
+Dialogue: 0,0:10:35.30,0:10:38.24,dialogue,,0,0,0,,Huh? Oh, sorry. I bumped into you.
+Dialogue: 0,0:10:39.26,0:10:41.53,dialogue,,0,0,0,,I wish he'd rely on me too.
+Dialogue: 0,0:10:41.77,0:10:44.24,dialogue,,0,0,0,,We've come even farther in...
+Dialogue: 0,0:10:44.26,0:10:46.09,dialogue,,0,0,0,,Oh, speaking of which...
+Dialogue: 0,0:10:49.31,0:10:52.22,dialogue,,0,0,0,,Ever heard of our school's Seven Mysteries?
+Dialogue: 0,0:10:53.31,0:10:55.53,dialogue,,0,0,0,,The echo of someone\Njumping to their death...
+Dialogue: 0,0:10:55.82,0:10:58.52,dialogue,,0,0,0,,echoing that keeps repeating\Nin the west building.
+Dialogue: 0,0:10:59.19,0:11:03.14,dialogue,,0,0,0,,The seven-foot-tall apparition\Nthat roams the high school building at night.
+Dialogue: 0,0:11:03.56,0:11:07.01,dialogue,,0,0,0,,The hanging corpse that never disappears\Nfrom Class 2-1.
+Dialogue: 0,0:11:07.56,0:11:12.21,dialogue,,0,0,0,,The thirteen steps in the east building\Nthat curse anyone who climbs them at midnight.
+Dialogue: 0,0:11:12.40,0:11:14.16,dialogue,,0,0,0,,And then...
+Dialogue: 0,0:11:14.84,0:11:17.60,dialogue,,0,0,0,,Arisu Terui, Class 2-4.
+Dialogue: 0,0:11:17.63,0:11:19.47,dialogue,,0,0,0,,That's just a person's name!
+Dialogue: 0,0:11:19.91,0:11:22.56,dialogue,,0,0,0,,So you really aren't scared\Nof this stuff, Terui?
+Dialogue: 0,0:11:22.69,0:11:25.00,dialogue,,0,0,0,,No, not at all...
+Dialogue: 0,0:11:25.22,0:11:26.30,dialogue,,0,0,0,,Really?
+Dialogue: 0,0:11:26.97,0:11:29.70,dialogue,,0,0,0,,I'm actually kind of a scaredy-cat.
+Dialogue: 0,0:11:29.95,0:11:33.27,dialogue,,0,0,0,,When I was little, I couldn't sleep\Nif my daddy wasn't around.
+Dialogue: 0,0:11:33.30,0:11:35.05,dialogue,,0,0,0,,- Oh, really?\N- Daddy?
+Dialogue: 0,0:11:35.10,0:11:38.40,dialogue,,0,0,0,,Daddy! Daddy!\NYou actually call him "Daddy"!
+Dialogue: 0,0:11:38.42,0:11:40.27,dialogue,,0,0,0,,What a daddy's girl!
+Dialogue: 0,0:11:40.29,0:11:42.78,dialogue,,0,0,0,,Don't tell me you still\Ntake baths together!
+Dialogue: 0,0:11:42.85,0:11:43.89,dialogue,,0,0,0,,Let's go.
+Dialogue: 0,0:11:44.12,0:11:45.81,dialogue,,0,0,0,,So even she gets scared of something.
+Dialogue: 0,0:11:47.19,0:11:49.93,dialogue,,0,0,0,,This must be what Otori\Nwas talking about earlier.
+Dialogue: 0,0:11:49.95,0:11:52.65,dialogue,,0,0,0,,The cursed thirteen-step staircase.
+Dialogue: 0,0:11:52.91,0:11:54.43,dialogue,,0,0,0,,Ume, I'm scared!
+Dialogue: 0,0:11:54.43,0:11:55.19,dialogue,,0,0,0,,{\pos(768,985.667)}Ume, I'm scared!
+Dialogue: 0,0:11:55.27,0:11:57.60,dialogue,,0,0,0,,{\pos(696,983)}Yeah, you're\Ndefinitely not scared.
+Dialogue: 0,0:11:57.81,0:12:00.20,dialogue,,0,0,0,,I'm the one who's actually\Nscared right now!
+Dialogue: 0,0:12:00.62,0:12:02.29,dialogue,,0,0,0,,- It's just a normal staircase.\N- Ow! Ow!
+Dialogue: 0,0:12:02.31,0:12:03.67,dialogue,,0,0,0,,- Hey.\N- My shoulder!
+Dialogue: 0,0:12:03.69,0:12:05.24,dialogue,,0,0,0,,- Relax.\N- Wait!
+Dialogue: 0,0:12:05.27,0:12:07.08,dialogue,,0,0,0,,- There's nothing to worry about.\N- Look at your right hand!
+Dialogue: 0,0:12:07.15,0:12:09.28,dialogue,,0,0,0,,I want him to rely on me too.
+Dialogue: 0,0:12:12.71,0:12:15.95,dialogue,,0,0,0,,{\an8}How could they ditch someone as cute as me?
+Dialogue: 0,0:12:16.02,0:12:18.48,dialogue,,0,0,0,,They deserve a little payback!
+Dialogue: 0,0:12:19.06,0:12:20.68,dialogue,,0,0,0,,Here's the plan!
+Dialogue: 0,0:12:20.72,0:12:23.50,dialogue,,0,0,0,,I'll hang my jacket\Non the tree outside the window.
+Dialogue: 0,0:12:23.61,0:12:25.55,dialogue,,0,0,0,,Then, when everyone gets\Nup to the third floor,
+Dialogue: 0,0:12:25.63,0:12:28.55,dialogue,,0,0,0,,they'll mistake it for a hanging corpse\Nand freak out!
+Dialogue: 0,0:12:28.66,0:12:32.61,dialogue,,0,0,0,,Then I'll swoop in to save them,\Nand everyone'll be so grateful!
+Dialogue: 0,0:12:32.63,0:12:34.83,dialogue,,0,0,0,,So this is all about your need for attention?
+Dialogue: 0,0:12:35.67,0:12:36.83,dialogue,,0,0,0,,It's so far away!
+Dialogue: 0,0:12:36.93,0:12:38.49,dialogue,,0,0,0,,Just a little farther...
+Dialogue: 0,0:12:39.17,0:12:40.40,dialogue,,0,0,0,,- Hey!\N- Huh?
+Dialogue: 0,0:12:42.51,0:12:43.50,dialogue,,0,0,0,,Huh?!
+Dialogue: 0,0:12:50.47,0:12:52.39,dialogue,,0,0,0,,Did you guys hear that scream just now?
+Dialogue: 0,0:12:54.09,0:12:55.33,dialogue,,0,0,0,,What was that? Outside?
+Dialogue: 0,0:12:55.35,0:12:56.91,dialogue,,0,0,0,,Did someone jump...?
+Dialogue: 0,0:13:03.41,0:13:04.49,dialogue,,0,0,0,,Terui!
+Dialogue: 0,0:13:04.51,0:13:05.48,dialogue,,0,0,0,,Are you okay?
+Dialogue: 0,0:13:05.71,0:13:08.24,dialogue,,0,0,0,,Wait, what happened?\NWhat's gotten into you?
+Dialogue: 0,0:13:08.65,0:13:10.61,dialogue,,0,0,0,,Don't tell me you're actually scared!
+Dialogue: 0,0:13:11.17,0:13:14.08,dialogue,,0,0,0,,I-I told you\NI was scared this whole time!
+Dialogue: 0,0:13:14.38,0:13:15.69,dialogue,,0,0,0,,Th-That's...
+Dialogue: 0,0:13:15.97,0:13:16.93,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:13:17.54,0:13:18.90,dialogue,,0,0,0,,That's...
+Dialogue: 0,0:13:20.16,0:13:21.79,dialogue,,0,0,0,,A hanging body!
+Dialogue: 0,0:13:21.85,0:13:23.17,dialogue,,0,0,0,,No, look closer! That's Tan!
+Dialogue: 0,0:13:23.19,0:13:24.33,dialogue,,0,0,0,,Don't look, President!
+Dialogue: 0,0:13:24.36,0:13:26.81,dialogue,,0,0,0,,One look at that thing,\Nand you'll be cursed for sure!
+Dialogue: 0,0:13:27.97,0:13:30.12,dialogue,,0,0,0,,Kotobuki got exactly what she wanted.
+Dialogue: 0,0:13:34.44,0:13:35.44,dialogue,,0,0,0,,Sorry.
+Dialogue: 0,0:13:35.52,0:13:40.76,dialogue,,0,0,0,,After that, Yoka Hojo, the Seven-Foot Lady,\Nhelped get Otori down.
+Dialogue: 0,0:13:58.84,0:14:01.71,dialogue,,0,0,0,,It's been forever\Nsince I've been at school.
+Dialogue: 0,0:14:01.86,0:14:04.25,dialogue,,0,0,0,,I'm so excited!
+Dialogue: 0,0:14:12.84,0:14:14.64,dialogue,,0,0,0,,Man, I'm beat.
+Dialogue: 0,0:14:14.66,0:14:17.42,dialogue,,0,0,0,,I thought the teacher called me in\Nfor something important.
+Dialogue: 0,0:14:17.83,0:14:19.66,dialogue,,0,0,0,,- Turns out I just had to prep her lessons.\N- Make me some cocoa next.
+Dialogue: 0,0:14:19.68,0:14:21.08,dialogue,,0,0,0,,Make it yourself!
+Dialogue: 0,0:14:21.70,0:14:24.78,dialogue,,0,0,0,,Well, I'm already here.\NMight as well do some student council work.
+Dialogue: 0,0:14:25.85,0:14:26.73,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:14:28.21,0:14:30.61,dialogue,,0,0,0,,Otori forgot to lock up again.
+Dialogue: 0,0:14:38.87,0:14:40.34,dialogue,,0,0,0,,A murder?!
+Dialogue: 0,0:14:41.89,0:14:44.75,dialogue,,0,0,0,,Um, are you okay?
+Dialogue: 0,0:14:47.94,0:14:48.95,dialogue,,0,0,0,,They're huge!
+Dialogue: 0,0:14:51.55,0:14:52.69,dialogue,,0,0,0,,So heavy...
+Dialogue: 0,0:14:53.04,0:14:54.37,dialogue,,0,0,0,,What's with this girl?
+Dialogue: 0,0:14:54.65,0:14:56.09,dialogue,,0,0,0,,Guess it wasn't a murder after all.
+Dialogue: 0,0:14:57.22,0:14:59.02,dialogue,,0,0,0,,No, wait, I was just...
+Dialogue: 0,0:15:00.13,0:15:02.38,dialogue,,0,0,0,,W-Wait a second!
+Dialogue: 0,0:15:02.59,0:15:03.86,dialogue,,0,0,0,,What a raspy voice!
+Dialogue: 0,0:15:05.81,0:15:06.96,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:15:07.49,0:15:10.11,dialogue,,0,0,0,,Hair's fine. I look presentable.
+Dialogue: 0,0:15:10.23,0:15:11.41,dialogue,,0,0,0,,That's what you're worried about?
+Dialogue: 0,0:15:11.65,0:15:13.92,dialogue,,0,0,0,,What's with all the blood?
+Dialogue: 0,0:15:13.94,0:15:15.59,dialogue,,0,0,0,,And who are you, anyway?
+Dialogue: 0,0:15:15.69,0:15:17.49,dialogue,,0,0,0,,Oh, right. How rude of me.
+Dialogue: 0,0:15:17.78,0:15:18.81,dialogue,,0,0,0,,It's just a nosebleed.
+Dialogue: 0,0:15:19.86,0:15:21.60,dialogue,,0,0,0,,I got it when a car hit me.
+Dialogue: 0,0:15:21.86,0:15:23.05,dialogue,,0,0,0,,You got hit by a car?!
+Dialogue: 0,0:15:23.26,0:15:25.22,dialogue,,0,0,0,,Shouldn't you have led with that?
+Dialogue: 0,0:15:25.24,0:15:26.34,dialogue,,0,0,0,,That's way more serious!
+Dialogue: 0,0:15:26.56,0:15:28.96,dialogue,,0,0,0,,Oh, I got the order wrong? Sorry.
+Dialogue: 0,0:15:29.44,0:15:31.17,dialogue,,0,0,0,,My name's Komaro.
+Dialogue: 0,0:15:31.19,0:15:33.11,dialogue,,0,0,0,,That's not what I meant!
+Dialogue: 0,0:15:35.24,0:15:37.81,dialogue,,0,0,0,,Wait, you're on the Student Council too?
+Dialogue: 0,0:15:38.84,0:15:40.39,dialogue,,0,0,0,,Yep. General Affairs.
+Dialogue: 0,0:15:42.34,0:15:46.30,dialogue,,0,0,0,,I've been out for about a month\Nbecause of an injury.
+Dialogue: 0,0:15:46.45,0:15:48.31,dialogue,,0,0,0,,O-Oh, I see.
+Dialogue: 0,0:15:48.42,0:15:49.86,dialogue,,0,0,0,,Poor thing...
+Dialogue: 0,0:15:50.16,0:15:53.58,dialogue,,0,0,0,,I come back and I've got a junior! I'm so happy!
+Dialogue: 0,0:15:53.90,0:15:55.70,dialogue,,0,0,0,,She's so modest, too.
+Dialogue: 0,0:15:55.72,0:15:57.12,dialogue,,0,0,0,,A little weird, though.
+Dialogue: 0,0:15:57.23,0:16:00.24,dialogue,,0,0,0,,Oh, right. I should probably get to work.
+Dialogue: 0,0:16:00.35,0:16:01.69,dialogue,,0,0,0,,General Affairs work?
+Dialogue: 0,0:16:01.71,0:16:03.02,dialogue,,0,0,0,,Wow, she's tiny when she stands up.
+Dialogue: 0,0:16:03.04,0:16:06.19,dialogue,,0,0,0,,Yep! I've got tons to do! Watch!
+Dialogue: 0,0:16:10.29,0:16:12.22,dialogue,,0,0,0,,Like picking things up off the floor!
+Dialogue: 0,0:16:12.24,0:16:14.05,dialogue,,0,0,0,,Oh. Impressive.
+Dialogue: 0,0:16:14.60,0:16:18.89,dialogue,,0,0,0,,- Like a stray cat getting its first kibble.\N- Gotta get these before they get stepped on!
+Dialogue: 0,0:16:19.04,0:16:19.82,dialogue,,0,0,0,,What?
+Dialogue: 0,0:16:19.85,0:16:20.93,dialogue,,0,0,0,,Oh, nothing!
+Dialogue: 0,0:16:21.30,0:16:24.81,dialogue,,0,0,0,,I was just thinking it's amazing how hard\Nyou're working right after getting hurt.
+Dialogue: 0,0:16:27.22,0:16:28.87,dialogue,,0,0,0,,Uh, well...
+Dialogue: 0,0:16:29.34,0:16:31.83,dialogue,,0,0,0,,I should probably get some work done too.
+Dialogue: 0,0:16:33.65,0:16:34.40,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:16:34.92,0:16:36.27,dialogue,,0,0,0,,W-What's wrong?
+Dialogue: 0,0:16:36.31,0:16:38.11,dialogue,,0,0,0,,Hey, Ume, you're the secretary?
+Dialogue: 0,0:16:38.18,0:16:39.37,dialogue,,0,0,0,,Yeah, I am.
+Dialogue: 0,0:16:39.97,0:16:42.61,dialogue,,0,0,0,,I actually wanted to be the secretary.
+Dialogue: 0,0:16:42.70,0:16:44.46,dialogue,,0,0,0,,But they wouldn't let me.
+Dialogue: 0,0:16:44.72,0:16:47.85,dialogue,,0,0,0,,So I wanna see what a secretary does up close!
+Dialogue: 0,0:16:48.25,0:16:49.25,dialogue,,0,0,0,,Can I?
+Dialogue: 0,0:16:49.27,0:16:50.94,dialogue,,0,0,0,,Uh, yeah, of course!
+Dialogue: 0,0:16:50.98,0:16:52.72,dialogue,,0,0,0,,Where'd all this enthusiasm come from?
+Dialogue: 0,0:16:52.98,0:16:54.06,dialogue,,0,0,0,,Then...
+Dialogue: 0,0:16:59.04,0:16:59.84,dialogue,,0,0,0,,Uh...
+Dialogue: 0,0:16:59.99,0:17:01.49,dialogue,,0,0,0,,H-Hold on a second!
+Dialogue: 0,0:17:01.51,0:17:02.92,dialogue,,0,0,0,,Come on, hurry!
+Dialogue: 0,0:17:04.43,0:17:05.85,dialogue,,0,0,0,,Does this say "but"?
+Dialogue: 0,0:17:05.90,0:17:08.40,dialogue,,0,0,0,,- Oh, never mind.\N- No, it says "however."
+Dialogue: 0,0:17:11.08,0:17:12.97,dialogue,,0,0,0,,Well, Michinoku, who was absent,
+Dialogue: 0,0:17:12.99,0:17:14.84,dialogue,,0,0,0,,is finally back with us.
+Dialogue: 0,0:17:15.00,0:17:16.68,dialogue,,0,0,0,,Make her feel welcome, everyone.
+Dialogue: 0,0:17:16.70,0:17:18.30,dialogue,,0,0,0,,We're in the same class?!
+Dialogue: 0,0:17:18.65,0:17:20.59,dialogue,,0,0,0,,Take the seat behind Mizunoe.
+Dialogue: 0,0:17:27.04,0:17:28.98,dialogue,,0,0,0,,So, anyway...
+Dialogue: 0,0:17:29.00,0:17:31.39,dialogue,,0,0,0,,Koma from General Affairs is back!
+Dialogue: 0,0:17:31.94,0:17:32.83,dialogue,,0,0,0,,By the way,
+Dialogue: 0,0:17:32.86,0:17:35.73,dialogue,,0,0,0,,when did you two get so close?
+Dialogue: 0,0:17:36.04,0:17:39.51,dialogue,,0,0,0,,We just happened to run into each other\Nthis morning.
+Dialogue: 0,0:17:39.54,0:17:40.92,dialogue,,0,0,0,,We're besties now!
+Dialogue: 0,0:17:40.94,0:17:43.36,dialogue,,0,0,0,,Seeing you two like this kinda ticks me off.
+Dialogue: 0,0:17:43.39,0:17:44.38,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:17:44.64,0:17:45.68,dialogue,,0,0,0,,How nice!
+Dialogue: 0,0:17:45.92,0:17:49.47,dialogue,,0,0,0,,Anyway, I'm glad Koma's back with us.
+Dialogue: 0,0:17:49.50,0:17:50.78,dialogue,,0,0,0,,Yeah, me too.
+Dialogue: 0,0:17:50.89,0:17:52.29,dialogue,,0,0,0,,Quit clinging to me!
+Dialogue: 0,0:17:52.90,0:17:54.23,dialogue,,0,0,0,,Since Koma's in General Affairs,
+Dialogue: 0,0:17:54.25,0:17:57.91,dialogue,,0,0,0,,her work will probably overlap with\NMizunoe's quite a bit.
+Dialogue: 0,0:17:57.93,0:17:58.87,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:17:58.90,0:18:00.02,dialogue,,0,0,0,,I'll show him the ropes...
+Dialogue: 0,0:18:00.05,0:18:02.25,dialogue,,0,0,0,,Make sure you show her the ropes, Mizunoe.
+Dialogue: 0,0:18:02.66,0:18:03.72,dialogue,,0,0,0,,I know!
+Dialogue: 0,0:18:03.74,0:18:04.78,dialogue,,0,0,0,,Oh, sorry.
+Dialogue: 0,0:18:04.80,0:18:08.34,dialogue,,0,0,0,,Koma's actually your senior\Non the Student Council.
+Dialogue: 0,0:18:08.39,0:18:10.53,dialogue,,0,0,0,,So that's how everyone treats her.
+Dialogue: 0,0:18:10.89,0:18:13.83,dialogue,,0,0,0,,Come to think of it, why is Michinoku\Nin General Affairs?
+Dialogue: 0,0:18:13.88,0:18:15.40,dialogue,,0,0,0,,I heard she wanted to be secretary.
+Dialogue: 0,0:18:15.42,0:18:16.83,dialogue,,0,0,0,,Want a snack?
+Dialogue: 0,0:18:16.85,0:18:18.45,dialogue,,0,0,0,,Well, about that...
+Dialogue: 0,0:18:20.99,0:18:24.36,dialogue,,0,0,0,,I worked so hard on\Nthose super-important papers!
+Dialogue: 0,0:18:24.55,0:18:26.00,dialogue,,0,0,0,,Well, General Affairs
+Dialogue: 0,0:18:26.02,0:18:27.90,dialogue,,0,0,0,,- doesn't handle much important stuff.\N- Wipe that up, now!
+Dialogue: 0,0:18:28.16,0:18:30.01,dialogue,,0,0,0,,Okay, I think I get it now.
+Dialogue: 0,0:18:30.97,0:18:34.08,dialogue,,0,0,0,,Oh, hello! Koma, you're back!
+Dialogue: 0,0:18:34.34,0:18:35.51,dialogue,,0,0,0,,Oh, my!
+Dialogue: 0,0:18:35.70,0:18:37.25,dialogue,,0,0,0,,H-Hello!
+Dialogue: 0,0:18:37.60,0:18:40.10,dialogue,,0,0,0,,You're doing that at school?
+Dialogue: 0,0:18:40.27,0:18:41.41,dialogue,,0,0,0,,We're not!
+Dialogue: 0,0:18:41.67,0:18:44.00,dialogue,,0,0,0,,Oh, so I got the wrong idea?
+Dialogue: 0,0:18:44.03,0:18:46.38,dialogue,,0,0,0,,With Koma, I thought maybe...
+Dialogue: 0,0:18:47.05,0:18:48.07,dialogue,,0,0,0,,My apologies!
+Dialogue: 0,0:18:48.38,0:18:50.24,dialogue,,0,0,0,,What kind of girl do you think she is?
+Dialogue: 0,0:18:50.59,0:18:54.75,dialogue,,0,0,0,,This girl has absolutely no guard\Naround anyone.
+Dialogue: 0,0:18:54.96,0:18:59.68,dialogue,,0,0,0,,She's like a kakapo,\Ntoo friendly for its own good!
+Dialogue: 0,0:18:59.70,0:19:00.68,dialogue,,0,0,0,,A kakapo?
+Dialogue: 0,0:19:00.71,0:19:02.36,dialogue,,0,0,0,,Wanna see for yourself?
+Dialogue: 0,0:19:02.39,0:19:02.97,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:19:03.07,0:19:04.53,dialogue,,0,0,0,,There!
+Dialogue: 0,0:19:05.71,0:19:07.73,dialogue,,0,0,0,,See? No resistance at all!
+Dialogue: 0,0:19:07.75,0:19:09.11,dialogue,,0,0,0,,She needs protecting!
+Dialogue: 0,0:19:09.19,0:19:11.83,dialogue,,0,0,0,,No one but you would do that!
+Dialogue: 0,0:19:12.34,0:19:13.94,dialogue,,0,0,0,,Oh, Koma!
+Dialogue: 0,0:19:14.05,0:19:16.73,dialogue,,0,0,0,,If someone grabs your boobs,\Nyou gotta get mad and tell them no!
+Dialogue: 0,0:19:16.76,0:19:17.89,dialogue,,0,0,0,,Look who's talking!
+Dialogue: 0,0:19:17.92,0:19:19.78,dialogue,,0,0,0,,Oh, right...
+Dialogue: 0,0:19:19.86,0:19:22.30,dialogue,,0,0,0,,If you don't like it, you have to say so,
+Dialogue: 0,0:19:22.33,0:19:25.21,dialogue,,0,0,0,,or some creep might do something awful to you!
+Dialogue: 0,0:19:25.23,0:19:26.96,dialogue,,0,0,0,,U-Um, but...
+Dialogue: 0,0:19:26.99,0:19:30.02,dialogue,,0,0,0,,I didn't mind what you did just now,
+Dialogue: 0,0:19:30.05,0:19:31.25,dialogue,,0,0,0,,so I guess it's okay...
+Dialogue: 0,0:19:31.32,0:19:32.58,dialogue,,0,0,0,,Aww!
+Dialogue: 0,0:19:32.88,0:19:34.09,dialogue,,0,0,0,,See what I mean?
+Dialogue: 0,0:19:34.12,0:19:36.58,dialogue,,0,0,0,,She's so clueless, it's adorable!
+Dialogue: 0,0:19:36.80,0:19:38.92,dialogue,,0,0,0,,She really does treat her like an animal.
+Dialogue: 0,0:19:39.12,0:19:42.75,dialogue,,0,0,0,,You've been going on and on\Nabout how cute she is.
+Dialogue: 0,0:19:42.78,0:19:45.02,dialogue,,0,0,0,,But seriously, how cute is she really?
+Dialogue: 0,0:19:45.21,0:19:46.30,dialogue,,0,0,0,,What do you mean?
+Dialogue: 0,0:19:46.33,0:19:47.47,dialogue,,0,0,0,,I'm saying...
+Dialogue: 0,0:19:47.49,0:19:49.05,dialogue,,0,0,0,,between clumsy little Koma
+Dialogue: 0,0:19:49.07,0:19:51.57,dialogue,,0,0,0,,and super-capable,\Ngo-getter me,
+Dialogue: 0,0:19:51.99,0:19:54.24,dialogue,,0,0,0,,who's cuter?
+Dialogue: 0,0:19:54.43,0:19:56.07,dialogue,,0,0,0,,Michinoku, obviously.
+Dialogue: 0,0:19:56.29,0:19:59.05,dialogue,,0,0,0,,Objectively? Koma, of course.
+Dialogue: 0,0:19:59.07,0:20:00.41,dialogue,,0,0,0,,What?
+Dialogue: 0,0:20:00.67,0:20:03.33,dialogue,,0,0,0,,Sorry our first meeting got so chaotic.
+Dialogue: 0,0:20:03.52,0:20:05.97,dialogue,,0,0,0,,Don't worry. It's always like this.
+Dialogue: 0,0:20:06.40,0:20:10.44,dialogue,,0,0,0,,By the way, Koma, have you said hi\Nto Ms. Hiratsuka yet?
+Dialogue: 0,0:20:10.52,0:20:13.27,dialogue,,0,0,0,,Yeah! She said she was glad\NI was back.
+Dialogue: 0,0:20:13.30,0:20:14.03,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:20:14.45,0:20:17.26,dialogue,,0,0,0,,Michinoku, you're close with Ms. Hiratsuka?
+Dialogue: 0,0:20:17.32,0:20:19.12,dialogue,,0,0,0,,Didn't you transfer here in high school?
+Dialogue: 0,0:20:19.15,0:20:21.83,dialogue,,0,0,0,,Yeah, but we met back in middle school.
+Dialogue: 0,0:20:22.14,0:20:25.87,dialogue,,0,0,0,,I was watching her catch bugs in the park,\Nand she started talking to me.
+Dialogue: 0,0:20:26.07,0:20:28.60,dialogue,,0,0,0,,A 29-year-old single woman...
+Dialogue: 0,0:20:29.45,0:20:31.78,dialogue,,0,0,0,,You're close with her too, Ume!
+Dialogue: 0,0:20:31.90,0:20:33.83,dialogue,,0,0,0,,She talks about you sometimes.
+Dialogue: 0,0:20:33.86,0:20:35.47,dialogue,,0,0,0,,Huh? Really?
+Dialogue: 0,0:20:35.63,0:20:38.22,dialogue,,0,0,0,,She says you're a Japanese whiz\Nwho's hopeless at math and science.
+Dialogue: 0,0:20:38.24,0:20:39.33,dialogue,,0,0,0,,That woman...
+Dialogue: 0,0:20:39.61,0:20:42.33,dialogue,,0,0,0,,Well... she's not wrong.
+Dialogue: 0,0:20:42.96,0:20:44.67,dialogue,,0,0,0,,Does your stomach hurt?
+Dialogue: 0,0:20:45.80,0:20:47.95,dialogue,,0,0,0,,Aw, you all get along so well!
+Dialogue: 0,0:20:48.29,0:20:52.67,dialogue,,0,0,0,,Well, those two joined the Student Council\Non their teacher's recommendation.
+Dialogue: 0,0:20:52.70,0:20:54.99,dialogue,,0,0,0,,Wait, Michinoku too?
+Dialogue: 0,0:20:55.32,0:20:56.77,dialogue,,0,0,0,,Yep, that's right.
+Dialogue: 0,0:20:56.81,0:21:00.23,dialogue,,0,0,0,,She came to me directly and asked me\Nto help out a student who was struggling.
+Dialogue: 0,0:21:00.34,0:21:01.45,dialogue,,0,0,0,,There was a lot going on.
+Dialogue: 0,0:21:01.58,0:21:02.68,dialogue,,0,0,0,,Oh, I see.
+Dialogue: 0,0:21:03.23,0:21:06.39,dialogue,,0,0,0,,Back then, Koma seemed pretty bad\Nat talking to people.
+Dialogue: 0,0:21:06.48,0:21:09.04,dialogue,,0,0,0,,But now she's opened up so quickly.
+Dialogue: 0,0:21:09.93,0:21:11.49,dialogue,,0,0,0,,Maybe Ms. Hiratsuka knew
+Dialogue: 0,0:21:11.57,0:21:14.47,dialogue,,0,0,0,,things would turn out this way.
+Dialogue: 0,0:21:14.50,0:21:15.33,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:21:15.75,0:21:17.14,dialogue,,0,0,0,,You're in the same year,
+Dialogue: 0,0:21:17.25,0:21:19.39,dialogue,,0,0,0,,and even in the same class, right?
+Dialogue: 0,0:21:19.58,0:21:22.62,dialogue,,0,0,0,,You'd be the perfect match for Koma.
+Dialogue: 0,0:21:23.12,0:21:24.64,dialogue,,0,0,0,,Match?
+Dialogue: 0,0:21:25.00,0:21:28.71,dialogue,,0,0,0,,From what I've seen,\Nyou are a really good match.
+Dialogue: 0,0:21:29.21,0:21:31.90,dialogue,,0,0,0,,So good I'm almost jealous!
+Dialogue: 0,0:21:31.93,0:21:32.90,dialogue,,0,0,0,,No, that's not...
+Dialogue: 0,0:21:32.93,0:21:34.54,dialogue,,0,0,0,,No, really!
+Dialogue: 0,0:21:35.19,0:21:36.66,dialogue,,0,0,0,,I'm so happy!
+Dialogue: 0,0:21:36.74,0:21:38.87,dialogue,,0,0,0,,What's with that face\Nyou've been making this whole time?
+Dialogue: 0,0:21:39.03,0:21:40.60,dialogue,,0,0,0,,Why are you crying?
+Dialogue: 0,0:21:40.62,0:21:43.12,dialogue,,0,0,0,,And what's all this about us clicking?
+Dialogue: 0,0:21:44.07,0:21:45.85,dialogue,,0,0,0,,Is this snot?
+Dialogue: 0,0:21:45.95,0:21:47.73,dialogue,,0,0,0,,It's coming out of your eyes!
+Dialogue: 0,0:21:49.95,0:21:51.28,dialogue,,0,0,0,,There, there.
+Dialogue: 0,0:21:51.36,0:21:53.55,dialogue,,0,0,0,,You thought someone had stolen Ume away, huh?
+Dialogue: 0,0:21:53.57,0:21:55.16,dialogue,,0,0,0,,You've got it all wrong!
+Dialogue: 0,0:21:56.36,0:21:58.59,dialogue,,0,0,0,,Turns out Kotobuki's the clingy type.
+Dialogue: 0,0:22:00.07,0:22:02.54,dialogue,,0,0,0,,I'm most grateful to you, President.
+Dialogue: 0,0:22:02.57,0:22:03.41,dialogue,,0,0,0,,Huh?

@@ -1,0 +1,434 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:16.57,0:00:19.87,5-normal,,0,0,0,,{\fs90\fad(1500,0)\bord0\b1\c&H1C1C1C&\pos(960,190)}Daemons of the Shadow Realm
+Dialogue: 0,0:01:54.63,0:01:57.13,5-normal,,0,0,0,,{\bord0\fs70\shad0\c&H253EBC&\b1\pos(1180,72)}Episode 11
+Dialogue: 0,0:01:55.38,0:01:57.13,5-normal,,0,0,0,,{\bord0\fs100\shad0\c&H253EBC&\b0\b1\pos(960,800)}Big Brother and Little Brother
+Dialogue: 0,0:13:05.01,0:13:06.89,5-normal,,0,0,0,,{\fs95\bord0\b1\c&H030402&\pos(1014.095,309.523)}Danno
+Dialogue: 0,0:13:46.43,0:13:47.72,5-normal,,0,0,0,,{\fs75\bord3\b1\c&H334148&\frz349.3\3c&H9CAEB0&\pos(1070,394.667)}Horse race ticket
+Dialogue: 0,0:14:21.67,0:14:22.96,5-normal,,0,0,0,,{\fs95\bord0\b1\pos(960,204)\c&HDEDDDB&}Daemons of the Shadow Realm
+Dialogue: 0,0:14:23.42,0:14:26.26,5-normal,,0,0,0,,{\fs90\fad(150,210)\bord4\b1\c&HDD7563&\3c&HFFFFFF&\pos(960,41.334)}Daemons {\c&H1DCF8B&}of {\c&H5B4CC8&}the {\c&HA261DE&}Shadow {\c&HB7C646&}Realm
+Dialogue: 0,0:17:15.80,0:17:24.77,6-normal,,0,0,0,,{\fs70\fad(100,0)\bord3\b1\c&H260008&\3c&HD4E3EC&\pos(400.484,101.03)}Sinister Sporty\NTracksuit Gang
+Dialogue: 0,0:17:15.80,0:17:24.77,5-normal,,0,0,0,,{\fs80\bord3\b1\fad(100,0)\c&H260008&\3c&HD4E3EC&\pos(560,873.999)}Beasts
+Dialogue: 0,0:17:15.80,0:17:24.77,4-normal,,0,0,0,,{\fs70\fad(100,0)\bord3\b1\c&H260008&\3c&HD4E3EC&\pos(931.523,101.809)}Current Head\Nof Tadera
+Dialogue: 0,0:17:15.80,0:17:24.77,5-normal,,0,0,0,,{\fs80\bord3\fad(100,0)\b1\c&H260008&\3c&HD4E3EC&\pos(1454.266,339.866)}Muscles
+Dialogue: 0,0:17:15.80,0:17:24.77,5-normal,,0,0,0,,{\fs80\fad(100,0)\bord3\b1\c&H260008&\3c&HD4E3EC&\pos(1527,682)}Brute
+Dialogue: 0,0:17:29.31,0:17:33.44,5-normal,,0,0,0,,{\fs75\fad(400,0)\bord3\c&H5C5C5C&\b1\3c&HFFFFFF&\frz27\pos(1155.333,426)}Mr. Ken Tadera, {\fs65\c&H89C061&}Bankbook
+Dialogue: 0,0:20:06.35,0:20:09.85,5-normal,,0,0,0,,{\fs80\fad(300,0)\bord3\b1\c&H1C1D1F&\3c&HFAFAFA&\pos(1522,93.466)}Raised on a mountain\Nwhere water is precious
+Dialogue: 0,0:21:54.96,0:21:59.96,5-normal,,0,0,0,,{\fs73\move(951,626,951,948)\bord3\c&HF6F0F1&\b1\3c&H6C0A11&}Alcohol
+Dialogue: 0,0:23:31.59,0:23:32.97,5-normal,,0,0,0,,{\bord0\fs90\shad0\c&H233CAB&\b1\pos(960,248)}Next Episode Preview
+Dialogue: 0,0:23:41.98,0:23:44.98,5-normal,,0,0,0,,{\bord0\fs70\shad0\c&HDEDBF5&\b1\pos(1270.666,70)}Episode 12
+Dialogue: 0,0:23:41.98,0:23:44.98,5-normal,,0,0,0,,{\bord0\shad0\c&HDEDBF5&\b0\b1\fs100\pos(960,865)}Retainer and Shaman
+Dialogue: 0,0:00:20.67,0:00:23.78,dialogue,,0,0,0,,♪All the pain I've experienced♪
+Dialogue: 0,0:00:27.29,0:00:32.15,dialogue,,0,0,0,,♪Has traveled through my veins♪
+Dialogue: 0,0:00:34.09,0:00:37.29,dialogue,,0,0,0,,♪And passed through my heart♪
+Dialogue: 0,0:00:40.97,0:00:44.39,dialogue,,0,0,0,,♪By the time I've forgotten, it arrives♪
+Dialogue: 0,0:00:44.39,0:00:45.50,dialogue,,0,0,0,,♪In my brain♪
+Dialogue: 0,0:00:45.50,0:00:47.54,dialogue,,0,0,0,,♪I guess it's not that bad♪
+Dialogue: 0,0:00:47.54,0:00:50.57,dialogue,,0,0,0,,♪But there's this tiny little draft♪
+Dialogue: 0,0:00:50.57,0:00:55.07,dialogue,,0,0,0,,♪Of resentment and sadness♪
+Dialogue: 0,0:00:55.07,0:00:58.92,dialogue,,0,0,0,,♪Just let me have this♪
+Dialogue: 0,0:00:59.37,0:01:02.50,dialogue,,0,0,0,,♪I'm spineless♪
+Dialogue: 0,0:01:02.50,0:01:06.09,dialogue,,0,0,0,,♪All my words and tears♪
+Dialogue: 0,0:01:06.09,0:01:09.79,dialogue,,0,0,0,,♪And these feathers grown from my feelings♪
+Dialogue: 0,0:01:09.79,0:01:12.88,dialogue,,0,0,0,,♪I'll put all of them on my back♪
+Dialogue: 0,0:01:12.88,0:01:16.03,dialogue,,0,0,0,,♪Well, see you later♪
+Dialogue: 0,0:01:16.03,0:01:19.85,dialogue,,0,0,0,,♪I'll leave it all behind here♪
+Dialogue: 0,0:01:19.85,0:01:21.12,dialogue,,0,0,0,,♪I'm not scared♪
+Dialogue: 0,0:01:21.12,0:01:23.14,dialogue,,0,0,0,,♪Up in the sky♪
+Dialogue: 0,0:01:23.14,0:01:26.26,dialogue,,0,0,0,,♪See these feathers flutter in the wind♪
+Dialogue: 0,0:01:26.26,0:01:32.10,dialogue,,0,0,0,,♪And follow along♪
+Dialogue: 0,0:01:41.53,0:01:43.20,dialogue,,0,0,0,,They got us.
+Dialogue: 0,0:01:43.20,0:01:46.37,dialogue,,0,0,0,,However, we now know\Nthe way to Tadera's hideout.
+Dialogue: 0,0:01:47.08,0:01:51.29,dialogue,,0,0,0,,We'll be able to retrieve the bodies of\Nour people who went missing.
+Dialogue: 0,0:01:51.91,0:01:54.17,dialogue,,0,0,0,,Thank you, Asagiri.
+Dialogue: 0,0:02:06.89,0:02:09.77,dialogue,,0,0,0,,I was running around earlier.
+Dialogue: 0,0:02:11.27,0:02:15.94,dialogue,,0,0,0,,Long-Arm and Long-Leg's attack\Nstopped when I got here.
+Dialogue: 0,0:02:23.82,0:02:25.04,dialogue,,0,0,0,,Here he is.
+Dialogue: 0,0:02:25.74,0:02:28.04,dialogue,,0,0,0,,Long-Arm and Long-Leg's master.
+Dialogue: 0,0:02:33.04,0:02:34.38,dialogue,,0,0,0,,Get out.
+Dialogue: 0,0:02:35.13,0:02:36.88,dialogue,,0,0,0,,Are you going to kill me?
+Dialogue: 0,0:02:37.49,0:02:38.89,dialogue,,0,0,0,,He sounds young.
+Dialogue: 0,0:02:38.89,0:02:40.26,dialogue,,0,0,0,,Is he a kid?
+Dialogue: 0,0:02:40.26,0:02:42.05,dialogue,,0,0,0,,Depends on what you say.
+Dialogue: 0,0:02:42.88,0:02:46.56,dialogue,,0,0,0,,He's merciless.\NIs he really a kid?
+Dialogue: 0,0:02:52.65,0:02:54.85,dialogue,,0,0,0,,I'll tell you everything!
+Dialogue: 0,0:02:54.85,0:02:57.41,dialogue,,0,0,0,,Everything you want to know!\NSo please don't kill me!
+Dialogue: 0,0:02:57.41,0:03:01.05,dialogue,,0,0,0,,Hey, he really is just a kid.
+Dialogue: 0,0:03:01.05,0:03:02.83,dialogue,,0,0,0,,Are you Long-Arm and\NLong-Leg's master?
+Dialogue: 0,0:03:02.83,0:03:05.66,dialogue,,0,0,0,,Yes! I'm their Master!
+Dialogue: 0,0:03:05.67,0:03:07.24,dialogue,,0,0,0,,Who are you?
+Dialogue: 0,0:03:07.63,0:03:09.16,dialogue,,0,0,0,,And how are you able to get here?
+Dialogue: 0,0:03:09.83,0:03:13.01,dialogue,,0,0,0,,My name is Ken Tadera.
+Dialogue: 0,0:03:13.01,0:03:16.21,dialogue,,0,0,0,,I'm here because I heard\Nthis house belongs to my dad.
+Dialogue: 0,0:03:19.80,0:03:21.34,dialogue,,0,0,0,,What did you just say?
+Dialogue: 0,0:03:21.75,0:03:23.59,dialogue,,0,0,0,,Dad?
+Dialogue: 0,0:03:23.96,0:03:25.23,dialogue,,0,0,0,,Is he your son?
+Dialogue: 0,0:03:25.23,0:03:27.01,dialogue,,0,0,0,,No! Wait, wait, wait!
+Dialogue: 0,0:03:27.01,0:03:28.64,dialogue,,0,0,0,,I don't know anything--
+Dialogue: 0,0:03:33.69,0:03:35.28,dialogue,,0,0,0,,I don't know anything\Nabout him, really!
+Dialogue: 0,0:03:35.28,0:03:36.70,dialogue,,0,0,0,,What's with the pause?
+Dialogue: 0,0:03:36.70,0:03:38.94,dialogue,,0,0,0,,Hey! What's your mother's name?
+Dialogue: 0,0:03:38.94,0:03:40.45,dialogue,,0,0,0,,Abeba Tesfaye.
+Dialogue: 0,0:03:40.45,0:03:41.66,dialogue,,0,0,0,,A foreigner?!
+Dialogue: 0,0:03:41.66,0:03:43.28,dialogue,,0,0,0,,She is Ethiopian.
+Dialogue: 0,0:03:43.29,0:03:46.46,dialogue,,0,0,0,,Yeah! I don't know her!
+Dialogue: 0,0:03:46.47,0:03:47.79,dialogue,,0,0,0,,And he is not my kid!
+Dialogue: 0,0:03:47.79,0:03:51.77,dialogue,,0,0,0,,Are you Ryu Tadera?
+Dialogue: 0,0:03:51.77,0:03:54.08,dialogue,,0,0,0,,Dad told me about you.
+Dialogue: 0,0:03:54.08,0:03:57.67,dialogue,,0,0,0,,I'm Ken Tadera,\Nthe son of Roei Tadera.
+Dialogue: 0,0:03:59.00,0:04:02.92,dialogue,,0,0,0,,Roei? Where have I heard\Nthat name before?
+Dialogue: 0,0:04:02.92,0:04:06.96,dialogue,,0,0,0,,That's my pops,\Nthe former head of the Taderas.
+Dialogue: 0,0:04:06.96,0:04:11.81,dialogue,,0,0,0,,He was still making trips to Higashi\NVillage when you were little, so...
+Dialogue: 0,0:04:11.81,0:04:14.86,dialogue,,0,0,0,,Wait, you're pops's son?!\NHow old are you?!
+Dialogue: 0,0:04:14.86,0:04:16.11,dialogue,,0,0,0,,Thirteen years old.
+Dialogue: 0,0:04:16.98,0:04:18.61,dialogue,,0,0,0,,A 22-year age gap!
+Dialogue: 0,0:04:18.61,0:04:21.78,dialogue,,0,0,0,,That makes them age-gapped\Nhalf-brothers.
+Dialogue: 0,0:04:21.78,0:04:23.81,dialogue,,0,0,0,,A moving reunion.
+Dialogue: 0,0:04:23.81,0:04:26.91,dialogue,,0,0,0,,Good for you, Dera-san.\NYour family has increased.
+Dialogue: 0,0:04:26.91,0:04:29.54,dialogue,,0,0,0,,This is not that kind of\Nheartwarming scene!
+Dialogue: 0,0:04:30.00,0:04:34.21,dialogue,,0,0,0,,Well, I overheard you\Nwhen I was hiding.
+Dialogue: 0,0:04:34.52,0:04:38.90,dialogue,,0,0,0,,Big brother over there is a twin\Nfrom Higashi Village, right?
+Dialogue: 0,0:04:38.90,0:04:40.88,dialogue,,0,0,0,,Mine-san and Nagisa-san's son.
+Dialogue: 0,0:04:41.59,0:04:43.62,dialogue,,0,0,0,,I heard about them from my dad.
+Dialogue: 0,0:04:43.62,0:04:46.47,dialogue,,0,0,0,,You know about my parents?
+Dialogue: 0,0:04:46.85,0:04:48.98,dialogue,,0,0,0,,Well, about them...
+Dialogue: 0,0:04:49.34,0:04:54.65,dialogue,,0,0,0,,My dad was the one who told them\Nhow to escape the village barrier.
+Dialogue: 0,0:04:54.65,0:04:57.15,dialogue,,0,0,0,,Wait, wait, hold up!\NWhat the heck?!
+Dialogue: 0,0:04:57.15,0:04:58.48,dialogue,,0,0,0,,He never said a word about that!
+Dialogue: 0,0:04:58.48,0:04:59.23,dialogue,,0,0,0,,Is that true?!
+Dialogue: 0,0:04:59.68,0:05:02.32,dialogue,,0,0,0,,Tell me! Where are\Nmy mother and father now?!
+Dialogue: 0,0:05:03.01,0:05:04.49,dialogue,,0,0,0,,Please forgive me!
+Dialogue: 0,0:05:05.36,0:05:06.49,dialogue,,0,0,0,,Hey...
+Dialogue: 0,0:05:06.96,0:05:10.41,dialogue,,0,0,0,,If the twins' parents went\Nto the Kagemoris,
+Dialogue: 0,0:05:10.41,0:05:15.52,dialogue,,0,0,0,,won't the Higashi Village think that\Nthe Taderas are Kagemori spies?
+Dialogue: 0,0:05:16.17,0:05:19.84,dialogue,,0,0,0,,Well, where should I begin?
+Dialogue: 0,0:05:19.84,0:05:22.09,dialogue,,0,0,0,,Stop right there!
+Dialogue: 0,0:05:22.09,0:05:25.05,dialogue,,0,0,0,,I don't want to hear another word.
+Dialogue: 0,0:05:25.36,0:05:27.22,dialogue,,0,0,0,,You all saved my life.
+Dialogue: 0,0:05:27.22,0:05:29.96,dialogue,,0,0,0,,I'll pretend I didn't hear anything.
+Dialogue: 0,0:05:29.96,0:05:32.32,dialogue,,0,0,0,,I won't report this to Asuma-san either.
+Dialogue: 0,0:05:32.32,0:05:35.90,dialogue,,0,0,0,,And I won't spread this to anyone\Nat Higashi Village.
+Dialogue: 0,0:05:35.90,0:05:37.57,dialogue,,0,0,0,,Much appreciated.
+Dialogue: 0,0:05:37.57,0:05:41.31,dialogue,,0,0,0,,By the way, can you let me\Ngo home already?
+Dialogue: 0,0:05:42.48,0:05:45.19,dialogue,,0,0,0,,If Asuma's Daemon got in here,
+Dialogue: 0,0:05:45.19,0:05:49.32,dialogue,,0,0,0,,that means the path is revealed,\Nand this place is useless now.
+Dialogue: 0,0:05:49.62,0:05:53.95,dialogue,,0,0,0,,No point in killing one of the tails.
+Dialogue: 0,0:05:53.95,0:05:55.25,dialogue,,0,0,0,,What about you, Yuru?
+Dialogue: 0,0:05:55.25,0:05:56.63,dialogue,,0,0,0,,What do you mean?
+Dialogue: 0,0:05:56.63,0:05:58.00,dialogue,,0,0,0,,This old lady...
+Dialogue: 0,0:05:58.00,0:06:02.53,dialogue,,0,0,0,,This auntie gave you away to\NLong-Arm and Long-Leg earlier.
+Dialogue: 0,0:06:02.53,0:06:06.88,dialogue,,0,0,0,,That's okay, and she doesn't seem to\Nhold killing intent toward us either.
+Dialogue: 0,0:06:06.88,0:06:10.36,dialogue,,0,0,0,,He decided based on whether or not\Npeople want to kill him?
+Dialogue: 0,0:06:10.36,0:06:12.01,dialogue,,0,0,0,,That's too simple.
+Dialogue: 0,0:06:12.36,0:06:13.97,dialogue,,0,0,0,,Is your husband in\Nthe same line of work?
+Dialogue: 0,0:06:14.76,0:06:18.06,dialogue,,0,0,0,,No, he's just a normal civil servant.
+Dialogue: 0,0:06:18.06,0:06:21.02,dialogue,,0,0,0,,He doesn't even know I do this work.
+Dialogue: 0,0:06:21.02,0:06:23.76,dialogue,,0,0,0,,Then, it should be safe to\Nlet her go home.
+Dialogue: 0,0:06:23.76,0:06:25.69,dialogue,,0,0,0,,If you say so...
+Dialogue: 0,0:06:27.28,0:06:29.36,dialogue,,0,0,0,,Thank you.
+Dialogue: 0,0:06:34.41,0:06:38.97,dialogue,,0,0,0,,I heard many of the Kagemoris who\Nwere after the Taderas went missing,
+Dialogue: 0,0:06:38.98,0:06:40.25,dialogue,,0,0,0,,so this is what it means.
+Dialogue: 0,0:06:40.67,0:06:43.25,dialogue,,0,0,0,,I don't want to die like this.
+Dialogue: 0,0:06:43.96,0:06:49.51,dialogue,,0,0,0,,Before I head back, will you let me bury\Nthe other two who came with me?
+Dialogue: 0,0:06:49.51,0:06:53.27,dialogue,,0,0,0,,Neither of them has a family\Nto hold proper funerals.
+Dialogue: 0,0:06:53.27,0:06:54.99,dialogue,,0,0,0,,Sure.
+Dialogue: 0,0:06:54.99,0:06:56.87,dialogue,,0,0,0,,Bury them anywhere you like.
+Dialogue: 0,0:06:56.87,0:06:57.77,dialogue,,0,0,0,,I'll help.
+Dialogue: 0,0:06:58.64,0:07:00.98,dialogue,,0,0,0,,You threaten to kill people easily,
+Dialogue: 0,0:07:00.98,0:07:03.28,dialogue,,0,0,0,,and yet you're helping to\Nbury your enemies.
+Dialogue: 0,0:07:03.85,0:07:07.28,dialogue,,0,0,0,,Your sense of ethics is\Nall over the place.
+Dialogue: 0,0:07:07.28,0:07:11.03,dialogue,,0,0,0,,You have to bury dead bodies,\Nor you risk a plague.
+Dialogue: 0,0:07:11.41,0:07:14.62,dialogue,,0,0,0,,That could wipe out an entire village.
+Dialogue: 0,0:07:14.62,0:07:17.29,dialogue,,0,0,0,,I see, a village life thing.
+Dialogue: 0,0:07:17.71,0:07:22.04,dialogue,,0,0,0,,Also, the sooner you go home,\Nthe sooner I can hear what Ken knows.
+Dialogue: 0,0:07:22.04,0:07:24.13,dialogue,,0,0,0,,Right and Left, help us!
+Dialogue: 0,0:07:29.92,0:07:32.13,dialogue,,0,0,0,,Is this deep enough?
+Dialogue: 0,0:07:33.05,0:07:34.64,dialogue,,0,0,0,,You're digging barehanded?
+Dialogue: 0,0:07:35.00,0:07:36.56,dialogue,,0,0,0,,I guess we don't need a shovel.
+Dialogue: 0,0:07:38.80,0:07:40.06,dialogue,,0,0,0,,Umm...
+Dialogue: 0,0:07:40.41,0:07:41.19,dialogue,,0,0,0,,Big Bro--
+Dialogue: 0,0:07:41.19,0:07:42.72,dialogue,,0,0,0,,Call me Ryu.
+Dialogue: 0,0:07:43.27,0:07:44.31,dialogue,,0,0,0,,Ryu-san.
+Dialogue: 0,0:07:44.78,0:07:50.44,dialogue,,0,0,0,,Thank you for stopping\NLong-Arm and Long-Leg.
+Dialogue: 0,0:07:53.40,0:07:57.80,dialogue,,0,0,0,,Come to think of it, we used blood to\Nmake a contract with a Daemon pair.
+Dialogue: 0,0:07:57.80,0:08:02.67,dialogue,,0,0,0,,How do you dissolve the contract amicably,\Nnot because of the master's death?
+Dialogue: 0,0:08:02.67,0:08:05.42,dialogue,,0,0,0,,You just need to get them to agree.
+Dialogue: 0,0:08:05.42,0:08:07.87,dialogue,,0,0,0,,Then they go back to their relic form.
+Dialogue: 0,0:08:07.87,0:08:09.01,dialogue,,0,0,0,,Through conversation?
+Dialogue: 0,0:08:09.01,0:08:13.93,dialogue,,0,0,0,,That's right. They're calling us master,\Nbut we are actually on equal footing.
+Dialogue: 0,0:08:14.28,0:08:16.93,dialogue,,0,0,0,,Even Daemons have hearts.
+Dialogue: 0,0:08:17.47,0:08:20.43,dialogue,,0,0,0,,I see. That makes sense.
+Dialogue: 0,0:08:20.97,0:08:22.34,dialogue,,0,0,0,,You two as well?
+Dialogue: 0,0:08:22.34,0:08:27.94,dialogue,,0,0,0,,Yeah. If you want, we'll head back\Nto the entrance of Higashi Village.
+Dialogue: 0,0:08:28.44,0:08:32.09,dialogue,,0,0,0,,Though we're bound by contract,
+Dialogue: 0,0:08:32.09,0:08:36.37,dialogue,,0,0,0,,we're free to move as we please now,\Nso we would feel a bit of regret.
+Dialogue: 0,0:08:36.37,0:08:41.46,dialogue,,0,0,0,,To be honest, I'd like to enjoy the outside\Nworld a bit more after 400 years.
+Dialogue: 0,0:08:41.46,0:08:42.83,dialogue,,0,0,0,,Listen up, kid!
+Dialogue: 0,0:08:43.91,0:08:48.17,dialogue,,0,0,0,,Not all pairs are as understanding\Nas we are.
+Dialogue: 0,0:08:48.17,0:08:51.47,dialogue,,0,0,0,,Don't go releasing unknown Daemon\Npairs carelessly into the world.
+Dialogue: 0,0:08:51.47,0:08:52.97,dialogue,,0,0,0,,I'm reflecting on it!
+Dialogue: 0,0:08:54.59,0:08:57.02,dialogue,,0,0,0,,Seal is a power that ignores\Nthose tedious procedures.
+Dialogue: 0,0:08:57.02,0:09:01.97,dialogue,,0,0,0,,No matter how vicious the Daemons are,\Nit will forcibly seal them in an instant.
+Dialogue: 0,0:09:02.33,0:09:08.74,dialogue,,0,0,0,,While Break turns them into stray Daemons,\NSeal returns them to their relic form.
+Dialogue: 0,0:09:08.74,0:09:11.48,dialogue,,0,0,0,,In a way, it's a gentle power.
+Dialogue: 0,0:09:16.28,0:09:17.82,dialogue,,0,0,0,,It's the town.
+Dialogue: 0,0:09:18.82,0:09:22.87,dialogue,,0,0,0,,Since you're back in the normal world,\Nyou can come back on your own, right?
+Dialogue: 0,0:09:22.87,0:09:25.15,dialogue,,0,0,0,,Yes, I can.
+Dialogue: 0,0:09:25.16,0:09:26.42,dialogue,,0,0,0,,See you.
+Dialogue: 0,0:09:26.79,0:09:30.67,dialogue,,0,0,0,,Say hi to Asuma Kagemori\Nfor me, Auntie.
+Dialogue: 0,0:09:36.96,0:09:40.05,dialogue,,0,0,0,,I think I'll quit this work.
+Dialogue: 0,0:09:47.35,0:09:49.35,dialogue,,0,0,0,,All right then.
+Dialogue: 0,0:09:50.06,0:09:53.95,dialogue,,0,0,0,,Ken, tell us everything you know.
+Dialogue: 0,0:09:53.95,0:09:57.95,dialogue,,0,0,0,,First of all, I don't know where\NYuru's parents are now.
+Dialogue: 0,0:09:59.45,0:10:04.74,dialogue,,0,0,0,,I don't even know where\NDad is as well.
+Dialogue: 0,0:10:04.74,0:10:07.75,dialogue,,0,0,0,,I wonder if the former head's still alive.
+Dialogue: 0,0:10:08.87,0:10:12.19,dialogue,,0,0,0,,The current head doesn't know\Nwhere he has gone either?
+Dialogue: 0,0:10:12.19,0:10:13.21,dialogue,,0,0,0,,I don't know.
+Dialogue: 0,0:10:13.60,0:10:19.30,dialogue,,0,0,0,,You keep calling him that,\Nso I thought he'd already passed.
+Dialogue: 0,0:10:19.30,0:10:21.55,dialogue,,0,0,0,,I never said he was dead.
+Dialogue: 0,0:10:23.06,0:10:27.81,dialogue,,0,0,0,,This Daemon pair belongs to the Taderas,\Nbut I never said it was mine.
+Dialogue: 0,0:10:28.52,0:10:30.56,dialogue,,0,0,0,,The former head is the master.
+Dialogue: 0,0:10:30.57,0:10:33.90,dialogue,,0,0,0,,And he went off somewhere\Nwithout passing it to me.
+Dialogue: 0,0:10:33.90,0:10:37.82,dialogue,,0,0,0,,I see. That explains why it didn't react\Nwhen you were in danger.
+Dialogue: 0,0:10:38.21,0:10:41.57,dialogue,,0,0,0,,Because Daemons normally\Nprotect their master.
+Dialogue: 0,0:10:41.93,0:10:46.05,dialogue,,0,0,0,,Dad taught me many things\Nabout Daemons.
+Dialogue: 0,0:10:46.05,0:10:48.69,dialogue,,0,0,0,,Just in case, he said.
+Dialogue: 0,0:10:48.69,0:10:51.33,dialogue,,0,0,0,,He would show up at Mom's place\Nwithout notice suddenly.
+Dialogue: 0,0:10:52.62,0:10:55.55,dialogue,,0,0,0,,Then he would leave just as suddenly.
+Dialogue: 0,0:10:55.55,0:10:56.84,dialogue,,0,0,0,,That's him, all right.
+Dialogue: 0,0:10:56.84,0:11:02.13,dialogue,,0,0,0,,My mom recently passed away,\Nand I couldn't reach Dad.
+Dialogue: 0,0:11:02.97,0:11:04.81,dialogue,,0,0,0,,I became alone.
+Dialogue: 0,0:11:05.43,0:11:08.97,dialogue,,0,0,0,,I thought I couldn't survive\Nunless I grew stronger.
+Dialogue: 0,0:11:08.97,0:11:12.19,dialogue,,0,0,0,,So I decided to get\Na strong pair of Daemons.
+Dialogue: 0,0:11:12.19,0:11:16.45,dialogue,,0,0,0,,I tracked down the sealed Long-Arm\NLong-Leg and made a contract,
+Dialogue: 0,0:11:16.45,0:11:18.94,dialogue,,0,0,0,,only to discover they were so evil.
+Dialogue: 0,0:11:18.94,0:11:23.86,dialogue,,0,0,0,,They didn't harm me\Nsince I'm their master,
+Dialogue: 0,0:11:23.86,0:11:26.96,dialogue,,0,0,0,,but they didn't listen to a word either.
+Dialogue: 0,0:11:27.29,0:11:31.46,dialogue,,0,0,0,,I realized that I couldn't let them\Nloose on the world.
+Dialogue: 0,0:11:31.46,0:11:34.80,dialogue,,0,0,0,,And you decided to trap them in\Nthis Lost House, huh?
+Dialogue: 0,0:11:34.80,0:11:38.59,dialogue,,0,0,0,,Yes. Dad had taught me\Nhow to get in and out.
+Dialogue: 0,0:11:39.09,0:11:43.19,dialogue,,0,0,0,,I took over this job from him\Nten years ago.
+Dialogue: 0,0:11:43.19,0:11:46.35,dialogue,,0,0,0,,Right around the time Yuru's parents\Nran away from the village.
+Dialogue: 0,0:11:46.35,0:11:51.92,dialogue,,0,0,0,,He entrusted Tadera's job to me\Nout of nowhere, and left.
+Dialogue: 0,0:11:51.93,0:11:53.85,dialogue,,0,0,0,,I haven't heard a word from him\Never since.
+Dialogue: 0,0:11:54.43,0:11:56.32,dialogue,,0,0,0,,Damn you, former head!
+Dialogue: 0,0:11:56.32,0:11:58.90,dialogue,,0,0,0,,You knew you'd be in trouble,
+Dialogue: 0,0:11:58.90,0:12:02.07,dialogue,,0,0,0,,so you shoved the family works\Non me and ran away.
+Dialogue: 0,0:12:02.62,0:12:06.11,dialogue,,0,0,0,,Wait, you had already been\Nborn by then, too.
+Dialogue: 0,0:12:07.16,0:12:11.16,dialogue,,0,0,0,,He didn't talk much about his work.
+Dialogue: 0,0:12:11.16,0:12:14.96,dialogue,,0,0,0,,But when he was drunk,\Nhe would start to babble.
+Dialogue: 0,0:12:15.46,0:12:18.06,dialogue,,0,0,0,,Nagisa-san was from\Nthe outside world, right?
+Dialogue: 0,0:12:18.06,0:12:22.63,dialogue,,0,0,0,,She realized that Dad was someone\Nfrom the same place too.
+Dialogue: 0,0:12:22.63,0:12:25.97,dialogue,,0,0,0,,Because of her persistent persuading,
+Dialogue: 0,0:12:25.97,0:12:28.97,dialogue,,0,0,0,,Dad had no choice\Nbut to teach her the way out.
+Dialogue: 0,0:12:28.97,0:12:34.47,dialogue,,0,0,0,,He would often complain that\Nshe is a wolf in sheep's clothing.
+Dialogue: 0,0:12:35.98,0:12:37.77,dialogue,,0,0,0,,Nice one, Mother.
+Dialogue: 0,0:12:37.77,0:12:43.78,dialogue,,0,0,0,,Also, Higashi Village's tradition with\Nthe twins didn't sit right with him.
+Dialogue: 0,0:12:43.78,0:12:47.09,dialogue,,0,0,0,,Still, Dad only taught your parents\Nhow to escape.
+Dialogue: 0,0:12:47.10,0:12:49.58,dialogue,,0,0,0,,He didn't help them other than that.
+Dialogue: 0,0:12:49.58,0:12:53.17,dialogue,,0,0,0,,Even so, it doesn't change that\Nhe defied Higashi Village.
+Dialogue: 0,0:12:53.17,0:12:58.50,dialogue,,0,0,0,,He couldn't go together since he had\Na bitter relationship with the Kagemoris.
+Dialogue: 0,0:12:58.95,0:13:02.00,dialogue,,0,0,0,,I think he had no choice but to retire.
+Dialogue: 0,0:13:05.01,0:13:06.89,dialogue,,0,0,0,,We're home, Hana-chan!
+Dialogue: 0,0:13:06.89,0:13:08.06,dialogue,,0,0,0,,Yuru-kun!
+Dialogue: 0,0:13:08.06,0:13:10.51,dialogue,,0,0,0,,Are you all right?\NAre you hurt?
+Dialogue: 0,0:13:11.22,0:13:13.06,dialogue,,0,0,0,,Just a few scratches.
+Dialogue: 0,0:13:13.06,0:13:15.36,dialogue,,0,0,0,,I'm sorry for leaving\Nwithout telling you.
+Dialogue: 0,0:13:15.36,0:13:17.68,dialogue,,0,0,0,,I was so worried!
+Dialogue: 0,0:13:17.68,0:13:20.40,dialogue,,0,0,0,,Thank goodness you're okay!
+Dialogue: 0,0:13:21.01,0:13:24.78,dialogue,,0,0,0,,Hana was worried about me.
+Dialogue: 0,0:13:24.78,0:13:26.28,dialogue,,0,0,0,,She's a nice person.
+Dialogue: 0,0:13:26.71,0:13:30.37,dialogue,,0,0,0,,Thank goodness I won't have\Nto pay hospital bills.
+Dialogue: 0,0:13:32.37,0:13:34.79,dialogue,,0,0,0,,I wonder how you managed\Nto return safely
+Dialogue: 0,0:13:34.79,0:13:38.42,dialogue,,0,0,0,,after rushing into the Kagemori manor.
+Dialogue: 0,0:13:38.42,0:13:40.29,dialogue,,0,0,0,,A lot happened.
+Dialogue: 0,0:13:41.67,0:13:45.57,dialogue,,0,0,0,,I'll explain later,\Njust let me rest first.
+Dialogue: 0,0:13:45.57,0:13:46.42,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:13:46.88,0:13:48.05,dialogue,,0,0,0,,Gambling?
+Dialogue: 0,0:13:48.67,0:13:50.18,dialogue,,0,0,0,,Fooling around with women?
+Dialogue: 0,0:13:51.09,0:13:53.43,dialogue,,0,0,0,,Hello, and please excuse me.
+Dialogue: 0,0:13:53.88,0:13:57.44,dialogue,,0,0,0,,I'll be in your care.\NMy name is Ken Tadera.
+Dialogue: 0,0:13:57.84,0:13:58.85,dialogue,,0,0,0,,Tadera?
+Dialogue: 0,0:14:00.69,0:14:02.23,dialogue,,0,0,0,,A secret love child?
+Dialogue: 0,0:14:03.36,0:14:05.70,dialogue,,0,0,0,,What's the total value of your assets?
+Dialogue: 0,0:14:05.70,0:14:08.95,dialogue,,0,0,0,,No! She's calculating alimony!
+Dialogue: 0,0:14:08.95,0:14:12.21,dialogue,,0,0,0,,I don't have money,\Nbut I have land and a house.
+Dialogue: 0,0:14:12.21,0:14:15.95,dialogue,,0,0,0,,But it's the Tadera's Daemons,\Nso I can't use it to pay alimony.
+Dialogue: 0,0:14:17.49,0:14:20.96,dialogue,,0,0,0,,There are Daemons that count\Nas property tax?
+Dialogue: 0,0:14:26.13,0:14:29.01,dialogue,,0,0,0,,Hello! I'm Hana Danno.
+Dialogue: 0,0:14:29.01,0:14:32.06,dialogue,,0,0,0,,A Higashi Village retainer,\Nhandling errands outside the village.
+Dialogue: 0,0:14:32.06,0:14:35.26,dialogue,,0,0,0,,I live with my cute dog and cat.
+Dialogue: 0,0:14:35.26,0:14:41.23,dialogue,,0,0,0,,Suddenly, I was forced into marrying Dera-san,\Nwho's kinda like my senior.
+Dialogue: 0,0:14:42.48,0:14:46.65,dialogue,,0,0,0,,Even though I decided to give\Nmy heart to Jason Statham!
+Dialogue: 0,0:14:47.08,0:14:49.65,dialogue,,0,0,0,,Moreover, he brought along a boy.
+Dialogue: 0,0:14:50.01,0:14:53.12,dialogue,,0,0,0,,It didn't stop there.\NHe's a gambler and a womanizer.
+Dialogue: 0,0:14:53.12,0:14:55.21,dialogue,,0,0,0,,His assets are only worthless property.
+Dialogue: 0,0:14:55.21,0:14:56.66,dialogue,,0,0,0,,Worst of all...
+Dialogue: 0,0:14:56.66,0:14:58.66,dialogue,,0,0,0,,A secret love child!
+Dialogue: 0,0:14:58.67,0:15:04.50,dialogue,,0,0,0,,My shocking, unpredictable,\Nheart-pounding newlywed life is starting.
+Dialogue: 0,0:15:04.93,0:15:07.51,dialogue,,0,0,0,,I told you, he's not my son.
+Dialogue: 0,0:15:08.38,0:15:10.51,dialogue,,0,0,0,,In short...
+Dialogue: 0,0:15:10.51,0:15:15.93,dialogue,,0,0,0,,Yuru used the Divine Guardians' abilities to\Nfind his sister to ask about his parents,
+Dialogue: 0,0:15:15.93,0:15:17.77,dialogue,,0,0,0,,which led him to the Kagemori manor.
+Dialogue: 0,0:15:17.77,0:15:20.65,dialogue,,0,0,0,,There, he fought a third party that\Nwanted to abduct the twins.
+Dialogue: 0,0:15:20.65,0:15:24.02,dialogue,,0,0,0,,After which, you talked things out\Nwith the Kagemori clan head.
+Dialogue: 0,0:15:24.52,0:15:28.61,dialogue,,0,0,0,,On the way home, gambled, played with\Nwomen, and picked up a secret love child.
+Dialogue: 0,0:15:28.61,0:15:31.18,dialogue,,0,0,0,,Playing with women and a secret love child\Nare misunderstandings.
+Dialogue: 0,0:15:31.18,0:15:33.73,dialogue,,0,0,0,,But you don't deny the gambling.
+Dialogue: 0,0:15:33.74,0:15:34.78,dialogue,,0,0,0,,I'm sorry.
+Dialogue: 0,0:15:35.17,0:15:38.68,dialogue,,0,0,0,,The former head never told me\Nabout him.
+Dialogue: 0,0:15:38.69,0:15:40.41,dialogue,,0,0,0,,Doesn't mean he's a secret love child.
+Dialogue: 0,0:15:40.41,0:15:41.42,dialogue,,0,0,0,,The child of a mistress, then?
+Dialogue: 0,0:15:41.42,0:15:43.17,dialogue,,0,0,0,,Yuru-kun, watch your mouth.
+Dialogue: 0,0:15:43.17,0:15:47.32,dialogue,,0,0,0,,Former head and my mother\Ndivorced long ago,
+Dialogue: 0,0:15:47.32,0:15:50.39,dialogue,,0,0,0,,and Ken's mother is probably\Nhis legal wife.
+Dialogue: 0,0:15:50.39,0:15:53.05,dialogue,,0,0,0,,No one's got the right to judge.
+Dialogue: 0,0:15:53.63,0:15:54.80,dialogue,,0,0,0,,That's why...
+Dialogue: 0,0:15:55.19,0:15:57.60,dialogue,,0,0,0,,I think we should take care\Nof him for a while.
+Dialogue: 0,0:15:57.60,0:15:58.81,dialogue,,0,0,0,,I knew it!
+Dialogue: 0,0:15:58.81,0:16:01.23,dialogue,,0,0,0,,This kid's got no place to go.
+Dialogue: 0,0:16:01.23,0:16:02.94,dialogue,,0,0,0,,Don't you feel sorry for him?
+Dialogue: 0,0:16:02.94,0:16:05.74,dialogue,,0,0,0,,I told you, I hate kids!
+Dialogue: 0,0:16:05.74,0:16:07.90,dialogue,,0,0,0,,Why are you adding another one?
+Dialogue: 0,0:16:07.90,0:16:10.27,dialogue,,0,0,0,,The more hands the better, right?
+Dialogue: 0,0:16:10.27,0:16:11.70,dialogue,,0,0,0,,They say children are a treasure,\Nafter all.
+Dialogue: 0,0:16:11.70,0:16:14.08,dialogue,,0,0,0,,The trend here is declining birth rates!
+Dialogue: 0,0:16:14.08,0:16:15.91,dialogue,,0,0,0,,And child labor is wrong.
+Dialogue: 0,0:16:16.29,0:16:20.41,dialogue,,0,0,0,,Besides, we don't even know if\Nhe is really on our side, do we?
+Dialogue: 0,0:16:20.72,0:16:23.58,dialogue,,0,0,0,,Don't worry, I don't sense\Nany killing intent from him.
+Dialogue: 0,0:16:26.21,0:16:28.04,dialogue,,0,0,0,,Yuru-kun, listen here.
+Dialogue: 0,0:16:28.04,0:16:31.80,dialogue,,0,0,0,,You really should stop making\Nsuch simple generalizations.
+Dialogue: 0,0:16:31.80,0:16:33.17,dialogue,,0,0,0,,Let me give you an example.
+Dialogue: 0,0:16:36.59,0:16:37.18,dialogue,,0,0,0,,Wait!
+Dialogue: 0,0:16:37.18,0:16:41.46,dialogue,,0,0,0,,At this moment,\NI have no intention to kill you.
+Dialogue: 0,0:16:41.46,0:16:43.77,dialogue,,0,0,0,,But what if I changed my mind,
+Dialogue: 0,0:16:43.77,0:16:46.40,dialogue,,0,0,0,,and tried to kill you,\Nwhat would you do then?
+Dialogue: 0,0:16:46.40,0:16:47.03,dialogue,,0,0,0,,Ah...
+Dialogue: 0,0:16:47.03,0:16:49.61,dialogue,,0,0,0,,Hana, that's domestic violence.
+Dialogue: 0,0:16:53.36,0:16:54.82,dialogue,,0,0,0,,Do you get it now, Yuru?
+Dialogue: 0,0:16:54.82,0:16:59.97,dialogue,,0,0,0,,Out of everyone here, Hana is the scariest\Nwhen you make her mad.
+Dialogue: 0,0:16:59.97,0:17:03.83,dialogue,,0,0,0,,And yet you're always making me angry.
+Dialogue: 0,0:17:04.33,0:17:08.85,dialogue,,0,0,0,,Are the people connected to\NHigashi Village all like this?
+Dialogue: 0,0:17:08.85,0:17:11.34,dialogue,,0,0,0,,I can't believe I'm saying this, but...
+Dialogue: 0,0:17:11.34,0:17:14.76,dialogue,,0,0,0,,Not a single person involved\Nwith Higashi Village is normal.
+Dialogue: 0,0:17:15.88,0:17:22.85,dialogue,,0,0,0,,{\pos(1144,1067)}Even if he truly is up to no good,\Nhe won't be a threat to all of us.
+Dialogue: 0,0:17:22.85,0:17:24.77,dialogue,,0,0,0,,Uh, but still...
+Dialogue: 0,0:17:25.12,0:17:28.94,dialogue,,0,0,0,,Well, my mom prepared this\Nup for me.
+Dialogue: 0,0:17:29.32,0:17:32.24,dialogue,,0,0,0,,Please use it to cover\Nmy living expenses.
+Dialogue: 0,0:17:32.24,0:17:33.44,dialogue,,0,0,0,,A bankbook?
+Dialogue: 0,0:17:33.78,0:17:34.62,dialogue,,0,0,0,,What is that?
+Dialogue: 0,0:17:34.62,0:17:37.94,dialogue,,0,0,0,,It's like a book for keeping\Ntrack of your wealth.
+Dialogue: 0,0:17:39.70,0:17:43.80,dialogue,,0,0,0,,The last entry is from years ago.\NThere's no telling how much is left.
+Dialogue: 0,0:17:43.80,0:17:46.12,dialogue,,0,0,0,,Dera-san, go and get this updated.
+Dialogue: 0,0:17:46.12,0:17:47.33,dialogue,,0,0,0,,Yes, ma'am!
+Dialogue: 0,0:17:48.37,0:17:50.59,dialogue,,0,0,0,,And buy some dinner while you're out!
+Dialogue: 0,0:17:50.59,0:17:51.62,dialogue,,0,0,0,,Yes, ma'am!
+Dialogue: 0,0:17:52.96,0:17:57.13,dialogue,,0,0,0,,At some point, their power dynamic\Nbetween senior and junior totally flipped.
+Dialogue: 0,0:17:59.17,0:18:00.43,dialogue,,0,0,0,,I'm home!
+Dialogue: 0,0:18:01.43,0:18:05.61,dialogue,,0,0,0,,Hana, I think we should\Ntake care of Ken-kun.
+Dialogue: 0,0:18:05.61,0:18:06.51,dialogue,,0,0,0,,What?
+Dialogue: 0,0:18:11.73,0:18:13.95,dialogue,,0,0,0,,Ken-kun, do you have a family register?
+Dialogue: 0,0:18:13.95,0:18:16.99,dialogue,,0,0,0,,Yes, I do have Japanese citizenship.
+Dialogue: 0,0:18:16.99,0:18:20.50,dialogue,,0,0,0,,If you don't mind, you can live\Nhere as long as you want.
+Dialogue: 0,0:18:20.50,0:18:22.99,dialogue,,0,0,0,,Thank you so much!
+Dialogue: 0,0:18:25.12,0:18:27.16,dialogue,,0,0,0,,Look at all that money.
+Dialogue: 0,0:18:27.16,0:18:29.71,dialogue,,0,0,0,,No kid should go around\Nwith this bankbook.
+Dialogue: 0,0:18:29.71,0:18:31.71,dialogue,,0,0,0,,The money is one thing.
+Dialogue: 0,0:18:31.71,0:18:35.13,dialogue,,0,0,0,,Check this out.\NHe got monthly deposits.
+Dialogue: 0,0:18:35.13,0:18:36.93,dialogue,,0,0,0,,I'm sure it's child support.
+Dialogue: 0,0:18:36.93,0:18:40.89,dialogue,,0,0,0,,He's so dutiful.\NYour father is such a good guy.
+Dialogue: 0,0:18:40.89,0:18:42.36,dialogue,,0,0,0,,No way!
+Dialogue: 0,0:18:42.37,0:18:44.60,dialogue,,0,0,0,,He never did anything like this for me.
+Dialogue: 0,0:18:44.91,0:18:48.63,dialogue,,0,0,0,,Look. There's even a deposit\Nfrom a while ago.
+Dialogue: 0,0:18:48.63,0:18:51.73,dialogue,,0,0,0,,That means the former head\Nis still alive and well.
+Dialogue: 0,0:18:51.73,0:18:52.65,dialogue,,0,0,0,,That's great!
+Dialogue: 0,0:18:52.65,0:18:53.98,dialogue,,0,0,0,,All right!\NLet's go and find him!
+Dialogue: 0,0:18:53.99,0:18:56.48,dialogue,,0,0,0,,Well, there's one problem.
+Dialogue: 0,0:18:56.78,0:18:59.90,dialogue,,0,0,0,,Ken, do you have a photo of\Nthe former head?
+Dialogue: 0,0:19:00.49,0:19:02.49,dialogue,,0,0,0,,No, I don't have it.
+Dialogue: 0,0:19:02.88,0:19:04.74,dialogue,,0,0,0,,He wouldn't let me take any.
+Dialogue: 0,0:19:04.74,0:19:06.25,dialogue,,0,0,0,,See?
+Dialogue: 0,0:19:06.25,0:19:09.84,dialogue,,0,0,0,,Neither do I have a photo of his face.
+Dialogue: 0,0:19:09.84,0:19:12.63,dialogue,,0,0,0,,How are we supposed to find him\Nwithout knowing his face?
+Dialogue: 0,0:19:12.63,0:19:16.63,dialogue,,0,0,0,,It's him we're talking about.\NHe probably uses aliases.
+Dialogue: 0,0:19:16.63,0:19:19.68,dialogue,,0,0,0,,We could start from the connections\Nof Ken's mother.
+Dialogue: 0,0:19:19.68,0:19:23.80,dialogue,,0,0,0,,Well, my mom worked at\Na bar in Katsushika.
+Dialogue: 0,0:19:24.11,0:19:31.06,dialogue,,0,0,0,,After she passed, I asked all her friends if\Nthey knew where my dad might be, but...
+Dialogue: 0,0:19:31.06,0:19:33.94,dialogue,,0,0,0,,They know nothing, right?
+Dialogue: 0,0:19:33.94,0:19:34.89,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:19:36.31,0:19:40.01,dialogue,,0,0,0,,As expected of the man that even\Nthe Kagemoris couldn't catch.
+Dialogue: 0,0:19:40.01,0:19:41.49,dialogue,,0,0,0,,Oh well.
+Dialogue: 0,0:19:41.49,0:19:45.70,dialogue,,0,0,0,,Let's try to get the information from\Nthe Higashi Village camp in some way.
+Dialogue: 0,0:19:45.70,0:19:48.05,dialogue,,0,0,0,,I'd rather stay out of that.
+Dialogue: 0,0:19:48.05,0:19:50.16,dialogue,,0,0,0,,Handle it yourself, okay?
+Dialogue: 0,0:19:50.16,0:19:51.54,dialogue,,0,0,0,,Yes, ma'am.
+Dialogue: 0,0:19:52.04,0:19:54.42,dialogue,,0,0,0,,Leave the rest to us, the adults.
+Dialogue: 0,0:19:54.42,0:19:58.09,dialogue,,0,0,0,,You kids, take a bath after\Nyou eat, then go to bed.
+Dialogue: 0,0:19:58.09,0:19:59.71,dialogue,,0,0,0,,Yes!
+Dialogue: 0,0:20:01.97,0:20:03.60,dialogue,,0,0,0,,Wow!
+Dialogue: 0,0:20:03.60,0:20:06.73,dialogue,,0,0,0,,Can I use this much hot water\Nfor bathing?
+Dialogue: 0,0:20:06.73,0:20:09.10,dialogue,,0,0,0,,It feels so wrong!
+Dialogue: 0,0:20:19.69,0:20:21.03,dialogue,,0,0,0,,Yuru-san.
+Dialogue: 0,0:20:21.03,0:20:23.61,dialogue,,0,0,0,,Are you okay with sleeping on\Nthat flat futon?
+Dialogue: 0,0:20:24.04,0:20:26.78,dialogue,,0,0,0,,The futon here is too soft.\NI can't fall asleep.
+Dialogue: 0,0:20:27.53,0:20:28.89,dialogue,,0,0,0,,Somehow...
+Dialogue: 0,0:20:28.89,0:20:33.20,dialogue,,0,0,0,,I'm the freeloader here. I feel bad for\Nsleeping in a nicer futon than you.
+Dialogue: 0,0:20:33.20,0:20:37.03,dialogue,,0,0,0,,You belong to Dera-san's clan,\Nso you're practically family.
+Dialogue: 0,0:20:37.03,0:20:38.32,dialogue,,0,0,0,,So don't hold back.
+Dialogue: 0,0:20:38.32,0:20:39.38,dialogue,,0,0,0,,Okay.
+Dialogue: 0,0:20:40.03,0:20:43.38,dialogue,,0,0,0,,I hope you find your father soon.
+Dialogue: 0,0:20:43.88,0:20:44.99,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:20:44.99,0:20:48.64,dialogue,,0,0,0,,I have to tell him of Mom's death.
+Dialogue: 0,0:21:05.19,0:21:10.33,dialogue,,0,0,0,,I hope that you also find\Nyour parents soon.
+Dialogue: 0,0:21:12.45,0:21:13.45,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:21:25.00,0:21:26.51,dialogue,,0,0,0,,What is that?
+Dialogue: 0,0:21:26.51,0:21:28.99,dialogue,,0,0,0,,Ken's mother.
+Dialogue: 0,0:21:28.99,0:21:31.42,dialogue,,0,0,0,,She doesn't have a grave yet.
+Dialogue: 0,0:21:31.42,0:21:33.02,dialogue,,0,0,0,,So it's her ashes.
+Dialogue: 0,0:21:37.10,0:21:39.27,dialogue,,0,0,0,,If Ken-kun's okay with it,
+Dialogue: 0,0:21:39.28,0:21:42.98,dialogue,,0,0,0,,I can bury her in a nice place\Non my mountain.
+Dialogue: 0,0:21:42.98,0:21:46.49,dialogue,,0,0,0,,I leave it to you,\NHana the Gravedigger.
+Dialogue: 0,0:21:46.49,0:21:50.45,dialogue,,0,0,0,,I can dig one for you anytime, too.
+Dialogue: 0,0:21:52.53,0:21:53.87,dialogue,,0,0,0,,Good night.
+Dialogue: 0,0:21:56.95,0:21:58.25,dialogue,,0,0,0,,Good night.
+Dialogue: 0,0:22:11.59,0:22:14.55,dialogue,,0,0,0,,♪Keep watching me♪
+Dialogue: 0,0:22:14.55,0:22:19.38,dialogue,,0,0,0,,♪So I can't leave♪
+Dialogue: 0,0:22:24.19,0:22:26.80,dialogue,,0,0,0,,♪Hold me♪
+Dialogue: 0,0:22:27.36,0:22:32.25,dialogue,,0,0,0,,♪So I won't start crying♪
+Dialogue: 0,0:22:35.53,0:22:38.61,dialogue,,0,0,0,,♪A tailwind blows♪
+Dialogue: 0,0:22:38.61,0:22:48.05,dialogue,,0,0,0,,♪A thread runs down my spine,\Nand when it reaches my bloodstream♪
+Dialogue: 0,0:22:49.76,0:22:51.22,dialogue,,0,0,0,,♪Ah♪
+Dialogue: 0,0:22:51.22,0:23:01.34,dialogue,,0,0,0,,♪I've found wings\Nthat might let me fly again♪
+Dialogue: 0,0:23:01.88,0:23:03.96,dialogue,,0,0,0,,♪Maybe♪
+Dialogue: 0,0:23:03.96,0:23:11.31,dialogue,,0,0,0,,♪If you haven't left the nest yet♪
+Dialogue: 0,0:23:11.31,0:23:17.87,dialogue,,0,0,0,,♪Then we can fly together♪
+Dialogue: 0,0:23:33.35,0:23:35.01,dialogue,,0,0,0,,I'm happy to hear your voices.
+Dialogue: 0,0:23:35.01,0:23:37.57,dialogue,,0,0,0,,There's a thin line here.
+Dialogue: 0,0:23:37.58,0:23:39.86,dialogue,,0,0,0,,Is this line from a razor?
+Dialogue: 0,0:23:39.86,0:23:41.98,dialogue,,0,0,0,,Hello, Uncle.

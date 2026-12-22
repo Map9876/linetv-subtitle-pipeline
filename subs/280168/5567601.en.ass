@@ -1,0 +1,470 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.73,0:00:19.16,5-normal,,0,0,0,,{\fs75\fad(400,450)\bord3\3c&H000000&\b1\pos(960,910)}When Watching Mr. Ginpachi, Maintain Appropriate Light and Distance
+Dialogue: 0,0:01:45.00,0:01:55.01,5-normal,,0,0,0,,{\blur0\bord3\fs85\shad0\pos(960,106)\3c&H0000A3&\b1\c&H000000&}Takasugi vs. Kamui\NThe Battle Is Officially On
+Dialogue: 0,0:01:55.42,0:02:00.01,5-normal,,0,0,0,,{\fs90\bord4\fad(1500,0)\3c&H010000&\b1\pos(960,916)}A Flying Kick to the Guy Who Came\NLate Intentionally for Attention
+Dialogue: 0,0:03:04.33,0:03:06.45,5-normal,,0,0,0,,{\fs100\bord0\3c&H010000&\b1\c&H333738&\pos(1037.867,254.667)}Teachers' Office
+Dialogue: 0,0:03:04.33,0:03:06.45,4-normal,,0,0,0,,{\fs72\bord3\3c&HDAE0E1&\b1\c&H676C6B&\pos(1437,795)}Principal's Office
+Dialogue: 0,0:03:18.46,0:03:27.22,6-normal,,0,0,0,,{\fs85\bord0\3c&HD6DADB&\b1\c&HD1D9D5&\move(1342.667,387.333,1452.667,177.333)}Student on Duty:\NKagura, Shinpachi
+Dialogue: 0,0:04:45.84,0:04:51.72,5-normal,,0,0,0,,{\fs100\bord3.5\b1\c&H121012&\pos(960,308)\3c&HD6DCD8&}Love and Peace
+Dialogue: 0,0:08:31.03,0:08:32.19,5-normal,,0,0,0,,{\fs85\bord3\fad(360,0)\b1\c&H0E0F0D&\pos(455,144.8)\frz4.264\3c&HE7E6E4&}Student Council President's Order!
+Dialogue: 0,0:09:20.45,0:09:23.45,5-normal,,0,0,0,,{\fs85\bord2.5\b1\c&H0E0F0D&\3c&HFFFFFF&\pos(946.667,843)}The Next Day
+Dialogue: 0,0:14:25.55,0:14:28.13,5-normal,,0,0,0,,{\fs80\fad(400,0)\bord3\b1\c&H0E0F0D&\3c&HC0B9BA&\pos(1713.6,572)\frz351.1}The Original One
+Dialogue: 0,0:16:54.86,0:16:56.82,6-normal,,0,0,0,,{\fs85\bord3\fad(450,0)\b1\c&H0E0F0D&\3c&HDFDAD4&\pos(1665.333,110.667)}Yato Technical High School Teacher
+Dialogue: 0,0:16:55.07,0:16:56.82,5-normal,,0,0,0,,{\fs100\bord3\fad(450,0)\b1\c&H131110&\3c&HDFDAD4&\pos(1375.999,653.6)}Umibouzu
+Dialogue: 0,0:22:17.27,0:22:18.77,4-normal,,0,0,0,,{\fs95\bord4\c&H2B373A&\3c&HE2E6E5&\b1\move(605,144.4,520,144.4)}Principal's Office
+Dialogue: 0,0:22:30.91,0:22:34.41,6-normal,,0,0,0,,{\fs85\bord0\3c&HD6DADB&\b1\c&H242424&\pos(729.667,309)}Receipt
+Dialogue: 0,0:22:30.91,0:22:34.41,5-normal,,0,0,0,,{\fs80\bord0\3c&HD6DADB&\b1\c&H242424&\pos(440,365.778)}Hada
+Dialogue: 0,0:22:30.91,0:22:34.41,5-normal,,0,0,0,,{\fs80\bord0\3c&HD6DADB&\b1\c&H242424&\frz358\pos(1632,724)}Meal Expense
+Comment: 0,0:23:48.51,0:23:51.89,5-normal,,0,0,0,,{\fs85\bord0\3c&HD6DADB&\b1\c&HCFECC3&\pos(1072,908)}Student on Duty
+Dialogue: 0,0:23:51.99,0:23:54.99,5-normal,,0,0,0,,{\fs100\bord0\3c&HD6DADB&\b1\c&HD6DED2&\pos(1338,1015.333)}Takasugi, Zura
+Comment: 0,0:23:55.24,0:24:00.00,5-normal,,0,0,0,,{\fad(1800,0)\fs80\blur0\bord3\shad0\c&HF8F8F9&\b1\3c&H335834&\frz0\pos(144.286,303.809)}Episode 12
+Comment: 0,0:23:55.24,0:24:00.00,5-normal,,0,0,0,,{\fad(1800,0)\fs80\blur0\bord3\shad0\c&HF8F8F9&\b1\3c&H335834&\frz0\pos(1000,303.809)}Episode 12: The Class Reunion and Anime Recap
+Comment: 0,0:23:55.24,0:24:00.00,5-normal,,0,0,0,,{\fad(1800,0)\fs80\blur0\bord3\shad0\c&HF8F8F9&\b1\3c&H335834&\frz0\pos(1000,583)}Just Helps to Lengthen the Ending
+Dialogue: 0,0:23:55.28,0:24:00.00,4-normal,,0,0,0,,{\fad(1800,0)\fs80\blur0\bord0\shad0\c&HF8F8F9&\b1\3c&H335834&\frz0\pos(851,940)}Episode 12\NThe Class Reunion and Anime Recap\NJust Helps to Lengthen the Ending
+Dialogue: 0,0:24:00.00,0:24:04.54,5-normal,,0,0,0,,{\blur0\bord3.5\fs85\shad0\pos(960,66)\3c&HFD6629&\b1}It Feels Like the Last Episode
+Dialogue: 0,0:24:04.54,0:24:09.92,5-normal,,0,0,0,,{\blur0\bord3.5\fs85\shad0\pos(960,106)\3c&HFD6629&\b1}But the Show Continues\NRemember to Watch the Next One
+Dialogue: 0,0:00:04.33,0:00:05.54,dialogue,,0,0,0,,It all began
+Dialogue: 0,0:00:05.63,0:00:07.67,dialogue,,0,0,0,,with just a trivial matter.
+Dialogue: 0,0:00:07.75,0:00:09.34,dialogue,,0,0,0,,Wait, please don't do this!
+Dialogue: 0,0:00:09.42,0:00:10.26,dialogue,,0,0,0,,{\an8}We're students
+Dialogue: 0,0:00:10.34,0:00:12.38,dialogue,,0,0,0,,{\an8}from Yato Tech.
+Dialogue: 0,0:00:12.47,0:00:13.51,dialogue,,0,0,0,,{\an8}Come play with us.
+Dialogue: 0,0:00:13.59,0:00:14.76,dialogue,,0,0,0,,{\an8}Please… please stop.
+Dialogue: 0,0:00:14.84,0:00:16.22,dialogue,,0,0,0,,{\an8}It won't hurt to hang out a bit.
+Dialogue: 0,0:00:16.30,0:00:19.06,dialogue,,0,0,0,,{\an8}Hey, what do you want to do to our students?
+Dialogue: 0,0:00:20.31,0:00:24.35,dialogue,,0,0,0,,- What's wrong with you punks?\N- Want to fight…
+Dialogue: 0,0:00:24.44,0:00:25.81,dialogue,,0,0,0,,It all started
+Dialogue: 0,0:00:25.90,0:00:29.69,dialogue,,0,0,0,,with a minor argument stemming\Nfrom picking up girls.
+Dialogue: 0,0:00:29.78,0:00:31.28,dialogue,,0,0,0,,However,
+Dialogue: 0,0:00:31.36,0:00:35.66,dialogue,,0,0,0,,soon, delinquents from both schools\Nhad small confrontations everywhere.
+Dialogue: 0,0:00:35.74,0:00:38.66,dialogue,,0,0,0,,And it gradually escalated
+Dialogue: 0,0:00:38.74,0:00:41.75,dialogue,,0,0,0,,into a large conflict\Nthat concerns the delinquents' pride.
+Dialogue: 0,0:00:48.09,0:00:49.88,dialogue,,0,0,0,,It's time to settle this.
+Dialogue: 0,0:00:50.63,0:00:54.05,dialogue,,0,0,0,,After all, we didn't start this fight.
+Dialogue: 0,0:00:54.13,0:00:57.72,dialogue,,0,0,0,,Honestly, I don't mind if it continues.
+Dialogue: 0,0:00:57.80,0:01:00.18,dialogue,,0,0,0,,But I'm tired of them clinging to me.
+Dialogue: 0,0:01:00.26,0:01:01.68,dialogue,,0,0,0,,To settle it,
+Dialogue: 0,0:01:01.77,0:01:03.60,dialogue,,0,0,0,,specifically, what do you plan to do?
+Dialogue: 0,0:01:05.35,0:01:07.06,dialogue,,0,0,0,,It's a bit old-fashioned, though.
+Dialogue: 0,0:01:13.69,0:01:15.36,dialogue,,0,0,0,,A Challenge Letter.
+Dialogue: 0,0:01:15.61,0:01:18.07,dialogue,,0,0,0,,"It's about time to settle this."
+Dialogue: 0,0:01:19.03,0:01:21.12,dialogue,,0,0,0,,"Each side sends 100 people
+Dialogue: 0,0:01:21.20,0:01:23.54,dialogue,,0,0,0,,for a final showdown.
+Dialogue: 0,0:01:23.62,0:01:25.96,dialogue,,0,0,0,,I am the captain of our side.
+Dialogue: 0,0:01:26.04,0:01:28.92,dialogue,,0,0,0,,Your captain is Shinsuke Takasugi."
+Dialogue: 0,0:01:29.50,0:01:32.38,dialogue,,0,0,0,,"The location is Gintama High School's\Nathletic field.
+Dialogue: 0,0:01:32.46,0:01:37.05,dialogue,,0,0,0,,The war between Yato Tech\Nand Gintama High School will also end."
+Dialogue: 0,0:01:37.80,0:01:39.01,dialogue,,0,0,0,,Mr. Shinsuke.
+Dialogue: 0,0:01:41.01,0:01:44.93,dialogue,,0,0,0,,This is quite interesting.
+Dialogue: 0,0:02:01.62,0:02:03.58,dialogue,,0,0,0,,Stand up. Bow.
+Dialogue: 0,0:02:04.16,0:02:05.62,dialogue,,0,0,0,,Be careful on your way home.
+Dialogue: 0,0:02:05.70,0:02:07.54,dialogue,,0,0,0,,Please wait, sir.
+Dialogue: 0,0:02:09.04,0:02:10.71,dialogue,,0,0,0,,What's up, Shinpachi?
+Dialogue: 0,0:02:10.79,0:02:12.88,dialogue,,0,0,0,,Don't pretend you don't know
+Dialogue: 0,0:02:12.96,0:02:14.67,dialogue,,0,0,0,,about that public execution.
+Dialogue: 0,0:02:14.76,0:02:16.76,dialogue,,0,0,0,,It's about that Challenge Letter.
+Dialogue: 0,0:02:16.84,0:02:19.05,dialogue,,0,0,0,,Yato Tech is coming to attack.
+Dialogue: 0,0:02:19.13,0:02:20.47,dialogue,,0,0,0,,Should we not stop them?
+Dialogue: 0,0:02:20.55,0:02:22.18,dialogue,,0,0,0,,To delinquents,
+Dialogue: 0,0:02:22.26,0:02:25.68,dialogue,,0,0,0,,pride, guts, and nape hairline\Nare everything.
+Dialogue: 0,0:02:26.02,0:02:27.43,dialogue,,0,0,0,,Once someone criticizes those,
+Dialogue: 0,0:02:27.52,0:02:29.52,dialogue,,0,0,0,,they'll only resist more fiercely.
+Dialogue: 0,0:02:29.60,0:02:32.02,dialogue,,0,0,0,,Let the nape hairline grow longer.
+Dialogue: 0,0:02:32.11,0:02:34.07,dialogue,,0,0,0,,No, this has nothing to do\Nwith the nape hairline.
+Dialogue: 0,0:02:34.48,0:02:35.73,dialogue,,0,0,0,,Anyway,
+Dialogue: 0,0:02:35.82,0:02:37.78,dialogue,,0,0,0,,if an outsider interferes,
+Dialogue: 0,0:02:37.86,0:02:40.32,dialogue,,0,0,0,,those guys will only resist more.
+Dialogue: 0,0:02:40.66,0:02:41.99,dialogue,,0,0,0,,That's true.
+Dialogue: 0,0:02:42.70,0:02:45.58,dialogue,,0,0,0,,Since they said the next battle\Nis the final one,
+Dialogue: 0,0:02:45.66,0:02:47.91,dialogue,,0,0,0,,letting them fight\Nto their heart's content
+Dialogue: 0,0:02:48.00,0:02:49.58,dialogue,,0,0,0,,is one way to do it.
+Dialogue: 0,0:02:50.33,0:02:51.42,dialogue,,0,0,0,,Then…
+Dialogue: 0,0:02:51.50,0:02:54.84,dialogue,,0,0,0,,You don't care what happens\Nto Takasugi, sir?
+Dialogue: 0,0:02:55.88,0:02:57.30,dialogue,,0,0,0,,I don't know.
+Dialogue: 0,0:03:01.26,0:03:02.39,dialogue,,0,0,0,,Yamazaki.
+Dialogue: 0,0:03:02.47,0:03:03.68,dialogue,,0,0,0,,I know.
+Dialogue: 0,0:03:12.06,0:03:13.98,dialogue,,0,0,0,,Mr. Sakata…
+Dialogue: 0,0:03:14.06,0:03:16.86,dialogue,,0,0,0,,Please come\Nto the Principal's Office at once.
+Dialogue: 0,0:03:16.94,0:03:18.44,dialogue,,0,0,0,,Again?
+Dialogue: 0,0:03:19.24,0:03:21.53,dialogue,,0,0,0,,So Kamui of Yato Tech
+Dialogue: 0,0:03:21.61,0:03:23.20,dialogue,,0,0,0,,is Kagura's brother, right?
+Dialogue: 0,0:03:23.28,0:03:24.78,dialogue,,0,0,0,,Can't Kagura ask him
+Dialogue: 0,0:03:24.87,0:03:27.24,dialogue,,0,0,0,,to stop this conflict?
+Dialogue: 0,0:03:28.04,0:03:29.33,dialogue,,0,0,0,,Not likely.
+Dialogue: 0,0:03:29.41,0:03:31.79,dialogue,,0,0,0,,Trying to convince my brother not to fight
+Dialogue: 0,0:03:31.87,0:03:36.04,dialogue,,0,0,0,,is like telling Hayashiya\Nto forget a celebrity's birthday.
+Dialogue: 0,0:03:36.13,0:03:38.88,dialogue,,0,0,0,,There's no way to stop him then.
+Dialogue: 0,0:03:39.92,0:03:44.09,dialogue,,0,0,0,,It seems like we'll just have to let them\Nfight to their heart's content.
+Dialogue: 0,0:03:44.68,0:03:46.51,dialogue,,0,0,0,,Fight to their heart's content?
+Dialogue: 0,0:03:47.14,0:03:48.85,dialogue,,0,0,0,,I hope that can really be the case.
+Dialogue: 0,0:03:49.56,0:03:51.02,dialogue,,0,0,0,,What do you mean?
+Dialogue: 0,0:03:51.39,0:03:55.11,dialogue,,0,0,0,,They said 100 from each side…
+Dialogue: 0,0:03:55.65,0:03:58.19,dialogue,,0,0,0,,So it won't be 100 against 100?
+Dialogue: 0,0:03:58.28,0:04:01.90,dialogue,,0,0,0,,To put it nicely, Takasugi is a lone wolf.
+Dialogue: 0,0:04:01.99,0:04:06.78,dialogue,,0,0,0,,But to put it harshly,\Nhe's just an outcast.
+Dialogue: 0,0:04:07.53,0:04:09.20,dialogue,,0,0,0,,Who knows if the other delinquents
+Dialogue: 0,0:04:09.29,0:04:13.71,dialogue,,0,0,0,,will actually accept Takasugi\Nas their leader?
+Dialogue: 0,0:04:15.33,0:04:16.79,dialogue,,0,0,0,,Mr. Shinsuke.
+Dialogue: 0,0:04:18.46,0:04:21.38,dialogue,,0,0,0,,I've already asked the underclassmen.
+Dialogue: 0,0:04:21.47,0:04:24.72,dialogue,,0,0,0,,They're all terrified of Yato Tech.
+Dialogue: 0,0:04:25.76,0:04:27.01,dialogue,,0,0,0,,I thought so too.
+Dialogue: 0,0:04:27.10,0:04:29.31,dialogue,,0,0,0,,- No one is willing to help us.\N- Maybe more people
+Dialogue: 0,0:04:29.39,0:04:33.14,dialogue,,0,0,0,,actually want those guys\Nto defeat Takasugi.
+Dialogue: 0,0:04:33.64,0:04:37.02,dialogue,,0,0,0,,So, those will gather with Takasugi…
+Dialogue: 0,0:04:37.11,0:04:38.02,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:04:38.11,0:04:41.07,dialogue,,0,0,0,,They're probably just the usual four\Nwho hang out with him.
+Dialogue: 0,0:04:41.15,0:04:42.69,dialogue,,0,0,0,,5 against 100?
+Dialogue: 0,0:04:42.78,0:04:45.82,dialogue,,0,0,0,,You can't even call that a fight.
+Dialogue: 0,0:04:46.70,0:04:48.87,dialogue,,0,0,0,,What do you want?
+Dialogue: 0,0:04:48.95,0:04:51.79,dialogue,,0,0,0,,It's about Takasugi, of course.
+Dialogue: 0,0:04:51.87,0:04:54.46,dialogue,,0,0,0,,I think he got into a fight\Nwith some industrial high school
+Dialogue: 0,0:04:54.54,0:04:57.71,dialogue,,0,0,0,,and caused such a big problem.
+Dialogue: 0,0:04:57.79,0:04:58.79,dialogue,,0,0,0,,This way, we can also
+Dialogue: 0,0:04:58.88,0:05:03.80,dialogue,,0,0,0,,openly recommend that problem child\Nto find another path.
+Dialogue: 0,0:05:03.88,0:05:05.34,dialogue,,0,0,0,,Seriously.
+Dialogue: 0,0:05:05.43,0:05:10.10,dialogue,,0,0,0,,This is also thanks\Nto your individual guidance.
+Dialogue: 0,0:05:10.18,0:05:12.52,dialogue,,0,0,0,,I didn't do anything.
+Dialogue: 0,0:05:12.60,0:05:14.18,dialogue,,0,0,0,,I know.
+Dialogue: 0,0:05:14.27,0:05:17.94,dialogue,,0,0,0,,The only people who know this secret\Nare the three of us here.
+Dialogue: 0,0:05:18.02,0:05:19.90,dialogue,,0,0,0,,No, that's not what I mean.
+Dialogue: 0,0:05:19.98,0:05:22.65,dialogue,,0,0,0,,All right, even an idiot\Nkeeps his promise.
+Dialogue: 0,0:05:22.73,0:05:25.11,dialogue,,0,0,0,,Give Mr. Sakata a bonus.
+Dialogue: 0,0:05:25.20,0:05:27.53,dialogue,,0,0,0,,Hey, don't call me an idiot.
+Dialogue: 0,0:05:27.61,0:05:28.99,dialogue,,0,0,0,,At least add "principal".
+Dialogue: 0,0:05:29.07,0:05:31.95,dialogue,,0,0,0,,I'm sorry. No, I apologize.
+Dialogue: 0,0:05:35.37,0:05:37.33,dialogue,,0,0,0,,So that's what happened.
+Dialogue: 0,0:05:37.42,0:05:41.63,dialogue,,0,0,0,,It's too bad we couldn't kick\NMr. Sakata out of school too.
+Dialogue: 0,0:05:41.71,0:05:42.55,dialogue,,0,0,0,,Forget it.
+Dialogue: 0,0:05:42.63,0:05:45.92,dialogue,,0,0,0,,We have to get rid\Nof all the delinquents first.
+Dialogue: 0,0:05:46.01,0:05:48.26,dialogue,,0,0,0,,But we can't let our guard down.
+Dialogue: 0,0:05:48.34,0:05:53.43,dialogue,,0,0,0,,Mr. Sakata might come to Takasugi's\Nrescue at the last minute.
+Dialogue: 0,0:05:53.52,0:05:55.35,dialogue,,0,0,0,,Let's see when that happens.
+Dialogue: 0,0:05:55.43,0:05:57.69,dialogue,,0,0,0,,We'll just claim that the homeroom\Nteacher was negligent in his guidance
+Dialogue: 0,0:05:57.77,0:06:00.69,dialogue,,0,0,0,,and punish Ginpachi Sakata.
+Dialogue: 0,0:06:00.77,0:06:02.11,dialogue,,0,0,0,,No matter what,
+Dialogue: 0,0:06:02.19,0:06:03.94,dialogue,,0,0,0,,thanks to this commotion,
+Dialogue: 0,0:06:04.03,0:06:06.95,dialogue,,0,0,0,,either the problem child\Nor the problem teacher
+Dialogue: 0,0:06:07.03,0:06:10.41,dialogue,,0,0,0,,will be expelled from our school.
+Dialogue: 0,0:06:12.91,0:06:15.33,dialogue,,0,0,0,,In other words,\Nat the end of this final battle,
+Dialogue: 0,0:06:15.41,0:06:17.25,dialogue,,0,0,0,,either Takasugi or Mr. Ginpachi
+Dialogue: 0,0:06:17.33,0:06:20.25,dialogue,,0,0,0,,will be forced out of school?
+Dialogue: 0,0:06:20.33,0:06:21.75,dialogue,,0,0,0,,Yes…
+Dialogue: 0,0:06:21.84,0:06:23.42,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:06:23.92,0:06:27.88,dialogue,,0,0,0,,Besides, this is obviously beyond\Nthe Disciplinary Committee's duty.
+Dialogue: 0,0:06:28.38,0:06:31.14,dialogue,,0,0,0,,Anyway, don't get involved anymore.
+Dialogue: 0,0:06:31.22,0:06:32.22,dialogue,,0,0,0,,That's all.
+Dialogue: 0,0:06:32.60,0:06:35.60,dialogue,,0,0,0,,I thought it was strange.
+Dialogue: 0,0:06:35.68,0:06:37.85,dialogue,,0,0,0,,So that's what this is about.
+Dialogue: 0,0:06:38.27,0:06:40.77,dialogue,,0,0,0,,So what should we do?
+Dialogue: 0,0:06:40.85,0:06:43.40,dialogue,,0,0,0,,If we can't stop the battle,
+Dialogue: 0,0:06:43.48,0:06:45.94,dialogue,,0,0,0,,Takasugi will be expelled.
+Dialogue: 0,0:06:46.03,0:06:49.95,dialogue,,0,0,0,,Besides, even if we want to help him,
+Dialogue: 0,0:06:50.03,0:06:52.24,dialogue,,0,0,0,,he just won't accept it.
+Dialogue: 0,0:06:52.91,0:06:55.54,dialogue,,0,0,0,,In the end, if we want to stop Takasugi,
+Dialogue: 0,0:06:55.62,0:06:57.66,dialogue,,0,0,0,,we must still ask our teacher?
+Dialogue: 0,0:06:57.75,0:06:59.92,dialogue,,0,0,0,,But if we ask our teacher…
+Dialogue: 0,0:07:00.00,0:07:01.96,dialogue,,0,0,0,,He'll be forced to resign.
+Dialogue: 0,0:07:02.58,0:07:05.59,dialogue,,0,0,0,,Is there nothing we can do?
+Dialogue: 0,0:07:08.05,0:07:10.55,dialogue,,0,0,0,,Are we going to sit back and do nothing?
+Dialogue: 0,0:07:11.13,0:07:15.39,dialogue,,0,0,0,,Can't we help Takasugi on our own?
+Dialogue: 0,0:07:15.47,0:07:17.72,dialogue,,0,0,0,,Since we can't ask Mr. Ginpachi,
+Dialogue: 0,0:07:17.81,0:07:20.31,dialogue,,0,0,0,,even if Takasugi doesn't accept it,
+Dialogue: 0,0:07:20.39,0:07:22.48,dialogue,,0,0,0,,we must figure something out too.
+Dialogue: 0,0:07:23.19,0:07:24.57,dialogue,,0,0,0,,Shinpachi…
+Dialogue: 0,0:07:24.86,0:07:26.94,dialogue,,0,0,0,,He might be a delinquent,
+Dialogue: 0,0:07:27.03,0:07:30.07,dialogue,,0,0,0,,and it might be troublesome\Nto get involved with him,
+Dialogue: 0,0:07:30.15,0:07:35.49,dialogue,,0,0,0,,but Takasugi is still\NClass 3-Z's comrade, isn't he?
+Dialogue: 0,0:07:39.71,0:07:41.79,dialogue,,0,0,0,,A comrade…
+Dialogue: 0,0:07:41.87,0:07:42.96,dialogue,,0,0,0,,I got it.
+Dialogue: 0,0:07:43.04,0:07:44.50,dialogue,,0,0,0,,So that's what it means.
+Dialogue: 0,0:07:44.59,0:07:45.50,dialogue,,0,0,0,,Katsura?
+Dialogue: 0,0:07:45.59,0:07:49.38,dialogue,,0,0,0,,I've been thinking about\Nwhat the teacher said.
+Dialogue: 0,0:07:49.76,0:07:51.05,dialogue,,0,0,0,,In short,
+Dialogue: 0,0:07:51.13,0:07:53.05,dialogue,,0,0,0,,if an outsider interferes,
+Dialogue: 0,0:07:53.14,0:07:55.64,dialogue,,0,0,0,,those guys will only resist more.
+Dialogue: 0,0:07:56.22,0:08:01.77,dialogue,,0,0,0,,No matter what an outsider says,\NTakasugi won't listen.
+Dialogue: 0,0:08:01.85,0:08:02.85,dialogue,,0,0,0,,But…
+Dialogue: 0,0:08:03.69,0:08:06.06,dialogue,,0,0,0,,If it's not an outsider,
+Dialogue: 0,0:08:06.15,0:08:07.52,dialogue,,0,0,0,,but a classmate,
+Dialogue: 0,0:08:07.61,0:08:10.19,dialogue,,0,0,0,,a comrade, then that guy…
+Dialogue: 0,0:08:16.12,0:08:17.58,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:08:17.78,0:08:21.91,dialogue,,0,0,0,,But calling us Takasugi's comrades…
+Dialogue: 0,0:08:22.00,0:08:24.67,dialogue,,0,0,0,,I still can't quite imagine it.
+Dialogue: 0,0:08:24.75,0:08:27.00,dialogue,,0,0,0,,No, we can definitely do it.
+Dialogue: 0,0:08:27.09,0:08:28.00,dialogue,,0,0,0,,Tomorrow,
+Dialogue: 0,0:08:28.09,0:08:31.09,dialogue,,0,0,0,,we'll join the fight\Nas Takasugi's comrades.
+Dialogue: 0,0:08:32.51,0:08:33.88,dialogue,,0,0,0,,Bring it on!
+Dialogue: 0,0:08:34.47,0:08:35.93,dialogue,,0,0,0,,I really don't know what to do with you.
+Dialogue: 0,0:08:36.26,0:08:37.51,dialogue,,0,0,0,,Let's join the fight then.
+Dialogue: 0,0:08:37.60,0:08:38.51,dialogue,,0,0,0,,Let's go.
+Dialogue: 0,0:08:38.60,0:08:40.14,dialogue,,0,0,0,,I guess I have no choice.
+Dialogue: 0,0:08:40.22,0:08:42.73,dialogue,,0,0,0,,It seems like I'll have to play along.
+Dialogue: 0,0:08:42.81,0:08:44.48,dialogue,,0,0,0,,You guys are impossible.
+Dialogue: 0,0:08:44.56,0:08:46.44,dialogue,,0,0,0,,Then let's have a big fight.
+Dialogue: 0,0:08:46.52,0:08:49.02,dialogue,,0,0,0,,Of course there'll be\Nan hourly wage, right?
+Dialogue: 0,0:08:49.98,0:08:51.07,dialogue,,0,0,0,,Seriously.
+Dialogue: 0,0:08:51.15,0:08:52.49,dialogue,,0,0,0,,That kid Takasugi
+Dialogue: 0,0:08:52.57,0:08:53.40,dialogue,,0,0,0,,- I have history\N- is impossible.
+Dialogue: 0,0:08:53.49,0:08:55.11,dialogue,,0,0,0,,- with those guys.\N- I'll do my part too.
+Dialogue: 0,0:08:55.20,0:08:58.24,dialogue,,0,0,0,,- I'll destroy Yato Tech.\N- I was unsure if we should get involved.
+Dialogue: 0,0:08:58.33,0:08:59.58,dialogue,,0,0,0,,But…
+Dialogue: 0,0:08:59.66,0:09:00.83,dialogue,,0,0,0,,Because of this incident,
+Dialogue: 0,0:09:00.91,0:09:06.04,dialogue,,0,0,0,,I feel like Class 3-Z has truly\Nbecome comrades for the first time.
+Dialogue: 0,0:09:06.12,0:09:07.42,dialogue,,0,0,0,,Katsura…
+Dialogue: 0,0:09:09.00,0:09:10.38,dialogue,,0,0,0,,Thank you,
+Dialogue: 0,0:09:10.46,0:09:11.92,dialogue,,0,0,0,,Shinichi.
+Dialogue: 0,0:09:13.67,0:09:14.97,dialogue,,0,0,0,,At least…
+Dialogue: 0,0:09:15.05,0:09:17.85,dialogue,,0,0,0,,At least remember your classmates' names!
+Dialogue: 0,0:09:17.93,0:09:20.35,dialogue,,0,0,0,,No, I'm sorry…
+Dialogue: 0,0:09:24.94,0:09:27.77,dialogue,,0,0,0,,It's almost time.
+Dialogue: 0,0:09:27.86,0:09:29.52,dialogue,,0,0,0,,Excuse me.
+Dialogue: 0,0:09:29.61,0:09:35.82,dialogue,,0,0,0,,I must attend the Kabukicho Healthy Youth\NDevelopment Ordinance Amendment Protest,
+Dialogue: 0,0:09:35.90,0:09:37.53,dialogue,,0,0,0,,so I'll be leaving midway.
+Dialogue: 0,0:09:37.61,0:09:39.12,dialogue,,0,0,0,,Do whatever you want.
+Dialogue: 0,0:09:39.20,0:09:40.49,dialogue,,0,0,0,,Where's Mr. Shinsuke?
+Dialogue: 0,0:09:43.08,0:09:46.12,dialogue,,0,0,0,,That's a very Takasugi-like choice.
+Dialogue: 0,0:09:46.21,0:09:49.92,dialogue,,0,0,0,,"I just want to destroy\Nthe battle itself."
+Dialogue: 0,0:09:50.00,0:09:52.25,dialogue,,0,0,0,,Something like that.
+Dialogue: 0,0:09:52.34,0:09:55.67,dialogue,,0,0,0,,It seems like they've arrived.
+Dialogue: 0,0:10:32.59,0:10:34.96,dialogue,,0,0,0,,Hey… Look, Captain.
+Dialogue: 0,0:10:35.05,0:10:36.97,dialogue,,0,0,0,,I mean, Boss.
+Dialogue: 0,0:10:37.05,0:10:39.05,dialogue,,0,0,0,,Not only isn't Takasugi here,
+Dialogue: 0,0:10:39.13,0:10:41.97,dialogue,,0,0,0,,but there are only four of them.
+Dialogue: 0,0:10:42.05,0:10:43.72,dialogue,,0,0,0,,What should we do about this fight?
+Dialogue: 0,0:10:43.81,0:10:46.27,dialogue,,0,0,0,,If it's 100 against 4,\Nwe can finish them off instantly.
+Dialogue: 0,0:10:48.19,0:10:50.73,dialogue,,0,0,0,,The vibe just died down.
+Dialogue: 0,0:10:50.81,0:10:52.73,dialogue,,0,0,0,,Do whatever you want.
+Dialogue: 0,0:10:52.81,0:10:55.44,dialogue,,0,0,0,,Then let's finish this quickly.
+Dialogue: 0,0:10:59.07,0:11:00.32,dialogue,,0,0,0,,Seriously.
+Dialogue: 0,0:11:00.41,0:11:02.91,dialogue,,0,0,0,,Let's go too.
+Dialogue: 0,0:11:04.70,0:11:07.25,dialogue,,0,0,0,,What can just four people do?
+Dialogue: 0,0:11:11.79,0:11:12.96,dialogue,,0,0,0,,It's not just four people.
+Dialogue: 0,0:11:17.55,0:11:19.34,dialogue,,0,0,0,,The lowest-ranking member\Nof the Takasugi faction,
+Dialogue: 0,0:11:22.59,0:11:26.10,dialogue,,0,0,0,,Three-Headed Dragon Shinpachi, is here!
+Dialogue: 0,0:11:26.35,0:11:27.68,dialogue,,0,0,0,,What do you want to do?
+Dialogue: 0,0:11:27.77,0:11:31.19,dialogue,,0,0,0,,While such reckless bravery is admirable,
+Dialogue: 0,0:11:31.27,0:11:35.36,dialogue,,0,0,0,,it doesn't seem to be enough\Nto change the situation.
+Dialogue: 0,0:11:35.44,0:11:37.48,dialogue,,0,0,0,,It's not just Shinpachi.
+Dialogue: 0,0:11:40.86,0:11:44.62,dialogue,,0,0,0,,Why did you guys, who aren't even\N our comrades, show up just for fun?
+Dialogue: 0,0:11:44.70,0:11:46.08,dialogue,,0,0,0,,We are comrades.
+Dialogue: 0,0:11:46.16,0:11:49.54,dialogue,,0,0,0,,I also want to defeat\Nthat stupid brother of mine one day.
+Dialogue: 0,0:11:49.62,0:11:51.37,dialogue,,0,0,0,,By having a common enemy,
+Dialogue: 0,0:11:51.46,0:11:53.79,dialogue,,0,0,0,,then Frieza's enemy Vegeta is a comrade.
+Dialogue: 0,0:11:53.88,0:11:56.42,dialogue,,0,0,0,,Why don't you just say,\N"The enemy of my enemy is my ally"?
+Dialogue: 0,0:11:56.50,0:11:57.63,dialogue,,0,0,0,,Are you an idiot?
+Dialogue: 0,0:11:57.71,0:11:59.55,dialogue,,0,0,0,,Do you think you two can handle this?
+Dialogue: 0,0:11:59.63,0:12:00.92,dialogue,,0,0,0,,It's not just the two of them.
+Dialogue: 0,0:12:01.84,0:12:04.80,dialogue,,0,0,0,,I've already heard about Takasugi's past.
+Dialogue: 0,0:12:05.68,0:12:06.64,dialogue,,0,0,0,,He is
+Dialogue: 0,0:12:06.72,0:12:09.68,dialogue,,0,0,0,,my "good young master comrade\Nfrom a nice family".
+Dialogue: 0,0:12:09.77,0:12:11.52,dialogue,,0,0,0,,That sounds super sarcastic.
+Dialogue: 0,0:12:12.06,0:12:13.73,dialogue,,0,0,0,,I also heard
+Dialogue: 0,0:12:13.81,0:12:18.44,dialogue,,0,0,0,,that Takasugi once chased\Nthe teacher all over Japan.
+Dialogue: 0,0:12:18.53,0:12:19.90,dialogue,,0,0,0,,So Takasugi and I
+Dialogue: 0,0:12:19.99,0:12:21.99,dialogue,,0,0,0,,are good unemployed comrades!
+Dialogue: 0,0:12:22.07,0:12:24.16,dialogue,,0,0,0,,Don't think that Mr. Shinsuke's like you!
+Dialogue: 0,0:12:24.82,0:12:26.74,dialogue,,0,0,0,,I also heard
+Dialogue: 0,0:12:26.83,0:12:28.33,dialogue,,0,0,0,,that Takasugi and Gin
+Dialogue: 0,0:12:28.41,0:12:31.58,dialogue,,0,0,0,,had an unbreakable bond.
+Dialogue: 0,0:12:31.66,0:12:33.37,dialogue,,0,0,0,,So Takasugi and I
+Dialogue: 0,0:12:33.46,0:12:36.25,dialogue,,0,0,0,,are good comrades who want\Nto be involved with Gin!
+Dialogue: 0,0:12:36.34,0:12:38.88,dialogue,,0,0,0,,That's just your personal desire!
+Dialogue: 0,0:12:48.22,0:12:51.43,dialogue,,0,0,0,,Why are you all showing up\Nlike it's no big deal?
+Dialogue: 0,0:12:51.52,0:12:53.06,dialogue,,0,0,0,,Anyway, we're just
+Dialogue: 0,0:12:53.14,0:12:56.44,dialogue,,0,0,0,,good comrades who went through\Na lot in the old Gintama anime.
+Dialogue: 0,0:12:56.52,0:12:57.69,dialogue,,0,0,0,,That's too vague!
+Dialogue: 0,0:13:00.48,0:13:01.32,dialogue,,0,0,0,,Kondou.
+Dialogue: 0,0:13:01.40,0:13:02.99,dialogue,,0,0,0,,Takasugi isn't here.
+Dialogue: 0,0:13:03.07,0:13:04.91,dialogue,,0,0,0,,Before he shows up,
+Dialogue: 0,0:13:04.99,0:13:07.45,dialogue,,0,0,0,,let's defeat these Yato Tech guys!
+Dialogue: 0,0:13:08.37,0:13:10.79,dialogue,,0,0,0,,Don't be scared.\NWe have the advantage in numbers!
+Dialogue: 0,0:13:10.87,0:13:14.46,dialogue,,0,0,0,,Those who believe they can win by numbers
+Dialogue: 0,0:13:14.54,0:13:16.58,dialogue,,0,0,0,,are usually not that strong.
+Dialogue: 0,0:13:18.00,0:13:19.34,dialogue,,0,0,0,,Katsura.
+Dialogue: 0,0:13:19.42,0:13:22.51,dialogue,,0,0,0,,Are you going to say\Nyou're one of our comrades too?
+Dialogue: 0,0:13:22.59,0:13:24.34,dialogue,,0,0,0,,Comrade?
+Dialogue: 0,0:13:25.05,0:13:28.60,dialogue,,0,0,0,,At this point, I'm not planning\Nto sugarcoat our relationship.
+Dialogue: 0,0:13:32.18,0:13:34.43,dialogue,,0,0,0,,He and I just had an ill-fated bond.
+Dialogue: 0,0:13:36.31,0:13:39.57,dialogue,,0,0,0,,There's no major reason,\Nyet everyone's getting involved.
+Dialogue: 0,0:13:39.65,0:13:41.32,dialogue,,0,0,0,,What exactly do you want?
+Dialogue: 0,0:13:41.40,0:13:43.15,dialogue,,0,0,0,,The reason doesn't matter.
+Dialogue: 0,0:13:44.19,0:13:45.99,dialogue,,0,0,0,,Because we're comrades.
+Dialogue: 0,0:13:46.07,0:13:49.07,dialogue,,0,0,0,,Because we're classmates\Nin Class 3-Z, we must help!
+Dialogue: 0,0:13:49.16,0:13:50.62,dialogue,,0,0,0,,That's all!
+Dialogue: 0,0:13:55.96,0:13:58.29,dialogue,,0,0,0,,Abuto, I'll leave the rest to you.
+Dialogue: 0,0:13:58.38,0:13:59.79,dialogue,,0,0,0,,Are you sure?
+Dialogue: 0,0:13:59.88,0:14:02.96,dialogue,,0,0,0,,It's getting livelier over there.
+Dialogue: 0,0:14:03.96,0:14:06.63,dialogue,,0,0,0,,But it seems like Takasugi\Nwon't be coming.
+Dialogue: 0,0:14:06.72,0:14:08.34,dialogue,,0,0,0,,I'm going home first.
+Dialogue: 0,0:14:19.52,0:14:20.36,dialogue,,0,0,0,,Elizabeth!
+Dialogue: 0,0:14:27.07,0:14:28.36,dialogue,,0,0,0,,Then who was that?
+Dialogue: 0,0:14:30.91,0:14:34.29,dialogue,,0,0,0,,You're so nosy, Zura.
+Dialogue: 0,0:14:34.37,0:14:35.33,dialogue,,0,0,0,,Takasugi.
+Dialogue: 0,0:14:35.41,0:14:36.58,dialogue,,0,0,0,,Mr. Shinsuke.
+Dialogue: 0,0:14:36.91,0:14:37.92,dialogue,,0,0,0,,Takasugi.
+Dialogue: 0,0:14:39.63,0:14:41.79,dialogue,,0,0,0,,Hey, Boss.
+Dialogue: 0,0:14:44.05,0:14:45.46,dialogue,,0,0,0,,You're good.
+Dialogue: 0,0:14:45.55,0:14:48.93,dialogue,,0,0,0,,Come on, why is it just a scratch?
+Dialogue: 0,0:14:49.55,0:14:50.59,dialogue,,0,0,0,,No.
+Dialogue: 0,0:14:50.68,0:14:51.97,dialogue,,0,0,0,,It actually hurts quite a bit.
+Dialogue: 0,0:14:55.27,0:14:56.93,dialogue,,0,0,0,,I'll kill you!
+Dialogue: 0,0:15:01.10,0:15:03.23,dialogue,,0,0,0,,Let's attack too!
+Dialogue: 0,0:15:12.28,0:15:14.41,dialogue,,0,0,0,,So it still started?
+Dialogue: 0,0:15:25.88,0:15:27.67,dialogue,,0,0,0,,You're quite a fighter.
+Dialogue: 0,0:15:28.01,0:15:30.68,dialogue,,0,0,0,,As expected of Gintama's strongest.
+Dialogue: 0,0:15:31.22,0:15:32.64,dialogue,,0,0,0,,You too.
+Dialogue: 0,0:15:32.72,0:15:35.72,dialogue,,0,0,0,,You're making this fight enjoyable.
+Dialogue: 0,0:16:10.17,0:16:11.38,dialogue,,0,0,0,,That's enough.
+Dialogue: 0,0:16:14.30,0:16:15.60,dialogue,,0,0,0,,Mr. Ginpachi.
+Dialogue: 0,0:16:15.68,0:16:16.60,dialogue,,0,0,0,,What?
+Dialogue: 0,0:16:16.68,0:16:17.64,dialogue,,0,0,0,,Mr. Ginpachi.
+Dialogue: 0,0:16:20.56,0:16:23.98,dialogue,,0,0,0,,What are you doing here?
+Dialogue: 0,0:16:24.06,0:16:25.61,dialogue,,0,0,0,,Isn't it obvious?
+Dialogue: 0,0:16:25.69,0:16:27.11,dialogue,,0,0,0,,Students are causing trouble,
+Dialogue: 0,0:16:27.19,0:16:28.65,dialogue,,0,0,0,,so I can only come to give a scolding.
+Dialogue: 0,0:16:28.98,0:16:29.90,dialogue,,0,0,0,,Anyway,
+Dialogue: 0,0:16:29.99,0:16:32.86,dialogue,,0,0,0,,the Martial Arts Tournament is over.
+Dialogue: 0,0:16:32.95,0:16:34.66,dialogue,,0,0,0,,Go, all of you.
+Dialogue: 0,0:16:34.99,0:16:36.99,dialogue,,0,0,0,,Who's leaving?
+Dialogue: 0,0:16:37.08,0:16:39.08,dialogue,,0,0,0,,If you really want me to leave,
+Dialogue: 0,0:16:39.16,0:16:40.87,dialogue,,0,0,0,,then do it by force.
+Dialogue: 0,0:16:41.33,0:16:43.42,dialogue,,0,0,0,,By force?
+Dialogue: 0,0:16:43.50,0:16:46.08,dialogue,,0,0,0,,Yorozuya's Gin can do that.
+Dialogue: 0,0:16:46.17,0:16:49.63,dialogue,,0,0,0,,But we can't just wield\Na wooden sword here.
+Dialogue: 0,0:16:49.71,0:16:50.63,dialogue,,0,0,0,,So,
+Dialogue: 0,0:16:50.71,0:16:52.38,dialogue,,0,0,0,,I can only call the bald teacher.
+Dialogue: 0,0:16:52.59,0:16:54.80,dialogue,,0,0,0,,Who are you calling bald?
+Dialogue: 0,0:16:57.05,0:16:58.18,dialogue,,0,0,0,,Daddy!
+Dialogue: 0,0:16:59.97,0:17:01.06,dialogue,,0,0,0,,Is that homeroom teacher
+Dialogue: 0,0:17:01.14,0:17:03.77,dialogue,,0,0,0,,so angry that he's steaming from his head?
+Dialogue: 0,0:17:03.85,0:17:05.40,dialogue,,0,0,0,,Abuto, you jerk!
+Dialogue: 0,0:17:05.48,0:17:07.44,dialogue,,0,0,0,,Who are you calling bald?
+Dialogue: 0,0:17:07.52,0:17:09.11,dialogue,,0,0,0,,I might not let you graduate!
+Dialogue: 0,0:17:09.19,0:17:11.78,dialogue,,0,0,0,,I didn't say you're bald.\NI just mentioned the steam.
+Dialogue: 0,0:17:13.15,0:17:16.03,dialogue,,0,0,0,,What should I do?\NI don't want to repeat a year.
+Dialogue: 0,0:17:16.82,0:17:18.16,dialogue,,0,0,0,,You're right.
+Dialogue: 0,0:17:18.74,0:17:20.99,dialogue,,0,0,0,,Besides, if I don't go back soon,
+Dialogue: 0,0:17:21.08,0:17:23.37,dialogue,,0,0,0,,I'll be late for "Genius TV Guy".
+Dialogue: 0,0:17:23.46,0:17:26.21,dialogue,,0,0,0,,Didn't I tell you to record it?
+Dialogue: 0,0:17:26.29,0:17:27.67,dialogue,,0,0,0,,I had a lot of fun today.
+Dialogue: 0,0:17:27.75,0:17:28.84,dialogue,,0,0,0,,Let's do it again sometime.
+Dialogue: 0,0:17:38.89,0:17:39.72,dialogue,,0,0,0,,Look.
+Dialogue: 0,0:17:39.81,0:17:42.98,dialogue,,0,0,0,,They left. What do you want to do?
+Dialogue: 0,0:17:43.06,0:17:45.60,dialogue,,0,0,0,,You can't fight without an opponent.
+Dialogue: 0,0:17:48.61,0:17:51.78,dialogue,,0,0,0,,Even so, you still don't want to leave.\NDo you really want to cause trouble?
+Dialogue: 0,0:17:52.44,0:17:55.82,dialogue,,0,0,0,,Why exactly do you want to cause trouble?
+Dialogue: 0,0:17:59.87,0:18:01.29,dialogue,,0,0,0,,The reason?
+Dialogue: 0,0:18:02.20,0:18:05.75,dialogue,,0,0,0,,I didn't expect you\Nto be interested in such a thing.
+Dialogue: 0,0:18:06.29,0:18:08.67,dialogue,,0,0,0,,It doesn't matter to me.
+Dialogue: 0,0:18:08.75,0:18:11.55,dialogue,,0,0,0,,It's just that you're too hard to handle,
+Dialogue: 0,0:18:11.63,0:18:14.30,dialogue,,0,0,0,,causing trouble for the animation crew.
+Dialogue: 0,0:18:14.84,0:18:17.01,dialogue,,0,0,0,,There's no reason.
+Dialogue: 0,0:18:17.09,0:18:18.76,dialogue,,0,0,0,,But Gintoki,
+Dialogue: 0,0:18:19.47,0:18:22.68,dialogue,,0,0,0,,what exactly is fun about being forced
+Dialogue: 0,0:18:22.76,0:18:25.85,dialogue,,0,0,0,,to act in such a school drama for people
+Dialogue: 0,0:18:25.93,0:18:27.81,dialogue,,0,0,0,,who only think about making money?
+Dialogue: 0,0:18:27.90,0:18:29.52,dialogue,,0,0,0,,Is that the point?
+Dialogue: 0,0:18:30.86,0:18:34.11,dialogue,,0,0,0,,It was already over for me at that time.
+Dialogue: 0,0:18:36.03,0:18:37.24,dialogue,,0,0,0,,Yet because
+Dialogue: 0,0:18:37.32,0:18:39.95,dialogue,,0,0,0,,of schemes of ill-intentioned people,
+Dialogue: 0,0:18:40.03,0:18:41.49,dialogue,,0,0,0,,I was forced to live.
+Dialogue: 0,0:18:41.58,0:18:43.79,dialogue,,0,0,0,,And you've become a teacher?
+Dialogue: 0,0:18:44.83,0:18:48.29,dialogue,,0,0,0,,Can you accept that?
+Dialogue: 0,0:18:48.96,0:18:52.84,dialogue,,0,0,0,,Someone who doesn't have many ideas\Nwould probably be fine with it.
+Dialogue: 0,0:18:52.92,0:18:54.00,dialogue,,0,0,0,,But…
+Dialogue: 0,0:18:54.30,0:18:56.92,dialogue,,0,0,0,,We were once manipulated by our teachers.
+Dialogue: 0,0:18:57.01,0:19:00.84,dialogue,,0,0,0,,If you're still going to act\Nlike a half-assed teacher,
+Dialogue: 0,0:19:00.93,0:19:04.14,dialogue,,0,0,0,,then I'll destroy everything!
+Dialogue: 0,0:19:08.23,0:19:09.69,dialogue,,0,0,0,,Destroy everything?
+Dialogue: 0,0:19:09.77,0:19:11.02,dialogue,,0,0,0,,That's fine too.
+Dialogue: 0,0:19:14.44,0:19:17.28,dialogue,,0,0,0,,I've been thinking about it too.
+Dialogue: 0,0:19:17.36,0:19:20.66,dialogue,,0,0,0,,Why do we have to redo it\Nwhen it's already over?
+Dialogue: 0,0:19:20.74,0:19:22.62,dialogue,,0,0,0,,Is it necessary\Nto work so hard to make money
+Dialogue: 0,0:19:22.70,0:19:25.54,dialogue,,0,0,0,,that even the fans are worried?
+Dialogue: 0,0:19:26.16,0:19:27.79,dialogue,,0,0,0,,Be it…
+Dialogue: 0,0:19:27.87,0:19:29.29,dialogue,,0,0,0,,or…
+Dialogue: 0,0:19:29.37,0:19:31.08,dialogue,,0,0,0,,and…
+Dialogue: 0,0:19:31.17,0:19:34.71,dialogue,,0,0,0,,this world is full of things\Nthat are forced to survive
+Dialogue: 0,0:19:34.80,0:19:36.51,dialogue,,0,0,0,,and end up becoming\Nsomething completely different.
+Dialogue: 0,0:19:36.59,0:19:39.01,dialogue,,0,0,0,,No, I have no idea\Nwhich anime you're talking about.
+Dialogue: 0,0:19:39.59,0:19:40.88,dialogue,,0,0,0,,The way I see it,
+Dialogue: 0,0:19:40.97,0:19:43.68,dialogue,,0,0,0,,they all think they're\Ncreating something new.
+Dialogue: 0,0:19:43.76,0:19:46.93,dialogue,,0,0,0,,They don't realize\Nthey're just destroying it.
+Dialogue: 0,0:19:47.93,0:19:48.93,dialogue,,0,0,0,,However,
+Dialogue: 0,0:19:49.85,0:19:51.77,dialogue,,0,0,0,,what's wrong with that?
+Dialogue: 0,0:19:54.15,0:19:57.61,dialogue,,0,0,0,,If someone creates,\Nsomeone else will destroy.
+Dialogue: 0,0:19:57.69,0:20:00.61,dialogue,,0,0,0,,Where there's destruction,\Nthere's creation.
+Dialogue: 0,0:20:01.03,0:20:03.41,dialogue,,0,0,0,,Be it ugly or ostracized,
+Dialogue: 0,0:20:03.49,0:20:08.12,dialogue,,0,0,0,,isn't that what "mutual survival"\Nis all about?
+Dialogue: 0,0:20:09.20,0:20:11.46,dialogue,,0,0,0,,Don't make me laugh.
+Dialogue: 0,0:20:11.54,0:20:14.71,dialogue,,0,0,0,,That's not something\NGintoki Sakata would say.
+Dialogue: 0,0:20:14.79,0:20:16.42,dialogue,,0,0,0,,Nonsense.
+Dialogue: 0,0:20:16.50,0:20:18.26,dialogue,,0,0,0,,Here, I'm the homeroom teacher,
+Dialogue: 0,0:20:18.34,0:20:19.84,dialogue,,0,0,0,,and you're the student.
+Dialogue: 0,0:20:19.92,0:20:21.63,dialogue,,0,0,0,,That's all.
+Dialogue: 0,0:20:23.01,0:20:24.43,dialogue,,0,0,0,,So, Takasugi,
+Dialogue: 0,0:20:25.14,0:20:28.31,dialogue,,0,0,0,,if you want to destroy this world
+Dialogue: 0,0:20:28.39,0:20:30.23,dialogue,,0,0,0,,or yourself,
+Dialogue: 0,0:20:30.31,0:20:32.64,dialogue,,0,0,0,,then I'll rebuild it completely.
+Dialogue: 0,0:20:37.52,0:20:38.61,dialogue,,0,0,0,,Even so,
+Dialogue: 0,0:20:38.69,0:20:40.15,dialogue,,0,0,0,,you won't back down, will you?
+Dialogue: 0,0:20:40.90,0:20:42.86,dialogue,,0,0,0,,So, I'll let you punch me as a memento.
+Dialogue: 0,0:20:43.28,0:20:44.32,dialogue,,0,0,0,,What?
+Dialogue: 0,0:20:44.82,0:20:47.78,dialogue,,0,0,0,,If I can still stand\Nafter taking one punch,
+Dialogue: 0,0:20:47.87,0:20:49.45,dialogue,,0,0,0,,then stop this.
+Dialogue: 0,0:20:50.29,0:20:52.50,dialogue,,0,0,0,,What if you collapse?
+Dialogue: 0,0:20:53.04,0:20:54.96,dialogue,,0,0,0,,Then you can do whatever you want.
+Dialogue: 0,0:20:56.88,0:20:59.71,dialogue,,0,0,0,,Fine, I'll go along with it.
+Dialogue: 0,0:21:06.09,0:21:07.10,dialogue,,0,0,0,,Wait!
+Dialogue: 0,0:21:08.31,0:21:09.35,dialogue,,0,0,0,,- Shinsuke!\N- Mr. Shinsuke!
+Dialogue: 0,0:21:09.43,0:21:11.93,dialogue,,0,0,0,,Wait, I said with a fist.
+Dialogue: 0,0:21:13.89,0:21:15.15,dialogue,,0,0,0,,Mr. Ginpachi!
+Dialogue: 0,0:21:26.16,0:21:27.99,dialogue,,0,0,0,,- Sir!\N- Sir!
+Dialogue: 0,0:21:28.62,0:21:30.74,dialogue,,0,0,0,,Takasugi, what are you doing?
+Dialogue: 0,0:21:30.83,0:21:33.62,dialogue,,0,0,0,,I haven't read "To Love Ru Darkness" yet.
+Dialogue: 0,0:21:33.71,0:21:36.79,dialogue,,0,0,0,,No, "To Love Ru Darkness"\Nis no longer serialized.
+Dialogue: 0,0:21:38.50,0:21:39.88,dialogue,,0,0,0,,Now, I've lost interest.
+Dialogue: 0,0:21:39.96,0:21:42.17,dialogue,,0,0,0,,Hey, Takasugi.
+Dialogue: 0,0:21:42.71,0:21:45.55,dialogue,,0,0,0,,You're the student on duty tomorrow.
+Dialogue: 0,0:21:45.63,0:21:47.64,dialogue,,0,0,0,,Remember to come to school. Don't be late.
+Dialogue: 0,0:21:53.31,0:21:54.77,dialogue,,0,0,0,,Mr. Shinsuke.
+Dialogue: 0,0:22:15.71,0:22:17.50,dialogue,,0,0,0,,A Martial Arts Tournament?
+Dialogue: 0,0:22:17.58,0:22:18.79,dialogue,,0,0,0,,That's what it was.
+Dialogue: 0,0:22:19.21,0:22:20.50,dialogue,,0,0,0,,They just held
+Dialogue: 0,0:22:20.59,0:22:22.88,dialogue,,0,0,0,,a Martial Arts Tournament after school.
+Dialogue: 0,0:22:22.96,0:22:24.76,dialogue,,0,0,0,,It just seems to be a misunderstanding.
+Dialogue: 0,0:22:24.84,0:22:26.26,dialogue,,0,0,0,,How is that possible?
+Dialogue: 0,0:22:26.34,0:22:27.18,dialogue,,0,0,0,,And then?
+Dialogue: 0,0:22:27.26,0:22:29.43,dialogue,,0,0,0,,And here's the champion, Chappa.
+Dialogue: 0,0:22:31.05,0:22:34.39,dialogue,,0,0,0,,I paid the all-you-can-eat buffet price.
+Dialogue: 0,0:22:34.56,0:22:36.23,dialogue,,0,0,0,,I'll leave the rest to you.
+Dialogue: 0,0:22:43.07,0:22:44.07,dialogue,,0,0,0,,Chap…
+Dialogue: 0,0:22:44.78,0:22:46.45,dialogue,,0,0,0,,Chappa.
+Dialogue: 0,0:22:46.53,0:22:49.74,dialogue,,0,0,0,,Who is that?

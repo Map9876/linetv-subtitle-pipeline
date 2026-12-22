@@ -1,0 +1,386 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0,0,0,1
+Style: judul,Noto Sans,60,&H007938E4,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,0,0,0,1
+Style: judul ep1,Noto Sans,70,&H000F0500,&H000000FF,&H00FAF9F1,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,0,0,0,1
+Style: judul ep2,Noto Sans,70,&H00FFFFFF,&H000000FF,&H001E7683,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0,0,0,1
+Style: Copy of dialog,Noto Sans,70,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,4,3,0,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:32.66,0:01:35.16,tanda,,0,0,0,,{\an5\fs100\blur0\bord5\pos(942,450)\c&H8273F7&\3c&HFEFFFC&}Badai Moe
+Dialogue: 0,0:01:54.80,0:01:57.30,tanda,,0,0,0,,{\an5\blur0\fs80\bord5\c&H000201&\3c&HABCEE8&\pos(1428,46)}Tewas saking malunya
+Dialogue: 0,0:02:22.12,0:02:23.87,tanda,,0,0,0,,{\an5\fs120\blur0\bord4\pos(960,342)\c&H2C2D2B&\3c&HFFFFFF&}Lima menit kemudian
+Dialogue: 0,0:03:14.02,0:03:18.05,tanda,,0,0,0,,{\fad(450,0)\an1\fs100\blur0\bord4\c&H2105B9&\3c&HD0D4E5&\pos(90,414)}Matryoshka Mengiler
+Dialogue: 0,0:04:40.15,0:04:41.80,tanda,,0,0,0,,{\fad(500,0)\an5\fs120\blur0\bord2\pos(960,180)\c&H34E9F3&\3c&H000201&}Inilah!
+Dialogue: 0,0:04:41.80,0:04:45.26,tanda,,0,0,0,,{\fad(200,0)\an5\fs100\blur0\bord1\c&H34E9F3&\3c&H000201&\pos(1022,232)}Inilah!
+Dialogue: 0,0:04:41.92,0:04:45.26,tanda,,0,0,0,,{\fad(100,0)\an5\fs120\blur0\bord3\shad2\c&H0E00CA&\move(960,718,960,700)\3c&H000201&}Sushizuka gulung!
+Dialogue: 0,0:06:37.14,0:06:39.00,tanda,,0,0,0,,{\fad(300,300)\an4\fs80\fax-0.45\blur0\bord3\c&H152A68&\3c&H67B8E3&\frz30.79\pos(989.6,326)}\h\hMakam Keluarga Rentaro\h\h
+Dialogue: 0,0:08:26.99,0:08:29.49,tanda,,0,0,0,,{\an5\blur0\fs80\bord5\pos(960,46)}Sebentar lagi, Anjingnya orang kaya akan bilang Minggir sedikit, dong.
+Dialogue: 0,0:08:29.74,0:08:30.74,tanda,,0,0,0,,{\an2\blur0\fs100\bord4\c&H0A0806&\3c&HFFFFFF&\pos(960,824)}Minggir sedikit, dong
+Dialogue: 0,0:08:32.99,0:08:34.74,tanda,,0,0,0,,{\an2\blur0\fs100\bord6\c&HFFFFFF&\3c&H0A0806&\pos(960,874)}Kamu tidak perlu berlebihan begitu
+Dialogue: 10,0:00:00.52,0:00:04.26,dialog,,0,0,0,,Aku sudah tidak bisa menahan diriku lagi...
+Dialogue: 10,0:00:04.26,0:00:05.86,dialog,,0,0,0,,Bu Hahari?
+Dialogue: 10,0:00:06.62,0:00:09.36,dialog,,0,0,0,,Ayo kita pergi ke kamarku.
+Dialogue: 10,0:00:14.66,0:00:16.87,dialog,,0,0,0,,Ah, ah, ah...
+Dialogue: 10,0:00:16.87,0:00:20.87,dialog,,0,0,0,,Bagus, sekarang lepaskan, Dik Rentaro!
+Dialogue: 10,0:00:20.88,0:00:24.25,dialog,,0,0,0,,Saya tidak bisa lebih dari ini, Bu Hahari!
+Dialogue: 10,0:00:24.25,0:00:27.34,dialog,,0,0,0,,Ayo, Dik Rentaro!\NBenar, seperti itu!
+Dialogue: 10,0:00:27.34,0:00:31.26,dialog,,0,0,0,,Aku mohon, Dik Rentaro!\NTeruskan!
+Dialogue: 10,0:00:31.26,0:00:33.96,dialog,,0,0,0,,Bu Hahari!\NSaya tidak bisa!
+Dialogue: 10,0:00:33.96,0:00:34.51,dialog,,0,0,0,,Tidak!
+Dialogue: 10,0:00:42.94,0:00:45.52,dialog,,0,0,0,,Kenapa mereka berdua lama sekali di dapur?
+Dialogue: 10,0:00:46.50,0:00:48.70,dialog,,0,0,0,,"Kamu benar, Abang."
+Dialogue: 10,0:00:48.70,0:00:52.12,dialog,,0,0,0,,"Mereka lama sekali,\Npadahal cuma mengambil air."
+Dialogue: 10,0:00:53.28,0:01:00.76,dialog,,0,0,0,,Ja-Jangan-jangan, Ibunda sedang melakukan\Nhal mesum bersama Rentaro?!
+Dialogue: 10,0:01:00.76,0:01:03.52,dialog,,0,0,0,,Tenanglah, meski dia ibumu,\Nitu terlalu berlebihan...
+Dialogue: 10,0:01:04.72,0:01:05.67,dialog,,0,0,0,,Ibunda!
+Dialogue: 10,0:01:05.67,0:01:08.63,dialog,,0,0,0,,Tidak akan kubiarkan Ibunda colong start!
+Dialogue: 10,0:01:08.63,0:01:11.01,dialog,,0,0,0,,Keperawanan Rentaro milik Kusuri!
+Dialogue: 10,0:01:11.01,0:01:13.34,dialog,,0,0,0,,Bukan perawan, melainkan perja...
+Dialogue: 10,0:01:13.34,0:01:16.84,dialog,,0,0,0,,Bodoh amat!\NLagi pula dia tidak akan tahu maksudnya!
+Dialogue: 10,0:01:18.54,0:01:19.84,dialog,,0,0,0,,Ibunda!
+Dialogue: 10,0:01:21.22,0:01:22.14,dialog,,0,0,0,,Kalian semua?!
+Dialogue: 10,0:01:27.40,0:01:30.40,dialog,,0,0,0,,Dik Rentaro adalah makhluk terimut di dunia ini!
+Dialogue: 10,0:01:32.66,0:01:35.16,dialog,,0,0,0,,Pacarku "cross-dress"?!
+Dialogue: 10,0:01:35.16,0:01:38.54,dialog,,0,0,0,,Ibunda!\NAku bersyukur telah menjadi putrimu!
+Dialogue: 10,0:01:38.54,0:01:41.08,dialog,,0,0,0,,Kusuri mohon untuk memanggil Anda,\NKakak Hahari!
+Dialogue: 10,0:01:41.08,0:01:42.50,dialog,,0,0,0,,Aku akan mengikutimu selamanya.
+Dialogue: 10,0:01:42.50,0:01:44.54,dialog,,0,0,0,,Orang yang telah mencetak sejarah.
+Dialogue: 10,0:01:44.54,0:01:46.54,dialog,,0,0,0,,"Anda adalah tuanku nan agung."
+Dialogue: 10,0:01:47.10,0:01:48.36,dialog,,0,0,0,,Tidak!
+Dialogue: 10,0:01:48.36,0:01:50.81,dialog,,0,0,0,,Mereka melihatku dalam penampilan ini!
+Dialogue: 10,0:01:51.58,0:01:53.51,dialog,,0,0,0,,Dik Rentaro!
+Dialogue: 10,0:01:55.24,0:01:56.06,dialog,,0,0,0,,Rentaro?!
+Dialogue: 10,0:01:56.06,0:01:57.30,dialog,,0,0,0,,Tewas karena malu?!
+Dialogue: 10,0:01:57.30,0:01:58.58,dialog,,0,0,0,,Rentaro!
+Dialogue: 10,0:01:58.58,0:02:00.60,dialog,,0,0,0,,"Ini bohong, bukan?"
+Dialogue: 10,0:02:00.60,0:02:04.74,dialog,,0,0,0,,Kamu tadi sudah berjanji untuk\Nmenghabiskan hidupmu bersamaku, 'kan?!
+Dialogue: 10,0:02:04.74,0:02:09.06,dialog,,0,0,0,,Ini tidak mungkin, Dik Rentaro...
+Dialogue: 10,0:02:12.49,0:02:16.44,dialog,,0,0,0,,Jangan khawatir, kita pasti bisa\Nmembuat Dik Rentaro sadar.
+Dialogue: 10,0:02:17.48,0:02:19.74,dialog,,0,0,0,,Nano, aku minta bantuanmu!
+Dialogue: 10,0:02:23.87,0:02:26.13,dialog,,0,0,0,,Maaf membuat kalian menunggu!
+Dialogue: 10,0:02:26.13,0:02:29.88,dialog,,0,0,0,,Aku membawa seorang pangeran\Nuntuk membangunkan tuan putri dari tidurnya!
+Dialogue: 10,0:02:35.38,0:02:37.16,dialog,,0,0,0,,Dia keren sekali!
+Dialogue: 10,0:02:37.16,0:02:39.02,dialog,,0,0,0,,- Kusuri ingin menciummu!\N- "Kesatriaku!"
+Dialogue: 10,0:02:39.02,0:02:43.35,dialog,,0,0,0,,Begitu, ya? Yang bisa membangunkan tuan putri\Ndari tidurnya adalah ciuman dari pangeran.
+Dialogue: 10,0:02:43.35,0:02:45.14,dialog,,0,0,0,,Sekarang bukan waktunya menikmati ini!
+Dialogue: 10,0:03:02.75,0:03:04.86,dialog,,0,0,0,,Sungguh pemandangan yang begitu suci!
+Dialogue: 10,0:03:04.86,0:03:08.42,dialog,,0,0,0,,Air liur Ibunda keluar, lo,\Njangan jorok begitu.
+Dialogue: 10,0:03:08.42,0:03:10.82,dialog,,0,0,0,,Kamu juga.
+Dialogue: 10,0:03:10.82,0:03:12.42,dialog,,0,0,0,,"Kisanak juga sama."
+Dialogue: 10,0:03:12.42,0:03:13.92,dialog,,0,0,0,,Shizuka juga.
+Dialogue: 10,0:03:13.92,0:03:15.22,dialog,,0,0,0,,Nano?
+Dialogue: 10,0:03:15.22,0:03:18.05,dialog,,0,0,0,,Dunia ini sudah tidak masuk akal\Nkarena kamu bisa sadar dengan cara ini.
+Dialogue: 10,0:03:18.05,0:03:19.43,dialog,,0,0,0,,Sudahlah!
+Dialogue: 10,0:03:19.43,0:03:21.93,dialog,,0,0,0,,Aku akan pergi dulu untuk mandi!
+Dialogue: 10,0:03:23.00,0:03:24.14,dialog,,0,0,0,,Dia mengambek.
+Dialogue: 10,0:03:24.14,0:03:25.18,dialog,,0,0,0,,Imutnya.
+Dialogue: 10,0:03:25.18,0:03:26.72,dialog,,0,0,0,,Hakari.
+Dialogue: 10,0:03:26.72,0:03:28.26,dialog,,0,0,0,,Baik, Ibunda.
+Dialogue: 10,0:03:30.70,0:03:32.44,dialog,,0,0,0,,Saya sudah membawanya.
+Dialogue: 10,0:03:32.44,0:03:34.12,dialog,,0,0,0,,Terima kasih.
+Dialogue: 10,0:03:34.12,0:03:36.34,dialog,,0,0,0,,Apa yang akan kalian lakukan?
+Dialogue: 10,0:03:37.18,0:03:39.07,dialog,,0,0,0,,Pakai tanya.
+Dialogue: 10,0:03:39.07,0:03:42.12,dialog,,0,0,0,,- Ini waktunya untuk mengintip.\N- Ini waktunya untuk mengintip, 'kan?
+Dialogue: 10,0:03:42.12,0:03:44.45,dialog,,0,0,0,,Dasar ibu dan anak mesum!
+Dialogue: 10,0:03:44.45,0:03:47.74,dialog,,0,0,0,,Kenapa kalian ingin mengintip?!\NApa kalian bodoh?!
+Dialogue: 10,0:03:47.74,0:03:48.96,dialog,,0,0,0,,Kusuri...
+Dialogue: 10,0:03:49.75,0:03:51.92,dialog,,0,0,0,,belum pernah melihat titit!
+Dialogue: 10,0:03:51.92,0:03:54.54,dialog,,0,0,0,,Kusuri ingin melihat titit Rentaro!
+Dialogue: 10,0:03:54.54,0:03:55.21,dialog,,0,0,0,,Titit?!
+Dialogue: 10,0:03:55.21,0:03:57.28,dialog,,0,0,0,,Untuk mempersiapkan malam pertama,
+Dialogue: 10,0:03:57.28,0:04:00.59,dialog,,0,0,0,,menganalisis tubuh pasangan\Nadalah cara yang efisien.
+Dialogue: 10,0:04:00.59,0:04:04.28,dialog,,0,0,0,,Kira-kira bagian tubuh mana\Nyang Rentaro bersihkan terlebih dahulu, ya?
+Dialogue: 10,0:04:04.28,0:04:07.00,dialog,,0,0,0,,Pasti bagian ini dan itu, kan?
+Dialogue: 10,0:04:07.00,0:04:09.60,dialog,,0,0,0,,Aku ikut, hanya karena\Ntidak ingin ditinggal duluan!
+Dialogue: 10,0:04:09.60,0:04:12.54,dialog,,0,0,0,,Bukan berarti\Naku tertarik dengan tubuhnya, ya!
+Dialogue: 10,0:04:12.54,0:04:14.73,dialog,,0,0,0,,Saking mudahnya dihasut,\Nmalah bikin khawatir.
+Dialogue: 10,0:04:14.73,0:04:16.03,dialog,,0,0,0,,"Berhenti!"
+Dialogue: 10,0:04:16.50,0:04:22.24,dialog,,0,0,0,,"Apakah kalian tidak berpikir\Nkalau ini bisa mengecewakan tuanmu?!"
+Dialogue: 10,0:04:25.74,0:04:29.36,dialog,,0,0,0,,Secara logika, selama tidak ketahuan,\Ntidak akan ada korban.
+Dialogue: 10,0:04:29.36,0:04:31.48,dialog,,0,0,0,,"Tapi, tapi..."
+Dialogue: 10,0:04:31.48,0:04:34.08,dialog,,0,0,0,,Kita tidak boleh menodai\NDik Shizuka dengan dosa.
+Dialogue: 10,0:04:34.08,0:04:34.92,dialog,,0,0,0,,Hakari.
+Dialogue: 10,0:04:34.92,0:04:36.42,dialog,,0,0,0,,Baik, Ibunda!
+Dialogue: 10,0:04:45.26,0:04:47.82,dialog,,0,0,0,,Tolong tunggu di sini, ya.
+Dialogue: 10,0:04:47.82,0:04:49.77,dialog,,0,0,0,,Kami akan kembali dengan foto...
+Dialogue: 10,0:04:49.77,0:04:52.77,dialog,,0,0,0,,dengan beberapa oleh-oleh!
+Dialogue: 10,0:05:01.74,0:05:03.99,dialog,,0,0,0,,Karena ini Hakari dan Hahari,
+Dialogue: 10,0:05:03.99,0:05:08.66,dialog,,0,0,0,,mereka akan mencoba mengintip atau masuk\Ndengan alasan ingin membersihkan punggungku.
+Dialogue: 10,0:05:08.66,0:05:11.00,dialog,,0,0,0,,Aku harus menutupi belalaiku dengan handuk.
+Dialogue: 10,0:05:11.00,0:05:14.12,dialog,,0,0,0,,Tidak boleh ada hal yang\Ntidak senonoh terjadi di sini!
+Dialogue: 10,0:05:14.12,0:05:15.79,dialog,,0,0,0,,Dia sudah mengetahuinya.
+Dialogue: 10,0:05:17.79,0:05:21.26,dialog,,0,0,0,,Terus, terus, berhenti!
+Dialogue: 10,0:05:27.08,0:05:30.27,dialog,,0,0,0,,Uap air membuat keruh dan buram,\Nenggak kelihatan.
+Dialogue: 10,0:05:36.15,0:05:38.15,dialog,,0,0,0,,Gawat, ketahuan!
+Dialogue: 10,0:05:38.15,0:05:39.65,dialog,,0,0,0,,Tarik dia kembali!
+Dialogue: 10,0:05:41.64,0:05:43.53,dialog,,0,0,0,,Itu tadi cuma imajinasiku saja, 'kan?!
+Dialogue: 10,0:05:55.29,0:05:57.84,dialog,,0,0,0,,Ayo cepat selesaikan, dan pergi dari sini!
+Dialogue: 10,0:06:08.43,0:06:11.60,dialog,,0,0,0,,Gawat, aku benar-benar\Ntidak bisa lepas dari sini.
+Dialogue: 10,0:06:11.60,0:06:13.35,dialog,,0,0,0,,Kalau begini terus...
+Dialogue: 10,0:06:16.56,0:06:21.40,dialog,,0,0,0,,Telanjang di depan para kekasihku,\Naku adalah pacar yang tidak senonoh!
+Dialogue: 10,0:06:21.40,0:06:23.78,dialog,,0,0,0,,Eksekusi diriku dengan\Ndiseret mengelilingi kota!
+Dialogue: 10,0:06:23.78,0:06:25.24,dialog,,0,0,0,,Eksekusi?
+Dialogue: 10,0:06:25.24,0:06:26.28,dialog,,0,0,0,,Rentaro!
+Dialogue: 10,0:06:26.28,0:06:30.24,dialog,,0,0,0,,Kita membuat Rentaro\Nmerasa bersalah karena nafsu kita...
+Dialogue: 10,0:06:30.24,0:06:32.04,dialog,,0,0,0,,Dosa kita sangatlah berat!
+Dialogue: 10,0:06:32.04,0:06:34.54,dialog,,0,0,0,,Eksekusi kami dengan\Ndiseret mengelilingi kota!
+Dialogue: 10,0:06:34.54,0:06:37.04,dialog,,0,0,0,,Eksekusi?
+Dialogue: 10,0:06:39.22,0:06:41.34,dialog,,0,0,0,,Aku tidak mau hal itu terjadi!
+Dialogue: 10,0:06:41.34,0:06:44.04,dialog,,0,0,0,,Hanya aku yang bisa mencegah hal itu terjadi!
+Dialogue: 10,0:06:44.04,0:06:46.84,dialog,,0,0,0,,Aku harus lepas dari sini!
+Dialogue: 10,0:07:01.41,0:07:02.74,dialog,,0,0,0,,Loteng?
+Dialogue: 10,0:07:02.74,0:07:04.86,dialog,,0,0,0,,Benar, ini adalah rute kedua.
+Dialogue: 10,0:07:06.96,0:07:09.62,dialog,,0,0,0,,Kita bisa pergi ke kamar mandi dari sini.
+Dialogue: 10,0:07:09.62,0:07:11.92,dialog,,0,0,0,,Jadi kita akan mengintip lewat loteng?
+Dialogue: 10,0:07:11.92,0:07:14.38,dialog,,0,0,0,,Tidak akan ada uap air,\Ntingkat keberhasilannya tinggi.
+Dialogue: 10,0:07:15.62,0:07:17.62,dialog,,0,0,0,,Selamat menikmati.
+Dialogue: 10,0:07:23.63,0:07:25.88,dialog,,0,0,0,,Tidak ada tikus di sini, 'kan?
+Dialogue: 10,0:07:25.88,0:07:29.76,dialog,,0,0,0,,Jangan khawatir, pembantu kami\Nselalu sempurna dalam bersih-bersih.
+Dialogue: 10,0:07:32.85,0:07:35.06,dialog,,0,0,0,,- Aku merasakan tikus lewat tadi!\N- Ada apa, Dik Karane?
+Dialogue: 10,0:07:35.06,0:07:37.68,dialog,,0,0,0,,Sudah dibilang,\Ntidak ada tikus di rumah kami...!
+Dialogue: 10,0:07:38.60,0:07:40.31,dialog,,0,0,0,,Ada apa dengan kalian berdua?
+Dialogue: 10,0:07:41.06,0:07:42.58,dialog,,0,0,0,,Sesuatu yang berbulu baru saja lewat!
+Dialogue: 10,0:07:42.58,0:07:45.24,dialog,,0,0,0,,Ke mana tikus itu pergi?!
+Dialogue: 10,0:07:45.24,0:07:46.82,dialog,,0,0,0,,Ia ada di leherku!
+Dialogue: 10,0:07:46.82,0:07:49.02,dialog,,0,0,0,,Waktunya menggunakan obat beracun!
+Dialogue: 10,0:07:49.02,0:07:50.99,dialog,,0,0,0,,Hentikan Dik Kusuri,\Nkamu akan membunuh kita semua!
+Dialogue: 10,0:07:50.99,0:07:54.75,dialog,,0,0,0,,Pi sama dengan 3,14159265...
+Dialogue: 10,0:07:56.32,0:07:59.75,dialog,,0,0,0,,Ampuni aku!\NAmpuni aku!
+Dialogue: 10,0:08:07.38,0:08:10.51,dialog,,0,0,0,,Aku harus berani demi mereka semuanya!
+Dialogue: 10,0:08:11.02,0:08:15.14,dialog,,0,0,0,,Aku akan turun menggelinding\Ndalam hitungan ketiga.
+Dialogue: 10,0:08:15.14,0:08:17.14,dialog,,0,0,0,,Satu, dua...
+Dialogue: 10,0:08:19.65,0:08:23.73,dialog,,0,0,0,,Aku merasa jantungku akan meledak.
+Dialogue: 10,0:08:24.48,0:08:26.99,dialog,,0,0,0,,Aku butuh lebih banyak waktu\Nuntuk mempersiapkan diriku...
+Dialogue: 10,0:08:26.99,0:08:29.49,dialog,,0,0,0,,Aku akan lakukan setelah hitungan ke tiga puluh!
+Dialogue: 10,0:09:04.80,0:09:07.02,dialog,,0,0,0,,Shizuka?!
+Dialogue: 10,0:09:09.70,0:09:13.62,dialog,,0,0,0,,Apa kamu baik-baik saja?!\NKenapa kamu ada di sini?
+Dialogue: 10,0:09:23.54,0:09:25.00,dialog,,0,0,0,,Shizuka?!
+Dialogue: 10,0:09:25.00,0:09:27.62,dialog,,0,0,0,,Aku harus segera memberinya kompres dingin!
+Dialogue: 10,0:09:27.62,0:09:31.62,dialog,,0,0,0,,Jadi ini ulahmu, kucing orang kaya!
+Dialogue: 10,0:09:31.62,0:09:33.04,dialog,,0,0,0,,Rentaro?!
+Dialogue: 10,0:09:33.51,0:09:36.10,dialog,,0,0,0,,Apa yang kalian lakukan di sini?
+Dialogue: 10,0:09:36.10,0:09:40.02,dialog,,0,0,0,,Kami hanya bermain petak umpet.
+Dialogue: 10,0:09:40.02,0:09:43.12,dialog,,0,0,0,,Kami bersembunyi di loteng.
+Dialogue: 10,0:09:43.12,0:09:45.50,dialog,,0,0,0,,Bersembunyi di tempat gelap itu efisien.
+Dialogue: 10,0:09:45.50,0:09:47.27,dialog,,0,0,0,,Kusuri suka bermain petak umpet!
+Dialogue: 10,0:09:47.27,0:09:50.99,dialog,,0,0,0,,Benar, kami hanya main petak umpet.
+Dialogue: 10,0:09:50.99,0:09:55.12,dialog,,0,0,0,,Kami tidak sedang mencoba untuk\Nmengintipmu saat mandi, ya!
+Dialogue: 10,0:09:57.74,0:10:00.50,dialog,,0,0,0,,Meski mengintip dari jarak\Nseratus langkah itu tidak masalah...
+Dialogue: 10,0:10:00.50,0:10:06.38,dialog,,0,0,0,,Dan dengan demikian, ibu dan anak mesum\Nbeserta pengikutnya pun terkena ceramah.
+Dialogue: 10,0:10:06.38,0:10:08.50,dialog,,0,0,0,,Anak baik tidak boleh mengintip, ya!
+Dialogue: 10,0:10:08.92,0:10:11.40,dialog,,0,0,0,,"Aku menyukai jerapah."
+Dialogue: 10,0:10:11.40,0:10:16.01,dialog,,0,0,0,,"Tapi aku lebih menyukai gajah."
+Dialogue: 10,0:10:16.88,0:10:19.14,dialog,,0,0,0,,Giliran Anda, Bu Hahari.
+Dialogue: 10,0:10:19.14,0:10:20.02,dialog,,0,0,0,,Baik.
+Dialogue: 10,0:10:22.30,0:10:23.76,dialog,,0,0,0,,Maaf.
+Dialogue: 10,0:10:23.76,0:10:24.77,dialog,,0,0,0,,Tidak apa-apa.
+Dialogue: 10,0:10:24.77,0:10:27.72,dialog,,0,0,0,,Kalian berdua, berhenti bertingkah\Nseperti di anime komedi romantis.
+Dialogue: 10,0:10:27.72,0:10:31.28,dialog,,0,0,0,,Tidak, kita memang harus bertingkah layaknya\Nanime komedi romantis pada umumnya.
+Dialogue: 10,0:10:32.22,0:10:34.84,dialog,,0,0,0,,Astaga, malunya diriku.
+Dialogue: 10,0:10:36.84,0:10:38.25,dialog,,0,0,0,,Ibunda?
+Dialogue: 10,0:10:40.04,0:10:41.79,dialog,,0,0,0,,Maaf, ya.
+Dialogue: 10,0:10:41.79,0:10:44.28,dialog,,0,0,0,,Aku baru saja ingat kalau masih ada urusan.
+Dialogue: 10,0:10:44.28,0:10:47.79,dialog,,0,0,0,,Nikmati permainan kartunya.
+Dialogue: 10,0:10:57.34,0:11:00.64,dialog,,0,0,0,,Aku ke sini karena khawatir\Ndengan keadaan Bu Hahari tadi...
+Dialogue: 10,0:11:00.64,0:11:03.48,dialog,,0,0,0,,Tapi rumah ini besar sekali,\Naku tidak tahu harus mencari ke mana.
+Dialogue: 10,0:11:05.28,0:11:06.77,dialog,,0,0,0,,Aroma dupa?
+Dialogue: 10,0:11:17.28,0:11:18.53,dialog,,0,0,0,,Bukankah itu...
+Dialogue: 10,0:11:19.41,0:11:22.29,dialog,,0,0,0,,Aku sebaiknya tidak mengganggunya.
+Dialogue: 10,0:11:27.04,0:11:28.04,dialog,,0,0,0,,Tidak.
+Dialogue: 10,0:11:31.36,0:11:33.55,dialog,,0,0,0,,Dik Rentaro?
+Dialogue: 10,0:11:33.55,0:11:38.05,dialog,,0,0,0,,Apa Anda tidak keberatan\Njika saya memberikan doa juga?
+Dialogue: 10,0:11:38.05,0:11:40.80,dialog,,0,0,0,,Eh? Siapa dia?
+Dialogue: 10,0:11:40.80,0:11:44.12,dialog,,0,0,0,,Anak SMP?
+Dialogue: 10,0:11:44.12,0:11:46.81,dialog,,0,0,0,,Dia mantan kekasihku.
+Dialogue: 10,0:11:46.81,0:11:49.16,dialog,,0,0,0,,Dan juga ayah dari Hakari.
+Dialogue: 10,0:11:49.16,0:11:51.30,dialog,,0,0,0,,Ayah?!
+Dialogue: 10,0:11:52.32,0:11:55.90,dialog,,0,0,0,,Maafkan saya karena sudah salah paham.
+Dialogue: 10,0:12:03.20,0:12:05.95,dialog,,0,0,0,,Apa Anda tidak keberatan\Njika saya menanyakan sesuatu?
+Dialogue: 10,0:12:06.79,0:12:10.81,dialog,,0,0,0,,Anda bilang kalau Anda menyesal\Nkarena berakhir sendirian.
+Dialogue: 10,0:12:11.21,0:12:15.32,dialog,,0,0,0,,Saya berpikir pasti banyak pria\Nyang tertarik dengan Anda.
+Dialogue: 10,0:12:15.32,0:12:20.39,dialog,,0,0,0,,Tapi kenapa Anda memilih untuk tetap sendiri?
+Dialogue: 10,0:12:21.06,0:12:22.97,dialog,,0,0,0,,Soal itu...
+Dialogue: 10,0:12:22.97,0:12:25.26,dialog,,0,0,0,,Aku tidak bisa memberitahumu.
+Dialogue: 10,0:12:26.20,0:12:31.70,dialog,,0,0,0,,Saya mohon, meski saya hanya anak SMA,\Ntapi saya kekasih Anda sekarang.
+Dialogue: 10,0:12:32.04,0:12:34.57,dialog,,0,0,0,,Mari kita melaluinya bersama!
+Dialogue: 10,0:12:45.41,0:12:47.00,dialog,,0,0,0,,Aku...
+Dialogue: 10,0:12:49.62,0:12:53.13,dialog,,0,0,0,,Aku masih tidak bisa melupakannya.
+Dialogue: 10,0:12:53.13,0:12:56.26,dialog,,0,0,0,,Bahkan setelah dia meninggal,
+Dialogue: 10,0:12:56.26,0:12:59.13,dialog,,0,0,0,,aku masih mencintainya dari lubuk hatiku.
+Dialogue: 10,0:12:59.13,0:13:02.39,dialog,,0,0,0,,Aku tidak punya hak untuk mencintai pria lain!
+Dialogue: 10,0:13:02.39,0:13:05.76,dialog,,0,0,0,,Meski begitu, aku berakhir jatuh cinta padamu!
+Dialogue: 10,0:13:05.76,0:13:08.14,dialog,,0,0,0,,Dia tidak akan mungkin bisa memaafkanku!
+Dialogue: 10,0:13:08.70,0:13:10.89,dialog,,0,0,0,,Kenapa Anda harus melupakannya?!
+Dialogue: 10,0:13:11.25,0:13:13.24,dialog,,0,0,0,,Mencintai saya dan juga ayah Hakari,
+Dialogue: 10,0:13:13.24,0:13:17.65,dialog,,0,0,0,,memang siapa yang membuat peraturan\Nkalau tidak boleh mencintai dua orang sekaligus?
+Dialogue: 10,0:13:17.65,0:13:22.38,dialog,,0,0,0,,Dan siapa bilang kalau mencintai dua orang\Nberarti salah satunya adalah bohong?
+Dialogue: 10,0:13:22.38,0:13:26.41,dialog,,0,0,0,,Apa pun yang orang lain bilang,\Njika saya merasakan ketulusan cinta Anda,
+Dialogue: 10,0:13:26.41,0:13:28.74,dialog,,0,0,0,,maka itu adalah cinta yang sesungguhnya!
+Dialogue: 10,0:13:30.74,0:13:33.91,dialog,,0,0,0,,Merasakan ketulusan cinta?
+Dialogue: 10,0:13:34.42,0:13:39.55,dialog,,0,0,0,,Yang bisa dilakukan oleh orang yang mencintai\Nadalah mencintai dengan sepenuh hati,
+Dialogue: 10,0:13:39.55,0:13:43.94,dialog,,0,0,0,,sehingga mereka percaya\Nbahwa itu adalah perasaan yang tulus.
+Dialogue: 10,0:13:47.93,0:13:52.40,dialog,,0,0,0,,Jika Anda merasa bahwa perasaan saya\Nadalah bohong, tolong katakan pada saya.
+Dialogue: 10,0:13:52.40,0:13:57.19,dialog,,0,0,0,,Saya berjanji akan jujur dan memberi tahu Anda\Njika saya merasakan hal yang sama.
+Dialogue: 10,0:13:57.19,0:14:00.19,dialog,,0,0,0,,Jadi jangan takut untuk mencintai saya.
+Dialogue: 10,0:14:00.84,0:14:02.74,dialog,,0,0,0,,Dik Rentaro!
+Dialogue: 10,0:14:02.74,0:14:05.12,dialog,,0,0,0,,Aku benar-benar mencintaimu!
+Dialogue: 10,0:14:05.12,0:14:08.18,dialog,,0,0,0,,Aku mencintaimu!
+Dialogue: 10,0:14:08.18,0:14:11.45,dialog,,0,0,0,,Saya juga mencintai Anda, Bu Hahari!
+Dialogue: 10,0:14:12.20,0:14:14.46,dialog,,0,0,0,,Dik Rentaro...
+Dialogue: 10,0:14:14.46,0:14:20.10,dialog,,0,0,0,,Apa kamu mau menciumku?
+Dialogue: 10,0:14:21.72,0:14:23.22,dialog,,0,0,0,,Dia bilang...
+Dialogue: 10,0:14:24.46,0:14:29.22,dialog,,0,0,0,,Aku tidak bisa membuatmu bahagia\Nuntuk seumur hidupmu.
+Dialogue: 10,0:14:29.22,0:14:33.35,dialog,,0,0,0,,Jadi tolong simpan ciuman pertamamu,
+Dialogue: 10,0:14:33.35,0:14:38.40,dialog,,0,0,0,,untuk seseorang yang telah bersumpah\Nuntuk tidak membiarkanmu sendirian lagi.
+Dialogue: 10,0:14:38.40,0:14:42.15,dialog,,0,0,0,,Pada akhirnya, kami tidak pernah berciuman.
+Dialogue: 10,0:14:42.15,0:14:46.66,dialog,,0,0,0,,Maaf, karena terbawa suasana,\Naku jadi membicarakan hal ini.
+Dialogue: 10,0:14:46.66,0:14:49.72,dialog,,0,0,0,,Jangan khawatirkan itu.
+Dialogue: 10,0:14:49.72,0:14:53.04,dialog,,0,0,0,,Ayo kita kembali ke tempat mereka...
+Dialogue: 10,0:15:36.08,0:15:38.00,dialog,,0,0,0,,Benar, 'kan?!
+Dialogue: 10,0:15:38.00,0:15:41.64,dialog,,0,0,0,,Aku tahu kalau kamu akan melakukannya,\Ndasar dedemit mesum natural!
+Dialogue: 10,0:15:41.64,0:15:45.28,dialog,,0,0,0,,Apa rencanamu kali ini?\NCiuman? Atau yang lain?
+Dialogue: 10,0:15:45.28,0:15:48.51,dialog,,0,0,0,,Apa pun itu, aku tidak akan membiarkanmu!
+Dialogue: 10,0:15:50.22,0:15:52.18,dialog,,0,0,0,,Hakari, ada apa?
+Dialogue: 10,0:15:53.34,0:15:57.08,dialog,,0,0,0,,Maaf sudah membangunkanmu.
+Dialogue: 10,0:15:57.08,0:16:01.02,dialog,,0,0,0,,Aku hanya ingin tidur di sampingmu.
+Dialogue: 10,0:16:02.40,0:16:04.72,dialog,,0,0,0,,Tapi ini sudah larut.
+Dialogue: 10,0:16:04.72,0:16:06.78,dialog,,0,0,0,,Pasti kamu sangat mengantuk, 'kan?
+Dialogue: 10,0:16:06.78,0:16:08.40,dialog,,0,0,0,,Ini karena...
+Dialogue: 10,0:16:09.28,0:16:15.14,dialog,,0,0,0,,Ini karena aku benar-benar berpikir\Nkalau kita tidak akan bisa bersama lagi.
+Dialogue: 10,0:16:17.14,0:16:18.54,dialog,,0,0,0,,Hakari.
+Dialogue: 10,0:16:22.76,0:16:25.80,dialog,,0,0,0,,Jangan khawatir, aku ada di sini.
+Dialogue: 10,0:16:26.82,0:16:28.80,dialog,,0,0,0,,Rentaro.
+Dialogue: 10,0:16:31.60,0:16:35.80,dialog,,0,0,0,,Bolehkan aku minta dipeluk sampai pagi?
+Dialogue: 10,0:16:35.80,0:16:37.30,dialog,,0,0,0,,Tentu saja.
+Dialogue: 10,0:16:40.20,0:16:43.69,dialog,,0,0,0,,Hanya hari ini saja.
+Dialogue: 10,0:16:52.87,0:16:55.20,dialog,,0,0,0,,Hakari?
+Dialogue: 10,0:16:56.45,0:17:02.48,dialog,,0,0,0,,Rentaro...
+Dialogue: 10,0:17:02.48,0:17:04.96,dialog,,0,0,0,,Mereka sangat akrab, bahkan saat sedang tidur.
+Dialogue: 10,0:17:09.47,0:17:12.04,dialog,,0,0,0,,Karena terbangun,\Njadi ingin ke kamar kecil...
+Dialogue: 10,0:17:23.52,0:17:26.36,dialog,,0,0,0,,Ayah Hakari?
+Dialogue: 10,0:17:26.36,0:17:29.58,dialog,,0,0,0,,Halo, Aijo Rentaro.
+Dialogue: 10,0:17:30.45,0:17:34.62,dialog,,0,0,0,,Beraninya kamu merebut\NHahari dan Hakari yang kucintai!
+Dialogue: 10,0:17:34.62,0:17:38.50,dialog,,0,0,0,,Ada banyak hal\Nyang ingin aku katakan padamu!
+Dialogue: 10,0:17:38.50,0:17:42.12,dialog,,0,0,0,,Kebetulan sekali, saya juga ingin\Nmengatakan sesuatu pada Ayah.
+Dialogue: 10,0:17:42.12,0:17:44.88,dialog,,0,0,0,,Kamu tidak punya hak\Nuntuk memanggilku ayah!
+Dialogue: 10,0:17:44.88,0:17:48.38,dialog,,0,0,0,,Kamu tidak takut padaku?
+Dialogue: 10,0:17:48.38,0:17:54.09,dialog,,0,0,0,,Padahal kamu ketakutan dan mengira\Npara gadis yang mengintipmu adalah hantu tadi.
+Dialogue: 10,0:17:54.09,0:17:57.10,dialog,,0,0,0,,Tidak, hantu memang menakutkan.
+Dialogue: 10,0:17:57.10,0:18:00.70,dialog,,0,0,0,,Tapi Anda memiliki hubungan darah\Ndengan Hakari.
+Dialogue: 10,0:18:00.70,0:18:04.50,dialog,,0,0,0,,Serta, saya mengerti kalau Anda adalah\Norang yang baik hati dan ramah,
+Dialogue: 10,0:18:04.50,0:18:08.11,dialog,,0,0,0,,setelah melihat bagaimana\NBu Hahari menyayangi Anda.
+Dialogue: 10,0:18:12.49,0:18:14.26,dialog,,0,0,0,,Membosankan.
+Dialogue: 10,0:18:14.26,0:18:17.62,dialog,,0,0,0,,Padahal aku berpikir\Nuntuk mengutukmu sampai mati
+Dialogue: 10,0:18:17.62,0:18:20.25,dialog,,0,0,0,,jika kamu tidak bisa membahagiakan mereka.
+Dialogue: 10,0:18:21.04,0:18:24.94,dialog,,0,0,0,,Anda tidak perlu melakukan itu,\Nsaya akan mengerahkan segalanya
+Dialogue: 10,0:18:24.94,0:18:27.25,dialog,,0,0,0,,demi kebahagiaan mereka.
+Dialogue: 10,0:18:28.00,0:18:29.82,dialog,,0,0,0,,Aku juga yakin.
+Dialogue: 10,0:18:29.82,0:18:33.72,dialog,,0,0,0,,Aku telah memperhatikan mereka\Nselama 16 tahun,
+Dialogue: 10,0:18:33.72,0:18:37.26,dialog,,0,0,0,,meski banyak pria yang mengejar mereka,
+Dialogue: 10,0:18:37.26,0:18:41.02,dialog,,0,0,0,,ini adalah kali pertama aku melihat\Npria setulus dirimu.
+Dialogue: 10,0:18:41.02,0:18:43.34,dialog,,0,0,0,,Terima kasih.
+Dialogue: 10,0:18:43.34,0:18:47.98,dialog,,0,0,0,,Kamu telah menyelamatkan Hahari\Ndari rantai yang menjebaknya, yaitu diriku.
+Dialogue: 10,0:18:47.98,0:18:49.36,dialog,,0,0,0,,Itu berlebihan.
+Dialogue: 10,0:18:49.36,0:18:54.28,dialog,,0,0,0,,Membahagiakan orang yang dicintai\Nadalah hal yang wajar.
+Dialogue: 10,0:18:54.28,0:18:56.64,dialog,,0,0,0,,Jika mereka bersamamu,
+Dialogue: 10,0:18:56.64,0:19:00.74,dialog,,0,0,0,,mungkin suatu saat penyesalanku akan hilang\Ndan bisa naik ke surga.
+Dialogue: 10,0:19:01.76,0:19:02.98,dialog,,0,0,0,,Ayah.
+Dialogue: 10,0:19:02.98,0:19:03.75,dialog,,0,0,0,,Iya?
+Dialogue: 10,0:19:03.75,0:19:07.75,dialog,,0,0,0,,Mulai sekarang,\Nmari kita melindungi mereka berdua!
+Dialogue: 10,0:19:07.75,0:19:09.68,dialog,,0,0,0,,Bersama-sama!
+Dialogue: 10,0:19:11.56,0:19:13.26,dialog,,0,0,0,,Tentu saja.
+Dialogue: 10,0:19:13.26,0:19:18.14,dialog,,0,0,0,,Mari kita lindungi mereka dan masa depan\Npara kekasih tercintamu, bersama-sama.
+Dialogue: 10,0:19:19.06,0:19:23.27,dialog,,0,0,0,,Oh ya, kamu bilang kalau ada\Nyang ingin kamu sampaikan padaku?
+Dialogue: 10,0:19:23.27,0:19:27.74,dialog,,0,0,0,,Apakah itu pernyataan perang\Nuntuk merebut Hahari dariku?
+Dialogue: 10,0:19:27.74,0:19:29.68,dialog,,0,0,0,,Saya ingin berterima kasih.
+Dialogue: 10,0:19:29.68,0:19:30.65,dialog,,0,0,0,,Berterima kasih?
+Dialogue: 10,0:19:30.65,0:19:35.90,dialog,,0,0,0,,Terima kasih untuk kelahiran Hakari,
+Dialogue: 10,0:19:35.90,0:19:38.58,dialog,,0,0,0,,dan terima kasih sudah\Nmemberikan Hahari kebahagiaan
+Dialogue: 10,0:19:38.58,0:19:40.91,dialog,,0,0,0,,sebelum saya lahir.
+Dialogue: 10,0:19:40.91,0:19:43.22,dialog,,0,0,0,,Rentaro...
+Dialogue: 10,0:19:46.08,0:19:47.54,dialog,,0,0,0,,Ayah?!
+Dialogue: 10,0:19:48.36,0:19:53.70,dialog,,0,0,0,,Kamu terlalu baik, dan aku bisa merasa lega\Nuntuk menyerahkan mereka padamu!
+Dialogue: 10,0:19:53.70,0:19:57.68,dialog,,0,0,0,,Maka dari itu penyesalanku\Nmeninggalkan mereka pun menghilang!
+Dialogue: 10,0:19:57.68,0:20:00.53,dialog,,0,0,0,,Gawat, aku akan naik ke surga!
+Dialogue: 10,0:20:00.53,0:20:05.18,dialog,,0,0,0,,Padahal kita sudah berjanji\Nakan melindungi mereka bersama-sama!
+Dialogue: 10,0:20:05.18,0:20:07.69,dialog,,0,0,0,,Maaf, tapi ini sungguhan...
+Dialogue: 10,0:20:07.69,0:20:12.82,dialog,,0,0,0,,Ayah!
+Dialogue: 10,0:20:13.44,0:20:16.19,dialog,,0,0,0,,Ayah!
+Dialogue: 10,0:20:16.19,0:20:19.72,dialog,,0,0,0,,Kenapa aku di sini?
+Dialogue: 10,0:20:19.72,0:20:21.57,dialog,,0,0,0,,Apa aku tertidur tadi?
+Dialogue: 10,0:20:21.57,0:20:26.10,dialog,,0,0,0,,Apa itu semua hanya mimpi?\NTapi rasanya sangat nyata.
+Dialogue: 10,0:20:28.56,0:20:30.50,dialog,,0,0,0,,Sudah pagi, ya?
+Dialogue: 10,0:20:30.50,0:20:35.84,dialog,,0,0,0,,Kemarin benar-benar\Nhari yang sangat panjang.
+Dialogue: 10,0:20:36.66,0:20:37.84,dialog,,0,0,0,,Tapi...
+Dialogue: 10,0:20:38.45,0:20:42.06,dialog,,0,0,0,,Aku telah melewatinya, bersama semuanya!
+Dialogue: 10,0:20:44.16,0:20:47.68,dialog,,0,0,0,,Dengan demikian, malam yang terasa\Nseperti mimpi akhirnya berakhir.
+Dialogue: 10,0:20:47.68,0:20:49.85,dialog,,0,0,0,,Kalian sudah mau pergi?
+Dialogue: 10,0:20:49.85,0:20:54.86,dialog,,0,0,0,,Maaf, kami harus pulang untuk memakai seragam.
+Dialogue: 10,0:20:54.86,0:20:58.19,dialog,,0,0,0,,Datang dan mainlah ke sini kapan pun kalian mau.
+Dialogue: 10,0:20:58.19,0:21:02.95,dialog,,0,0,0,,Saya berjanji akan segera kembali\Nuntuk mengunjungi Anda.
+Dialogue: 10,0:21:02.95,0:21:07.70,dialog,,0,0,0,,Kemudian, para kekasih kembali\Nke kehidupan mereka masing-masing.
+Dialogue: 10,0:21:07.70,0:21:11.10,dialog,,0,0,0,,Pertemuan di aula akan segera dimulai.
+Dialogue: 10,0:21:11.10,0:21:15.96,dialog,,0,0,0,,Apa kalian pikir\Nhal itu akan terjadi di anime ini?
+Dialogue: 10,0:21:15.96,0:21:18.18,dialog,,0,0,0,,Senang bertemu kalian semua.
+Dialogue: 10,0:21:18.18,0:21:22.72,dialog,,0,0,0,,Nama saya Hanazono Hahari, dan mulai\Nhari ini saya adalah kepala sekolah yang baru.
+Dialogue: 10,0:21:22.72,0:21:26.10,dialog,,0,0,0,,Aku membeli sekolah ini, karena aku\Nsangat ingin bertemu dengannya.
+Dialogue: 10,0:21:26.10,0:21:29.48,dialog,,0,0,0,,Ib-Ibu-Ibunda...
+Dialogue: 10,0:21:31.98,0:21:35.36,dialog,,0,0,0,,Nyonya Hahari sudah pergi ke sekolah.
+Dialogue: 10,0:21:35.36,0:21:40.36,dialog,,0,0,0,,Baik, terima kasih...
+Dialogue: 10,0:21:40.36,0:21:44.54,dialog,,0,0,0,,Padahal aku sudah lari dari waktu istirahat\Nmakan siang untuk menemuimu...
+Dialogue: 10,0:21:44.54,0:21:48.37,dialog,,0,0,0,,Dia benar-benar segera kembali\Nuntuk mengunjungiku!
+Dialogue: 10,0:21:48.37,0:21:51.24,dialog,,0,0,0,,Terus kenapa kalau kami berselisih jalan?
+Dialogue: 10,0:21:51.24,0:21:56.38,dialog,,0,0,0,,Ayo larilah, diriku!\NLarilah, Aijo Rentaro!
+Dialogue: 10,0:21:56.38,0:21:59.63,dialog,,0,0,0,,Mereka...
+Dialogue: 10,0:21:59.63,0:22:02.66,dialog,,0,0,0,,Mereka sedang menungguku!
+Dialogue: 10,0:23:10.46,0:23:12.50,dialog,,0,0,0,,Kamu terlambat!
+Dialogue: 10,0:23:13.38,0:23:16.50,dialog,,0,0,0,,Benar, mereka telah menungguku!
+Dialogue: 10,0:23:16.50,0:23:17.75,dialog,,0,0,0,,Rentaro!
+Dialogue: 10,0:23:17.75,0:23:19.25,dialog,,0,0,0,,Rentaro.
+Dialogue: 10,0:23:19.25,0:23:20.88,dialog,,0,0,0,,"Rentaro."
+Dialogue: 10,0:23:20.88,0:23:22.63,dialog,,0,0,0,,Aijo Rentaro.
+Dialogue: 10,0:23:22.63,0:23:23.88,dialog,,0,0,0,,Rentaro!
+Dialogue: 10,0:23:23.88,0:23:25.38,dialog,,0,0,0,,Dik Rentaro.
+Dialogue: 10,0:23:25.95,0:23:29.63,dialog,,0,0,0,,Mereka mencintaiku,\Ndan aku mencintai mereka.
+Dialogue: 10,0:23:29.64,0:23:34.06,dialog,,0,0,0,,Mereka adalah pacar yang sungguh\Nsangat amat benar-benar mencintaiku!
+Dialogue: 10,0:22:04.43,0:22:06.12,dialog - atas,,0,0,0,,(Serius! Cenut!)\NAku sangat cinta♪
+Dialogue: 10,0:22:16.11,0:22:20.84,dialog - atas,,0,0,0,,Apa pun takdirnya,\Nmata kita sudah saling merasakan♪
+Dialogue: 10,0:22:20.84,0:22:24.23,dialog - atas,,0,0,0,,Gravitasi saling menarik satu sama lain\Nsudah sejak dahulu kala♪
+Dialogue: 10,0:22:24.23,0:22:26.45,dialog - atas,,0,0,0,,Karena cintamu bagaikan cahaya mentari♪
+Dialogue: 10,0:22:26.45,0:22:29.12,dialog - atas,,0,0,0,,Setiap kamu nekat melakukan sesuatu♪
+Dialogue: 10,0:22:29.12,0:22:31.68,dialog - atas,,0,0,0,,Terlihat begitu manis♪
+Dialogue: 10,0:22:31.68,0:22:34.25,dialog - atas,,0,0,0,,Aku bangga karena kamu menyukaiku♪
+Dialogue: 10,0:22:34.25,0:22:36.68,dialog - atas,,0,0,0,,Hatiku menemukan penemuan baru♪
+Dialogue: 10,0:22:36.68,0:22:41.77,dialog - atas,,0,0,0,,Kalau kamu memandang dengan begitu tulus♪
+Dialogue: 10,0:22:41.77,0:22:44.23,dialog - atas,,0,0,0,,Aku tidak tahu harus berbuat apa♪
+Dialogue: 10,0:22:44.23,0:22:47.00,dialog - atas,,0,0,0,,Rasanya kamu bisa melakukan apa saja♪
+Dialogue: 10,0:22:47.00,0:22:50.81,dialog - atas,,0,0,0,,Apa saja untukmu, ya♪
+Dialogue: 10,0:22:50.81,0:22:56.31,dialog - atas,,0,0,0,,Hai kekasih yang sangat amat kucintai♪
+Dialogue: 10,0:22:56.31,0:22:58.74,dialog - atas,,0,0,0,,Kapasitas cintaku tak ada batasnya♪
+Dialogue: 10,0:22:58.74,0:23:01.27,dialog - atas,,0,0,0,,Aku juga, lo♪
+Dialogue: 10,0:23:01.27,0:23:07.08,dialog - atas,,0,0,0,,Makanya kan terus kunyatakan\Nbahwa aku sangat amat mencintaimu♪
+Dialogue: 10,0:23:07.08,0:23:10.45,dialog - atas,,0,0,0,,Jadi cepat peluk dan cium aku♪
+Comment: 0,0:01:32.66,0:01:35.16,tanda,,0,0,0,,{\an5\fs100\blur0.5\bord3\pos(942,450)\c&H8273F7&\3c&HFEFFFC&}Badai Moe
+Comment: 0,0:01:54.80,0:01:57.30,tanda,,0,0,0,,{\an5\blur0.5\bord2\c&H000201&\3c&HABCEE8&\pos(1428,46)}Tewas saking malunya
+Comment: 0,0:02:22.12,0:02:23.87,tanda,,0,0,0,,{\an5\fs100\blur0.5\bord2\pos(960,372)\c&H2C2D2B&\3c&HFFFFFF&}Lima menit kemudian
+Comment: 0,0:03:14.02,0:03:18.05,tanda,,0,0,0,,{\fad(450,0)\an1\fs100\blur0.5\bord4\c&H2105B9&\3c&HD0D4E5&\pos(90,414)}Matryoshka Mengiler
+Comment: 0,0:04:40.15,0:04:41.80,tanda,,0,0,0,,{\fad(500,0)\an5\fs100\blur0.5\bord2\pos(960,180)\c&H34E9F3&\3c&H000201&}Inilah!
+Comment: 0,0:04:41.80,0:04:45.26,tanda,,0,0,0,,{\fad(200,0)\an5\fs100\blur0.5\bord1\c&H34E9F3&\3c&H000201&\pos(960,260)}Inilah!
+Comment: 0,0:04:41.80,0:04:45.26,tanda,,0,0,0,,{\fad(200,0)\an5\fs100\blur0.5\bord2\c&H0E00CA&\3c&H000201&\pos(960,718)}Sushizuka gulung!
+Comment: 0,0:06:37.14,0:06:38.85,tanda,,0,0,0,,{\fad(300,300)\an5\blur0.5\bord2\pos(906,24)\c&H153675&\3c&H67B8E3&}Makam Keluarga Rentaro
+Comment: 0,0:08:26.99,0:08:29.49,tanda,,0,0,0,,{\an8\blur0.5\fs60\bord4\pos(960,26)}Sebentar lagi, Anjingnya orang kaya akan bilang Minggir sedikit, dong.
+Comment: 0,0:08:29.74,0:08:30.74,tanda,,0,0,0,,{\an2\blur0.5\fs100\bord4\c&H0A0806&\3c&HFFFFFF&\pos(960,824)}Minggir sedikit, dong
+Comment: 0,0:08:32.99,0:08:34.74,tanda,,0,0,0,,{\an2\blur0.5\fs100\bord6\c&HF2F8FF&\3c&H0A0806&\pos(960,874)}Kamu tidak perlu berlebihan begitu

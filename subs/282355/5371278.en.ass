@@ -1,0 +1,429 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.98,0:00:03.98,6-normal,,0,0,0,,{\fs80\bord0\shad0\pos(1675.2,135)\b1}About a Thousand Years Ago
+Dialogue: 0,0:02:09.69,0:02:11.98,5-normal,,0,0,0,,{\fs90\fad(400,0)\bord0\shad0\pos(960,919)\c&H2A1DB7&\b1}Clevatess Ⅱ
+Dialogue: 0,0:02:11.98,0:02:15.49,5-normal,,0,0,0,,{\fad(0,0)\fs70\bord0\shad0\pos(960,393)\c&HF9F8F8&\b1}Act 3
+Dialogue: 0,0:02:11.98,0:02:15.49,5-normal,,0,0,0,,{\fad(0,0)\fs100\bord0\shad0\pos(960,700)\c&HF9F8F8&\b1}The Hero Legend and the Village of Origin
+Dialogue: 0,0:11:26.49,0:11:29.75,6-normal,,0,0,0,,{\fs70\bord0\shad0\pos(1593,135)\b1}Capital of Eslinn, Eslinneberg
+Dialogue: 0,0:11:29.75,0:11:33.75,6-normal,,0,0,0,,{\fs80\bord0\shad0\pos(1676,135)\b1}Elden Castle
+Dialogue: 0,0:12:37.94,0:12:41.07,6-normal,,0,0,0,,{\fs70\bord0\shad0\pos(1593,135)\b1}Capital of Haiden, Hydlart
+Dialogue: 0,0:12:41.07,0:12:43.95,6-normal,,0,0,0,,{\fs80\bord0\shad0\pos(1673,170)\b1}The Royal Sanctuary\NMoonlit Belvedere
+Dialogue: 0,0:18:28.92,0:18:30.42,6-normal,,0,0,0,,{\fs80\3c&H13161C&\bord0\b1\c&HC6CFCD&\pos(1673,133.2)}The hero legend
+Dialogue: 0,0:18:30.42,0:18:34.17,6-normal,,0,0,0,,{\fs80\3c&H13161C&\bord0\b1\c&HC6CFCD&\pos(1575,129.2)}Chapter 1 - The Shrine
+Dialogue: 0,0:18:45.18,0:18:48.39,6-normal,,0,0,0,,{\fs80\3c&H13161C&\bord0\b1\c&HC6CFCD&\pos(1575,129.2)}Chapter 2 - The Village of Origin
+Dialogue: 0,0:18:59.95,0:19:02.91,6-normal,,0,0,0,,{\fs80\3c&H13161C&\bord0\b1\c&HC6CFCD&\pos(1575,129.2)}Chapter 3 - The Furnace
+Dialogue: 0,0:19:14.13,0:19:17.01,6-normal,,0,0,0,,{\fs80\3c&H13161C&\bord0\b1\c&HC6CFCD&\pos(1575,129.2)}Chapter 4 - The Heavens and the Earth
+Dialogue: 0,0:00:05.29,0:00:06.50,dialogue,,0,0,0,,I…
+Dialogue: 0,0:00:07.20,0:00:09.20,dialogue,,0,0,0,,Why am I here?
+Dialogue: 0,0:00:11.75,0:00:14.25,dialogue,,0,0,0,,This place has fallen into ruin.
+Dialogue: 0,0:00:15.75,0:00:18.06,dialogue,,0,0,0,,Was it always like this?
+Dialogue: 0,0:00:20.90,0:00:23.25,dialogue,,0,0,0,,Where are my enemies?
+Dialogue: 0,0:00:23.65,0:00:27.50,dialogue,,0,0,0,,There are no more enemies, Clevatess.
+Dialogue: 0,0:00:28.50,0:00:30.64,dialogue,,0,0,0,,It's all over.
+Dialogue: 0,0:00:31.55,0:00:32.66,dialogue,,0,0,0,,Who are you?
+Dialogue: 0,0:00:33.15,0:00:35.65,dialogue,,0,0,0,,I am the Western Lord of Dark Beasts,
+Dialogue: 0,0:00:36.80,0:00:39.39,dialogue,,0,0,0,,Zavtier of the Mist.
+Dialogue: 0,0:02:12.90,0:02:15.48,dialogue,,0,0,0,,Hey!
+Dialogue: 0,0:02:15.70,0:02:16.65,dialogue,,0,0,0,,Clen!
+Dialogue: 0,0:02:16.65,0:02:19.00,dialogue,,0,0,0,,I'm going with them today too.
+Dialogue: 0,0:02:20.26,0:02:23.05,dialogue,,0,0,0,,No, a beast has appeared!
+Dialogue: 0,0:02:23.05,0:02:24.32,dialogue,,0,0,0,,And it's no ordinary beast.
+Dialogue: 0,0:02:24.32,0:02:26.69,dialogue,,0,0,0,,I have no interest in matters\Nlacking concrete evidence.
+Dialogue: 0,0:02:26.69,0:02:28.81,dialogue,,0,0,0,,Inform me once you've grasped\Nthe full picture.
+Dialogue: 0,0:02:29.19,0:02:32.20,dialogue,,0,0,0,,Sorry, Alyssa, we're borrowing him.
+Dialogue: 0,0:02:32.20,0:02:33.53,dialogue,,0,0,0,,Excuse us.
+Dialogue: 0,0:02:35.15,0:02:37.15,dialogue,,0,0,0,,What's with them?
+Dialogue: 0,0:02:38.90,0:02:42.20,dialogue,,0,0,0,,We only get to talk privately\Non the way to and from school.
+Dialogue: 0,0:02:42.70,0:02:44.74,dialogue,,0,0,0,,I can communicate with Clen\Nthrough dark ichor,
+Dialogue: 0,0:02:44.74,0:02:47.46,dialogue,,0,0,0,,but it's Clen's decision\Nwhether to answer.
+Dialogue: 0,0:02:47.99,0:02:51.65,dialogue,,0,0,0,,It's so bizarre\Nthat he gets along with humans.
+Dialogue: 0,0:02:51.65,0:02:54.47,dialogue,,0,0,0,,Could he have an ulterior motive?
+Dialogue: 0,0:02:56.55,0:02:58.05,dialogue,,0,0,0,,It just doesn't make sense.
+Dialogue: 0,0:02:58.05,0:03:02.00,dialogue,,0,0,0,,Fine, I'll just do it my own way.
+Dialogue: 0,0:03:03.20,0:03:05.99,dialogue,,0,0,0,,Speaking of it,\Nthe other students are also bizarre.
+Dialogue: 0,0:03:06.00,0:03:08.34,dialogue,,0,0,0,,- Nathan will probably be expelled.\N- Never mind the beasts,
+Dialogue: 0,0:03:08.34,0:03:09.60,dialogue,,0,0,0,,- Most likely.\N- they should all be at the morning assembly.
+Dialogue: 0,0:03:09.60,0:03:11.82,dialogue,,0,0,0,,- He was too reckless.\N- Having heard that Nathan collapsed,
+Dialogue: 0,0:03:12.60,0:03:15.40,dialogue,,0,0,0,,they don't seem particularly shaken.
+Dialogue: 0,0:03:16.45,0:03:18.57,dialogue,,0,0,0,,This is what kind of school it is.
+Dialogue: 0,0:03:19.35,0:03:22.10,dialogue,,0,0,0,,Is this kind of thing really that common?
+Dialogue: 0,0:03:22.85,0:03:25.15,dialogue,,0,0,0,,May I ask a question?
+Dialogue: 0,0:03:25.15,0:03:27.50,dialogue,,0,0,0,,Before Nathan, were there…
+Dialogue: 0,0:03:27.50,0:03:28.79,dialogue,,0,0,0,,Hey.
+Dialogue: 0,0:03:28.79,0:03:31.10,dialogue,,0,0,0,,I heard she was with Nathan\Nwhen it happened.
+Dialogue: 0,0:03:31.10,0:03:32.50,dialogue,,0,0,0,,And she was also with the twins.
+Dialogue: 0,0:03:32.50,0:03:35.85,dialogue,,0,0,0,,Ugh, I knew she was a savage too.\NHow awful.
+Dialogue: 0,0:03:35.85,0:03:39.30,dialogue,,0,0,0,,They wrote me off\Nas part of some delinquent gang.
+Dialogue: 0,0:03:43.55,0:03:47.60,dialogue,,0,0,0,,Those people… probably won't tell me.
+Dialogue: 0,0:03:47.60,0:03:48.21,dialogue,,0,0,0,,Hey.
+Dialogue: 0,0:03:50.40,0:03:53.59,dialogue,,0,0,0,,What? It's you two. Uh…
+Dialogue: 0,0:03:53.59,0:03:55.90,dialogue,,0,0,0,,Leon, Tygel.
+Dialogue: 0,0:03:58.50,0:04:00.00,dialogue,,0,0,0,,Can we talk right now?
+Dialogue: 0,0:04:03.35,0:04:04.45,dialogue,,0,0,0,,About what?
+Dialogue: 0,0:04:04.45,0:04:06.56,dialogue,,0,0,0,,About Nathan Franc.
+Dialogue: 0,0:04:06.56,0:04:09.50,dialogue,,0,0,0,,It seems he'll be\Nleaving the school today.
+Dialogue: 0,0:04:09.50,0:04:10.43,dialogue,,0,0,0,,Today?
+Dialogue: 0,0:04:10.95,0:04:13.80,dialogue,,0,0,0,,Researching magic comes with risks.
+Dialogue: 0,0:04:13.80,0:04:16.70,dialogue,,0,0,0,,Learning magic and becoming an arcanist
+Dialogue: 0,0:04:16.70,0:04:18.85,dialogue,,0,0,0,,is a special thing.
+Dialogue: 0,0:04:18.85,0:04:22.70,dialogue,,0,0,0,,Especially in a nation\Nwhere military power depends on magic.
+Dialogue: 0,0:04:22.70,0:04:24.19,dialogue,,0,0,0,,If you become an arcanist here,
+Dialogue: 0,0:04:24.20,0:04:27.94,dialogue,,0,0,0,,you can be a commissioned officer\Nright after graduation.
+Dialogue: 0,0:04:28.46,0:04:31.00,dialogue,,0,0,0,,That's why this academy\Nis worth coming to.
+Dialogue: 0,0:04:31.00,0:04:33.34,dialogue,,0,0,0,,We didn't come here to play around.
+Dialogue: 0,0:04:33.34,0:04:35.90,dialogue,,0,0,0,,We came to reach the top through magic.
+Dialogue: 0,0:04:35.90,0:04:38.76,dialogue,,0,0,0,,So we actually welcome\Nthis kind of environment.
+Dialogue: 0,0:04:38.76,0:04:42.55,dialogue,,0,0,0,,Because we want to reach the top\Nand make someone take notice.
+Dialogue: 0,0:04:43.40,0:04:46.25,dialogue,,0,0,0,,So what about you, Haidenian?
+Dialogue: 0,0:04:46.25,0:04:49.30,dialogue,,0,0,0,,You came here\Nwith a similar goal, didn't you?
+Dialogue: 0,0:04:49.85,0:04:52.65,dialogue,,0,0,0,,We do admire your skills.
+Dialogue: 0,0:04:52.65,0:04:54.29,dialogue,,0,0,0,,Even though you know nothing about magic.
+Dialogue: 0,0:04:54.29,0:04:58.35,dialogue,,0,0,0,,Yet you can take on a beast with just a staff\Nand kicks. Most people couldn't do that.
+Dialogue: 0,0:04:58.36,0:05:00.90,dialogue,,0,0,0,,How about teaming up with us?
+Dialogue: 0,0:05:02.35,0:05:05.60,dialogue,,0,0,0,,We absolutely want to know\Nhow to obtain a "runic" symbol incantation.
+Dialogue: 0,0:05:05.60,0:05:09.40,dialogue,,0,0,0,,You're also here to find out the secrets of magic\Nand bring them back to your country, right?
+Dialogue: 0,0:05:09.40,0:05:12.80,dialogue,,0,0,0,,Otherwise, no one would\Ncome to enemy territory like this.
+Dialogue: 0,0:05:13.35,0:05:15.65,dialogue,,0,0,0,,That is exactly my goal.
+Dialogue: 0,0:05:15.65,0:05:18.60,dialogue,,0,0,0,,Drel's Chamber of Secrets\Nmust be connected to the secrets of magic.
+Dialogue: 0,0:05:18.60,0:05:21.99,dialogue,,0,0,0,,Are Sarasa and Edison the same?
+Dialogue: 0,0:05:21.99,0:05:23.20,dialogue,,0,0,0,,Though they seem harmless
+Dialogue: 0,0:05:23.20,0:05:25.40,dialogue,,0,0,0,,and without ulterior motives.
+Dialogue: 0,0:05:26.05,0:05:28.29,dialogue,,0,0,0,,So what can you offer me?
+Dialogue: 0,0:05:28.29,0:05:30.16,dialogue,,0,0,0,,Information gathering.
+Dialogue: 0,0:05:30.16,0:05:33.49,dialogue,,0,0,0,,We have methods\Nthat goody-two-shoes can't use.
+Dialogue: 0,0:05:33.49,0:05:37.54,dialogue,,0,0,0,,On the other hand, there are also methods\Nthat only they can pull off.
+Dialogue: 0,0:05:37.55,0:05:39.36,dialogue,,0,0,0,,We exchange information with each other
+Dialogue: 0,0:05:39.36,0:05:42.35,dialogue,,0,0,0,,and find the answer\Nas quickly as possible.
+Dialogue: 0,0:05:42.35,0:05:44.50,dialogue,,0,0,0,,How do you guarantee\Nyou won't run off with the intel?
+Dialogue: 0,0:05:44.50,0:05:45.80,dialogue,,0,0,0,,No guarantees.
+Dialogue: 0,0:05:45.80,0:05:48.81,dialogue,,0,0,0,,This is just an alliance\Nbuilt on mutual exploitation.
+Dialogue: 0,0:05:49.55,0:05:52.60,dialogue,,0,0,0,,They may be arrogant and rude,\Nbut they don't lie.
+Dialogue: 0,0:05:53.39,0:05:54.90,dialogue,,0,0,0,,If I can cut ties at any time,
+Dialogue: 0,0:05:54.90,0:05:56.70,dialogue,,0,0,0,,an alliance like this isn't so bad.
+Dialogue: 0,0:05:57.35,0:05:58.50,dialogue,,0,0,0,,I accept.
+Dialogue: 0,0:05:58.50,0:05:59.80,dialogue,,0,0,0,,Good.
+Dialogue: 0,0:05:59.80,0:06:01.79,dialogue,,0,0,0,,Let me know if you find anything.
+Dialogue: 0,0:06:01.79,0:06:04.10,dialogue,,0,0,0,,If another beast appears,\Ncall me immediately.
+Dialogue: 0,0:06:04.10,0:06:07.15,dialogue,,0,0,0,,If I need backup, I'll contact you too.
+Dialogue: 0,0:06:07.15,0:06:08.60,dialogue,,0,0,0,,Yeah, go ahead.
+Dialogue: 0,0:06:08.60,0:06:11.25,dialogue,,0,0,0,,Let us know the moment you get any intel.
+Dialogue: 0,0:06:11.90,0:06:12.90,dialogue,,0,0,0,,Alright.
+Dialogue: 0,0:06:20.45,0:06:22.50,dialogue,,0,0,0,,Do you feel pity for him?
+Dialogue: 0,0:06:23.25,0:06:26.00,dialogue,,0,0,0,,The doctrine of the Church of Elds\Nis the word of God.
+Dialogue: 0,0:06:26.55,0:06:29.50,dialogue,,0,0,0,,If the words of the Book of Toah\Nrecorded in the holy scriptures
+Dialogue: 0,0:06:29.50,0:06:31.70,dialogue,,0,0,0,,bid us to walk the path of evil,
+Dialogue: 0,0:06:32.35,0:06:34.95,dialogue,,0,0,0,,then following its contents\Nand putting them into practice
+Dialogue: 0,0:06:34.95,0:06:36.85,dialogue,,0,0,0,,is the duty of the people of Dunn.
+Dialogue: 0,0:06:37.26,0:06:40.60,dialogue,,0,0,0,,At least he survived. He was lucky.
+Dialogue: 0,0:06:41.80,0:06:43.29,dialogue,,0,0,0,,Watching a young person
+Dialogue: 0,0:06:43.29,0:06:45.40,dialogue,,0,0,0,,have their future cut short
+Dialogue: 0,0:06:45.89,0:06:47.30,dialogue,,0,0,0,,is truly heartbreaking.
+Dialogue: 0,0:06:47.95,0:06:51.21,dialogue,,0,0,0,,All in accordance with God's will.
+Dialogue: 0,0:06:58.94,0:07:01.25,dialogue,,0,0,0,,I knew it wouldn't work.
+Dialogue: 0,0:07:02.25,0:07:04.65,dialogue,,0,0,0,,No matter who I ask,\Nno one will answer me.
+Dialogue: 0,0:07:04.65,0:07:07.50,dialogue,,0,0,0,,A human turned into a beast.\NSuch an outrageous event.
+Dialogue: 0,0:07:07.50,0:07:10.40,dialogue,,0,0,0,,It's strange that\Nno one is interested in it.
+Dialogue: 0,0:07:12.15,0:07:14.54,dialogue,,0,0,0,,I'll try asking someone else.
+Dialogue: 0,0:07:15.15,0:07:16.89,dialogue,,0,0,0,,A teacher, perhaps…
+Dialogue: 0,0:07:16.89,0:07:18.45,dialogue,,0,0,0,,That guy from Eslinn…
+Dialogue: 0,0:07:18.45,0:07:20.15,dialogue,,0,0,0,,No.
+Dialogue: 0,0:07:21.46,0:07:25.37,dialogue,,0,0,0,,If he asks about my true identity,\Ncoming up with an excuse will be a hassle.
+Dialogue: 0,0:07:26.15,0:07:28.55,dialogue,,0,0,0,,The stones here are really old.
+Dialogue: 0,0:07:29.20,0:07:34.20,dialogue,,0,0,0,,Oh, yeah, I heard this place\Nwas built on top of ancient ruins.
+Dialogue: 0,0:07:37.95,0:07:43.00,dialogue,,0,0,0,,I don't mind the feeling of\Nlying on ancient moss-covered stone slabs.
+Dialogue: 0,0:07:56.39,0:07:58.60,dialogue,,0,0,0,,Someone stabbed me in the back!
+Dialogue: 0,0:07:58.60,0:08:00.37,dialogue,,0,0,0,,Why? That was so sudden!
+Dialogue: 0,0:08:01.15,0:08:02.26,dialogue,,0,0,0,,Miss.
+Dialogue: 0,0:08:04.10,0:08:07.95,dialogue,,0,0,0,,I think I'm being ignored\Nand bullied by everyone.
+Dialogue: 0,0:08:07.95,0:08:09.60,dialogue,,0,0,0,,Can I talk to you about it?
+Dialogue: 0,0:08:09.60,0:08:11.54,dialogue,,0,0,0,,That's scary!
+Dialogue: 0,0:08:13.64,0:08:15.60,dialogue,,0,0,0,,S-So…
+Dialogue: 0,0:08:15.60,0:08:17.75,dialogue,,0,0,0,,What did you want to talk to me about?
+Dialogue: 0,0:08:18.15,0:08:20.06,dialogue,,0,0,0,,About the bullying, of course.
+Dialogue: 0,0:08:20.06,0:08:21.93,dialogue,,0,0,0,,You're definitely lying.
+Dialogue: 0,0:08:22.45,0:08:25.75,dialogue,,0,0,0,,Everyone is so mean\Nand won't tell me anything.
+Dialogue: 0,0:08:26.14,0:08:28.60,dialogue,,0,0,0,,Like what actually happened to Nathan,
+Dialogue: 0,0:08:28.60,0:08:31.00,dialogue,,0,0,0,,how to obtain\Na "runic" symbol incantation,
+Dialogue: 0,0:08:31.00,0:08:34.00,dialogue,,0,0,0,,or if they've seen any beasts,
+Dialogue: 0,0:08:34.65,0:08:37.70,dialogue,,0,0,0,,or if they know about\NDrel's Chamber of Secrets.
+Dialogue: 0,0:08:37.70,0:08:39.30,dialogue,,0,0,0,,So straightforward!
+Dialogue: 0,0:08:39.30,0:08:43.45,dialogue,,0,0,0,,You haven't been asking\Nthat last question around, have you?
+Dialogue: 0,0:08:43.45,0:08:45.10,dialogue,,0,0,0,,The last one was a joke.
+Dialogue: 0,0:08:45.70,0:08:49.25,dialogue,,0,0,0,,I'm not stupid enough\Nto broadcast my true objective.
+Dialogue: 0,0:08:50.00,0:08:53.25,dialogue,,0,0,0,,I always pretend to be a student\Nwho is simply interested in magic
+Dialogue: 0,0:08:53.25,0:08:56.15,dialogue,,0,0,0,,and worried about Nathan.
+Dialogue: 0,0:08:56.55,0:09:00.80,dialogue,,0,0,0,,It's not very wise of you\Nto tell me all this either.
+Dialogue: 0,0:09:00.80,0:09:04.05,dialogue,,0,0,0,,Because you have noticed my true identity,
+Dialogue: 0,0:09:04.05,0:09:06.69,dialogue,,0,0,0,,yet you haven't reported it to the school.
+Dialogue: 0,0:09:07.39,0:09:08.30,dialogue,,0,0,0,,In other words,
+Dialogue: 0,0:09:08.30,0:09:10.70,dialogue,,0,0,0,,you are a party\Nto the Parley of Three Nations.
+Dialogue: 0,0:09:10.70,0:09:12.53,dialogue,,0,0,0,,The school is sacred ground.
+Dialogue: 0,0:09:12.53,0:09:14.96,dialogue,,0,0,0,,Your Emperor of Boelate\Ncouldn't easily make a move,
+Dialogue: 0,0:09:14.96,0:09:17.00,dialogue,,0,0,0,,so he sent you here as a Boelate spy.
+Dialogue: 0,0:09:17.40,0:09:18.79,dialogue,,0,0,0,,Am I wrong?
+Dialogue: 0,0:09:18.79,0:09:20.90,dialogue,,0,0,0,,You're not wrong,
+Dialogue: 0,0:09:20.90,0:09:23.49,dialogue,,0,0,0,,but we're still enemies, you know.
+Dialogue: 0,0:09:23.49,0:09:25.60,dialogue,,0,0,0,,I won't provide you with any assistance.
+Dialogue: 0,0:09:27.35,0:09:29.36,dialogue,,0,0,0,,Even if I offered to help you?
+Dialogue: 0,0:09:31.35,0:09:34.00,dialogue,,0,0,0,,I'm well aware of your Emperor's goal,
+Dialogue: 0,0:09:34.00,0:09:36.65,dialogue,,0,0,0,,because I was at that parley as well.
+Dialogue: 0,0:09:37.75,0:09:44.50,dialogue,,0,0,0,,Your Emperor plans to send in the army at the end\Nand seize everything we've plundered for himself.
+Dialogue: 0,0:09:44.50,0:09:46.49,dialogue,,0,0,0,,The reason he allowed us to enter here
+Dialogue: 0,0:09:46.50,0:09:49.31,dialogue,,0,0,0,,is to create an excuse for his army\Nto step onto sacred ground.
+Dialogue: 0,0:09:49.70,0:09:52.85,dialogue,,0,0,0,,And the reason he hasn't acted immediately
+Dialogue: 0,0:09:52.85,0:09:55.99,dialogue,,0,0,0,,is that he doesn't know\Nthe secret of this place.
+Dialogue: 0,0:09:55.99,0:09:58.49,dialogue,,0,0,0,,He's waiting for either Eslinn or Haiden,
+Dialogue: 0,0:09:58.49,0:10:01.60,dialogue,,0,0,0,,or for you to uncover that secret.
+Dialogue: 0,0:10:02.10,0:10:03.70,dialogue,,0,0,0,,That's about it.
+Dialogue: 0,0:10:05.84,0:10:07.35,dialogue,,0,0,0,,Once Boelate mobilizes its army,
+Dialogue: 0,0:10:07.35,0:10:10.05,dialogue,,0,0,0,,Eslinn can't just stand by and watch.
+Dialogue: 0,0:10:10.05,0:10:11.65,dialogue,,0,0,0,,They must have anticipated that
+Dialogue: 0,0:10:11.66,0:10:13.84,dialogue,,0,0,0,,and stationed a powerful army for it.
+Dialogue: 0,0:10:14.59,0:10:17.10,dialogue,,0,0,0,,Either way, this place will become\Na battlefield sooner or later.
+Dialogue: 0,0:10:17.69,0:10:20.34,dialogue,,0,0,0,,I fear students will lose their lives\Nbecause of it.
+Dialogue: 0,0:10:20.99,0:10:23.80,dialogue,,0,0,0,,As a hero, I want to\Ndo my utmost to avoid that.
+Dialogue: 0,0:10:23.80,0:10:27.10,dialogue,,0,0,0,,So what do you want me to do?
+Dialogue: 0,0:10:27.10,0:10:29.64,dialogue,,0,0,0,,The ideal scenario is to find that secret
+Dialogue: 0,0:10:29.64,0:10:32.30,dialogue,,0,0,0,,and destroy it before the army marches.
+Dialogue: 0,0:10:32.70,0:10:35.30,dialogue,,0,0,0,,That way, the army\Nwill have no reason to mobilize.
+Dialogue: 0,0:10:35.30,0:10:37.80,dialogue,,0,0,0,,You can report that the secret was found,
+Dialogue: 0,0:10:37.80,0:10:40.04,dialogue,,0,0,0,,and I can protect the kids here.
+Dialogue: 0,0:10:40.04,0:10:44.56,dialogue,,0,0,0,,So you'll wait until I report to His Majesty\Nbefore you destroy it?
+Dialogue: 0,0:10:45.75,0:10:48.36,dialogue,,0,0,0,,Once I find that secret,\NI'll tell you first.
+Dialogue: 0,0:10:48.99,0:10:50.20,dialogue,,0,0,0,,By the way,
+Dialogue: 0,0:10:50.20,0:10:52.80,dialogue,,0,0,0,,I'm also cooperating\Nwith the twins from Eslinn.
+Dialogue: 0,0:10:53.44,0:10:56.80,dialogue,,0,0,0,,But I swear on the honor of a hero,\NI will not reveal the source of my information.
+Dialogue: 0,0:10:56.80,0:10:58.44,dialogue,,0,0,0,,You must keep this a secret!
+Dialogue: 0,0:10:58.44,0:11:00.80,dialogue,,0,0,0,,If it does come to war eventually,
+Dialogue: 0,0:11:00.80,0:11:03.60,dialogue,,0,0,0,,I promise to spare your life.
+Dialogue: 0,0:11:03.60,0:11:06.79,dialogue,,0,0,0,,And if I don't help you,\Nyou won't let me live?
+Dialogue: 0,0:11:06.79,0:11:10.19,dialogue,,0,0,0,,Isn't this basically a threat?
+Dialogue: 0,0:11:12.90,0:11:14.60,dialogue,,0,0,0,,May I ask one question?
+Dialogue: 0,0:11:15.14,0:11:16.10,dialogue,,0,0,0,,What is it?
+Dialogue: 0,0:11:17.55,0:11:21.50,dialogue,,0,0,0,,Why has your body shrunk\Nand your face turned into a Haidenian's?
+Dialogue: 0,0:11:23.75,0:11:25.26,dialogue,,0,0,0,,I knew you'd be curious.
+Dialogue: 0,0:11:37.19,0:11:40.00,dialogue,,0,0,0,,Rhode and Miquel\Nare both excellent talents.
+Dialogue: 0,0:11:40.00,0:11:42.60,dialogue,,0,0,0,,But the Church of Elds…
+Dialogue: 0,0:11:42.60,0:11:45.40,dialogue,,0,0,0,,Dean Romain is as thorough as ever.
+Dialogue: 0,0:11:47.15,0:11:50.35,dialogue,,0,0,0,,Perhaps I should step in, my liege.
+Dialogue: 0,0:11:50.35,0:11:52.35,dialogue,,0,0,0,,Not yet, Sword Saint.
+Dialogue: 0,0:11:52.35,0:11:53.90,dialogue,,0,0,0,,If we act too hastily,
+Dialogue: 0,0:11:53.90,0:11:56.55,dialogue,,0,0,0,,it'll cause unnecessary conflict\Nwith the Church of Elds.
+Dialogue: 0,0:11:57.15,0:11:59.45,dialogue,,0,0,0,,Unless we can prove\Nthe existence of an evil force,
+Dialogue: 0,0:11:59.45,0:12:01.06,dialogue,,0,0,0,,we cannot set foot on sacred ground.
+Dialogue: 0,0:12:02.20,0:12:05.60,dialogue,,0,0,0,,At least not\Nwhile the current Pope is still alive.
+Dialogue: 0,0:12:06.20,0:12:08.29,dialogue,,0,0,0,,According to what I've heard,
+Dialogue: 0,0:12:08.29,0:12:12.61,dialogue,,0,0,0,,the Pope's successor has been unofficially\Ndecided as the Dean of Solsein,
+Dialogue: 0,0:12:13.35,0:12:16.03,dialogue,,0,0,0,,Elro Romain.
+Dialogue: 0,0:12:16.80,0:12:19.75,dialogue,,0,0,0,,Once he takes office,\Nwe will no longer be able to do it.
+Dialogue: 0,0:12:19.75,0:12:21.45,dialogue,,0,0,0,,The only measure we can take now…
+Dialogue: 0,0:12:24.50,0:12:26.66,dialogue,,0,0,0,,Sword Saint, Owen Koath.
+Dialogue: 0,0:12:26.66,0:12:28.55,dialogue,,0,0,0,,I hereby command you
+Dialogue: 0,0:12:29.09,0:12:31.67,dialogue,,0,0,0,,to lead 500 soldiers to Haiden
+Dialogue: 0,0:12:32.19,0:12:35.21,dialogue,,0,0,0,,and capture Mount Moonlit,\Nwhich now sits without a ruler.
+Dialogue: 0,0:12:44.65,0:12:47.10,dialogue,,0,0,0,,Lu… na.
+Dialogue: 0,0:12:47.10,0:12:50.65,dialogue,,0,0,0,,Amazing, King Luna! You were right.
+Dialogue: 0,0:12:50.65,0:12:52.95,dialogue,,0,0,0,,Just being able to read is amazing enough,
+Dialogue: 0,0:12:52.95,0:12:55.94,dialogue,,0,0,0,,but you can even make blocks\Nfloat and move in the air.
+Dialogue: 0,0:12:55.94,0:12:59.25,dialogue,,0,0,0,,I always suspected\NLuna had a talent for magic,
+Dialogue: 0,0:12:59.26,0:13:00.95,dialogue,,0,0,0,,but I never imagined he was so good.
+Dialogue: 0,0:13:02.49,0:13:05.10,dialogue,,0,0,0,,The throne is inscribed with the names of the kings\Nwho have completed the naming ceremony
+Dialogue: 0,0:13:05.10,0:13:09.01,dialogue,,0,0,0,,and received their true names.
+Dialogue: 0,0:13:09.60,0:13:13.40,dialogue,,0,0,0,,This child hasn't yet undergone\Nthe naming ceremony,
+Dialogue: 0,0:13:13.40,0:13:17.90,dialogue,,0,0,0,,but the name 'Luna' is already\Nengraved after the late king.
+Dialogue: 0,0:13:19.45,0:13:23.50,dialogue,,0,0,0,,Is it the influence of the protection of Lord Clen,\Nwho bestowed a name upon him?
+Dialogue: 0,0:13:23.50,0:13:26.89,dialogue,,0,0,0,,Master is truly remarkable.
+Dialogue: 0,0:13:30.44,0:13:34.32,dialogue,,0,0,0,,So how does one obtain\Na "runic" symbol incantation, Miss?
+Dialogue: 0,0:13:34.70,0:13:36.30,dialogue,,0,0,0,,For example, where?
+Dialogue: 0,0:13:36.30,0:13:37.59,dialogue,,0,0,0,,Do you know anything?
+Dialogue: 0,0:13:37.59,0:13:41.00,dialogue,,0,0,0,,If I knew, I would have reported it\Nto the Emperor already.
+Dialogue: 0,0:13:41.39,0:13:44.59,dialogue,,0,0,0,,When I acquired this Crystal Magic,
+Dialogue: 0,0:13:44.59,0:13:47.10,dialogue,,0,0,0,,the memories\Nfrom around that time disappeared.
+Dialogue: 0,0:13:47.50,0:13:50.70,dialogue,,0,0,0,,The students who obtained "runic"\Nsymbol incantations are likely the same.
+Dialogue: 0,0:13:50.70,0:13:53.79,dialogue,,0,0,0,,I only know that the process is a "trial,"
+Dialogue: 0,0:13:53.80,0:13:56.74,dialogue,,0,0,0,,and those chosen receive a "revelation."
+Dialogue: 0,0:13:56.74,0:13:57.72,dialogue,,0,0,0,,"Revelation"?
+Dialogue: 0,0:13:58.15,0:14:01.70,dialogue,,0,0,0,,Undergoing a trial under the guidance\Nof a revelation is the standard procedure.
+Dialogue: 0,0:14:01.70,0:14:04.05,dialogue,,0,0,0,,Wait, isn't that…
+Dialogue: 0,0:14:04.49,0:14:06.29,dialogue,,0,0,0,,Yes, indeed.
+Dialogue: 0,0:14:06.29,0:14:07.45,dialogue,,0,0,0,,This procedure
+Dialogue: 0,0:14:07.45,0:14:11.54,dialogue,,0,0,0,,matches the description\Nof the Village of Origin in the hero legend.
+Dialogue: 0,0:14:11.55,0:14:13.36,dialogue,,0,0,0,,It's like that in Surada?
+Dialogue: 0,0:14:13.36,0:14:14.85,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:14:29.10,0:14:30.75,dialogue,,0,0,0,,Are we being followed?
+Dialogue: 0,0:14:30.75,0:14:32.50,dialogue,,0,0,0,,She's been following us since yesterday.
+Dialogue: 0,0:14:32.90,0:14:35.05,dialogue,,0,0,0,,How is that possible?
+Dialogue: 0,0:14:35.05,0:14:36.85,dialogue,,0,0,0,,It's our fake…
+Dialogue: 0,0:14:36.85,0:14:38.19,dialogue,,0,0,0,,Is it magic?
+Dialogue: 0,0:14:38.19,0:14:40.40,dialogue,,0,0,0,,No, it's a shadow.
+Dialogue: 0,0:14:40.40,0:14:41.40,dialogue,,0,0,0,,A shadow?
+Dialogue: 0,0:14:41.40,0:14:44.00,dialogue,,0,0,0,,Once it enters the shadows,\Nit will disappear automatically.
+Dialogue: 0,0:14:44.40,0:14:47.94,dialogue,,0,0,0,,Our follower will think\Nshe lost the target.
+Dialogue: 0,0:14:47.94,0:14:49.55,dialogue,,0,0,0,,You really are something.
+Dialogue: 0,0:14:49.55,0:14:52.25,dialogue,,0,0,0,,Just as good as Lady Zavtier of the West.
+Dialogue: 0,0:14:52.25,0:14:54.95,dialogue,,0,0,0,,This is child's play for me.
+Dialogue: 0,0:14:54.95,0:14:58.89,dialogue,,0,0,0,,I can also use shadows to create a barrier\Nthat blocks out external sight.
+Dialogue: 0,0:14:59.55,0:15:00.50,dialogue,,0,0,0,,By the way,
+Dialogue: 0,0:15:00.50,0:15:03.44,dialogue,,0,0,0,,why is she following us?
+Dialogue: 0,0:15:03.44,0:15:06.19,dialogue,,0,0,0,,I have no interest in her identity.
+Dialogue: 0,0:15:06.70,0:15:08.15,dialogue,,0,0,0,,More importantly,
+Dialogue: 0,0:15:08.15,0:15:10.70,dialogue,,0,0,0,,I've already set up this barrier.
+Dialogue: 0,0:15:11.10,0:15:13.35,dialogue,,0,0,0,,Hurry up if you're going to do it,
+Dialogue: 0,0:15:13.35,0:15:15.75,dialogue,,0,0,0,,the God-Summoning Priestess of Orgg,
+Dialogue: 0,0:15:15.75,0:15:18.10,dialogue,,0,0,0,,Sarasa Rue Eira Raphoka.
+Dialogue: 0,0:15:18.50,0:15:21.90,dialogue,,0,0,0,,What? You noticed after all?
+Dialogue: 0,0:15:22.90,0:15:24.05,dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:15:24.05,0:15:25.95,dialogue,,0,0,0,,I am the God-Summoning Priestess,
+Dialogue: 0,0:15:25.95,0:15:27.90,dialogue,,0,0,0,,the next queen of Orgg.
+Dialogue: 0,0:15:27.90,0:15:29.90,dialogue,,0,0,0,,The… Queen?
+Dialogue: 0,0:15:30.50,0:15:33.39,dialogue,,0,0,0,,Eddy, keep your composure.
+Dialogue: 0,0:15:33.39,0:15:34.40,dialogue,,0,0,0,,Sorry.
+Dialogue: 0,0:15:34.95,0:15:38.65,dialogue,,0,0,0,,I will summon the god of Orgg,\NLady Zavtier.
+Dialogue: 0,0:15:39.15,0:15:40.05,dialogue,,0,0,0,,Now.
+Dialogue: 0,0:15:47.25,0:15:48.91,dialogue,,0,0,0,,This… This is…
+Dialogue: 0,0:15:49.49,0:15:51.15,dialogue,,0,0,0,,The Western Lord of Dark Beasts,
+Dialogue: 0,0:15:51.64,0:15:53.75,dialogue,,0,0,0,,Zavtier of the Mist.
+Dialogue: 0,0:15:54.49,0:15:56.30,dialogue,,0,0,0,,It's been a while.
+Dialogue: 0,0:15:56.30,0:15:59.90,dialogue,,0,0,0,,The Southern Lord of Dark Beasts,\NClevatess of the Moonlight.
+Dialogue: 0,0:16:01.10,0:16:04.00,dialogue,,0,0,0,,The priestess is quite small this time,
+Dialogue: 0,0:16:04.00,0:16:05.20,dialogue,,0,0,0,,darn hag.
+Dialogue: 0,0:16:05.90,0:16:08.60,dialogue,,0,0,0,,Shut your mouth, young one.
+Dialogue: 0,0:16:15.15,0:16:16.20,dialogue,,0,0,0,,Alright.
+Dialogue: 0,0:16:16.20,0:16:18.10,dialogue,,0,0,0,,Now it's your turn.
+Dialogue: 0,0:16:18.65,0:16:21.10,dialogue,,0,0,0,,How long do you want to hide?
+Dialogue: 0,0:16:21.49,0:16:23.00,dialogue,,0,0,0,,The Eastern Lord of Dark Beasts,
+Dialogue: 0,0:16:23.00,0:16:24.70,dialogue,,0,0,0,,Rathwell of Azure.
+Dialogue: 0,0:16:25.20,0:16:28.45,dialogue,,0,0,0,,- No, I'm…\N- Enough, Eddy. Go to sleep.
+Dialogue: 0,0:16:28.45,0:16:29.60,dialogue,,0,0,0,,I'll take over the conversation.
+Dialogue: 0,0:16:29.60,0:16:31.25,dialogue,,0,0,0,,Wait, I'm not mentally prepared…
+Dialogue: 0,0:16:31.25,0:16:32.20,dialogue,,0,0,0,,Shut up.
+Dialogue: 0,0:16:32.74,0:16:34.65,dialogue,,0,0,0,,I said I'm coming out.
+Dialogue: 0,0:16:37.66,0:16:39.20,dialogue,,0,0,0,,See? I'm out now.
+Dialogue: 0,0:16:39.20,0:16:41.50,dialogue,,0,0,0,,Western Lord, Southern Lord.
+Dialogue: 0,0:16:41.50,0:16:44.45,dialogue,,0,0,0,,I could tell at a glance\Nthat you are parasitizing him,
+Dialogue: 0,0:16:44.45,0:16:48.35,dialogue,,0,0,0,,being a collective being\Nwith a parasitic nature.
+Dialogue: 0,0:16:48.35,0:16:48.95,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:16:48.95,0:16:52.75,dialogue,,0,0,0,,I do possess various creatures\Nto pass the time.
+Dialogue: 0,0:16:52.75,0:16:54.80,dialogue,,0,0,0,,This guy is one of them.
+Dialogue: 0,0:16:54.80,0:16:57.20,dialogue,,0,0,0,,Although this is outside my domain,
+Dialogue: 0,0:16:57.20,0:17:01.40,dialogue,,0,0,0,,I can have three to four hosts active.
+Dialogue: 0,0:17:01.40,0:17:02.64,dialogue,,0,0,0,,Clevatess,
+Dialogue: 0,0:17:02.64,0:17:05.70,dialogue,,0,0,0,,how did you leave your domain?
+Dialogue: 0,0:17:05.70,0:17:08.70,dialogue,,0,0,0,,Did you carve away most of your body?
+Dialogue: 0,0:17:09.40,0:17:11.69,dialogue,,0,0,0,,You went out of your way\Nto summon us here.
+Dialogue: 0,0:17:11.69,0:17:13.70,dialogue,,0,0,0,,You must have a reason.
+Dialogue: 0,0:17:13.70,0:17:16.70,dialogue,,0,0,0,,Of course,\Nthe Northern Lord of Dark Beasts,
+Dialogue: 0,0:17:16.70,0:17:18.40,dialogue,,0,0,0,,Vordin of Scorchfire.
+Dialogue: 0,0:17:18.79,0:17:21.36,dialogue,,0,0,0,,I have obtained concrete evidence
+Dialogue: 0,0:17:21.36,0:17:24.60,dialogue,,0,0,0,,proving he is colluding\Nwith a faction of the human race.
+Dialogue: 0,0:17:24.96,0:17:28.20,dialogue,,0,0,0,,I also know he sent a clone\Ninfused with dark ichor here.
+Dialogue: 0,0:17:28.59,0:17:30.85,dialogue,,0,0,0,,You must have sensed something as well
+Dialogue: 0,0:17:30.85,0:17:32.60,dialogue,,0,0,0,,to come to this place.
+Dialogue: 0,0:17:32.60,0:17:33.85,dialogue,,0,0,0,,I suppose.
+Dialogue: 0,0:17:33.85,0:17:36.00,dialogue,,0,0,0,,There's an extraordinary aura.
+Dialogue: 0,0:17:36.00,0:17:38.60,dialogue,,0,0,0,,I had an ominous feeling, so I came.
+Dialogue: 0,0:17:38.99,0:17:43.90,dialogue,,0,0,0,,After all, news of Haiden and Clevatess\Nhas reached all the way to me.
+Dialogue: 0,0:17:44.30,0:17:45.94,dialogue,,0,0,0,,So what should we do?
+Dialogue: 0,0:17:45.94,0:17:47.90,dialogue,,0,0,0,,Catch him and ask?
+Dialogue: 0,0:17:47.90,0:17:51.20,dialogue,,0,0,0,,He's not a lord\Nwho answers every question.
+Dialogue: 0,0:17:51.20,0:17:52.55,dialogue,,0,0,0,,We'll likely have to\Nascertain his objective first
+Dialogue: 0,0:17:52.55,0:17:55.20,dialogue,,0,0,0,,and then pass judgment.
+Dialogue: 0,0:17:55.20,0:17:57.70,dialogue,,0,0,0,,Pass judgment?
+Dialogue: 0,0:17:57.70,0:18:01.65,dialogue,,0,0,0,,We, Lords of Dark Beasts,\Ncannot leave our respective domains.
+Dialogue: 0,0:18:01.65,0:18:05.39,dialogue,,0,0,0,,But there should be a way\Nto ruin his plans.
+Dialogue: 0,0:18:05.39,0:18:06.60,dialogue,,0,0,0,,His objective…
+Dialogue: 0,0:18:06.60,0:18:09.40,dialogue,,0,0,0,,It must be tied to the hero legend.
+Dialogue: 0,0:18:09.40,0:18:10.79,dialogue,,0,0,0,,I'm afraid so.
+Dialogue: 0,0:18:10.79,0:18:12.44,dialogue,,0,0,0,,About that,
+Dialogue: 0,0:18:12.44,0:18:15.95,dialogue,,0,0,0,,honestly, I don't have much of a grasp\Non the hero legend.
+Dialogue: 0,0:18:15.95,0:18:18.70,dialogue,,0,0,0,,I'd appreciate it\Nif you could briefly explain it.
+Dialogue: 0,0:18:18.70,0:18:20.49,dialogue,,0,0,0,,I was just about to.
+Dialogue: 0,0:18:20.50,0:18:24.05,dialogue,,0,0,0,,Let's lay everything out now.
+Dialogue: 0,0:18:24.05,0:18:27.39,dialogue,,0,0,0,,Tell the story of\Nyour previous incarnations' deaths.
+Dialogue: 0,0:18:28.85,0:18:30.39,dialogue,,0,0,0,,The hero legend.
+Dialogue: 0,0:18:30.39,0:18:34.16,dialogue,,0,0,0,,Chapter 1 - The Shrine.
+Dialogue: 0,0:18:36.26,0:18:38.90,dialogue,,0,0,0,,Awakening on a stone altar,
+Dialogue: 0,0:18:38.90,0:18:40.75,dialogue,,0,0,0,,gazing up at the light,
+Dialogue: 0,0:18:40.75,0:18:43.88,dialogue,,0,0,0,,the hero realizes his destiny.
+Dialogue: 0,0:18:45.04,0:18:48.40,dialogue,,0,0,0,,Chapter 2 - The Village of Origin.
+Dialogue: 0,0:18:49.25,0:18:52.66,dialogue,,0,0,0,,There, the hero receives\Na divine revelation.
+Dialogue: 0,0:18:52.66,0:18:54.16,dialogue,,0,0,0,,Guided by God, he advances,
+Dialogue: 0,0:18:54.90,0:18:58.50,dialogue,,0,0,0,,faces trials, and his power awakens.
+Dialogue: 0,0:18:59.89,0:19:02.91,dialogue,,0,0,0,,Chapter 3 - The Furnace.
+Dialogue: 0,0:19:03.34,0:19:07.44,dialogue,,0,0,0,,A blade forged with flames\Nimbued with divine power,
+Dialogue: 0,0:19:07.44,0:19:09.69,dialogue,,0,0,0,,it is called the treasure.
+Dialogue: 0,0:19:09.70,0:19:12.85,dialogue,,0,0,0,,It becomes the hero's exclusive weapon.
+Dialogue: 0,0:19:13.65,0:19:17.00,dialogue,,0,0,0,,Chapter 4 - The Heavens and the Earth.
+Dialogue: 0,0:19:17.55,0:19:20.16,dialogue,,0,0,0,,After slaughtering countless beasts,
+Dialogue: 0,0:19:20.16,0:19:22.80,dialogue,,0,0,0,,saving countless people,
+Dialogue: 0,0:19:22.80,0:19:25.69,dialogue,,0,0,0,,and standing atop countless corpses,
+Dialogue: 0,0:19:25.69,0:19:28.64,dialogue,,0,0,0,,the hero casts his gaze beyond the summit.
+Dialogue: 0,0:19:29.75,0:19:33.30,dialogue,,0,0,0,,Final Chapter - New Horizons.
+Dialogue: 0,0:19:33.80,0:19:36.64,dialogue,,0,0,0,,Defeat the four Lords of Dark Beasts.
+Dialogue: 0,0:19:36.64,0:19:38.79,dialogue,,0,0,0,,Guide the people.
+Dialogue: 0,0:19:38.80,0:19:40.64,dialogue,,0,0,0,,Beyond the veil
+Dialogue: 0,0:19:40.64,0:19:42.57,dialogue,,0,0,0,,is the great work of God.
+Dialogue: 0,0:19:42.94,0:19:45.05,dialogue,,0,0,0,,Reclaim the world.
+Dialogue: 0,0:19:48.15,0:19:52.05,dialogue,,0,0,0,,Awaken, hero, and heed the word of God.
+Dialogue: 0,0:19:52.05,0:19:54.45,dialogue,,0,0,0,,The time for true awakening has come.
+Dialogue: 0,0:19:55.15,0:19:58.09,dialogue,,0,0,0,,As you know, that is the entirety of it.
+Dialogue: 0,0:19:58.10,0:19:59.65,dialogue,,0,0,0,,That's all there is.
+Dialogue: 0,0:20:00.06,0:20:02.42,dialogue,,0,0,0,,Same for the Village of Origin part.
+Dialogue: 0,0:20:03.06,0:20:06.05,dialogue,,0,0,0,,Although it's widely known as folklore,
+Dialogue: 0,0:20:06.05,0:20:09.90,dialogue,,0,0,0,,the original text doesn't even\Ncontain the word "magic."
+Dialogue: 0,0:20:09.90,0:20:14.00,dialogue,,0,0,0,,As for things not in the original,\Nthe Furnace part is the same.
+Dialogue: 0,0:20:14.00,0:20:16.45,dialogue,,0,0,0,,It doesn't mention the name Haiden\Nor the method of forging the treasure,
+Dialogue: 0,0:20:16.46,0:20:18.76,dialogue,,0,0,0,,yet they both exist in reality.
+Dialogue: 0,0:20:19.65,0:20:22.93,dialogue,,0,0,0,,I suspect there are different documents\Nin various places
+Dialogue: 0,0:20:22.93,0:20:26.35,dialogue,,0,0,0,,containing content\Nnot recorded in the original text.
+Dialogue: 0,0:20:26.36,0:20:29.60,dialogue,,0,0,0,,Just like the Book of Toah\Nthat Clen found.
+Dialogue: 0,0:20:30.00,0:20:33.30,dialogue,,0,0,0,,Is each chapter a separate volume?
+Dialogue: 0,0:20:34.60,0:20:36.85,dialogue,,0,0,0,,If Drel's objective was never the Furnace,
+Dialogue: 0,0:20:36.85,0:20:39.15,dialogue,,0,0,0,,but rather that book,
+Dialogue: 0,0:20:39.15,0:20:42.60,dialogue,,0,0,0,,does that mean he already knew about\Nthe existence of those books?
+Dialogue: 0,0:20:43.85,0:20:47.70,dialogue,,0,0,0,,Has Drel already read other volumes?
+Dialogue: 0,0:20:48.49,0:20:49.84,dialogue,,0,0,0,,If he read the one from this land,
+Dialogue: 0,0:20:49.85,0:20:53.10,dialogue,,0,0,0,,the Village of Origin from Chapter 2…
+Dialogue: 0,0:20:53.50,0:20:54.80,dialogue,,0,0,0,,Hero?
+Dialogue: 0,0:20:54.80,0:20:57.40,dialogue,,0,0,0,,Divine revelation… trials…
+Dialogue: 0,0:20:57.80,0:21:01.27,dialogue,,0,0,0,,If we can decipher and reproduce that,
+Dialogue: 0,0:21:02.56,0:21:05.30,dialogue,,0,0,0,,we might be able to learn the truth\Nabout the Chamber of Secrets.
+Dialogue: 0,0:21:08.30,0:21:09.94,dialogue,,0,0,0,,Wait a moment!
+Dialogue: 0,0:21:09.95,0:21:11.78,dialogue,,0,0,0,,You're so cunning!
+Dialogue: 0,0:21:12.15,0:21:13.30,dialogue,,0,0,0,,That Clen
+Dialogue: 0,0:21:13.30,0:21:15.50,dialogue,,0,0,0,,actually cut off our connection.
+Dialogue: 0,0:21:15.50,0:21:17.24,dialogue,,0,0,0,,I need to tell him as soon as possible.
+Dialogue: 0,0:21:23.55,0:21:26.35,dialogue,,0,0,0,,I remember he was\Nranked third in the year…
+Dialogue: 0,0:21:34.00,0:21:35.40,dialogue,,0,0,0,,A snail?
+Dialogue: 0,0:21:39.80,0:21:41.16,dialogue,,0,0,0,,What's going on?
+Dialogue: 0,0:21:41.60,0:21:45.00,dialogue,,0,0,0,,Its slime is reflecting my image.
+Dialogue: 0,0:21:49.69,0:21:51.50,dialogue,,0,0,0,,What was that just now?
+Dialogue: 0,0:21:56.50,0:21:58.10,dialogue,,0,0,0,,Something feels off.
+Dialogue: 0,0:22:00.95,0:22:04.10,dialogue,,0,0,0,,W-What?
+Dialogue: 0,0:22:04.10,0:22:09.20,dialogue,,0,0,0,,What is going on?

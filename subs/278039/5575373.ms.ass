@@ -1,0 +1,397 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 定位用777,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,10,10,10,1
+Style: tuong dong,Noto Sans,120,&H004B8C81,&H000000FF,&H0041685B,&H00000000,-1,0,0,0,100,100,0,0,1,4,2,2,10,120,10,1
+Style: 对白字,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:18.24,0:00:29.34,5-normal,,0,0,0,,{\fs80\fscy100\fad(120,300)\blur2\bord3\b1\c&H1D1E20&\3c&HF2EFF4&\pos(960,140)}The {\fs80\fscy100\fad(0,0)\blur2\bord3\b1\c&H6E00D0&\3c&HF2EFF4&\pos(960,130)}Reincarnation of {\fs80\fscy100\fad(0,0)\blur2\bord3\b1\c&H1D1E20&\3c&HF2EFF4&\pos(960,130)}the Strongest {\fs80\fscy100\fad(0,0)\blur2\bord3\b1\c&H6E00D0&\3c&HF2EFF4&\pos(960,130)}Exorcist {\fs80\fscy100\fad(0,0)\blur2\bord3\b1\c&H1D1E20&\3c&HF2EFF4&\pos(960,130)}in{\fs80\fscy100\fad(0,0)\blur2\bord3\b1\c&H6E00D0&\3c&HF2EFF4&\pos(960,130)} Another{\fs80\fscy100\fad(0,0)\blur2\bord3\b1\c&H1D1E20&\3c&HF2EFF4&\pos(960,130)} World
+Dialogue: 0,0:09:16.41,0:09:19.66,6-normal,,0,0,0,,{\fax\fs55\fscy100\fad(300,0)\blur0\bord0\b1\c&H0E0F0C&\3c&HC3ABA3&\pos(306.8,615.2)\frz11.87}Roh
+Dialogue: 0,0:09:26.00,0:09:29.00,5-normal,,0,0,0,,{\fs80\fscy100\fad(0,0)\blur4\bord0\b1\c&H2C2E31&\3c&HF2EFF4&\pos(968,255)}Episod 6
+Dialogue: 0,0:09:26.00,0:09:29.00,5-normal,,0,0,0,,{\fs80\fscy100\fad(0,0)\blur0\bord2\b1\c&H343232&\3c&HF2EFF4&\pos(960,245)}Episod 6
+Dialogue: 0,0:09:26.00,0:09:29.00,5-normal,,0,0,0,,{\fs120\fscy100\fad(0,0)\blur4\bord0\b1\c&H2C2E31&\3c&HF2EFF4&\pos(968,695)}Niat
+Dialogue: 0,0:09:26.00,0:09:29.00,5-normal,,0,0,0,,{\fs120\fscy100\fad(0,0)\blur0\bord2\b1\c&H343232&\3c&HF2EFF4&\pos(960,685)}Niat
+Dialogue: 0,0:01:32.69,0:01:34.40,Default,,0,0,0,,Perlawanan pusingan kedua
+Dialogue: 0,0:01:34.40,0:01:37.95,Default,,0,0,0,,kejohanan seni pertahankan\Ndiri sudah pun bermula!
+Dialogue: 0,0:01:38.10,0:01:40.69,Default,,0,0,0,,Peserta pertama,\NSeika Lamprogue!
+Dialogue: 0,0:01:45.07,0:01:47.06,Default,,0,0,0,,Yang bakal menjadi\Npihak lawannya ialah...
+Dialogue: 0,0:01:47.76,0:01:50.86,Default,,0,0,0,,Pengguna boneka, Labinaire!
+Dialogue: 0,0:01:51.54,0:01:52.90,Default,,0,0,0,,Pada pusingan pertamanya
+Dialogue: 0,0:01:52.90,0:01:56.16,Default,,0,0,0,,pihak lawannya tak berjaya\Nlangsung mendekati cokmarnya!
+Dialogue: 0,0:01:56.32,0:01:59.68,Default,,0,0,0,,Sejauh mana ia mampu menentang\Nlawannya yang ahli sihir juga?
+Dialogue: 0,0:02:04.44,0:02:07.21,Default,,0,0,0,,Tengoklah golem saya.
+Dialogue: 0,0:02:07.54,0:02:11.85,Default,,0,0,0,,Saya cipta golem ini khusus\Nuntuk melawan ahli sihir!
+Dialogue: 0,0:02:12.36,0:02:15.25,Default,,0,0,0,,Kamu tak berpeluang\Nuntuk mengalahkan saya!
+Dialogue: 0,0:02:20.28,0:02:22.10,Default,,0,0,0,,Perlawanan bermula sekarang!
+Dialogue: 0,0:02:22.49,0:02:25.58,Default,,0,0,0,,Kalau nak menyerah kalah,\Nsekaranglah masanya!
+Dialogue: 0,0:02:30.84,0:02:31.89,Default,,0,0,0,,Kuseru.
+Dialogue: 0,0:02:35.92,0:02:37.44,Default,,0,0,0,,Kamaitachi.
+Dialogue: 0,0:02:40.88,0:02:42.19,Default,,0,0,0,,Wah!
+Dialogue: 0,0:02:42.19,0:02:44.85,Default,,0,0,0,,Golem Rabinaire hancur!
+Dialogue: 0,0:02:45.28,0:02:50.56,Default,,0,0,0,,Ia dihancurkan dengan sekelip\Nmata oleh sihir Seika!
+Dialogue: 0,0:02:50.56,0:02:52.71,Default,,0,0,0,,Apa yang telah berlaku...
+Dialogue: 0,0:02:53.73,0:02:56.64,Default,,0,0,0,,Kalau nak menyerah kalah,\Nsekaranglah masanya.
+Dialogue: 0,0:03:00.15,0:03:02.64,Default,,0,0,0,,Maaf, saya menyerah kalah!
+Dialogue: 0,0:03:09.40,0:03:10.97,Default,,0,0,0,,Bahayanya tadi.
+Dialogue: 0,0:03:11.33,0:03:13.67,Default,,0,0,0,,Eh? Kenapa pula?
+Dialogue: 0,0:03:13.89,0:03:17.32,Default,,0,0,0,,Dalam perlawanan ini,\Nseruan haram digunakan.
+Dialogue: 0,0:03:17.62,0:03:19.37,Default,,0,0,0,,Kalau saya ditangkap\Nmenyeru youkai,
+Dialogue: 0,0:03:19.37,0:03:21.09,Default,,0,0,0,,saya akan disingkirkan.
+Dialogue: 0,0:03:21.47,0:03:23.65,Default,,0,0,0,,Begitu rupanya.
+Dialogue: 0,0:03:27.82,0:03:29.11,Default,,0,0,0,,Kerja yang bagus.
+Dialogue: 0,0:03:29.44,0:03:30.40,Default,,0,0,0,,Efa.
+Dialogue: 0,0:03:30.87,0:03:32.36,Default,,0,0,0,,Oh... ya!
+Dialogue: 0,0:03:32.58,0:03:34.46,Default,,0,0,0,,Tahniah, Seika.
+Dialogue: 0,0:03:34.69,0:03:37.20,Default,,0,0,0,,Efa sangat risaukan\Ntentang kamu tahu?
+Dialogue: 0,0:03:37.59,0:03:39.96,Default,,0,0,0,,Selepas dia nampak apa\Nyang terjadi kepada Kyle
+Dialogue: 0,0:03:39.96,0:03:42.38,Default,,0,0,0,,dia kata lebih baik\Nkamu berkecuali.
+Dialogue: 0,0:03:42.82,0:03:44.91,Default,,0,0,0,,Tengoklah. Elok saja\Nsaya dapat balik ke sini.
+Dialogue: 0,0:03:45.35,0:03:46.53,Default,,0,0,0,,Cedera pun saya tak ada.
+Dialogue: 0,0:03:48.66,0:03:52.20,Default,,0,0,0,,Walaupun begitu, cepat\Nbetul dia menyerah kalah.
+Dialogue: 0,0:03:52.47,0:03:55.62,Default,,0,0,0,,Pusingan kamu sangat\Ntak menyeronokkan.
+Dialogue: 0,0:03:57.74,0:03:59.28,Default,,0,0,0,,Kalau kamu menang,
+Dialogue: 0,0:03:59.30,0:04:01.72,Default,,0,0,0,,kamu ada niat untuk\Nsertai pengawal diraja ke?
+Dialogue: 0,0:04:01.72,0:04:03.57,Default,,0,0,0,,Taklah. Saya akan tarik diri.
+Dialogue: 0,0:04:04.21,0:04:07.27,Default,,0,0,0,,Oh yakah? Baguslah kalau begitu.
+Dialogue: 0,0:04:07.54,0:04:08.40,Default,,0,0,0,,Kenapa?
+Dialogue: 0,0:04:08.40,0:04:10.28,Default,,0,0,0,,Tak ada apa-apa.
+Dialogue: 0,0:04:10.94,0:04:13.60,Default,,0,0,0,,Tapi kamu yang buka cerita\Njika saya jadi pemenang.
+Dialogue: 0,0:04:13.84,0:04:15.95,Default,,0,0,0,,Saya tak akan sertai\Nmereka sesenang itu.
+Dialogue: 0,0:04:16.49,0:04:18.71,Default,,0,0,0,,Tak tahulah mengapa tapi
+Dialogue: 0,0:04:18.71,0:04:20.56,Default,,0,0,0,,saya tak boleh bayangkan\Nkalau kamu kalah.
+Dialogue: 0,0:04:21.03,0:04:22.57,Default,,0,0,0,,Efa pun tak boleh\Nbayangkan juga bukan?
+Dialogue: 0,0:04:22.97,0:04:24.31,Default,,0,0,0,,Tak pasti.
+Dialogue: 0,0:04:24.53,0:04:26.16,Default,,0,0,0,,Tapi kalau kamu kalah...
+Dialogue: 0,0:04:26.16,0:04:27.19,Default,,0,0,0,,Efa.
+Dialogue: 0,0:04:27.36,0:04:28.79,Default,,0,0,0,,Semuanya akan okey.
+Dialogue: 0,0:04:28.88,0:04:29.82,Default,,0,0,0,,Betul ini?
+Dialogue: 0,0:04:30.35,0:04:31.26,Default,,0,0,0,,Betul.
+Dialogue: 0,0:04:31.95,0:04:33.00,Default,,0,0,0,,Saya tak tipu.
+Dialogue: 0,0:04:33.23,0:04:35.36,Default,,0,0,0,,Sebab benda ini macam\Npermainan budak saja.
+Dialogue: 0,0:04:35.75,0:04:37.06,Default,,0,0,0,,Janji ya!
+Dialogue: 0,0:04:37.29,0:04:38.78,Default,,0,0,0,,Terima kasih kerana menunggu!
+Dialogue: 0,0:04:38.87,0:04:39.32,Default,,0,0,0,,Huh?
+Dialogue: 0,0:04:39.32,0:04:40.47,Default,,0,0,0,,Perlawanan pusingan kedua
+Dialogue: 0,0:04:40.47,0:04:42.14,Default,,0,0,0,,- bakal diteruskan sekarang!\N- Dengar itu?
+Dialogue: 0,0:04:42.14,0:04:44.29,Default,,0,0,0,,Sampai bila kamu nak menggedik?
+Dialogue: 0,0:04:44.77,0:04:46.80,Default,,0,0,0,,Perlawanan budak baharu\Nitu nak bermula sekarang.
+Dialogue: 0,0:04:47.36,0:04:50.18,Default,,0,0,0,,Menggedik kamu kata?
+Dialogue: 0,0:04:51.08,0:04:51.94,Default,,0,0,0,,Mabel.
+Dialogue: 0,0:04:52.34,0:04:54.83,Default,,0,0,0,,Dia pun menang pusingan pertama.
+Dialogue: 0,0:04:55.70,0:04:57.04,Default,,0,0,0,,Bagaimana dengan\Npusingan kali ini?
+Dialogue: 0,0:04:58.28,0:05:02.27,Default,,0,0,0,,Hauro ialah seorang pengguna\Nunsur tanah yang hebat!
+Dialogue: 0,0:05:02.48,0:05:05.88,Default,,0,0,0,,Di sini pula, Mabel seorang\Npelajar baharu akademi sihir.
+Dialogue: 0,0:05:05.88,0:05:09.28,Default,,0,0,0,,Bagaimana dia akan menewaskan\Nlawan yang guna unsur sama?
+Dialogue: 0,0:05:09.85,0:05:11.64,Default,,0,0,0,,Perlawanan bermula sekarang!
+Dialogue: 0,0:05:12.86,0:05:14.40,Default,,0,0,0,,Rock Blast!
+Dialogue: 0,0:05:23.04,0:05:25.68,Default,,0,0,0,,Rock Blast! Rock Blast!
+Dialogue: 0,0:05:36.29,0:05:39.06,Default,,0,0,0,,Yang kuning itu denyutan\Ndan ledakan bumi.
+Dialogue: 0,0:05:39.38,0:05:41.92,Default,,0,0,0,,Jadilah ia gunung yang curam\Nyang berceranggah dan tinggi.
+Dialogue: 0,0:05:42.21,0:05:43.54,Default,,0,0,0,,Sihir tahap tinggi?
+Dialogue: 0,0:05:44.22,0:05:47.27,Default,,0,0,0,,Dia dah tahu yang sihir tahap\Npertengahan tak akan berguna.
+Dialogue: 0,0:05:53.85,0:05:56.17,Default,,0,0,0,,Yang kuning itu denyutan\Ndan ledakan bumi.
+Dialogue: 0,0:05:56.46,0:05:59.08,Default,,0,0,0,,Jadilah ia gunung yang curam\Nyang berceranggah...
+Dialogue: 0,0:06:11.01,0:06:12.70,Default,,0,0,0,,Apa benda itu?
+Dialogue: 0,0:06:12.88,0:06:14.85,Default,,0,0,0,,Mungkin sihir graviti.
+Dialogue: 0,0:06:15.47,0:06:16.88,Default,,0,0,0,,Mungkin dia memberatkan
+Dialogue: 0,0:06:17.17,0:06:19.09,Default,,0,0,0,,senjata rapiernya\Ndan melontarkan ia.
+Dialogue: 0,0:06:19.52,0:06:22.21,Default,,0,0,0,,Tapi tak susah ke?
+Dialogue: 0,0:06:22.26,0:06:25.01,Default,,0,0,0,,Sebab kalau berat sangat\Nnak hayun pun susah.
+Dialogue: 0,0:06:25.49,0:06:29.35,Default,,0,0,0,,Dia juga menggunakan sihir\Nketika membaling ia, bukan?
+Dialogue: 0,0:06:30.07,0:06:31.86,Default,,0,0,0,,Malah, mantera\Npun dia tak sebut.
+Dialogue: 0,0:06:32.26,0:06:33.65,Default,,0,0,0,,Benda begitu...
+Dialogue: 0,0:06:34.00,0:06:35.62,Default,,0,0,0,,Saya pun tertanya-tanya.
+Dialogue: 0,0:06:35.85,0:06:37.14,Default,,0,0,0,,Cara dia menghunus pedang itu...
+Dialogue: 0,0:06:37.73,0:06:39.82,Default,,0,0,0,,Teknik itu bukan senang\Nuntuk dikuasai.
+Dialogue: 0,0:06:40.66,0:06:41.81,Default,,0,0,0,,Bagaimana dia\Ndapat menguasainya...
+Dialogue: 0,0:06:59.28,0:07:00.85,Default,,0,0,0,,Saya menyerah kalah.
+Dialogue: 0,0:07:00.85,0:07:03.36,Default,,0,0,0,,Pemenang, Mabel Crane!
+Dialogue: 0,0:07:03.71,0:07:06.04,Default,,0,0,0,,Dia mempersembahkan\Ntekniknya dengan hebat sekali!
+Dialogue: 0,0:07:06.48,0:07:08.37,Default,,0,0,0,,Pedang milik adiwira\Nberambut merah itu
+Dialogue: 0,0:07:08.37,0:07:10.37,Default,,0,0,0,,tak mampu dihentikan!
+Dialogue: 0,0:07:10.63,0:07:12.85,Default,,0,0,0,,Tadi dia ada\Nsebut 'adiwira' kah?
+Dialogue: 0,0:07:13.89,0:07:16.49,Default,,0,0,0,,Kenapa dia gelar Mabel \Nsebagai seorang adiwira?
+Dialogue: 0,0:07:17.01,0:07:18.45,Default,,0,0,0,,Kamu tanya kenapa?
+Dialogue: 0,0:07:18.98,0:07:20.59,Default,,0,0,0,,Kamu tak tahu ke?
+Dialogue: 0,0:07:21.02,0:07:25.13,Default,,0,0,0,,Mabel itu nama adiwira kedua\Nterkuat dalam sejarahlah.
+Dialogue: 0,0:07:26.61,0:07:28.09,Default,,0,0,0,,Senjata yang\Ndigunakan pun sama.
+Dialogue: 0,0:07:28.09,0:07:29.85,Default,,0,0,0,,Mungkin dia nampak seperti\Nseorang adiwira juga.
+Dialogue: 0,0:07:34.00,0:07:35.22,Default,,0,0,0,,Begitu rupanya.
+Dialogue: 0,0:07:35.78,0:07:37.22,Default,,0,0,0,,Ceritanya berkait rapat.
+Dialogue: 0,0:07:55.97,0:07:58.75,Default,,0,0,0,,Melepaskan merpati pada\Nwaktu pagi lebih afdal, bukan?
+Dialogue: 0,0:08:02.12,0:08:04.02,Default,,0,0,0,,Kamu perisik dari \Npuak iblis, bukan?
+Dialogue: 0,0:08:04.95,0:08:06.74,Default,,0,0,0,,Apa yang kamu merepek ini?
+Dialogue: 0,0:08:07.65,0:08:09.67,Default,,0,0,0,,Macam-macam saya\Nnak tanya kamu.
+Dialogue: 0,0:08:10.02,0:08:13.09,Default,,0,0,0,,Contohnya, tentang isi\Nkandungan nota merpati itu.
+Dialogue: 0,0:08:13.26,0:08:15.20,Default,,0,0,0,,Saya ada kerja sekarang.
+Dialogue: 0,0:08:15.59,0:08:17.32,Default,,0,0,0,,Saya pergi dulu, budak kecil.
+Dialogue: 0,0:08:21.42,0:08:24.42,Default,,0,0,0,,Fasa Kayu! \NJutsu akar berlingkar!
+Dialogue: 0,0:08:26.42,0:08:30.00,Default,,0,0,0,,Cis! Bagaimana\Nkamu boleh tahu?!
+Dialogue: 0,0:08:30.40,0:08:33.12,Default,,0,0,0,,Saya terdengar rahsia antara\N kamu dan pemberi maklumat.
+Dialogue: 0,0:08:34.70,0:08:36.91,Default,,0,0,0,,Patutnya dalam kereta\Nkuda itu tak ada orang!
+Dialogue: 0,0:08:38.46,0:08:41.38,Default,,0,0,0,,Manusia yang tak\Nada pada waktu itu.
+Dialogue: 0,0:08:42.81,0:08:44.91,Default,,0,0,0,,Susah betul saya
+Dialogue: 0,0:08:45.17,0:08:48.37,Default,,0,0,0,,mengumpul maklumat tentang\N 'majlis' dari seluruh bandar.
+Dialogue: 0,0:08:48.65,0:08:51.71,Default,,0,0,0,,Majlis? Seika Lamprogue...
+Dialogue: 0,0:08:52.34,0:08:53.96,Default,,0,0,0,,Siapa kamu sebenarnya?
+Dialogue: 0,0:08:55.10,0:08:58.80,Default,,0,0,0,,Kamu ada tengok\Nperlawanan saya rupanya.
+Dialogue: 0,0:08:59.38,0:09:00.32,Default,,0,0,0,,Alang-alang itu,
+Dialogue: 0,0:09:00.38,0:09:04.29,Default,,0,0,0,,boleh kamu kongsi informasi\Nyang kamu cuba hantar?
+Dialogue: 0,0:09:05.65,0:09:07.14,Default,,0,0,0,,Siapa pula yang\Nakan kongsi dengan kamu?
+Dialogue: 0,0:09:08.10,0:09:08.90,Default,,0,0,0,,Betul.
+Dialogue: 0,0:09:09.50,0:09:11.01,Default,,0,0,0,,Kamu akan seksa saya?
+Dialogue: 0,0:09:11.42,0:09:13.68,Default,,0,0,0,,Jangan haraplah\Nsaya akan buka mulut!
+Dialogue: 0,0:09:14.50,0:09:15.26,Default,,0,0,0,,Kalau begitu,
+Dialogue: 0,0:09:15.78,0:09:17.70,Default,,0,0,0,,saya akan tanya\Nroh kamu sendiri.
+Dialogue: 0,0:09:20.18,0:09:21.28,Default,,0,0,0,,Kuseru.
+Dialogue: 0,0:09:24.34,0:09:25.25,Default,,0,0,0,,Satori.
+Dialogue: 0,0:09:36.33,0:09:39.28,Default,,0,0,0,,- Ada apa dengan raksa-\N- Raksasa ini...
+Dialogue: 0,0:09:39.73,0:09:42.25,Default,,0,0,0,,Budak ini\Nseorang penyeru ke?
+Dialogue: 0,0:09:42.93,0:09:43.62,Default,,0,0,0,,Dia boleh bercak-
+Dialogue: 0,0:09:43.91,0:09:45.66,Default,,0,0,0,,Dia boleh bercakap?
+Dialogue: 0,0:09:46.03,0:09:48.64,Default,,0,0,0,,Dia boleh\Nmembaca fikiran saya?
+Dialogue: 0,0:09:48.96,0:09:51.04,Default,,0,0,0,,Matilah saya. Kenapa?
+Dialogue: 0,0:09:53.89,0:09:57.40,Default,,0,0,0,,Ya. Satori ialah youkai yang\Nboleh baca fikiran manusia.
+Dialogue: 0,0:09:58.66,0:09:59.72,Default,,0,0,0,,Saya tak teragak\Nuntuk mulakan.
+Dialogue: 0,0:10:00.37,0:10:01.98,Default,,0,0,0,,Siapa orang atasan kamu?
+Dialogue: 0,0:10:02.96,0:10:04.80,Default,,0,0,0,,Saya tak akan beritahu kamu!
+Dialogue: 0,0:10:07.46,0:10:09.51,Default,,0,0,0,,Baron Bol Bofis.
+Dialogue: 0,0:10:10.15,0:10:12.13,Default,,0,0,0,,Hitam... Yang Berhormat...
+Dialogue: 0,0:10:12.40,0:10:14.54,Default,,0,0,0,,Kubu... Hutan..?
+Dialogue: 0,0:10:15.80,0:10:18.45,Default,,0,0,0,,Oh. Atas lagi siapa?
+Dialogue: 0,0:10:20.42,0:10:23.49,Default,,0,0,0,,Tak tahu... Saya tak tahu...
+Dialogue: 0,0:10:23.49,0:10:26.93,Default,,0,0,0,,Adipati El Edentrada\Nterhormat...
+Dialogue: 0,0:10:26.93,0:10:29.58,Default,,0,0,0,,Ramalan... bahaya... adiwira.
+Dialogue: 0,0:10:30.04,0:10:31.44,Default,,0,0,0,,Bunyinya teruk.
+Dialogue: 0,0:10:32.16,0:10:33.33,Default,,0,0,0,,Saya cuma ingin kepastian.
+Dialogue: 0,0:10:33.55,0:10:36.03,Default,,0,0,0,,Mereka semua dari\Nbangsa iblis, bukan?
+Dialogue: 0,0:10:36.52,0:10:41.43,Default,,0,0,0,,Betul itu...\NLuwick... Luwic...
+Dialogue: 0,0:10:41.78,0:10:44.54,Default,,0,0,0,,Wilayah Iblis, timur laut.
+Dialogue: 0,0:10:44.54,0:10:46.71,Default,,0,0,0,,Sumber komersial...
+Dialogue: 0,0:10:46.95,0:10:49.27,Default,,0,0,0,,Terletak di pinggir bandar diraja...
+Dialogue: 0,0:10:49.27,0:10:51.26,Default,,0,0,0,,Sumber komersial\Nmereka adalah...
+Dialogue: 0,0:10:51.58,0:10:54.98,Default,,0,0,0,,Kamu pasti informasi\Nitu tentang adiwira?
+Dialogue: 0,0:10:55.38,0:10:56.58,Default,,0,0,0,,Betul itu.
+Dialogue: 0,0:10:57.12,0:10:59.97,Default,,0,0,0,,Macam mana dia tahu\Ntentang kelahiran adiwira?
+Dialogue: 0,0:11:00.17,0:11:03.61,Default,,0,0,0,,Betul itu. Dia berpihak\Nkepada bangsa iblis ke?
+Dialogue: 0,0:11:03.95,0:11:08.40,Default,,0,0,0,,Dari perisik ke? Informasi \Nterhad? Seorang manusia?
+Dialogue: 0,0:11:08.92,0:11:10.86,Default,,0,0,0,,Sampai mana dia tahu?
+Dialogue: 0,0:11:10.86,0:11:12.21,Default,,0,0,0,,Jangan kisah pasal saya.
+Dialogue: 0,0:11:12.77,0:11:15.27,Default,,0,0,0,,Sebutkan nama adiwira\Nyang kamu sedang selidik.
+Dialogue: 0,0:11:15.99,0:11:18.65,Default,,0,0,0,,Mabel Crane.
+Dialogue: 0,0:11:20.02,0:11:21.91,Default,,0,0,0,,Kenapa kamu rasa\Ndia seorang adiwira?
+Dialogue: 0,0:11:22.39,0:11:26.60,Default,,0,0,0,,Kerana tarikh lahir dan\N tarik wahyu diturunkan sama.
+Dialogue: 0,0:11:27.45,0:11:30.53,Default,,0,0,0,,Jantina dan warna\N rambut pun sepadan.
+Dialogue: 0,0:11:31.20,0:11:34.56,Default,,0,0,0,,Selain itu, dia juga \Nkuat. Lagipun...
+Dialogue: 0,0:11:35.65,0:11:38.67,Default,,0,0,0,,Tahun lepas, mata-mata\Nyang dihantar ke akademi
+Dialogue: 0,0:11:38.88,0:11:41.92,Default,,0,0,0,,bersama pembunuh upahan\N hilang serta merta.
+Dialogue: 0,0:11:42.42,0:11:45.20,Default,,0,0,0,,Namun sesi \Nkemasukannya bercanggahan.
+Dialogue: 0,0:11:45.20,0:11:49.28,Default,,0,0,0,,Mungkin kerana manipulasi\N maklumat dan khabar angin.
+Dialogue: 0,0:11:50.07,0:11:53.78,Default,,0,0,0,,Maka dengan itu, Mabel Crane\N dinobatkan sebagai adiwira
+Dialogue: 0,0:11:54.06,0:11:56.88,Default,,0,0,0,,dan khabar itu tersebar\N sesama pemberi maklumat.
+Dialogue: 0,0:11:57.38,0:11:59.65,Default,,0,0,0,,Baiklah. Cukup di sini saja.
+Dialogue: 0,0:12:01.22,0:12:02.64,Default,,0,0,0,,Terima kasih banyak.
+Dialogue: 0,0:12:03.17,0:12:05.37,Default,,0,0,0,,Disebabkan kamu, saya dapat\Nkumpul informasi secukupnya.
+Dialogue: 0,0:12:09.79,0:12:11.97,Default,,0,0,0,,Syabas, Satori.
+Dialogue: 0,0:12:13.72,0:12:15.63,Default,,0,0,0,,Dia ganjaran kamu.\NKamu boleh makan dia.
+Dialogue: 0,0:12:20.01,0:12:22.29,Default,,0,0,0,,- Apa dia? Makan saya?\N- Apa dia? Makan saya?
+Dialogue: 0,0:12:22.29,0:12:23.53,Default,,0,0,0,,Merepek!
+Dialogue: 0,0:12:23.81,0:12:24.96,Default,,0,0,0,,Jangan bergurau dengan saya!
+Dialogue: 0,0:12:25.31,0:12:26.43,Default,,0,0,0,,Hentikan!
+Dialogue: 0,0:12:30.77,0:12:32.34,Default,,0,0,0,,Hentikan...
+Dialogue: 0,0:12:33.65,0:12:35.04,Default,,0,0,0,,Sengsara...
+Dialogue: 0,0:12:45.37,0:12:46.56,Default,,0,0,0,,Beramuklah.
+Dialogue: 0,0:12:46.90,0:12:48.19,Default,,0,0,0,,Menyesal pun tak berguna.
+Dialogue: 0,0:12:48.57,0:12:51.22,Default,,0,0,0,,Bahaya kalau dibiarkan.
+Dialogue: 0,0:12:51.82,0:12:53.51,Default,,0,0,0,,Jangan baca fikiran saya
+Dialogue: 0,0:12:54.02,0:12:55.04,Default,,0,0,0,,Satori.
+Dialogue: 0,0:12:55.68,0:12:56.73,Default,,0,0,0,,Saya akan bunuh kamu.
+Dialogue: 0,0:13:00.48,0:13:01.65,Default,,0,0,0,,Kerja yang bagus.
+Dialogue: 0,0:13:02.01,0:13:03.59,Default,,0,0,0,,Kamu boleh balik sekarang.
+Dialogue: 0,0:13:12.65,0:13:14.90,Default,,0,0,0,,Tu-Tuan Seika...
+Dialogue: 0,0:13:15.86,0:13:17.17,Default,,0,0,0,,Maaf.
+Dialogue: 0,0:13:17.34,0:13:18.64,Default,,0,0,0,,Ketakutan kamu dibuatnya.
+Dialogue: 0,0:13:25.73,0:13:28.62,Default,,0,0,0,,Baiklah. Apa yang dia\Ncuba sampaikan sebenarnya?
+Dialogue: 0,0:13:31.30,0:13:34.88,Default,,0,0,0,,Cis. Saya patut tanya\Ndia kata laluan dahulu.
+Dialogue: 0,0:13:35.47,0:13:38.48,Default,,0,0,0,,Tapi saya dah tahu bahawa\Nsasarannya adalah akademi.
+Dialogue: 0,0:13:38.93,0:13:40.34,Default,,0,0,0,,Apa dia?
+Dialogue: 0,0:13:41.02,0:13:43.89,Default,,0,0,0,,Pelan untuk menjadikan \NMabel sebagai pemenang palsu.
+Dialogue: 0,0:13:44.40,0:13:45.57,Default,,0,0,0,,Lalu menarik\N perhatian orang ramai.
+Dialogue: 0,0:13:47.15,0:13:48.98,Default,,0,0,0,,Demi mangalihkan perhatian bangsa iblis
+Dialogue: 0,0:13:49.49,0:13:51.26,Default,,0,0,0,, daripada melihat Amyu,\N si adiwira yang sebenar,
+Dialogue: 0,0:13:52.64,0:13:54.85,Default,,0,0,0,,Kenapa tuan\Nberfikiran begitu?
+Dialogue: 0,0:13:55.25,0:13:57.09,Default,,0,0,0,,Kerana ketika Cordell\Nmenjumpai Amyu
+Dialogue: 0,0:13:57.50,0:14:00.25,Default,,0,0,0,,mungkin pihak akademi\N dapat maklumat itu juga.
+Dialogue: 0,0:14:01.17,0:14:03.79,Default,,0,0,0,,Bangsa iblis mempermainkan\Nperasaan manusia, bukan?
+Dialogue: 0,0:14:03.79,0:14:06.85,Default,,0,0,0,,Kerajaan Diraja juga guna\N iblis sebagai perisik.
+Dialogue: 0,0:14:07.51,0:14:08.85,Default,,0,0,0,,Tapi sejurus selepas itu,
+Dialogue: 0,0:14:09.09,0:14:10.53,Default,,0,0,0,,hanya bangsa iblis saja yang
+Dialogue: 0,0:14:10.62,0:14:13.08,Default,,0,0,0,,terlepas pandang yang Amyu \Nadalah adiwira yang sebenar.
+Dialogue: 0,0:14:13.84,0:14:16.77,Default,,0,0,0,,Lagipun saya tahu\N maklumat itu kerana
+Dialogue: 0,0:14:16.77,0:14:19.32,Default,,0,0,0,,sayalah yang bunuh pembunuh\N upahan dan orang dalam.
+Dialogue: 0,0:14:19.91,0:14:21.12,Default,,0,0,0,,Begitu rupanya.
+Dialogue: 0,0:14:22.00,0:14:25.76,Default,,0,0,0,,Tuan tak kisah tentang\N asal usul si Mabel itu ke?
+Dialogue: 0,0:14:26.48,0:14:29.54,Default,,0,0,0,,Saya pun tertanya-tanya.
+Dialogue: 0,0:14:30.03,0:14:32.04,Default,,0,0,0,,Tapi saya tak nak\N tahu secara mendalam.
+Dialogue: 0,0:14:32.78,0:14:34.36,Default,,0,0,0,,Tiada yang lebih\N bermakna buat saya jika
+Dialogue: 0,0:14:34.88,0:14:36.88,Default,,0,0,0,,Amyu dapat dilindungi.
+Dialogue: 0,0:14:37.81,0:14:39.43,Default,,0,0,0,,Agaknya kenapa tuan pengetua
+Dialogue: 0,0:14:39.67,0:14:43.46,Default,,0,0,0,,mengarahkan tuan untuk\Nmasuk ke perlawanan ini ya?
+Dialogue: 0,0:14:44.27,0:14:45.82,Default,,0,0,0,,Tentang itu...
+Dialogue: 0,0:14:46.03,0:14:47.73,Default,,0,0,0,,tak lama lagi kita akan tahu.
+Dialogue: 0,0:14:52.20,0:14:53.81,Default,,0,0,0,,Kyle yang memiliki Mata Jahat
+Dialogue: 0,0:14:54.02,0:14:56.10,Default,,0,0,0,,memenangi pusingan seterusnya\Nseperti yang sebelumnya.
+Dialogue: 0,0:14:57.01,0:14:59.08,Default,,0,0,0,,Pihak lawannya kuat sehingga\Ntiada tandingannya tapi
+Dialogue: 0,0:14:59.36,0:15:01.48,Default,,0,0,0,,lumpuh di hadapan Kyle yang\Nmemiliki Mata Jahat.
+Dialogue: 0,0:15:02.26,0:15:04.23,Default,,0,0,0,,Seorang pahlawan\Nyang bernama Reinas
+Dialogue: 0,0:15:04.74,0:15:06.43,Default,,0,0,0,,menggunakan unsur tanah dan\Nangin pada pusingan pertama.
+Dialogue: 0,0:15:06.89,0:15:09.81,Default,,0,0,0,,Pada pusingan kedua pula,\Nunsur api dan air.
+Dialogue: 0,0:15:09.81,0:15:11.73,Default,,0,0,0,,Lalu dia berjaya memenangi\Npusingan tersebut.
+Dialogue: 0,0:15:17.10,0:15:17.95,Default,,0,0,0,,Hei.
+Dialogue: 0,0:15:18.73,0:15:20.40,Default,,0,0,0,,Seika Lamprogue.
+Dialogue: 0,0:15:20.99,0:15:22.74,Default,,0,0,0,,Kamu boleh tahan hebat.
+Dialogue: 0,0:15:22.88,0:15:26.00,Default,,0,0,0,,Semoga kita dapat berjumpa\Ndi perlawanan akhir.
+Dialogue: 0,0:15:26.27,0:15:27.85,Default,,0,0,0,,Jangan kalah ya.
+Dialogue: 0,0:15:28.22,0:15:32.58,Default,,0,0,0,,Disebabkan pengguna empat\Nunsur sihir sangat istimewa
+Dialogue: 0,0:15:32.58,0:15:34.39,Default,,0,0,0,,cepat saja dia menjadi\Nbuah mulut orang ramai.
+Dialogue: 0,0:15:34.88,0:15:35.81,Default,,0,0,0,,Oleh itu
+Dialogue: 0,0:15:36.03,0:15:38.32,Default,,0,0,0,,dia digeruni oleh pihak\Nlawan pada pusingan ketiga.
+Dialogue: 0,0:15:40.96,0:15:42.74,Default,,0,0,0,,Pihak lawan saya\Npada pusingan ketiga
+Dialogue: 0,0:15:43.04,0:15:44.69,Default,,0,0,0,,merupakan seorang ahli nujum.
+Dialogue: 0,0:15:45.33,0:15:46.55,Default,,0,0,0,,Fasa Bumi dan Air.
+Dialogue: 0,0:15:47.04,0:15:48.43,Default,,0,0,0,,Jutsu Konkrit Bercampur.
+Dialogue: 0,0:15:49.02,0:15:51.36,Default,,0,0,0,,Tapi dia terlalu\Nsenang untuk dikalahkan.
+Dialogue: 0,0:15:52.29,0:15:53.81,Default,,0,0,0,,Kalau cerita\N tentang Mabel pula,
+Dialogue: 0,0:15:54.52,0:15:56.90,Default,,0,0,0,,dia berjaya menewaskan\Nlawannya dengan senang.
+Dialogue: 0,0:15:58.66,0:15:59.77,Default,,0,0,0,,Seika Lamprogue.
+Dialogue: 0,0:16:02.76,0:16:04.37,Default,,0,0,0,,Hei. Tahniah.
+Dialogue: 0,0:16:05.40,0:16:07.33,Default,,0,0,0,,Kita berdua akan berlawan \Npada perlawanan separuh akhir.
+Dialogue: 0,0:16:08.07,0:16:09.12,Default,,0,0,0,,Tolong menyerah kalah.
+Dialogue: 0,0:16:10.02,0:16:10.88,Default,,0,0,0,,Kenapa?
+Dialogue: 0,0:16:11.65,0:16:14.29,Default,,0,0,0,,Ini bukan perlawanan\Nyang kamu fikirkan.
+Dialogue: 0,0:16:14.93,0:16:18.84,Default,,0,0,0,,Saya tak faham apa\Nyang kamu cuba cakap.
+Dialogue: 0,0:16:19.56,0:16:22.36,Default,,0,0,0,,Tak eloklah. Kalau nak\Nmaju ke pusingan seterusnya
+Dialogue: 0,0:16:22.80,0:16:24.74,Default,,0,0,0,,kita harus berlawan\Ndengan adil dan saksama.
+Dialogue: 0,0:16:25.46,0:16:27.21,Default,,0,0,0,,Saya tahu kamu kuat.
+Dialogue: 0,0:16:27.53,0:16:29.73,Default,,0,0,0,,Kamu lebih kuat dari\Nkesemua pihak lawan saya.
+Dialogue: 0,0:16:30.05,0:16:32.15,Default,,0,0,0,,Dan saya mungkin akan berlawan dengan serius.
+Dialogue: 0,0:16:32.92,0:16:34.94,Default,,0,0,0,,Saya tak akan kalah.
+Dialogue: 0,0:16:35.14,0:16:37.46,Default,,0,0,0,,Tolonglah. Kamu\Npun tak mahu mati, bukan?
+Dialogue: 0,0:16:39.93,0:16:40.77,Default,,0,0,0,,Tak nak.
+Dialogue: 0,0:16:42.58,0:16:45.08,Default,,0,0,0,,Mengaku saja kalau tak\Nyakin boleh kalahkan saya.
+Dialogue: 0,0:16:45.40,0:16:47.41,Default,,0,0,0,,Jangan macam-macamlah! Kam-
+Dialogue: 0,0:16:47.41,0:16:49.41,Default,,0,0,0,,Disebabkan Zagan\Nsudah menyerah kalah,
+Dialogue: 0,0:16:49.41,0:16:51.19,Default,,0,0,0,,maka pemenangnya adalah Kyle!
+Dialogue: 0,0:16:52.22,0:16:54.37,Default,,0,0,0,,Jumlah penonton\Nsemakin meningkat.
+Dialogue: 0,0:16:54.80,0:16:56.55,Default,,0,0,0,,Kalau pusingan\Nkedua dihentikan,
+Dialogue: 0,0:16:56.74,0:16:58.39,Default,,0,0,0,,sudah tentu semua\Norang akan marah.
+Dialogue: 0,0:16:59.20,0:17:02.25,Default,,0,0,0,,Saya tak faham kenapa mereka\Nhantar orang macam kamu.
+Dialogue: 0,0:17:02.98,0:17:03.83,Default,,0,0,0,,Tapi
+Dialogue: 0,0:17:04.04,0:17:05.44,Default,,0,0,0,,tolonglah serah kalah.
+Dialogue: 0,0:17:06.93,0:17:08.46,Default,,0,0,0,,Kami ada berita baik!
+Dialogue: 0,0:17:08.76,0:17:10.61,Default,,0,0,0,,Disebabkan pihak lawan kepada
+Dialogue: 0,0:17:10.61,0:17:12.82,Default,,0,0,0,,Reinas dan Kyle telah menyerah kalah,
+Dialogue: 0,0:17:12.82,0:17:14.94,Default,,0,0,0,,dan demi meneruskan\Nperlawanan pada hari ini
+Dialogue: 0,0:17:14.94,0:17:16.16,Default,,0,0,0,,Kami akan mengadakan
+Dialogue: 0,0:17:16.16,0:17:18.34,Default,,0,0,0,, pusingan separuh akhir\N buat mereka berdua!
+Dialogue: 0,0:17:19.47,0:17:21.76,Default,,0,0,0,,Tak sangka kita dapat\Ntengok sedekat ini.
+Dialogue: 0,0:17:22.73,0:17:23.69,Default,,0,0,0,,Ya...
+Dialogue: 0,0:17:24.61,0:17:25.97,Default,,0,0,0,,Seika.
+Dialogue: 0,0:17:26.08,0:17:28.30,Default,,0,0,0,,Terburu-buru betul mereka.
+Dialogue: 0,0:17:30.10,0:17:31.28,Default,,0,0,0,,Dia dah masuk gelanggang.
+Dialogue: 0,0:17:31.62,0:17:33.76,Default,,0,0,0,,Beliau sudah\Nmasuk ke pelanggang!
+Dialogue: 0,0:17:33.76,0:17:37.14,Default,,0,0,0,,Reinas Calburn yang\Nmemiliki sihir empat unsur!
+Dialogue: 0,0:17:37.31,0:17:40.26,Default,,0,0,0,,Seterusnya, peserta yang\Nmembunuh pihak lawannya.
+Dialogue: 0,0:17:40.49,0:17:43.30,Default,,0,0,0,,Adakah pertumpahan darah akan\Nberlaku pada pusingan ini?
+Dialogue: 0,0:17:43.51,0:17:45.57,Default,,0,0,0,,Pengguna Mata Jahat, Kyle!
+Dialogue: 0,0:17:46.09,0:17:49.60,Default,,0,0,0,,Beliau berdua telah menjadi\Nbuah mulut orang ramai.
+Dialogue: 0,0:17:49.60,0:17:52.77,Default,,0,0,0,,Jadi bagaimana mereka bakal\Nberentap sesama sendiri nanti?
+Dialogue: 0,0:17:54.66,0:17:56.14,Default,,0,0,0,,Perlawanan bermula!
+Dialogue: 0,0:17:56.26,0:17:58.01,Default,,0,0,0,,Wahai sinaran yang\N bersinar putih!
+Dialogue: 0,0:17:58.34,0:17:59.91,Default,,0,0,0,,Wahai roh rahmat \Ndan dewi pelindung.
+Dialogue: 0,0:18:00.05,0:18:03.83,Default,,0,0,0,,Kurniakanku cahaya suci\N untuk menentang kematian!
+Dialogue: 0,0:18:04.34,0:18:06.44,Default,,0,0,0,,Ad Evil Eye Tolerance!
+Dialogue: 0,0:18:06.44,0:18:08.19,Default,,0,0,0,,Kuasa anti Mata Jahat?
+Dialogue: 0,0:18:08.37,0:18:10.94,Default,,0,0,0,,Unsur cahaya pun\Ndia boleh guna?
+Dialogue: 0,0:18:12.21,0:18:15.39,Default,,0,0,0,,Lihatlah. Mata Jahat kamu tak\Nlagi berkesan terhadap saya.
+Dialogue: 0,0:18:15.61,0:18:16.93,Default,,0,0,0,,Adakah kamu akan menyerah kalah?
+Dialogue: 0,0:18:24.03,0:18:25.46,Default,,0,0,0,,Fire Ball!
+Dialogue: 0,0:18:31.05,0:18:32.15,Default,,0,0,0,,Fire Ball!
+Dialogue: 0,0:18:32.64,0:18:33.93,Default,,0,0,0,,Fire Ball!
+Dialogue: 0,0:18:36.35,0:18:38.18,Default,,0,0,0,,Kau ini apa sebenarnya?!
+Dialogue: 0,0:18:38.18,0:18:40.53,Default,,0,0,0,,- Kyle langsung tak tercedera!\N- Wind Lance! Icicle Lance!
+Dialogue: 0,0:18:40.53,0:18:43.05,Default,,0,0,0,,- Apa yang sedang terjadi ini?\N- Rock Blast!
+Dialogue: 0,0:18:43.05,0:18:44.92,Default,,0,0,0,,Saya dapat buat\Nsatu saja kesimpulan.
+Dialogue: 0,0:18:45.24,0:18:46.67,Default,,0,0,0,,Dia sama seperti Mabel.
+Dialogue: 0,0:18:47.98,0:18:49.41,Default,,0,0,0,,Kuasa graviti.
+Dialogue: 0,0:18:49.93,0:18:53.23,Default,,0,0,0,,Cis! Create Golem!
+Dialogue: 0,0:18:56.71,0:18:57.46,Default,,0,0,0,,Hm?
+Dialogue: 0,0:19:07.20,0:19:09.03,Default,,0,0,0,,Sihir unsur kegelapan...
+Dialogue: 0,0:19:09.57,0:19:12.58,Default,,0,0,0,,Kyle boleh guna sihir rupanya.
+Dialogue: 0,0:19:12.97,0:19:13.72,Default,,0,0,0,,Ya.
+Dialogue: 0,0:19:22.85,0:19:24.72,Default,,0,0,0,,Itu adalah kuasa sumpahan.
+Dialogue: 0,0:19:25.09,0:19:27.54,Default,,0,0,0,,Dia menikam pihak\Nlawannya dengan bayangnya
+Dialogue: 0,0:19:27.54,0:19:29.15,Default,,0,0,0,,lalu memerangkapnya.
+Dialogue: 0,0:19:34.72,0:19:37.01,Default,,0,0,0,,Wisel telah ditiup!
+Dialogue: 0,0:19:37.01,0:19:40.06,Default,,0,0,0,,Pengadil telah memutuskan\Npusingan ini telah berakhir!
+Dialogue: 0,0:19:40.33,0:19:42.16,Default,,0,0,0,,Pemenangnya adalah Kyle!
+Dialogue: 0,0:19:42.38,0:19:44.24,Default,,0,0,0,,Bertubi-tubi dia\Nmemenangi pusingannya!
+Dialogue: 0,0:19:58.55,0:20:00.77,Default,,0,0,0,,Esok hari terakhir kejohanan.
+Dialogue: 0,0:20:01.62,0:20:03.68,Default,,0,0,0,,Ya. Kalau esok hari terakhir
+Dialogue: 0,0:20:03.94,0:20:05.43,Default,,0,0,0,,kita dah boleh\Nbalik ke akademi.
+Dialogue: 0,0:20:06.02,0:20:08.30,Default,,0,0,0,,Tuan berhasrat untuk dikalahkan esok?
+Dialogue: 0,0:20:08.91,0:20:11.62,Default,,0,0,0,,Tuan tak terfikir terfikir\Nuntuk menang esok, bukan?
+Dialogue: 0,0:20:11.78,0:20:12.94,Default,,0,0,0,,Tak adalah.
+Dialogue: 0,0:20:13.52,0:20:14.78,Default,,0,0,0,,Tuan nak tidur dah?
+Dialogue: 0,0:20:15.14,0:20:15.86,Default,,0,0,0,,Ya.
+Dialogue: 0,0:20:16.16,0:20:18.13,Default,,0,0,0,,Kalau begitu saya\Nakan tidur juga.
+Dialogue: 0,0:20:22.56,0:20:24.28,Default,,0,0,0,,Kenapa tiba-tiba nak\Ntidur dengan saya?
+Dialogue: 0,0:20:25.04,0:20:27.17,Default,,0,0,0,,Tuan dah lama tak tidur, bukan?
+Dialogue: 0,0:20:27.35,0:20:29.06,Default,,0,0,0,,Saya selalu tidurlah.
+Dialogue: 0,0:20:29.06,0:20:31.26,Default,,0,0,0,,Maksudnya saya nak tidur\Nbersebelahan tuanlah.
+Dialogue: 0,0:20:31.69,0:20:33.06,Default,,0,0,0,,Dari dulu lagi saya menjelma\Ndalam bentuk manusia
+Dialogue: 0,0:20:33.06,0:20:35.58,Default,,0,0,0,,tapi saya rasa tuan tak\Nperasan langsung pun.
+Dialogue: 0,0:20:35.93,0:20:37.24,Default,,0,0,0,,Oh yakah?
+Dialogue: 0,0:20:46.98,0:20:48.45,Default,,0,0,0,,Ta-Tak boleh!
+Dialogue: 0,0:20:48.53,0:20:50.09,Default,,0,0,0,,Yuuki hanyalah seorang hamba!
+Dialogue: 0,0:20:50.09,0:20:52.32,Default,,0,0,0,,Saya tak boleh bersama dengan manusia.
+Dialogue: 0,0:20:58.24,0:21:00.24,Default,,0,0,0,,Pada waktu pagi buta begini\Nkamu datang menyerang saya?
+Dialogue: 0,0:21:00.79,0:21:01.60,Default,,0,0,0,,Mabel.
+Dialogue: 0,0:21:13.87,0:21:16.16,Default,,0,0,0,,Fasa Kayu. Jutsu akar berlingkar!
+Dialogue: 0,0:21:22.42,0:21:24.78,Default,,0,0,0,,Maaflah. Saya akan\N hantar kamu balik.
+Dialogue: 0,0:21:25.06,0:21:27.28,Default,,0,0,0,,Fasa Matahari. Jutsu aktif.
+Dialogue: 0,0:21:33.97,0:21:34.98,Default,,0,0,0,,Kuatnya.
+Dialogue: 0,0:21:35.66,0:21:37.25,Default,,0,0,0,,Susah kalau dia\N terbunuh di sini kerana
+Dialogue: 0,0:21:37.52,0:21:39.33,Default,,0,0,0,,dia bakal menjadi\N sasaran seumur hidupnya.
+Dialogue: 0,0:21:39.78,0:21:42.60,Default,,0,0,0,,Apa yang sedang\Nterjadi? Bisingnya.
+Dialogue: 0,0:21:43.20,0:21:45.79,Default,,0,0,0,,Menyusahkan kalau\Norang luar terlibat.
+Dialogue: 0,0:21:54.90,0:21:56.21,Default,,0,0,0,,Tuan Seika.
+Dialogue: 0,0:21:56.48,0:21:57.98,Default,,0,0,0,,Tadi itu apa?
+Dialogue: 0,0:21:58.49,0:22:00.05,Default,,0,0,0,,Lawan kecil-kecilan sebelum\Npusingan yang sebenar esok.
+Dialogue: 0,0:22:00.30,0:22:01.61,Default,,0,0,0,,Mungkin itu yang\Ndia cuba sampaikan.
+Dialogue: 0,0:22:01.83,0:22:03.90,Default,,0,0,0,,Baiklah, saya dah bertekad.
+Dialogue: 0,0:22:04.72,0:22:06.45,Default,,0,0,0,,Susah-susah saja dia\Ndatang jumpa saya.
+Dialogue: 0,0:22:07.22,0:22:09.15,Default,,0,0,0,,Jadi saya akan\Nmenemani dia malam ini.

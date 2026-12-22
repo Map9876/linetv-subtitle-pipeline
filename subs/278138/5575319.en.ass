@@ -1,0 +1,375 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,75,&H00FFFFFF,&H0000EFF3,&H00000000,&H00000000,0,0,0,0,75.6501,100,0,0,1,1,1,2,8,8,10,1
+Style: FLIT - Dialogue,Noto Sans,100,&H00FFFFFF,&H0000EFF3,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,73,73,65,1
+Style: 大标题,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,2,8,8,65,1
+Style: 小标题,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,2,8,8,65,1
+Style: 屏幕-7,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,7,8,8,65,1
+Style: 屏幕-8,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,8,8,8,65,1
+Style: 屏幕-9,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,9,8,8,65,1
+Style: 对白,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,-1,0,0,0,75.6501,100,0,0,1,5,1.5,2,73,73,65,1
+Style: screen,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,73,73,65,1
+Style: 屏幕,Noto Sans,80,&H00FFFFFF,&H00182ACA,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,0,0,7,73,73,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:08.30,0:02:14.06,screen,,0,0,0,,{\fad(1500,1200)\bord3\c&H9ED2E4&\3c&H243C4D&\pos(935.828,230.667)\b1}My Heroic Husband
+Dialogue: 0,0:02:15.62,0:02:19.98,screen,,0,0,0,,{\b0\fad(900,1000)\fs80\pos(960,448)}Based on My Heroic Husband,\Na novel published by China Literature's Qidian.\N{\fs60}Created by The Angry Banana
+Dialogue: 0,0:02:20.66,0:02:24.54,screen,,0,0,0,,{\fad(600,1000)\c&H1D2224&\pos(960,280)\b1}Chapter 2: {\c&H171393&}Archrivals
+Dialogue: 0,0:02:24.86,0:02:29.48,screen,,0,0,0,,{\an4\fs80\fad(600,0)\c&H281C16&\b1\bord3\3c&H705A42&\pos(866.194,361)\frz27.52}Lou
+Comment: 0,0:04:11.70,0:04:16.18,screen,,0,0,0,,{\bord2\c&H161450&\b1\3c&H6F6876&\move(1015.521,98.667,1154.827,101.334,20,4420)}Lou
+Comment: 0,0:04:19.06,0:04:21.50,screen,,0,0,0,,{\bord3\c&H2C2A6E&\b1\3c&H9995A5&\move(145.363,429.333,179.685,442.666,20,2420)}Lou
+Comment: 0,0:04:25.26,0:04:31.42,screen,,0,0,0,,{\bord3\c&H222476&\b1\3c&H9995A5&\move(498.675,240,563.281,237.333,20,6140)\frz359.1}Lou
+Dialogue: 0,0:05:12.34,0:05:16.06,screen,,0,0,0,,{\move(960,0,960,230,20,3700)\bord2\fs80\c&H476285&\b1\3c&H252527&}Wu's Mercantile House
+Dialogue: 0,0:05:23.74,0:05:26.14,screen,,0,0,0,,{\c&H1F2931&\fad(0,600)\b1\an5\bord2\fs80\frz0.8352\3c&H111210&\pos(981.182,444)}Wude Military Camp
+Comment: 0,0:07:57.34,0:08:00.90,screen,,0,0,0,,{\fs70\c&H1D1B20&\bord3\frz297.4\3c&H747378&\move(1128.079,525.999,1131.105,837.999,740,3540)}Disaster \NRelief Manual
+Dialogue: 0,0:08:02.10,0:08:05.18,screen,,0,0,0,,{\fad(540,460)\fs65\an5\pos(682.357,236.667)\b1}Lou Shuheng
+Dialogue: 0,0:12:26.70,0:12:28.34,screen,,0,0,0,,{\fad(0,0)\an5\bord2\4c&H313D5A&\c&H394D79&\3c&H201415&\b1\pos(944.87,348)}Lin An Chamber of Commerce
+Dialogue: 0,0:02:45.24,0:02:46.15,FLIT - Dialogue,,0,0,0,,You are...?
+Dialogue: 0,0:02:47.64,0:02:48.55,FLIT - Dialogue,,0,0,0,,Ning Liheng,
+Dialogue: 0,0:02:49.52,0:02:50.63,FLIT - Dialogue,,0,0,0,,you're finally here.
+Dialogue: 0,0:02:52.96,0:02:53.79,FLIT - Dialogue,,0,0,0,,Do I know you?
+Dialogue: 0,0:02:55.12,0:02:57.83,FLIT - Dialogue,,0,0,0,,I loved your poems\Nto the tunes of "Green Jade Table" and "Calming the Waves".
+Dialogue: 0,0:02:58.16,0:03:00.19,FLIT - Dialogue,,0,0,0,,As soon as I read them, I wanted to meet you.
+Dialogue: 0,0:03:03.04,0:03:04.95,FLIT - Dialogue,,0,0,0,,You must've wanted to meet me too, right?
+Dialogue: 0,0:03:06.20,0:03:11.35,FLIT - Dialogue,,0,0,0,,My name is Lou Shuwan.
+Dialogue: 0,0:03:12.56,0:03:13.71,FLIT - Dialogue,,0,0,0,,Miss Lou.
+Dialogue: 0,0:03:15.76,0:03:17.55,FLIT - Dialogue,,0,0,0,,Welcome to Lin An.
+Dialogue: 0,0:03:26.36,0:03:27.03,FLIT - Dialogue,,0,0,0,,Yi, look.
+Dialogue: 0,0:03:27.64,0:03:29.27,FLIT - Dialogue,,0,0,0,,This street is getting fancier and fancier.
+Dialogue: 0,0:03:29.60,0:03:30.35,FLIT - Dialogue,,0,0,0,,Yes,
+Dialogue: 0,0:03:30.84,0:03:31.99,FLIT - Dialogue,,0,0,0,,thanks to the Lou family,
+Dialogue: 0,0:03:32.56,0:03:34.23,FLIT - Dialogue,,0,0,0,,we now have all kinds of businesses here.
+Dialogue: 0,0:03:34.24,0:03:35.47,FLIT - Dialogue,,0,0,0,,Lin An is so busy!
+Dialogue: 0,0:03:37.48,0:03:39.15,FLIT - Dialogue,,0,0,0,,Is the shop we took over from the Wu family
+Dialogue: 0,0:03:39.28,0:03:40.19,FLIT - Dialogue,,0,0,0,,on this street?
+Dialogue: 0,0:03:41.50,0:03:42.91,FLIT - Dialogue,,0,0,0,,Yes, I'm looking for it.
+Dialogue: 0,0:03:45.12,0:03:45.59,FLIT - Dialogue,,0,0,0,,Liheng,
+Dialogue: 0,0:03:46.26,0:03:48.19,FLIT - Dialogue,,0,0,0,,I think I heard you talking to someone
+Dialogue: 0,0:03:48.28,0:03:49.43,FLIT - Dialogue,,0,0,0,,last night.
+Dialogue: 0,0:03:52.52,0:03:53.23,FLIT - Dialogue,,0,0,0,,It was Lou Shuwan.
+Dialogue: 0,0:03:54.44,0:03:55.23,FLIT - Dialogue,,0,0,0,,Miss Lou?
+Dialogue: 0,0:03:56.16,0:03:57.15,FLIT - Dialogue,,0,0,0,,Why didn't you tell me to come out?
+Dialogue: 0,0:03:57.68,0:03:58.19,FLIT - Dialogue,,0,0,0,,It was raining too hard.
+Dialogue: 0,0:03:58.52,0:03:59.15,FLIT - Dialogue,,0,0,0,,I didn't want you to catch a cold.
+Dialogue: 0,0:04:00.40,0:04:01.19,FLIT - Dialogue,,0,0,0,,Besides,
+Dialogue: 0,0:04:01.24,0:04:02.35,FLIT - Dialogue,,0,0,0,,she left after some small talk.
+Dialogue: 0,0:04:02.92,0:04:03.79,FLIT - Dialogue,,0,0,0,,She was probably busy.
+Dialogue: 0,0:04:05.64,0:04:06.88,FLIT - Dialogue,,0,0,0,,I see.
+Dialogue: 0,0:04:08.92,0:04:10.87,FLIT - Dialogue,,0,0,0,,It seems the Lou family's business has really expanded.
+Dialogue: 0,0:04:12.32,0:04:12.79,FLIT - Dialogue,,0,0,0,,How so?
+Dialogue: 0,0:04:14.40,0:04:15.39,FLIT - Dialogue,,0,0,0,,Half of the shops
+Dialogue: 0,0:04:15.76,0:04:16.87,FLIT - Dialogue,,0,0,0,,we passed by
+Dialogue: 0,0:04:17.12,0:04:18.55,FLIT - Dialogue,,0,0,0,,have a "Lou" sign hung up,
+Dialogue: 0,0:04:19.36,0:04:20.83,FLIT - Dialogue,,0,0,0,,indicating the Lou family's control over them.
+Dialogue: 0,0:04:22.72,0:04:24.71,FLIT - Dialogue,,0,0,0,,So half the street belongs to the Lou family?
+Dialogue: 0,0:04:25.88,0:04:27.51,FLIT - Dialogue,,0,0,0,,Moreover, the taverns and teahouses here
+Dialogue: 0,0:04:27.76,0:04:29.07,FLIT - Dialogue,,0,0,0,,are mostly officially licensed establishments.
+Dialogue: 0,0:04:29.52,0:04:30.71,FLIT - Dialogue,,0,0,0,,The thriving food and beverage industry
+Dialogue: 0,0:04:31.56,0:04:33.55,FLIT - Dialogue,,0,0,0,,indicates a relatively stable market
+Dialogue: 0,0:04:34.24,0:04:35.27,FLIT - Dialogue,,0,0,0,,with high foot traffic,
+Dialogue: 0,0:04:36.88,0:04:37.99,FLIT - Dialogue,,0,0,0,,and, most importantly,
+Dialogue: 0,0:04:38.60,0:04:39.99,FLIT - Dialogue,,0,0,0,,fast capital turnover.
+Dialogue: 0,0:04:41.20,0:04:43.11,FLIT - Dialogue,,0,0,0,,Considering that the Lou family\Nhas invested in most of these businesses,
+Dialogue: 0,0:04:43.72,0:04:46.67,FLIT - Dialogue,,0,0,0,,a local monopoly has probably been formed.
+Dialogue: 0,0:04:48.84,0:04:50.27,FLIT - Dialogue,,0,0,0,,That means the family dominated the market.
+Dialogue: 0,0:04:50.60,0:04:51.35,FLIT - Dialogue,,0,0,0,,Dominated the market?
+Dialogue: 0,0:04:53.08,0:04:54.15,FLIT - Dialogue,,0,0,0,,It's only been three years.
+Dialogue: 0,0:04:54.88,0:04:55.87,FLIT - Dialogue,,0,0,0,,I can't believe the Lou family
+Dialogue: 0,0:04:56.08,0:04:57.35,FLIT - Dialogue,,0,0,0,,has grown so much.
+Dialogue: 0,0:04:58.56,0:05:00.07,FLIT - Dialogue,,0,0,0,,If Miss Lou
+Dialogue: 0,0:05:00.24,0:05:01.51,FLIT - Dialogue,,0,0,0,,is really a business genius,
+Dialogue: 0,0:05:02.24,0:05:03.63,FLIT - Dialogue,,0,0,0,,achieving this level of success
+Dialogue: 0,0:05:04.52,0:05:05.67,FLIT - Dialogue,,0,0,0,,is very easy for her.
+Dialogue: 0,0:05:09.00,0:05:09.67,FLIT - Dialogue,,0,0,0,,Ms. Su and Mr. Ning,
+Dialogue: 0,0:05:10.12,0:05:11.47,FLIT - Dialogue,,0,0,0,,our shop is up ahead!
+Dialogue: 0,0:05:11.48,0:05:11.84,FLIT - Dialogue,,0,0,0,,Really?
+Dialogue: 0,0:05:14.28,0:05:15.07,FLIT - Dialogue,,0,0,0,,Ta-da!
+Dialogue: 0,0:05:16.80,0:05:19.15,FLIT - Dialogue,,0,0,0,,Wu Qilong sure knew how to pick up a shop location.
+Dialogue: 0,0:05:19.92,0:05:21.99,FLIT - Dialogue,,0,0,0,,It's surrounded by the Lou family's businesses.
+Dialogue: 0,0:05:51.20,0:05:51.95,FLIT - Dialogue,,0,0,0,,Commander Yuan,
+Dialogue: 0,0:05:52.32,0:05:53.11,FLIT - Dialogue,,0,0,0,,you've had a long journey.
+Dialogue: 0,0:05:55.98,0:05:56.90,FLIT - Dialogue,,0,0,0,,Greetings, your Excellency.
+Dialogue: 0,0:05:57.64,0:05:58.19,FLIT - Dialogue,,0,0,0,,Please come in.
+Dialogue: 0,0:06:00.96,0:06:01.51,FLIT - Dialogue,,0,0,0,,Fan,
+Dialogue: 0,0:06:02.08,0:06:03.15,FLIT - Dialogue,,0,0,0,,the Wude Army's reinforcements have arrived.
+Dialogue: 0,0:06:03.88,0:06:05.47,FLIT - Dialogue,,0,0,0,,If we go undercover in the army as Bao Daoyi wanted,
+Dialogue: 0,0:06:06.16,0:06:07.39,FLIT - Dialogue,,0,0,0,,we'll definitely get into trouble!
+Dialogue: 0,0:06:09.12,0:06:10.31,FLIT - Dialogue,,0,0,0,,It was my master's idea.
+Dialogue: 0,0:06:11.52,0:06:12.99,FLIT - Dialogue,,0,0,0,,Recently, the Xuanwei Battalion has been leading the charge,
+Dialogue: 0,0:06:13.24,0:06:15.15,FLIT - Dialogue,,0,0,0,,capturing several cities and stealing the spotlight.
+Dialogue: 0,0:06:15.16,0:06:16.07,FLIT - Dialogue,,0,0,0,,Feel free to take a look.
+Dialogue: 0,0:06:16.64,0:06:18.35,FLIT - Dialogue,,0,0,0,,It's time for our Badao Battalion to earn some credit.
+Dialogue: 0,0:06:19.84,0:06:21.48,FLIT - Dialogue,,0,0,0,,- Here. - Thanks.
+Dialogue: 0,0:06:21.64,0:06:22.95,FLIT - Dialogue,,0,0,0,,That Lou Shuwan's really gone all in.
+Dialogue: 0,0:06:23.76,0:06:25.07,FLIT - Dialogue,,0,0,0,,If we take Lin An,
+Dialogue: 0,0:06:25.28,0:06:26.15,FLIT - Dialogue,,0,0,0,,won't all her business
+Dialogue: 0,0:06:26.28,0:06:26.87,FLIT - Dialogue,,0,0,0,,be gone?
+Dialogue: 0,0:06:29.20,0:06:30.43,FLIT - Dialogue,,0,0,0,,She's no fool.
+Dialogue: 0,0:06:30.84,0:06:32.99,FLIT - Dialogue,,0,0,0,,Supplying our Shisan Army with food and firearms,
+Dialogue: 0,0:06:33.52,0:06:34.55,FLIT - Dialogue,,0,0,0,,she must have her own agenda.
+Dialogue: 0,0:06:36.68,0:06:37.79,FLIT - Dialogue,,0,0,0,,Do we really have to follow her orders?
+Dialogue: 0,0:06:39.48,0:06:40.71,FLIT - Dialogue,,0,0,0,,Let's play it by ear.
+Dialogue: 0,0:06:45.36,0:06:46.07,FLIT - Dialogue,,0,0,0,,How do you like it here?
+Dialogue: 0,0:06:48.64,0:06:49.23,FLIT - Dialogue,,0,0,0,,It's great.
+Dialogue: 0,0:06:50.76,0:06:51.55,FLIT - Dialogue,,0,0,0,,Ms. Su,
+Dialogue: 0,0:06:51.84,0:06:53.67,FLIT - Dialogue,,0,0,0,,Mr. Wu's shop is smaller than I'd imagined.
+Dialogue: 0,0:06:55.24,0:06:56.95,FLIT - Dialogue,,0,0,0,,We're in downtown Lin An.
+Dialogue: 0,0:06:57.12,0:06:58.31,FLIT - Dialogue,,0,0,0,,Rent is extremely expensive.
+Dialogue: 0,0:06:59.00,0:07:00.31,FLIT - Dialogue,,0,0,0,,Having a shop this large here
+Dialogue: 0,0:07:00.32,0:07:00.87,FLIT - Dialogue,,0,0,0,,is quite something.
+Dialogue: 0,0:07:01.64,0:07:02.43,FLIT - Dialogue,,0,0,0,,Moreover,
+Dialogue: 0,0:07:02.92,0:07:03.59,FLIT - Dialogue,,0,0,0,,there's
+Dialogue: 0,0:07:03.96,0:07:05.07,FLIT - Dialogue,,0,0,0,,a small warehouse here.
+Dialogue: 0,0:07:06.64,0:07:07.15,FLIT - Dialogue,,0,0,0,,Sir,
+Dialogue: 0,0:07:07.56,0:07:08.79,FLIT - Dialogue,,0,0,0,,here's your sour plum drink.
+Dialogue: 0,0:07:09.00,0:07:09.63,FLIT - Dialogue,,0,0,0,,Sour plum drink?
+Dialogue: 0,0:07:10.16,0:07:10.79,FLIT - Dialogue,,0,0,0,,You must have the wrong order.
+Dialogue: 0,0:07:11.68,0:07:12.31,FLIT - Dialogue,,0,0,0,,It's no mistake.
+Dialogue: 0,0:07:13.20,0:07:14.55,FLIT - Dialogue,,0,0,0,,Please unload it at the door.
+Dialogue: 0,0:07:14.76,0:07:15.36,FLIT - Dialogue,,0,0,0,,Yes, Ma'am.
+Dialogue: 0,0:07:15.36,0:07:16.43,FLIT - Dialogue,,0,0,0,,Ms. Su, I'll go help.
+Dialogue: 0,0:07:16.80,0:07:17.35,FLIT - Dialogue,,0,0,0,,Sour plum drink?
+Dialogue: 0,0:07:18.28,0:07:20.43,FLIT - Dialogue,,0,0,0,,We can't run a business\Nwithout the support of our neighbors.
+Dialogue: 0,0:07:21.44,0:07:22.55,FLIT - Dialogue,,0,0,0,,It's a tradition in my family
+Dialogue: 0,0:07:23.08,0:07:24.87,FLIT - Dialogue,,0,0,0,,to set up a free tea stand before opening
+Dialogue: 0,0:07:25.16,0:07:26.47,FLIT - Dialogue,,0,0,0,,so that passersby can have a rest there.
+Dialogue: 0,0:07:27.00,0:07:28.79,FLIT - Dialogue,,0,0,0,,It'll be good for business.
+Dialogue: 0,0:07:32.12,0:07:33.27,FLIT - Dialogue,,0,0,0,,And we'll have a chance to chat with them,
+Dialogue: 0,0:07:33.60,0:07:34.51,FLIT - Dialogue,,0,0,0,,get to know them,
+Dialogue: 0,0:07:35.12,0:07:35.75,FLIT - Dialogue,,0,0,0,,and gather information, right?
+Dialogue: 0,0:07:38.12,0:07:39.39,FLIT - Dialogue,,0,0,0,,Seeking out news
+Dialogue: 0,0:07:39.60,0:07:40.75,FLIT - Dialogue,,0,0,0,,when people are relaxed.
+Dialogue: 0,0:07:46.76,0:07:47.75,FLIT - Dialogue,,0,0,0,,Fine, Mr. Lou,
+Dialogue: 0,0:07:48.04,0:07:49.31,FLIT - Dialogue,,0,0,0,,I'll do it.
+Dialogue: 0,0:07:52.12,0:07:53.31,FLIT - Dialogue,,0,0,0,,Where did you go yesterday?
+Dialogue: 0,0:07:55.04,0:07:57.11,FLIT - Dialogue,,0,0,0,,You've always thought running a business is beneath you,
+Dialogue: 0,0:07:57.60,0:07:58.95,FLIT - Dialogue,,0,0,0,,so I had to run
+Dialogue: 0,0:07:59.52,0:08:01.03,FLIT - Dialogue,,0,0,0,,all the errands.
+Dialogue: 0,0:08:04.04,0:08:06.75,FLIT - Dialogue,,0,0,0,,Our family business has always\Nbeen managed by you and your husband.
+Dialogue: 0,0:08:07.56,0:08:08.51,FLIT - Dialogue,,0,0,0,,Now that he's passed away,
+Dialogue: 0,0:08:09.48,0:08:11.67,FLIT - Dialogue,,0,0,0,,it's only natural that you handle
+Dialogue: 0,0:08:12.04,0:08:13.07,FLIT - Dialogue,,0,0,0,,those old foxes yourself.
+Dialogue: 0,0:08:13.80,0:08:14.83,FLIT - Dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:08:15.32,0:08:16.83,FLIT - Dialogue,,0,0,0,,I won't be going to the chamber meeting tonight.
+Dialogue: 0,0:08:17.60,0:08:19.03,FLIT - Dialogue,,0,0,0,,I've made plans with Mr. Long
+Dialogue: 0,0:08:19.24,0:08:21.84,FLIT - Dialogue,,0,0,0,,to drink and compose poetry. Let's go.
+Dialogue: 0,0:08:22.84,0:08:23.64,FLIT - Dialogue,,0,0,0,,Alright.
+Dialogue: 0,0:08:23.84,0:08:25.55,FLIT - Dialogue,,0,0,0,,Tan'er's coming tonight.
+Dialogue: 0,0:08:26.36,0:08:27.23,FLIT - Dialogue,,0,0,0,,Are you sure you're not coming?
+Dialogue: 0,0:08:27.96,0:08:28.92,FLIT - Dialogue,,0,0,0,,What?
+Dialogue: 0,0:08:29.12,0:08:30.03,FLIT - Dialogue,,0,0,0,,Tan'er is in Lin An?
+Dialogue: 0,0:08:31.84,0:08:33.07,FLIT - Dialogue,,0,0,0,,The mention of Su Tan'er
+Dialogue: 0,0:08:33.28,0:08:34.27,FLIT - Dialogue,,0,0,0,,- changes your attitude completely. - Sir...
+Dialogue: 0,0:08:34.44,0:08:35.15,FLIT - Dialogue,,0,0,0,,Get lost!
+Dialogue: 0,0:08:37.52,0:08:39.22,FLIT - Dialogue,,0,0,0,,Tell me, how is she?
+Dialogue: 0,0:08:40.28,0:08:41.51,FLIT - Dialogue,,0,0,0,,I didn't see her,
+Dialogue: 0,0:08:42.48,0:08:43.67,FLIT - Dialogue,,0,0,0,,but I did meet
+Dialogue: 0,0:08:43.96,0:08:45.23,FLIT - Dialogue,,0,0,0,,her matrilocal husband.
+Dialogue: 0,0:08:47.88,0:08:50.07,FLIT - Dialogue,,0,0,0,,She's got a matrilocal husband too?
+Dialogue: 0,0:08:53.16,0:08:54.03,FLIT - Dialogue,,0,0,0,,His name
+Dialogue: 0,0:08:54.28,0:08:55.19,FLIT - Dialogue,,0,0,0,,is Ning Yi,
+Dialogue: 0,0:08:55.36,0:08:56.15,FLIT - Dialogue,,0,0,0,,courtesy name Liheng.
+Dialogue: 0,0:08:57.40,0:08:58.71,FLIT - Dialogue,,0,0,0,,I heard
+Dialogue: 0,0:08:58.88,0:09:00.35,FLIT - Dialogue,,0,0,0,,that when competing to be the imperial merchant,
+Dialogue: 0,0:09:01.00,0:09:01.95,FLIT - Dialogue,,0,0,0,,Tan'er got attacked
+Dialogue: 0,0:09:02.32,0:09:03.27,FLIT - Dialogue,,0,0,0,,and fell in danger.
+Dialogue: 0,0:09:03.92,0:09:05.95,FLIT - Dialogue,,0,0,0,,It was he who turned the tide
+Dialogue: 0,0:09:06.72,0:09:07.79,FLIT - Dialogue,,0,0,0,,and outwitted the Wu family.
+Dialogue: 0,0:09:10.04,0:09:11.83,FLIT - Dialogue,,0,0,0,,That's just hearsay.
+Dialogue: 0,0:09:12.76,0:09:15.43,FLIT - Dialogue,,0,0,0,,Perhaps Su Tan'er planned all that
+Dialogue: 0,0:09:15.96,0:09:17.47,FLIT - Dialogue,,0,0,0,,and he was just playing along.
+Dialogue: 0,0:09:19.44,0:09:20.31,FLIT - Dialogue,,0,0,0,,Why not
+Dialogue: 0,0:09:20.64,0:09:22.07,FLIT - Dialogue,,0,0,0,,meet him tonight?
+Dialogue: 0,0:09:28.92,0:09:29.91,FLIT - Dialogue,,0,0,0,,The northern war
+Dialogue: 0,0:09:30.12,0:09:31.91,FLIT - Dialogue,,0,0,0,,doesn't affect us much,
+Dialogue: 0,0:09:32.76,0:09:33.99,FLIT - Dialogue,,0,0,0,,but in the southwest,
+Dialogue: 0,0:09:34.00,0:09:35.27,FLIT - Dialogue,,0,0,0,,with the Shisan Army stirring up trouble,
+Dialogue: 0,0:09:35.80,0:09:37.23,FLIT - Dialogue,,0,0,0,,prices are soaring in the city.
+Dialogue: 0,0:09:38.84,0:09:40.39,FLIT - Dialogue,,0,0,0,,Except for those run by the Lou family,
+Dialogue: 0,0:09:40.72,0:09:41.83,FLIT - Dialogue,,0,0,0,,it seems all other businesses
+Dialogue: 0,0:09:41.84,0:09:43.39,FLIT - Dialogue,,0,0,0,,are increasingly struggling.
+Dialogue: 0,0:09:43.52,0:09:44.27,FLIT - Dialogue,,0,0,0,,I know.
+Dialogue: 0,0:09:45.84,0:09:47.59,FLIT - Dialogue,,0,0,0,,It's surprising how a family
+Dialogue: 0,0:09:48.32,0:09:50.23,FLIT - Dialogue,,0,0,0,,starting in porcelain trading\Nnow controls so many businesses.
+Dialogue: 0,0:09:52.76,0:09:53.59,FLIT - Dialogue,,0,0,0,,Let's just hope for the best.
+Dialogue: 0,0:09:54.12,0:09:55.15,FLIT - Dialogue,,0,0,0,,I just hope the imperial court
+Dialogue: 0,0:09:55.16,0:09:57.19,FLIT - Dialogue,,0,0,0,,can send troops soon to deal with those rebels.
+Dialogue: 0,0:09:58.60,0:10:00.75,FLIT - Dialogue,,0,0,0,,It's still quite safe here in Lin An.
+Dialogue: 0,0:10:01.32,0:10:03.63,FLIT - Dialogue,,0,0,0,,Commander Yuan of the Wude Army just arrived here today.
+Dialogue: 0,0:10:05.24,0:10:06.68,FLIT - Dialogue,,0,0,0,,- Let's drink up. - Yes.
+Dialogue: 0,0:10:10.96,0:10:12.28,FLIT - Dialogue,,0,0,0,,- Let's go. - Alright.
+Dialogue: 0,0:10:13.24,0:10:13.71,FLIT - Dialogue,,0,0,0,,Sir.
+Dialogue: 0,0:10:13.88,0:10:14.59,FLIT - Dialogue,,0,0,0,,Thanks for the tea.
+Dialogue: 0,0:10:14.59,0:10:15.62,FLIT - Dialogue,,0,0,0,,You're welcome.
+Dialogue: 0,0:10:39.76,0:10:40.51,FLIT - Dialogue,,0,0,0,,Sir,
+Dialogue: 0,0:10:40.80,0:10:41.75,FLIT - Dialogue,,0,0,0,,get us eight of your best rooms.
+Dialogue: 0,0:10:42.88,0:10:44.07,FLIT - Dialogue,,0,0,0,,Ah, you're the guards of the Lou family.
+Dialogue: 0,0:10:44.32,0:10:45.11,FLIT - Dialogue,,0,0,0,,Please come in.
+Dialogue: 0,0:10:47.24,0:10:48.83,FLIT - Dialogue,,0,0,0,,Why are these guards staying at an inn
+Dialogue: 0,0:10:49.32,0:10:50.55,FLIT - Dialogue,,0,0,0,,instead of the Lou family's residence?
+Dialogue: 0,0:10:52.76,0:10:53.95,FLIT - Dialogue,,0,0,0,,Which one of you is Ms. Su?
+Dialogue: 0,0:10:54.40,0:10:54.91,FLIT - Dialogue,,0,0,0,,I am.
+Dialogue: 0,0:10:55.40,0:10:57.35,FLIT - Dialogue,,0,0,0,,Miss Lou has invited you to the Lin An Chamber of Commerce.
+Dialogue: 0,0:10:59.98,0:11:01.34,FLIT - Dialogue,,0,0,0,,Thanks for letting me know.
+Dialogue: 0,0:11:11.18,0:11:12.87,FLIT - Dialogue,,0,0,0,,Ms. Su, this way, please.
+Dialogue: 0,0:11:17.84,0:11:19.07,FLIT - Dialogue,,0,0,0,,Tan'er, you've arrived quite early.
+Dialogue: 0,0:11:19.92,0:11:20.67,FLIT - Dialogue,,0,0,0,,Mr. Lou
+Dialogue: 0,0:11:20.92,0:11:21.59,FLIT - Dialogue,,0,0,0,,and Miss Lou,
+Dialogue: 0,0:11:22.04,0:11:22.63,FLIT - Dialogue,,0,0,0,,nice to see you.
+Dialogue: 0,0:11:26.32,0:11:28.63,FLIT - Dialogue,,0,0,0,,Tan'er, you're looking even more stunning than before.
+Dialogue: 0,0:11:29.40,0:11:31.31,FLIT - Dialogue,,0,0,0,,Even your maid is getting increasingly charming.
+Dialogue: 0,0:11:33.32,0:11:34.59,FLIT - Dialogue,,0,0,0,,Thank you for your kind words, Mr. Lou.
+Dialogue: 0,0:11:36.84,0:11:38.07,FLIT - Dialogue,,0,0,0,,I was eager to see you,
+Dialogue: 0,0:11:38.32,0:11:39.39,FLIT - Dialogue,,0,0,0,,so I took the liberty
+Dialogue: 0,0:11:39.72,0:11:41.07,FLIT - Dialogue,,0,0,0,,to arrange this gathering at the chamber.
+Dialogue: 0,0:11:43.16,0:11:44.07,FLIT - Dialogue,,0,0,0,,I'm new to Lin An.
+Dialogue: 0,0:11:44.72,0:11:45.95,FLIT - Dialogue,,0,0,0,,It's only right for me to pay my respects
+Dialogue: 0,0:11:46.20,0:11:47.11,FLIT - Dialogue,,0,0,0,,to the seniors here.
+Dialogue: 0,0:11:47.92,0:11:49.35,FLIT - Dialogue,,0,0,0,,Thank you for giving me the chance, Miss Lou.
+Dialogue: 0,0:11:52.08,0:11:53.47,FLIT - Dialogue,,0,0,0,,Our families have been close for generations.
+Dialogue: 0,0:11:53.48,0:11:54.59,FLIT - Dialogue,,0,0,0,,We're just like one family.
+Dialogue: 0,0:11:55.16,0:11:56.43,FLIT - Dialogue,,0,0,0,,It's nothing, Tan'er.
+Dialogue: 0,0:11:59.20,0:11:59.99,FLIT - Dialogue,,0,0,0,,This
+Dialogue: 0,0:12:00.24,0:12:02.31,FLIT - Dialogue,,0,0,0,,must be Tan'er's matrilocal husband, right?
+Dialogue: 0,0:12:03.44,0:12:04.23,FLIT - Dialogue,,0,0,0,,I'm Ning Yi,
+Dialogue: 0,0:12:04.56,0:12:05.27,FLIT - Dialogue,,0,0,0,,courtesy name Liheng.
+Dialogue: 0,0:12:06.04,0:12:07.11,FLIT - Dialogue,,0,0,0,,I'm Tan'er's husband.
+Dialogue: 0,0:12:09.60,0:12:11.07,FLIT - Dialogue,,0,0,0,,All members of the chamber have arrived.
+Dialogue: 0,0:12:11.92,0:12:12.67,FLIT - Dialogue,,0,0,0,,Let's go inside.
+Dialogue: 0,0:12:35.52,0:12:36.67,FLIT - Dialogue,,0,0,0,,We've heard so much
+Dialogue: 0,0:12:36.92,0:12:38.19,FLIT - Dialogue,,0,0,0,,about Jiang Ling's Su family.
+Dialogue: 0,0:12:38.72,0:12:41.19,FLIT - Dialogue,,0,0,0,,We'd be delighted to have you
+Dialogue: 0,0:12:41.52,0:12:42.83,FLIT - Dialogue,,0,0,0,,join our Lin An Chamber of Commerce.
+Dialogue: 0,0:12:42.84,0:12:43.83,FLIT - Dialogue,,0,0,0,,Indeed.
+Dialogue: 0,0:12:44.36,0:12:45.83,FLIT - Dialogue,,0,0,0,,As Tan'er's longtime friend,
+Dialogue: 0,0:12:46.52,0:12:48.63,FLIT - Dialogue,,0,0,0,,I sincerely hope you can offer her
+Dialogue: 0,0:12:49.04,0:12:49.91,FLIT - Dialogue,,0,0,0,,some extra support and guidance.
+Dialogue: 0,0:12:51.48,0:12:52.75,FLIT - Dialogue,,0,0,0,,No problem.
+Dialogue: 0,0:12:53.72,0:12:55.19,FLIT - Dialogue,,0,0,0,,Thank you, sirs.
+Dialogue: 0,0:12:56.56,0:12:57.03,FLIT - Dialogue,,0,0,0,,Thank you.
+Dialogue: 0,0:12:58.56,0:13:00.07,FLIT - Dialogue,,0,0,0,,By the way, will the rebellion
+Dialogue: 0,0:13:00.36,0:13:01.51,FLIT - Dialogue,,0,0,0,,in the south
+Dialogue: 0,0:13:01.84,0:13:02.91,FLIT - Dialogue,,0,0,0,,affect our businesses?
+Dialogue: 0,0:13:04.08,0:13:04.71,FLIT - Dialogue,,0,0,0,,Mr. Chang,
+Dialogue: 0,0:13:05.32,0:13:07.59,FLIT - Dialogue,,0,0,0,,those petty rebels pose no threat.
+Dialogue: 0,0:13:08.76,0:13:10.79,FLIT - Dialogue,,0,0,0,,The land owned by the chamber has increased in value
+Dialogue: 0,0:13:11.20,0:13:12.79,FLIT - Dialogue,,0,0,0,,several times over, hasn't it?
+Dialogue: 0,0:13:14.52,0:13:15.59,FLIT - Dialogue,,0,0,0,,Indeed.
+Dialogue: 0,0:13:16.80,0:13:18.31,FLIT - Dialogue,,0,0,0,,Take a look at the profits.
+Dialogue: 0,0:13:18.92,0:13:20.03,FLIT - Dialogue,,0,0,0,,Earnings have increased
+Dialogue: 0,0:13:20.60,0:13:22.51,FLIT - Dialogue,,0,0,0,,year on year for the past three months.
+Dialogue: 0,0:13:23.36,0:13:25.03,FLIT - Dialogue,,0,0,0,,Many merchants and refugees have been
+Dialogue: 0,0:13:25.32,0:13:26.39,FLIT - Dialogue,,0,0,0,,flooding into Lin An.
+Dialogue: 0,0:13:27.28,0:13:29.31,FLIT - Dialogue,,0,0,0,,Business is booming.
+Dialogue: 0,0:13:30.44,0:13:31.75,FLIT - Dialogue,,0,0,0,,The southwestern turmoil
+Dialogue: 0,0:13:32.12,0:13:34.31,FLIT - Dialogue,,0,0,0,,has actually benefited us.
+Dialogue: 0,0:13:37.04,0:13:38.35,FLIT - Dialogue,,0,0,0,,I've noticed the "Lou" sign
+Dialogue: 0,0:13:38.52,0:13:39.75,FLIT - Dialogue,,0,0,0,,on many shops in Lin An.
+Dialogue: 0,0:13:40.16,0:13:41.35,FLIT - Dialogue,,0,0,0,,Is the Lou family
+Dialogue: 0,0:13:41.68,0:13:42.95,FLIT - Dialogue,,0,0,0,,running all those businesses?
+Dialogue: 0,0:13:43.40,0:13:43.91,FLIT - Dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:13:44.36,0:13:45.83,FLIT - Dialogue,,0,0,0,,Back then, Mr. and Miss Lou
+Dialogue: 0,0:13:46.12,0:13:48.71,FLIT - Dialogue,,0,0,0,,presented a document named "Investment Plan"
+Dialogue: 0,0:13:49.40,0:13:50.71,FLIT - Dialogue,,0,0,0,,and even used their family estate as collateral.
+Dialogue: 0,0:13:51.52,0:13:53.51,FLIT - Dialogue,,0,0,0,,Seeing their courage and determination,
+Dialogue: 0,0:13:54.04,0:13:55.71,FLIT - Dialogue,,0,0,0,,we did not hesitate to support their plan.
+Dialogue: 0,0:13:56.00,0:13:56.67,FLIT - Dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:13:57.44,0:13:58.23,FLIT - Dialogue,,0,0,0,,Besides,
+Dialogue: 0,0:13:58.72,0:14:01.03,FLIT - Dialogue,,0,0,0,,the three of us had been looking\Nto expand our financial ventures,
+Dialogue: 0,0:14:01.96,0:14:03.27,FLIT - Dialogue,,0,0,0,,so it was an easy decision.
+Dialogue: 0,0:14:05.92,0:14:07.23,FLIT - Dialogue,,0,0,0,,Using the family estate as collateral
+Dialogue: 0,0:14:07.68,0:14:09.03,FLIT - Dialogue,,0,0,0,,is never a sustainable strategy.
+Dialogue: 0,0:14:10.56,0:14:12.19,FLIT - Dialogue,,0,0,0,,Could it be that she's trying
+Dialogue: 0,0:14:13.16,0:14:14.63,FLIT - Dialogue,,0,0,0,,to win big in the short term?
+Dialogue: 0,0:14:17.12,0:14:18.27,FLIT - Dialogue,,0,0,0,,Thank you, Miss Lou.
+Dialogue: 0,0:14:19.68,0:14:21.39,FLIT - Dialogue,,0,0,0,,Mr. Ning, you're Jiang Ling's top scholar.
+Dialogue: 0,0:14:21.84,0:14:23.07,FLIT - Dialogue,,0,0,0,,Is all this business talk
+Dialogue: 0,0:14:23.44,0:14:24.67,FLIT - Dialogue,,0,0,0,,boring you?
+Dialogue: 0,0:14:26.60,0:14:27.15,FLIT - Dialogue,,0,0,0,,Not at all.
+Dialogue: 0,0:14:27.72,0:14:29.27,FLIT - Dialogue,,0,0,0,,Today, thanks to Miss Lou,
+Dialogue: 0,0:14:29.56,0:14:31.59,FLIT - Dialogue,,0,0,0,,we learned how powerful your family was.
+Dialogue: 0,0:14:32.24,0:14:32.71,FLIT - Dialogue,,0,0,0,,Such knowledge
+Dialogue: 0,0:14:33.16,0:14:34.91,FLIT - Dialogue,,0,0,0,,is crucial to establishing ourselves in Lin An.
+Dialogue: 0,0:14:35.88,0:14:36.95,FLIT - Dialogue,,0,0,0,,Isn't that right,
+Dialogue: 0,0:14:37.56,0:14:38.19,FLIT - Dialogue,,0,0,0,,Miss Lou?
+Dialogue: 0,0:14:40.92,0:14:42.35,FLIT - Dialogue,,0,0,0,,Tan'er is like a sister to me.
+Dialogue: 0,0:14:43.20,0:14:44.59,FLIT - Dialogue,,0,0,0,,It's only natural that I help her.
+Dialogue: 0,0:14:44.96,0:14:45.63,FLIT - Dialogue,,0,0,0,,Thanks, Miss Lou.
+Dialogue: 0,0:15:00.32,0:15:02.07,FLIT - Dialogue,,0,0,0,,Since we share the same interests,
+Dialogue: 0,0:15:02.52,0:15:04.15,FLIT - Dialogue,,0,0,0,,you might as well sign the contract
+Dialogue: 0,0:15:04.56,0:15:05.19,FLIT - Dialogue,,0,0,0,,and
+Dialogue: 0,0:15:05.48,0:15:06.83,FLIT - Dialogue,,0,0,0,,join our Lin An Chamber of Commerce today.
+Dialogue: 0,0:15:07.84,0:15:10.91,FLIT - Dialogue,,0,0,0,,That way, you can count on our support
+Dialogue: 0,0:15:11.24,0:15:12.83,FLIT - Dialogue,,0,0,0,,for hiring, leasing land, and securing loans.
+Dialogue: 0,0:15:13.96,0:15:14.51,FLIT - Dialogue,,0,0,0,,Exactly.
+Dialogue: 0,0:15:15.40,0:15:16.47,FLIT - Dialogue,,0,0,0,,With all due respect, sirs,
+Dialogue: 0,0:15:17.36,0:15:18.91,FLIT - Dialogue,,0,0,0,,we came here without much preparation.
+Dialogue: 0,0:15:19.48,0:15:20.79,FLIT - Dialogue,,0,0,0,,We just want to pay our respects.
+Dialogue: 0,0:15:21.68,0:15:22.75,FLIT - Dialogue,,0,0,0,,As for joining the chamber,
+Dialogue: 0,0:15:23.16,0:15:24.27,FLIT - Dialogue,,0,0,0,,we need to discuss it further.
+Dialogue: 0,0:15:27.68,0:15:30.23,FLIT - Dialogue,,0,0,0,,People are always eager to join us.
+Dialogue: 0,0:15:30.96,0:15:32.83,FLIT - Dialogue,,0,0,0,,Why are you hesitating, Ms. Su?
+Dialogue: 0,0:15:34.28,0:15:35.75,FLIT - Dialogue,,0,0,0,,Oh, Mu,
+Dialogue: 0,0:15:36.56,0:15:39.19,FLIT - Dialogue,,0,0,0,,Lin An is the richest place in the Wu.
+Dialogue: 0,0:15:39.56,0:15:41.87,FLIT - Dialogue,,0,0,0,,Our business practices are unmatched.
+Dialogue: 0,0:15:42.48,0:15:43.59,FLIT - Dialogue,,0,0,0,,This young lady
+Dialogue: 0,0:15:43.60,0:15:46.39,FLIT - Dialogue,,0,0,0,,probably hasn't seen such methods before.
+Dialogue: 0,0:15:47.84,0:15:48.59,FLIT - Dialogue,,0,0,0,,Sirs,
+Dialogue: 0,0:15:49.84,0:15:51.19,FLIT - Dialogue,,0,0,0,,my wife values caution
+Dialogue: 0,0:15:51.32,0:15:52.95,FLIT - Dialogue,,0,0,0,,in business.
+Dialogue: 0,0:15:54.12,0:15:54.87,FLIT - Dialogue,,0,0,0,,As newcomers,
+Dialogue: 0,0:15:55.24,0:15:56.51,FLIT - Dialogue,,0,0,0,,we need to make decisions carefully.
+Dialogue: 0,0:15:56.76,0:15:57.95,FLIT - Dialogue,,0,0,0,,You're just a matrilocal husband.
+Dialogue: 0,0:15:58.36,0:15:59.75,FLIT - Dialogue,,0,0,0,,How can you speak for the Su family?
+Dialogue: 0,0:16:01.88,0:16:02.87,FLIT - Dialogue,,0,0,0,,My husband's words
+Dialogue: 0,0:16:03.52,0:16:04.59,FLIT - Dialogue,,0,0,0,,reflect my thoughts as well.
+Dialogue: 0,0:16:05.52,0:16:06.75,FLIT - Dialogue,,0,0,0,,I hope you can understand, Mr. Lou.
+Dialogue: 0,0:16:13.52,0:16:16.82,FLIT - Dialogue,,0,0,0,,Take your time to think it over then. No rush.
+Dialogue: 0,0:16:20.64,0:16:21.51,FLIT - Dialogue,,0,0,0,,Tan'er and I
+Dialogue: 0,0:16:21.84,0:16:23.87,FLIT - Dialogue,,0,0,0,,appreciate Miss Lou's kindness.
+Dialogue: 0,0:16:25.56,0:16:26.03,FLIT - Dialogue,,0,0,0,,Tan'er, let's go.
+Dialogue: 0,0:16:36.88,0:16:37.71,FLIT - Dialogue,,0,0,0,,It seems
+Dialogue: 0,0:16:38.28,0:16:40.23,FLIT - Dialogue,,0,0,0,,you know me quite well, Miss Lou.
+Dialogue: 0,0:16:43.24,0:16:43.87,FLIT - Dialogue,,0,0,0,,I do.
+Dialogue: 0,0:16:44.48,0:16:45.95,FLIT - Dialogue,,0,0,0,,One can only accomplish so much
+Dialogue: 0,0:16:46.36,0:16:47.87,FLIT - Dialogue,,0,0,0,,in business.
+Dialogue: 0,0:16:49.24,0:16:50.11,FLIT - Dialogue,,0,0,0,,In this world,
+Dialogue: 0,0:16:50.72,0:16:52.39,FLIT - Dialogue,,0,0,0,,only you and I have extraordinary vision.
+Dialogue: 0,0:16:53.44,0:16:55.83,FLIT - Dialogue,,0,0,0,,Why not join forces to build something great?
+Dialogue: 0,0:17:02.76,0:17:03.67,FLIT - Dialogue,,0,0,0,,You are indeed straightforward.
+Dialogue: 0,0:17:04.48,0:17:05.59,FLIT - Dialogue,,0,0,0,,But we want different things.
+Dialogue: 0,0:17:06.72,0:17:07.35,FLIT - Dialogue,,0,0,0,,We should go our separate ways.
+Dialogue: 0,0:17:09.16,0:17:11.31,FLIT - Dialogue,,0,0,0,,I heard you saved Mr. Qin.
+Dialogue: 0,0:17:12.76,0:17:15.99,FLIT - Dialogue,,0,0,0,,Are you heading to the capital to seek an official position?
+Dialogue: 0,0:17:19.44,0:17:21.39,FLIT - Dialogue,,0,0,0,,I have no interest
+Dialogue: 0,0:17:22.48,0:17:23.71,FLIT - Dialogue,,0,0,0,,in business or politics,
+Dialogue: 0,0:17:24.64,0:17:25.59,FLIT - Dialogue,,0,0,0,,and I have
+Dialogue: 0,0:17:27.20,0:17:28.67,FLIT - Dialogue,,0,0,0,,even less interest in you.
+Dialogue: 0,0:17:31.04,0:17:31.99,FLIT - Dialogue,,0,0,0,,Ning Liheng,
+Dialogue: 0,0:17:33.20,0:17:34.79,FLIT - Dialogue,,0,0,0,,you're just a matrilocal husband.
+Dialogue: 0,0:17:35.40,0:17:37.31,FLIT - Dialogue,,0,0,0,,Who would value you?
+Dialogue: 0,0:17:46.92,0:17:49.19,FLIT - Dialogue,,0,0,0,,Sooner or later, you'll come begging for my help.
+Dialogue: 0,0:17:52.16,0:17:53.87,FLIT - Dialogue,,0,0,0,,The game is on,
+Dialogue: 0,0:17:54.72,0:17:56.67,FLIT - Dialogue,,0,0,0,,and I'm so thrilled.
+Comment: 0,0:02:08.30,0:02:14.06,screen,,0,0,0,,{\fad(1500,1200)\bord3\c&H9ED2E4&\3c&H243C4D&\pos(935.828,200.667)}My Heroic Husband
+Comment: 0,0:02:15.74,0:02:19.86,screen,,0,0,0,,{\b0\fad(1020,1340)\pos(955.247,388)}Based on My Heroic Husband,\Na novel published by China Literature's Qidian.\N{\fs70}Created by The Angry Banana
+Comment: 0,0:02:20.70,0:02:24.46,screen,,0,0,0,,{\fad(600,1000)\c&H1D2224&\pos(976.095,220)}Chapter 2: {\c&H171393&}Archrivals
+Comment: 0,0:02:25.48,0:02:29.48,screen,,0,0,0,,{\c&H281C16&\b1\bord4\3c&H4A3628&\move(677.349,337.667,776.276,273.667,0,1320)\frz36.63}Lou
+Comment: 0,0:04:11.70,0:04:16.18,screen,,0,0,0,,{\bord2\c&H161450&\b1\3c&H6F6876&\move(1015.521,98.667,1154.827,101.334,20,4420)}Lou
+Comment: 0,0:04:19.06,0:04:21.50,screen,,0,0,0,,{\bord3\c&H2C2A6E&\b1\3c&H9995A5&\move(145.363,429.333,179.685,442.666,20,2420)}Lou
+Comment: 0,0:04:25.26,0:04:31.42,screen,,0,0,0,,{\bord3\c&H222476&\b1\3c&H9995A5&\move(498.675,240,563.281,237.333,20,6140)\frz359.1}Lou
+Comment: 0,0:05:12.34,0:05:16.06,screen,,0,0,0,,{\move(974.132,9.667,974.132,223,20,3700)\c&H435A71&\b1}Wu's Mercantile House
+Comment: 0,0:05:23.74,0:05:27.70,screen,,0,0,0,,{\c&H1E272C&\b1\move(973.123,485.333,991.293,24,1340,3940)\frz0.8352}Wude Military Camp
+Comment: 0,0:07:57.34,0:08:00.90,screen,,0,0,0,,{\fs70\c&H1D1B20&\bord3\frz297.4\3c&H747378&\move(1128.079,525.999,1131.105,837.999,740,3540)}Disaster \NRelief Manual
+Comment: 0,0:08:02.10,0:08:05.18,screen,,0,0,0,,{\fad(540,460)\fs70\an3\pos(709.598,248)}Lou Shuheng
+Comment: 0,0:12:26.70,0:12:30.50,screen,,0,0,0,,{\fad(0,500)\shad3\4c&H313D5A&\c&H394D79&\3c&H5A9AC9&\t(1620,1660,\fs50\shad1)\move(938.061,378,948.652,417.333,1620,3780)}Lin An Chamber of Commerce

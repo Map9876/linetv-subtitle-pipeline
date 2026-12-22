@@ -1,0 +1,409 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,75,&H00FFFFFF,&H0000EFF3,&H00000000,&H00000000,0,0,0,0,75.6501,100,0,0,1,1,1,2,8,8,10,1
+Style: FLIT - Dialogue,Noto Sans,90,&H00FFFFFF,&H0000EFF3,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,73,73,65,1
+Style: 大标题,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,2,8,8,65,1
+Style: 小标题,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,2,8,8,65,1
+Style: 屏幕-7,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,7,8,8,65,1
+Style: 屏幕-8,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,8,8,8,65,1
+Style: 屏幕-9,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,9,8,8,65,1
+Style: 对白,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,-1,0,0,0,75.6501,100,0,0,1,5,1.5,2,73,73,65,1
+Style: screen,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,73,73,65,1
+Style: 屏幕,Noto Sans,80,&H00FFFFFF,&H00182ACA,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,0,0,7,73,73,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:08.30,0:02:14.06,screen,,0,0,0,,{\fad(1500,1900)\bord3\c&H9ED2E4&\3c&H243C4D&\pos(925.828,220.667)\b1}My Heroic Husband
+Dialogue: 0,0:02:15.66,0:02:19.94,screen,,0,0,0,,{\b0\fad(900,1000)\fs80\pos(960,448)}Based on My Heroic Husband,\Na novel published by China Literature's Qidian.\N{\fs60}Created by The Angry Banana
+Dialogue: 0,0:02:40.66,0:02:44.58,screen,,0,0,0,,{\fad(600,1000)\c&H1D2224&\pos(1000,280)\b1}Chapter 16: {\c&H171393&}Sparks of Fire
+Comment: 0,0:02:44.98,0:02:46.86,screen,,0,0,0,,{\fad(540,0)\move(1039.748,264,1074.07,29.333,20,1860)\c&H907250&\b1\frz4.577}Lin An City
+Comment: 0,0:06:18.58,0:06:22.46,screen,,0,0,0,,{\fad(0,500)\c&H181633&\bord4\3c&H37399F&\b1\fs65\frz26.1\move(682.397,781.333,654.132,802.666,20,3380)}Wine
+Comment: 0,0:06:18.58,0:06:22.46,screen,,0,0,0,,{\fad(0,500)\c&H181633&\bord4\3c&H29214C&\b1\fs60\frz5.142\move(1057.918,437.333,1068.013,421.333,20,3380)}Wine
+Comment: 0,0:06:18.58,0:06:22.46,screen,,0,0,0,,{\fad(0,500)\c&H574439&\bord4\3c&H454194&\b1\fs60\frz286\move(1336.53,613.333,1360.757,632,20,3380)}Wine
+Comment: 0,0:15:37.06,0:15:38.70,screen,,0,0,0,,{\bord3\fs50\c&H322304&\3c&H79704E&\b1\frz332.2\move(880.252,840,940.82,826.667,20,1620)}Yongle
+Dialogue: 0,0:16:24.18,0:16:25.94,screen,,0,0,0,,{\bord3\an4\fad(0,600)\fs50\frz339\c&H291E1B&\3c&HBEB1AD&\move(1064.449,421.333,694.985,360,1140,1740)\b1}Disaster Relief Manual
+Comment: 0,0:16:29.98,0:16:31.10,screen,,0,0,0,,{\c&H251B0A&\b1\frz345.1\move(1116.466,160,1203.28,272,20,1060)}Ning Yi
+Comment: 0,0:16:31.30,0:16:32.98,screen,,0,0,0,,{\fs80\c&H35322C&\b1\frz346.6\move(1355.71,228.333,1462.714,407,20,580)}Disaster \NRelief Manual
+Comment: 0,0:18:36.62,0:18:37.26,screen,,0,0,0,,{\c&H1A123C&\bord3\fs80\3c&H553738&\frz354\b1\move(752.549,214,807.06,155.333,20,620)}Lou
+Comment: 0,0:18:37.26,0:18:37.50,screen,,0,0,0,,{\c&H1A123C&\bord3\fs80\3c&H553738&\frz354\b1\move(809.079,142,819.174,38,20,220)}Lou
+Comment: 0,0:19:18.86,0:19:23.06,screen,,0,0,0,,{\fs70\c&H675B6F&\b1\frz357.3\move(1195.205,26.667,1148.77,778.667,20,3880)}Southern Gate
+Comment: 0,0:21:12.14,0:21:15.82,screen,,0,0,0,,{\fad(0,1460)\bord3\fs50\c&H787674&\3c&HE5E5E2&\frz34.92\t(220,1060,\fs65\frz44.92)\move(1187.13,536.001,1542.461,610.667,220,1460)}Manual on \NGovernance
+Dialogue: 0,0:26:30.26,0:26:34.34,screen,,0,0,0,,{\fad(400,700)\an5\fs100\blur0\bord0\pos(960,248)\c&H000003&\b1}End of This Season
+Comment: 0,0:26:36.42,0:26:39.18,screen,,0,0,0,,{\bord3\fs80\c&H3B3325&\3c&H444239&\b1\pos(667.754,418.667)\frz14.82}Assembly Hall
+Comment: 0,0:26:59.18,0:27:07.34,screen,,0,0,0,,{\fad(0,100)\bord3\fs60\c&H675141&\3c&HAB8D67&\move(1313.816,208,1462.09,402,20,4980)}Work Righteousness\N for Heaven
+Comment: 0,0:26:59.50,0:27:07.34,screen,,0,0,0,,{\fad(0,100)\bord3\fs90\c&H2C2218&\3c&H544F3D&\b1\move(960,40,996.057,511.333,20,4340)}Assembly Hall
+Dialogue: 0,0:02:20.81,0:02:21.52,FLIT - Dialogue,,0,0,0,,Tan'er!
+Dialogue: 0,0:02:25.02,0:02:25.60,FLIT - Dialogue,,0,0,0,,Miss,
+Dialogue: 0,0:02:26.36,0:02:28.82,FLIT - Dialogue,,0,0,0,,why do you keep following me?
+Dialogue: 0,0:02:28.82,0:02:30.80,FLIT - Dialogue,,0,0,0,,I'm not following you.
+Dialogue: 0,0:02:32.16,0:02:32.81,FLIT - Dialogue,,0,0,0,,I'm following
+Dialogue: 0,0:02:33.96,0:02:35.09,FLIT - Dialogue,,0,0,0,,the series.
+Dialogue: 0,0:02:36.36,0:02:37.64,FLIT - Dialogue,,0,0,0,,Brothers of the Badao Battalion,
+Dialogue: 0,0:02:38.20,0:02:39.57,FLIT - Dialogue,,0,0,0,,have you followed the series yet?
+Dialogue: 0,0:02:48.24,0:02:49.05,FLIT - Dialogue,,0,0,0,,Have a safe trip.
+Dialogue: 0,0:02:49.30,0:02:49.92,FLIT - Dialogue,,0,0,0,,Don't worry.
+Dialogue: 0,0:02:58.72,0:02:59.75,FLIT - Dialogue,,0,0,0,,Ms. Su...
+Dialogue: 0,0:03:12.12,0:03:12.91,FLIT - Dialogue,,0,0,0,,Ms. Su,
+Dialogue: 0,0:03:13.36,0:03:15.69,FLIT - Dialogue,,0,0,0,,what do you think they're doing now?
+Dialogue: 0,0:03:16.20,0:03:16.72,FLIT - Dialogue,,0,0,0,,It doesn't matter.
+Dialogue: 0,0:03:17.60,0:03:18.46,FLIT - Dialogue,,0,0,0,,Who cares?
+Dialogue: 0,0:03:21.81,0:03:22.41,FLIT - Dialogue,,0,0,0,,Ms. Su.
+Dialogue: 0,0:03:23.33,0:03:23.90,FLIT - Dialogue,,0,0,0,,Ms. Su,
+Dialogue: 0,0:03:24.52,0:03:25.40,FLIT - Dialogue,,0,0,0,,we've been ordered
+Dialogue: 0,0:03:25.64,0:03:27.00,FLIT - Dialogue,,0,0,0,,to escort you back to Jiang Ling.
+Dialogue: 0,0:04:03.04,0:04:04.16,FLIT - Dialogue,,0,0,0,,Coming to Lin An
+Dialogue: 0,0:04:04.84,0:04:06.10,FLIT - Dialogue,,0,0,0,,was supposed to be about making a name for myself,
+Dialogue: 0,0:04:06.80,0:04:08.30,FLIT - Dialogue,,0,0,0,,and now I'm getting married.
+Dialogue: 0,0:04:09.28,0:04:10.22,FLIT - Dialogue,,0,0,0,,Isn't it ridiculous?
+Dialogue: 0,0:04:13.00,0:04:14.20,FLIT - Dialogue,,0,0,0,,I didn't expect
+Dialogue: 0,0:04:15.16,0:04:16.08,FLIT - Dialogue,,0,0,0,,you'd save me
+Dialogue: 0,0:04:17.48,0:04:18.29,FLIT - Dialogue,,0,0,0,,this way either.
+Dialogue: 0,0:04:22.04,0:04:22.82,FLIT - Dialogue,,0,0,0,,Do you...
+Dialogue: 0,0:04:23.52,0:04:25.09,FLIT - Dialogue,,0,0,0,,Do you know much
+Dialogue: 0,0:04:26.40,0:04:27.32,FLIT - Dialogue,,0,0,0,,about
+Dialogue: 0,0:04:27.88,0:04:29.01,FLIT - Dialogue,,0,0,0,,what we should do
+Dialogue: 0,0:04:29.56,0:04:30.86,FLIT - Dialogue,,0,0,0,,on the wedding night?
+Dialogue: 0,0:04:34.13,0:04:34.62,FLIT - Dialogue,,0,0,0,,I...
+Dialogue: 0,0:04:36.88,0:04:38.28,FLIT - Dialogue,,0,0,0,,Actually, I don't have any experience with this.
+Dialogue: 0,0:04:40.92,0:04:42.10,FLIT - Dialogue,,0,0,0,,I don't remember
+Dialogue: 0,0:04:42.24,0:04:43.22,FLIT - Dialogue,,0,0,0,,my last wedding at all.
+Dialogue: 0,0:04:44.48,0:04:45.50,FLIT - Dialogue,,0,0,0,,When I woke up,
+Dialogue: 0,0:04:46.24,0:04:47.44,FLIT - Dialogue,,0,0,0,,I just found myself like this.
+Dialogue: 0,0:04:48.76,0:04:49.70,FLIT - Dialogue,,0,0,0,,You found yourself "like this"?
+Dialogue: 0,0:04:50.60,0:04:51.30,FLIT - Dialogue,,0,0,0,,Were you...
+Dialogue: 0,0:04:51.68,0:04:53.06,FLIT - Dialogue,,0,0,0,,drunk?
+Dialogue: 0,0:04:53.94,0:04:54.57,FLIT - Dialogue,,0,0,0,,Something like that.
+Dialogue: 0,0:04:58.20,0:04:59.72,FLIT - Dialogue,,0,0,0,,Getting drunk sounds like a good idea.
+Dialogue: 0,0:05:00.56,0:05:02.58,FLIT - Dialogue,,0,0,0,,It'll make everything go by in a blur.
+Dialogue: 0,0:05:09.60,0:05:12.48,FLIT - Dialogue,,0,0,0,,How are things with your wife?
+Dialogue: 0,0:05:13.81,0:05:14.98,FLIT - Dialogue,,0,0,0,,You saved my life, after all.
+Dialogue: 0,0:05:16.40,0:05:17.28,FLIT - Dialogue,,0,0,0,,If I get the chance,
+Dialogue: 0,0:05:18.60,0:05:20.09,FLIT - Dialogue,,0,0,0,,I'll apologize to her properly.
+Dialogue: 0,0:05:20.84,0:05:21.31,FLIT - Dialogue,,0,0,0,,Hey,
+Dialogue: 0,0:05:21.32,0:05:22.02,FLIT - Dialogue,,0,0,0,,Mr. Ning!
+Dialogue: 0,0:05:22.24,0:05:23.70,FLIT - Dialogue,,0,0,0,,Your wife's already left.
+Dialogue: 0,0:05:23.92,0:05:25.28,FLIT - Dialogue,,0,0,0,,Come join us for a drink!
+Dialogue: 0,0:05:25.68,0:05:27.20,FLIT - Dialogue,,0,0,0,,Now that you're marrying Commander Liu,
+Dialogue: 0,0:05:27.20,0:05:30.20,FLIT - Dialogue,,0,0,0,,you've got to be loyal to her!
+Dialogue: 0,0:05:31.60,0:05:32.48,FLIT - Dialogue,,0,0,0,,What nonsense are you spouting?
+Dialogue: 0,0:05:32.72,0:05:33.80,FLIT - Dialogue,,0,0,0,,Are you all drunk?
+Dialogue: 0,0:05:35.78,0:05:36.88,FLIT - Dialogue,,0,0,0,,Why's the commander mad?
+Dialogue: 0,0:05:36.88,0:05:37.38,FLIT - Dialogue,,0,0,0,,Get lost!
+Dialogue: 0,0:05:37.69,0:05:38.59,FLIT - Dialogue,,0,0,0,,We're leaving!
+Dialogue: 0,0:05:44.80,0:05:45.77,FLIT - Dialogue,,0,0,0,,It's a day of celebration.
+Dialogue: 0,0:05:46.48,0:05:47.60,FLIT - Dialogue,,0,0,0,,Let's not spoil it for everyone.
+Dialogue: 0,0:05:48.84,0:05:49.34,FLIT - Dialogue,,0,0,0,,Alright.
+Dialogue: 0,0:05:51.84,0:05:53.34,FLIT - Dialogue,,0,0,0,,If my father were still alive,
+Dialogue: 0,0:05:54.32,0:05:55.77,FLIT - Dialogue,,0,0,0,,he'd be so happy today.
+Dialogue: 0,0:06:00.96,0:06:02.69,FLIT - Dialogue,,0,0,0,,He'd definitely drink with my adoptive father until dawn.
+Dialogue: 0,0:06:10.52,0:06:12.73,FLIT - Dialogue,,0,0,0,,Let's play a drinking game!
+Dialogue: 0,0:06:12.92,0:06:15.34,FLIT - Dialogue,,0,0,0,,Two brothers unite! Three stars shine!
+Dialogue: 0,0:06:15.34,0:06:17.89,FLIT - Dialogue,,0,0,0,,Wealth through all four seasons!\NTop scorer across five tests!
+Dialogue: 0,0:06:17.96,0:06:20.92,FLIT - Dialogue,,0,0,0,,- Six, six, six, and seven times lucky! - Six, six, six!
+Dialogue: 0,0:06:22.37,0:06:22.93,FLIT - Dialogue,,0,0,0,,Drink up!
+Dialogue: 0,0:06:23.50,0:06:24.35,FLIT - Dialogue,,0,0,0,,Come on!
+Dialogue: 0,0:06:25.08,0:06:28.66,FLIT - Dialogue,,0,0,0,,Your Majesty, you never really intended to kill Ning Liheng.
+Dialogue: 0,0:06:30.48,0:06:33.28,FLIT - Dialogue,,0,0,0,,You just wanted the military power in Lin An back,
+Dialogue: 0,0:06:33.54,0:06:34.24,FLIT - Dialogue,,0,0,0,,right?
+Dialogue: 0,0:06:35.08,0:06:36.48,FLIT - Dialogue,,0,0,0,,Qifo,
+Dialogue: 0,0:06:39.26,0:06:41.24,FLIT - Dialogue,,0,0,0,,Big Oaf died long ago,
+Dialogue: 0,0:06:41.80,0:06:43.66,FLIT - Dialogue,,0,0,0,,and I've been looking after Xigua in his place.
+Dialogue: 0,0:06:44.28,0:06:45.97,FLIT - Dialogue,,0,0,0,,Now that she's getting married,
+Dialogue: 0,0:06:46.32,0:06:47.49,FLIT - Dialogue,,0,0,0,,I can say
+Dialogue: 0,0:06:48.64,0:06:50.60,FLIT - Dialogue,,0,0,0,,I've honored my promise to Big Oaf, right?
+Dialogue: 0,0:06:53.04,0:06:53.71,FLIT - Dialogue,,0,0,0,,Indeed.
+Dialogue: 0,0:06:53.72,0:06:55.20,FLIT - Dialogue,,0,0,0,,As for the nation,
+Dialogue: 0,0:06:56.56,0:06:59.13,FLIT - Dialogue,,0,0,0,,it's only secure when it stays under the control
+Dialogue: 0,0:06:59.36,0:07:01.21,FLIT - Dialogue,,0,0,0,,of our Fang family.
+Dialogue: 0,0:07:06.44,0:07:07.91,FLIT - Dialogue,,0,0,0,,You've certainly
+Dialogue: 0,0:07:09.68,0:07:10.99,FLIT - Dialogue,,0,0,0,,honored your promise, Your Majesty.
+Dialogue: 0,0:07:20.92,0:07:21.81,FLIT - Dialogue,,0,0,0,,Do you think
+Dialogue: 0,0:07:22.58,0:07:24.16,FLIT - Dialogue,,0,0,0,,we'll win in the end?
+Dialogue: 0,0:07:27.05,0:07:27.99,FLIT - Dialogue,,0,0,0,,It won't be easy.
+Dialogue: 0,0:07:28.48,0:07:29.30,FLIT - Dialogue,,0,0,0,,Big Oaf,
+Dialogue: 0,0:07:29.76,0:07:31.70,FLIT - Dialogue,,0,0,0,,come have a drink and spar with me!
+Dialogue: 0,0:07:32.86,0:07:33.37,FLIT - Dialogue,,0,0,0,,Get lost!
+Dialogue: 0,0:07:36.26,0:07:37.78,FLIT - Dialogue,,0,0,0,,Fine, have it your way.
+Dialogue: 0,0:07:39.84,0:07:41.60,FLIT - Dialogue,,0,0,0,,Come on, it's our wedding day.
+Dialogue: 0,0:07:41.88,0:07:43.45,FLIT - Dialogue,,0,0,0,,Can't you say something more auspicious?
+Dialogue: 0,0:07:45.12,0:07:46.01,FLIT - Dialogue,,0,0,0,,We'll definitely win.
+Dialogue: 0,0:07:47.80,0:07:49.34,FLIT - Dialogue,,0,0,0,,- Come on. - Let's keep drinking.
+Dialogue: 0,0:07:49.34,0:07:51.21,FLIT - Dialogue,,0,0,0,,Here's to Commander Liu getting married!
+Dialogue: 0,0:07:52.04,0:07:54.74,FLIT - Dialogue,,0,0,0,,"The winds of change are stirred by us.
+Dialogue: 0,0:07:55.16,0:07:57.78,FLIT - Dialogue,,0,0,0,,Once we enter the martial world, time flies by.
+Dialogue: 0,0:07:58.36,0:08:01.12,FLIT - Dialogue,,0,0,0,,Drawing swords on horseback, we slice through ghostly rain.
+Dialogue: 0,0:08:01.80,0:08:05.01,FLIT - Dialogue,,0,0,0,,But how many ever survive in the martial world?"
+Dialogue: 0,0:08:06.34,0:08:07.34,FLIT - Dialogue,,0,0,0,,Let's keep drinking.
+Dialogue: 0,0:08:07.34,0:08:07.93,FLIT - Dialogue,,0,0,0,,Cheers!
+Dialogue: 0,0:08:09.30,0:08:10.18,FLIT - Dialogue,,0,0,0,,Whatever.
+Dialogue: 0,0:08:10.72,0:08:13.50,FLIT - Dialogue,,0,0,0,,Actually, now that I've given up military power,\NI feel more at ease.
+Dialogue: 0,0:08:14.24,0:08:15.91,FLIT - Dialogue,,0,0,0,,In a few days, I'll take you to my hometown.
+Dialogue: 0,0:08:16.52,0:08:19.24,FLIT - Dialogue,,0,0,0,,You'll see how comfortable life is in my village...
+Dialogue: 0,0:08:23.73,0:08:24.34,FLIT - Dialogue,,0,0,0,,What's wrong?
+Dialogue: 0,0:08:27.26,0:08:28.96,FLIT - Dialogue,,0,0,0,,I forgot to take my medicine.
+Dialogue: 0,0:08:29.92,0:08:30.86,FLIT - Dialogue,,0,0,0,,Give me the...
+Dialogue: 0,0:08:39.37,0:08:39.78,FLIT - Dialogue,,0,0,0,,Here.
+Dialogue: 0,0:08:40.04,0:08:40.64,FLIT - Dialogue,,0,0,0,,Drink this!
+Dialogue: 0,0:08:44.69,0:08:45.26,FLIT - Dialogue,,0,0,0,,Xigua.
+Dialogue: 0,0:08:45.56,0:08:46.16,FLIT - Dialogue,,0,0,0,,Xigua!
+Dialogue: 0,0:08:48.56,0:08:49.33,FLIT - Dialogue,,0,0,0,,Xigua.
+Dialogue: 0,0:08:49.88,0:08:50.57,FLIT - Dialogue,,0,0,0,,Xigua!
+Dialogue: 0,0:08:50.76,0:08:51.37,FLIT - Dialogue,,0,0,0,,Xigua!
+Dialogue: 0,0:08:52.08,0:08:53.04,FLIT - Dialogue,,0,0,0,,Did she forget to take her medicine?
+Dialogue: 0,0:08:53.04,0:08:53.56,FLIT - Dialogue,,0,0,0,,She just took it.
+Dialogue: 0,0:08:53.56,0:08:54.18,FLIT - Dialogue,,0,0,0,,Move aside.
+Dialogue: 0,0:08:55.68,0:08:56.65,FLIT - Dialogue,,0,0,0,,She's too excited about the wedding.
+Dialogue: 0,0:08:56.74,0:08:57.77,FLIT - Dialogue,,0,0,0,,Even the medicine can't calm her down.
+Dialogue: 0,0:08:59.48,0:09:00.24,FLIT - Dialogue,,0,0,0,,What's wrong with her?
+Dialogue: 0,0:09:00.29,0:09:02.57,FLIT - Dialogue,,0,0,0,,She injured her heart meridian while training.
+Dialogue: 0,0:09:03.10,0:09:04.40,FLIT - Dialogue,,0,0,0,,I need to heal her by transferring my energy.
+Dialogue: 0,0:09:04.52,0:09:05.60,FLIT - Dialogue,,0,0,0,,She won't die.
+Dialogue: 0,0:09:05.93,0:09:06.93,FLIT - Dialogue,,0,0,0,,You should step out for now.
+Dialogue: 0,0:09:08.18,0:09:08.94,FLIT - Dialogue,,0,0,0,,Please take care of her.
+Dialogue: 0,0:09:16.56,0:09:17.19,FLIT - Dialogue,,0,0,0,,Your Majesty,
+Dialogue: 0,0:09:17.44,0:09:18.07,FLIT - Dialogue,,0,0,0,,General Fang,
+Dialogue: 0,0:09:18.61,0:09:19.66,FLIT - Dialogue,,0,0,0,,come spring next year,
+Dialogue: 0,0:09:20.12,0:09:21.56,FLIT - Dialogue,,0,0,0,,I will lead 5,000 troops
+Dialogue: 0,0:09:22.00,0:09:24.65,FLIT - Dialogue,,0,0,0,,to reclaim Xiuzhou for Yongle!
+Dialogue: 0,0:09:25.64,0:09:26.53,FLIT - Dialogue,,0,0,0,,If you make it,
+Dialogue: 0,0:09:26.76,0:09:28.96,FLIT - Dialogue,,0,0,0,,I will reward you handsomely!
+Dialogue: 0,0:09:36.08,0:09:37.64,FLIT - Dialogue,,0,0,0,,Six, six, six!
+Dialogue: 0,0:09:37.64,0:09:38.98,FLIT - Dialogue,,0,0,0,,Drink up, you!
+Dialogue: 0,0:09:39.53,0:09:40.21,FLIT - Dialogue,,0,0,0,,Come on.
+Dialogue: 0,0:09:40.72,0:09:41.40,FLIT - Dialogue,,0,0,0,,Let's keep drinking.
+Dialogue: 0,0:09:41.40,0:09:43.08,FLIT - Dialogue,,0,0,0,,Cheers, Mr. Zhu.
+Dialogue: 0,0:10:08.40,0:10:08.96,FLIT - Dialogue,,0,0,0,,Liheng,
+Dialogue: 0,0:10:10.16,0:10:11.46,FLIT - Dialogue,,0,0,0,,if you're going to help the Imperial Court,
+Dialogue: 0,0:10:11.96,0:10:12.63,FLIT - Dialogue,,0,0,0,,please remember
+Dialogue: 0,0:10:13.96,0:10:15.72,FLIT - Dialogue,,0,0,0,,not to harm the young lady, Ms. Liu.
+Dialogue: 0,0:10:18.34,0:10:19.84,FLIT - Dialogue,,0,0,0,,She may be an enemy of the Court,
+Dialogue: 0,0:10:20.72,0:10:22.13,FLIT - Dialogue,,0,0,0,,but she's our benefactor.
+Dialogue: 0,0:10:22.92,0:10:23.64,FLIT - Dialogue,,0,0,0,,She saved both you
+Dialogue: 0,0:10:24.28,0:10:25.13,FLIT - Dialogue,,0,0,0,,and me.
+Dialogue: 0,0:10:27.01,0:10:27.56,FLIT - Dialogue,,0,0,0,,Alright.
+Dialogue: 0,0:10:31.72,0:10:32.44,FLIT - Dialogue,,0,0,0,,You have to admit
+Dialogue: 0,0:10:33.16,0:10:34.74,FLIT - Dialogue,,0,0,0,,that Ms. Liu is quite loyal.
+Dialogue: 0,0:10:35.84,0:10:37.98,FLIT - Dialogue,,0,0,0,,Her pleading for mercy for you\Nin the Golden Hall wasn't part of the plan,
+Dialogue: 0,0:10:38.88,0:10:40.25,FLIT - Dialogue,,0,0,0,,but it didn't change our bigger picture.
+Dialogue: 0,0:10:41.88,0:10:42.64,FLIT - Dialogue,,0,0,0,,How are things outside?
+Dialogue: 0,0:10:44.46,0:10:45.51,FLIT - Dialogue,,0,0,0,,Tong Guan's vanguard
+Dialogue: 0,0:10:45.92,0:10:47.30,FLIT - Dialogue,,0,0,0,,is already in place ten li outside Lin An.
+Dialogue: 0,0:10:53.36,0:10:54.85,FLIT - Dialogue,,0,0,0,,The rebels are doomed.
+Dialogue: 0,0:10:55.52,0:10:56.82,FLIT - Dialogue,,0,0,0,,Are you sure you want to let
+Dialogue: 0,0:10:57.60,0:10:58.58,FLIT - Dialogue,,0,0,0,,the Badao Battalion go?
+Dialogue: 0,0:11:00.32,0:11:01.24,FLIT - Dialogue,,0,0,0,,Let them leave.
+Dialogue: 0,0:11:02.32,0:11:04.02,FLIT - Dialogue,,0,0,0,,What else can they do
+Dialogue: 0,0:11:04.84,0:11:06.14,FLIT - Dialogue,,0,0,0,,except go back to being bandits?
+Dialogue: 0,0:11:16.88,0:11:17.91,FLIT - Dialogue,,0,0,0,,Hello, brothers.
+Dialogue: 0,0:11:18.12,0:11:19.98,FLIT - Dialogue,,0,0,0,,Thank you for your hard work.
+Dialogue: 0,0:11:19.98,0:11:20.36,FLIT - Dialogue,,0,0,0,,Here.
+Dialogue: 0,0:11:20.36,0:11:22.48,FLIT - Dialogue,,0,0,0,,I've brought some wine and meat to warm you up.
+Dialogue: 0,0:11:22.48,0:11:23.26,FLIT - Dialogue,,0,0,0,,Alright.
+Dialogue: 0,0:11:23.26,0:11:24.25,FLIT - Dialogue,,0,0,0,,- Come on. - Let's have a drink.
+Dialogue: 0,0:11:25.14,0:11:26.48,FLIT - Dialogue,,0,0,0,,This is fine wine.
+Dialogue: 0,0:11:29.80,0:11:30.53,FLIT - Dialogue,,0,0,0,,Drink up!
+Dialogue: 0,0:11:45.64,0:11:46.83,FLIT - Dialogue,,0,0,0,,Down already?
+Dialogue: 0,0:11:47.60,0:11:49.26,FLIT - Dialogue,,0,0,0,,I added a little something.
+Dialogue: 0,0:11:50.13,0:11:50.70,FLIT - Dialogue,,0,0,0,,Let's go.
+Dialogue: 0,0:12:13.93,0:12:15.01,FLIT - Dialogue,,0,0,0,,Fire!
+Dialogue: 0,0:12:15.01,0:12:16.44,FLIT - Dialogue,,0,0,0,,- There's a fire! - The armory is burning!
+Dialogue: 0,0:12:16.90,0:12:18.51,FLIT - Dialogue,,0,0,0,,Come put out the fire!
+Dialogue: 0,0:12:18.52,0:12:19.42,FLIT - Dialogue,,0,0,0,,Help!
+Dialogue: 0,0:12:19.60,0:12:20.26,FLIT - Dialogue,,0,0,0,,Chief Lou,
+Dialogue: 0,0:12:20.62,0:12:21.58,FLIT - Dialogue,,0,0,0,,the armory's on fire.
+Dialogue: 0,0:12:21.66,0:12:23.12,FLIT - Dialogue,,0,0,0,,Come put out the fire!
+Dialogue: 0,0:12:23.20,0:12:24.30,FLIT - Dialogue,,0,0,0,,Get over here!
+Dialogue: 0,0:12:24.60,0:12:26.38,FLIT - Dialogue,,0,0,0,,All Black Feather Guards, come with me!
+Dialogue: 0,0:12:26.72,0:12:27.25,FLIT - Dialogue,,0,0,0,,Hurry!
+Dialogue: 0,0:12:27.25,0:12:27.73,FLIT - Dialogue,,0,0,0,,Yes, sir!
+Dialogue: 0,0:12:28.69,0:12:29.17,FLIT - Dialogue,,0,0,0,,Let's go.
+Dialogue: 0,0:12:46.13,0:12:48.37,FLIT - Dialogue,,0,0,0,,Charge!
+Dialogue: 0,0:12:48.44,0:12:49.67,FLIT - Dialogue,,0,0,0,,Kill them!
+Dialogue: 0,0:12:50.72,0:12:51.48,FLIT - Dialogue,,0,0,0,,Everything's ready outside.
+Dialogue: 0,0:12:51.69,0:12:52.54,FLIT - Dialogue,,0,0,0,,Let's go, Chief Lou.
+Dialogue: 0,0:13:00.56,0:13:01.49,FLIT - Dialogue,,0,0,0,,Open the gate!
+Dialogue: 0,0:13:01.60,0:13:02.57,FLIT - Dialogue,,0,0,0,,Open the gate!
+Dialogue: 0,0:13:02.57,0:13:09.81,FLIT - Dialogue,,0,0,0,,Kill!
+Dialogue: 0,0:13:11.73,0:13:19.41,FLIT - Dialogue,,0,0,0,,- Charge! - Kill!
+Dialogue: 0,0:13:21.92,0:13:22.53,FLIT - Dialogue,,0,0,0,,We need to leave!
+Dialogue: 0,0:13:58.57,0:13:59.04,FLIT - Dialogue,,0,0,0,,Run!
+Dialogue: 0,0:14:08.48,0:14:09.46,FLIT - Dialogue,,0,0,0,,Capture the rebel leaders!
+Dialogue: 0,0:14:09.48,0:14:10.57,FLIT - Dialogue,,0,0,0,,Capture the rebel leaders!
+Dialogue: 0,0:14:13.68,0:14:14.49,FLIT - Dialogue,,0,0,0,,Kill!
+Dialogue: 0,0:14:14.50,0:14:15.32,FLIT - Dialogue,,0,0,0,,Kill them all!
+Dialogue: 0,0:14:40.88,0:14:41.57,FLIT - Dialogue,,0,0,0,,Your Majesty,
+Dialogue: 0,0:14:41.57,0:14:42.36,FLIT - Dialogue,,0,0,0,,you go first!
+Dialogue: 0,0:14:48.64,0:14:49.45,FLIT - Dialogue,,0,0,0,,Tianrun!
+Dialogue: 0,0:15:18.25,0:15:18.97,FLIT - Dialogue,,0,0,0,,Where's Mr. Ning?
+Dialogue: 0,0:15:19.32,0:15:19.96,FLIT - Dialogue,,0,0,0,,Didn't see him.
+Dialogue: 0,0:15:30.34,0:15:30.81,FLIT - Dialogue,,0,0,0,,Chief Lou.
+Dialogue: 0,0:15:39.92,0:15:40.80,FLIT - Dialogue,,0,0,0,,Ning Liheng,
+Dialogue: 0,0:15:41.44,0:15:43.01,FLIT - Dialogue,,0,0,0,,the things you've done can't see the light of day.
+Dialogue: 0,0:15:43.60,0:15:46.05,FLIT - Dialogue,,0,0,0,,From now on, the court will see you as a dangerous anomaly.
+Dialogue: 0,0:15:47.40,0:15:48.86,FLIT - Dialogue,,0,0,0,,Your situation will be no better than mine.
+Dialogue: 0,0:15:51.16,0:15:52.68,FLIT - Dialogue,,0,0,0,,You killed Tang Mingyuan,
+Dialogue: 0,0:15:53.48,0:15:54.04,FLIT - Dialogue,,0,0,0,,didn't you?
+Dialogue: 0,0:15:57.24,0:15:59.90,FLIT - Dialogue,,0,0,0,,I gave you the painting to tell you
+Dialogue: 0,0:16:00.98,0:16:02.63,FLIT - Dialogue,,0,0,0,,I am Lou Shuwan.
+Dialogue: 0,0:16:03.52,0:16:04.53,FLIT - Dialogue,,0,0,0,,As for Tang Mingyuan,
+Dialogue: 0,0:16:05.16,0:16:06.93,FLIT - Dialogue,,0,0,0,,though he came from the same place as you
+Dialogue: 0,0:16:08.20,0:16:10.96,FLIT - Dialogue,,0,0,0,,and shared similar wisdom and insight,
+Dialogue: 0,0:16:12.52,0:16:13.50,FLIT - Dialogue,,0,0,0,,he was
+Dialogue: 0,0:16:14.00,0:16:15.97,FLIT - Dialogue,,0,0,0,,nothing more than my matrilocal husband here.
+Dialogue: 0,0:16:16.92,0:16:18.17,FLIT - Dialogue,,0,0,0,,I only used him
+Dialogue: 0,0:16:18.76,0:16:20.33,FLIT - Dialogue,,0,0,0,,to accomplish my goals.
+Dialogue: 0,0:16:22.48,0:16:25.68,FLIT - Dialogue,,0,0,0,,He often spoke about how you wronged him back then.
+Dialogue: 0,0:16:26.60,0:16:28.77,FLIT - Dialogue,,0,0,0,,The more he hated you, the more curious I became.
+Dialogue: 0,0:16:30.12,0:16:31.36,FLIT - Dialogue,,0,0,0,,What kind of person
+Dialogue: 0,0:16:32.13,0:16:33.84,FLIT - Dialogue,,0,0,0,,is this Ning Liheng?
+Dialogue: 0,0:16:36.00,0:16:37.13,FLIT - Dialogue,,0,0,0,,He wanted to kill you,
+Dialogue: 0,0:16:38.04,0:16:39.37,FLIT - Dialogue,,0,0,0,,which only meant he wasn't your equal.
+Dialogue: 0,0:16:40.72,0:16:42.01,FLIT - Dialogue,,0,0,0,,So I thought, why not
+Dialogue: 0,0:16:43.28,0:16:44.62,FLIT - Dialogue,,0,0,0,,join forces with you?
+Dialogue: 0,0:16:52.57,0:16:54.22,FLIT - Dialogue,,0,0,0,,You and I have different goals.
+Dialogue: 0,0:16:54.96,0:16:56.13,FLIT - Dialogue,,0,0,0,,I told you this long before.
+Dialogue: 0,0:16:58.80,0:17:01.02,FLIT - Dialogue,,0,0,0,,I don't know what it's like where you two came from,
+Dialogue: 0,0:17:01.76,0:17:04.73,FLIT - Dialogue,,0,0,0,,but that air of superiority you both carry
+Dialogue: 0,0:17:04.96,0:17:06.16,FLIT - Dialogue,,0,0,0,,is what I find most infuriating!
+Dialogue: 0,0:17:08.88,0:17:10.21,FLIT - Dialogue,,0,0,0,,The fame and power you crave
+Dialogue: 0,0:17:10.96,0:17:12.73,FLIT - Dialogue,,0,0,0,,are exactly the last thing on my mind.
+Dialogue: 0,0:17:14.04,0:17:14.93,FLIT - Dialogue,,0,0,0,,Ning Liheng,
+Dialogue: 0,0:17:15.40,0:17:16.98,FLIT - Dialogue,,0,0,0,,stop pretending to be so above it all!
+Dialogue: 0,0:17:17.44,0:17:18.70,FLIT - Dialogue,,0,0,0,,I was so close.
+Dialogue: 0,0:17:19.24,0:17:21.16,FLIT - Dialogue,,0,0,0,,Just a little more, and I could've changed this world!
+Dialogue: 0,0:17:22.92,0:17:23.80,FLIT - Dialogue,,0,0,0,,Wake up.
+Dialogue: 0,0:17:24.64,0:17:26.16,FLIT - Dialogue,,0,0,0,,You and I aren't the ones playing the game.
+Dialogue: 0,0:17:27.04,0:17:27.77,FLIT - Dialogue,,0,0,0,,At best,
+Dialogue: 0,0:17:28.08,0:17:29.18,FLIT - Dialogue,,0,0,0,,we're just pieces on the board.
+Dialogue: 0,0:17:30.20,0:17:31.44,FLIT - Dialogue,,0,0,0,,Not just us,
+Dialogue: 0,0:17:32.08,0:17:33.21,FLIT - Dialogue,,0,0,0,,even the Revered Lord,
+Dialogue: 0,0:17:33.32,0:17:34.16,FLIT - Dialogue,,0,0,0,,Mr. Qin,
+Dialogue: 0,0:17:34.36,0:17:35.72,FLIT - Dialogue,,0,0,0,,and the Emperor of the Wu
+Dialogue: 0,0:17:36.60,0:17:38.45,FLIT - Dialogue,,0,0,0,,are just pieces on the board.
+Dialogue: 0,0:17:41.12,0:17:42.09,FLIT - Dialogue,,0,0,0,,Then who
+Dialogue: 0,0:17:42.80,0:17:44.32,FLIT - Dialogue,,0,0,0,,is the one playing?
+Dialogue: 0,0:17:47.64,0:17:48.90,FLIT - Dialogue,,0,0,0,,It's the world itself.
+Dialogue: 0,0:17:50.16,0:17:51.10,FLIT - Dialogue,,0,0,0,,Ning Liheng,
+Dialogue: 0,0:17:52.00,0:17:53.32,FLIT - Dialogue,,0,0,0,,we will meet again.
+Dialogue: 0,0:19:14.37,0:19:14.94,FLIT - Dialogue,,0,0,0,,Liheng!
+Dialogue: 0,0:19:15.10,0:19:15.98,FLIT - Dialogue,,0,0,0,,Come with me.
+Dialogue: 0,0:19:15.98,0:19:16.56,FLIT - Dialogue,,0,0,0,,Alright.
+Dialogue: 0,0:19:17.12,0:19:17.56,FLIT - Dialogue,,0,0,0,,Let's go.
+Dialogue: 0,0:19:42.17,0:19:42.96,FLIT - Dialogue,,0,0,0,,Ms. Su,
+Dialogue: 0,0:19:43.24,0:19:45.33,FLIT - Dialogue,,0,0,0,,are we really opening a branch\Nof our textile shop in the capital?
+Dialogue: 0,0:19:47.46,0:19:48.56,FLIT - Dialogue,,0,0,0,,Yes, that's the plan.
+Dialogue: 0,0:19:49.60,0:19:52.18,FLIT - Dialogue,,0,0,0,,For one, Aethra is all the rage there.
+Dialogue: 0,0:19:52.82,0:19:55.62,FLIT - Dialogue,,0,0,0,,For another, Princess Xuan and her husband\Nhave offered to support us.
+Dialogue: 0,0:19:57.32,0:19:58.21,FLIT - Dialogue,,0,0,0,,But ultimately,
+Dialogue: 0,0:19:59.12,0:20:00.78,FLIT - Dialogue,,0,0,0,,the fact that we can still peacefully run our business
+Dialogue: 0,0:20:01.72,0:20:03.73,FLIT - Dialogue,,0,0,0,,is thanks to the soldiers\Nwho risked their lives on the battlefield.
+Dialogue: 0,0:20:08.48,0:20:09.41,FLIT - Dialogue,,0,0,0,,Ms. Su.
+Dialogue: 0,0:20:10.85,0:20:12.73,FLIT - Dialogue,,0,0,0,,There's new hope in the northern campaign again,
+Dialogue: 0,0:20:12.90,0:20:15.74,FLIT - Dialogue,,0,0,0,,and that's largely thanks to Liheng's help.
+Dialogue: 0,0:20:17.08,0:20:18.13,FLIT - Dialogue,,0,0,0,,Greetings, Your Highness.
+Dialogue: 0,0:20:18.60,0:20:19.82,FLIT - Dialogue,,0,0,0,,Greetings, Your Highness.
+Dialogue: 0,0:20:20.28,0:20:21.48,FLIT - Dialogue,,0,0,0,,Don't worry, Ms. Su.
+Dialogue: 0,0:20:21.84,0:20:24.30,FLIT - Dialogue,,0,0,0,,I'll arrange for someone to escort Liheng.
+Dialogue: 0,0:20:26.24,0:20:27.52,FLIT - Dialogue,,0,0,0,,Is my husband already on his way back?
+Dialogue: 0,0:20:29.02,0:20:29.50,FLIT - Dialogue,,0,0,0,,Is Mr. Ning
+Dialogue: 0,0:20:29.84,0:20:30.62,FLIT - Dialogue,,0,0,0,,coming back?
+Dialogue: 0,0:20:35.30,0:20:39.21,FLIT - Dialogue,,0,0,0,,He's currently heading west with the remnants of the rebels.
+Dialogue: 0,0:20:39.49,0:20:40.44,FLIT - Dialogue,,0,0,0,,Heading west?
+Dialogue: 0,0:20:48.68,0:20:49.73,FLIT - Dialogue,,0,0,0,,Looks like we can't return
+Dialogue: 0,0:20:50.04,0:20:51.01,FLIT - Dialogue,,0,0,0,,to our hometown, Qing Xi.
+Dialogue: 0,0:20:54.10,0:20:55.67,FLIT - Dialogue,,0,0,0,,How did we lose so easily?
+Dialogue: 0,0:20:56.32,0:20:57.33,FLIT - Dialogue,,0,0,0,,I just can't figure it out.
+Dialogue: 0,0:20:58.17,0:21:00.00,FLIT - Dialogue,,0,0,0,,Should we ask Mr. Ning about this?
+Dialogue: 0,0:21:02.50,0:21:03.93,FLIT - Dialogue,,0,0,0,,He was just here a moment ago.
+Dialogue: 0,0:21:08.72,0:21:09.58,FLIT - Dialogue,,0,0,0,,What's this?
+Dialogue: 0,0:21:31.36,0:21:32.40,FLIT - Dialogue,,0,0,0,,On our wedding night,
+Dialogue: 0,0:21:33.92,0:21:35.69,FLIT - Dialogue,,0,0,0,,did you tamper with my medicine?
+Dialogue: 0,0:21:37.76,0:21:38.41,FLIT - Dialogue,,0,0,0,,Yes, I did.
+Dialogue: 0,0:21:40.16,0:21:41.25,FLIT - Dialogue,,0,0,0,,If you hadn't fallen ill,
+Dialogue: 0,0:21:41.86,0:21:44.78,FLIT - Dialogue,,0,0,0,,the Shisan Army would've forced me to have sex with you.
+Dialogue: 0,0:21:49.40,0:21:50.65,FLIT - Dialogue,,0,0,0,,Just because of that?
+Dialogue: 0,0:21:52.78,0:21:53.80,FLIT - Dialogue,,0,0,0,,The ceremony wasn't completed.
+Dialogue: 0,0:21:54.45,0:21:55.46,FLIT - Dialogue,,0,0,0,,We aren't truly married.
+Dialogue: 0,0:22:01.06,0:22:02.40,FLIT - Dialogue,,0,0,0,,I've left you a book.
+Dialogue: 0,0:22:03.18,0:22:05.06,FLIT - Dialogue,,0,0,0,,It'll help you manage a village.
+Dialogue: 0,0:22:06.44,0:22:07.32,FLIT - Dialogue,,0,0,0,,Go to Miao Jiang.
+Dialogue: 0,0:22:08.36,0:22:09.86,FLIT - Dialogue,,0,0,0,,You can all start afresh there.
+Dialogue: 0,0:22:11.49,0:22:12.55,FLIT - Dialogue,,0,0,0,,Maybe one day,
+Dialogue: 0,0:22:13.20,0:22:14.53,FLIT - Dialogue,,0,0,0,,you all will truly accomplish something remarkable.
+Dialogue: 0,0:22:16.88,0:22:17.70,FLIT - Dialogue,,0,0,0,,"You all"?
+Dialogue: 0,0:22:19.76,0:22:20.94,FLIT - Dialogue,,0,0,0,,You might actually
+Dialogue: 0,0:22:21.96,0:22:23.41,FLIT - Dialogue,,0,0,0,,achieve your goals one day,
+Dialogue: 0,0:22:25.21,0:22:26.45,FLIT - Dialogue,,0,0,0,,but today is not that day.
+Dialogue: 0,0:22:28.86,0:22:29.60,FLIT - Dialogue,,0,0,0,,Stop right there!
+Dialogue: 0,0:22:30.52,0:22:31.48,FLIT - Dialogue,,0,0,0,,You liar,
+Dialogue: 0,0:22:31.88,0:22:32.84,FLIT - Dialogue,,0,0,0,,do you think you can just walk away?
+Dialogue: 0,0:22:40.44,0:22:41.88,FLIT - Dialogue,,0,0,0,,I, Ning Liheng, the Mad Slayer,
+Dialogue: 0,0:22:42.89,0:22:44.11,FLIT - Dialogue,,0,0,0,,walk a different path from yours.
+Dialogue: 0,0:22:45.20,0:22:46.20,FLIT - Dialogue,,0,0,0,,We must part ways.
+Dialogue: 0,0:22:46.60,0:22:47.34,FLIT - Dialogue,,0,0,0,,Ning Liheng,
+Dialogue: 0,0:22:47.76,0:22:49.36,FLIT - Dialogue,,0,0,0,,you can't leave without giving me a proper explanation!
+Dialogue: 0,0:22:50.00,0:22:51.97,FLIT - Dialogue,,0,0,0,,Has the Badao Battalion ever treated you unfairly?
+Dialogue: 0,0:22:52.24,0:22:53.45,FLIT - Dialogue,,0,0,0,,Haven't I
+Dialogue: 0,0:22:53.72,0:22:55.58,FLIT - Dialogue,,0,0,0,,always been open and honest with you?
+Dialogue: 0,0:22:57.46,0:23:00.20,FLIT - Dialogue,,0,0,0,,Was everything you said before just a lie?
+Dialogue: 0,0:23:19.28,0:23:21.00,FLIT - Dialogue,,0,0,0,,I'm not letting you go.
+Dialogue: 0,0:23:22.56,0:23:23.08,FLIT - Dialogue,,0,0,0,,I'm sorry.
+Dialogue: 0,0:23:24.40,0:23:25.42,FLIT - Dialogue,,0,0,0,,I have my own position.
+Dialogue: 0,0:23:26.05,0:23:27.16,FLIT - Dialogue,,0,0,0,,I can't stay.
+Dialogue: 0,0:23:28.69,0:23:29.52,FLIT - Dialogue,,0,0,0,,You lied to me!
+Dialogue: 0,0:23:30.12,0:23:31.49,FLIT - Dialogue,,0,0,0,,You're with the Imperial Court.
+Dialogue: 0,0:23:32.08,0:23:34.28,FLIT - Dialogue,,0,0,0,,You knew my father was killed by them,
+Dialogue: 0,0:23:34.52,0:23:36.08,FLIT - Dialogue,,0,0,0,,and yet you still lied to me!
+Dialogue: 0,0:23:45.16,0:23:46.76,FLIT - Dialogue,,0,0,0,,Your martial arts are terrible.
+Dialogue: 0,0:23:46.84,0:23:48.43,FLIT - Dialogue,,0,0,0,,I could kill you easily.
+Dialogue: 0,0:23:51.52,0:23:53.33,FLIT - Dialogue,,0,0,0,,Why did you do all that?
+Dialogue: 0,0:23:55.05,0:23:55.69,FLIT - Dialogue,,0,0,0,,I...
+Dialogue: 0,0:23:56.72,0:23:58.01,FLIT - Dialogue,,0,0,0,,I'm not with the Imperial Court.
+Dialogue: 0,0:23:59.80,0:24:00.92,FLIT - Dialogue,,0,0,0,,But, Liu Xigua,
+Dialogue: 0,0:24:02.14,0:24:04.19,FLIT - Dialogue,,0,0,0,,do you know the Wu has sent troops for a northern campaign?
+Dialogue: 0,0:24:06.00,0:24:07.21,FLIT - Dialogue,,0,0,0,,We can't afford to lose
+Dialogue: 0,0:24:08.29,0:24:09.45,FLIT - Dialogue,,0,0,0,,that battle.
+Dialogue: 0,0:24:12.00,0:24:13.81,FLIT - Dialogue,,0,0,0,,I don't care about their stupid campaign!
+Dialogue: 0,0:24:16.80,0:24:18.29,FLIT - Dialogue,,0,0,0,,If they fail,
+Dialogue: 0,0:24:19.24,0:24:20.66,FLIT - Dialogue,,0,0,0,,Jing and Liang forces will march south,
+Dialogue: 0,0:24:22.17,0:24:24.32,FLIT - Dialogue,,0,0,0,,and the fires of war will spread across the Wu.
+Dialogue: 0,0:24:24.74,0:24:26.42,FLIT - Dialogue,,0,0,0,,Life will only get harder for the common people.
+Dialogue: 0,0:24:31.28,0:24:33.34,FLIT - Dialogue,,0,0,0,,I hate that stupid court!
+Dialogue: 0,0:24:35.52,0:24:36.77,FLIT - Dialogue,,0,0,0,,Hate it all you want.
+Dialogue: 0,0:24:37.78,0:24:39.56,FLIT - Dialogue,,0,0,0,,But no matter how much you hate it,
+Dialogue: 0,0:24:40.40,0:24:42.03,FLIT - Dialogue,,0,0,0,,the Wu cannot fall
+Dialogue: 0,0:24:42.09,0:24:43.56,FLIT - Dialogue,,0,0,0,,to the Jing or Liang.
+Dialogue: 0,0:24:44.96,0:24:46.91,FLIT - Dialogue,,0,0,0,,It's about the dignity of the people
+Dialogue: 0,0:24:48.48,0:24:50.49,FLIT - Dialogue,,0,0,0,,and the pride of future generations.
+Dialogue: 0,0:24:53.40,0:24:55.20,FLIT - Dialogue,,0,0,0,,If we don't strive for peace now,
+Dialogue: 0,0:24:56.88,0:24:58.74,FLIT - Dialogue,,0,0,0,,there won't be any hope for lasting peace.
+Dialogue: 0,0:25:13.82,0:25:14.92,FLIT - Dialogue,,0,0,0,,Go to Miao Jiang.
+Dialogue: 0,0:25:17.00,0:25:18.56,FLIT - Dialogue,,0,0,0,,I've arranged everything for your journey.
+Dialogue: 0,0:25:20.32,0:25:21.42,FLIT - Dialogue,,0,0,0,,The troops along the way
+Dialogue: 0,0:25:22.17,0:25:23.12,FLIT - Dialogue,,0,0,0,,won't give you trouble.
+Dialogue: 0,0:25:29.32,0:25:30.18,FLIT - Dialogue,,0,0,0,,Ning Liheng,
+Dialogue: 0,0:25:30.36,0:25:31.50,FLIT - Dialogue,,0,0,0,,mark my words.
+Dialogue: 0,0:25:32.80,0:25:33.58,FLIT - Dialogue,,0,0,0,,Next time,
+Dialogue: 0,0:25:34.40,0:25:35.71,FLIT - Dialogue,,0,0,0,,I'll definitely kill you!
+Dialogue: 0,0:25:59.84,0:26:01.20,FLIT - Dialogue,,0,0,0,,Since Xigua didn't kill you,
+Dialogue: 0,0:26:02.04,0:26:03.01,FLIT - Dialogue,,0,0,0,,I won't either.
+Dialogue: 0,0:26:04.84,0:26:07.29,FLIT - Dialogue,,0,0,0,,Ning Liheng, the Mad Slayer,
+Dialogue: 0,0:26:08.40,0:26:09.20,FLIT - Dialogue,,0,0,0,,I'll remember
+Dialogue: 0,0:26:09.86,0:26:11.26,FLIT - Dialogue,,0,0,0,,what you've done to us.
+Dialogue: 0,0:26:13.04,0:26:14.93,FLIT - Dialogue,,0,0,0,,From here on, we're no longer brothers.
+Dialogue: 0,0:26:43.24,0:26:43.94,FLIT - Dialogue,,0,0,0,,Mr. Xi,
+Dialogue: 0,0:26:44.72,0:26:45.46,FLIT - Dialogue,,0,0,0,,your chance for revenge
+Dialogue: 0,0:26:45.68,0:26:46.45,FLIT - Dialogue,,0,0,0,,has finally come.
+Dialogue: 0,0:26:48.60,0:26:49.46,FLIT - Dialogue,,0,0,0,,Thank you, Mr. Ma.
+Dialogue: 0,0:26:53.68,0:26:55.90,FLIT - Dialogue,,0,0,0,,Gongming and Mr. Jialiang are waiting for you.
+Dialogue: 0,0:26:56.76,0:26:57.36,FLIT - Dialogue,,0,0,0,,Please come in.
+Dialogue: 0,0:26:57.36,0:26:57.90,FLIT - Dialogue,,0,0,0,,After you.

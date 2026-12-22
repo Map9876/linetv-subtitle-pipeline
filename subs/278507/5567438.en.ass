@@ -1,0 +1,455 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:17.91,0:00:20.92,5-normal,,0,0,0,,{\bord3\fs70\c&HDB9B45&\b1\3c&HF7F7F5&\pos(1528,883)}Minami Nanami
+Dialogue: 0,0:00:26.30,0:00:31.26,5-normal,,0,0,0,,{\bord3\fs70\c&HDB9B45&\b1\3c&HF7F7F5&\pos(1528,883)}Minami Nanami
+Comment: 0,0:00:54.12,0:01:04.17,5-normal,,0,0,0,,{\move(960,270,960,243,22,10032)\fs100\b1\bord7\c&H9FCA90&\3c&H9FCA90&}Bottom-tier Character Tomozaki 2nd Stage
+Dialogue: 0,0:00:54.12,0:01:04.17,5-normal,,0,0,0,,{\move(960,270,960,243,22,10032)\fs100\b1\bord4\c&HE9B300&\3c&HFFFCFD&}Bottom-tier {\c&H9D61E8&}Character {\c&HE9B300&}Tomozaki {\c&H1EC28E&}2nd Stage
+Dialogue: 0,0:02:11.03,0:02:15.45,4-normal,,0,0,0,,{\fs70\b1\bord3\c&H4A15C6&\3c&HFFFFFF&\fad(520,523)\pos(1016,684)}Lv.10:\NThe Patterns Engraved on the Tablet\NAre Connected to the Mysteries\Nof the World
+Dialogue: 0,0:02:15.49,0:02:17.74,5-normal,,0,0,0,,{\bord0\fs85\c&HDBDCD7&\b1\pos(810,196)}Performers
+Dialogue: 0,0:02:15.49,0:02:17.74,5-normal,,0,0,0,,{\bord0\fs80\c&HDBDCD7&\b1\pos(584,318)}Libra
+Dialogue: 0,0:02:15.49,0:02:17.74,5-normal,,0,0,0,,{\bord0\fs80\c&HDBDCD7&\b1\pos(584,698)}Chris
+Dialogue: 0,0:02:29.62,0:02:32.63,5-normal,,0,0,0,,{=0}{\bord0\fs80\c&HDBDCD7&\b1\move(960,355,960,-888.22,29,2991)}Takei: 1 Vote
+Dialogue: 0,0:02:29.62,0:02:32.63,5-normal,,0,0,0,,{=0}{\bord0\fs80\c&HDBDCD7&\b1\move(960,922,960,-321,29,2991)}Tachibana: 10 Votes
+Dialogue: 0,0:02:29.62,0:02:32.63,5-normal,,0,0,0,,{=0}{\bord0\fs80\c&HDBDCD7&\b1\move(960,1587,960,344,29,2991)}Mizusawa: 23 Votes
+Dialogue: 0,0:02:45.77,0:02:47.90,5-normal,,0,0,0,,{\bord0\fs80\c&HDBDCD7&\b1\pos(558,256)}Chris
+Dialogue: 0,0:02:45.77,0:02:47.90,5-normal,,0,0,0,,{\bord0\fs80\c&HDBDCD7&\b1\pos(558,660)}Arcia
+Dialogue: 0,0:02:53.65,0:02:56.66,5-normal,,0,0,0,,{\bord0\fs80\c&HDBDCD7&\b1\move(960,332,960,-811,29,2991)}Seno: 5 Votes
+Dialogue: 0,0:02:53.65,0:02:56.66,5-normal,,0,0,0,,{\bord0\fs80\c&HDBDCD7&\b1\move(960,994,960,-149,29,2991)}Kashiwazaki: 9 Votes
+Dialogue: 0,0:02:53.65,0:02:56.66,5-normal,,0,0,0,,{\bord0\fs80\c&HDBDCD7&\b1\move(960,1600,960,484,29,2991)}Natsubayashi: 20 Votes
+Dialogue: 0,0:03:19.68,0:03:21.93,5-normal,,0,0,0,,{\bord0\fs80\c&HDBDCD7&\b1\move(1094,40,897,38,19,2230)}Libra: Mizusawa
+Dialogue: 0,0:03:19.68,0:03:21.93,5-normal,,0,0,0,,{\bord0\fs80\c&HDBDCD7&\b1\move(1082,390,885,388,19,2230)}Chris: Natsubayashi
+Dialogue: 0,0:03:19.68,0:03:21.93,5-normal,,0,0,0,,{\bord0\fs80\c&HDBDCD7&\b1\move(1085,766,888,764,19,2230)}Arcia: Hinami
+Dialogue: 0,0:03:29.94,0:03:36.95,5-normal,,0,0,0,,{\bord3\fs70\c&HE5E6E1&\b1\move(836,180,1832,180,20,6985)\3c&H5B6244&}Play
+Dialogue: 0,0:03:29.94,0:03:36.95,5-normal,,0,0,0,,{\bord0\fs60\c&HDBDCD7&\b1\move(644,259,1640,259,20,6985)}Performers:
+Dialogue: 0,0:03:29.94,0:03:36.95,5-normal,,0,0,0,,{\bord3\fs70\c&HE5E6E1&\b1\move(-401,180,595,180,20,6985)\3c&H5B6244&}Manga Cafe
+Dialogue: 0,0:03:29.94,0:03:36.95,6-normal,,0,0,0,,{\bord0\fs55\c&HDBDCD7&\b1\move(529,473,1525,473,20,6985)}Libra: Mizusawa\NChris: Natsubayashi\NArcia: Hinami\NNarration: Yuzu\NDirector: Tomozaki\NScript: Kikuchi\NDirector: Tomozaki
+Dialogue: 0,0:07:54.29,0:07:56.29,5-normal,,0,0,0,,{\bord4\fax0.03\fs70\c&H452714&\b1\frz357.9\3c&H170B05&\pos(1130.71,635.2)}\hTomozaki\h
+Dialogue: 0,0:08:15.14,0:08:18.89,5-normal,,0,0,0,,{\fax-0.34\bord0\fs60\c&H636260&\b1\frz342.6\move(1062,266,1061,270,21,3733)}\h\h\hThe Way to Fly I Know Not Of\h\h\h
+Comment: 0,0:15:40.00,0:15:42.00,5-normal,,0,0,0,,{\fs70\b1\bord5\c&H948F86&\3c&H948F86&\pos(554,768)}Bottom-tier Character Tomozaki 2nd Stage
+Dialogue: 0,0:15:40.00,0:15:42.00,5-normal,,0,0,0,,{\fs70\b1\bord4\c&HE9B300&\3c&HFFFCFD&\pos(554,768)}Bottom-tier {\c&H9D61E8&}Character {\c&HE9B300&}Tomozaki {\c&H1EC28E&}2nd Stage
+Dialogue: 0,0:15:42.00,0:15:44.26,5-normal,,0,0,0,,{\fax-0.74\bord0\fs50\c&H647788&\b1\pos(736,736)\frz154.5}\h\h\hThe Way to Fly I Know Not Of\h\h\h
+Dialogue: 0,0:16:36.18,0:16:40.69,5-normal,,0,0,0,,{\fax-0.74\bord0\fs50\c&H647788&\b1\frz154.5\move(736,736,760,712.8,24,4486)}\h\h\hThe Way to Fly I Know Not Of\h\h\h
+Dialogue: 0,0:17:05.42,0:17:09.17,5-normal,,0,0,0,,{\fax-0.4\fad(271,1)\bord4\fs60\c&H324482&\b1\3c&H889FB6&\pos(806,890)\frz170.8}\h\h\hKind Doc Stands Alone\h\h\h
+Dialogue: 0,0:17:32.07,0:17:36.08,5-normal,,0,0,0,,{\fax0.32\bord0\fs50\c&H44566B&\b1\frz18.82\move(884.44,303.11,883.55,298.66,23,3985)}\h\h\hThe Way to Fly I Know Not Of\h\h\h
+Dialogue: 0,0:19:25.89,0:19:27.90,6-normal,,0,0,0,,{\bord4\fs60\c&H93EBF9&\b1\3c&H2763F5&\move(1544,542,1544,361.2,25,1985)}Hakushaku-Tei\N24 Hours
+Dialogue: 0,0:21:41.99,0:21:45.49,5-normal,,0,0,0,,{\bord0\fax-0.3\fs50\c&H5F5F5F&\b1\frz341.4\move(1045.4,262.4,1043.8,268.8,19,3481)}\h\h\hThe Way to Fly I Know Not Of\h\h\h
+Dialogue: 0,0:21:59.26,0:22:01.26,5-normal,,0,0,0,,{\bord3\fs60\c&H4F5159&\b1\3c&HE5DFDB&\move(1008,190.4,1016,168,16,1977)}Vacant Classroom A
+Dialogue: 0,0:21:59.26,0:22:01.26,5-normal,,0,0,0,,{\bord0\fs70\c&H647F96&\b1\move(995.02,529.42,995.02,527.64,16,1977)}In Use
+Dialogue: 0,0:00:01.30,0:00:02.98,Default,,0,0,0,,I heard from the person directly.
+Dialogue: 0,0:00:03.38,0:00:05.26,Default,,0,0,0,,Mimimi confessed to you, right?
+Dialogue: 0,0:00:05.96,0:00:08.95,Default,,0,0,0,,Yes. I'm sorry for hiding it from you.
+Dialogue: 0,0:00:09.50,0:00:10.67,Default,,0,0,0,,Well, that's okay.
+Dialogue: 0,0:00:10.67,0:00:11.91,Default,,0,0,0,,For now,
+Dialogue: 0,0:00:12.47,0:00:17.55,Default,,0,0,0,,I guess Fuuka is going to be\Nyour main event from now on.
+Dialogue: 0,0:00:20.92,0:00:23.92,Default,,0,0,0,,You're saying "goal" again...
+Dialogue: 0,0:00:23.92,0:00:26.30,Default,,0,0,0,,But if you want to do that,
+Dialogue: 0,0:00:31.56,0:00:33.22,Default,,0,0,0,,Eh? Is that so?
+Dialogue: 0,0:00:34.22,0:00:36.70,Default,,0,0,0,,You like to challenge yourself
+Dialogue: 0,0:00:37.51,0:00:39.68,Default,,0,0,0,,according to what you want to do, right?
+Dialogue: 0,0:02:15.99,0:02:17.74,Default,,0,0,0,,First, let's start with the lead role, Libra.
+Dialogue: 0,0:02:18.27,0:02:19.49,Default,,0,0,0,,What kind of character is he?
+Dialogue: 0,0:02:19.80,0:02:22.96,Default,,0,0,0,,Libra is good at\Ngetting close to people.
+Dialogue: 0,0:02:23.31,0:02:26.75,Default,,0,0,0,,He is attentive, smart, and curious.
+Dialogue: 0,0:02:27.24,0:02:29.35,Default,,0,0,0,,That role is suitable for me, right?!
+Dialogue: 0,0:02:32.92,0:02:34.53,Default,,0,0,0,,It's decided for Takahiro!
+Dialogue: 0,0:02:34.53,0:02:36.76,Default,,0,0,0,,Eh? Why?!
+Dialogue: 0,0:02:38.26,0:02:43.08,Default,,0,0,0,,Well, I'm not sure\Nif I'm the right person for the role,
+Dialogue: 0,0:02:43.08,0:02:45.77,Default,,0,0,0,,but since I've been chosen, I'll do it.
+Dialogue: 0,0:02:46.29,0:02:47.90,Default,,0,0,0,,Next is Chris.
+Dialogue: 0,0:02:48.23,0:02:50.76,Default,,0,0,0,,Chris is a scared but innocent girl.
+Dialogue: 0,0:02:51.47,0:02:53.65,Default,,0,0,0,,She's a little childish.
+Dialogue: 0,0:02:56.95,0:02:58.78,Default,,0,0,0,,It's decided for Tama!
+Dialogue: 0,0:02:59.07,0:03:01.29,Default,,0,0,0,,Okay, I'll do my best.
+Dialogue: 0,0:03:01.57,0:03:03.56,Default,,0,0,0,,The last one for the main role is Arcia.
+Dialogue: 0,0:03:04.23,0:03:07.04,Default,,0,0,0,,She's a perfect girl who's\Nbrilliant and quick-witted,
+Dialogue: 0,0:03:07.04,0:03:09.92,Default,,0,0,0,,and everyone relies on her.
+Dialogue: 0,0:03:12.71,0:03:15.21,Default,,0,0,0,,We know who's fit for that role, right?
+Dialogue: 0,0:03:16.41,0:03:19.68,Default,,0,0,0,,I guess I'll have to run for it, right?
+Dialogue: 0,0:03:20.09,0:03:21.93,Default,,0,0,0,,Then it's decided for Aoi!
+Dialogue: 0,0:03:22.30,0:03:25.44,Default,,0,0,0,,Let's give applause to the three of them\Nwho are taking on the main roles!
+Dialogue: 0,0:03:26.94,0:03:27.46,Default,,0,0,0,,Congrats!
+Dialogue: 0,0:03:27.46,0:03:29.08,Default,,0,0,0,,- I look forward to your play!\N- Give your best!
+Dialogue: 0,0:03:30.25,0:03:31.21,Default,,0,0,0,,Okay.
+Dialogue: 0,0:03:31.21,0:03:32.68,Default,,0,0,0,,this is how the roles of the play
+Dialogue: 0,0:03:32.68,0:03:34.53,Default,,0,0,0,,and the manga cafe will be divided.
+Dialogue: 0,0:03:37.83,0:03:40.48,Default,,0,0,0,,Thank you very much, Tomozaki.
+Dialogue: 0,0:03:41.97,0:03:44.65,Default,,0,0,0,,I'm really happy right now.
+Dialogue: 0,0:03:44.65,0:03:46.58,Default,,0,0,0,,Once we decided\Nwho would play the role,
+Dialogue: 0,0:03:46.85,0:03:48.76,Default,,0,0,0,,I started to get more and more ideas.
+Dialogue: 0,0:03:49.37,0:03:50.06,Default,,0,0,0,,I see.
+Dialogue: 0,0:03:50.60,0:03:52.04,Default,,0,0,0,,Brain!
+Dialogue: 0,0:03:52.75,0:03:55.09,Default,,0,0,0,,I think it's time for us\Nto have a meeting too,
+Dialogue: 0,0:03:55.09,0:03:57.34,Default,,0,0,0,,or we won't make it!
+Dialogue: 0,0:03:57.63,0:04:00.09,Default,,0,0,0,,Oh, that's right...\NStand-up comedy, right?
+Dialogue: 0,0:04:00.37,0:04:04.54,Default,,0,0,0,,That's right, Brain!\NYou forgot?
+Dialogue: 0,0:04:04.54,0:04:06.35,Default,,0,0,0,,Sorry, I've been a little busy lately.
+Dialogue: 0,0:04:06.73,0:04:09.83,Default,,0,0,0,,Well, you have to direct the play too.
+Dialogue: 0,0:04:09.83,0:04:15.07,Default,,0,0,0,,Let's say, how about we do that\Nafter school today?
+Dialogue: 0,0:04:15.34,0:04:17.02,Default,,0,0,0,,Are you planning on something?
+Dialogue: 0,0:04:17.72,0:04:19.78,Default,,0,0,0,,Is that fine with you, Kikuchi?
+Dialogue: 0,0:04:20.73,0:04:22.23,Default,,0,0,0,,Ah, yes...
+Dialogue: 0,0:04:25.72,0:04:28.22,Default,,0,0,0,,N-Now, what shall we do?
+Dialogue: 0,0:04:28.52,0:04:31.13,Default,,0,0,0,,Y-You're right...
+Dialogue: 0,0:04:31.39,0:04:33.75,Default,,0,0,0,,D-Do you have any ideas?
+Dialogue: 0,0:04:34.06,0:04:35.05,Default,,0,0,0,,Umm...
+Dialogue: 0,0:04:35.37,0:04:39.97,Default,,0,0,0,,I was thinking of something\Nlike a couple comedy...
+Dialogue: 0,0:04:40.22,0:04:41.72,Default,,0,0,0,,A-A couple?
+Dialogue: 0,0:04:42.09,0:04:45.47,Default,,0,0,0,,But, well, I thought about\Nsomething else too...
+Dialogue: 0,0:04:45.76,0:04:47.70,Default,,0,0,0,,Oh, I see...
+Dialogue: 0,0:04:49.97,0:04:50.98,Default,,0,0,0,,Say...
+Dialogue: 0,0:04:52.42,0:04:55.32,Default,,0,0,0,,You know, I said it to you, didn't I?
+Dialogue: 0,0:04:55.61,0:04:57.99,Default,,0,0,0,,About what?
+Dialogue: 0,0:04:58.77,0:05:00.13,Default,,0,0,0,,"I like you."
+Dialogue: 0,0:05:00.76,0:05:02.12,Default,,0,0,0,,Ah, yeah.
+Dialogue: 0,0:05:02.67,0:05:05.53,Default,,0,0,0,,What did you think
+Dialogue: 0,0:05:05.95,0:05:08.37,Default,,0,0,0,,when I said that to you?
+Dialogue: 0,0:05:08.97,0:05:10.12,Default,,0,0,0,,Well...
+Dialogue: 0,0:05:10.85,0:05:12.84,Default,,0,0,0,,I'm happy, really happy.
+Dialogue: 0,0:05:13.67,0:05:14.23,Default,,0,0,0,,I see.
+Dialogue: 0,0:05:15.50,0:05:16.95,Default,,0,0,0,,But to be honest,
+Dialogue: 0,0:05:17.45,0:05:22.23,Default,,0,0,0,,I myself don't know\Nwhat to do from there.
+Dialogue: 0,0:05:23.47,0:05:24.73,Default,,0,0,0,,I see.
+Dialogue: 0,0:05:24.73,0:05:27.39,Default,,0,0,0,,But, you know, maybe you're...
+Dialogue: 0,0:05:29.40,0:05:32.79,Default,,0,0,0,,I mean, is it okay with you?\NAm I troubling you somehow?
+Dialogue: 0,0:05:32.79,0:05:35.33,Default,,0,0,0,,N-No, it's fine.
+Dialogue: 0,0:05:43.03,0:05:45.41,Default,,0,0,0,,If so, that's fine.
+Dialogue: 0,0:05:45.77,0:05:46.94,Default,,0,0,0,,Yeah...
+Dialogue: 0,0:05:49.82,0:05:50.68,Default,,0,0,0,,So...
+Dialogue: 0,0:05:52.66,0:05:57.42,Default,,0,0,0,,Mimimi, what do you think it means\Nfor a guy and a girl to be in a relationship?
+Dialogue: 0,0:05:57.77,0:06:00.42,Default,,0,0,0,,That's so sudden!\NA guy and a girl?!
+Dialogue: 0,0:06:00.42,0:06:01.81,Default,,0,0,0,,That's right!
+Dialogue: 0,0:06:01.81,0:06:03.68,Default,,0,0,0,,I mean, I want to know\Nthe reason why.
+Dialogue: 0,0:06:05.22,0:06:07.68,Default,,0,0,0,,Can I take this seriously?
+Dialogue: 0,0:06:07.98,0:06:09.43,Default,,0,0,0,,Of course.
+Dialogue: 0,0:06:10.07,0:06:13.29,Default,,0,0,0,,I told you before that I'm not\Na standout in any way
+Dialogue: 0,0:06:13.29,0:06:16.69,Default,,0,0,0,,and that I can't be special
+Dialogue: 0,0:06:17.05,0:06:18.55,Default,,0,0,0,,unless I became number one, right?
+Dialogue: 0,0:06:19.25,0:06:22.16,Default,,0,0,0,,I know I shouldn't think like that,
+Dialogue: 0,0:06:22.16,0:06:24.16,Default,,0,0,0,,but it's hard to change something
+Dialogue: 0,0:06:24.16,0:06:26.02,Default,,0,0,0,,that is so deeply rooted in your mind.
+Dialogue: 0,0:06:26.46,0:06:30.83,Default,,0,0,0,,But you gave me the chance\Nto change that.
+Dialogue: 0,0:06:31.63,0:06:33.31,Default,,0,0,0,,You mean the election?
+Dialogue: 0,0:06:33.31,0:06:34.21,Default,,0,0,0,,That's right.
+Dialogue: 0,0:06:34.49,0:06:36.61,Default,,0,0,0,,And with Tama and Erika's case,
+Dialogue: 0,0:06:37.03,0:06:38.21,Default,,0,0,0,,well, about everything.
+Dialogue: 0,0:06:39.24,0:06:41.84,Default,,0,0,0,,I couldn't do anything about it,
+Dialogue: 0,0:06:41.84,0:06:44.73,Default,,0,0,0,,but you solved it like\Nyou're changing the world.
+Dialogue: 0,0:06:45.16,0:06:48.37,Default,,0,0,0,,You're the person I wanted to be,
+Dialogue: 0,0:06:48.68,0:06:51.97,Default,,0,0,0,,but also the person I couldn't be.
+Dialogue: 0,0:06:52.94,0:06:54.23,Default,,0,0,0,,So,
+Dialogue: 0,0:06:54.71,0:06:57.73,Default,,0,0,0,,my confession was also\Na spur-of-the-moment thing at first,
+Dialogue: 0,0:06:57.73,0:07:00.15,Default,,0,0,0,,but when I think about it,
+Dialogue: 0,0:07:00.71,0:07:03.24,Default,,0,0,0,,I realize that it was\Nthe same thing after all.
+Dialogue: 0,0:07:03.58,0:07:04.41,Default,,0,0,0,,The same thing?
+Dialogue: 0,0:07:05.28,0:07:07.11,Default,,0,0,0,,That is...
+Dialogue: 0,0:07:07.66,0:07:09.64,Default,,0,0,0,,...I really like you, Tomozaki.
+Dialogue: 0,0:07:12.50,0:07:14.31,Default,,0,0,0,,That's the reason
+Dialogue: 0,0:07:14.65,0:07:17.93,Default,,0,0,0,,why I thought you were good for me.
+Dialogue: 0,0:07:19.16,0:07:22.25,Default,,0,0,0,,Wait! Am I troubling you again?!
+Dialogue: 0,0:07:22.25,0:07:25.01,Default,,0,0,0,,N-No, it's not.
+Dialogue: 0,0:07:25.45,0:07:27.00,Default,,0,0,0,,Oh, geez!
+Dialogue: 0,0:07:27.00,0:07:30.51,Default,,0,0,0,,I'm so embarrassed,\Nso forget what I said here!
+Dialogue: 0,0:07:30.78,0:07:31.22,Default,,0,0,0,,Eh?
+Dialogue: 0,0:07:31.53,0:07:32.77,Default,,0,0,0,,O-Okay.
+Dialogue: 0,0:07:33.06,0:07:37.19,Default,,0,0,0,,However! I'll be sad\Nif you forget everything, so no!
+Dialogue: 0,0:07:37.80,0:07:39.40,Default,,0,0,0,,What does that mean?
+Dialogue: 0,0:07:39.40,0:07:41.88,Default,,0,0,0,,The maiden's heart is hard\Nto understand, you know?
+Dialogue: 0,0:07:41.88,0:07:42.89,Default,,0,0,0,,I-I see...
+Dialogue: 0,0:07:43.38,0:07:44.67,Default,,0,0,0,,It's difficult...
+Dialogue: 0,0:07:45.67,0:07:47.28,Default,,0,0,0,,Well then, Brain!
+Dialogue: 0,0:07:47.61,0:07:49.44,Default,,0,0,0,,I hope you sleep well tonight!
+Dialogue: 0,0:07:50.55,0:07:51.60,Default,,0,0,0,,Hey...
+Dialogue: 0,0:07:52.05,0:07:54.29,Default,,0,0,0,,What about practicing\Nour stand-up comedy?
+Dialogue: 0,0:07:59.72,0:08:01.40,Default,,0,0,0,,That's the reason
+Dialogue: 0,0:08:01.88,0:08:05.38,Default,,0,0,0,,why I thought you were good for me.
+Dialogue: 0,0:08:06.17,0:08:08.88,Default,,0,0,0,,I'm wondering...
+Dialogue: 0,0:08:09.62,0:08:11.27,Default,,0,0,0,,where's the 'special reason' for me?
+Dialogue: 0,0:08:13.67,0:08:15.14,Default,,0,0,0,,Tomozaki, here.
+Dialogue: 0,0:08:15.46,0:08:17.05,Default,,0,0,0,,Since the cast has been decided,
+Dialogue: 0,0:08:17.05,0:08:18.89,Default,,0,0,0,,I tried to adjust the lines.
+Dialogue: 0,0:08:19.18,0:08:20.72,Default,,0,0,0,,Eh? In one night?
+Dialogue: 0,0:08:20.72,0:08:23.91,Default,,0,0,0,,Yes. But I haven't worked\Non the last scene.
+Dialogue: 0,0:08:29.54,0:08:32.70,Default,,0,0,0,,She changed a lot of things,\Nnot just the lines.
+Dialogue: 0,0:08:34.08,0:08:36.86,Default,,0,0,0,,Chris has been taking care\Nof flying dragon all her life
+Dialogue: 0,0:08:37.24,0:08:39.41,Default,,0,0,0,,and has never been outside the garden.
+Dialogue: 0,0:08:39.80,0:08:41.50,Default,,0,0,0,,She is such a sad little girl.
+Dialogue: 0,0:08:42.98,0:08:45.92,Default,,0,0,0,,But the garden had everything.
+Dialogue: 0,0:08:46.65,0:08:48.00,Default,,0,0,0,,Soft beds,
+Dialogue: 0,0:08:49.00,0:08:50.55,Default,,0,0,0,,clean water,
+Dialogue: 0,0:08:51.55,0:08:52.99,Default,,0,0,0,,warm baths,
+Dialogue: 0,0:08:54.14,0:08:56.41,Default,,0,0,0,,books of myths and fairy tales to read,
+Dialogue: 0,0:08:57.23,0:09:00.00,Default,,0,0,0,,and the same food as royalty.
+Dialogue: 0,0:09:01.56,0:09:03.47,Default,,0,0,0,,Except for those things,
+Dialogue: 0,0:09:03.85,0:09:06.07,Default,,0,0,0,,the garden didn't have anything else.
+Dialogue: 0,0:09:08.60,0:09:11.11,Default,,0,0,0,,The first change was\Nthe scene of their encounter.
+Dialogue: 0,0:09:12.06,0:09:14.12,Default,,0,0,0,,Chris, who had lived a solitary life,
+Dialogue: 0,0:09:14.12,0:09:15.72,Default,,0,0,0,,knowing neither joy nor sorrow,
+Dialogue: 0,0:09:16.01,0:09:18.01,Default,,0,0,0,,met Libra and Arcia for the first time.
+Dialogue: 0,0:09:18.29,0:09:20.08,Default,,0,0,0,,In the first script,
+Dialogue: 0,0:09:20.08,0:09:21.76,Default,,0,0,0,,Chris had this reaction:
+Dialogue: 0,0:09:23.75,0:09:25.79,Default,,0,0,0,,Another human than me?
+Dialogue: 0,0:09:26.32,0:09:28.09,Default,,0,0,0,,Hey, I'm Chris.
+Dialogue: 0,0:09:28.39,0:09:29.94,Default,,0,0,0,,What are your names?
+Dialogue: 0,0:09:30.99,0:09:34.01,Default,,0,0,0,,That was Chris's curiosity\Nabout the outside
+Dialogue: 0,0:09:34.01,0:09:35.60,Default,,0,0,0,,and her straightforwardness.
+Dialogue: 0,0:09:36.12,0:09:38.85,Default,,0,0,0,,But in the rewritten script...
+Dialogue: 0,0:09:39.46,0:09:42.19,Default,,0,0,0,,Another human than me?
+Dialogue: 0,0:09:42.49,0:09:45.65,Default,,0,0,0,,W-Who are you?\NWhat do you want here?
+Dialogue: 0,0:09:46.29,0:09:49.30,Default,,0,0,0,,She was alert and frightened.
+Dialogue: 0,0:09:49.74,0:09:52.18,Default,,0,0,0,,Chris was hoping for relief from loneliness,
+Dialogue: 0,0:09:52.53,0:09:55.96,Default,,0,0,0,,but more than that, she was afraid\Nof the unknown world and change.
+Dialogue: 0,0:09:56.97,0:10:00.13,Default,,0,0,0,,Also, unlike the first script,
+Dialogue: 0,0:10:00.13,0:10:02.23,Default,,0,0,0,,Libra was no longer a simple hero.
+Dialogue: 0,0:10:03.03,0:10:05.16,Default,,0,0,0,,He had changed into a life-sized boy
+Dialogue: 0,0:10:05.16,0:10:07.93,Default,,0,0,0,,who was clumsy\Nand made many mistakes,
+Dialogue: 0,0:10:08.36,0:10:10.47,Default,,0,0,0,,but he gained friends\Nthrough his perseverance.
+Dialogue: 0,0:10:11.38,0:10:14.93,Default,,0,0,0,,In other words, both of them were\Nemphasizing their "weakness."
+Dialogue: 0,0:10:16.11,0:10:18.97,Default,,0,0,0,,However, only Arcia was different.
+Dialogue: 0,0:10:19.72,0:10:20.61,Default,,0,0,0,,For example,
+Dialogue: 0,0:10:20.61,0:10:23.35,Default,,0,0,0,,in the scene when she encounters\NChris and a flying dragon.
+Dialogue: 0,0:10:23.35,0:10:28.61,Default,,0,0,0,,In the first script, Arcia senses danger\Nand tries to escape,
+Dialogue: 0,0:10:29.50,0:10:31.24,Default,,0,0,0,,but in the rewritten script...
+Dialogue: 0,0:10:31.80,0:10:32.90,Default,,0,0,0,,Libra, stay back!
+Dialogue: 0,0:10:33.54,0:10:37.61,Default,,0,0,0,,Arcia quickly moves to break\Nthe dragon's wings herself.
+Dialogue: 0,0:10:38.15,0:10:41.51,Default,,0,0,0,,If she did so, it was her own fault\Nthat the flying dragon could no longer fly.
+Dialogue: 0,0:10:42.07,0:10:45.83,Default,,0,0,0,,It would not matter if Libra\Nwas an impurity or not.
+Dialogue: 0,0:10:46.40,0:10:49.16,Default,,0,0,0,,But Libra notices and stops her.
+Dialogue: 0,0:10:49.16,0:10:50.22,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:10:50.73,0:10:52.19,Default,,0,0,0,,I'm royalty,
+Dialogue: 0,0:10:52.19,0:10:54.85,Default,,0,0,0,,and I'm not going to be executed\Nunless I do something wrong.
+Dialogue: 0,0:10:55.40,0:10:57.48,Default,,0,0,0,,So let me do it.
+Dialogue: 0,0:10:58.30,0:10:59.67,Default,,0,0,0,,But, Arcia...
+Dialogue: 0,0:11:00.13,0:11:02.47,Default,,0,0,0,,Your heart will die!
+Dialogue: 0,0:11:06.89,0:11:08.73,Default,,0,0,0,,Thanks to Arcia's bluff,
+Dialogue: 0,0:11:09.27,0:11:11.35,Default,,0,0,0,,Libra escapes the execution.
+Dialogue: 0,0:11:12.01,0:11:15.13,Default,,0,0,0,,The story then shifts to the relationship
+Dialogue: 0,0:11:15.13,0:11:17.16,Default,,0,0,0,,between the three of them in the garden.
+Dialogue: 0,0:11:18.08,0:11:21.32,Default,,0,0,0,,Given the roles of caretaker and educator,
+Dialogue: 0,0:11:21.65,0:11:24.36,Default,,0,0,0,,the three of them developed a warm\Nand mysterious relationship,
+Dialogue: 0,0:11:24.36,0:11:27.02,Default,,0,0,0,,like that of friends and family.
+Dialogue: 0,0:11:28.00,0:11:30.63,Default,,0,0,0,,Chris likes to make flower decorations
+Dialogue: 0,0:11:30.97,0:11:32.67,Default,,0,0,0,,and read books.
+Dialogue: 0,0:11:33.27,0:11:35.98,Default,,0,0,0,,But to avoid the "impurity"\Nof the secular world,
+Dialogue: 0,0:11:35.98,0:11:38.39,Default,,0,0,0,,she is only allowed to read\Nmyths and fairy tales.
+Dialogue: 0,0:11:39.29,0:11:41.68,Default,,0,0,0,,She had read all the books\Nin the castle's library,
+Dialogue: 0,0:11:42.01,0:11:43.76,Default,,0,0,0,,and the next thing she was hooked on were
+Dialogue: 0,0:11:43.76,0:11:46.33,Default,,0,0,0,,the stories Libra told her about\Nthe outside of the castle.
+Dialogue: 0,0:11:46.97,0:11:50.57,Default,,0,0,0,,Actually, the fastest of all dragons\Nis the giant dragon.
+Dialogue: 0,0:11:51.09,0:11:54.82,Default,,0,0,0,,They really fly at great speed.
+Dialogue: 0,0:11:54.82,0:11:57.45,Default,,0,0,0,,Really? And so?
+Dialogue: 0,0:11:57.93,0:12:02.57,Default,,0,0,0,,Recently, there have been facilities that use\Nthis power to generate magical power.
+Dialogue: 0,0:12:03.11,0:12:07.08,Default,,0,0,0,,They say that converting physical power\Ninto magic is a great invention!
+Dialogue: 0,0:12:07.08,0:12:08.94,Default,,0,0,0,,Wow, that's great!
+Dialogue: 0,0:12:09.33,0:12:13.49,Default,,0,0,0,,By the way, there's one magic\NI'm good at too.
+Dialogue: 0,0:12:13.49,0:12:15.34,Default,,0,0,0,,It's called "unlock."
+Dialogue: 0,0:12:16.55,0:12:18.95,Default,,0,0,0,,Isn't that the power of physics?
+Dialogue: 0,0:12:19.29,0:12:22.10,Default,,0,0,0,,It's not magic because\Nyou just unlock locks, right?
+Dialogue: 0,0:12:22.87,0:12:23.76,Default,,0,0,0,,So you knew it?
+Dialogue: 0,0:12:24.16,0:12:27.69,Default,,0,0,0,,What Libra tells her is\Na story about the real world.
+Dialogue: 0,0:12:27.69,0:12:28.88,Default,,0,0,0,,Where the people live,
+Dialogue: 0,0:12:28.88,0:12:31.35,Default,,0,0,0,,sometimes they fight,\Nlove each other,
+Dialogue: 0,0:12:31.72,0:12:33.04,Default,,0,0,0,,and die.
+Dialogue: 0,0:12:33.99,0:12:39.24,Default,,0,0,0,,But, you know, with this one thing,\NI can go places and see things.
+Dialogue: 0,0:12:39.54,0:12:42.70,Default,,0,0,0,,That's why I think it's all I need.
+Dialogue: 0,0:12:43.32,0:12:46.50,Default,,0,0,0,,I see. So, your unlocking magic...
+Dialogue: 0,0:12:48.32,0:12:51.00,Default,,0,0,0,,...is very nice magic, isn't it?
+Dialogue: 0,0:12:51.45,0:12:52.91,Default,,0,0,0,,Arcia, on the other hand,
+Dialogue: 0,0:12:52.91,0:12:57.07,Default,,0,0,0,,was so brilliant and hardworking\Nthat she won many magic competitions.
+Dialogue: 0,0:12:57.07,0:13:00.26,Default,,0,0,0,,And she was always strict\Nwhen she taught Chris.
+Dialogue: 0,0:13:00.61,0:13:04.44,Default,,0,0,0,,So the idea that non-royalty\Nis impure is just a myth,
+Dialogue: 0,0:13:04.44,0:13:05.59,Default,,0,0,0,,with no basis in fact.
+Dialogue: 0,0:13:06.03,0:13:09.77,Default,,0,0,0,,That is an old-fashioned custom\Nin aristocratic society.
+Dialogue: 0,0:13:10.05,0:13:12.28,Default,,0,0,0,,That's scary...
+Dialogue: 0,0:13:12.28,0:13:15.53,Default,,0,0,0,,Isn't there anything more fun to learn?
+Dialogue: 0,0:13:15.53,0:13:18.15,Default,,0,0,0,,Maybe some fun stories\Nabout the outside world?
+Dialogue: 0,0:13:19.85,0:13:22.41,Default,,0,0,0,,Let's see. Chris, do you know\Nwhat a butterfly is?
+Dialogue: 0,0:13:22.90,0:13:25.91,Default,,0,0,0,,Eh? Butterflies are insects, right?
+Dialogue: 0,0:13:26.28,0:13:27.60,Default,,0,0,0,,Like this one, right?
+Dialogue: 0,0:13:28.26,0:13:29.92,Default,,0,0,0,,That's a woodlouse.
+Dialogue: 0,0:13:29.92,0:13:32.24,Default,,0,0,0,,It's an insect, but it's not\Nthe same as a butterfly.
+Dialogue: 0,0:13:32.52,0:13:35.42,Default,,0,0,0,,But this is the only insect\Naround here, right?
+Dialogue: 0,0:13:35.77,0:13:37.63,Default,,0,0,0,,That's why you need to study.
+Dialogue: 0,0:13:38.11,0:13:41.93,Default,,0,0,0,,You need basic knowledge\Nto hear what's out there.
+Dialogue: 0,0:13:42.21,0:13:44.99,Default,,0,0,0,,I feel like I'm being cooped up.
+Dialogue: 0,0:13:44.99,0:13:46.79,Default,,0,0,0,,Oh, it's like the woodlouse!
+Dialogue: 0,0:13:47.45,0:13:50.43,Default,,0,0,0,,Okay, then, open the last\Nlesson I taught you.
+Dialogue: 0,0:13:50.43,0:13:52.19,Default,,0,0,0,,Ignore?
+Dialogue: 0,0:13:52.19,0:13:53.81,Default,,0,0,0,,Ah, I just ignore it!
+Dialogue: 0,0:13:53.81,0:13:56.82,Default,,0,0,0,,Alright, let's continue our last lesson.
+Dialogue: 0,0:13:59.18,0:14:00.28,Default,,0,0,0,,...once in a while!
+Dialogue: 0,0:14:00.79,0:14:02.36,Default,,0,0,0,,Ah, I just ignore it!
+Dialogue: 0,0:14:03.02,0:14:05.56,Default,,0,0,0,,Tama really suits Chris' character.
+Dialogue: 0,0:14:06.76,0:14:12.39,Default,,0,0,0,,And that person's other persona\Nreally suits this Arcia's character.
+Dialogue: 0,0:14:13.56,0:14:17.04,Default,,0,0,0,,The turning point in this story\Nwas the flying dragon.
+Dialogue: 0,0:14:17.83,0:14:20.84,Default,,0,0,0,,Flying dragons are creatures that\Nare able to fly by the age of 13.
+Dialogue: 0,0:14:21.26,0:14:22.01,Default,,0,0,0,,In other words,
+Dialogue: 0,0:14:22.01,0:14:24.11,Default,,0,0,0,,a dragon that could not fly by then
+Dialogue: 0,0:14:24.11,0:14:27.55,Default,,0,0,0,,would have lost the power\Nto fly due to "impurity."
+Dialogue: 0,0:14:28.31,0:14:31.71,Default,,0,0,0,,The flying dragon Chris is raising\Nis 13 years old this year.
+Dialogue: 0,0:14:32.02,0:14:33.40,Default,,0,0,0,,But it was still unable to fly.
+Dialogue: 0,0:14:34.09,0:14:37.90,Default,,0,0,0,,I wonder what kind of "impurity"\Nis preventing it from flying.
+Dialogue: 0,0:14:39.32,0:14:40.69,Default,,0,0,0,,Chris, did you know?
+Dialogue: 0,0:14:41.56,0:14:44.55,Default,,0,0,0,,Flying dragons can read people's minds.
+Dialogue: 0,0:14:45.05,0:14:46.20,Default,,0,0,0,,People's mind?
+Dialogue: 0,0:14:46.53,0:14:48.30,Default,,0,0,0,,And flying dragons are kind.
+Dialogue: 0,0:14:48.79,0:14:52.20,Default,,0,0,0,,They never forget the debt of gratitude\Nthey owe to the people who raised them.
+Dialogue: 0,0:14:52.63,0:14:56.21,Default,,0,0,0,,They try to fulfill their wishes\Nas much as possible.
+Dialogue: 0,0:14:57.08,0:14:58.45,Default,,0,0,0,,That means...
+Dialogue: 0,0:14:59.60,0:15:00.33,Default,,0,0,0,,Say...
+Dialogue: 0,0:15:00.97,0:15:01.78,Default,,0,0,0,,You don't want...
+Dialogue: 0,0:15:03.61,0:15:06.49,Default,,0,0,0,,...to fly, do you?
+Dialogue: 0,0:15:07.34,0:15:09.44,Default,,0,0,0,,What was revealed in this way
+Dialogue: 0,0:15:09.44,0:15:10.97,Default,,0,0,0,,was Chris' weakness.
+Dialogue: 0,0:15:11.99,0:15:13.53,Default,,0,0,0,,Everything was in the garden,
+Dialogue: 0,0:15:14.02,0:15:15.51,Default,,0,0,0,,and only those things.
+Dialogue: 0,0:15:16.85,0:15:18.12,Default,,0,0,0,,That's why she was lonely
+Dialogue: 0,0:15:18.40,0:15:20.07,Default,,0,0,0,,and wished to go outside.
+Dialogue: 0,0:15:20.59,0:15:24.50,Default,,0,0,0,,But now that she has "everything,"\NChris' fear of the unknown world
+Dialogue: 0,0:15:25.00,0:15:27.64,Default,,0,0,0,,outweighs her desire to leave the garden
+Dialogue: 0,0:15:27.64,0:15:30.52,Default,,0,0,0,,and spread her wings.
+Dialogue: 0,0:15:31.59,0:15:32.09,Default,,0,0,0,,Yes...
+Dialogue: 0,0:15:32.74,0:15:36.00,Default,,0,0,0,,It was her heart that bound...
+Dialogue: 0,0:15:36.75,0:15:39.13,Default,,0,0,0,,...the wings of the flying dragon.
+Dialogue: 0,0:15:42.63,0:15:43.93,Default,,0,0,0,,It was so good.
+Dialogue: 0,0:15:44.64,0:15:47.75,Default,,0,0,0,,I think it's more interesting than\Nwhen I read it in the novel.
+Dialogue: 0,0:15:48.11,0:15:49.68,Default,,0,0,0,,Really?
+Dialogue: 0,0:15:49.68,0:15:50.20,Default,,0,0,0,,Yes, it is.
+Dialogue: 0,0:15:51.24,0:15:53.13,Default,,0,0,0,,The most memorable part
+Dialogue: 0,0:15:53.48,0:15:56.07,Default,,0,0,0,,was when they found out\Nwhy flying dragons can't fly.
+Dialogue: 0,0:15:56.77,0:16:00.37,Default,,0,0,0,,I thought it was very human and realistic
+Dialogue: 0,0:16:00.37,0:16:01.65,Default,,0,0,0,,that Chris was scared.
+Dialogue: 0,0:16:02.12,0:16:04.65,Default,,0,0,0,,Do you think so?
+Dialogue: 0,0:16:05.28,0:16:06.53,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:16:06.97,0:16:10.16,Default,,0,0,0,,Oh, nothing.\NIs there anything else?
+Dialogue: 0,0:16:10.50,0:16:15.00,Default,,0,0,0,,I also liked the development\Nof the story after that.
+Dialogue: 0,0:16:16.04,0:16:18.17,Default,,0,0,0,,I like that part too!
+Dialogue: 0,0:16:18.79,0:16:21.32,Default,,0,0,0,,After that, Libra suggested to Chris,
+Dialogue: 0,0:16:21.32,0:16:25.76,Default,,0,0,0,,"Let's ride the flying dragon together\Nand see the outside world together!"
+Dialogue: 0,0:16:36.59,0:16:40.69,Default,,0,0,0,,Chris was scared to see\Nthe world by herself.
+Dialogue: 0,0:16:41.14,0:16:41.94,Default,,0,0,0,,Yes.
+Dialogue: 0,0:16:42.32,0:16:45.69,Default,,0,0,0,,But with Libra, she could fly.
+Dialogue: 0,0:16:46.09,0:16:50.20,Default,,0,0,0,,She wanted to fly out into the sparkling\Noutside world, but she was afraid,
+Dialogue: 0,0:16:50.63,0:16:55.95,Default,,0,0,0,,and it was Libra who took Chris\Nout of the box of being all alone.
+Dialogue: 0,0:16:56.28,0:17:00.46,Default,,0,0,0,,I am sure that the view she saw\Nfrom there changed her.
+Dialogue: 0,0:17:00.86,0:17:04.21,Default,,0,0,0,,The gray landscape that Chris\Nhad been seeing until then.
+Dialogue: 0,0:17:15.00,0:17:16.13,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:17:16.94,0:17:17.64,Default,,0,0,0,,Umm...
+Dialogue: 0,0:17:18.18,0:17:21.31,Default,,0,0,0,,What is Libra best at?
+Dialogue: 0,0:17:22.59,0:17:24.12,Default,,0,0,0,,I think that he's being able
+Dialogue: 0,0:17:24.43,0:17:28.07,Default,,0,0,0,,to say straightforwardly what he thinks.
+Dialogue: 0,0:17:28.60,0:17:31.80,Default,,0,0,0,,This script is not just fiction.
+Dialogue: 0,0:17:32.66,0:17:35.03,Default,,0,0,0,,It is the story of Kikuchi herself.
+Dialogue: 0,0:17:39.17,0:17:41.75,Default,,0,0,0,,Do you want to know about Hinami?
+Dialogue: 0,0:17:42.13,0:17:42.81,Default,,0,0,0,,Yes.
+Dialogue: 0,0:17:43.37,0:17:45.08,Default,,0,0,0,,I want to know in order
+Dialogue: 0,0:17:45.45,0:17:48.34,Default,,0,0,0,,to learn a little deeper about\NArcia's human nature.
+Dialogue: 0,0:17:48.64,0:17:50.68,Default,,0,0,0,,Arcia's human nature...
+Dialogue: 0,0:17:51.31,0:17:54.68,Default,,0,0,0,,Libra is clumsy, Chris is scared,
+Dialogue: 0,0:17:54.68,0:17:58.10,Default,,0,0,0,,but Arcia is just strong\Nand has no "weakness."
+Dialogue: 0,0:17:58.52,0:18:00.06,Default,,0,0,0,,The more I wrote,
+Dialogue: 0,0:18:00.06,0:18:02.10,Default,,0,0,0,,the more I began to wonder about it.
+Dialogue: 0,0:18:02.52,0:18:03.60,Default,,0,0,0,,Wonder?
+Dialogue: 0,0:18:04.28,0:18:08.46,Default,,0,0,0,,I wondered how Arcia\Ncould stay so strong.
+Dialogue: 0,0:18:13.59,0:18:16.24,Default,,0,0,0,,I'm kind of nervous\Nabout this interview.
+Dialogue: 0,0:18:16.54,0:18:17.90,Default,,0,0,0,,Well, then, Kikuchi.
+Dialogue: 0,0:18:18.31,0:18:18.98,Default,,0,0,0,,Yes.
+Dialogue: 0,0:18:19.51,0:18:20.52,Default,,0,0,0,,Umm...
+Dialogue: 0,0:18:20.52,0:18:25.22,Default,,0,0,0,,What is the reason why you are trying\Nso hard to do so many things, Hinami?
+Dialogue: 0,0:18:26.22,0:18:28.53,Default,,0,0,0,,However, the interview
+Dialogue: 0,0:18:28.96,0:18:30.39,Default,,0,0,0,,was a mere sham conversation
+Dialogue: 0,0:18:30.74,0:18:33.42,Default,,0,0,0,,with no real opinion from Hinami herself.
+Dialogue: 0,0:18:34.33,0:18:39.11,Default,,0,0,0,,Surely, there were no answers that Kikuchi\Nwanted to incorporate into her work.
+Dialogue: 0,0:18:40.87,0:18:45.02,Default,,0,0,0,,Hinami was probably telling a lie.
+Dialogue: 0,0:18:46.22,0:18:48.47,Default,,0,0,0,,No matter how I connected the words,
+Dialogue: 0,0:18:48.47,0:18:51.29,Default,,0,0,0,,I couldn't see the motive\Nbehind her actions.
+Dialogue: 0,0:18:51.75,0:18:54.62,Default,,0,0,0,,She didn't intend to tell us the truth.
+Dialogue: 0,0:18:55.55,0:18:57.32,Default,,0,0,0,,So, Arcia is probably
+Dialogue: 0,0:18:57.66,0:19:00.86,Default,,0,0,0,,not just trying his best because\Nhe is driven by his environment
+Dialogue: 0,0:19:00.86,0:19:03.68,Default,,0,0,0,,and his duty.
+Dialogue: 0,0:19:04.58,0:19:08.79,Default,,0,0,0,,There must be something out there.
+Dialogue: 0,0:19:09.40,0:19:10.56,Default,,0,0,0,,I think so too.
+Dialogue: 0,0:19:11.28,0:19:13.05,Default,,0,0,0,,But I still don't know what it is.
+Dialogue: 0,0:19:13.64,0:19:15.98,Default,,0,0,0,,Even I, who know her other side,
+Dialogue: 0,0:19:16.51,0:19:17.57,Default,,0,0,0,,don't know about it yet.
+Dialogue: 0,0:19:19.27,0:19:20.01,Default,,0,0,0,,Kikuchi,
+Dialogue: 0,0:19:20.72,0:19:24.25,Default,,0,0,0,,do you want to find out\Na little bit more about Hinami?
+Dialogue: 0,0:19:30.25,0:19:31.43,Default,,0,0,0,,I am Maebashi,
+Dialogue: 0,0:19:31.70,0:19:33.40,Default,,0,0,0,,nice to meet you.
+Dialogue: 0,0:19:33.70,0:19:34.71,Default,,0,0,0,,I am Tomozaki,
+Dialogue: 0,0:19:35.03,0:19:36.28,Default,,0,0,0,,nice to meet you.
+Dialogue: 0,0:19:37.06,0:19:38.77,Default,,0,0,0,,I am K-Kikuchi,
+Dialogue: 0,0:19:38.77,0:19:40.36,Default,,0,0,0,,nice to meet you.
+Dialogue: 0,0:19:41.32,0:19:43.92,Default,,0,0,0,,Alright, I want to start right away.
+Dialogue: 0,0:19:44.31,0:19:46.92,Default,,0,0,0,,Ah, by the way,\NI have Hinami's permission.
+Dialogue: 0,0:19:47.32,0:19:48.42,Default,,0,0,0,,So,
+Dialogue: 0,0:19:48.85,0:19:51.53,Default,,0,0,0,,Tachibana is in the same\Njunior high school as Hinami?
+Dialogue: 0,0:19:51.53,0:19:52.15,Default,,0,0,0,,Yep.
+Dialogue: 0,0:19:52.57,0:19:56.89,Default,,0,0,0,,And the one who is in the same\Nelementary school is Maebashi?
+Dialogue: 0,0:19:56.89,0:19:58.05,Default,,0,0,0,,That's right.
+Dialogue: 0,0:19:58.55,0:20:01.11,Default,,0,0,0,,Then, from junior high school first.
+Dialogue: 0,0:20:01.11,0:20:04.06,Default,,0,0,0,,Tachibana, is there anything\Nmemorable about Hinami?
+Dialogue: 0,0:20:04.36,0:20:06.36,Default,,0,0,0,,What I remember is
+Dialogue: 0,0:20:06.87,0:20:10.31,Default,,0,0,0,,that she was dating the vice president\Nof the boys' basketball club.
+Dialogue: 0,0:20:10.31,0:20:11.98,Default,,0,0,0,,Eh?! Really?
+Dialogue: 0,0:20:12.39,0:20:14.93,Default,,0,0,0,,He was a very popular\Nand cool senior back then.
+Dialogue: 0,0:20:15.32,0:20:18.49,Default,,0,0,0,,But Hinami dumped him right away.
+Dialogue: 0,0:20:18.76,0:20:21.35,Default,,0,0,0,,She must have stood out for a long time...
+Dialogue: 0,0:20:22.37,0:20:24.37,Default,,0,0,0,,Not really.
+Dialogue: 0,0:20:24.37,0:20:25.87,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:20:26.49,0:20:31.50,Default,,0,0,0,,I don't think she stood out\Nin elementary school.
+Dialogue: 0,0:20:31.80,0:20:33.50,Default,,0,0,0,,Is that so?
+Dialogue: 0,0:20:33.50,0:20:36.51,Default,,0,0,0,,I got the impression that she was\Na serious, cheerful, and good girl.
+Dialogue: 0,0:20:36.87,0:20:38.33,Default,,0,0,0,,And, of course,
+Dialogue: 0,0:20:38.33,0:20:41.39,Default,,0,0,0,,she has a good family.
+Dialogue: 0,0:20:41.39,0:20:43.26,Default,,0,0,0,,Yes, that's true.
+Dialogue: 0,0:20:43.66,0:20:48.02,Default,,0,0,0,,I have the impression that she loved\Nher younger sisters very much.
+Dialogue: 0,0:20:48.48,0:20:49.23,Default,,0,0,0,,Sisters?
+Dialogue: 0,0:20:50.12,0:20:52.42,Default,,0,0,0,,Hinami had a sister?
+Dialogue: 0,0:20:53.11,0:20:55.29,Default,,0,0,0,,Well, please say hello to Hinami for me.
+Dialogue: 0,0:20:56.81,0:20:58.32,Default,,0,0,0,,Thanks for everything!
+Dialogue: 0,0:21:02.01,0:21:03.32,Default,,0,0,0,,What's wrong, Tachibana?
+Dialogue: 0,0:21:04.10,0:21:08.00,Default,,0,0,0,,Maebashi said earlier that Hinami\Nhad younger sisters, right?
+Dialogue: 0,0:21:08.00,0:21:09.71,Default,,0,0,0,,Yes, she did.
+Dialogue: 0,0:21:09.71,0:21:11.67,Default,,0,0,0,,If that's the case, it's weird.
+Dialogue: 0,0:21:12.75,0:21:16.71,Default,,0,0,0,,Because Aoi only has one sister.
+Dialogue: 0,0:21:17.82,0:21:19.59,Default,,0,0,0,,Are you sure about that?
+Dialogue: 0,0:21:20.07,0:21:22.47,Default,,0,0,0,,Yes, I'm sure of it.
+Dialogue: 0,0:21:26.44,0:21:29.21,Default,,0,0,0,,I don't think it's something\Nwe should pursue too far.
+Dialogue: 0,0:21:29.84,0:21:32.29,Default,,0,0,0,,At least, if Hinami hasn't said anything.
+Dialogue: 0,0:21:33.00,0:21:34.11,Default,,0,0,0,,I agree.
+Dialogue: 0,0:21:34.46,0:21:35.69,Default,,0,0,0,,Let's stop it
+Dialogue: 0,0:21:36.76,0:21:38.14,Default,,0,0,0,,right here.
+Dialogue: 0,0:21:42.36,0:21:45.49,Default,,0,0,0,,I was able to fix the Arcia scene,
+Dialogue: 0,0:21:46.04,0:21:49.83,Default,,0,0,0,,but I still haven't worked on the scene\Nwhere Chris flies away with Libra.
+Dialogue: 0,0:21:50.65,0:21:51.55,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:21:52.08,0:21:54.50,Default,,0,0,0,,We'll be able to practice for the first half.
+Dialogue: 0,0:22:03.37,0:22:04.76,Default,,0,0,0,,T-Then!
+Dialogue: 0,0:22:06.30,0:22:09.21,Default,,0,0,0,,I'd like to start practicing\Nreading the script!
+Dialogue: 0,0:00:18.26,0:00:19.12,Default Above,,0,0,0,,Because you've reached
+Dialogue: 0,0:00:19.12,0:00:20.55,Default Above,,0,0,0,,your goal on Mimimi's map.
+Dialogue: 0,0:00:26.69,0:00:28.47,Default Above,,0,0,0,,you can go ahead and fill up
+Dialogue: 0,0:00:28.47,0:00:29.69,Default Above,,0,0,0,,Mimimi's side event.
+Dialogue: 0,0:02:11.93,0:02:12.99,Default Above,,0,0,0,,Well, then, first,
+Dialogue: 0,0:02:13.54,0:02:15.49,Default Above,,0,0,0,,let's decide on the cast for our play.
+Dialogue: 0,0:17:06.23,0:17:08.37,Default Above,,0,0,0,,Ever since I was a little girl,
+Dialogue: 0,0:17:08.37,0:17:11.32,Default Above,,0,0,0,,I felt that the scenery\NI could see was gray.
+
+[Aegisub Extradata]
+Data: 0,a-mo,e{"uuid"#3A"7bf53157-f072-45d1-a060-30975fc6927e"#2C"originalText"#3A"{\\bord0\\fs70\\c&HD0D1CD&\\b1\\pos(960#2C355)}Takei#3A 1 Vote"}

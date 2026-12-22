@@ -1,0 +1,536 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+YCbCr Matrix: TV.601
+PlayResX: 2538
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.6,1.8,2,30,30,40,1
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0,0,0,1
+Style: judul anime,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: judul ep,Noto Sans,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,3,0,0,0,1
+Style: dialog - small,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,4,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 10,0:00:36.08,0:00:41.80,dialog,,0,0,0,,♫Bertanya pada buku sejarah,\Napakah ada bunga persik di atap♫
+Dialogue: 10,0:00:42.64,0:00:47.04,dialog,,0,0,0,,♫Berapa umur sebuah sungai?♫
+Dialogue: 10,0:00:48.68,0:00:53.68,dialog,,0,0,0,,♫Biarkan angin dan hujan berembus padaku♫
+Dialogue: 10,0:00:55.04,0:01:01.16,dialog,,0,0,0,,♫Mengobrol tentang dunia ini♫
+Dialogue: 10,0:01:01.84,0:01:03.24,dialog,,0,0,0,,♫Menanyakan apakah hukum benar atau salah♫
+Dialogue: 10,0:01:03.24,0:01:04.88,dialog,,0,0,0,,♫Melihat kekeruhan yang benar atau salah♫
+Dialogue: 10,0:01:05.04,0:01:07.64,dialog,,0,0,0,,♫Ada suara berisik di telingaku♫
+Dialogue: 10,0:01:08.32,0:01:11.16,dialog,,0,0,0,,♫Membiarkan pertarungan terbuka dan dalam diam♫
+Dialogue: 10,0:01:11.56,0:01:13.56,dialog,,0,0,0,,♫Di bawah debu dan asap♫
+Dialogue: 10,0:01:13.80,0:01:16.20,dialog,,0,0,0,,♫Tidak ada yang perlu dikatakan\Ntentang hidup dan mati♫
+Dialogue: 10,0:01:16.20,0:01:19.68,dialog,,0,0,0,,♫Siapa yang membisu?♫
+Dialogue: 10,0:01:20.20,0:01:22.20,dialog,,0,0,0,,♫Mimpi masa lalu♫
+Dialogue: 10,0:01:22.40,0:01:26.08,dialog,,0,0,0,,♫Mencarinya di keramaian♫
+Dialogue: 10,0:01:26.72,0:01:27.52,dialog,,0,0,0,,♫Masa kekacauan dariku♫
+Dialogue: 10,0:01:27.52,0:01:32.76,dialog,,0,0,0,,♫Untuk dunia fana,\Nuntuk satu orang, untuk dunia♫
+Dialogue: 10,0:01:33.00,0:01:33.96,dialog,,0,0,0,,♫Terlalu makmur♫
+Dialogue: 10,0:01:33.96,0:01:39.24,dialog,,0,0,0,,♫Mengandalkan waktu untuk berbalik\Ndan tidak lagi memedulikannya♫
+Dialogue: 10,0:01:39.52,0:01:41.96,dialog,,0,0,0,,♫Seberapa beratnya takdir♫
+Dialogue: 10,0:01:41.96,0:01:45.87,dialog,,0,0,0,,♫Satu kekuatan sebagai Pahlawan♫
+Dialogue: 10,0:01:45.88,0:01:46.72,dialog,,0,0,0,,♫Mengguncang dunia♫
+Dialogue: 10,0:01:46.72,0:01:51.04,dialog,,0,0,0,,♫Bergandengan tangan♫
+Dialogue: 10,0:01:52.60,0:01:55.76,dialog,,0,0,0,,♫Melihat bunga berjatuhan♫
+Dialogue: 0,0:02:17.26,0:02:21.34,tanda,,0,0,0,,{\fad(500,400)\an5\fs80\blur0.6\b0\pos(1265,390)}Diadaptasi dari Novel "My Heroic Husband"
+Dialogue: 0,0:02:17.26,0:02:21.34,tanda,,0,0,0,,{\fad(500,400)\an5\blur0.6\b0\pos(1265,684)}Author : Angry Banana
+Dialogue: 0,0:02:22.20,0:02:26.02,judul ep,,0,0,0,,{\fad(1000,1000)\an4\blur0.6\c&H2F3236&\pos(1430,602)}Episode 2
+Dialogue: 0,0:02:22.20,0:02:26.02,judul ep,,0,0,0,,{\fad(1000,1000)\an4\fs100\blur0.6\c&H170487&\pos(1154,742)}Perkembangan Masalah
+Dialogue: 10,0:02:28.44,0:02:30.84,dialog,,0,0,0,,Tuan Gubernur memberi perintah\Ntutup gerbang kota.
+Dialogue: 10,0:02:31.00,0:02:31.80,dialog,,0,0,0,,Tangkap si pencuri.
+Dialogue: 10,0:02:32.44,0:02:34.96,dialog,,0,0,0,,Tak ada yang surat keluar kota,\Ntak ada yang boleh meninggalkan kota.
+Dialogue: 10,0:02:35.92,0:02:36.40,dialog,,0,0,0,,Kemari.
+Dialogue: 10,0:02:38.64,0:02:39.24,dialog,,0,0,0,,Berbaris.
+Dialogue: 10,0:02:39.76,0:02:40.96,dialog,,0,0,0,,Siapkan surat keluar kota.
+Dialogue: 10,0:02:41.52,0:02:42.04,dialog,,0,0,0,,Berbaris.
+Dialogue: 10,0:02:44.16,0:02:45.00,dialog,,0,0,0,,Lanjut.
+Dialogue: 10,0:02:46.24,0:02:46.92,dialog,,0,0,0,,Cepat, cepat.
+Dialogue: 10,0:02:49.48,0:02:50.04,dialog,,0,0,0,,Tuan,
+Dialogue: 10,0:02:50.88,0:02:52.00,dialog,,0,0,0,,rumahku di luar kota.
+Dialogue: 10,0:02:52.24,0:02:53.76,dialog,,0,0,0,,Keluargaku menungguku.
+Dialogue: 10,0:02:54.04,0:02:55.44,dialog,,0,0,0,,Mohon berikan kemudahan.
+Dialogue: 10,0:02:56.28,0:02:57.36,dialog,,0,0,0,,Tanpa ada surat keluar kota
+Dialogue: 10,0:02:57.60,0:02:58.44,dialog,,0,0,0,,siapa pun tak boleh keluar kota.
+Dialogue: 10,0:03:20.28,0:03:20.80,dialog,,0,0,0,,Tuan.
+Dialogue: 10,0:03:21.24,0:03:22.16,dialog,,0,0,0,,Tuan Pengawas.
+Dialogue: 10,0:03:22.52,0:03:23.16,dialog,,0,0,0,,Anda juga,
+Dialogue: 10,0:03:23.40,0:03:24.44,dialog,,0,0,0,,sampai di Kota Jiang Ling
+Dialogue: 10,0:03:24.56,0:03:26.52,dialog,,0,0,0,,kenapa tak memberitahuku sebelumnya?
+Dialogue: 10,0:03:26.80,0:03:28.76,dialog,,0,0,0,,Kalau aku tahu Anda kemari
+Dialogue: 10,0:03:29.12,0:03:29.96,dialog,,0,0,0,,tidak akan.
+Dialogue: 10,0:03:30.92,0:03:32.32,dialog,,0,0,0,,Mohon ampun, Tuan Pengawas!
+Dialogue: 10,0:03:40.64,0:03:41.76,dialog,,0,0,0,,Mohon ampun, Tuan Pengawas!
+Dialogue: 10,0:03:45.88,0:03:47.68,dialog,,0,0,0,,Aku baru saja tiba di wilayahmu
+Dialogue: 10,0:03:48.28,0:03:50.00,dialog,,0,0,0,,ada bandit yang datang membunuh.
+Dialogue: 10,0:03:52.96,0:03:55.32,dialog,,0,0,0,,Apakah kau ingin mempermalukanku?
+Dialogue: 10,0:04:00.76,0:04:02.16,dialog,,0,0,0,,Tuan Pengawas, gerakan kaki yang bagus
+Dialogue: 10,0:04:02.80,0:04:04.00,dialog,,0,0,0,,akulah yang mengatasi situasi dengan buruk.
+Dialogue: 10,0:04:04.16,0:04:04.80,dialog,,0,0,0,,Tuan, jangan khawatir.
+Dialogue: 10,0:04:05.20,0:04:06.60,dialog,,0,0,0,,Gerbang kota Jiang Ling sekarang ditutup.
+Dialogue: 10,0:04:06.88,0:04:08.56,dialog,,0,0,0,,Pembunuhnya akan segera tertangkap
+Dialogue: 10,0:04:10.80,0:04:11.40,dialog,,0,0,0,,juga
+Dialogue: 10,0:04:11.96,0:04:13.28,dialog,,0,0,0,,ini kertas konsepnya
+Dialogue: 10,0:04:13.84,0:04:14.84,dialog,,0,0,0,,prestasi Tuan Song
+Dialogue: 10,0:04:15.08,0:04:16.44,dialog,,0,0,0,,akan segera tersebar di Kota Wu.
+Dialogue: 10,0:04:19.96,0:04:21.28,dialog,,0,0,0,,Pengawas Kaisar Dagang
+Dialogue: 10,0:04:21.84,0:04:24.36,dialog,,0,0,0,,menggunakan pisau untuk menjaga Dinasti Wu.
+Dialogue: 10,0:04:27.28,0:04:28.88,dialog,,0,0,0,,Untung saja kau mengganti rugi tepat waktu.
+Dialogue: 10,0:04:30.16,0:04:32.36,dialog,,0,0,0,,Aku sangat mengerti Tuan Song\Nmemiliki tanggung jawab yang berat.
+Dialogue: 10,0:04:32.68,0:04:35.08,dialog,,0,0,0,,Saat ini membentuk kesan\Nkeahlian bela diri bagi Tuan
+Dialogue: 10,0:04:35.36,0:04:37.08,dialog,,0,0,0,,bisa membantah rumor pembuat onar
+Dialogue: 10,0:04:37.36,0:04:39.16,dialog,,0,0,0,,bisa meyakinkan pejabat
+Dialogue: 10,0:04:39.84,0:04:42.00,dialog,,0,0,0,,malah bermanfaat bagi Kaisar Dagang.
+Dialogue: 10,0:04:43.28,0:04:44.44,dialog,,0,0,0,,Dasar bocah sialan.
+Dialogue: 10,0:04:47.04,0:04:47.80,dialog,,0,0,0,,Tuan Gubernur,
+Dialogue: 10,0:04:48.80,0:04:50.68,dialog,,0,0,0,,mengenai masalah Kaisar Dagang malam ini,
+Dialogue: 10,0:04:51.68,0:04:52.64,dialog,,0,0,0,,bagaimana?
+Dialogue: 10,0:04:53.12,0:04:54.36,dialog,,0,0,0,,Gu Yanzhen sedang melakukannya.
+Dialogue: 10,0:04:54.88,0:04:55.76,dialog,,0,0,0,,Tuan tenang saja.
+Dialogue: 10,0:04:58.12,0:04:59.25,dialog,,0,0,0,,Oke.
+Dialogue: 10,0:05:12.62,0:05:14.21,dialog,,0,0,0,,Biasanya apa pekerjaan istriku?
+Dialogue: 10,0:05:14.90,0:05:16.05,dialog,,0,0,0,,Tuan Muda,
+Dialogue: 10,0:05:16.22,0:05:17.41,dialog,,0,0,0,,Anda siapa?
+Dialogue: 10,0:05:18.02,0:05:20.25,dialog,,0,0,0,,Kaulah yang membuat keributan tadi?
+Dialogue: 10,0:05:21.38,0:05:22.18,dialog,,0,0,0,,Maaf mengganggu.
+Dialogue: 10,0:05:22.18,0:05:23.37,dialog,,0,0,0,,Aku tidak mengenal kalian.
+Dialogue: 10,0:05:23.66,0:05:25.13,dialog,,0,0,0,,Para paman dan saudaraku,
+Dialogue: 10,0:05:25.50,0:05:27.05,dialog,,0,0,0,,kukenalkan pada kalian.
+Dialogue: 10,0:05:27.26,0:05:29.01,dialog,,0,0,0,,Dia adalah suamiku, Ning Yi.
+Dialogue: 10,0:05:29.18,0:05:30.21,dialog,,0,0,0,,Bisa juga dipanggil Liheng.
+Dialogue: 10,0:05:32.54,0:05:34.25,dialog,,0,0,0,,Ternyata menantu keponakanku.
+Dialogue: 10,0:05:34.78,0:05:37.17,dialog,,0,0,0,,Jadi hari ini kau datang.
+Dialogue: 10,0:05:37.73,0:05:42.13,dialog,,0,0,0,,Hari ini tepat sekali saat Kantor Pusat Pedagang\NKain Jiang Ling kami 29 tahun sejak didirikan.
+Dialogue: 10,0:05:42.78,0:05:44.21,dialog,,0,0,0,,Puisi khusus Suamiku
+Dialogue: 10,0:05:44.62,0:05:45.81,dialog,,0,0,0,,datang kemari untuk memberi selamat.
+Dialogue: 10,0:05:45.82,0:05:46.86,dialog,,0,0,0,,Senang berkenalan.
+Dialogue: 10,0:05:46.86,0:05:47.89,dialog,,0,0,0,,Senang berkenalan. Senang berkenalan.
+Dialogue: 10,0:05:47.90,0:05:48.77,dialog,,0,0,0,,Senang berkenalan.
+Dialogue: 10,0:05:49.42,0:05:50.37,dialog,,0,0,0,,Pertama kali bertemu.
+Dialogue: 10,0:05:55.58,0:05:56.18,dialog,,0,0,0,,Mei Liang.
+Dialogue: 10,0:05:56.18,0:05:59.02,dialog,,0,0,0,,Tuan Pu Yang menyelenggarakan perjamuan untuk\Nsemua pedagang kain Jiang Ling di Gedung Luyi
+Dialogue: 10,0:05:59.02,0:06:00.93,dialog,,0,0,0,,lagi membahas kepemilikan gelar Kaisar Dagang.
+Dialogue: 10,0:06:01.94,0:06:03.41,dialog,,0,0,0,,Anda Paman Pu Yang, 'kan?
+Dialogue: 10,0:06:03.42,0:06:04.41,dialog,,0,0,0,,Senang berkenalan. Senang berkenalan.
+Dialogue: 10,0:06:04.58,0:06:05.53,dialog,,0,0,0,,Senang berkenalan.
+Dialogue: 10,0:06:06.54,0:06:08.30,dialog,,0,0,0,,Mahakaryamu barusan
+Dialogue: 10,0:06:08.30,0:06:10.17,dialog,,0,0,0,,setiap kata bagaikan mutiara.
+Dialogue: 10,0:06:10.86,0:06:14.17,dialog,,0,0,0,,Mahakarya ini bagus untuk hadiah bisnis kita.
+Dialogue: 10,0:06:14.34,0:06:16.45,dialog,,0,0,0,,Artinya sangat bagus.
+Dialogue: 10,0:06:17.50,0:06:18.49,dialog,,0,0,0,,Sungguh luar biasa.
+Dialogue: 10,0:06:19.46,0:06:20.46,dialog,,0,0,0,,Tuan Muda Ning
+Dialogue: 10,0:06:20.46,0:06:21.85,dialog,,0,0,0,,punya bakat seperti itu
+Dialogue: 10,0:06:22.14,0:06:23.02,dialog,,0,0,0,,seharusnya
+Dialogue: 10,0:06:23.02,0:06:24.93,dialog,,0,0,0,,murid sekolah kelas menengah ke atas, 'kan?
+Dialogue: 10,0:06:28.62,0:06:29.53,dialog,,0,0,0,,Ponakan mantu,
+Dialogue: 10,0:06:29.94,0:06:30.89,dialog,,0,0,0,,yang ini
+Dialogue: 10,0:06:31.06,0:06:33.53,dialog,,0,0,0,,adalah Tuan Muda Gu, Gu Yanzhen.
+Dialogue: 10,0:06:33.78,0:06:36.05,dialog,,0,0,0,,Dia merupakan lulusan dari ujian kekaisaran.
+Dialogue: 10,0:06:36.74,0:06:39.33,dialog,,0,0,0,,Dia adalah sarjana berbakat Jiang Ling kita.
+Dialogue: 10,0:06:39.58,0:06:40.69,dialog,,0,0,0,,Terhadap pemberian kata
+Dialogue: 10,0:06:40.90,0:06:42.21,dialog,,0,0,0,,sangat berprestasi.
+Dialogue: 10,0:06:44.42,0:06:45.37,dialog,,0,0,0,,Tuan Gu,
+Dialogue: 10,0:06:45.58,0:06:46.61,dialog,,0,0,0,,senang berkenalan.
+Dialogue: 10,0:06:49.94,0:06:51.25,dialog,,0,0,0,,Sayang sekali.
+Dialogue: 10,0:06:51.58,0:06:52.74,dialog,,0,0,0,,Setahuku
+Dialogue: 10,0:06:52.74,0:06:54.57,dialog,,0,0,0,,menantu keluarga Su ini
+Dialogue: 10,0:06:54.74,0:06:56.97,dialog,,0,0,0,,hanyalah seorang sarjana yang gagal.
+Dialogue: 10,0:06:57.42,0:06:59.38,dialog,,0,0,0,,Ternyata sarjana yang gagal.
+Dialogue: 10,0:06:59.38,0:07:02.29,dialog,,0,0,0,,Bagaimana seorang sarjana dapat\Nmenulis mahakarya seperti itu?
+Dialogue: 10,0:07:02.50,0:07:04.05,dialog,,0,0,0,,Ini terlalu aneh.
+Dialogue: 10,0:07:05.42,0:07:06.10,dialog,,0,0,0,,Selain itu...
+Dialogue: 10,0:07:06.10,0:07:08.81,dialog,,0,0,0,,Apa Ning Yi ini punya karya sebelumnya?
+Dialogue: 10,0:07:10.42,0:07:12.97,dialog,,0,0,0,,Sekarang statusku adalah\Nseorang sarjana yang gagal,
+Dialogue: 10,0:07:13.78,0:07:15.08,dialog,,0,0,0,,jadi barusan
+Dialogue: 10,0:07:15.08,0:07:16.57,dialog,,0,0,0,,sudah termasuk hebat.
+Dialogue: 10,0:07:19.06,0:07:20.61,dialog,,0,0,0,,Terima kasih Tuan Muda Gu\Natas peringatannya.
+Dialogue: 10,0:07:22.62,0:07:24.01,dialog,,0,0,0,,Tak tahu malu.
+Dialogue: 10,0:07:24.90,0:07:26.37,dialog,,0,0,0,,Apa perlu kuekspos?
+Dialogue: 10,0:07:28.74,0:07:29.77,dialog,,0,0,0,,Puisi ini
+Dialogue: 10,0:07:30.26,0:07:31.53,dialog,,0,0,0,,kau curi, 'kan?
+Dialogue: 10,0:07:33.34,0:07:34.36,dialog,,0,0,0,,Betul sekali.
+Dialogue: 10,0:07:34.36,0:07:35.57,dialog,,0,0,0,,Pasti bukan dia yang tulis.
+Dialogue: 10,0:07:36.38,0:07:37.61,dialog,,0,0,0,,Pasti dicuri.
+Dialogue: 10,0:07:41.54,0:07:42.81,dialog,,0,0,0,,Tuan Gu.
+Dialogue: 10,0:07:42.98,0:07:44.65,dialog,,0,0,0,,Dia adalah Juru Tulis di Kediaman Jiang Ling.
+Dialogue: 10,0:07:45.54,0:07:47.73,dialog,,0,0,0,,Cara bicaranya tentu saja memiliki bobot.
+Dialogue: 10,0:07:49.38,0:07:51.73,dialog,,0,0,0,,Kalau kau bilang suamiku mencuri puisi
+Dialogue: 10,0:07:52.02,0:07:53.61,dialog,,0,0,0,,ini tidak adil.
+Dialogue: 10,0:07:54.42,0:07:56.61,dialog,,0,0,0,,Flu-mu masih belum sembuh
+Dialogue: 10,0:07:56.74,0:07:57.93,dialog,,0,0,0,,duduk di samping istirahat dulu.
+Dialogue: 10,0:07:59.26,0:08:00.17,dialog,,0,0,0,,Aku dengar ucapanmu.
+Dialogue: 10,0:08:06.82,0:08:08.70,dialog,,0,0,0,,Zhuge Wuhou tidak keluar dari pondoknya
+Dialogue: 10,0:08:08.70,0:08:10.13,dialog,,0,0,0,,mengukuhkan sepertiga dunia.
+Dialogue: 10,0:08:10.66,0:08:12.58,dialog,,0,0,0,,Dewa puisi Taibai
+Dialogue: 10,0:08:12.58,0:08:14.09,dialog,,0,0,0,,direkomendasikan sebagai pejabat.
+Dialogue: 10,0:08:14.86,0:08:15.92,dialog,,0,0,0,,Tiga hari tak bertemu
+Dialogue: 10,0:08:15.92,0:08:17.13,dialog,,0,0,0,,membuat orang kagum.
+Dialogue: 10,0:08:17.82,0:08:19.33,dialog,,0,0,0,,Pengetahuan satu orang
+Dialogue: 10,0:08:19.34,0:08:21.13,dialog,,0,0,0,,tidak mungkin tidak ikut berubah\Ndengan perkembangan dunia.
+Dialogue: 10,0:08:21.98,0:08:23.89,dialog,,0,0,0,,Kalau suamiku memang mencuri puisi
+Dialogue: 10,0:08:24.18,0:08:25.81,dialog,,0,0,0,,di luar ada begitu banyak cendekiawan
+Dialogue: 10,0:08:25.82,0:08:27.05,dialog,,0,0,0,,pasti dari awal sudah terbuka kedoknya.
+Dialogue: 10,0:08:30.22,0:08:31.10,dialog,,0,0,0,,Benar sekali.
+Dialogue: 10,0:08:31.10,0:08:32.77,dialog,,0,0,0,,Memang begitu.
+Dialogue: 10,0:08:33.10,0:08:34.33,dialog,,0,0,0,,Su Tan'er.
+Dialogue: 10,0:08:34.90,0:08:36.49,dialog,,0,0,0,,Kau sangat berbakat.
+Dialogue: 10,0:08:37.82,0:08:39.06,dialog,,0,0,0,,Keluarga Su memilih menantu.
+Dialogue: 10,0:08:39.06,0:08:40.22,dialog,,0,0,0,,Tidak melihat status kelahiran
+Dialogue: 10,0:08:40.22,0:08:41.49,dialog,,0,0,0,,tapi melihat karakternya
+Dialogue: 10,0:08:42.02,0:08:43.29,dialog,,0,0,0,,bakat tidak diumbar-umbar
+Dialogue: 10,0:08:43.34,0:08:44.81,dialog,,0,0,0,,di simpan saja
+Dialogue: 10,0:08:45.18,0:08:46.57,dialog,,0,0,0,,akan terasa lebih bebas.
+Dialogue: 10,0:08:46.86,0:08:48.45,dialog,,0,0,0,,Seperti Liheng.
+Dialogue: 10,0:09:01.86,0:09:04.33,dialog,,0,0,0,,Tuan Gu hadir untuk\Nmenambah keseruan hari ini.
+Dialogue: 10,0:09:07.30,0:09:09.69,dialog,,0,0,0,,Kenapa harus mengacaukan\Nsuasana meriah ini?
+Dialogue: 10,0:09:17.98,0:09:19.25,dialog,,0,0,0,,Benar, benar.
+Dialogue: 10,0:09:19.54,0:09:20.89,dialog,,0,0,0,,Tuan Muda Gu, mari.
+Dialogue: 10,0:09:21.14,0:09:22.02,dialog,,0,0,0,,Kali ini
+Dialogue: 10,0:09:22.02,0:09:23.29,dialog,,0,0,0,,pemilihan Kaisar Dagang.
+Dialogue: 10,0:09:23.54,0:09:25.37,dialog,,0,0,0,,Kamar dagang kami memiliki kandidat,
+Dialogue: 10,0:09:25.94,0:09:27.57,dialog,,0,0,0,,sesuai aturan sebelumnya.
+Dialogue: 10,0:09:27.78,0:09:29.61,dialog,,0,0,0,,Saat giliran Keluarga Su.
+Dialogue: 10,0:09:30.62,0:09:31.61,dialog,,0,0,0,,Paman Pu Yang.
+Dialogue: 10,0:09:32.62,0:09:34.25,dialog,,0,0,0,,Kediaman Jiang Ling berbuat sesuatu
+Dialogue: 10,0:09:34.66,0:09:35.57,dialog,,0,0,0,,selalu
+Dialogue: 10,0:09:35.82,0:09:37.09,dialog,,0,0,0,,mempertimbangkan strategi jangka panjang.
+Dialogue: 10,0:09:38.70,0:09:39.69,dialog,,0,0,0,,Sekarang
+Dialogue: 10,0:09:40.14,0:09:42.09,dialog,,0,0,0,,pertempuran Jing dan Liang mendesak.
+Dialogue: 10,0:09:42.50,0:09:44.21,dialog,,0,0,0,,Tuan Gubernur mengirimku kemari
+Dialogue: 10,0:09:44.50,0:09:46.25,dialog,,0,0,0,,untuk memberi tahu kalian
+Dialogue: 10,0:09:46.98,0:09:48.77,dialog,,0,0,0,,ini adalah pilihan Kaisar Dagang
+Dialogue: 10,0:09:49.10,0:09:50.45,dialog,,0,0,0,,perlu hati-hati.
+Dialogue: 10,0:09:50.90,0:09:51.81,dialog,,0,0,0,,Tuan Muda Gu.
+Dialogue: 0,0:09:52.82,0:09:55.14,tanda,,0,0,0,,{\an5\fs40\bord3\blur0.6\frz332.3\c&H4F3B3A&\b0\move(1806,298,1788,284,20,2300)\3c&HEEDCD6&}Surat Rekomendasi
+Dialogue: 10,0:09:53.82,0:09:55.33,dialog,,0,0,0,,Kain Sui Kaisar Dagang
+Dialogue: 10,0:09:55.50,0:09:57.57,dialog,,0,0,0,,berhubungan dengan citra\Npedagang kain Jiang Ling.
+Dialogue: 10,0:09:58.34,0:10:00.33,dialog,,0,0,0,,Su Tan'er berumur 11 tahun.
+Dialogue: 10,0:10:00.82,0:10:03.09,dialog,,0,0,0,,Dia bertanggung jawab atas lini\Npakaian Su selama kurang dari setahun
+Dialogue: 10,0:10:03.38,0:10:04.69,dialog,,0,0,0,,pengalamannya masih rendah.
+Dialogue: 10,0:10:04.90,0:10:07.21,dialog,,0,0,0,,Sepertinya para bos sangat\Ntertarik dengan rekomendasi ini
+Dialogue: 10,0:10:07.62,0:10:09.00,dialog,,0,0,0,,juga merasa keberatan, 'kan?
+Dialogue: 10,0:10:09.00,0:10:09.93,dialog,,0,0,0,,Ini
+Dialogue: 10,0:10:10.14,0:10:11.37,dialog,,0,0,0,,pengalamannya masih rendah.
+Dialogue: 10,0:10:12.02,0:10:13.33,dialog,,0,0,0,,Tidak cocok, 'kan?
+Dialogue: 10,0:10:21.30,0:10:22.97,dialog,,0,0,0,,Paman Pu Yang tidak perlu khawatir.
+Dialogue: 10,0:10:23.94,0:10:25.06,dialog,,0,0,0,,Kualifikasi Kaisar Dagang.
+Dialogue: 10,0:10:25.06,0:10:26.53,dialog,,0,0,0,,Di ganti setiap tiga tahun.
+Dialogue: 10,0:10:27.14,0:10:29.25,dialog,,0,0,0,,Meskipun kali ini harusnya didapatkan\Noleh Keluarga Su kami.
+Dialogue: 10,0:10:29.66,0:10:30.50,dialog,,0,0,0,,Tan'er
+Dialogue: 10,0:10:30.50,0:10:31.89,dialog,,0,0,0,,pasti tidak akan mengecewakan kalian.
+Dialogue: 10,0:10:32.86,0:10:35.06,dialog,,0,0,0,,Tapi karena Tuan Gu dan para paman sekalian
+Dialogue: 10,0:10:35.06,0:10:36.53,dialog,,0,0,0,,meragukan Tan'er.
+Dialogue: 10,0:10:37.42,0:10:39.09,dialog,,0,0,0,,Tan'er mengutamakan situasi keseluruhan.
+Dialogue: 10,0:10:40.02,0:10:41.65,dialog,,0,0,0,,Kualifikasi Kaisar Dagang kali ini.
+Dialogue: 10,0:10:42.38,0:10:43.61,dialog,,0,0,0,,Lebih baik semuanya
+Dialogue: 10,0:10:43.74,0:10:44.89,dialog,,0,0,0,,bersaing dengan adil.
+Dialogue: 10,0:10:48.62,0:10:51.04,dialog,,0,0,0,,Setidaknya ide ini lebih bagus.
+Dialogue: 10,0:10:51.04,0:10:52.97,dialog,,0,0,0,,Nona Tan'er benar-benar berhati besar.
+Dialogue: 10,0:10:53.30,0:10:55.29,dialog,,0,0,0,,Tan'er luar biasa.
+Dialogue: 10,0:10:55.70,0:10:57.33,dialog,,0,0,0,,Bagaimana pendapat para bos?
+Dialogue: 10,0:10:58.46,0:10:59.98,dialog,,0,0,0,,Bos Su sudah bilang begitu.
+Dialogue: 10,0:10:59.98,0:11:02.14,dialog,,0,0,0,,Bisnis kain Dachuan bersedia bergabung.
+Dialogue: 10,0:11:02.14,0:11:03.30,dialog,,0,0,0,,Aku juga bersedia bergabung.
+Dialogue: 10,0:11:03.30,0:11:04.10,dialog,,0,0,0,,Rahmat Kaisar...
+Dialogue: 10,0:11:04.10,0:11:05.52,dialog,,0,0,0,,Kami juga ikut bergabung.
+Dialogue: 10,0:11:05.52,0:11:06.33,dialog,,0,0,0,,Aku juga ikut bergabung.
+Dialogue: 10,0:11:06.54,0:11:08.34,dialog,,0,0,0,,Ternyata pertunjukan hari ini
+Dialogue: 10,0:11:08.34,0:11:09.69,dialog,,0,0,0,,adalah perjamuan berbahaya.
+Dialogue: 10,0:11:10.18,0:11:11.17,dialog,,0,0,0,,Bos Wu,
+Dialogue: 10,0:11:11.34,0:11:12.25,dialog,,0,0,0,,bagaimana denganmu?
+Dialogue: 10,0:11:13.26,0:11:14.61,dialog,,0,0,0,,Tuan Muda Gu jangan bercanda.
+Dialogue: 10,0:11:15.38,0:11:17.45,dialog,,0,0,0,,Keluarga Wu mengutamakan\Nbergerak di bidang sutra.
+Dialogue: 10,0:11:17.70,0:11:20.33,dialog,,0,0,0,,Kain Sui Kaisar Dagang\Nadalah hasil kompetisi tenun.
+Dialogue: 10,0:11:21.14,0:11:23.21,dialog,,0,0,0,,Kalau kalian semua membutuhkan\Nsutra berkualitas tinggi.
+Dialogue: 10,0:11:23.22,0:11:26.01,dialog,,0,0,0,,Aku akan menjualnya dengan\Nmenetapkan harga normal.
+Dialogue: 10,0:11:28.38,0:11:29.50,dialog,,0,0,0,,Kalau begitu,
+Dialogue: 10,0:11:29.50,0:11:31.69,dialog,,0,0,0,,harap semuanya bisa bersiap
+Dialogue: 10,0:11:32.06,0:11:33.65,dialog,,0,0,0,,saat hari pemilihan
+Dialogue: 10,0:11:34.02,0:11:36.02,dialog,,0,0,0,,untuk diputuskan oleh Tuan Penanggung Jawab.
+Dialogue: 10,0:11:36.02,0:11:38.41,dialog,,0,0,0,,Terima kasih, Paman Pu Yang.
+Dialogue: 10,0:11:40.42,0:11:41.58,dialog,,0,0,0,,Tuan Muda, silakan duluan.
+Dialogue: 10,0:11:41.58,0:11:42.53,dialog,,0,0,0,,Anda duluan.
+Dialogue: 10,0:11:43.61,0:11:45.33,dialog,,0,0,0,,Kita juga pergi.
+Dialogue: 10,0:11:46.30,0:11:47.65,dialog,,0,0,0,,Tidak disangka.
+Dialogue: 10,0:11:48.02,0:11:49.37,dialog,,0,0,0,,Silakan, silakan.
+Dialogue: 10,0:11:49.54,0:11:50.69,dialog,,0,0,0,,Bertemu lagi
+Dialogue: 10,0:11:52.50,0:11:54.37,dialog,,0,0,0,,dengan keadaan seperti ini.
+Dialogue: 10,0:11:57.58,0:11:59.37,dialog,,0,0,0,,Menurut logika psikologi
+Dialogue: 10,0:11:59.90,0:12:01.73,dialog,,0,0,0,,memimpikan orang yang tidak berhubungan lagi
+Dialogue: 10,0:12:03.70,0:12:05.29,dialog,,0,0,0,,adalah permulaan dari lupa.
+Dialogue: 10,0:12:07.15,0:12:10.05,dialog,,0,0,0,,Ning Yi, ayo pulang.
+Dialogue: 10,0:12:12.14,0:12:13.21,dialog,,0,0,0,,Mungkinkah ini
+Dialogue: 10,0:12:13.21,0:12:14.65,dialog,,0,0,0,,membuatku menyelesaikan penyesalanku?
+Dialogue: 0,0:12:15.54,0:12:17.74,tanda,,0,0,0,,{\an5\fs40\bord2\c&H272D43&\frz7.554\3c&H8592BB&\move(1163.162,350.666,1159.161,343.999,20,2180)}Kediaman Su
+Dialogue: 10,0:12:24.30,0:12:25.37,dialog,,0,0,0,,Nona.
+Dialogue: 10,0:12:25.70,0:12:26.70,dialog,,0,0,0,,Nona, Nona.
+Dialogue: 10,0:12:26.70,0:12:27.85,dialog,,0,0,0,,Ada masalah.
+Dialogue: 10,0:12:30.46,0:12:32.01,dialog,,0,0,0,,Tuan Menantu menjadi terkenal.
+Dialogue: 10,0:12:35.54,0:12:36.50,dialog,,0,0,0,,Di mana Tuan Menantu?
+Dialogue: 10,0:12:36.50,0:12:37.92,dialog,,0,0,0,,Setelah menerima uang bulanan, dia keluar.
+Dialogue: 10,0:12:37.92,0:12:38.78,dialog,,0,0,0,,Baca koran...
+Dialogue: 0,0:12:38.50,0:12:41.76,tanda,,0,0,0,,{\fad(0,200)\an5\bord4\c&HC7FFFC&\3c&H87D2A4&\pos(1256.198,249.6)}Kediaman Lian
+Dialogue: 10,0:12:38.78,0:12:40.58,dialog,,0,0,0,,Baca koran Jiang Ling.
+Dialogue: 10,0:12:40.58,0:12:44.10,dialog,,0,0,0,,Menantu matrilokal Keluarga Su membaca puisi\Ndengan santai di Festival Lentera tadi malam.
+Dialogue: 10,0:12:44.10,0:12:45.58,dialog,,0,0,0,,Namanya menggemparkan Jiang Ling
+Dialogue: 10,0:12:45.58,0:12:46.58,dialog,,0,0,0,,koran, koran.
+Dialogue: 10,0:12:46.58,0:12:49.60,dialog,,0,0,0,,Menantu matrilokal Keluarga Su membaca puisi\Ndengan santai di Festival Lentera tadi malam.
+Dialogue: 10,0:12:49.60,0:12:50.64,dialog,,0,0,0,,Namanya menggemparkan Jiang Ling.
+Dialogue: 10,0:12:50.64,0:12:51.54,dialog,,0,0,0,,Tuan Muda Ning.
+Dialogue: 10,0:12:51.54,0:12:53.18,dialog,,0,0,0,,Ini hari pertama Anda menjadi terkenal.
+Dialogue: 10,0:12:53.18,0:12:54.81,dialog,,0,0,0,,Datang kemari untuk melihat rumah.
+Dialogue: 10,0:12:56.82,0:12:59.01,dialog,,0,0,0,,Aku hanya ingin menempatkan\Npendapatan stabil jangka panjang ini
+Dialogue: 10,0:12:59.18,0:13:00.41,dialog,,0,0,0,,berikan padanya sebagai hadiah.
+Dialogue: 10,0:13:01.28,0:13:04.21,dialog,,0,0,0,,Dia tidak harus hidup begitu lelah.
+Dialogue: 10,0:13:05.58,0:13:06.41,dialog,,0,0,0,,Tunggu.
+Dialogue: 10,0:13:06.86,0:13:08.86,dialog,,0,0,0,,Anda tadi bilang apa?
+Dialogue: 10,0:13:08.86,0:13:10.53,dialog,,0,0,0,,Pendapatan stabil?
+Dialogue: 10,0:13:10.86,0:13:12.25,dialog,,0,0,0,,Maksudnya apa?
+Dialogue: 10,0:13:13.10,0:13:13.93,dialog,,0,0,0,,Ini hanyalah niat tulusku.
+Dialogue: 10,0:13:15.74,0:13:16.97,dialog,,0,0,0,,Seumur hidup ini aku tak punya penyesalan
+Dialogue: 10,0:13:17.82,0:13:19.33,dialog,,0,0,0,,hanya satu hal yang tidak bisa aku lupakan.
+Dialogue: 10,0:13:26.10,0:13:27.85,dialog,,0,0,0,,Karena bisa bertemu lagi di sini.
+Dialogue: 10,0:13:28.90,0:13:30.77,dialog,,0,0,0,,Berarti memberiku kesempatan untuk mengakhiri.
+Dialogue: 10,0:13:34.30,0:13:35.61,dialog,,0,0,0,,Anda tebak
+Dialogue: 10,0:13:35.78,0:13:37.49,dialog,,0,0,0,,apa aku mengerti?
+Dialogue: 10,0:13:37.74,0:13:39.25,dialog,,0,0,0,,Ini
+Dialogue: 10,0:13:39.70,0:13:41.09,dialog,,0,0,0,,memang agak susah dijawab.
+Dialogue: 10,0:13:41.86,0:13:42.81,dialog,,0,0,0,,Begitu saja.
+Dialogue: 10,0:13:43.06,0:13:45.25,dialog,,0,0,0,,Harga rumah di Kota Jiang Ling\Nterlalu mahal.
+Dialogue: 10,0:13:45.50,0:13:46.38,dialog,,0,0,0,,Aku harus
+Dialogue: 10,0:13:46.38,0:13:47.49,dialog,,0,0,0,,lakukan sebisa mungkin.
+Dialogue: 10,0:13:48.50,0:13:50.49,dialog,,0,0,0,,Tuan Muda Ning, mengapa Anda\Ntidak mengatakannya sebelumnya?
+Dialogue: 10,0:13:50.50,0:13:52.66,dialog,,0,0,0,,Bukankah maksudnya hanya ingin\Nmembeli sebidang tanah yang murah?
+Dialogue: 10,0:13:52.66,0:13:54.78,dialog,,0,0,0,,Di tempat Tuang Kang sana ada yang cocok.
+Dialogue: 10,0:13:54.78,0:13:56.17,dialog,,0,0,0,,Sekarang boleh dirundingkan.
+Dialogue: 10,0:13:57.34,0:13:58.81,dialog,,0,0,0,,Pemiliknya sangat efisien.
+Dialogue: 10,0:14:08.22,0:14:09.22,dialog,,0,0,0,,Orang ini
+Dialogue: 10,0:14:09.22,0:14:11.33,dialog,,0,0,0,,adalah Tuan Muda Ning, ya?
+Dialogue: 10,0:14:15.30,0:14:17.62,dialog,,0,0,0,,Semalam, dinobatkan sebagai\Nyang paling hebat di Jiang Ling.
+Dialogue: 10,0:14:17.62,0:14:18.68,dialog,,0,0,0,,Hari ini kulihat
+Dialogue: 10,0:14:18.68,0:14:20.93,dialog,,0,0,0,,memang punya perilaku baik.
+Dialogue: 10,0:14:22.86,0:14:24.01,dialog,,0,0,0,,Kita jangan basa basi lagi
+Dialogue: 10,0:14:24.38,0:14:25.34,dialog,,0,0,0,,langsung saja.
+Dialogue: 10,0:14:25.34,0:14:26.85,dialog,,0,0,0,,Bagus.
+Dialogue: 10,0:14:32.62,0:14:33.81,dialog,,0,0,0,,Silakan lihat.
+Dialogue: 10,0:14:34.34,0:14:36.42,dialog,,0,0,0,,Tanah subur Tuan Kang
+Dialogue: 10,0:14:36.42,0:14:38.25,dialog,,0,0,0,,bisa membangun rumah mewah
+Dialogue: 10,0:14:38.46,0:14:40.18,dialog,,0,0,0,,bagian luar ada taman.
+Dialogue: 10,0:14:40.18,0:14:43.89,dialog,,0,0,0,,Ini adalah tempat santai yang langka di dunia
+Dialogue: 10,0:14:44.62,0:14:47.65,dialog,,0,0,0,,saat senggang bisa membuat puisi,\Nminum arak, menikmati teh bunga
+Dialogue: 10,0:14:48.38,0:14:49.93,dialog,,0,0,0,,berbicara begitu banyak
+Dialogue: 10,0:14:50.58,0:14:52.45,dialog,,0,0,0,,maksudmu ingin menaikkan harga ditempat, 'kan?
+Dialogue: 10,0:14:54.38,0:14:55.97,dialog,,0,0,0,,Jangan salahkan aku
+Dialogue: 10,0:14:56.22,0:14:59.61,dialog,,0,0,0,,pulang saat matahari tenggelam.
+Dialogue: 10,0:14:59.98,0:15:01.53,dialog,,0,0,0,,Tuan Kang awalnya membelinya
+Dialogue: 10,0:15:01.66,0:15:03.09,dialog,,0,0,0,,untuk spekulasi, 'kan?
+Dialogue: 10,0:15:03.50,0:15:04.12,dialog,,0,0,0,,Ah, kau.
+Dialogue: 10,0:15:04.12,0:15:05.08,dialog,,0,0,0,,Sayangnya, pasar tidak dapat diprediksi
+Dialogue: 10,0:15:05.08,0:15:07.02,dialog,,0,0,0,,juga tidak membuat\Nperlindungan risiko dengan baik.
+Dialogue: 10,0:15:07.02,0:15:08.45,dialog,,0,0,0,,Sudah beberapa tahun tidak lepas tangan
+Dialogue: 10,0:15:08.74,0:15:10.12,dialog,,0,0,0,,sekarang baru sibuk untuk menghentikan kerugian.
+Dialogue: 10,0:15:10.12,0:15:11.41,dialog,,0,0,0,,Hehehe.
+Dialogue: 10,0:15:12.42,0:15:13.57,dialog,,0,0,0,,Mana mungkin.
+Dialogue: 10,0:15:14.14,0:15:15.12,dialog,,0,0,0,,Karena
+Dialogue: 10,0:15:15.12,0:15:17.93,dialog,,0,0,0,,aku dan pembeli itu tidak ditakdirkan.
+Dialogue: 10,0:15:29.06,0:15:30.41,dialog,,0,0,0,,Tingkat kecerdasan ini
+Dialogue: 10,0:15:30.54,0:15:32.41,dialog,,0,0,0,,sepertinya tidak bisa kuterima.
+Dialogue: 10,0:15:34.14,0:15:36.22,dialog,,0,0,0,,Kau kira tanah milikku ini
+Dialogue: 10,0:15:36.22,0:15:37.65,dialog,,0,0,0,,begitu gampang didapat?
+Dialogue: 10,0:15:39.02,0:15:41.17,dialog,,0,0,0,,Sebelum aku datang kemari, aku\Nsudah membaca hukum Dinasti Wu.
+Dialogue: 10,0:15:42.18,0:15:44.25,dialog,,0,0,0,,Di keluarga kalau ada yang\Nmendesak, kerabat lebih didahulukan.
+Dialogue: 10,0:15:44.42,0:15:46.06,dialog,,0,0,0,,Aku lihat Tuan Kang adalah\Nseorang Konfusianisme yang hebat
+Dialogue: 10,0:15:46.06,0:15:47.16,dialog,,0,0,0,,sesuai dengan kata berteman\Ndengan orang yang tidak biasa
+Dialogue: 10,0:15:47.16,0:15:47.93,dialog,,0,0,0,,sesuai dengan kata berteman\Ndengan orang yang tidak biasa
+Dialogue: 10,0:15:55.22,0:15:55.98,dialog,,0,0,0,,kenapa tidak ada yang mau menerimanya?
+Dialogue: 10,0:15:55.98,0:15:56.85,dialog,,0,0,0,,Kenapa tidak ada yang mau menerimanya?
+Dialogue: 10,0:15:59.62,0:16:01.56,dialog,,0,0,0,,Area dengan harga perumahan\Ntinggi di Jiang Ling menjadi satu.
+Dialogue: 10,0:16:01.56,0:16:03.17,dialog,,0,0,0,,Harganya melebihi 1.000 guan.
+Dialogue: 10,0:16:03.18,0:16:05.77,dialog,,0,0,0,,Tampaknya orang-orang Dinasti Wu lebih\Nmenyukai tempat-tempat yang makmur.
+Dialogue: 10,0:16:07.98,0:16:09.53,dialog,,0,0,0,,Kalau begitu kenapa masih tawar-menawar denganku?
+Dialogue: 10,0:16:09.66,0:16:11.45,dialog,,0,0,0,,Tapi bukan termasuk Anda.
+Dialogue: 10,0:16:11.54,0:16:12.89,dialog,,0,0,0,,Area pinggiran kota.
+Dialogue: 10,0:16:17.58,0:16:19.96,dialog,,0,0,0,,Sekarang tingkat kekosongan rumah\Ndi Kota Jiang Ling sangat tinggi.
+Dialogue: 10,0:16:19.96,0:16:22.33,dialog,,0,0,0,,Rumah di kota sudah ada\Nharga tapi belum ada pasarnya.
+Dialogue: 10,0:16:23.14,0:16:23.72,dialog,,0,0,0,,Jadi
+Dialogue: 10,0:16:23.72,0:16:25.69,dialog,,0,0,0,,jadi tanah Anda itu hanya bisa.
+Dialogue: 10,0:16:25.78,0:16:26.65,dialog,,0,0,0,,Bagaimana?
+Dialogue: 10,0:16:28.62,0:16:29.89,dialog,,0,0,0,,Busuk di tanganmu sendiri
+Dialogue: 10,0:16:36.10,0:16:37.13,dialog,,0,0,0,,dan juga.
+Dialogue: 10,0:16:38.46,0:16:39.60,dialog,,0,0,0,,Cukup.
+Dialogue: 10,0:16:39.60,0:16:40.53,dialog,,0,0,0,,500 guan.
+Dialogue: 10,0:16:42.22,0:16:43.80,dialog,,0,0,0,,Siapa bilang aku akan membelinya\Nseharga 500 guan.
+Dialogue: 10,0:16:43.80,0:16:44.61,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:16:44.74,0:16:46.41,dialog,,0,0,0,,Kau masih mau menawar harga?
+Dialogue: 10,0:16:46.98,0:16:48.25,dialog,,0,0,0,,Aku lagi berusaha sebisa mungkin.
+Dialogue: 10,0:16:48.90,0:16:50.09,dialog,,0,0,0,,Sekarang uangku tidak banyak.
+Dialogue: 10,0:16:52.10,0:16:53.97,dialog,,0,0,0,,Tuan Besarku adalah Tuan\NMenantu Putri dinasti ini.
+Dialogue: 10,0:16:54.02,0:16:55.17,dialog,,0,0,0,,Berani sekali mempermainkanku.
+Dialogue: 10,0:16:56.70,0:16:58.45,dialog,,0,0,0,,Tidak bagus menggertak orang.
+Dialogue: 10,0:16:59.10,0:17:00.33,dialog,,0,0,0,,Sebenarnya
+Dialogue: 10,0:17:00.58,0:17:01.85,dialog,,0,0,0,,aku ini sedang membantumu.
+Dialogue: 10,0:17:03.22,0:17:05.05,dialog,,0,0,0,,Tuan Kang sangat ingin berhasil dalam hal ini
+Dialogue: 10,0:17:05.26,0:17:07.81,dialog,,0,0,0,,pasti karena didesak oleh putri, 'kan?
+Dialogue: 10,0:17:10.62,0:17:13.73,dialog,,0,0,0,,Dik Ning memang sangat mengerti diriku
+Dialogue: 10,0:17:17.66,0:17:18.61,dialog,,0,0,0,,sangat mengerti diriku.
+Dialogue: 10,0:17:19.02,0:17:22.57,dialog,,0,0,0,,Dik Ning memang sangat mengerti diriku.
+Dialogue: 10,0:17:24.66,0:17:27.21,dialog,,0,0,0,,Meskipun aku dikenal sebagai menantu\Nmatrilokal pertama dari Dinasti Wu
+Dialogue: 0,0:17:25.94,0:17:27.74,tanda,,0,0,0,,{\fad(500,0)\an5\bord1\fs70\blur0.6\c&H9DD7F6&\pos(1260,370)}Menantu matrilokal pertama dari Dinasti Wu
+Dialogue: 10,0:17:27.34,0:17:28.41,dialog,,0,0,0,,tapi statusku di rumah
+Dialogue: 0,0:17:27.74,0:17:28.20,tanda,,0,0,0,,{\fad(0,200)\an5\bord2\fs100\blur0.6\c&H9DD7F6&\pos(1260,370)}Menantu matrilokal pertama dari Dinasti Wu
+Dialogue: 10,0:17:31.14,0:17:33.41,dialog,,0,0,0,,sangat brutal.
+Dialogue: 10,0:17:37.74,0:17:38.85,dialog,,0,0,0,,Sebagai sesama menantu matrilokal
+Dialogue: 10,0:17:41.06,0:17:42.05,dialog,,0,0,0,,jadi,
+Dialogue: 10,0:17:42.74,0:17:43.89,dialog,,0,0,0,,kita begitu saja
+Dialogue: 10,0:17:44.26,0:17:45.17,dialog,,0,0,0,,lalu.
+Dialogue: 10,0:17:46.90,0:17:47.70,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:17:47.70,0:17:49.37,dialog,,0,0,0,,Resor penginapan?
+Dialogue: 10,0:17:50.14,0:17:51.85,dialog,,0,0,0,,Kalau ikut masuk
+Dialogue: 10,0:17:51.94,0:17:52.90,dialog,,0,0,0,,aku termasuk lewat.
+Dialogue: 10,0:17:52.90,0:17:53.88,dialog,,0,0,0,,Tanah 50 guan.
+Dialogue: 10,0:17:53.88,0:17:55.06,dialog,,0,0,0,,Bangun 300 guan.
+Dialogue: 10,0:17:55.06,0:17:55.96,dialog,,0,0,0,,Mempekerjakan orang 10 guan.
+Dialogue: 10,0:17:55.96,0:17:57.18,dialog,,0,0,0,,Dipublikasikan 10 guan.
+Dialogue: 10,0:17:57.18,0:18:00.17,dialog,,0,0,0,,Totalnya 450 guan.
+Dialogue: 10,0:18:01.74,0:18:02.61,dialog,,0,0,0,,Mahal sekali.
+Dialogue: 10,0:18:03.34,0:18:05.21,dialog,,0,0,0,,Saat itu, aku hanya mau keuntungan 40%.
+Dialogue: 10,0:18:05.78,0:18:07.25,dialog,,0,0,0,,60% untuk Anda.
+Dialogue: 10,0:18:07.58,0:18:08.41,dialog,,0,0,0,,Menantu Putri.
+Dialogue: 10,0:18:08.62,0:18:10.34,dialog,,0,0,0,,Penjualan tanah adalah penjualan satu kali
+Dialogue: 10,0:18:10.34,0:18:12.22,dialog,,0,0,0,,dan arus kas masuk resor.
+Dialogue: 10,0:18:12.22,0:18:13.89,dialog,,0,0,0,,Bisa dihitung dalam hitungan hari.
+Dialogue: 10,0:18:14.14,0:18:15.97,dialog,,0,0,0,,Luar biasa.
+Dialogue: 10,0:18:16.90,0:18:18.08,dialog,,0,0,0,,Adik berencana
+Dialogue: 10,0:18:18.08,0:18:19.57,dialog,,0,0,0,,berinvestasi berapa banyak?
+Dialogue: 10,0:18:22.70,0:18:24.01,dialog,,0,0,0,,Tuan Kang,
+Dialogue: 10,0:18:24.38,0:18:27.01,dialog,,0,0,0,,berinvestasi tergantung pada arah\Nrisiko dan tingkat pengembalian.
+Dialogue: 10,0:18:27.70,0:18:29.97,dialog,,0,0,0,,Anda berpikir dalam jangka panjang.
+Dialogue: 10,0:18:43.82,0:18:44.64,dialog,,0,0,0,,Tuan Menantu Putri.
+Dialogue: 10,0:18:44.64,0:18:45.41,dialog,,0,0,0,,Anda jangan
+Dialogue: 10,0:18:48.14,0:18:49.53,dialog,,0,0,0,,percaya begitu saja pada Dik Ning.
+Dialogue: 10,0:18:49.82,0:18:50.65,dialog,,0,0,0,,Sekali.
+Dialogue: 10,0:18:53.66,0:18:54.57,dialog,,0,0,0,,Selamat bekerja sama.
+Dialogue: 10,0:18:56.58,0:18:57.49,dialog,,0,0,0,,Tuan Menantu Putri.
+Dialogue: 10,0:18:57.70,0:18:59.54,dialog,,0,0,0,,Intinya uang Anda tidak kembali
+Dialogue: 10,0:18:59.54,0:19:01.09,dialog,,0,0,0,,bahkan harus tambah 400 guan lagi.
+Dialogue: 10,0:19:02.58,0:19:04.77,dialog,,0,0,0,,Kalau tidak mengerti jangan banyak bicara.
+Dialogue: 10,0:19:07.74,0:19:10.05,dialog,,0,0,0,,Tuan Ming, bisnis ini berjalan dengan baik.
+Dialogue: 10,0:19:10.38,0:19:12.73,dialog,,0,0,0,,Hanya sebentar saja sudah selesai.
+Dialogue: 10,0:19:14.26,0:19:17.33,dialog,,0,0,0,,Aku ini menguji orang ini demi Tuan Qin.
+Dialogue: 10,0:19:18.94,0:19:20.46,dialog,,0,0,0,,Kalau memang orang berbakat
+Dialogue: 10,0:19:20.46,0:19:21.77,dialog,,0,0,0,,400 guan
+Dialogue: 10,0:19:21.82,0:19:22.89,dialog,,0,0,0,,layak.
+Dialogue: 10,0:19:28.82,0:19:29.93,dialog,,0,0,0,,Kenapa mau ditarik kembali?
+Dialogue: 10,0:19:30.82,0:19:31.65,dialog,,0,0,0,,Manajer Xi.
+Dialogue: 10,0:19:32.22,0:19:34.20,dialog,,0,0,0,,Kau tahu aku sudah\Nmempersiapkan ini selama tiga tahun.
+Dialogue: 10,0:19:34.20,0:19:35.45,dialog,,0,0,0,,Sekarang pintu masuk kota sudah ditutup.
+Dialogue: 10,0:19:35.70,0:19:37.09,dialog,,0,0,0,,Harga barang pasti melonjak.
+Dialogue: 10,0:19:38.02,0:19:38.98,dialog,,0,0,0,,Kalau Keluarga Wu
+Dialogue: 10,0:19:38.98,0:19:40.41,dialog,,0,0,0,,menaikkan harga sutra lagi
+Dialogue: 10,0:19:40.62,0:19:41.85,dialog,,0,0,0,,takutnya habis di uang Keluarga Su.
+Dialogue: 10,0:19:42.10,0:19:43.57,dialog,,0,0,0,,Kau pergi buat surat keluar kota.
+Dialogue: 10,0:19:44.02,0:19:45.30,dialog,,0,0,0,,Kakak di Gedung Lin'an sana
+Dialogue: 10,0:19:45.30,0:19:46.21,dialog,,0,0,0,,bisa membantu.
+Dialogue: 10,0:19:49.14,0:19:49.97,dialog,,0,0,0,,Tan'er,
+Dialogue: 10,0:19:51.22,0:19:53.45,dialog,,0,0,0,,sekarang Ning Yi menyinggung Gu Yanzhen
+Dialogue: 10,0:19:53.94,0:19:56.33,dialog,,0,0,0,,sama saja dengan keluarga Su\Nyang menyinggung pejabat kerajaan.
+Dialogue: 10,0:20:02.14,0:20:03.13,dialog,,0,0,0,,Kau cari aku?
+Dialogue: 10,0:20:08.06,0:20:09.57,dialog,,0,0,0,,Hari ini kau ke mana?
+Dialogue: 10,0:20:14.42,0:20:15.36,dialog,,0,0,0,,Susah payah
+Dialogue: 10,0:20:15.36,0:20:17.13,dialog,,0,0,0,,mendapat kesempatan untuk mengakhiri.
+Dialogue: 10,0:20:17.94,0:20:19.25,dialog,,0,0,0,,Aku harus bersiap-siap,
+Dialogue: 10,0:20:20.30,0:20:21.93,dialog,,0,0,0,,siap-siap bercerai denganku.
+Dialogue: 10,0:20:24.22,0:20:25.65,dialog,,0,0,0,,Kudengar dari Xiao Chan,
+Dialogue: 10,0:20:26.02,0:20:27.73,dialog,,0,0,0,,Semalam, kau sembarangan masuk ke Kamar Dagang
+Dialogue: 10,0:20:28.06,0:20:29.17,dialog,,0,0,0,,demi bercerai?
+Dialogue: 10,0:20:30.50,0:20:31.69,dialog,,0,0,0,,Tidak.
+Dialogue: 10,0:20:32.18,0:20:33.41,dialog,,0,0,0,,Hanya salah paham.
+Dialogue: 10,0:20:35.66,0:20:37.17,dialog,,0,0,0,,Kau dan aku baru pertama kali bertemu.
+Dialogue: 10,0:20:37.62,0:20:38.45,dialog,,0,0,0,,Salah paham.
+Dialogue: 10,0:20:38.94,0:20:39.85,dialog,,0,0,0,,Ini tidak bisa dihindari.
+Dialogue: 10,0:20:41.06,0:20:42.41,dialog,,0,0,0,,Awal bertemu
+Dialogue: 10,0:20:44.70,0:20:46.29,dialog,,0,0,0,,sebelumnya hanya lihat lukisan
+Dialogue: 10,0:20:46.62,0:20:48.01,dialog,,0,0,0,,aku tidak begitu mengenal dirimu.
+Dialogue: 10,0:20:48.42,0:20:49.34,dialog,,0,0,0,,Tidak kusangka
+Dialogue: 10,0:20:49.34,0:20:50.65,dialog,,0,0,0,,bakat puisimu begitu hebat
+Dialogue: 10,0:20:51.38,0:20:53.09,dialog,,0,0,0,,kelak kalau ingin mendapat ketenaran.
+Dialogue: 10,0:20:53.34,0:20:54.77,dialog,,0,0,0,,Keluarga Su pasti akan mendukungmu.
+Dialogue: 10,0:21:04.42,0:21:05.49,dialog,,0,0,0,,Kenapa?
+Dialogue: 10,0:21:08.86,0:21:10.29,dialog,,0,0,0,,Bertemu dalam mimpi
+Dialogue: 10,0:21:10.50,0:21:12.57,dialog,,0,0,0,,adalah permulaan dari melupakan,
+Dialogue: 10,0:21:13.70,0:21:14.73,dialog,,0,0,0,,sedangkan kau
+Dialogue: 10,0:21:15.90,0:21:17.69,dialog,,0,0,0,,sudah melupakanku.
+Dialogue: 10,0:21:18.46,0:21:19.24,dialog,,0,0,0,,Bos Su.
+Dialogue: 10,0:21:19.24,0:21:19.96,dialog,,0,0,0,,Tuan Pejabat sekalian
+Dialogue: 10,0:21:19.96,0:21:21.21,dialog,,0,0,0,,kalian mau apa?
+Dialogue: 10,0:21:21.30,0:21:22.18,dialog,,0,0,0,,Bisa bicara baik-baik
+Dialogue: 10,0:21:22.18,0:21:23.05,dialog,,0,0,0,,bicara baik-baik.
+Dialogue: 10,0:21:25.30,0:21:26.90,dialog,,0,0,0,,Ning Liheng bekerja sama dengan para bandit
+Dialogue: 10,0:21:26.90,0:21:28.45,dialog,,0,0,0,,membunuh pejabat pengadilan kerajaan.
+Dialogue: 10,0:21:28.58,0:21:29.53,dialog,,0,0,0,,Bawa pergi.
+Dialogue: 10,0:21:29.70,0:21:30.69,dialog,,0,0,0,,Tuan Muda Gu,
+Dialogue: 10,0:21:31.14,0:21:32.89,dialog,,0,0,0,,suamiku hanya seorang pelajar.
+Dialogue: 10,0:21:33.02,0:21:34.33,dialog,,0,0,0,,Orangnya jujur
+Dialogue: 10,0:21:34.70,0:21:36.21,dialog,,0,0,0,,mana mungkin bisa berteman dengan bandit?
+Dialogue: 10,0:21:38.94,0:21:40.69,dialog,,0,0,0,,Jujur?
+Dialogue: 10,0:21:42.10,0:21:44.25,dialog,,0,0,0,,Kau tidak mengenal suamimu dengan baik.
+Dialogue: 10,0:21:46.22,0:21:47.78,dialog,,0,0,0,,Ada bukti menunjukkan
+Dialogue: 10,0:21:47.78,0:21:49.14,dialog,,0,0,0,,kemarin malam ada pembunuh.
+Dialogue: 10,0:21:49.14,0:21:51.93,dialog,,0,0,0,,Membunuh Pengawas Kaisar Dagang.
+Dialogue: 10,0:21:52.18,0:21:53.62,dialog,,0,0,0,,Ada prajurit yang mengidentifikasi.
+Dialogue: 10,0:21:53.62,0:21:54.54,dialog,,0,0,0,,Ning Yi
+Dialogue: 10,0:21:54.54,0:21:55.89,dialog,,0,0,0,,berada di tempat kejadian perkara
+Dialogue: 10,0:21:56.50,0:21:57.98,dialog,,0,0,0,,dan membantu pembunuh kabur
+Dialogue: 10,0:21:57.98,0:21:59.49,dialog,,0,0,0,,menyerang dan melukai prajurit pemberani.
+Dialogue: 10,0:22:07.06,0:22:08.41,dialog,,0,0,0,,Mungkin mimpi ini
+Dialogue: 10,0:22:10.06,0:22:11.85,dialog,,0,0,0,,sudah seharusnya berakhir lebih awal.
+Dialogue: 10,0:22:16.30,0:22:17.89,dialog,,0,0,0,,Aku yang melepaskan pembunuh itu.
+Dialogue: 10,0:22:19.62,0:22:20.61,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:22:21.18,0:22:22.25,dialog,,0,0,0,,Ning Liheng
+Dialogue: 10,0:22:22.38,0:22:24.18,dialog,,0,0,0,,status sebagai menantu matrilokal ini
+Dialogue: 10,0:22:24.18,0:22:26.05,dialog,,0,0,0,,kau sembunyikan dengan baik.
+Dialogue: 10,0:22:26.82,0:22:28.22,dialog,,0,0,0,,Dengan begitu.
+Dialogue: 10,0:22:28.22,0:22:29.50,dialog,,0,0,0,,Keluarga Su kalian
+Dialogue: 10,0:22:29.50,0:22:31.97,dialog,,0,0,0,,pasti ada hubungan dengan Bandit.
+Dialogue: 10,0:22:32.22,0:22:33.86,dialog,,0,0,0,,Bawa pergi semuanya.
+Dialogue: 10,0:22:33.86,0:22:35.57,dialog,,0,0,0,,Interogasi setiap dari mereka.
+Dialogue: 10,0:22:36.22,0:22:36.80,dialog,,0,0,0,,Ayo jalan.
+Dialogue: 10,0:22:36.80,0:22:37.50,dialog,,0,0,0,,Ayo jalan.
+Dialogue: 10,0:22:37.50,0:22:38.61,dialog,,0,0,0,,Bos Su
+Dialogue: 10,0:22:38.62,0:22:39.57,dialog,,0,0,0,,maaf kelancangannya.
+Dialogue: 10,0:22:40.98,0:22:41.90,dialog,,0,0,0,,Tuan Pejabat, Tuan Pejabat.
+Dialogue: 10,0:22:41.90,0:22:42.88,dialog,,0,0,0,,Masalah ini pasti ada salah paham.
+Dialogue: 10,0:22:42.88,0:22:43.36,dialog,,0,0,0,,Tuan Muda Gu,
+Dialogue: 10,0:22:43.36,0:22:45.21,dialog,,0,0,0,,Keluarga Su kau sama sekali tidak\Nada hubungannya dengan hal ini.
+Dialogue: 10,0:22:45.78,0:22:46.61,dialog,,0,0,0,,Tuan Pejabat
+Dialogue: 10,0:22:48.74,0:22:50.02,dialog,,0,0,0,,masalah ini tidak berhubungan dengan Keluarga Su.
+Dialogue: 10,0:22:50.02,0:22:50.93,dialog,,0,0,0,,Tuan, mereka.
+Dialogue: 10,0:22:52.10,0:22:53.61,dialog,,0,0,0,,Memangnya kau yang memutuskan?
+Dialogue: 10,0:22:55.18,0:22:57.01,dialog,,0,0,0,,Pemerintah menangkap orang berdasarkan bukti.
+Dialogue: 10,0:22:57.50,0:22:58.61,dialog,,0,0,0,,Kau yang bilang seperti itu.
+Dialogue: 10,0:23:04.10,0:23:05.49,dialog,,0,0,0,,Apa yang kau bilang tadi benar.
+Dialogue: 10,0:23:06.90,0:23:08.97,dialog,,0,0,0,,Nona Su memang tidak mengerti diriku
+Dialogue: 10,0:23:10.38,0:23:11.65,dialog,,0,0,0,,karena kita berdua
+Dialogue: 10,0:23:13.46,0:23:14.93,dialog,,0,0,0,,baru kenalan semalam.
+Dialogue: 10,0:23:20.98,0:23:21.81,dialog,,0,0,0,,Ayo jalan.
+Dialogue: 10,0:23:28.42,0:23:29.73,dialog,,0,0,0,,Semuanya
+Dialogue: 10,0:23:31.90,0:23:32.97,dialog,,0,0,0,,sudah berakhir.
+Dialogue: 10,0:23:36.98,0:23:38.22,dialog,,0,0,0,,Aku adalah Ning Yi.
+Dialogue: 10,0:23:38.22,0:23:39.37,dialog,,0,0,0,,Ning Liheng.
+Dialogue: 10,0:23:39.38,0:23:41.02,dialog,,0,0,0,,Orang dunia gelap memberi gelar bandit
+Dialogue: 10,0:23:41.02,0:23:42.57,dialog,,0,0,0,,tangan berdarah membunuh orang.
+Dialogue: 10,0:23:43.34,0:23:44.57,dialog,,0,0,0,,Tidak masalah menjadi menantu matrilokal.
+Dialogue: 10,0:23:44.94,0:23:45.72,dialog,,0,0,0,,Kau lihat aku setiap hari
+Dialogue: 10,0:23:45.72,0:23:47.57,dialog,,0,0,0,,keluar minum teh dan main catur.
+Dialogue: 10,0:23:47.86,0:23:49.02,dialog,,0,0,0,,Xiao Chan hanya bertanggung jawab bayar tagihan.
+Dialogue: 10,0:23:49.02,0:23:50.53,dialog,,0,0,0,,Makanan dan tempat tinggal\Njuga pelayanannya lumayan.
+Dialogue: 10,0:23:51.98,0:23:53.14,dialog,,0,0,0,,Ingat tekan Follow.
+Dialogue: 10,0:23:53.14,0:23:54.49,dialog,,0,0,0,,Tekan tombol suka, beri koin dan simpan.

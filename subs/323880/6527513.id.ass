@@ -1,0 +1,293 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: Default - top,Noto Sans,30,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,10,10,10,1
+Style: bilibili,Noto Sans,70,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,4,3.5,1,2,96,96,65,1
+Style: bilibili top,Noto Sans,70,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,4,2,1,8,96,96,65,1
+Style: muse,Noto Sans,45,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,4,2,0.5,2,96,96,65,1
+Style: muse top,Noto Sans,45,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,2,0.5,8,96,96,65,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:03:43.07,0:03:45.99,tanda-5,signs,0,0,0,,{\fad(240,0)\fs99\shad0\pos(960,80)\c&H000000&}Pernikahan Kunang-kunang
+Dialogue: 0,0:03:46.01,0:03:50.62,tanda-6,signs,0,0,0,,{\bord0\fs80\shad0\c&HFEFEFE&\3c&H000000&\pos(1710,107)\b1}Cara Membunuh Pengganggu
+Dialogue: 0,0:10:24.97,0:10:29.19,tanda-5,signs,0,0,0,,{\fad(0,1100)\blur0\bord0\fs80\shad0\c&HFFFEFF&\3c&H000000&\pos(1680,435)}Pernikahan\NKunang-kunang
+Dialogue: 10,0:00:16.91,0:00:19.25,dialog,,0,0,0,,Nona Satoko, tolong hentikan!
+Dialogue: 10,0:00:20.04,0:00:21.71,dialog,,0,0,0,,Indraku aneh...
+Dialogue: 10,0:00:21.71,0:00:23.29,dialog,,0,0,0,,Aku sudah diberi obat?
+Dialogue: 10,0:00:23.29,0:00:25.76,dialog,,0,0,0,,Obat yang lumayan kuat...?
+Dialogue: 10,0:00:26.46,0:00:30.51,dialog,,0,0,0,,Ini bukan Nona Satoko,\Naku sedang berhalusinasi!
+Dialogue: 10,0:00:30.51,0:00:35.01,dialog,,0,0,0,,Pria itu ingin membuat lengah\Nuntuk membunuhku, ya?
+Dialogue: 10,0:00:36.22,0:00:38.64,dialog,,0,0,0,,Jangan pasrah, lepaskan dirimu!
+Dialogue: 10,0:00:44.48,0:00:46.03,dialog,,0,0,0,,Tidak bisa kulepas.
+Dialogue: 10,0:00:46.61,0:00:51.99,dialog,,0,0,0,,Yang membuatku melihat ilusi ini\Nadalah hasratku, ya.
+Dialogue: 10,0:00:54.03,0:00:57.50,dialog,,0,0,0,,Kalau kubiarkan diriku\Ntenggelam begitu saja...
+Dialogue: 10,0:01:41.46,0:01:43.17,dialog,,0,0,0,,Kau di sini, 'kan?
+Dialogue: 10,0:01:43.17,0:01:44.75,dialog,,0,0,0,,Ayo keluar.
+Dialogue: 10,0:02:05.27,0:02:07.19,dialog,,0,0,0,,Dasar bejat!
+Dialogue: 10,0:03:49.50,0:03:53.55,dialog,,0,0,0,,Sudah pakai obat sekuat itu tapi masih bisa\Nmempertahankan kesadaran.
+Dialogue: 10,0:03:53.55,0:03:55.30,dialog,,0,0,0,,Hebat juga.
+Dialogue: 10,0:03:55.63,0:03:57.59,dialog,,0,0,0,,Kau akan kubunuh.
+Dialogue: 10,0:03:57.59,0:04:01.60,dialog,,0,0,0,,Tidak akan kubiarkan melangkahkan kaki\Nke kediaman Keluarga Kirigaya.
+Dialogue: 10,0:04:01.89,0:04:03.31,dialog,,0,0,0,,Keluarga Kirigaya?
+Dialogue: 10,0:04:03.31,0:04:05.52,dialog,,0,0,0,,Aku tidak peduli sama itu.
+Dialogue: 10,0:04:05.52,0:04:09.10,dialog,,0,0,0,,Satoko akan tinggal selamanya\Ndi pulau ini bersamaku.
+Dialogue: 10,0:04:09.44,0:04:11.69,dialog,,0,0,0,,Cukup, diam sana.
+Dialogue: 10,0:04:12.02,0:04:14.53,dialog,,0,0,0,,Coba saja buat aku diam.
+Dialogue: 10,0:04:14.53,0:04:16.11,dialog,,0,0,0,,Kau ini pengawal, 'kan?
+Dialogue: 10,0:04:17.11,0:04:19.61,dialog,,0,0,0,,Cerewet sekali mulutmu.
+Dialogue: 10,0:04:20.11,0:04:22.41,dialog,,0,0,0,,Berarti kau tidak yakin pada kemampuanmu.
+Dialogue: 10,0:04:27.50,0:04:32.63,dialog,,0,0,0,,Kau sendiri ternyata banyak bicara,\Nkukira cuma pria galak dan pendiam.
+Dialogue: 10,0:04:32.92,0:04:37.05,dialog,,0,0,0,,Sejak awal aku langsung sadar\Nkalau kau ini pria tidak benar.
+Dialogue: 10,0:04:37.63,0:04:39.30,dialog,,0,0,0,,Mengoceh saja sana!
+Dialogue: 10,0:04:52.90,0:04:55.44,dialog,,0,0,0,,Pilih. Enyah dari hadapan Nona Satoko,
+Dialogue: 10,0:04:55.44,0:04:58.32,dialog,,0,0,0,,atau kucekik mati sekarang juga?!
+Dialogue: 10,0:04:58.94,0:05:03.70,dialog,,0,0,0,,Tidak akan pernah kulepas orang\Nyang sudah ada di cengkeramanku!
+Dialogue: 10,0:05:41.74,0:05:43.66,dialog,,0,0,0,,Lihat, kau lepas.
+Dialogue: 10,0:05:46.83,0:05:49.54,dialog,,0,0,0,,Hebat sekali bisa bergerak\Ndengan luka seperti itu.
+Dialogue: 10,0:05:50.12,0:05:53.90,dialog,,0,0,0,,Bisa-bisanya Nona Satoko\Ndiincar pria bermasalah.
+Dialogue: 10,0:05:53.92,0:05:56.59,dialog,,0,0,0,,Jangan sebut nama Satoko.
+Dialogue: 10,0:05:57.21,0:06:00.34,dialog,,0,0,0,,Aku memang berjanji tidak membunuh siapa pun.
+Dialogue: 10,0:06:00.34,0:06:02.84,dialog,,0,0,0,,Tapi kau pengecualian.
+Dialogue: 10,0:06:02.84,0:06:04.84,dialog,,0,0,0,,Akan kubunuh!
+Dialogue: 10,0:06:04.84,0:06:05.68,dialog,,0,0,0,,Hentikan!
+Dialogue: 10,0:06:08.22,0:06:10.72,dialog,,0,0,0,,Apa yang kalian lakukan?
+Dialogue: 10,0:06:10.72,0:06:12.31,dialog,,0,0,0,,Nona Satoko.
+Dialogue: 10,0:06:12.31,0:06:13.81,dialog,,0,0,0,,Kenapa jadi begini?
+Dialogue: 10,0:06:13.81,0:06:15.23,dialog,,0,0,0,,Coba jelaskan!
+Dialogue: 10,0:06:17.15,0:06:18.27,dialog,,0,0,0,,Tusuk konde?!
+Dialogue: 10,0:06:19.02,0:06:20.15,dialog,,0,0,0,,Parah sekali...
+Dialogue: 10,0:06:20.15,0:06:23.57,dialog,,0,0,0,,Tolong jangan dekat-dekat saya.
+Dialogue: 10,0:06:23.57,0:06:25.66,dialog,,0,0,0,,Obat yang diberikan pada saya\Nmasih berefek...
+Dialogue: 10,0:06:25.66,0:06:26.87,dialog,,0,0,0,,Obat?
+Dialogue: 10,0:06:26.87,0:06:28.33,dialog,,0,0,0,,Ulah siapa?
+Dialogue: 10,0:06:34.46,0:06:37.82,dialog,,0,0,0,,Satoko, lihat ini!\NLukaku terbuka lagi!
+Dialogue: 10,0:06:37.84,0:06:39.50,dialog,,0,0,0,,Sakit banget!
+Dialogue: 10,0:06:39.50,0:06:42.13,dialog,,0,0,0,,Katanya bisa kuputuskan\Nsetelah tiga hari?!
+Dialogue: 10,0:06:49.43,0:06:51.72,dialog,,0,0,0,,Iya, kok!\NAwalnya mau kutunggu, kok!
+Dialogue: 10,0:06:51.72,0:06:54.31,dialog,,0,0,0,,Tapi dia malah lengket banget padamu!
+Dialogue: 10,0:06:54.31,0:06:56.31,dialog,,0,0,0,,Mana bisa aku tahan melihatnya!
+Dialogue: 10,0:06:56.31,0:06:57.81,dialog,,0,0,0,,Makanya mau dibunuh?
+Dialogue: 10,0:06:57.81,0:06:59.02,dialog,,0,0,0,,Bukan, kok!
+Dialogue: 10,0:06:59.02,0:07:02.07,dialog,,0,0,0,,Mana mungkin kubunuh!\NAku tidak akan melanggar janjiku!
+Dialogue: 10,0:07:02.07,0:07:04.49,dialog,,0,0,0,,Bisa-bisanya bohong seperti itu.
+Dialogue: 10,0:07:04.49,0:07:06.66,dialog,,0,0,0,,Kau diam sana.
+Dialogue: 10,0:07:06.66,0:07:08.70,dialog,,0,0,0,,Ada apa sebenarnya?
+Dialogue: 10,0:07:08.70,0:07:09.95,dialog,,0,0,0,,Kenapa jadi begini?!
+Dialogue: 10,0:07:10.53,0:07:15.46,dialog,,0,0,0,,Satoko, ayo tinggal di pulau ini bersamaku.
+Dialogue: 10,0:07:15.46,0:07:18.46,dialog,,0,0,0,,Satoko juga mencintaiku, 'kan?
+Dialogue: 10,0:07:18.46,0:07:22.75,dialog,,0,0,0,,Aku tidak ingin menyerahkan Satoko\Npada orang seperti ini.
+Dialogue: 10,0:07:23.42,0:07:28.76,dialog,,0,0,0,,Memikirkannya saja membuat darah\Ndi sekujur tubuhku serasa mendidih.
+Dialogue: 10,0:07:29.89,0:07:35.60,dialog,,0,0,0,,Mulai sekarang aku akan terus\Ndi samping Satoko dan melindungimu.
+Dialogue: 10,0:07:38.10,0:07:39.19,dialog,,0,0,0,,Kotaro!
+Dialogue: 10,0:07:39.19,0:07:39.94,dialog,,0,0,0,,Gawat.
+Dialogue: 10,0:07:40.27,0:07:42.07,dialog,,0,0,0,,Harus cepat diobati!
+Dialogue: 10,0:07:42.07,0:07:43.94,dialog,,0,0,0,,Kenapa malah menolong dia?
+Dialogue: 10,0:07:43.94,0:07:44.82,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:07:44.82,0:07:47.86,dialog,,0,0,0,,Asal ada aku,\Ntidak butuh siapa-siapa lagi, 'kan?
+Dialogue: 10,0:07:47.86,0:07:52.24,dialog,,0,0,0,,Jangan pegang orang lain,\Njangan bicara ke orang selain diriku.
+Dialogue: 10,0:07:52.24,0:07:55.16,dialog,,0,0,0,,Mau marah, mau manja, mau bergantung.
+Dialogue: 10,0:07:55.16,0:07:57.71,dialog,,0,0,0,,Serahkan semuanya padaku.
+Dialogue: 10,0:08:00.13,0:08:04.00,dialog,,0,0,0,,Konpeito juga ada\Nyang jual di pulau ini, kok.
+Dialogue: 10,0:08:04.00,0:08:05.76,dialog,,0,0,0,,Kenapa bisa dia pegang?
+Dialogue: 10,0:08:05.76,0:08:08.01,dialog,,0,0,0,,Seharusnya kusimpan di sebelah bantalku...
+Dialogue: 10,0:08:15.47,0:08:18.60,dialog,,0,0,0,,Kemarilah, Satoko.
+Dialogue: 10,0:08:19.90,0:08:22.15,dialog,,0,0,0,,Biar kubelikan lagi.
+Dialogue: 10,0:08:28.95,0:08:30.16,dialog,,0,0,0,,Kotaro!
+Dialogue: 10,0:08:30.16,0:08:32.62,dialog,,0,0,0,,Dia sudah kamu racuni dengan apa?!
+Dialogue: 10,0:08:32.62,0:08:36.70,dialog,,0,0,0,,Dia pengawal keluarga Satoko, 'kan?
+Dialogue: 10,0:08:36.70,0:08:39.12,dialog,,0,0,0,,Lemah sekali, tidak berguna.
+Dialogue: 10,0:08:39.12,0:08:40.87,dialog,,0,0,0,,Lebih baik aku saja.
+Dialogue: 10,0:08:41.63,0:08:43.54,dialog,,0,0,0,,Kenapa bisa tahu itu...
+Dialogue: 10,0:08:43.54,0:08:45.75,dialog,,0,0,0,,Semuanya dia yang salah.
+Dialogue: 10,0:08:47.05,0:08:49.26,dialog,,0,0,0,,Aku tidak salah.
+Dialogue: 10,0:08:49.26,0:08:51.89,dialog,,0,0,0,,Ini bukan Tuan Shinpei yang biasanya.
+Dialogue: 10,0:08:51.89,0:08:53.68,dialog,,0,0,0,,Gelagatnya aneh.
+Dialogue: 10,0:08:53.68,0:08:55.93,dialog,,0,0,0,,Dengarkan ceritaku dulu!
+Dialogue: 10,0:08:56.56,0:08:57.98,dialog,,0,0,0,,Sudah kuputuskan.
+Dialogue: 10,0:08:57.98,0:09:00.69,dialog,,0,0,0,,Ayo segera bangun rumah.
+Dialogue: 10,0:09:01.23,0:09:07.19,dialog,,0,0,0,,Biar tidak bertemu orang aneh,\Nkita bangun di pelosok gunung yang sepi.
+Dialogue: 10,0:09:07.61,0:09:11.32,dialog,,0,0,0,,Kita akan terus berdua sampai mati.
+Dialogue: 10,0:09:13.70,0:09:15.08,dialog,,0,0,0,,Suaraku...
+Dialogue: 10,0:09:17.54,0:09:19.66,dialog,,0,0,0,,Tidak dia dengar...
+Dialogue: 10,0:09:21.16,0:09:22.37,dialog,,0,0,0,,Seram.
+Dialogue: 10,0:09:28.96,0:09:30.01,dialog,,0,0,0,,Kenapa?
+Dialogue: 10,0:09:36.01,0:09:39.52,dialog,,0,0,0,,A-Apa yang sebenarnya\Nterjadi di sini?!
+Dialogue: 10,0:09:45.90,0:09:47.94,dialog,,0,0,0,,Tu-Tuan Ogawa!
+Dialogue: 10,0:09:47.94,0:09:50.69,dialog,,0,0,0,,Bu Tamaki, tolong dia!
+Dialogue: 10,0:09:50.69,0:09:52.53,dialog,,0,0,0,,Dia sepertinya diracun!
+Dialogue: 10,0:09:52.53,0:09:54.45,dialog,,0,0,0,,Racun?
+Dialogue: 10,0:09:55.24,0:09:57.87,dialog,,0,0,0,,Dari bagaimana dia kesakitan,\Nsepertinya bukan.
+Dialogue: 10,0:09:57.87,0:10:00.62,dialog,,0,0,0,,Pasti obat halusinasi seperti perangsang\Natau semacamnya.
+Dialogue: 10,0:10:00.62,0:10:02.16,dialog,,0,0,0,,Obat perangsang?
+Dialogue: 10,0:10:02.16,0:10:04.12,dialog,,0,0,0,,Pria itu.
+Dialogue: 10,0:10:04.12,0:10:08.46,dialog,,0,0,0,,Sudah lama aku tidak lihat dia\Nhilang ketenangan seperti itu.
+Dialogue: 10,0:10:08.46,0:10:11.09,dialog,,0,0,0,,Bahaya kalau sudah seperti itu,\Njangan didekati.
+Dialogue: 10,0:10:11.09,0:10:13.97,dialog,,0,0,0,,Ta-Tapi, lukanya terbuka lagi!
+Dialogue: 10,0:10:13.97,0:10:16.60,dialog,,0,0,0,,Biarkan saja orang seperti dia.
+Dialogue: 10,0:10:16.60,0:10:20.47,dialog,,0,0,0,,Toh juga bukan tipe orang\Nyang akan hidup panjang.
+Dialogue: 10,0:10:31.61,0:10:33.32,dialog,,0,0,0,,Ke mana perginya?
+Dialogue: 10,0:10:39.99,0:10:42.33,dialog,,0,0,0,,Tuan Shinpei...
+Dialogue: 10,0:10:48.13,0:10:51.51,dialog,,0,0,0,,Mimpi Anda menikah demi\Nkejayaan Keluarga Kirigaya,
+Dialogue: 10,0:10:51.51,0:10:53.51,dialog,,0,0,0,,apakah sekarang pun belum berubah?
+Dialogue: 10,0:10:57.93,0:11:01.26,dialog,,0,0,0,,Masih tidak berubah.\NTidak akan.
+Dialogue: 10,0:11:02.68,0:11:05.10,dialog,,0,0,0,,Menikah adalah segalanya bagiku.
+Dialogue: 10,0:11:05.85,0:11:09.15,dialog,,0,0,0,,Nyawa ini ada demi keluargaku.
+Dialogue: 10,0:11:10.40,0:11:11.44,dialog,,0,0,0,,Meski begitu...
+Dialogue: 10,0:11:16.91,0:11:19.24,dialog,,0,0,0,,Meski begitu, kenapa diriku...
+Dialogue: 10,0:11:19.74,0:11:23.33,dialog,,0,0,0,,Selalu bertindak yang menggerus nyawaku?
+Dialogue: 10,0:11:23.33,0:11:25.25,dialog,,0,0,0,,Kenapa aku sampai...
+Dialogue: 10,0:11:25.62,0:11:28.33,dialog,,0,0,0,,mati-matian mencari orang itu?
+Dialogue: 10,0:11:44.89,0:11:48.56,dialog,,0,0,0,,Tuan Shinpei, ayo kembali!\NPendarahanmu harus dihentikan!
+Dialogue: 10,0:11:57.57,0:12:01.16,dialog,,0,0,0,,Meski terpeleset dan jatuh,\Ntidak akan kutolong, lo.
+Dialogue: 10,0:12:01.62,0:12:04.33,dialog,,0,0,0,,Aku sudah tidak peduli lagi.
+Dialogue: 10,0:12:04.33,0:12:07.08,dialog,,0,0,0,,Tidak peduli lagi?
+Dialogue: 10,0:12:07.66,0:12:09.33,dialog,,0,0,0,,Kamu ini kenapa?
+Dialogue: 10,0:12:09.33,0:12:11.59,dialog,,0,0,0,,Sampai melakukan hal seperti itu!
+Dialogue: 10,0:12:12.21,0:12:16.09,dialog,,0,0,0,,Kalau terlalu dekat,\Nbisa jadi nanti kubunuh.
+Dialogue: 10,0:12:17.88,0:12:21.01,dialog,,0,0,0,,Wanita sekalipun tidak akan ragu kubunuh.
+Dialogue: 10,0:12:25.02,0:12:27.27,dialog,,0,0,0,,Kenapa bisa bilang begitu?!
+Dialogue: 10,0:12:27.27,0:12:29.39,dialog,,0,0,0,,Beri tahu aku kenapa kamu marah!
+Dialogue: 10,0:12:31.23,0:12:33.15,dialog,,0,0,0,,Sama sekali berbeda.
+Dialogue: 10,0:12:35.48,0:12:38.15,dialog,,0,0,0,,Tidak pernah tertawa seperti itu padaku.
+Dialogue: 10,0:12:38.82,0:12:40.78,dialog,,0,0,0,,Selalu waspada padaku.
+Dialogue: 10,0:12:42.24,0:12:44.70,dialog,,0,0,0,,Dia dipanggil pakai nama.
+Dialogue: 10,0:12:44.70,0:12:47.75,dialog,,0,0,0,,Tapi aku dipanggil "Tuan Shinpei".
+Dialogue: 10,0:12:48.21,0:12:52.54,dialog,,0,0,0,,Sampai memakaikan haori\Ndan menggenggam tangan.
+Dialogue: 10,0:12:53.42,0:12:56.00,dialog,,0,0,0,,Cuma karena itu?
+Dialogue: 10,0:12:56.00,0:13:00.43,dialog,,0,0,0,,Waktu diajak pulang,\Nsama sekali tidak menolak.
+Dialogue: 10,0:13:03.55,0:13:04.93,dialog,,0,0,0,,Bukan.
+Dialogue: 10,0:13:05.31,0:13:09.43,dialog,,0,0,0,,Bagi dia, itu semua bukan "cuma".
+Dialogue: 10,0:13:09.43,0:13:13.73,dialog,,0,0,0,,Hubungan kami hanya ada di pulau ini.
+Dialogue: 10,0:13:14.15,0:13:17.32,dialog,,0,0,0,,Aku selalu berdalih tidak bisa menikahinya.
+Dialogue: 10,0:13:17.32,0:13:19.44,dialog,,0,0,0,,Karena tidak bisa menjanjikan apa-apa.
+Dialogue: 10,0:13:20.82,0:13:23.07,dialog,,0,0,0,,Itu membuatnya cemas.
+Dialogue: 10,0:13:34.71,0:13:37.13,dialog,,0,0,0,,Rasanya makin sakit.
+Dialogue: 10,0:13:37.13,0:13:40.22,dialog,,0,0,0,,Tubuh ini tidak akan bertahan selama itu.
+Dialogue: 10,0:13:40.80,0:13:44.72,dialog,,0,0,0,,Meski begitu, tujuanku tidak akan berubah.
+Dialogue: 10,0:13:44.72,0:13:49.18,dialog,,0,0,0,,Ke depannya aku akan terus\Nmenyakiti orang ini.
+Dialogue: 10,0:13:50.56,0:13:55.15,dialog,,0,0,0,,Kalau begitu, bukankah lebih baik\Nkalau dilepaskan di sini...
+Dialogue: 10,0:13:55.69,0:13:58.94,dialog,,0,0,0,,Apa dirimu tidak akan tersakiti lagi?
+Dialogue: 10,0:13:59.69,0:14:03.57,dialog,,0,0,0,,Apa aku juga akan bisa jadi lega?
+Dialogue: 10,0:14:28.47,0:14:30.35,dialog,,0,0,0,,Aku sudah muak.
+Dialogue: 10,0:14:39.32,0:14:40.48,dialog,,0,0,0,,Lepaskan.
+Dialogue: 10,0:14:40.48,0:14:41.90,dialog,,0,0,0,,Tidak mau!
+Dialogue: 10,0:14:42.74,0:14:43.99,dialog,,0,0,0,,Cukup.
+Dialogue: 10,0:14:44.74,0:14:47.74,dialog,,0,0,0,,Perasaan kacau ini terus membuat hatiku perih.
+Dialogue: 10,0:14:47.74,0:14:49.03,dialog,,0,0,0,,Masa bodoh!
+Dialogue: 10,0:14:50.37,0:14:53.54,dialog,,0,0,0,,Bukannya aku menakutkan?
+Dialogue: 10,0:14:53.54,0:14:55.67,dialog,,0,0,0,,Memang menakutkan.
+Dialogue: 10,0:14:55.96,0:14:56.79,dialog,,0,0,0,,Meski begitu!
+Dialogue: 10,0:14:57.21,0:15:03.30,dialog,,0,0,0,,Aku lebih takut saat merasa\Nkamu sudah menjauh!
+Dialogue: 10,0:15:04.01,0:15:08.05,dialog,,0,0,0,,Tapi kamu mau meninggalkanku, 'kan?
+Dialogue: 10,0:15:09.47,0:15:12.97,dialog,,0,0,0,,Aku tidak ingin terpisah dari dirimu!
+Dialogue: 10,0:15:15.23,0:15:19.98,dialog,,0,0,0,,Aku harus pulang ke rumah,\Naku tahu itu tidak bisa dihindari.
+Dialogue: 10,0:15:20.90,0:15:23.07,dialog,,0,0,0,,Tapi, kalau harus berpisah sekarang juga...
+Dialogue: 10,0:15:23.90,0:15:25.65,dialog,,0,0,0,,Tidak terpikirkan olehku!
+Dialogue: 10,0:15:25.65,0:15:30.91,dialog,,0,0,0,,Aku masih belum menyerah pada\Npilihan untuk bisa bersama dirimu!
+Dialogue: 10,0:15:30.91,0:15:32.66,dialog,,0,0,0,,Demi itu...
+Dialogue: 10,0:15:33.08,0:15:34.62,dialog,,0,0,0,,Makanya aku ingin...
+Dialogue: 10,0:15:35.62,0:15:38.67,dialog,,0,0,0,,Memikirkan harus bagaimana\Ndalam tiga hari ini!
+Dialogue: 10,0:15:39.21,0:15:41.71,dialog,,0,0,0,,Jangan buru-buru ambil keputusan dan menyerah!
+Dialogue: 10,0:15:41.71,0:15:43.76,dialog,,0,0,0,,Kamu juga bantu pikir sesuatu, dong!
+Dialogue: 10,0:15:45.59,0:15:47.93,dialog,,0,0,0,,Satoko, darahmu...
+Dialogue: 10,0:15:50.51,0:15:52.60,dialog,,0,0,0,,Bukan itu yang penting sekarang!
+Dialogue: 10,0:15:52.60,0:15:55.77,dialog,,0,0,0,,Tidak akan kulepas sampai\Nmau kembali bersamaku!
+Dialogue: 10,0:15:57.64,0:16:00.44,dialog,,0,0,0,,Tidak mau berpisah denganku?
+Dialogue: 10,0:16:00.44,0:16:02.52,dialog,,0,0,0,,Itu yang kubilang, 'kan?!
+Dialogue: 10,0:16:02.94,0:16:05.94,dialog,,0,0,0,,Kalau cemas, tolong sampaikan dengan benar.
+Dialogue: 10,0:16:05.94,0:16:10.53,dialog,,0,0,0,,Pokoknya, aku tidak akan tiba-tiba\Nmenghilang dari hadapanmu!
+Dialogue: 10,0:16:21.79,0:16:23.00,dialog,,0,0,0,,Satoko.
+Dialogue: 10,0:16:23.75,0:16:24.71,dialog,,0,0,0,,Maaf.
+Dialogue: 10,0:16:27.09,0:16:28.63,dialog,,0,0,0,,Aku minta maaf.
+Dialogue: 10,0:16:38.44,0:16:39.48,dialog,,0,0,0,,Sakit...
+Dialogue: 10,0:16:45.07,0:16:48.32,dialog,,0,0,0,,Tuan Shinpei, ayo pulang.
+Dialogue: 10,0:16:48.32,0:16:49.99,dialog,,0,0,0,,Sebentar lagi.
+Dialogue: 10,0:16:50.53,0:16:55.29,dialog,,0,0,0,,Harus segera pulang,\Ndia sudah banyak berdarah.
+Dialogue: 10,0:16:56.20,0:16:57.25,dialog,,0,0,0,,Tapi...
+Dialogue: 10,0:16:58.04,0:16:59.71,dialog,,0,0,0,,Aku tidak bisa menolak.
+Dialogue: 10,0:17:01.75,0:17:04.92,dialog,,0,0,0,,Kenapa rasanya bisa setenang ini?
+Dialogue: 10,0:17:09.76,0:17:11.55,dialog,,0,0,0,,Ja-Jangan!
+Dialogue: 10,0:17:11.55,0:17:13.22,dialog,,0,0,0,,Kamu bukan tidak mau?
+Dialogue: 10,0:17:13.22,0:17:15.64,dialog,,0,0,0,,A-Aku tidak mau!
+Dialogue: 10,0:17:15.64,0:17:17.89,dialog,,0,0,0,,Lagi pula, aku habis muntah darah...
+Dialogue: 10,0:17:17.89,0:17:19.48,dialog,,0,0,0,,Jangan malah dijilat!
+Dialogue: 10,0:17:19.48,0:17:22.52,dialog,,0,0,0,,Padahal dia boleh menggenggam tanganmu.
+Dialogue: 10,0:17:22.52,0:17:24.65,dialog,,0,0,0,,Kamu singgung itu pun...
+Dialogue: 10,0:17:33.78,0:17:35.66,dialog,,0,0,0,,Asal bukan di bibir, boleh?
+Dialogue: 10,0:17:41.75,0:17:43.42,dialog,,0,0,0,,A-Anu, Tuan Shinpei...
+Dialogue: 10,0:17:43.42,0:17:44.92,dialog,,0,0,0,,Ramping.
+Dialogue: 10,0:17:44.92,0:17:46.67,dialog,,0,0,0,,Lembut.
+Dialogue: 10,0:17:46.67,0:17:48.92,dialog,,0,0,0,,He-Hei!
+Dialogue: 10,0:17:48.92,0:17:52.01,dialog,,0,0,0,,Aku tenang karena Satoko terasa ada di sini.
+Dialogue: 10,0:17:56.81,0:17:57.81,dialog,,0,0,0,,Sekarang juga...
+Dialogue: 10,0:17:58.43,0:18:00.73,dialog,,0,0,0,,Ingin kurasakan kalau kamu milikku.
+Dialogue: 10,0:18:02.06,0:18:03.73,dialog,,0,0,0,,Tuan Shinpei...
+Dialogue: 10,0:18:03.73,0:18:05.06,dialog,,0,0,0,,Kalau kulepas sekali saja
+Dialogue: 10,0:18:05.81,0:18:07.86,dialog,,0,0,0,,rasanya tidak akan kembali lagi.
+Dialogue: 10,0:18:20.41,0:18:21.50,dialog,,0,0,0,,Maaf!
+Dialogue: 10,0:18:21.50,0:18:22.41,dialog,,0,0,0,,Seram, ya?
+Dialogue: 10,0:18:22.41,0:18:23.58,dialog,,0,0,0,,Bu-Bukan!
+Dialogue: 10,0:18:23.58,0:18:28.09,dialog,,0,0,0,,Maaf, aku tidak tahu\Nharus memasang wajah seperti apa.
+Dialogue: 10,0:18:29.00,0:18:31.09,dialog,,0,0,0,,Kamu tidak menolak?
+Dialogue: 10,0:18:31.84,0:18:36.09,dialog,,0,0,0,,Kamu bisa merasakannya\Ndengan bersentuhan kulit, 'kan?
+Dialogue: 10,0:18:36.09,0:18:41.10,dialog,,0,0,0,,Aku ingin kamu tenang\Ndengan merasakan kalau aku di sini.
+Dialogue: 10,0:18:43.35,0:18:44.81,dialog,,0,0,0,,Bukan!
+Dialogue: 10,0:18:44.81,0:18:46.77,dialog,,0,0,0,,Aku senang tapi juga tidak senang!
+Dialogue: 10,0:18:46.77,0:18:49.61,dialog,,0,0,0,,Aku ingin yang lebih jauh lagi!
+Dialogue: 10,0:18:49.61,0:18:51.99,dialog,,0,0,0,,Tapi sepertinya itu tidak sampai ke Satoko.
+Dialogue: 10,0:18:51.99,0:18:54.36,dialog,,0,0,0,,Tapi aku tidak mau dibenci\Nkarena main paksa!
+Dialogue: 10,0:18:54.36,0:18:57.62,dialog,,0,0,0,,Aku tidak ingin dibenci sama Satoko!
+Dialogue: 10,0:18:58.03,0:19:01.45,dialog,,0,0,0,,Aku juga jadi tenang.
+Dialogue: 10,0:19:02.54,0:19:06.88,dialog,,0,0,0,,Suhu tubuhmu,\Nterasa kalau kamu masih hidup.
+Dialogue: 10,0:19:11.67,0:19:13.42,dialog,,0,0,0,,Nona Satoko!
+Dialogue: 10,0:19:14.30,0:19:15.97,dialog,,0,0,0,,Kotaro?!
+Dialogue: 10,0:19:16.80,0:19:18.14,dialog,,0,0,0,,Berengsek!
+Dialogue: 10,0:19:23.60,0:19:24.85,dialog,,0,0,0,,Ya ampun!
+Dialogue: 10,0:19:25.19,0:19:28.52,dialog,,0,0,0,,Hei, Kotaro!
+Dialogue: 10,0:19:29.98,0:19:34.53,dialog,,0,0,0,,Intinya, aku cuma ke sini\Nuntuk mencari Tuan Shinpei,
+Dialogue: 10,0:19:34.53,0:19:36.53,dialog,,0,0,0,,bukan karena diculik dan dibawa ke sini.
+Dialogue: 10,0:19:39.91,0:19:41.28,dialog,,0,0,0,,Nona Satoko.
+Dialogue: 10,0:19:41.28,0:19:44.70,dialog,,0,0,0,,Apa alasan Anda membiarkan dia tetap hidup?
+Dialogue: 10,0:19:47.92,0:19:49.08,dialog,,0,0,0,,Aku minta maaf.
+Dialogue: 10,0:19:49.83,0:19:53.50,dialog,,0,0,0,,Maaf, aku sudah melakukan\Nsesuatu yang sangat bejat.
+Dialogue: 10,0:19:53.50,0:19:55.09,dialog,,0,0,0,,Apa niatmu?
+Dialogue: 10,0:19:55.09,0:19:58.59,dialog,,0,0,0,,Aku juga punya tanggung jawab soal ini.
+Dialogue: 10,0:19:58.59,0:19:59.72,dialog,,0,0,0,,Maaf.
+Dialogue: 10,0:19:59.72,0:20:02.18,dialog,,0,0,0,,Kenapa Nona Satoko malah minta maaf?
+Dialogue: 10,0:20:02.18,0:20:08.06,dialog,,0,0,0,,Pada dasarnya dia sudah kubuat cemas\Nkarena penjelasanku yang kurang.
+Dialogue: 10,0:20:08.06,0:20:11.69,dialog,,0,0,0,,Tolong kalian jangan berkelahi\Ndan saling menyakiti lagi.
+Dialogue: 10,0:20:13.98,0:20:17.65,dialog,,0,0,0,,Kalau Anda bilang begitu,\Nsaya juga punya kesalahan.
+Dialogue: 10,0:20:18.57,0:20:21.37,dialog,,0,0,0,,Tapi kau tidak akan kumaafkan.
+Dialogue: 10,0:20:21.37,0:20:25.62,dialog,,0,0,0,,Kalau nanti ada gerak-gerik aneh sedikit saja,\Nakan langsung kubunuh.
+Dialogue: 10,0:20:27.29,0:20:28.87,dialog,,0,0,0,,Terima kasih, Kotaro!
+Dialogue: 10,0:20:33.88,0:20:36.51,dialog,,0,0,0,,Ya sudah, ayo segera kembali ke Isekichi.
+Dialogue: 10,0:20:36.51,0:20:38.93,dialog,,0,0,0,,Luka kalian berdua harus diobati.
+Dialogue: 10,0:20:38.93,0:20:40.89,dialog,,0,0,0,,Maaf, ya.
+Dialogue: 10,0:20:40.89,0:20:43.18,dialog,,0,0,0,,Lukamu tidak apa-apa?
+Dialogue: 10,0:20:43.18,0:20:45.89,dialog,,0,0,0,,Hentikan permintaan maaf basa-basimu itu.
+Dialogue: 10,0:20:45.89,0:20:49.44,dialog,,0,0,0,,Daripada itu, katakan sejujurnya.
+Dialogue: 10,0:20:50.06,0:20:53.44,dialog,,0,0,0,,Apa yang kau lakukan pada Nona Satoko\Nsampai aku datang?
+Dialogue: 10,0:20:53.86,0:20:55.40,dialog,,0,0,0,,Tidak ada, kok.
+Dialogue: 10,0:20:55.40,0:20:57.07,dialog,,0,0,0,,Cuma bicara.
+Dialogue: 10,0:20:57.07,0:20:58.44,dialog,,0,0,0,,Cuma bicara?
+Dialogue: 10,0:20:58.99,0:21:01.70,dialog,,0,0,0,,Syukurlah bisa kupastikan.
+Dialogue: 10,0:21:01.70,0:21:05.41,dialog,,0,0,0,,Ternyata aku sama sekali tidak perlu cemas.
+Dialogue: 10,0:21:07.58,0:21:10.96,dialog,,0,0,0,,Memang mustahil bisa langsung akrab.
+Dialogue: 10,0:21:10.96,0:21:13.63,dialog,,0,0,0,,Tapi untunglah mereka bisa tenang.
+Dialogue: 10,0:21:14.00,0:21:16.75,dialog,,0,0,0,,Sempat kukira akan jadi apa nanti.
+Dialogue: 10,0:21:17.46,0:21:20.34,dialog,,0,0,0,,Semoga bisa tetap damai seperti ini.

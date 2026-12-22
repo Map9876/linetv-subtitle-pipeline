@@ -1,0 +1,471 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:53.36,0:00:59.58,5-normal,,0,0,0,,{\fs100\fad(180,0)\bord0\b1\3c&HC05445&\c&H020202&\pos(960,188)}The World's {\c&H0300F0&}Strongest Witch
+Dialogue: 0,0:01:54.17,0:01:59.14,4-normal,,0,0,0,,{\fad(400,450)\bord2\shad2\fs80\c&H040800&\3c&HFFFFFF&\b1\pos(1071,775)}Episode 5:\NI Tried Quitting Being the {\c&H074CE6&}Savior!
+Dialogue: 0,0:05:36.81,0:05:42.82,5-normal,,0,0,0,,{\fs80\bord0\b1\3c&HFFFFFF&\c&HF9D3AA&\pos(576.666,175.714)}Prohibited Activities
+Dialogue: 0,0:05:36.81,0:05:42.82,4-normal,,0,0,0,,{\fs70\bord0\b1\3c&HFFFFFF&\c&HC2C2C2&\pos(1015,365.2)}Defamation and Harassment\NCheat-Related Comments and Cheat Sales
+Comment: 0,0:05:36.81,0:05:42.82,5-normal,,0,0,0,,{\fs70\bord2\b1\3c&HFFFFFF&\c&HC4C4C4&\pos(1439.333,391.333)}Cheat-Related Comments and Cheat Sales
+Dialogue: 0,0:05:54.33,0:05:57.21,5-normal,,0,0,0,,{\fs90\bord0\b1\3c&HFFFFFF&\c&H7E7E7E&\pos(1397.733,349.2)\frz10.9}LOL
+Dialogue: 0,0:05:57.21,0:05:59.21,5-normal,,0,0,0,,{\fs85\bord3\fad(100,0)\b1\3c&HFFFFFF&\c&H101526&\pos(975.333,301.556)}Grass
+Comment: 0,0:05:59.21,0:06:04.29,5-normal,,0,0,0,,{\fs100\bord9\b1\3c&HFFFFFF&\c&H7B00ED&\pos(964.667,74)}LOL
+Dialogue: 0,0:06:04.17,0:06:05.55,6-normal,,0,0,0,,{\bord5\fs99\shad0\c&H0200E8&\pos(818,540)\3c&H000000&\b1}Grass Meadow
+Dialogue: 0,0:06:05.26,0:06:09.84,tanda-5,signs,0,0,0,,{\fad(270,0)\bord5\fs99\shad0\c&H3DFC39&\pos(960,88)}Grass All Around
+Dialogue: 0,0:06:06.76,0:06:09.84,tanda-5,signs,0,0,0,,{\fad(270,0)\bord5\fs99\shad0\c&H3DFC39&\pos(960,496)}Roll in Grass
+Dialogue: 0,0:06:40.90,0:06:42.27,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Savior...
+Dialogue: 0,0:06:42.27,0:06:45.94,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- She could've stayed here forever...
+Dialogue: 0,0:09:20.49,0:09:25.25,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(960,799)\3c&HC35A50&\c&HFFFFFF&}She couldn't escape from Lorna Hermit!
+Dialogue: 0,0:11:11.19,0:11:13.44,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(960,799)\3c&HC35A50&\c&HFFFFFF&}Lorna's Affection for Elmina has reached its max level!
+Dialogue: 0,0:11:16.19,0:11:19.11,tanda-4,signs,0,0,0,,{\fad(0,0)\bord4\fs85\shad0\pos(474,705)\3c&HC35A50&\c&HFFFFFF&}The Queen's Heart Crown was returned\Nby Elmina with a polite refusal!
+Dialogue: 0,0:12:16.17,0:12:20.05,tanda-4,signs,0,0,0,,{\fad(0,0)\bord4\fs85\shad0\pos(533,705)\3c&HC35A50&\c&HFFFFFF&}Elmina's involvement with Lorna\Nwill still continue from now on...
+Dialogue: 0,0:14:22.17,0:14:24.30,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(960,799)\3c&HC35A50&\c&HFFFFFF&}Guugelhate
+Dialogue: 0,0:17:28.02,0:17:31.07,4-normal,,0,0,0,,{\fs80\an7\bord3\b1\c&H030001&\3c&HF6F6F6&\pos(42,40)}Map: Old Church of the Twilight
+Dialogue: 0,0:17:28.02,0:17:31.07,4-normal,,0,0,0,,{\fs65\an7\bord3\b1\c&H030001&\3c&HF6F6F6&\pos(42,105)}A rest stop found at the center\Nof the Electro Thundermarsh.\NKnown mostly for\Nthe Twilight Dragon Cult cutscene. that plays upon reaching the location.\NOther than that,\Nthere's nothing to be found here.
+Dialogue: 0,0:17:50.04,0:17:53.01,tanda-5,signs,0,0,0,,{\fad(450,0)\bord2.5\fs80\shad0\move(168,126,162,74,29,2949)\c&HE9F0C6&\3c&H3A4251&}Squish
+Dialogue: 0,0:17:51.84,0:17:53.01,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(960,799)\3c&HC35A50&\c&HFFFFFF&}Lorna defeated the Bolt Lion!
+Dialogue: 0,0:17:56.09,0:17:59.39,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(960,799)\3c&HC35A50&\c&HFFFFFF&}Also, Lorna had no concept of the seat of honor!
+Dialogue: 0,0:21:55.66,0:21:58.17,tanda-5,signs,0,0,0,,{\bord3\fs80\shad0\pos(365,562)\3c&HB560E9&}Luka
+Dialogue: 0,0:21:55.66,0:21:58.17,tanda-4,signs,0,0,0,,{\fs75\bord3\shad0\3c&HFFFFFF&\c&H000000&\pos(274,860)}Hey, where are you touching?
+Dialogue: 0,0:22:01.46,0:22:06.13,tanda-5,signs,0,0,0,,{\bord3\fs80\shad0\pos(365,562)\3c&HB560E9&}Luka
+Dialogue: 0,0:22:01.46,0:22:06.13,tanda-4,signs,0,0,0,,{\fs75\bord3\shad0\3c&HFFFFFF&\c&H000000&\pos(274,860)}Don't {\c&HFB4BE4&}train {\c&H000000&}me down there too, Big Brother!
+Dialogue: 0,0:00:02.41,0:00:03.46,dialogue,,0,0,0,,And there you have it.
+Dialogue: 0,0:00:03.46,0:00:08.75,dialogue,,0,0,0,,Miss Zariche was plotting\Nto enslave people all over the world
+Dialogue: 0,0:00:08.75,0:00:12.69,dialogue,,0,0,0,,using the enchanted pollen of\Na monster called the Queen's Heart Rose.
+Dialogue: 0,0:00:14.05,0:00:18.47,dialogue,,0,0,0,,But since I've defeated and\Narrested her, the case is solved.
+Dialogue: 0,0:00:18.47,0:00:20.02,dialogue,,0,0,0,,Please don't kill me...
+Dialogue: 0,0:00:20.02,0:00:22.77,dialogue,,0,0,0,,Things are progressing too fast,\NI can't follow...
+Dialogue: 0,0:00:24.77,0:00:26.44,dialogue,,0,0,0,,♪A cute hairstyle (Cute)♪
+Dialogue: 0,0:00:26.44,0:00:27.81,dialogue,,0,0,0,,♪Tell me, oh God (God)♪
+Dialogue: 0,0:00:27.81,0:00:29.65,dialogue,,0,0,0,,♪No matter how much I dig or ignore,\Nit keeps coming♪
+Dialogue: 0,0:00:29.65,0:00:31.15,dialogue,,0,0,0,,♪We are the Internet (Net)♪
+Dialogue: 0,0:00:31.15,0:00:32.74,dialogue,,0,0,0,,♪Freaky at efficiency (Meat's so juicy)♪
+Dialogue: 0,0:00:32.74,0:00:34.15,dialogue,,0,0,0,,♪Baby tooth's falling out\N(Ow-wow-wow!)♪
+Dialogue: 0,0:00:34.15,0:00:37.49,dialogue,,0,0,0,,♪Wanna see something\Nunedited like magic? Oh-so-cute!♪
+Dialogue: 0,0:00:37.49,0:00:40.58,dialogue,,0,0,0,,♪I'm the strongest, it's my turn (Turn)♪
+Dialogue: 0,0:00:40.58,0:00:43.62,dialogue,,0,0,0,,♪Too much power and I'll get a ban? (Ban)♪
+Dialogue: 0,0:00:43.62,0:00:46.88,dialogue,,0,0,0,,♪It might be a cheat, but this is reality♪
+Dialogue: 0,0:00:46.88,0:00:49.34,dialogue,,0,0,0,,♪Let's treat each other with\Nmore love and care, 'kay?♪
+Dialogue: 0,0:00:49.34,0:00:52.67,dialogue,,0,0,0,,♪Stand up! Bow! Sit down!♪
+Dialogue: 0,0:00:59.60,0:01:02.77,dialogue,,0,0,0,,♪There's no one below me, anyway♪
+Dialogue: 0,0:01:02.77,0:01:05.94,dialogue,,0,0,0,,♪I have zero influence, too♪
+Dialogue: 0,0:01:05.94,0:01:09.02,dialogue,,0,0,0,,♪But even so, this whole\Nworld still goes on♪
+Dialogue: 0,0:01:09.02,0:01:12.28,dialogue,,0,0,0,,♪It's all thanks to you\Nthat I could change myself♪
+Dialogue: 0,0:01:12.28,0:01:13.82,dialogue,,0,0,0,,♪Emergency quest (Whaat?)♪
+Dialogue: 0,0:01:13.82,0:01:15.32,dialogue,,0,0,0,,♪Alone makes me question (Question)♪
+Dialogue: 0,0:01:15.32,0:01:16.99,dialogue,,0,0,0,,♪Do whatever I want,\Nmake mistakes and regret them♪
+Dialogue: 0,0:01:16.99,0:01:18.57,dialogue,,0,0,0,,♪We are the Internet (Net)♪
+Dialogue: 0,0:01:18.57,0:01:20.12,dialogue,,0,0,0,,♪Innocent and carefree\N(Like penguin in shorts?)♪
+Dialogue: 0,0:01:20.12,0:01:21.66,dialogue,,0,0,0,,♪One punch cuteness\N(Ow-wow-wow!)♪
+Dialogue: 0,0:01:21.66,0:01:23.37,dialogue,,0,0,0,,♪Picturesque face,\Nmelting at your old phase♪
+Dialogue: 0,0:01:23.37,0:01:24.87,dialogue,,0,0,0,,♪Happy-go-lucky, yes!♪
+Dialogue: 0,0:01:24.87,0:01:28.04,dialogue,,0,0,0,,♪The shortest way to level up\Nthrough giant killing♪
+Dialogue: 0,0:01:28.04,0:01:31.09,dialogue,,0,0,0,,♪Got me a bug exploit\Nand skipped levels ahead♪
+Dialogue: 0,0:01:31.09,0:01:34.38,dialogue,,0,0,0,,♪Oblivious and an airhead,\Nand that makes me cute♪
+Dialogue: 0,0:01:34.38,0:01:36.51,dialogue,,0,0,0,,♪Time to gain more rep in the slyest way♪
+Dialogue: 0,0:01:36.51,0:01:37.51,dialogue,,0,0,0,,♪Here we go!♪
+Dialogue: 0,0:01:37.51,0:01:40.64,dialogue,,0,0,0,,♪I'm the strongest, it's my turn (Turn)♪
+Dialogue: 0,0:01:40.64,0:01:43.60,dialogue,,0,0,0,,♪Too much power and I'll get a ban? (Ban)♪
+Dialogue: 0,0:01:43.60,0:01:46.94,dialogue,,0,0,0,,♪It might be a cheat, but this is reality♪
+Dialogue: 0,0:01:46.94,0:01:49.35,dialogue,,0,0,0,,♪Let's treat each other with\Nmore love and care, 'kay?♪
+Dialogue: 0,0:01:49.35,0:01:52.86,dialogue,,0,0,0,,♪Stand up! Bow! Sit down!♪
+Dialogue: 0,0:01:54.65,0:01:56.40,dialogue,,0,0,0,,Cheers!
+Dialogue: 0,0:01:56.40,0:01:59.07,dialogue,,0,0,0,,{\pos(576,999)}How long has it been since\Nwe had such a party?
+Dialogue: 0,0:01:59.37,0:02:01.41,dialogue,,0,0,0,,What are we even celebrating, anyway?
+Dialogue: 0,0:02:02.43,0:02:05.27,dialogue,,0,0,0,,Everyone seems more excited than usual.
+Dialogue: 0,0:02:05.58,0:02:08.17,dialogue,,0,0,0,,All thanks to you.
+Dialogue: 0,0:02:08.17,0:02:10.42,dialogue,,0,0,0,,R-Really?
+Dialogue: 0,0:02:10.42,0:02:11.88,dialogue,,0,0,0,,Yes!
+Dialogue: 0,0:02:11.88,0:02:15.80,dialogue,,0,0,0,,I knew you'd save us, O Savior!
+Dialogue: 0,0:02:15.80,0:02:19.72,dialogue,,0,0,0,,I'd like to hear the story of\Nthe Savior's adventures!
+Dialogue: 0,0:02:19.72,0:02:25.89,dialogue,,0,0,0,,I've heard that there were a lot of trials\Nfor you to get the Staff of World Tree!
+Dialogue: 0,0:02:25.89,0:02:28.14,dialogue,,0,0,0,,How did you do that?
+Dialogue: 0,0:02:29.81,0:02:30.90,dialogue,,0,0,0,,Right...
+Dialogue: 0,0:02:31.69,0:02:33.65,dialogue,,0,0,0,,I cheated to get this staff.
+Dialogue: 0,0:02:35.11,0:02:39.61,dialogue,,0,0,0,,Even though it's something\Nso important to the Elves...
+Dialogue: 0,0:02:40.99,0:02:43.49,dialogue,,0,0,0,,Your Majesty, Elna...
+Dialogue: 0,0:02:43.49,0:02:48.66,dialogue,,0,0,0,,I'm sorry.\NI'm from the Guugelheit family.
+Dialogue: 0,0:02:48.66,0:02:52.46,dialogue,,0,0,0,,I'll tell you everything\Nthat's happened so far.
+Dialogue: 0,0:02:55.21,0:02:56.76,dialogue,,0,0,0,,And that's the gist of it.
+Dialogue: 0,0:03:01.47,0:03:02.51,dialogue,,0,0,0,,So cruel...
+Dialogue: 0,0:03:04.30,0:03:06.43,dialogue,,0,0,0,,It's only natural to be angry...
+Dialogue: 0,0:03:06.43,0:03:11.10,dialogue,,0,0,0,,Did they really kick out the Savior\Nwho's so kind, strong, and cool?!
+Dialogue: 0,0:03:11.60,0:03:12.60,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:03:12.60,0:03:15.73,dialogue,,0,0,0,,The skill to hear God's words?
+Dialogue: 0,0:03:15.73,0:03:18.74,dialogue,,0,0,0,,It even explains how the world\Nworks in its entirety?
+Dialogue: 0,0:03:19.55,0:03:20.99,dialogue,,0,0,0,,How unbelievable...
+Dialogue: 0,0:03:21.99,0:03:24.90,dialogue,,0,0,0,,Huh? You're not angry?
+Dialogue: 0,0:03:24.90,0:03:26.45,dialogue,,0,0,0,,Angry?
+Dialogue: 0,0:03:26.45,0:03:29.16,dialogue,,0,0,0,,I am the daughter\Nof the Guugelheit family.
+Dialogue: 0,0:03:29.16,0:03:31.92,dialogue,,0,0,0,,I even cheated and took the staff.
+Dialogue: 0,0:03:31.92,0:03:36.29,dialogue,,0,0,0,,Therefore, I will return this staff\Nto the Elves.
+Dialogue: 0,0:03:36.29,0:03:37.67,dialogue,,0,0,0,,You can have it back.
+Dialogue: 0,0:03:39.05,0:03:42.22,dialogue,,0,0,0,,Without my staff, I wouldn't\Nbe able to cast any powerful spells,
+Dialogue: 0,0:03:42.22,0:03:45.64,dialogue,,0,0,0,,and if I kept traveling,\NI'd probably die right away.
+Dialogue: 0,0:03:45.64,0:03:50.06,dialogue,,0,0,0,,So my adventures will end here.
+Dialogue: 0,0:03:51.06,0:03:53.52,dialogue,,0,0,0,,So that's what you were worried about?
+Dialogue: 0,0:03:53.52,0:03:54.10,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:03:55.74,0:04:00.23,dialogue,,0,0,0,,Considering how much power you have,\NI think it's a pretty minor worry.
+Dialogue: 0,0:04:00.24,0:04:01.95,dialogue,,0,0,0,,M-Minor?
+Dialogue: 0,0:04:01.95,0:04:05.62,dialogue,,0,0,0,,I agree.\NIt's not the trials that matter.
+Dialogue: 0,0:04:05.62,0:04:08.16,dialogue,,0,0,0,,It's what you've accomplished.
+Dialogue: 0,0:04:09.81,0:04:14.54,dialogue,,0,0,0,,We saw clearly\Nhow you saved this village.
+Dialogue: 0,0:04:15.04,0:04:17.38,dialogue,,0,0,0,,How you saved the world.
+Dialogue: 0,0:04:20.05,0:04:24.18,dialogue,,0,0,0,,No matter how you look at it, Lady Lorna\Nis truly a magnificent savior!
+Dialogue: 0,0:04:24.18,0:04:26.43,dialogue,,0,0,0,,Why are you so smug about it, Elna?
+Dialogue: 0,0:04:27.76,0:04:29.59,dialogue,,0,0,0,,Thank you so much!
+Dialogue: 0,0:04:30.27,0:04:34.04,dialogue,,0,0,0,,I got a lifetime's worth\Nof compliments today...
+Dialogue: 0,0:04:36.02,0:04:39.48,dialogue,,0,0,0,,Still, the Guugelheit family, huh...
+Dialogue: 0,0:04:40.36,0:04:44.61,dialogue,,0,0,0,,They've been plundering this forest's\Ngreat vein for quite some time now.
+Dialogue: 0,0:04:44.61,0:04:49.08,dialogue,,0,0,0,,I thought they'd calmed down a bit\Nafter I gave them a little warning...
+Dialogue: 0,0:04:49.08,0:04:51.62,dialogue,,0,0,0,,I'm sorry about this...
+Dialogue: 0,0:04:51.62,0:04:53.54,dialogue,,0,0,0,,It is not your fault.
+Dialogue: 0,0:04:53.54,0:04:56.67,dialogue,,0,0,0,,They really missed\Ntheir chance, didn't they?
+Dialogue: 0,0:04:56.67,0:04:59.54,dialogue,,0,0,0,,If only they hadn't\Ntreated you so harshly,
+Dialogue: 0,0:04:59.54,0:05:03.59,dialogue,,0,0,0,,they might be living in\Nthe lap of luxury by now.
+Dialogue: 0,0:05:03.59,0:05:05.76,dialogue,,0,0,0,,Scary...
+Dialogue: 0,0:05:05.76,0:05:07.68,dialogue,,0,0,0,,Mother!
+Dialogue: 0,0:05:07.68,0:05:09.60,dialogue,,0,0,0,,You're scaring the Savior!
+Dialogue: 0,0:05:09.60,0:05:12.22,dialogue,,0,0,0,,Oh, apologies.
+Dialogue: 0,0:05:12.77,0:05:17.52,dialogue,,0,0,0,,Right. It's getting late,\Nso why don't you stay over at my place?
+Dialogue: 0,0:05:17.52,0:05:18.52,dialogue,,0,0,0,,Are you sure?
+Dialogue: 0,0:05:18.52,0:05:20.32,dialogue,,0,0,0,,Of course!
+Dialogue: 0,0:05:20.32,0:05:23.67,dialogue,,0,0,0,,Also, could you show me\Nthat if you're okay with it?
+Dialogue: 0,0:05:25.82,0:05:29.70,dialogue,,0,0,0,,Switch from incognito mode\Nto normal mode...
+Dialogue: 0,0:05:30.49,0:05:32.70,dialogue,,0,0,0,,Oh, something just showed up.
+Dialogue: 0,0:05:34.25,0:05:36.83,dialogue,,0,0,0,,The words of the gods are\Non this shining tablet?
+Dialogue: 0,0:05:38.42,0:05:40.59,dialogue,,0,0,0,,Nothing is happening.
+Dialogue: 0,0:05:40.59,0:05:42.84,dialogue,,0,0,0,,Are these the words of the gods?
+Dialogue: 0,0:05:42.84,0:05:45.63,dialogue,,0,0,0,,I don't know what's written here.
+Dialogue: 0,0:05:45.63,0:05:50.22,dialogue,,0,0,0,,The hallowed words are just before\Nmy visage, yet I'm unable to read them!
+Dialogue: 0,0:05:52.01,0:05:54.35,dialogue,,0,0,0,,What does it say?
+Dialogue: 0,0:05:54.89,0:05:57.23,dialogue,,0,0,0,,That "lol" is grass.
+Dialogue: 0,0:05:57.23,0:05:59.23,dialogue,,0,0,0,,Grass?!
+Dialogue: 0,0:05:59.23,0:06:04.23,dialogue,,0,0,0,,In the language of the gods,\Nthe image of grass indicates laughter.
+Dialogue: 0,0:06:04.23,0:06:07.25,dialogue,,0,0,0,,Practically, you can use\Nthe expressions "grass all around"
+Dialogue: 0,0:06:07.25,0:06:09.87,dialogue,,0,0,0,,or "roll in grass" followed\Nwith a bunch of "lols."
+Dialogue: 0,0:06:09.87,0:06:11.62,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:06:11.62,0:06:13.91,dialogue,,0,0,0,,The gods compared\Npeople's smiles and laughter...
+Dialogue: 0,0:06:13.91,0:06:16.54,dialogue,,0,0,0,,...to the sprouting of grass\Nand the rustling of leaves...
+Dialogue: 0,0:06:17.25,0:06:19.33,dialogue,,0,0,0,,Truly the divine idea indeed!
+Dialogue: 0,0:06:19.33,0:06:23.63,dialogue,,0,0,0,,Wow... Such beautiful and poetic words!
+Dialogue: 0,0:06:25.00,0:06:29.30,dialogue,,0,0,0,,One might say that this situation is\Nworthy of a whole meadow of grass lololol!
+Dialogue: 0,0:06:29.30,0:06:32.43,dialogue,,0,0,0,,When I see the Savior, it makes\Nme want to roll in the grass lololol!
+Dialogue: 0,0:06:32.43,0:06:35.93,dialogue,,0,0,0,,You're getting the hang of it so quickly!\NGrass all around lolololol!
+Dialogue: 0,0:06:43.57,0:06:45.94,dialogue,,0,0,0,,You're really leaving?
+Dialogue: 0,0:06:45.94,0:06:48.70,dialogue,,0,0,0,,Yes. Thank you for hosting me.
+Dialogue: 0,0:06:48.70,0:06:52.80,dialogue,,0,0,0,,The Elves look up to you, Savior.
+Dialogue: 0,0:06:52.80,0:06:57.25,dialogue,,0,0,0,,Wouldn't you be able to live here\Nin peace, without any hardships?
+Dialogue: 0,0:06:58.12,0:06:59.33,dialogue,,0,0,0,,If...
+Dialogue: 0,0:06:59.92,0:07:02.67,dialogue,,0,0,0,,If it were me right\Nat the start of my journey...
+Dialogue: 0,0:07:02.67,0:07:07.96,dialogue,,0,0,0,,If I couldn't figure out how to use\Nthe Internet, I would've done that.
+Dialogue: 0,0:07:07.96,0:07:11.09,dialogue,,0,0,0,,But then I realized this.
+Dialogue: 0,0:07:11.09,0:07:13.60,dialogue,,0,0,0,,That I want to go on adventures!
+Dialogue: 0,0:07:15.89,0:07:18.22,dialogue,,0,0,0,,Enjoy some delicious food,
+Dialogue: 0,0:07:18.22,0:07:20.73,dialogue,,0,0,0,,see the beautiful scenery,
+Dialogue: 0,0:07:20.73,0:07:23.19,dialogue,,0,0,0,,meet many people,
+Dialogue: 0,0:07:23.19,0:07:26.15,dialogue,,0,0,0,,help someone and be thanked...
+Dialogue: 0,0:07:26.15,0:07:29.15,dialogue,,0,0,0,,It's actually really fun...
+Dialogue: 0,0:07:29.15,0:07:32.41,dialogue,,0,0,0,,Thanks to you all,\NI could realize that.
+Dialogue: 0,0:07:32.41,0:07:34.37,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:07:34.37,0:07:36.87,dialogue,,0,0,0,,In that case, it would be\Nrude to try to stop you.
+Dialogue: 0,0:07:37.58,0:07:40.50,dialogue,,0,0,0,,Well then, I shall entrust this to you.
+Dialogue: 0,0:07:42.04,0:07:45.17,dialogue,,0,0,0,,This is a token of your friendship\Nwith the Elves.
+Dialogue: 0,0:07:45.17,0:07:51.22,dialogue,,0,0,0,,If you have it, human kings and\Nnobles will likely accommodate you.
+Dialogue: 0,0:07:51.22,0:07:54.68,dialogue,,0,0,0,,Is it really okay for me to\Naccept something so precious?
+Dialogue: 0,0:07:54.68,0:07:57.35,dialogue,,0,0,0,,I can't possibly repay you\Nwith something like this.
+Dialogue: 0,0:07:57.35,0:08:00.31,dialogue,,0,0,0,,We've received so much from you.
+Dialogue: 0,0:08:02.73,0:08:05.44,dialogue,,0,0,0,,You're always welcome to come back here.
+Dialogue: 0,0:08:05.44,0:08:08.02,dialogue,,0,0,0,,Elves never forget a kindness.
+Dialogue: 0,0:08:08.02,0:08:10.65,dialogue,,0,0,0,,We will always be your friends,
+Dialogue: 0,0:08:10.65,0:08:14.57,dialogue,,0,0,0,,and this land will always be your home.
+Dialogue: 0,0:08:15.24,0:08:18.49,dialogue,,0,0,0,,Okay... I'll come back here someday!
+Dialogue: 0,0:08:18.49,0:08:21.54,dialogue,,0,0,0,,I am looking forward to that day.
+Dialogue: 0,0:08:21.54,0:08:25.88,dialogue,,0,0,0,,May your journey\Nbe filled with grass too.
+Dialogue: 0,0:08:25.88,0:08:27.00,dialogue,,0,0,0,,One, two!
+Dialogue: 0,0:08:27.67,0:08:29.63,dialogue,,0,0,0,,Lol!
+Dialogue: 0,0:08:31.38,0:08:32.22,dialogue,,0,0,0,,All right.
+Dialogue: 0,0:08:33.13,0:08:36.47,dialogue,,0,0,0,,I never thought I'd end up like this.
+Dialogue: 0,0:08:36.88,0:08:40.18,dialogue,,0,0,0,,Farewell, my elite life...
+Dialogue: 0,0:08:40.97,0:08:42.14,dialogue,,0,0,0,,Now...
+Dialogue: 0,0:08:43.23,0:08:45.02,dialogue,,0,0,0,,Mana Scan.
+Dialogue: 0,0:08:46.02,0:08:49.02,dialogue,,0,0,0,,Lorna Hermit's nothing to be afraid of.
+Dialogue: 0,0:08:49.69,0:08:52.40,dialogue,,0,0,0,,I've secured multiple escape routes.
+Dialogue: 0,0:08:52.40,0:08:55.41,dialogue,,0,0,0,,It's a flawless, elite midnight getaway\Nwith not a single loophole.
+Dialogue: 0,0:08:55.41,0:09:00.49,dialogue,,0,0,0,,An elite just gets things done in\Nan elite way, even for a midnight getaway!
+Dialogue: 0,0:09:01.58,0:09:06.46,dialogue,,0,0,0,,The aura's coming my way?!
+Dialogue: 0,0:09:06.46,0:09:08.54,dialogue,,0,0,0,,Miss Elmina!
+Dialogue: 0,0:09:08.54,0:09:10.96,dialogue,,0,0,0,,Eeeeeep!
+Dialogue: 0,0:09:14.01,0:09:15.68,dialogue,,0,0,0,,The timing couldn't be worse...
+Dialogue: 0,0:09:16.18,0:09:18.22,dialogue,,0,0,0,,Were you about to go somewhere?
+Dialogue: 0,0:09:18.22,0:09:20.89,dialogue,,0,0,0,,Oh, no...
+Dialogue: 0,0:09:20.89,0:09:25.27,dialogue,,0,0,0,,{\pos(960,1028.333)}S-So, what brings you here today?
+Dialogue: 0,0:09:25.27,0:09:29.50,dialogue,,0,0,0,,I went to the Hidden Village of the Elves,\Nso I brought back a souvenir...
+Dialogue: 0,0:09:29.50,0:09:31.78,dialogue,,0,0,0,,Hidden Village of the Elves?
+Dialogue: 0,0:09:31.78,0:09:33.99,dialogue,,0,0,0,,Here's your souvenir...
+Dialogue: 0,0:09:34.40,0:09:35.78,dialogue,,0,0,0,,Ta-da!
+Dialogue: 0,0:09:35.78,0:09:40.41,dialogue,,0,0,0,,A crown?\NWhose crown? This is scary...
+Dialogue: 0,0:09:40.41,0:09:43.04,dialogue,,0,0,0,,W-What's up with this?
+Dialogue: 0,0:09:43.04,0:09:47.96,dialogue,,0,0,0,,Hehe... I also got this from the village.
+Dialogue: 0,0:09:47.96,0:09:49.08,dialogue,,0,0,0,,The crown?
+Dialogue: 0,0:09:49.08,0:09:49.88,dialogue,,0,0,0,,Yes!
+Dialogue: 0,0:09:49.88,0:09:53.34,dialogue,,0,0,0,,The enemy somehow dropped it.
+Dialogue: 0,0:09:53.65,0:09:56.47,dialogue,,0,0,0,,An enemy dropped a crown?
+Dialogue: 0,0:09:56.47,0:09:57.34,dialogue,,0,0,0,,It can't be...
+Dialogue: 0,0:09:58.84,0:10:00.93,dialogue,,0,0,0,,Did she just usurp a throne?!
+Dialogue: 0,0:10:01.72,0:10:03.18,dialogue,,0,0,0,,Right...
+Dialogue: 0,0:10:03.89,0:10:07.31,dialogue,,0,0,0,,The natural disasters happening\Nin the Ipple Woods the other day...
+Dialogue: 0,0:10:07.31,0:10:12.15,dialogue,,0,0,0,,The damage was focused right around\Nthe barrier mist of confusion...
+Dialogue: 0,0:10:12.73,0:10:14.48,dialogue,,0,0,0,,So that means...
+Dialogue: 0,0:10:16.01,0:10:18.82,dialogue,,0,0,0,,The reason she caused\Nthose natural disasters...
+Dialogue: 0,0:10:18.82,0:10:22.87,dialogue,,0,0,0,,...was to destroy the Hidden Village\Nof the Elves from the outside?
+Dialogue: 0,0:10:22.87,0:10:25.82,dialogue,,0,0,0,,There were a lot of enemies\Nin the village,
+Dialogue: 0,0:10:25.82,0:10:28.29,dialogue,,0,0,0,,the cleanup job was so tough.
+Dialogue: 0,0:10:28.29,0:10:29.54,dialogue,,0,0,0,,The Elves...
+Dialogue: 0,0:10:29.54,0:10:35.00,dialogue,,0,0,0,,But since they dropped a lot of items,\NI actually made a little profit.
+Dialogue: 0,0:10:36.13,0:10:39.30,dialogue,,0,0,0,,She plundered a village with a smile?!
+Dialogue: 0,0:10:39.30,0:10:43.01,dialogue,,0,0,0,,This is what happens to those\Nwho defy Lorna Hermit...
+Dialogue: 0,0:10:43.92,0:10:46.43,dialogue,,0,0,0,,If she mentioned this to me,\Nthat means...
+Dialogue: 0,0:10:46.94,0:10:49.85,dialogue,,0,0,0,,It'll be your turn now\Nto end up like them.
+Dialogue: 0,0:10:52.48,0:10:53.61,dialogue,,0,0,0,,Miss Elmina?
+Dialogue: 0,0:10:53.61,0:10:55.98,dialogue,,0,0,0,,Why are you crying?
+Dialogue: 0,0:10:55.99,0:10:58.36,dialogue,,0,0,0,,P-Please don't kill...
+Dialogue: 0,0:10:58.36,0:11:00.66,dialogue,,0,0,0,,Huh? You mean the enemies?
+Dialogue: 0,0:11:00.66,0:11:06.66,dialogue,,0,0,0,,I see. She's shedding tears\Nfor the monsters I took down...
+Dialogue: 0,0:11:06.66,0:11:10.08,dialogue,,0,0,0,,She's just like a saint!
+Dialogue: 0,0:11:15.24,0:11:19.13,dialogue,,0,0,0,,{\an8}That'll be five million shil\Nfor your 100 Phantom Leaves.
+Dialogue: 0,0:11:19.13,0:11:20.55,dialogue,,0,0,0,,Yay!
+Dialogue: 0,0:11:20.55,0:11:23.39,dialogue,,0,0,0,,Now I've saved up\Nenough money for my journey.
+Dialogue: 0,0:11:24.54,0:11:25.67,dialogue,,0,0,0,,Miss Elmina.
+Dialogue: 0,0:11:26.39,0:11:29.43,dialogue,,0,0,0,,I've decided to leave this town.
+Dialogue: 0,0:11:29.43,0:11:31.35,dialogue,,0,0,0,,Huh? Really?
+Dialogue: 0,0:11:31.35,0:11:35.11,dialogue,,0,0,0,,Yes. So I thought I'd say goodbye...
+Dialogue: 0,0:11:35.96,0:11:39.60,dialogue,,0,0,0,,Thank you so much for everything you've\Ndone for me up until today, Miss Elmina.
+Dialogue: 0,0:11:40.49,0:11:43.16,dialogue,,0,0,0,,I will never forget about you.
+Dialogue: 0,0:11:43.16,0:11:46.08,dialogue,,0,0,0,,Does that mean...
+Dialogue: 0,0:11:46.08,0:11:48.45,dialogue,,0,0,0,,I'm no longer needed?
+Dialogue: 0,0:11:48.87,0:11:49.95,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:11:49.95,0:11:52.42,dialogue,,0,0,0,,What does she mean "no longer needed"?
+Dialogue: 0,0:11:52.42,0:11:54.92,dialogue,,0,0,0,,Should I ask her to repeat that?
+Dialogue: 0,0:11:54.92,0:11:58.55,dialogue,,0,0,0,,But there's a line behind me...
+Dialogue: 0,0:11:58.55,0:12:01.63,dialogue,,0,0,0,,I guess it would be rude not\Nto say something, at least.
+Dialogue: 0,0:12:03.05,0:12:04.89,dialogue,,0,0,0,,I guess so.
+Dialogue: 0,0:12:04.89,0:12:08.14,dialogue,,0,0,0,,Wha...
+Dialogue: 0,0:12:08.14,0:12:10.02,dialogue,,0,0,0,,Farewell.
+Dialogue: 0,0:12:10.76,0:12:14.06,dialogue,,0,0,0,,So I'm really going to be erased...
+Dialogue: 0,0:12:15.12,0:12:16.19,dialogue,,0,0,0,,Mistress Elmina?!
+Dialogue: 0,0:12:16.19,0:12:19.73,dialogue,,0,0,0,,{\an8}- Mistress Elmina!\N- Are you okay?!
+Dialogue: 0,0:12:23.85,0:12:26.99,dialogue,,0,0,0,,Bad news, Father!\NThe Royal Knights have attacked us!
+Dialogue: 0,0:12:26.99,0:12:28.53,dialogue,,0,0,0,,What?!
+Dialogue: 0,0:12:28.53,0:12:31.50,dialogue,,0,0,0,,This manor doesn't have much\Nin the way of combat strength.
+Dialogue: 0,0:12:31.50,0:12:35.75,dialogue,,0,0,0,,We'll use the soldiers as decoys\Nand escape through the secret passage!
+Dialogue: 0,0:12:35.75,0:12:40.46,dialogue,,0,0,0,,Has our plan at the Hidden Village\Nof the Elves been exposed?
+Dialogue: 0,0:12:40.46,0:12:43.97,dialogue,,0,0,0,,Or is it about the lost great mana vein?
+Dialogue: 0,0:12:44.51,0:12:45.76,dialogue,,0,0,0,,Gwah!
+Dialogue: 0,0:12:45.76,0:12:47.35,dialogue,,0,0,0,,Rowser?!
+Dialogue: 0,0:12:47.85,0:12:49.01,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:12:49.56,0:12:53.39,dialogue,,0,0,0,,So this is the secret passage\Nthe Savior mentioned.
+Dialogue: 0,0:12:54.44,0:12:55.90,dialogue,,0,0,0,,You wench...
+Dialogue: 0,0:12:55.90,0:12:58.31,dialogue,,0,0,0,,Ellhar, Queen of the Elves!
+Dialogue: 0,0:12:59.65,0:13:03.15,dialogue,,0,0,0,,It certainly has been some time,\Nlittle Guugelheit.
+Dialogue: 0,0:13:03.15,0:13:05.41,dialogue,,0,0,0,,How did you get here?!
+Dialogue: 0,0:13:05.41,0:13:08.78,dialogue,,0,0,0,,Wasn't she supposed to be dying\Nby Zariche's poisonous pollen?!
+Dialogue: 0,0:13:12.50,0:13:14.79,dialogue,,0,0,0,,W-Why are you doing this?!
+Dialogue: 0,0:13:14.79,0:13:17.23,dialogue,,0,0,0,,Why, you ask?
+Dialogue: 0,0:13:17.23,0:13:18.42,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:13:18.42,0:13:22.17,dialogue,,0,0,0,,You have caused harm to my people.
+Dialogue: 0,0:13:22.17,0:13:27.01,dialogue,,0,0,0,,I am now what you call big mad!
+Dialogue: 0,0:13:27.01,0:13:29.64,dialogue,,0,0,0,,Is that an ancient expression?!
+Dialogue: 0,0:13:29.64,0:13:33.69,dialogue,,0,0,0,,We will eliminate you\Nso that our Savior, Lady Lorna,
+Dialogue: 0,0:13:33.69,0:13:37.81,dialogue,,0,0,0,,may once again return to\Nthis land without hesitation.
+Dialogue: 0,0:13:37.81,0:13:40.27,dialogue,,0,0,0,,Why are you bringing her up?
+Dialogue: 0,0:13:40.27,0:13:42.61,dialogue,,0,0,0,,How ironic.
+Dialogue: 0,0:13:42.61,0:13:46.03,dialogue,,0,0,0,,In your obsession with power\Nmore than anyone else,
+Dialogue: 0,0:13:46.74,0:13:52.04,dialogue,,0,0,0,,you ended up driving away your daughter,\Nthe world's strongest witch.
+Dialogue: 0,0:13:52.04,0:13:55.41,dialogue,,0,0,0,,Lorna is the world's strongest witch?!
+Dialogue: 0,0:13:55.41,0:13:57.54,dialogue,,0,0,0,,What do you mean?!
+Dialogue: 0,0:13:57.54,0:14:00.59,dialogue,,0,0,0,,Foolish human.
+Dialogue: 0,0:14:00.59,0:14:02.92,dialogue,,0,0,0,,Let's put an end to this.
+Dialogue: 0,0:14:03.88,0:14:07.13,dialogue,,0,0,0,,My plan had been going\Nsmoothly the whole time!
+Dialogue: 0,0:14:07.13,0:14:08.68,dialogue,,0,0,0,,Yet why...
+Dialogue: 0,0:14:09.84,0:14:11.85,dialogue,,0,0,0,,Who cares about Lorna!
+Dialogue: 0,0:14:11.85,0:14:14.68,dialogue,,0,0,0,,I can't end like this!
+Dialogue: 0,0:14:14.68,0:14:16.64,dialogue,,0,0,0,,Can you not figure it out?
+Dialogue: 0,0:14:16.64,0:14:20.09,dialogue,,0,0,0,,In that case, I'll tell you\Njust the right words to say.
+Dialogue: 0,0:14:21.90,0:14:24.32,dialogue,,0,0,0,,{\pos(965.333,1039)}Guugelhate!
+Dialogue: 0,0:14:25.69,0:14:27.15,dialogue,,0,0,0,,It is done.
+Dialogue: 0,0:14:27.15,0:14:28.82,dialogue,,0,0,0,,Thank you for your help.
+Dialogue: 0,0:14:30.18,0:14:34.25,dialogue,,0,0,0,,Between the seeds of\Nthe Queen's Heart Rose and everything,
+Dialogue: 0,0:14:34.26,0:14:36.33,dialogue,,0,0,0,,something just doesn't seem right.
+Dialogue: 0,0:14:36.33,0:14:41.08,dialogue,,0,0,0,,Lately, I feel like the presence\Nof dark forces has been growing stronger.
+Dialogue: 0,0:14:41.83,0:14:43.42,dialogue,,0,0,0,,But well...
+Dialogue: 0,0:14:43.99,0:14:48.01,dialogue,,0,0,0,,With Lady Lorna around,\NI reckon the world will do just fine.
+Dialogue: 0,0:14:57.02,0:15:00.52,dialogue,,0,0,0,,Having a discussion in\Na place like this ruin...
+Dialogue: 0,0:15:00.52,0:15:03.77,dialogue,,0,0,0,,Are we not worried\Nthat outsiders might find out?
+Dialogue: 0,0:15:03.77,0:15:07.65,dialogue,,0,0,0,,No. We are inside\Na stronghold of thunder.
+Dialogue: 0,0:15:08.15,0:15:12.03,dialogue,,0,0,0,,It's protected by the artifact-based\Nlightning intercept system,
+Dialogue: 0,0:15:12.03,0:15:16.91,dialogue,,0,0,0,,and the strongest\Nof guard dogs, Eleone the Bolt Lion.
+Dialogue: 0,0:15:18.41,0:15:22.13,dialogue,,0,0,0,,But there is the aberration\Nwe've been hearing about.
+Dialogue: 0,0:15:22.13,0:15:26.25,dialogue,,0,0,0,,You mean the mortal who destroyed\Nthe Guugelheits' combined forces?
+Dialogue: 0,0:15:26.25,0:15:30.17,dialogue,,0,0,0,,Yes. The mortal completely\Nruled over the Elves,
+Dialogue: 0,0:15:30.74,0:15:34.54,dialogue,,0,0,0,,and even forced the Guugelheit family,\NElmina, and also Zariche,
+Dialogue: 0,0:15:34.54,0:15:38.64,dialogue,,0,0,0,,who are under the umbrella of\Nthe Cult of the Evil Dragon, to submit.
+Dialogue: 0,0:15:39.64,0:15:42.90,dialogue,,0,0,0,,That simply means\Nthey're all just weaklings.
+Dialogue: 0,0:15:42.90,0:15:45.44,dialogue,,0,0,0,,But the underground temple incident\Nworries me.
+Dialogue: 0,0:15:46.22,0:15:48.65,dialogue,,0,0,0,,It's just too perfect.
+Dialogue: 0,0:15:48.65,0:15:53.03,dialogue,,0,0,0,,It seems as if all our\Ninformation is out in the open.
+Dialogue: 0,0:15:55.39,0:16:00.33,dialogue,,0,0,0,,Silence. There's no change in the plan.
+Dialogue: 0,0:16:00.33,0:16:01.75,dialogue,,0,0,0,,The Seven Accursed Goddesses
+Dialogue: 0,0:16:01.75,0:16:05.13,dialogue,,0,0,0,,and the Generals of the Twelve Stars\Nhave lost their power,
+Dialogue: 0,0:16:05.13,0:16:08.75,dialogue,,0,0,0,,and the memories\Nof the ancient great war have faded away.
+Dialogue: 0,0:16:08.75,0:16:12.25,dialogue,,0,0,0,,People in this era,\Nwho have grown complacent in the peace,
+Dialogue: 0,0:16:12.25,0:16:15.02,dialogue,,0,0,0,,will not be an obstacle.
+Dialogue: 0,0:16:15.02,0:16:19.68,dialogue,,0,0,0,,The spell required to\Nbreak His seal will be ours.
+Dialogue: 0,0:16:20.47,0:16:23.57,dialogue,,0,0,0,,It's high time we made\Na concrete move on the board.
+Dialogue: 0,0:16:23.58,0:16:28.19,dialogue,,0,0,0,,Our God, Lord Apocalypse\NDragon Ragnadrek, will be free
+Dialogue: 0,0:16:28.19,0:16:30.99,dialogue,,0,0,0,,to purify the world of filth.
+Dialogue: 0,0:16:32.49,0:16:35.99,dialogue,,0,0,0,,And that's when the\NAge of Darkness befalls us,
+Dialogue: 0,0:16:35.99,0:16:39.45,dialogue,,0,0,0,,reviving the ancient kingdom once again.
+Dialogue: 0,0:16:39.45,0:16:42.00,dialogue,,0,0,0,,Let us begin now.
+Dialogue: 0,0:16:42.00,0:16:45.96,dialogue,,0,0,0,,Our Eternal Historia project!
+Dialogue: 0,0:16:58.72,0:17:00.51,dialogue,,0,0,0,,That's some incredible mana!
+Dialogue: 0,0:17:00.52,0:17:01.79,dialogue,,0,0,0,,I can't see a future
+Dialogue: 0,0:17:01.79,0:17:05.19,dialogue,,0,0,0,,where even the Six Bishops\Nbanding together could win!
+Dialogue: 0,0:17:05.19,0:17:08.56,dialogue,,0,0,0,,This is what true difference\Nin strength feels like...
+Dialogue: 0,0:17:09.52,0:17:13.15,dialogue,,0,0,0,,- Hang on... Who is this random kid? -
+Dialogue: 0,0:17:14.85,0:17:19.91,dialogue,,0,0,0,,I came here to get out of the rain,\Nbut I sure missed having a tea like this.
+Dialogue: 0,0:17:19.91,0:17:23.91,dialogue,,0,0,0,,I guess these people probably\Ncame here to get out of the rain, too.
+Dialogue: 0,0:17:23.91,0:17:26.29,dialogue,,0,0,0,,I mean, they're wearing\Nsome kind of raincoat.
+Dialogue: 0,0:17:28.67,0:17:31.09,dialogue,,0,0,0,,{\pos(834.667,1031)}Old Church of the Twilight, huh?
+Dialogue: 0,0:17:31.63,0:17:35.30,dialogue,,0,0,0,,There really is nothing\Nto be found here.
+Dialogue: 0,0:17:38.72,0:17:42.68,dialogue,,0,0,0,,Hey, does nobody know that girl?
+Dialogue: 0,0:17:42.68,0:17:45.25,dialogue,,0,0,0,,She just entered like it was her home,
+Dialogue: 0,0:17:45.26,0:17:47.10,dialogue,,0,0,0,,so I thought one of you\Nguys might know her.
+Dialogue: 0,0:17:47.10,0:17:49.77,dialogue,,0,0,0,,She possesses such immense power,
+Dialogue: 0,0:17:49.77,0:17:51.77,dialogue,,0,0,0,,and knows about this place\Nprotected by the Bolt Lion,
+Dialogue: 0,0:17:51.77,0:17:53.03,dialogue,,0,0,0,,{\an8\pos(968,35.667)}and knows about this place\Nprotected by the Bolt Lion,
+Dialogue: 0,0:17:53.03,0:17:56.03,dialogue,,0,0,0,,then she takes the seat of honor\Nas if it's only natural...
+Dialogue: 0,0:17:56.53,0:17:59.41,dialogue,,0,0,0,,She's probably a high-ranking\Nchurch officer.
+Dialogue: 0,0:17:59.41,0:18:03.33,dialogue,,0,0,0,,But I've never heard of\Nsuch a girl in our church!
+Dialogue: 0,0:18:03.33,0:18:07.33,dialogue,,0,0,0,,If there's someone that powerful around,\Nthere's bound to be at least some rumors!
+Dialogue: 0,0:18:07.33,0:18:10.75,dialogue,,0,0,0,,Don't you understand yet, my brethren?
+Dialogue: 0,0:18:10.75,0:18:13.59,dialogue,,0,0,0,,Look at the robe that girl is wearing!
+Dialogue: 0,0:18:13.59,0:18:17.13,dialogue,,0,0,0,,Those patterns, that hidden power...
+Dialogue: 0,0:18:17.13,0:18:20.60,dialogue,,0,0,0,,It can't be...\NThe Apocalypse Dragon's Ragna Robe!
+Dialogue: 0,0:18:20.60,0:18:22.01,dialogue,,0,0,0,,Indeed.
+Dialogue: 0,0:18:22.01,0:18:26.60,dialogue,,0,0,0,,The robe that He wore with so much\Naffection during His time as a mortal.
+Dialogue: 0,0:18:27.35,0:18:32.52,dialogue,,0,0,0,,But wasn't it sealed alongside\NHim in the underground temple?
+Dialogue: 0,0:18:32.52,0:18:36.50,dialogue,,0,0,0,,Could it be...\Nthis girl is exactly...
+Dialogue: 0,0:18:37.49,0:18:40.78,dialogue,,0,0,0,,I feel like they've been\Nstaring at me for a while now.
+Dialogue: 0,0:18:40.78,0:18:43.70,dialogue,,0,0,0,,Could these people be...
+Dialogue: 0,0:18:43.70,0:18:47.25,dialogue,,0,0,0,,The space is warping!\NWhat is going on?!
+Dialogue: 0,0:18:47.25,0:18:49.17,dialogue,,0,0,0,,I-I don't know!
+Dialogue: 0,0:18:49.17,0:18:50.46,dialogue,,0,0,0,,But...
+Dialogue: 0,0:18:50.46,0:18:56.30,dialogue,,0,0,0,,We are experiencing\Na glimpse of His power!
+Dialogue: 0,0:18:56.80,0:18:58.72,dialogue,,0,0,0,,So that's what it is.
+Dialogue: 0,0:18:58.72,0:19:01.22,dialogue,,0,0,0,,They carried nothing with them.
+Dialogue: 0,0:19:01.22,0:19:03.97,dialogue,,0,0,0,,I guess it must've been\Nzapped by the lightning.
+Dialogue: 0,0:19:03.97,0:19:09.10,dialogue,,0,0,0,,They kept mumbling to themselves\Nand glancing over at me.
+Dialogue: 0,0:19:09.10,0:19:14.40,dialogue,,0,0,0,,And this pose of joining hands...\NThis must be it.
+Dialogue: 0,0:19:14.91,0:19:17.07,dialogue,,0,0,0,,They're thirsty!
+Dialogue: 0,0:19:18.87,0:19:21.36,dialogue,,0,0,0,,This is a trial.
+Dialogue: 0,0:19:21.36,0:19:25.24,dialogue,,0,0,0,,He must have abandoned\Nthe sealed dragon's body,
+Dialogue: 0,0:19:25.24,0:19:28.95,dialogue,,0,0,0,,and transferred His soul\Ninto another body.
+Dialogue: 0,0:19:28.95,0:19:31.15,dialogue,,0,0,0,,The fact that He approached\Nwithout saying a word
+Dialogue: 0,0:19:31.15,0:19:35.19,dialogue,,0,0,0,,was to see whether we would recognize\NHim even if his appearance had changed,
+Dialogue: 0,0:19:35.19,0:19:39.85,dialogue,,0,0,0,,and whether we could continue\Nto devote our faith to him.
+Dialogue: 0,0:19:39.85,0:19:43.34,dialogue,,0,0,0,,When you think about it that way,\Neverything falls into place.
+Dialogue: 0,0:19:43.91,0:19:47.60,dialogue,,0,0,0,,Um, would you like a drink?
+Dialogue: 0,0:19:47.60,0:19:51.81,dialogue,,0,0,0,,So, does that mean we passed the trial?
+Dialogue: 0,0:19:52.40,0:19:54.36,dialogue,,0,0,0,,How compassionate!
+Dialogue: 0,0:19:54.36,0:19:58.86,dialogue,,0,0,0,,All of us will follow You forever!
+Dialogue: 0,0:19:58.86,0:20:02.20,dialogue,,0,0,0,,Were they really that thirsty?
+Dialogue: 0,0:20:02.78,0:20:06.45,dialogue,,0,0,0,,But I'm glad they weren't\Nscary-looking people.
+Dialogue: 0,0:20:06.45,0:20:10.45,dialogue,,0,0,0,,Interactions like this are part of\Nwhat makes traveling so special.
+Dialogue: 0,0:20:11.71,0:20:14.96,dialogue,,0,0,0,,A journey isn't about\Nnatural disasters striking,
+Dialogue: 0,0:20:14.96,0:20:18.09,dialogue,,0,0,0,,conspiracies to take over\Nthe world swirling around,
+Dialogue: 0,0:20:18.09,0:20:20.92,dialogue,,0,0,0,,or being revered as a savior...
+Dialogue: 0,0:20:20.92,0:20:23.59,dialogue,,0,0,0,,Something ordinary like this is just fine.
+Dialogue: 0,0:20:23.59,0:20:27.06,dialogue,,0,0,0,,They don't have luggage,\Nso I guess they must be hungry too.
+Dialogue: 0,0:20:27.06,0:20:29.31,dialogue,,0,0,0,,Oh, speaking of...
+Dialogue: 0,0:20:33.49,0:20:36.66,dialogue,,0,0,0,,First, mix the eggs and vinegar.
+Dialogue: 0,0:20:36.66,0:20:40.53,dialogue,,0,0,0,,It seems the key is to add\Nthe olive oil a little at a time.
+Dialogue: 0,0:20:40.53,0:20:43.74,dialogue,,0,0,0,,Offer our faith...
+Dialogue: 0,0:20:43.74,0:20:46.12,dialogue,,0,0,0,,We're making mayonnaise...
+Dialogue: 0,0:20:46.12,0:20:48.16,dialogue,,0,0,0,,The drink that the gods love!
+Dialogue: 0,0:20:48.16,0:20:52.75,dialogue,,0,0,0,,Apparently, mayonnaise is\Na delicious and nutritious drink
+Dialogue: 0,0:20:52.75,0:20:56.17,dialogue,,0,0,0,,that the gods are always sipping on.
+Dialogue: 0,0:20:56.83,0:20:59.81,dialogue,,0,0,0,,Since it's excellent as emergency\Nrations and portable food,
+Dialogue: 0,0:20:59.81,0:21:02.01,dialogue,,0,0,0,,it's standard practice for the gods
+Dialogue: 0,0:21:02.01,0:21:05.18,dialogue,,0,0,0,,to make mayonnaise whenever\Nthey travel to another world.
+Dialogue: 0,0:21:05.18,0:21:07.05,dialogue,,0,0,0,,I see...
+Dialogue: 0,0:21:07.05,0:21:10.64,dialogue,,0,0,0,,So it's like those Elven biscuits\Nthose dreaded Elves made!
+Dialogue: 0,0:21:10.64,0:21:14.98,dialogue,,0,0,0,,Indeed, if something like the gods'\Nportable rations were ever developed,
+Dialogue: 0,0:21:14.98,0:21:16.10,dialogue,,0,0,0,,it would revolutionize
+Dialogue: 0,0:21:16.10,0:21:18.90,dialogue,,0,0,0,,the very concept of resupply\Nand change the very nature of war.
+Dialogue: 0,0:21:18.90,0:21:21.82,dialogue,,0,0,0,,What a profound thought.
+Dialogue: 0,0:21:23.24,0:21:26.41,dialogue,,0,0,0,,It's so fun making stuff\Ntogether like this, right?
+Dialogue: 0,0:21:26.41,0:21:27.74,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:21:29.28,0:21:33.50,dialogue,,0,0,0,,Hmm... It's not thickening at all.
+Dialogue: 0,0:21:33.50,0:21:37.12,dialogue,,0,0,0,,Oh, right! I have a good idea!
+Dialogue: 0,0:21:37.12,0:21:39.59,dialogue,,0,0,0,,Everyone, take a look at this.
+Dialogue: 0,0:21:39.59,0:21:40.54,dialogue,,0,0,0,,What is that?
+Dialogue: 0,0:21:40.54,0:21:42.76,dialogue,,0,0,0,,It's called a recipe video.
+Dialogue: 0,0:21:42.76,0:21:48.39,dialogue,,0,0,0,,It's hard to explain, but it teaches you\Nhow to make all kinds of things.
+Dialogue: 0,0:21:49.01,0:21:50.05,dialogue,,0,0,0,,Is this...
+Dialogue: 0,0:21:50.05,0:21:51.76,dialogue,,0,0,0,,The Book of Creation?!
+Dialogue: 0,0:21:51.76,0:21:55.68,dialogue,,0,0,0,,Anyway, just watch it,\Nyou'll understand.
+Dialogue: 0,0:21:55.68,0:21:58.19,dialogue,,0,0,0,,Hey, where are you touching?
+Dialogue: 0,0:22:00.48,0:22:01.48,dialogue,,0,0,0,,Wha...
+Dialogue: 0,0:22:02.16,0:22:06.15,dialogue,,0,0,0,,Don't train me down there too, Big Brother!
+Dialogue: 0,0:22:06.74,0:22:10.07,dialogue,,0,0,0,,Big Brother... Big Brother!
+Dialogue: 0,0:22:11.06,0:22:14.17,dialogue,,0,0,0,,♪Your voice, saying "I love you"♪
+Dialogue: 0,0:22:14.17,0:22:17.80,dialogue,,0,0,0,,♪Like the repeating waves,\Nit grows dear to me♪
+Dialogue: 0,0:22:17.80,0:22:21.38,dialogue,,0,0,0,,♪A gentle song, like magic♪
+Dialogue: 0,0:22:21.38,0:22:26.31,dialogue,,0,0,0,,♪Let me hear it by your side,\Nat the end of this journey♪
+Dialogue: 0,0:22:32.68,0:22:35.87,dialogue,,0,0,0,,♪Hey, I want to save you♪
+Dialogue: 0,0:22:35.87,0:22:39.39,dialogue,,0,0,0,,♪But I want to be saved too♪
+Dialogue: 0,0:22:39.39,0:22:42.83,dialogue,,0,0,0,,♪Searching for a reason to exist♪
+Dialogue: 0,0:22:42.83,0:22:45.16,dialogue,,0,0,0,,♪A solo session of self-reflection♪
+Dialogue: 0,0:22:46.41,0:22:50.26,dialogue,,0,0,0,,♪Before this world comes to an end♪
+Dialogue: 0,0:22:50.26,0:22:53.86,dialogue,,0,0,0,,♪I have to find you soon♪
+Dialogue: 0,0:22:53.87,0:22:57.31,dialogue,,0,0,0,,♪Toward the tomorrow I've held onto♪
+Dialogue: 0,0:22:57.31,0:22:59.71,dialogue,,0,0,0,,♪Please, keep moving forward♪
+Dialogue: 0,0:23:01.55,0:23:02.91,dialogue,,0,0,0,,♪A lazy wish♪
+Dialogue: 0,0:23:02.92,0:23:04.71,dialogue,,0,0,0,,♪I don't even have any certainty♪
+Dialogue: 0,0:23:04.72,0:23:06.55,dialogue,,0,0,0,,♪We don't need winners or losers♪
+Dialogue: 0,0:23:06.55,0:23:08.72,dialogue,,0,0,0,,♪Let's turn the switch off♪
+Dialogue: 0,0:23:08.72,0:23:10.18,dialogue,,0,0,0,,♪Need to be early tomorrow,♪
+Dialogue: 0,0:23:10.18,0:23:11.89,dialogue,,0,0,0,,♪but I can't sleep from overthinking♪
+Dialogue: 0,0:23:11.89,0:23:14.31,dialogue,,0,0,0,,♪Ah, time to say goodbye to today♪
+Dialogue: 0,0:23:16.02,0:23:19.30,dialogue,,0,0,0,,♪Your voice, saying "I love you"♪
+Dialogue: 0,0:23:19.31,0:23:22.75,dialogue,,0,0,0,,♪Like the repeating waves,\Nit grows dear to me♪
+Dialogue: 0,0:23:22.75,0:23:26.31,dialogue,,0,0,0,,♪I recall it, like magic♪
+Dialogue: 0,0:23:26.60,0:23:31.28,dialogue,,0,0,0,,♪That warmth, halfway\Nthrough my journey♪

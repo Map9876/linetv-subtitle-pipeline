@@ -1,0 +1,480 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,75,&H00FFFFFF,&H0000EFF3,&H00000000,&H00000000,0,0,0,0,75.6501,100,0,0,1,1,1,2,8,8,10,1
+Style: FLIT - Dialogue,Noto Sans,100,&H00FFFFFF,&H0000EFF3,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,73,73,65,1
+Style: 大标题,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,2,8,8,65,1
+Style: 小标题,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,2,8,8,65,1
+Style: 屏幕-7,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,7,8,8,65,1
+Style: 屏幕-8,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,8,8,8,65,1
+Style: 屏幕-9,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,9,8,8,65,1
+Style: 对白,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,-1,0,0,0,75.6501,100,0,0,1,5,1.5,2,73,73,65,1
+Style: screen,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,73,73,65,1
+Style: 屏幕,Noto Sans,80,&H00FFFFFF,&H00182ACA,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,0,0,7,73,73,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:08.30,0:02:14.06,screen,,0,0,0,,{\fad(1500,1900)\bord3\c&H9ED2E4&\3c&H243C4D&\pos(925.828,220.667)\b1}My Heroic Husband
+Dialogue: 0,0:02:15.66,0:02:19.98,screen,,0,0,0,,{\b0\fad(900,1000)\fs80\pos(960,448)}Based on My Heroic Husband,\Na novel published by China Literature's Qidian.\N{\fs60}Created by The Angry Banana
+Dialogue: 0,0:02:40.66,0:02:44.54,screen,,0,0,0,,{\fad(600,1000)\c&H1D2224&\pos(1000,280)\b1}Chapter 7: {\c&H171393&}Fight for Life
+Dialogue: 0,0:04:27.78,0:04:33.78,screen,,0,0,0,,{\fs45\an5\bord2\c&HBD9781&\b1\3c&H4B3E34&\frz358.3\pos(861.403,468.334)}Lin An City
+Comment: 0,0:04:48.98,0:04:52.94,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\frz1.361\t(20,3500,\fs50)\move(518.133,400.333,633.139,315.533,20,3500)}Guang De
+Comment: 0,0:04:48.98,0:04:52.94,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\t(20,3500,\fs50)\frz358.1\move(751.778,250.6,798.991,225,20,3500)}Chang Xing
+Comment: 0,0:04:48.98,0:04:52.94,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\t(20,3500,\fs50)\frz0.8571\move(846.81,364.6,872.232,311.8,20,3500)}Huzhou
+Comment: 0,0:04:48.98,0:04:52.94,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\t(20,3500,\fs50)\move(657.049,484.6,728.474,403,20,3500)\frz3.149}An Ji
+Comment: 0,0:04:48.98,0:04:52.94,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\t(20,3500,\fs50)\move(823.203,574.2,866.784,454.2,20,3500)}De Qing
+Comment: 0,0:04:48.98,0:04:52.94,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\t(20,3500,\fs50)\frz3.156\move(992.687,586.2,985.423,479,20,3500)}Chong De
+Comment: 0,0:04:48.98,0:04:52.94,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\t(20,3500,\fs50)\frz359.2\move(1162.168,457.8,1096.796,377.8,20,3500)}Jia Xing
+Comment: 0,0:04:48.98,0:04:50.74,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\frz3.667\move(854.074,769.4,869.204,689.4,20,1740)}Lin An
+Comment: 0,0:04:48.98,0:04:50.86,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\frz2.206\move(772.66,921,807.459,815,20,1820)}Fu Yang
+Comment: 0,0:04:48.98,0:04:50.30,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\frz4.911\move(1065.627,986.2,1047.471,916.2,20,1300)}Shan Yin
+Comment: 0,0:05:02.82,0:05:04.90,screen,,0,0,0,,{\fad(200,0)\b1\c&H2E353C&\fs60\frz12.62\move(347.256,408,427.155,246.4,20,1180)}Guang De
+Comment: 0,0:05:02.82,0:05:04.90,screen,,0,0,0,,{\fad(200,0)\b1\c&H2E353C&\fs60\frz15.27\move(678.36,154.666,755.838,-19.734,20,1180)}Chang Xing
+Comment: 0,0:05:02.82,0:05:04.90,screen,,0,0,0,,{\fad(200,0)\b1\c&H2E353C&\fs60\frz14.21\move(845.93,250.667,919.776,92.267,20,1180)}Huzhou
+Comment: 0,0:05:02.82,0:05:04.90,screen,,0,0,0,,{\fad(200,0)\b1\c&H2E353C&\fs60\frz19.19\move(563.281,482.667,658.918,353.067,20,1180)}An Ji
+Comment: 0,0:05:02.82,0:05:04.90,screen,,0,0,0,,{\fad(200,0)\b1\c&H2E353C&\fs60\frz15.37\move(858.044,570.667,927.048,420.267,20,1180)}De Qing
+Comment: 0,0:05:02.82,0:05:04.90,screen,,0,0,0,,{\fad(200,0)\b1\c&H2E353C&\fs60\frz15.75\move(1120.505,498.667,1193.141,383.467,20,1180)}Chong De
+Comment: 0,0:05:02.82,0:05:04.90,screen,,0,0,0,,{\fad(200,0)\b1\c&H2E353C&\fs60\frz9.1\move(1312.303,320,1400.676,134.4,20,1180)}Jia Xing
+Comment: 0,0:05:02.82,0:05:04.90,screen,,0,0,0,,{\fad(200,0)\b1\c&H2E353C&\fs60\frz14.85\move(944.858,856,1012.651,707.2,20,1180)}Lin An
+Comment: 0,0:05:03.58,0:05:04.90,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\frz12.03\move(884.29,1024,908.502,980.8,20,420)}Fu Yang
+Comment: 0,0:05:03.58,0:05:04.90,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\frz11.77\move(1408.202,980.333,1404.57,961.133,20,420)}Shan Yin
+Comment: 0,0:05:04.90,0:05:07.50,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\frz12.62\move(427.155,246.4,435.732,517.734,20,1060)}Guang De
+Comment: 0,0:05:04.90,0:05:07.50,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\frz9.338\move(755.838,-19.734,759.876,249.067,20,1060)}Chang Xing
+Comment: 0,0:05:04.90,0:05:07.50,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\frz14.21\move(919.776,92.267,921.795,368.267,20,1060)}Huzhou
+Comment: 0,0:05:04.90,0:05:07.50,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\frz9.44\move(658.918,353.067,660.937,616.4,20,1060)}An Ji
+Comment: 0,0:05:04.90,0:05:07.50,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\frz15.37\move(927.048,420.267,935.124,682.267,20,1060)}De Qing
+Comment: 0,0:05:04.90,0:05:07.50,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\frz15.75\move(1193.141,383.467,1194.158,636.8,20,1060)}Chong De
+Comment: 0,0:05:04.90,0:05:07.50,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\frz9.1\move(1400.676,134.4,1400.681,415.733,20,1060)}Jia Xing
+Comment: 0,0:05:04.90,0:05:07.50,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\frz14.85\move(1012.651,707.2,1025.256,971.2,20,1060)}Lin An
+Comment: 0,0:05:04.90,0:05:05.14,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\frz12.03\move(908.502,980.8,918.597,1010.133,20,220)}Fu Yang
+Comment: 0,0:05:04.90,0:05:05.14,screen,,0,0,0,,{\b1\c&H2E353C&\fs60\frz11.77\move(1404.57,961.133,1400.532,998.466,20,220)}Shan Yin
+Comment: 0,0:05:10.98,0:05:12.02,screen,,0,0,0,,{\b1\c&H2E353C&\fs70\pos(303.849,572.333)\frz4.784}Guang De
+Comment: 0,0:05:10.98,0:05:12.02,screen,,0,0,0,,{\b1\c&H2E353C&\fs70\pos(719.748,292.333)\frz356.7}Chang Xing
+Comment: 0,0:05:10.98,0:05:12.02,screen,,0,0,0,,{\b1\c&H2E353C&\fs70\pos(901.451,455)\frz7.33}Huzhou
+Comment: 0,0:05:10.98,0:05:12.02,screen,,0,0,0,,{\b1\c&H2E353C&\fs70\pos(564.29,729.667)\frz16.17}An Ji
+Comment: 0,0:05:10.98,0:05:12.02,screen,,0,0,0,,{\b1\c&H2E353C&\fs70\pos(895.394,860.333)\frz8.097}De Qing
+Comment: 0,0:05:10.98,0:05:12.02,screen,,0,0,0,,{\b1\c&H2E353C&\fs70\pos(1210.347,825.667)\frz9.56}Chong De
+Comment: 0,0:05:10.98,0:05:12.02,screen,,0,0,0,,{\b1\c&H2E353C&\fs70\pos(1482.902,556.333)\frz5.711}Jia Xing
+Comment: 0,0:05:16.50,0:05:19.54,screen,,0,0,0,,{\b1\c&H2E353C&\fs70\frz346.8\move(903.262,62,704.725,228.4,860,1980)}Huzhou
+Comment: 0,0:05:16.50,0:05:19.54,screen,,0,0,0,,{\b1\c&H2E353C&\fs70\frz352.1\move(594.61,156,387.599,340,860,1980)}An Ji
+Comment: 0,0:05:16.50,0:05:19.54,screen,,0,0,0,,{\b1\c&H2E353C&\fs70\frz353.9\move(807.943,332,600.932,520.8,860,1980)}De Qing
+Comment: 0,0:05:16.50,0:05:19.54,screen,,0,0,0,,{\b1\c&H2E353C&\fs70\frz355.8\move(1054.563,434,859.658,605.2,860,1980)}Chong De
+Comment: 0,0:05:16.50,0:05:19.54,screen,,0,0,0,,{\b1\c&H2E353C&\fs70\frz346.5\move(1322.364,322,1114.142,498,860,1980)}Jia Xing
+Comment: 0,0:05:16.50,0:05:19.54,screen,,0,0,0,,{\b1\c&H2E353C&\fs70\frz348.3\move(794.326,626,573.998,814.8,860,1980)}Lin An
+Comment: 0,0:05:17.90,0:05:19.54,screen,,0,0,0,,{\b1\c&H2E353C&\fs70\frz342.4\move(355.332,58.667,254.853,132.267,20,580)}Guang De
+Comment: 0,0:05:18.14,0:05:19.54,screen,,0,0,0,,{\b1\c&H2E353C&\fs70\move(555.205,133.333,507.992,160.533,20,340)\frz338}Chang Xing
+Comment: 0,0:05:24.74,0:05:30.38,screen,,0,0,0,,{\b1\c&H2E353C&\fs50\frz323\t(20,5340,\frz328)\move(876.736,122,757.209,190,20,5340)}Guang De
+Comment: 0,0:05:24.74,0:05:30.38,screen,,0,0,0,,{\b1\c&H2E353C&\fs50\frz316.8\t(20,5340,\frz328)\move(1003.27,162.6,900.386,208.6,20,5340)}Chang Xing
+Comment: 0,0:05:24.74,0:05:30.38,screen,,0,0,0,,{\b1\c&H2E353C&\fs50\frz321.2\t(20,5340,\frz328)\move(1026.873,284.2,934.58,310.2,20,5340)}Huzhou
+Comment: 0,0:05:24.74,0:05:30.38,screen,,0,0,0,,{\b1\c&H2E353C&\fs50\frz321.5\t(20,5340,\frz328)\move(904.321,241.4,798.411,293.4,20,5340)}An Ji
+Comment: 0,0:05:24.74,0:05:30.38,screen,,0,0,0,,{\b1\c&H2E353C&\fs50\frz316.8\t(20,5340,\frz328)\move(963.329,372.2,868.01,380.2,20,5340)}De Qing
+Comment: 0,0:05:24.74,0:05:30.38,screen,,0,0,0,,{\b1\c&H2E353C&\fs50\frz319\t(20,5340,\frz328)\move(995.401,517.8,924.29,553.8,20,5340)}Chong De
+Comment: 0,0:05:24.74,0:05:30.38,screen,,0,0,0,,{\b1\c&H2E353C&\fs50\frz321.6\t(20,5340,\frz328)\move(1141.559,470.2,1070.448,472.2,20,5340)}Jia Xing
+Comment: 0,0:05:24.74,0:05:27.90,screen,,0,0,0,,{\b1\c&H2E353C&\fs50\frz321.5\t(20,3140,\frz328)\move(912.796,460.2,867.406,488.2,20,3140)}Lin An
+Comment: 0,0:05:30.06,0:05:33.02,screen,,0,0,0,,{\fad(780,780)\b1\c&H2E353C&\fs90\pos(527.947,227.333)\frz354.5}Huzhou
+Comment: 0,0:05:30.06,0:05:33.02,screen,,0,0,0,,{\fad(780,780)\b1\c&H2E353C&\fs90\frz4.887\pos(488.7,808)}De Qing
+Comment: 0,0:05:30.06,0:05:33.02,screen,,0,0,0,,{\fad(780,780)\b1\c&H2E353C&\fs90\frz4.521\pos(906.288,822)}Chong De
+Comment: 0,0:05:30.06,0:05:33.02,screen,,0,0,0,,{\fad(780,780)\b1\c&H2E353C&\fs90\frz4.928\pos(1349.598,460)}Jia Xing
+Dialogue: 0,0:07:49.74,0:07:51.74,screen,,0,0,0,,{\fs60\an5\bord2\fad(0,500)\c&H4950F9&\b1\3c&HEEE5EF&\frz11.37\pos(418.345,290)}Mi
+Comment: 0,0:08:30.62,0:08:33.46,screen,,0,0,0,,{\c&HD7B08A&\b1\frz9.2\t(20,1140,\frz6)\move(876.215,253.333,506.751,312,20,1140)}Lin An City
+Comment: 0,0:08:33.46,0:08:33.98,screen,,0,0,0,,{\c&HD7B08A&\b1\frz6.352\move(464.353,328,76.719,432,20,500)}Lin An City
+Comment: 0,0:09:29.86,0:09:33.98,screen,,0,0,0,,{\fad(420,0)\frz5.998\t(2180,2220,\frz0)\c&H443E93&\bord4\3c&H655E5D&\move(890.347,170.667,532.997,173.334,2180,2220)}Lu
+Comment: 0,0:09:49.94,0:09:52.66,screen,,0,0,0,,{\bord5\frz9.472\c&H17117B&\3c&H6F99FF&\move(744.984,96,775.268,224,20,1500)\3a&H64&}Lu
+Comment: 0,0:10:48.50,0:10:51.34,screen,,0,0,0,,{\fs60\b1\c&H000000&\frz12.83\pos(522.902,412)}Guang De
+Comment: 0,0:10:48.50,0:10:51.34,screen,,0,0,0,,{\fs60\b1\c&H000000&\pos(737.906,232)\frz12.64}Chang Xing
+Comment: 0,0:10:48.50,0:10:51.34,screen,,0,0,0,,{\fs60\b1\c&H000000&\pos(858.044,288)\frz17.12}Huzhou
+Comment: 0,0:10:48.50,0:10:51.34,screen,,0,0,0,,{\fs60\b1\c&H000000&\frz15.6\pos(668.776,458.667)}An Ji
+Comment: 0,0:10:48.50,0:10:51.34,screen,,0,0,0,,{\fs60\b1\c&H000000&\pos(871.167,467.667)\frz16.19}De Qing
+Comment: 0,0:10:48.50,0:10:51.34,screen,,0,0,0,,{\fs60\b1\c&H000000&\frz16.19\pos(1052.88,419.667)}Chong De
+Comment: 0,0:10:48.50,0:10:51.34,screen,,0,0,0,,{\fs60\b1\c&H000000&\pos(1188.139,271)\frz15.9}Jia Xing
+Comment: 0,0:10:48.50,0:10:51.34,screen,,0,0,0,,{\fs60\b1\c&H000000&\frz18.45\pos(950.416,621)}Lin An
+Comment: 0,0:10:48.50,0:10:51.34,screen,,0,0,0,,{\fs60\b1\c&H000000&\frz19.3\pos(889.848,785)}Fu Yang
+Comment: 0,0:10:48.50,0:10:51.34,screen,,0,0,0,,{\fs60\b1\c&H000000&\frz24.55\pos(1233.066,740.333)}Shan Yin
+Comment: 0,0:15:16.38,0:15:20.38,screen,,0,0,0,,{\c&H443E93&\bord3\b1\fs60\3c&H6E6369&\frz14.07\move(1193.186,178.666,1172.004,154.666,20,3980)}Lu
+Comment: 0,0:15:20.38,0:15:23.74,screen,,0,0,0,,{\fad(0,700)\bord4\c&H443E93&\b1\fs100,\frz12\3c&H6E6369&\move(1489.969,152,1411.23,152,20,3140)}Lu
+Comment: 0,0:15:32.02,0:15:34.62,screen,,0,0,0,,{\bord4\c&H282F89&\b1\3c&H6F99FF&\3a&H7D&\t(1900,2580,\fs50)\move(1215.394,402.667,1006.418,476.667,1900,2580)}Lu
+Comment: 0,0:15:33.86,0:15:34.62,screen,,0,0,0,,{\bord4\c&H282F89&\b1\3c&H6F99FF&\3a&H22&\t(20,740,\fs60)\move(1561.64,284.333,1064.176,486.466,20,740)}Lu
+Comment: 0,0:15:38.02,0:15:40.38,screen,,0,0,0,,{\bord4\c&H282F89&\b1\3c&H475288&\frz7.529\pos(1381.956,409.667)}Lu
+Dialogue: 0,0:18:13.10,0:18:16.38,screen,,0,0,0,,{\fad(0,820)\bord3\fs80\an5\b1\c&H6068F1&\3c&H75E8FF&\pos(1203.28,440)\frz307.5}Yao
+Dialogue: 0,0:19:40.66,0:19:42.70,screen,,0,0,0,,{\fad(100,0)\bord3\an5\fs55\c&H150B05&\3c&H534A3F&\b1\pos(941.382,496.524)}Huzhou
+Dialogue: 0,0:02:20.74,0:02:21.48,FLIT - Dialogue,,0,0,0,,Tan'er!
+Dialogue: 0,0:02:24.78,0:02:25.74,FLIT - Dialogue,,0,0,0,,Miss,
+Dialogue: 0,0:02:26.64,0:02:28.84,FLIT - Dialogue,,0,0,0,,why do you keep following me?
+Dialogue: 0,0:02:28.88,0:02:30.82,FLIT - Dialogue,,0,0,0,,I'm not following you.
+Dialogue: 0,0:02:32.16,0:02:32.96,FLIT - Dialogue,,0,0,0,,I'm following
+Dialogue: 0,0:02:33.96,0:02:35.30,FLIT - Dialogue,,0,0,0,,the series.
+Dialogue: 0,0:02:36.36,0:02:37.58,FLIT - Dialogue,,0,0,0,,Brothers of the Badao Battalion,
+Dialogue: 0,0:02:38.20,0:02:39.68,FLIT - Dialogue,,0,0,0,,have you followed the series yet?
+Dialogue: 0,0:02:53.36,0:02:54.47,FLIT - Dialogue,,0,0,0,,Be careful, sir.
+Dialogue: 0,0:03:06.24,0:03:07.66,FLIT - Dialogue,,0,0,0,,Where are my shoes?
+Dialogue: 0,0:03:07.70,0:03:08.78,FLIT - Dialogue,,0,0,0,,Alright, let's have a rest here.
+Dialogue: 0,0:03:11.56,0:03:12.19,FLIT - Dialogue,,0,0,0,,Be careful.
+Dialogue: 0,0:03:12.44,0:03:13.80,FLIT - Dialogue,,0,0,0,,Go take a look.
+Dialogue: 0,0:03:14.72,0:03:15.96,FLIT - Dialogue,,0,0,0,,Where is the little girl?
+Dialogue: 0,0:03:16.20,0:03:17.02,FLIT - Dialogue,,0,0,0,,I'm here, sir.
+Dialogue: 0,0:03:17.94,0:03:18.60,FLIT - Dialogue,,0,0,0,,Eat this.
+Dialogue: 0,0:03:19.00,0:03:19.90,FLIT - Dialogue,,0,0,0,,Don't lose it.
+Dialogue: 0,0:03:22.00,0:03:23.74,FLIT - Dialogue,,0,0,0,,Alright, I'll give you some food.
+Dialogue: 0,0:03:25.68,0:03:26.68,FLIT - Dialogue,,0,0,0,,- Liheng. - I've got all the stuff.
+Dialogue: 0,0:03:26.68,0:03:27.68,FLIT - Dialogue,,0,0,0,,Come and get it.
+Dialogue: 0,0:03:28.06,0:03:29.96,FLIT - Dialogue,,0,0,0,,- Alright. - Are you Mr. Ning Liheng?
+Dialogue: 0,0:03:30.24,0:03:31.06,FLIT - Dialogue,,0,0,0,,Yes, I am,
+Dialogue: 0,0:03:31.60,0:03:32.82,FLIT - Dialogue,,0,0,0,,and you are...?
+Dialogue: 0,0:03:33.48,0:03:34.42,FLIT - Dialogue,,0,0,0,,I am Chen Xingdu,
+Dialogue: 0,0:03:35.04,0:03:36.06,FLIT - Dialogue,,0,0,0,,a second lieutenant of the Wude Army.
+Dialogue: 0,0:03:36.48,0:03:37.96,FLIT - Dialogue,,0,0,0,,I participated in the implementation
+Dialogue: 0,0:03:38.12,0:03:38.98,FLIT - Dialogue,,0,0,0,,of your excellent strategies
+Dialogue: 0,0:03:38.98,0:03:40.32,FLIT - Dialogue,,0,0,0,,to fortify the city defenses.
+Dialogue: 0,0:03:40.88,0:03:42.08,FLIT - Dialogue,,0,0,0,,If the earth dragon's rolling over...
+Dialogue: 0,0:03:42.08,0:03:42.58,FLIT - Dialogue,,0,0,0,,Sir,
+Dialogue: 0,0:03:43.60,0:03:44.74,FLIT - Dialogue,,0,0,0,,please, just tell me what you want.
+Dialogue: 0,0:03:46.36,0:03:47.52,FLIT - Dialogue,,0,0,0,,Though I'm embarrassed to admit it,
+Dialogue: 0,0:03:48.16,0:03:49.74,FLIT - Dialogue,,0,0,0,,I bought my rank as a second lieutenant.
+Dialogue: 0,0:03:49.96,0:03:52.52,FLIT - Dialogue,,0,0,0,,I've only ever handled the transportation\Nof horses and supplies.
+Dialogue: 0,0:03:53.08,0:03:54.34,FLIT - Dialogue,,0,0,0,,But now, I've been ordered...
+Dialogue: 0,0:03:58.68,0:04:00.80,FLIT - Dialogue,,0,0,0,,to escort them to the capital,
+Dialogue: 0,0:04:00.80,0:04:01.40,FLIT - Dialogue,,0,0,0,,it's...
+Dialogue: 0,0:04:02.44,0:04:03.92,FLIT - Dialogue,,0,0,0,,I'm neither powerful nor resourceful enough for the task.
+Dialogue: 0,0:04:04.80,0:04:06.12,FLIT - Dialogue,,0,0,0,,And you're a man of great wisdom, sir.
+Dialogue: 0,0:04:06.12,0:04:07.46,FLIT - Dialogue,,0,0,0,,I'm sure you can guide me through this challenge.
+Dialogue: 0,0:04:07.76,0:04:09.18,FLIT - Dialogue,,0,0,0,,I humbly ask for your help.
+Dialogue: 0,0:04:22.88,0:04:23.52,FLIT - Dialogue,,0,0,0,,I'll help you.
+Dialogue: 0,0:04:24.20,0:04:25.36,FLIT - Dialogue,,0,0,0,,Thank you, sir!
+Dialogue: 0,0:04:29.32,0:04:30.42,FLIT - Dialogue,,0,0,0,,The Celestial Master commands us
+Dialogue: 0,0:04:30.48,0:04:32.28,FLIT - Dialogue,,0,0,0,,to chase down the merchants of Lin An with all haste!
+Dialogue: 0,0:04:34.48,0:04:36.20,FLIT - Dialogue,,0,0,0,,Why is Bao Daoyi taking so many people out of the city?
+Dialogue: 0,0:04:38.00,0:04:39.92,FLIT - Dialogue,,0,0,0,,The three major families of Lin An have all fled.
+Dialogue: 0,0:04:40.04,0:04:41.32,FLIT - Dialogue,,0,0,0,,This naturally worries Bao Daoyi.
+Dialogue: 0,0:04:41.76,0:04:43.04,FLIT - Dialogue,,0,0,0,,I heard he would take thousands of men out.
+Dialogue: 0,0:04:46.48,0:04:47.44,FLIT - Dialogue,,0,0,0,,Where are you going?
+Dialogue: 0,0:04:47.52,0:04:48.46,FLIT - Dialogue,,0,0,0,,To capture someone!
+Dialogue: 0,0:04:49.84,0:04:50.88,FLIT - Dialogue,,0,0,0,,Sir, please take a look.
+Dialogue: 0,0:04:51.00,0:04:52.46,FLIT - Dialogue,,0,0,0,,This is the map you requested.
+Dialogue: 0,0:04:54.72,0:04:56.42,FLIT - Dialogue,,0,0,0,,I was in charge of transporting supplies,
+Dialogue: 0,0:04:56.72,0:04:58.50,FLIT - Dialogue,,0,0,0,,so I'm quite familiar with the surrounding terrain.
+Dialogue: 0,0:04:58.56,0:04:59.68,FLIT - Dialogue,,0,0,0,,This is a sketch map.
+Dialogue: 0,0:05:06.34,0:05:07.78,FLIT - Dialogue,,0,0,0,,It's unlikely to take them all the way to the capital.
+Dialogue: 0,0:05:08.22,0:05:09.48,FLIT - Dialogue,,0,0,0,,Head to Huzhou first.
+Dialogue: 0,0:05:09.68,0:05:10.64,FLIT - Dialogue,,0,0,0,,Huzhou?
+Dialogue: 0,0:05:12.04,0:05:12.82,FLIT - Dialogue,,0,0,0,,But among the nearby towns,
+Dialogue: 0,0:05:12.96,0:05:14.36,FLIT - Dialogue,,0,0,0,,Jia Xing is the easiest to reach.
+Dialogue: 0,0:05:15.72,0:05:16.74,FLIT - Dialogue,,0,0,0,,Along the canal,
+Dialogue: 0,0:05:16.96,0:05:18.70,FLIT - Dialogue,,0,0,0,,Jia Xing is the wealthiest place after Lin An.
+Dialogue: 0,0:05:20.20,0:05:21.76,FLIT - Dialogue,,0,0,0,,Now that the rebels have taken Lin An,
+Dialogue: 0,0:05:22.08,0:05:24.06,FLIT - Dialogue,,0,0,0,,they're most likely to target Jia Xing next.
+Dialogue: 0,0:05:25.56,0:05:26.78,FLIT - Dialogue,,0,0,0,,Huzhou isn't a key town,
+Dialogue: 0,0:05:27.08,0:05:28.50,FLIT - Dialogue,,0,0,0,,and it's separated by mountains and waterways.
+Dialogue: 0,0:05:29.20,0:05:30.84,FLIT - Dialogue,,0,0,0,,The rebels are unlikely to attack it anytime soon.
+Dialogue: 0,0:05:31.52,0:05:33.26,FLIT - Dialogue,,0,0,0,,We should take the route between these two rivers.
+Dialogue: 0,0:05:36.04,0:05:38.50,FLIT - Dialogue,,0,0,0,,But the road to Huzhou\Nis mountainous and dense with forests.
+Dialogue: 0,0:05:43.24,0:05:44.74,FLIT - Dialogue,,0,0,0,,These nobles and merchants
+Dialogue: 0,0:05:44.96,0:05:46.46,FLIT - Dialogue,,0,0,0,,have brought all their possessions with them.
+Dialogue: 0,0:05:46.88,0:05:48.24,FLIT - Dialogue,,0,0,0,,How can they navigate mountain roads
+Dialogue: 0,0:05:48.88,0:05:50.24,FLIT - Dialogue,,0,0,0,,with so many carts and belongings?
+Dialogue: 0,0:05:51.40,0:05:52.94,FLIT - Dialogue,,0,0,0,,To survive, they'll have to sacrifice their wealth
+Dialogue: 0,0:05:54.00,0:05:55.44,FLIT - Dialogue,,0,0,0,,and leave all unnecessary baggage behind.
+Dialogue: 0,0:05:57.56,0:05:58.14,FLIT - Dialogue,,0,0,0,,But...
+Dialogue: 0,0:05:59.60,0:06:00.94,FLIT - Dialogue,,0,0,0,,There's no reason to hesitate, Commander Chen.
+Dialogue: 0,0:06:02.56,0:06:04.72,FLIT - Dialogue,,0,0,0,,It's already a blessing that we've managed to escape.
+Dialogue: 0,0:06:05.04,0:06:07.38,FLIT - Dialogue,,0,0,0,,Material possessions are nothing compared to our lives.
+Dialogue: 0,0:06:10.52,0:06:11.38,FLIT - Dialogue,,0,0,0,,The Su family
+Dialogue: 0,0:06:11.72,0:06:13.00,FLIT - Dialogue,,0,0,0,,is willing to be the first to part with our belongings
+Dialogue: 0,0:06:13.40,0:06:14.70,FLIT - Dialogue,,0,0,0,,and head to Huzhou with only the essentials.
+Dialogue: 0,0:06:16.72,0:06:17.70,FLIT - Dialogue,,0,0,0,,Alright,
+Dialogue: 0,0:06:18.16,0:06:19.20,FLIT - Dialogue,,0,0,0,,I'll give it a try.
+Dialogue: 0,0:06:21.12,0:06:22.20,FLIT - Dialogue,,0,0,0,,Tan'er, that's a wise decision.
+Dialogue: 0,0:06:23.28,0:06:24.56,FLIT - Dialogue,,0,0,0,,I agree with your analysis.
+Dialogue: 0,0:06:24.84,0:06:25.86,FLIT - Dialogue,,0,0,0,,If we go to Jia Xing,
+Dialogue: 0,0:06:26.12,0:06:27.36,FLIT - Dialogue,,0,0,0,,we might be walking into the lion's den again.
+Dialogue: 0,0:06:31.04,0:06:31.78,FLIT - Dialogue,,0,0,0,,Wait.
+Dialogue: 0,0:06:32.30,0:06:34.64,FLIT - Dialogue,,0,0,0,,- No way! - Alright. Calm down, sir.
+Dialogue: 0,0:06:35.42,0:06:36.14,FLIT - Dialogue,,0,0,0,,Let me help you.
+Dialogue: 0,0:06:36.14,0:06:37.30,FLIT - Dialogue,,0,0,0,,Looks like no one else is willing to do it.
+Dialogue: 0,0:06:37.30,0:06:38.46,FLIT - Dialogue,,0,0,0,,Calm down, everyone.
+Dialogue: 0,0:06:45.36,0:06:46.86,FLIT - Dialogue,,0,0,0,,Let those rich people
+Dialogue: 0,0:06:47.24,0:06:48.34,FLIT - Dialogue,,0,0,0,,fend for themselves!
+Dialogue: 0,0:06:51.24,0:06:53.24,FLIT - Dialogue,,0,0,0,,Commander Chen, could you spare a few men to escort them?
+Dialogue: 0,0:06:54.48,0:06:55.72,FLIT - Dialogue,,0,0,0,,They've decided to go their own way.
+Dialogue: 0,0:06:56.24,0:06:57.40,FLIT - Dialogue,,0,0,0,,Why should we escort them?
+Dialogue: 0,0:06:58.40,0:07:00.34,FLIT - Dialogue,,0,0,0,,The rebels are only after valuables.
+Dialogue: 0,0:07:00.72,0:07:01.96,FLIT - Dialogue,,0,0,0,,We should discard the merchants' treasures
+Dialogue: 0,0:07:02.24,0:07:03.22,FLIT - Dialogue,,0,0,0,,to distract the rebels.
+Dialogue: 0,0:07:03.72,0:07:04.98,FLIT - Dialogue,,0,0,0,,The farther the valuables lead them away, the better.
+Dialogue: 0,0:07:06.24,0:07:07.32,FLIT - Dialogue,,0,0,0,,I see!
+Dialogue: 0,0:07:10.16,0:07:10.86,FLIT - Dialogue,,0,0,0,,Hold on!
+Dialogue: 0,0:07:11.36,0:07:12.08,FLIT - Dialogue,,0,0,0,,Sir.
+Dialogue: 0,0:07:12.32,0:07:13.10,FLIT - Dialogue,,0,0,0,,What are you...?
+Dialogue: 0,0:07:13.84,0:07:14.84,FLIT - Dialogue,,0,0,0,,I've been ordered
+Dialogue: 0,0:07:15.08,0:07:16.10,FLIT - Dialogue,,0,0,0,,to escort you on your journey.
+Dialogue: 0,0:07:24.00,0:07:26.10,FLIT - Dialogue,,0,0,0,,We mustn't let those merchants escape.
+Dialogue: 0,0:07:26.52,0:07:27.60,FLIT - Dialogue,,0,0,0,,Split into five groups,
+Dialogue: 0,0:07:27.72,0:07:28.90,FLIT - Dialogue,,0,0,0,,follow the main road,
+Dialogue: 0,0:07:29.12,0:07:30.96,FLIT - Dialogue,,0,0,0,,and bring them back to me!
+Dialogue: 0,0:07:31.08,0:07:31.84,FLIT - Dialogue,,0,0,0,,Yes, sir!
+Dialogue: 0,0:07:31.88,0:07:32.84,FLIT - Dialogue,,0,0,0,,Go!
+Dialogue: 0,0:07:38.40,0:07:39.07,FLIT - Dialogue,,0,0,0,,Sir,
+Dialogue: 0,0:07:39.08,0:07:40.28,FLIT - Dialogue,,0,0,0,,please keep some of these for me.
+Dialogue: 0,0:07:48.72,0:07:49.32,FLIT - Dialogue,,0,0,0,,Look, sir.
+Dialogue: 0,0:07:50.28,0:07:50.90,FLIT - Dialogue,,0,0,0,,Advance!
+Dialogue: 0,0:07:51.24,0:07:52.88,FLIT - Dialogue,,0,0,0,,There must be wealthy merchants ahead!
+Dialogue: 0,0:07:57.04,0:07:58.44,FLIT - Dialogue,,0,0,0,,When will we get there?
+Dialogue: 0,0:07:58.92,0:08:00.40,FLIT - Dialogue,,0,0,0,,I can barely feel my legs.
+Dialogue: 0,0:08:00.70,0:08:02.10,FLIT - Dialogue,,0,0,0,,Do you have any water left?
+Dialogue: 0,0:08:10.68,0:08:11.40,FLIT - Dialogue,,0,0,0,,Mr. Ning,
+Dialogue: 0,0:08:11.54,0:08:12.68,FLIT - Dialogue,,0,0,0,,according to the scouts,
+Dialogue: 0,0:08:13.12,0:08:15.52,FLIT - Dialogue,,0,0,0,,the rebels have split into five groups\Nand are chasing those wealthy merchants.
+Dialogue: 0,0:08:15.52,0:08:15.96,FLIT - Dialogue,,0,0,0,,Let me do it.
+Dialogue: 0,0:08:15.96,0:08:16.98,FLIT - Dialogue,,0,0,0,,They're getting farther from us.
+Dialogue: 0,0:08:17.44,0:08:18.64,FLIT - Dialogue,,0,0,0,,Good call, Mr. Ning!
+Dialogue: 0,0:08:18.68,0:08:19.28,FLIT - Dialogue,,0,0,0,,Got it.
+Dialogue: 0,0:08:19.28,0:08:20.40,FLIT - Dialogue,,0,0,0,,Just be glad you're still alive.
+Dialogue: 0,0:08:21.12,0:08:21.92,FLIT - Dialogue,,0,0,0,,Hurry up!
+Dialogue: 0,0:08:22.08,0:08:23.08,FLIT - Dialogue,,0,0,0,,Those at the back, pick up the pace!
+Dialogue: 0,0:08:23.28,0:08:24.06,FLIT - Dialogue,,0,0,0,,Keep up!
+Dialogue: 0,0:08:24.82,0:08:25.44,FLIT - Dialogue,,0,0,0,,Liheng,
+Dialogue: 0,0:08:25.68,0:08:26.60,FLIT - Dialogue,,0,0,0,,how are you holding up?
+Dialogue: 0,0:08:26.86,0:08:27.50,FLIT - Dialogue,,0,0,0,,I'm fine.
+Dialogue: 0,0:08:28.04,0:08:28.78,FLIT - Dialogue,,0,0,0,,Let's keep moving.
+Dialogue: 0,0:08:28.96,0:08:29.58,FLIT - Dialogue,,0,0,0,,Mr. Ning...
+Dialogue: 0,0:08:36.44,0:08:37.72,FLIT - Dialogue,,0,0,0,,Watch your step!
+Dialogue: 0,0:08:37.84,0:08:39.00,FLIT - Dialogue,,0,0,0,,Cross the bridge in an orderly fashion!
+Dialogue: 0,0:08:41.08,0:08:42.28,FLIT - Dialogue,,0,0,0,,One person at a time!
+Dialogue: 0,0:08:45.48,0:08:47.14,FLIT - Dialogue,,0,0,0,,Keep up!
+Dialogue: 0,0:08:54.40,0:08:55.42,FLIT - Dialogue,,0,0,0,,Be careful, Tan'er.
+Dialogue: 0,0:08:59.22,0:09:00.74,FLIT - Dialogue,,0,0,0,,Let's rest here for a bit.
+Dialogue: 0,0:09:01.70,0:09:02.50,FLIT - Dialogue,,0,0,0,,Xiaochan,
+Dialogue: 0,0:09:02.50,0:09:03.20,FLIT - Dialogue,,0,0,0,,take a break.
+Dialogue: 0,0:09:03.40,0:09:04.10,FLIT - Dialogue,,0,0,0,,Liheng...
+Dialogue: 0,0:09:06.00,0:09:06.82,FLIT - Dialogue,,0,0,0,,You must be tired.
+Dialogue: 0,0:09:07.20,0:09:08.64,FLIT - Dialogue,,0,0,0,,You're looking paler and paler.
+Dialogue: 0,0:09:08.90,0:09:09.80,FLIT - Dialogue,,0,0,0,,What's going on?
+Dialogue: 0,0:09:10.12,0:09:11.30,FLIT - Dialogue,,0,0,0,,You're burning up.
+Dialogue: 0,0:09:12.72,0:09:14.10,FLIT - Dialogue,,0,0,0,,It's just a cold.
+Dialogue: 0,0:09:14.44,0:09:15.18,FLIT - Dialogue,,0,0,0,,Don't worry.
+Dialogue: 0,0:09:16.12,0:09:16.94,FLIT - Dialogue,,0,0,0,,Mr. Ning,
+Dialogue: 0,0:09:17.76,0:09:19.16,FLIT - Dialogue,,0,0,0,,everyone has crossed the river.
+Dialogue: 0,0:09:19.36,0:09:21.34,FLIT - Dialogue,,0,0,0,,We'll head into the mountains after a short break.
+Dialogue: 0,0:09:23.56,0:09:24.95,FLIT - Dialogue,,0,0,0,,Who are the rebels closest to us?
+Dialogue: 0,0:09:25.56,0:09:26.50,FLIT - Dialogue,,0,0,0,,A group led by someone surnamed Lu.
+Dialogue: 0,0:09:26.92,0:09:27.86,FLIT - Dialogue,,0,0,0,,They're only a few li away
+Dialogue: 0,0:09:27.96,0:09:28.94,FLIT - Dialogue,,0,0,0,,and are heading north.
+Dialogue: 0,0:09:30.36,0:09:31.48,FLIT - Dialogue,,0,0,0,,Hurry!
+Dialogue: 0,0:09:31.56,0:09:32.92,FLIT - Dialogue,,0,0,0,,Don't let the merchants escape!
+Dialogue: 0,0:09:36.46,0:09:37.62,FLIT - Dialogue,,0,0,0,,Oh no.
+Dialogue: 0,0:09:39.28,0:09:40.44,FLIT - Dialogue,,0,0,0,,Put out the fire now!
+Dialogue: 0,0:09:41.16,0:09:41.96,FLIT - Dialogue,,0,0,0,,Liheng?
+Dialogue: 0,0:09:41.96,0:09:42.94,FLIT - Dialogue,,0,0,0,,Put out the fire!
+Dialogue: 0,0:09:43.12,0:09:44.12,FLIT - Dialogue,,0,0,0,,Is it not allowed to make a fire?
+Dialogue: 0,0:09:44.24,0:09:45.04,FLIT - Dialogue,,0,0,0,,I didn't know.
+Dialogue: 0,0:09:45.88,0:09:47.78,FLIT - Dialogue,,0,0,0,,We just wanted to cook some soup.
+Dialogue: 0,0:09:51.02,0:09:52.70,FLIT - Dialogue,,0,0,0,,We've been searching all day,
+Dialogue: 0,0:09:52.88,0:09:54.48,FLIT - Dialogue,,0,0,0,,but we haven't seen a single soul.
+Dialogue: 0,0:09:55.92,0:09:56.80,FLIT - Dialogue,,0,0,0,,I've got news!
+Dialogue: 0,0:09:58.04,0:09:58.76,FLIT - Dialogue,,0,0,0,,Commander Lu,
+Dialogue: 0,0:09:58.92,0:10:01.08,FLIT - Dialogue,,0,0,0,,a large group of refugees was spotted at Shiqiao Crossing!
+Dialogue: 0,0:10:01.74,0:10:03.38,FLIT - Dialogue,,0,0,0,,Let's head back!
+Dialogue: 0,0:10:04.80,0:10:05.50,FLIT - Dialogue,,0,0,0,,Commander Chen,
+Dialogue: 0,0:10:06.48,0:10:07.74,FLIT - Dialogue,,0,0,0,,the scouts up ahead have reported...
+Dialogue: 0,0:10:09.92,0:10:11.22,FLIT - Dialogue,,0,0,0,,Mr. Ning,
+Dialogue: 0,0:10:11.88,0:10:12.82,FLIT - Dialogue,,0,0,0,,bad news!
+Dialogue: 0,0:10:13.04,0:10:13.90,FLIT - Dialogue,,0,0,0,,Lu's forces
+Dialogue: 0,0:10:13.98,0:10:15.30,FLIT - Dialogue,,0,0,0,,turned back at Shiqiao Crossing.
+Dialogue: 0,0:10:16.28,0:10:17.40,FLIT - Dialogue,,0,0,0,,They've found us!
+Dialogue: 0,0:10:17.94,0:10:20.14,FLIT - Dialogue,,0,0,0,,Charge!
+Dialogue: 0,0:10:20.94,0:10:21.92,FLIT - Dialogue,,0,0,0,,Charge!
+Dialogue: 0,0:10:22.92,0:10:23.78,FLIT - Dialogue,,0,0,0,,How many men does he have?
+Dialogue: 0,0:10:25.20,0:10:26.44,FLIT - Dialogue,,0,0,0,,Around a thousand.
+Dialogue: 0,0:10:27.16,0:10:28.56,FLIT - Dialogue,,0,0,0,,Are there any other groups of pursuers nearby?
+Dialogue: 0,0:10:29.12,0:10:30.88,FLIT - Dialogue,,0,0,0,,The other groups are
+Dialogue: 0,0:10:31.34,0:10:32.90,FLIT - Dialogue,,0,0,0,,around here and here.
+Dialogue: 0,0:10:35.36,0:10:36.14,FLIT - Dialogue,,0,0,0,,Commander Chen,
+Dialogue: 0,0:10:36.80,0:10:37.59,FLIT - Dialogue,,0,0,0,,how many soldiers do you have?
+Dialogue: 0,0:10:38.00,0:10:39.26,FLIT - Dialogue,,0,0,0,,Over three thousand.
+Dialogue: 0,0:10:42.84,0:10:43.92,FLIT - Dialogue,,0,0,0,,Then what are you waiting for?
+Dialogue: 0,0:10:43.92,0:10:44.68,FLIT - Dialogue,,0,0,0,,Wait.
+Dialogue: 0,0:10:45.36,0:10:46.24,FLIT - Dialogue,,0,0,0,,What do you mean?
+Dialogue: 0,0:10:46.52,0:10:48.14,FLIT - Dialogue,,0,0,0,,The rebel forces are spread out
+Dialogue: 0,0:10:48.14,0:10:49.44,FLIT - Dialogue,,0,0,0,,and separated by rivers,
+Dialogue: 0,0:10:49.68,0:10:50.66,FLIT - Dialogue,,0,0,0,,so they can't easily support each other.
+Dialogue: 0,0:10:50.72,0:10:52.78,FLIT - Dialogue,,0,0,0,,Only about a thousand of them are chasing us now.
+Dialogue: 0,0:10:53.36,0:10:54.88,FLIT - Dialogue,,0,0,0,,Given our numbers, we have the advantage.
+Dialogue: 0,0:10:55.04,0:10:55.88,FLIT - Dialogue,,0,0,0,,We can fight them.
+Dialogue: 0,0:10:56.74,0:10:57.50,FLIT - Dialogue,,0,0,0,,Fight?
+Dialogue: 0,0:10:58.84,0:11:00.94,FLIT - Dialogue,,0,0,0,,I bought my rank!
+Dialogue: 0,0:11:01.28,0:11:02.42,FLIT - Dialogue,,0,0,0,,And most of my three thousand soldiers
+Dialogue: 0,0:11:02.68,0:11:04.42,FLIT - Dialogue,,0,0,0,,are just hired hands
+Dialogue: 0,0:11:04.80,0:11:06.28,FLIT - Dialogue,,0,0,0,,who came here to make a little money.
+Dialogue: 0,0:11:06.48,0:11:07.90,FLIT - Dialogue,,0,0,0,,They don't know how to fight!
+Dialogue: 0,0:11:08.36,0:11:09.60,FLIT - Dialogue,,0,0,0,,We've got an ambush ahead
+Dialogue: 0,0:11:10.08,0:11:11.40,FLIT - Dialogue,,0,0,0,,and nowhere to retreat.
+Dialogue: 0,0:11:12.16,0:11:15.38,FLIT - Dialogue,,0,0,0,,Moreover, many of the refugees\Nare women, children, and the elderly.
+Dialogue: 0,0:11:16.00,0:11:17.30,FLIT - Dialogue,,0,0,0,,Do you really think we can escape?
+Dialogue: 0,0:11:18.40,0:11:19.48,FLIT - Dialogue,,0,0,0,,How about
+Dialogue: 0,0:11:20.88,0:11:22.30,FLIT - Dialogue,,0,0,0,,we leave them here?
+Dialogue: 0,0:11:23.20,0:11:24.80,FLIT - Dialogue,,0,0,0,,That way, we might still have a chance to survive.
+Dialogue: 0,0:11:25.08,0:11:26.12,FLIT - Dialogue,,0,0,0,,Commander Chen,
+Dialogue: 0,0:11:27.72,0:11:29.78,FLIT - Dialogue,,0,0,0,,didn't you bring these refugees along
+Dialogue: 0,0:11:30.78,0:11:34.12,FLIT - Dialogue,,0,0,0,,to cover up your desertion?
+Dialogue: 0,0:11:35.04,0:11:35.88,FLIT - Dialogue,,0,0,0,,You...!
+Dialogue: 0,0:11:36.88,0:11:37.80,FLIT - Dialogue,,0,0,0,,Now that Lin An's fallen,
+Dialogue: 0,0:11:38.44,0:11:41.60,FLIT - Dialogue,,0,0,0,,the Wude Army's actions will soon be reported\Nto the Bureau of Military Affairs in the capital.
+Dialogue: 0,0:11:42.76,0:11:45.64,FLIT - Dialogue,,0,0,0,,You can either try to earn a better future\Nby trying to save the day
+Dialogue: 0,0:11:46.60,0:11:49.98,FLIT - Dialogue,,0,0,0,,or wait to be charged with desertion.
+Dialogue: 0,0:11:52.08,0:11:52.90,FLIT - Dialogue,,0,0,0,,Today,
+Dialogue: 0,0:11:53.84,0:11:55.02,FLIT - Dialogue,,0,0,0,,the choice is yours.
+Dialogue: 0,0:11:56.28,0:11:57.84,FLIT - Dialogue,,0,0,0,,If we hadn't listened to you,
+Dialogue: 0,0:11:58.16,0:12:00.00,FLIT - Dialogue,,0,0,0,,we wouldn't be in this mess!
+Dialogue: 0,0:12:00.88,0:12:01.90,FLIT - Dialogue,,0,0,0,,Commander Chen,
+Dialogue: 0,0:12:02.20,0:12:03.42,FLIT - Dialogue,,0,0,0,,my husband isn't a deity.
+Dialogue: 0,0:12:03.68,0:12:04.88,FLIT - Dialogue,,0,0,0,,He can't predict everything.
+Dialogue: 0,0:12:05.20,0:12:06.02,FLIT - Dialogue,,0,0,0,,Besides,
+Dialogue: 0,0:12:06.40,0:12:07.74,FLIT - Dialogue,,0,0,0,,you're fighting for your own life now.
+Dialogue: 0,0:12:10.44,0:12:11.98,FLIT - Dialogue,,0,0,0,,If you try to run away, you'll only die.
+Dialogue: 0,0:12:12.94,0:12:14.54,FLIT - Dialogue,,0,0,0,,But if you lead your troops into battle,
+Dialogue: 0,0:12:15.20,0:12:16.56,FLIT - Dialogue,,0,0,0,,there will be a chance of survival,
+Dialogue: 0,0:12:16.72,0:12:17.80,FLIT - Dialogue,,0,0,0,,and you can also earn credit for yourself.
+Dialogue: 0,0:12:19.32,0:12:20.26,FLIT - Dialogue,,0,0,0,,The decision
+Dialogue: 0,0:12:20.88,0:12:21.92,FLIT - Dialogue,,0,0,0,,is yours.
+Dialogue: 0,0:12:23.94,0:12:24.52,FLIT - Dialogue,,0,0,0,,The way
+Dialogue: 0,0:12:25.12,0:12:26.38,FLIT - Dialogue,,0,0,0,,can be shown by others,
+Dialogue: 0,0:12:27.44,0:12:28.20,FLIT - Dialogue,,0,0,0,,but your life
+Dialogue: 0,0:12:29.16,0:12:30.38,FLIT - Dialogue,,0,0,0,,is something you must fight for yourself.
+Dialogue: 0,0:12:39.88,0:12:40.86,FLIT - Dialogue,,0,0,0,,Brothers,
+Dialogue: 0,0:12:41.36,0:12:42.24,FLIT - Dialogue,,0,0,0,,the rebels
+Dialogue: 0,0:12:42.56,0:12:43.44,FLIT - Dialogue,,0,0,0,,are catching up with us.
+Dialogue: 0,0:12:44.72,0:12:46.86,FLIT - Dialogue,,0,0,0,,This payment was given to us by the common folk.
+Dialogue: 0,0:12:48.44,0:12:49.50,FLIT - Dialogue,,0,0,0,,Let them leave first,
+Dialogue: 0,0:12:50.00,0:12:51.10,FLIT - Dialogue,,0,0,0,,and we'll stay behind.
+Dialogue: 0,0:12:54.20,0:12:54.98,FLIT - Dialogue,,0,0,0,,Why do we have to fight?
+Dialogue: 0,0:12:55.04,0:12:56.00,FLIT - Dialogue,,0,0,0,,- Weren't we supposed to be running for our lives? - Right.
+Dialogue: 0,0:12:56.08,0:12:56.87,FLIT - Dialogue,,0,0,0,,Why should we fight?
+Dialogue: 0,0:12:56.92,0:12:57.88,FLIT - Dialogue,,0,0,0,,How are we supposed to fight?
+Dialogue: 0,0:12:57.88,0:12:58.28,FLIT - Dialogue,,0,0,0,,Yeah,
+Dialogue: 0,0:12:58.28,0:12:59.34,FLIT - Dialogue,,0,0,0,,why do we have to fight?
+Dialogue: 0,0:13:00.62,0:13:02.04,FLIT - Dialogue,,0,0,0,,If we don't fight, we'll die!
+Dialogue: 0,0:13:02.08,0:13:02.82,FLIT - Dialogue,,0,0,0,,Got it?
+Dialogue: 0,0:13:03.08,0:13:03.90,FLIT - Dialogue,,0,0,0,,Got it.
+Dialogue: 0,0:13:04.32,0:13:06.82,FLIT - Dialogue,,0,0,0,,Our names are all on the military service records.
+Dialogue: 0,0:13:06.92,0:13:08.20,FLIT - Dialogue,,0,0,0,,Where can we run to?
+Dialogue: 0,0:13:08.88,0:13:09.84,FLIT - Dialogue,,0,0,0,,If we win,
+Dialogue: 0,0:13:10.12,0:13:11.32,FLIT - Dialogue,,0,0,0,,we'll not only get promoted
+Dialogue: 0,0:13:11.40,0:13:12.36,FLIT - Dialogue,,0,0,0,,but also get rich.
+Dialogue: 0,0:13:12.60,0:13:14.08,FLIT - Dialogue,,0,0,0,,Even if we're unfortunate enough to die in battle,
+Dialogue: 0,0:13:14.48,0:13:15.60,FLIT - Dialogue,,0,0,0,,our family
+Dialogue: 0,0:13:15.76,0:13:17.40,FLIT - Dialogue,,0,0,0,,will receive compensation.
+Dialogue: 0,0:13:19.92,0:13:21.48,FLIT - Dialogue,,0,0,0,,Those people are rebels.
+Dialogue: 0,0:13:22.04,0:13:24.12,FLIT - Dialogue,,0,0,0,,When they fight, they play dirty.
+Dialogue: 0,0:13:24.36,0:13:25.34,FLIT - Dialogue,,0,0,0,,They started this uprising,
+Dialogue: 0,0:13:25.36,0:13:27.24,FLIT - Dialogue,,0,0,0,,and they're out to kill us!
+Dialogue: 0,0:13:28.16,0:13:30.32,FLIT - Dialogue,,0,0,0,,The good news is there are only a thousand of them nearby,
+Dialogue: 0,0:13:30.44,0:13:31.84,FLIT - Dialogue,,0,0,0,,while there are three thousand of us,
+Dialogue: 0,0:13:32.40,0:13:33.98,FLIT - Dialogue,,0,0,0,,so it's three against one.
+Dialogue: 0,0:13:34.56,0:13:35.90,FLIT - Dialogue,,0,0,0,,We've got no choice but to fight.
+Dialogue: 0,0:13:36.28,0:13:37.10,FLIT - Dialogue,,0,0,0,,This is
+Dialogue: 0,0:13:38.04,0:13:39.20,FLIT - Dialogue,,0,0,0,,our chance to survive!
+Dialogue: 0,0:13:41.62,0:13:42.94,FLIT - Dialogue,,0,0,0,,If you want to live,
+Dialogue: 0,0:13:43.28,0:13:44.70,FLIT - Dialogue,,0,0,0,,pick up your weapons
+Dialogue: 0,0:13:45.12,0:13:47.00,FLIT - Dialogue,,0,0,0,,and fight your way out!
+Dialogue: 0,0:13:47.50,0:13:48.12,FLIT - Dialogue,,0,0,0,,Kill them!
+Dialogue: 0,0:13:48.12,0:13:49.42,FLIT - Dialogue,,0,0,0,,I want to live!
+Dialogue: 0,0:13:49.68,0:13:50.30,FLIT - Dialogue,,0,0,0,,Kill them!
+Dialogue: 0,0:13:50.48,0:13:51.42,FLIT - Dialogue,,0,0,0,,Kill them!
+Dialogue: 0,0:13:51.56,0:13:52.96,FLIT - Dialogue,,0,0,0,,Fight them to the end!
+Dialogue: 0,0:13:53.24,0:13:55.95,FLIT - Dialogue,,0,0,0,,Kill them!
+Dialogue: 0,0:13:56.08,0:14:01.04,FLIT - Dialogue,,0,0,0,,Kill them!
+Dialogue: 0,0:14:06.48,0:14:07.40,FLIT - Dialogue,,0,0,0,,Take care of Tan'er.
+Dialogue: 0,0:14:08.92,0:14:10.12,FLIT - Dialogue,,0,0,0,,Take care, sir.
+Dialogue: 0,0:14:10.40,0:14:11.70,FLIT - Dialogue,,0,0,0,,Be careful at all times.
+Dialogue: 0,0:14:15.52,0:14:16.46,FLIT - Dialogue,,0,0,0,,Wait for me in Huzhou.
+Dialogue: 0,0:14:23.24,0:14:24.18,FLIT - Dialogue,,0,0,0,,Are you worried that I'll die?
+Dialogue: 0,0:14:31.56,0:14:33.08,FLIT - Dialogue,,0,0,0,,We tied our hair in marriage,
+Dialogue: 0,0:14:34.24,0:14:35.54,FLIT - Dialogue,,0,0,0,,and now we go through thick and thin together.
+Dialogue: 0,0:14:36.88,0:14:38.26,FLIT - Dialogue,,0,0,0,,I won't stay and distract you,
+Dialogue: 0,0:14:39.00,0:14:40.56,FLIT - Dialogue,,0,0,0,,but you mustn't make me a lonely widow either.
+Dialogue: 0,0:14:51.42,0:14:52.20,FLIT - Dialogue,,0,0,0,,Go!
+Dialogue: 0,0:14:54.44,0:14:55.88,FLIT - Dialogue,,0,0,0,,- Liheng... - Take care, sir!
+Dialogue: 0,0:15:01.16,0:15:01.84,FLIT - Dialogue,,0,0,0,,Commander Liu,
+Dialogue: 0,0:15:02.48,0:15:03.28,FLIT - Dialogue,,0,0,0,,Lu Qiao's force
+Dialogue: 0,0:15:03.40,0:15:04.71,FLIT - Dialogue,,0,0,0,,has already entered the forest\Non the northern bank of the Qianxi River.
+Dialogue: 0,0:15:05.70,0:15:06.44,FLIT - Dialogue,,0,0,0,,Got it.
+Dialogue: 0,0:15:07.14,0:15:08.76,FLIT - Dialogue,,0,0,0,,Look closely at the portrait you get.
+Dialogue: 0,0:15:09.44,0:15:10.78,FLIT - Dialogue,,0,0,0,,Anyone who resembles the man in it
+Dialogue: 0,0:15:11.00,0:15:12.08,FLIT - Dialogue,,0,0,0,,must be brought back to me!
+Dialogue: 0,0:15:12.08,0:15:13.06,FLIT - Dialogue,,0,0,0,,Yes, ma'am!
+Dialogue: 0,0:15:48.10,0:15:49.20,FLIT - Dialogue,,0,0,0,,It's an ambush!
+Dialogue: 0,0:15:49.20,0:15:50.60,FLIT - Dialogue,,0,0,0,,They've set up an ambush!
+Dialogue: 0,0:15:50.60,0:15:51.68,FLIT - Dialogue,,0,0,0,,There's an ambush!
+Dialogue: 0,0:16:01.02,0:16:02.16,FLIT - Dialogue,,0,0,0,,Charge!
+Dialogue: 0,0:16:02.16,0:16:03.72,FLIT - Dialogue,,0,0,0,,Charge!
+Dialogue: 0,0:16:34.16,0:16:35.14,FLIT - Dialogue,,0,0,0,,Retreat!
+Dialogue: 0,0:17:08.20,0:17:09.50,FLIT - Dialogue,,0,0,0,,You jinx!
+Dialogue: 0,0:17:10.30,0:17:10.80,FLIT - Dialogue,,0,0,0,,Hurry.
+Dialogue: 0,0:17:11.12,0:17:12.26,FLIT - Dialogue,,0,0,0,,Everyone, head to Qianxi Crossing,
+Dialogue: 0,0:17:12.68,0:17:14.08,FLIT - Dialogue,,0,0,0,,and kill them all for me!
+Dialogue: 0,0:17:14.48,0:17:15.50,FLIT - Dialogue,,0,0,0,,Yes, sir!
+Dialogue: 0,0:17:24.34,0:17:25.12,FLIT - Dialogue,,0,0,0,,Mr. Ning!
+Dialogue: 0,0:17:25.92,0:17:26.94,FLIT - Dialogue,,0,0,0,,Time is running out.
+Dialogue: 0,0:17:27.76,0:17:29.02,FLIT - Dialogue,,0,0,0,,Yao's force has arrived.
+Dialogue: 0,0:17:31.32,0:17:32.98,FLIT - Dialogue,,0,0,0,,Head back and hit them with a surprise attack.
+Dialogue: 0,0:17:33.44,0:17:34.92,FLIT - Dialogue,,0,0,0,,They'll never see it coming.
+Dialogue: 0,0:17:36.50,0:17:37.26,FLIT - Dialogue,,0,0,0,,Understood.
+Dialogue: 0,0:17:57.42,0:17:58.88,FLIT - Dialogue,,0,0,0,,Charge!
+Dialogue: 0,0:17:59.56,0:18:01.02,FLIT - Dialogue,,0,0,0,,Kill them!
+Dialogue: 0,0:18:17.12,0:18:18.60,FLIT - Dialogue,,0,0,0,,Mr. Ning, your strategy is extraordinary.
+Dialogue: 0,0:18:18.88,0:18:19.68,FLIT - Dialogue,,0,0,0,,We won.
+Dialogue: 0,0:18:20.12,0:18:21.16,FLIT - Dialogue,,0,0,0,,We really won!
+Dialogue: 0,0:18:22.52,0:18:24.48,FLIT - Dialogue,,0,0,0,,This is called a flanking maneuver.
+Dialogue: 0,0:18:25.44,0:18:26.74,FLIT - Dialogue,,0,0,0,,To you guys,
+Dialogue: 0,0:18:27.16,0:18:28.50,FLIT - Dialogue,,0,0,0,,it's practically a miracle.
+Dialogue: 0,0:18:29.76,0:18:30.88,FLIT - Dialogue,,0,0,0,,A miracle?
+Dialogue: 0,0:18:31.40,0:18:32.42,FLIT - Dialogue,,0,0,0,,But the scouts have reported
+Dialogue: 0,0:18:32.56,0:18:33.84,FLIT - Dialogue,,0,0,0,,a third group of pursuers approaching,
+Dialogue: 0,0:18:33.92,0:18:35.84,FLIT - Dialogue,,0,0,0,,carrying a flag with the surname "Bao" on it.
+Dialogue: 0,0:18:35.96,0:18:37.42,FLIT - Dialogue,,0,0,0,,It's probably led by the main commander.
+Dialogue: 0,0:18:37.64,0:18:38.62,FLIT - Dialogue,,0,0,0,,What should we do, sir?
+Dialogue: 0,0:18:39.36,0:18:40.12,FLIT - Dialogue,,0,0,0,,Use fire.
+Dialogue: 0,0:18:41.36,0:18:42.62,FLIT - Dialogue,,0,0,0,,Launch a fire attack.
+Dialogue: 0,0:18:46.64,0:18:47.82,FLIT - Dialogue,,0,0,0,,Excuse me.
+Dialogue: 0,0:18:48.08,0:18:49.10,FLIT - Dialogue,,0,0,0,,What are you carrying?
+Dialogue: 0,0:18:50.36,0:18:51.74,FLIT - Dialogue,,0,0,0,,We run an oil shop,
+Dialogue: 0,0:18:52.36,0:18:54.22,FLIT - Dialogue,,0,0,0,,so we plan to make some money by selling oil.
+Dialogue: 0,0:18:55.04,0:18:56.02,FLIT - Dialogue,,0,0,0,,I don't have much money,
+Dialogue: 0,0:18:56.20,0:18:58.00,FLIT - Dialogue,,0,0,0,,but could I buy the oil for the soldiers?
+Dialogue: 0,0:18:59.60,0:19:01.30,FLIT - Dialogue,,0,0,0,,If it helps the soldiers fight the rebels,
+Dialogue: 0,0:19:01.40,0:19:02.52,FLIT - Dialogue,,0,0,0,,we'll sell it to you.
+Dialogue: 0,0:19:03.96,0:19:05.40,FLIT - Dialogue,,0,0,0,,Morale is high now.
+Dialogue: 0,0:19:05.60,0:19:07.18,FLIT - Dialogue,,0,0,0,,Just relax and rest, sir.
+Dialogue: 0,0:19:19.06,0:19:20.18,FLIT - Dialogue,,0,0,0,,Shoot!
+Dialogue: 0,0:19:35.68,0:19:37.28,FLIT - Dialogue,,0,0,0,,Retreat!
+Dialogue: 0,0:19:41.72,0:19:42.90,FLIT - Dialogue,,0,0,0,,We finally made it.
+Dialogue: 0,0:19:42.90,0:19:43.56,FLIT - Dialogue,,0,0,0,,Ms. Su,
+Dialogue: 0,0:19:43.56,0:19:44.76,FLIT - Dialogue,,0,0,0,,we've arrived in Huzhou!
+Dialogue: 0,0:19:49.28,0:19:50.34,FLIT - Dialogue,,0,0,0,,Tan'er
+Dialogue: 0,0:19:51.72,0:19:53.14,FLIT - Dialogue,,0,0,0,,is safe now.
+Dialogue: 0,0:20:00.04,0:20:00.80,FLIT - Dialogue,,0,0,0,,Commander Chen,
+Dialogue: 0,0:20:01.24,0:20:03.32,FLIT - Dialogue,,0,0,0,,are we really leaving Ning Liheng behind?
+Dialogue: 0,0:20:04.00,0:20:05.22,FLIT - Dialogue,,0,0,0,,You don't understand.
+Dialogue: 0,0:20:06.24,0:20:07.96,FLIT - Dialogue,,0,0,0,,That scholar is ruthless and cunning.
+Dialogue: 0,0:20:08.24,0:20:08.91,FLIT - Dialogue,,0,0,0,,If we bring him along,
+Dialogue: 0,0:20:09.40,0:20:10.94,FLIT - Dialogue,,0,0,0,,he'll steal the credit from us.
+Dialogue: 0,0:20:11.70,0:20:12.64,FLIT - Dialogue,,0,0,0,,Remember,
+Dialogue: 0,0:20:13.64,0:20:16.52,FLIT - Dialogue,,0,0,0,,the credit for defeating the five groups of pursuers today
+Dialogue: 0,0:20:16.80,0:20:19.28,FLIT - Dialogue,,0,0,0,,belongs to us alone.
+Dialogue: 0,0:20:19.80,0:20:21.20,FLIT - Dialogue,,0,0,0,,No one else is getting a share.
+Dialogue: 0,0:20:22.26,0:20:23.00,FLIT - Dialogue,,0,0,0,,Yes, sir.
+Dialogue: 0,0:20:25.08,0:20:26.68,FLIT - Dialogue,,0,0,0,,His only value now
+Dialogue: 0,0:20:27.32,0:20:29.54,FLIT - Dialogue,,0,0,0,,is to stay behind as bait
+Dialogue: 0,0:20:30.08,0:20:31.66,FLIT - Dialogue,,0,0,0,,to draw the rebels away.
+Dialogue: 0,0:20:38.68,0:20:39.42,FLIT - Dialogue,,0,0,0,,It's him.
+Dialogue: 0,0:20:42.16,0:20:43.74,FLIT - Dialogue,,0,0,0,,Commander Liu, we've found the man.
+Dialogue: 0,0:20:45.30,0:20:47.40,FLIT - Dialogue,,0,0,0,,The Mad Slayer.
+Dialogue: 0,0:20:47.84,0:20:48.52,FLIT - Dialogue,,0,0,0,,Take him away!
+Dialogue: 0,0:20:49.18,0:20:49.78,FLIT - Dialogue,,0,0,0,,- Yes, ma'am. - Yes, ma'am.

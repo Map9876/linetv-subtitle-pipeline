@@ -1,0 +1,550 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:08.95,0:00:16.24,5-normal,,0,0,0,,{\fs85\bord3\b1\c&H6AD330&\3c&H1F1A0F&\pos(460,128)}Welcome to Demon School!\NIruma-kun
+Comment: 0,0:00:12.03,0:00:16.24,5-normal,,0,0,0,,{\fs85\bord3\b1\c&HFFFFFF&\3c&HD900E4&\pos(440,246)}Season {\c&H10FFFB&}4
+Dialogue: 0,0:01:29.98,0:01:34.49,5-normal,,0,0,0,,{\pos(960,675)\fs90\b1\bord3\c&H6A0654&\3c&HFEF6FF&}The Best Friends' Meeting
+Dialogue: 0,0:02:55.27,0:02:59.03,5-normal,,0,0,0,,{\fs100\fad(180,510)\bord6\b1\c&H81FFFE&\3c&H121523&\pos(369.333,84)}Noble
+Dialogue: 0,0:02:56.53,0:02:59.03,5-normal,,0,0,0,,{\fs100\fad(180,510)\bord6\b1\c&H81FFFE&\3c&H121523&\pos(972,283.333)}Elegant
+Dialogue: 0,0:02:57.78,0:02:59.03,5-normal,,0,0,0,,{\fs100\bord6\fad(180,510)\b1\c&H81FFFE&\3c&H121523&\pos(1560,496)}Sophisticated
+Dialogue: 0,0:03:11.92,0:03:17.42,5-normal,,0,0,0,,{\fs80\bord3\fad(150,0)\b1\c&HD6EEDC&\3c&H575538&\pos(398.667,216.667)}What exactly are\N'friends' and\N'best friends'?
+Dialogue: 0,0:03:21.30,0:03:28.14,4-normal,,0,0,0,,{\fs80\fad(330,330)\bord4\b1\c&HFFFFFF&\3c&H121523&\pos(128,730)}*Source: {\c&HF896F6&}Azpedia, a dictionary of all things Iruma,
+Dialogue: 0,0:03:21.30,0:03:28.14,4-normal,,0,0,0,,{\fs80\fad(330,330)\bord4\b1\c&HFFFFFF&\3c&H121523&\pos(128,795)\c&HF896F6&}born purely from Asmodeus's own bias and prejudice.
+Dialogue: 0,0:03:49.04,0:03:50.96,5-normal,,0,0,0,,{\fs95\bord3\fad(125,0)\b1\c&HFCFFD3&\3c&HF8FA58&\pos(960,100)}Best Friend
+Dialogue: 0,0:03:54.42,0:04:01.76,4-normal,,0,0,0,,{\fs80\fad(330,330)\bord4\b1\c&HFFFFFF&\3c&H121523&\pos(128,730)}*Source: {\c&HF496ED&}Azpedia, a dictionary of all things Iruma,
+Dialogue: 0,0:03:54.42,0:04:01.76,4-normal,,0,0,0,,{\fs80\fad(330,330)\bord4\b1\c&HFFFFFF&\3c&H121523&\pos(128,795)\c&HF896F6&}born purely from Asmodeus's own bias and prejudice.
+Comment: 0,0:03:56.96,0:04:02.03,5-normal,,0,0,0,,{\fs85\bord3\b1\c&HFFFFD3&\3c&HC6C543&\pos(254.666,430)}Best\N Friend
+Dialogue: 0,0:04:19.07,0:04:21.90,5-normal,,0,0,0,,{\fs85\bord3.5\fad(180,0)\b1\c&HE1EEEF&\3c&H1F1216&\pos(460,70)}Everyone here is his friend
+Dialogue: 0,0:06:06.78,0:06:13.08,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Demoni-ho! Demoni-ho!
+Dialogue: 0,0:06:40.92,0:06:52.18,5-normal,,0,0,0,,{\fs85\bord0\b1\c&HC8E2D9&\3c&HC6C543&\move(886.666,42,890,68,22,11242)}Friend
+Dialogue: 0,0:08:06.67,0:08:16.18,5-normal,,0,0,0,,{\fs80\bord0\b1\c&HC8E2D9&\3c&HC6C543&\pos(147.999,47.714)}Friend
+Dialogue: 0,0:09:52.48,0:09:54.99,5-normal,,0,0,0,,{\fs100\bord4\b1\c&H5900D5&\3c&H7F1612&\pos(457.333,896)}Best Friend Shield
+Dialogue: 0,0:10:09.77,0:10:14.32,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Demoni-ho! Demoni-ho! Friends!
+Dialogue: 0,0:10:14.32,0:10:15.94,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Best friends!
+Dialogue: 0,0:10:15.94,0:10:20.41,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Demoni-ho! Demoni-ho! Friends!
+Dialogue: 0,0:10:20.41,0:10:21.99,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Best friends!
+Dialogue: 0,0:10:21.99,0:10:25.04,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Demoni-ho! Demoni-ho!
+Dialogue: 0,0:10:25.81,0:10:30.40,5-normal,,0,0,0,,{\fs90\bord3\fad(0,270)\b1\c&HB2AA2A&\3c&HFFFFFF&\pos(412,430)\frz9.931}Leave it to me!
+Dialogue: 0,0:10:31.77,0:10:36.28,5-normal,,0,0,0,,{\pos(960,675)\fs90\b1\bord3\c&H6A0654&\3c&HFEF6FF&}Lied's Lovey-Dovey Meeting
+Dialogue: 0,0:11:42.34,0:11:47.35,5-normal,,0,0,0,,{\fs85\bord4\move(921.334,142,551.334,142)\b1\c&HF7F5F3&\3c&HD6D7AE&\frz0}ZOOOONE
+Dialogue: 0,0:12:50.79,0:12:53.37,5-normal,,0,0,0,,{\fs100\bord3\fad(150,0)\b1\c&H000000&\3c&HECF3F2&\frz0\pos(960,460)}Boys' Hangout Zone
+Dialogue: 0,0:12:53.37,0:12:55.87,5-normal,,0,0,0,,{\fs85\bord3\b1\c&HEFFBF6&\3c&H48301B&\frz0\pos(950,78)}Boys' Hang Out\NHelp Lied-kun Go Love-dovey with Nee-san
+Dialogue: 0,0:14:26.05,0:14:31.18,5-normal,,0,0,0,,{\fs100\fad(150,660)\bord3.5\b1\pos(960,720)\3c&H072A6A&\c&HBAFFFC&}Marriage
+Comment: 0,0:14:29.64,0:14:30.73,5-normal,,0,0,0,,{\fs90\bord3\b1\pos(954.666,729.666)}Marriage
+Dialogue: 0,0:15:57.89,0:16:01.27,5-normal,,0,0,0,,{\fs85\bord4\fad(400,420)\b1\c&HDFDFE5&\3c&H000600&\frz0\pos(960,795)}Devirum
+Dialogue: 0,0:16:12.65,0:16:14.53,5-normal,,0,0,0,,{\fs85\bord4\fad(330,0)\b1\c&HDFDFE5&\3c&H000600&\frz0\pos(960,795)}Handsome guy = high-class demons
+Dialogue: 0,0:17:03.29,0:17:05.25,5-normal,,0,0,0,,{\fs100\bord4\fad(100,0)\b1\c&H2F25DD&\3c&HFFFFFF&\frz0\pos(540.001,740.667)}Demon Court
+Dialogue: 0,0:17:05.25,0:17:13.26,4-normal,,0,0,0,,{\fs70\bord3\b1\c&H0F0605&\3c&HE2ECED&\move(1792.135,1075.334,1582.668,114.334,24,7991)}I made this
+Dialogue: 0,0:18:17.82,0:18:19.57,5-normal,,0,0,0,,{\fs80\bord3\b1\c&H06090B&\3c&H456FA5&\pos(957.333,846.667)}Guilty
+Dialogue: 0,0:18:47.64,0:18:49.77,5-normal,,0,0,0,,{\fs65\fad(270,0)\bord3\b1\c&H02080F&\3c&H3C75A8&\frz19.27\pos(658.952,455.826)}Guilty
+Dialogue: 0,0:19:19.80,0:19:30.31,5-normal,,0,0,0,,{\fs80\move(808.8,48.667,1818.8,48.667)\bord3\b1\c&H04090F&\3c&H4675AB&}Guilty
+Dialogue: 0,0:19:30.31,0:19:33.40,5-normal,,0,0,0,,{\fs90\bord3\fad(0,100)\b1\c&H070E11&\3c&H477CB1&\frz344.3\pos(824.999,70)}Lewd Crime
+Dialogue: 0,0:19:31.81,0:19:33.40,5-normal,,0,0,0,,{\fs90\bord3\fad(0,0)\b1\c&H070E11&\3c&H487BB0&\frz10.68\pos(1197.999,68)}Seduction Crime
+Dialogue: 0,0:19:33.40,0:19:35.32,4-normal,,0,0,0,,{\fs90\bord3\fad(100,0)\b1\c&H070E11&\3c&H4579B1&\pos(1106.133,373.6)}Super Guilty
+Dialogue: 0,0:19:35.57,0:19:38.32,5-normal,,0,0,0,,{\fs75\bord3\b1\c&H0E0C12&\3c&H4579B1&\pos(951.999,853.333)}Super Guilty
+Dialogue: 0,0:20:03.68,0:20:07.14,6-normal,,0,0,0,,{\fs90\bord4\fad(210,0)\b1\c&H520213&\3c&HF6F9FB&\pos(1617.066,140)}The absolute sanctuary\Nof every Babyls boy
+Dialogue: 0,0:20:49.68,0:20:52.43,5-normal,,0,0,0,,{\fs65\bord3\b1\c&H0E0708&\3c&HFFFFFF&\frz27.8\pos(1426.666,482.095)}Added
+Dialogue: 0,0:20:49.68,0:20:52.43,5-normal,,0,0,0,,{\fs65\bord3\b1\c&H0E0708&\3c&HFFFFFF&\frz329.7\pos(516.444,482.222)}Added
+Dialogue: 0,0:21:40.73,0:21:43.94,5-normal,,0,0,0,,{\fs80\bord0\fad(0,240)\b1\c&HFEFEFE&\3c&HFFFFFF&\pos(786.667,386.223)\frz41.06}Added
+Dialogue: 0,0:21:56.54,0:22:01.54,5-normal,,0,0,0,,{\fs70\bord0\b1\c&H0E0708&\3c&HFFFFFF&\frz45.68\pos(983.238,407.427)}Eliza!     {\fs85}Let's Talk!
+Dialogue: 0,0:22:21.52,0:22:24.32,5-normal,,0,0,0,,{\fs100\fad(50,0)\bord3\b1\c&H000000&\3c&HE9EFF0&\frz0\pos(960,455)}Boys' Hangout Zone
+Dialogue: 0,0:22:24.32,0:22:35.00,5-normal,,0,0,0,,{\fs80\bord3\b1\c&HD5E6D2&\3c&H452C17&\frz0\pos(1198.001,143.334)}Boys' Hangout Part 2:\NThe Devicord Campaign
+Dialogue: 0,0:24:06.00,0:24:09.21,5-normal,,0,0,0,,{\pos(970,478)\fad(1400,180)\fs100\b1\bord4\c&H4B123C&\3c&HFFFCFF&}Demon Niche
+Dialogue: 0,0:24:29.98,0:24:55.01,5-normal,,0,0,0,,{\pos(1481,66)\fs85\b1\bord3.5\c&HFFFFFF&\3c&H000000&}Next Episode Preview
+Dialogue: 0,0:00:05.18,0:00:07.07,dialogue,,0,0,0,,♪Get up, get up, get up, get up♪
+Dialogue: 0,0:00:07.07,0:00:08.95,dialogue,,0,0,0,,♪Turn it up, make some noise,\Nbe selfish till the end♪
+Dialogue: 0,0:00:16.24,0:00:18.04,dialogue,,0,0,0,,♪Honor roll, know what I'm saying?♪
+Dialogue: 0,0:00:18.04,0:00:20.58,dialogue,,0,0,0,,♪Didn't care from day one♪
+Dialogue: 0,0:00:20.58,0:00:23.96,dialogue,,0,0,0,,♪Drop the peace and justice♪
+Dialogue: 0,0:00:24.49,0:00:26.09,dialogue,,0,0,0,,♪Ah, hit your limit?♪
+Dialogue: 0,0:00:26.09,0:00:28.43,dialogue,,0,0,0,,♪Feel like breaking down?♪
+Dialogue: 0,0:00:28.43,0:00:30.55,dialogue,,0,0,0,,♪Then step on up to the shining stage♪
+Dialogue: 0,0:00:30.55,0:00:32.37,dialogue,,0,0,0,,♪Get up, get up, get up, get up♪
+Dialogue: 0,0:00:32.37,0:00:33.35,dialogue,,0,0,0,,♪Be selfish to the core♪
+Dialogue: 0,0:00:33.35,0:00:37.18,dialogue,,0,0,0,,♪The roar erupts, then turns to grace♪
+Dialogue: 0,0:00:37.18,0:00:41.94,dialogue,,0,0,0,,♪Our hands touch, and the show begins♪
+Dialogue: 0,0:00:41.94,0:00:45.44,dialogue,,0,0,0,,♪When the lights come back,\Nwe're unstoppable, now make some noise♪
+Dialogue: 0,0:00:45.44,0:00:48.99,dialogue,,0,0,0,,♪Scream it out♪
+Dialogue: 0,0:00:50.76,0:00:51.78,dialogue,,0,0,0,,♪It's a full house♪
+Dialogue: 0,0:00:51.78,0:00:55.24,dialogue,,0,0,0,,♪One, two, three, time to party!♪
+Dialogue: 0,0:00:55.24,0:00:57.41,dialogue,,0,0,0,,♪Raise it up, let the cheers roll!♪
+Dialogue: 0,0:00:57.41,0:00:59.40,dialogue,,0,0,0,,♪(Every, every, everyone!)♪
+Dialogue: 0,0:00:59.40,0:01:03.03,dialogue,,0,0,0,,♪Two and three and four,\Ncome dream with me, darling♪
+Dialogue: 0,0:01:03.28,0:01:05.21,dialogue,,0,0,0,,♪Leave your worries on the floor♪
+Dialogue: 0,0:01:05.21,0:01:09.38,dialogue,,0,0,0,,♪(Every, every, everybody!)♪
+Dialogue: 0,0:01:10.27,0:01:12.22,dialogue,,0,0,0,,♪(Everybody!)♪
+Dialogue: 0,0:01:12.22,0:01:14.24,dialogue,,0,0,0,,♪Na na na♪
+Dialogue: 0,0:01:14.24,0:01:19.17,dialogue,,0,0,0,,♪(Everybody!)♪
+Dialogue: 0,0:01:19.17,0:01:22.98,dialogue,,0,0,0,,♪One, two, three, time to party!♪
+Dialogue: 0,0:01:31.01,0:01:32.91,dialogue,,0,0,0,,"The Best Friends Meeting"
+Dialogue: 0,0:01:35.43,0:01:39.10,dialogue,,0,0,0,,Babyls Demon School,\N1st Year, Misfit Class.
+Dialogue: 0,0:01:39.62,0:01:43.66,dialogue,,0,0,0,,Though they were initially treated\Nas outcasts within the school,
+Dialogue: 0,0:01:43.66,0:01:48.49,dialogue,,0,0,0,,they achieved the magnificent feat of all\Nreaching Rank Daleth in their first year.
+Dialogue: 0,0:01:49.72,0:01:53.42,dialogue,,0,0,0,,Naturally, they are now the center\Nof attention in Babyls.
+Dialogue: 0,0:01:54.56,0:01:57.35,dialogue,,0,0,0,,Word of their deeds\Nhas swept the Netherworld,
+Dialogue: 0,0:01:58.24,0:02:00.20,dialogue,,0,0,0,,whispered even in its quietest reaches.
+Dialogue: 0,0:02:00.84,0:02:05.03,dialogue,,0,0,0,,Their existence is now known\Nto demons far and wide.
+Dialogue: 0,0:02:09.85,0:02:13.96,dialogue,,0,0,0,,The Misfit Class really is devi-amazing.
+Dialogue: 0,0:02:14.49,0:02:17.02,dialogue,,0,0,0,,It's a shame we lost,
+Dialogue: 0,0:02:17.02,0:02:20.26,dialogue,,0,0,0,,but their Lilith's Carpet\Nwas just way too good.
+Dialogue: 0,0:02:20.70,0:02:26.30,dialogue,,0,0,0,,Yes, to be loved the way Lilith was\Nwould make any woman happy.
+Dialogue: 0,0:02:26.30,0:02:31.13,dialogue,,0,0,0,,But it's better to love than be loved.
+Dialogue: 0,0:02:31.13,0:02:34.32,dialogue,,0,0,0,,Just like that one winter day.
+Dialogue: 0,0:02:39.97,0:02:43.98,dialogue,,0,0,0,,I always knew they were something else!
+Dialogue: 0,0:02:43.98,0:02:46.31,dialogue,,0,0,0,,They get to use Royal One, after all!
+Dialogue: 0,0:02:46.66,0:02:50.76,dialogue,,0,0,0,,I wonder what those high-rankers\Neven talk about in there.
+Dialogue: 0,0:02:50.76,0:02:54.79,dialogue,,0,0,0,,It's obviously way beyond anything\Nwe could ever imagine.
+Dialogue: 0,0:02:55.13,0:03:00.00,dialogue,,0,0,0,,Noble, elegant,\Nand sophisticated discourse!
+Dialogue: 0,0:03:03.78,0:03:06.00,dialogue,,0,0,0,,And so, without further ado...
+Dialogue: 0,0:03:11.91,0:03:16.42,dialogue,,0,0,0,,We will now hold an explanatory meeting\Nregarding "friends" and "best friends"!
+Dialogue: 0,0:03:18.52,0:03:20.94,dialogue,,0,0,0,,First, what exactly is a "friend"?
+Dialogue: 0,0:03:22.02,0:03:25.00,dialogue,,0,0,0,,{\an8}A bond where you share every\Njoy and sorrow, live your days as one,
+Dialogue: 0,0:03:25.01,0:03:27.10,dialogue,,0,0,0,,{\an8}and gladly risk your life for their sake!
+Dialogue: 0,0:03:27.10,0:03:28.50,dialogue,,0,0,0,,{\an8}In short, a blood covenant!
+Dialogue: 0,0:03:28.50,0:03:32.33,dialogue,,0,0,0,,So it's basically the thing Azz-Azz\Nand Clara-rin swore to Iruma-kun, right?
+Dialogue: 0,0:03:32.33,0:03:34.95,dialogue,,0,0,0,,Hearing you say it out loud\Nmakes it sound intense.
+Dialogue: 0,0:03:34.95,0:03:35.77,dialogue,,0,0,0,,However!
+Dialogue: 0,0:03:35.78,0:03:37.95,dialogue,,0,0,0,,A "best friend" is even higher than that!
+Dialogue: 0,0:03:40.07,0:03:44.20,dialogue,,0,0,0,,It is a title granted only\Nto the chosen few among "friends"!
+Dialogue: 0,0:03:44.20,0:03:45.46,dialogue,,0,0,0,,Title-dee!
+Dialogue: 0,0:03:51.54,0:03:52.54,dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:03:54.08,0:03:56.95,dialogue,,0,0,0,,{\an8}It is a true covenant of the soul.
+Dialogue: 0,0:03:56.96,0:04:02.03,dialogue,,0,0,0,,{\an8\pos(962.667,43.667)}An eternal vow, in which one\Noffers body and soul to the other!
+Dialogue: 0,0:04:02.03,0:04:03.78,dialogue,,0,0,0,,H-Heavy!
+Dialogue: 0,0:04:03.78,0:04:05.57,dialogue,,0,0,0,,- That's crazy!\N- Really crazy.
+Dialogue: 0,0:04:05.57,0:04:07.06,dialogue,,0,0,0,,The apex of extremity!
+Dialogue: 0,0:04:07.39,0:04:09.11,dialogue,,0,0,0,,Cla-rin, do you actually get it?
+Dialogue: 0,0:04:09.80,0:04:13.44,dialogue,,0,0,0,,The privilege was granted\Nonly to me and stupid Clara.
+Dialogue: 0,0:04:13.44,0:04:14.94,dialogue,,0,0,0,,But fear not and rejoice!
+Dialogue: 0,0:04:14.95,0:04:17.45,dialogue,,0,0,0,,For Iruma-sama has also stated that
+Dialogue: 0,0:04:17.45,0:04:21.90,dialogue,,0,0,0,,he thinks of everyone in this class\Nas his "friend"!
+Dialogue: 0,0:04:21.91,0:04:23.69,dialogue,,0,0,0,,He made a pact with us?!
+Dialogue: 0,0:04:25.03,0:04:26.72,dialogue,,0,0,0,,I'm back!
+Dialogue: 0,0:04:27.66,0:04:28.80,dialogue,,0,0,0,,Iruma-sama!
+Dialogue: 0,0:04:28.80,0:04:30.41,dialogue,,0,0,0,,Welcome back, Iruma-chi!
+Dialogue: 0,0:04:30.82,0:04:33.16,dialogue,,0,0,0,,I just finished tending to the flowers.
+Dialogue: 0,0:04:33.16,0:04:34.80,dialogue,,0,0,0,,I've also brought some edible...
+Dialogue: 0,0:04:34.80,0:04:36.05,dialogue,,0,0,0,,Iruma-kun!
+Dialogue: 0,0:04:36.05,0:04:38.39,dialogue,,0,0,0,,Is it true we're your friends?!
+Dialogue: 0,0:04:38.40,0:04:39.67,dialogue,,0,0,0,,Could it be true?
+Dialogue: 0,0:04:39.67,0:04:41.00,dialogue,,0,0,0,,Without a doubt?!
+Dialogue: 0,0:04:41.42,0:04:43.32,dialogue,,0,0,0,,Azz-Azz told us.
+Dialogue: 0,0:04:43.32,0:04:46.10,dialogue,,0,0,0,,O-Oh, so you heard.
+Dialogue: 0,0:04:47.00,0:04:48.71,dialogue,,0,0,0,,You see, deep down...
+Dialogue: 0,0:04:49.30,0:04:55.57,dialogue,,0,0,0,,I've always thought of you guys\Nas my friends.
+Dialogue: 0,0:04:55.91,0:04:57.56,dialogue,,0,0,0,,He said it with a smile!
+Dialogue: 0,0:04:57.56,0:04:59.25,dialogue,,0,0,0,,That's insane!
+Dialogue: 0,0:05:00.32,0:05:04.00,dialogue,,0,0,0,,Rank He demons\Nreally do think differently.
+Dialogue: 0,0:05:04.01,0:05:06.52,dialogue,,0,0,0,,But risking my life is a bit too much.
+Dialogue: 0,0:05:06.52,0:05:09.83,dialogue,,0,0,0,,I only risk my life for women!
+Dialogue: 0,0:05:10.18,0:05:11.59,dialogue,,0,0,0,,Hold on.
+Dialogue: 0,0:05:12.08,0:05:16.80,dialogue,,0,0,0,,Am I also one of your friends?
+Dialogue: 0,0:05:16.81,0:05:18.58,dialogue,,0,0,0,,Hm? Yeah.
+Dialogue: 0,0:05:19.59,0:05:21.54,dialogue,,0,0,0,,In that case, rephrase it!
+Dialogue: 0,0:05:21.54,0:05:25.10,dialogue,,0,0,0,,You are my friend,\Nnot the other way around!
+Dialogue: 0,0:05:25.10,0:05:28.24,dialogue,,0,0,0,,If anyone's putting their life\Non the line, it's you for me!
+Dialogue: 0,0:05:28.24,0:05:29.82,dialogue,,0,0,0,,M-My life?!
+Dialogue: 0,0:05:29.83,0:05:31.60,dialogue,,0,0,0,,If you must trample anyone, let it be me!
+Dialogue: 0,0:05:31.60,0:05:36.04,dialogue,,0,0,0,,Mm! Thou and I are rivals first\Nand foremost, Iruma!
+Dialogue: 0,0:05:36.05,0:05:38.21,dialogue,,0,0,0,,Now let us put our skills to the test!
+Dialogue: 0,0:05:38.81,0:05:40.11,dialogue,,0,0,0,,Count me in!
+Dialogue: 0,0:05:40.11,0:05:41.59,dialogue,,0,0,0,,Me too!
+Dialogue: 0,0:05:43.09,0:05:45.05,dialogue,,0,0,0,,Wha... Iruma-sama!
+Dialogue: 0,0:05:45.05,0:05:46.88,dialogue,,0,0,0,,What are you doing, fellow friends?
+Dialogue: 0,0:05:46.88,0:05:47.74,dialogue,,0,0,0,,Provide backup!
+Dialogue: 0,0:05:49.75,0:05:51.98,dialogue,,0,0,0,,- What are we supposed to do again?\N- Go help him!
+Dialogue: 0,0:05:51.99,0:05:53.71,dialogue,,0,0,0,,Hold on, what's going on? Wait!
+Dialogue: 0,0:05:53.71,0:05:56.06,dialogue,,0,0,0,,The first blow is thine, Iruma!\NHave at me!
+Dialogue: 0,0:05:56.06,0:05:58.09,dialogue,,0,0,0,,- I'd rather not!\N- Then I shall go first!
+Dialogue: 0,0:05:58.09,0:05:59.44,dialogue,,0,0,0,,First in what?!
+Dialogue: 0,0:05:59.44,0:06:01.50,dialogue,,0,0,0,,- Take this, Iruma-chi!\N- Why?!
+Dialogue: 0,0:06:01.50,0:06:02.75,dialogue,,0,0,0,,Iruma-sama!
+Dialogue: 0,0:06:03.87,0:06:06.46,dialogue,,0,0,0,,Um, so...
+Dialogue: 0,0:06:07.70,0:06:12.59,dialogue,,0,0,0,,The bizarre Iruma-tossing session\Nwent on for a whole 666 seconds,
+Dialogue: 0,0:06:13.21,0:06:16.81,dialogue,,0,0,0,,but I'm glad you've all calmed down\Nbefore anyone got hurt.
+Dialogue: 0,0:06:16.81,0:06:18.17,dialogue,,0,0,0,,Sorry about that.
+Dialogue: 0,0:06:18.17,0:06:20.85,dialogue,,0,0,0,,- We got carried away.\N- We got caught up in the moment.
+Dialogue: 0,0:06:20.85,0:06:24.08,dialogue,,0,0,0,,Sometimes, the hype just takes over.
+Dialogue: 0,0:06:24.08,0:06:27.69,dialogue,,0,0,0,,I'm going to take this chance\Nto explain what a friend is!
+Dialogue: 0,0:06:27.70,0:06:29.33,dialogue,,0,0,0,,Listen closely!
+Dialogue: 0,0:06:29.33,0:06:30.89,dialogue,,0,0,0,,Go, go, Iruma-chi!
+Dialogue: 0,0:06:30.89,0:06:32.72,dialogue,,0,0,0,,Iruma-sensei!
+Dialogue: 0,0:06:41.22,0:06:44.98,dialogue,,0,0,0,,Friends are people who get along.
+Dialogue: 0,0:06:44.98,0:06:49.87,dialogue,,0,0,0,,They eat together, hang out,\Nhave fun together,
+Dialogue: 0,0:06:49.87,0:06:52.19,dialogue,,0,0,0,,and are important to each other.
+Dialogue: 0,0:06:59.38,0:07:00.48,dialogue,,0,0,0,,Is that it?
+Dialogue: 0,0:07:01.21,0:07:02.21,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:07:03.51,0:07:04.92,dialogue,,0,0,0,,Oh, that's all?
+Dialogue: 0,0:07:04.92,0:07:06.95,dialogue,,0,0,0,,So that's what it meant.
+Dialogue: 0,0:07:08.15,0:07:10.89,dialogue,,0,0,0,,We've already been friends\Nfor a while, then.
+Dialogue: 0,0:07:10.89,0:07:12.12,dialogue,,0,0,0,,- Right?\N- Mm.
+Dialogue: 0,0:07:12.12,0:07:13.20,dialogue,,0,0,0,,Yup.
+Dialogue: 0,0:07:14.80,0:07:16.71,dialogue,,0,0,0,,That's so true.
+Dialogue: 0,0:07:18.22,0:07:21.39,dialogue,,0,0,0,,It's so obvious, it's almost a letdown.
+Dialogue: 0,0:07:21.39,0:07:23.27,dialogue,,0,0,0,,It is exactly as the Queen says.
+Dialogue: 0,0:07:23.27,0:07:24.81,dialogue,,0,0,0,,A matter of course.
+Dialogue: 0,0:07:24.81,0:07:26.86,dialogue,,0,0,0,,Nothing new at all.
+Dialogue: 0,0:07:27.13,0:07:31.27,dialogue,,0,0,0,,We are both rivals and friends, I see.
+Dialogue: 0,0:07:31.27,0:07:32.61,dialogue,,0,0,0,,Friends!
+Dialogue: 0,0:07:33.10,0:07:34.58,dialogue,,0,0,0,,Guys!
+Dialogue: 0,0:07:37.74,0:07:40.78,dialogue,,0,0,0,,Dude, your explanation was totally off!
+Dialogue: 0,0:07:40.78,0:07:43.24,dialogue,,0,0,0,,Eternal vow?\NYou blew it way out of proportion!
+Dialogue: 0,0:07:43.24,0:07:46.37,dialogue,,0,0,0,,Off? How so?
+Dialogue: 0,0:07:46.38,0:07:47.61,dialogue,,0,0,0,,At this point,
+Dialogue: 0,0:07:47.61,0:07:51.00,dialogue,,0,0,0,,I wonder if we're even speaking\Nin the same language.
+Dialogue: 0,0:07:51.00,0:07:53.63,dialogue,,0,0,0,,Azz-Azz can be really dumb sometimes.
+Dialogue: 0,0:07:53.63,0:07:54.63,dialogue,,0,0,0,,Agreed.
+Dialogue: 0,0:07:54.63,0:07:56.68,dialogue,,0,0,0,,What was that?!
+Dialogue: 0,0:07:56.90,0:07:58.82,dialogue,,0,0,0,,Is that a challenge?!
+Dialogue: 0,0:07:58.82,0:08:00.31,dialogue,,0,0,0,,Easy now.
+Dialogue: 0,0:08:00.91,0:08:04.36,dialogue,,0,0,0,,But seriously, "friends"\Nand "best friends," huh?
+Dialogue: 0,0:08:04.37,0:08:06.68,dialogue,,0,0,0,,You sure know a lot of weird things,\NIruma-kun.
+Dialogue: 0,0:08:06.68,0:08:08.84,dialogue,,0,0,0,,Remember how he never heard about dem-dols?
+Dialogue: 0,0:08:08.84,0:08:10.79,dialogue,,0,0,0,,Are you from a remote region, perhaps?
+Dialogue: 0,0:08:10.79,0:08:13.26,dialogue,,0,0,0,,Huh? Well...
+Dialogue: 0,0:08:13.26,0:08:16.19,dialogue,,0,0,0,,Something like that, I guess.
+Dialogue: 0,0:08:16.19,0:08:20.19,dialogue,,0,0,0,,Indeed, customs and dialects\Ndo differ from region to region.
+Dialogue: 0,0:08:20.19,0:08:22.69,dialogue,,0,0,0,,Just like how food is seasoned.
+Dialogue: 0,0:08:22.69,0:08:26.20,dialogue,,0,0,0,,By the way,\Nis Kalego-sensei your "friend"?
+Dialogue: 0,0:08:29.44,0:08:33.65,dialogue,,0,0,0,,No, he's kind of different.\NIt'd be rude to call him that.
+Dialogue: 0,0:08:33.65,0:08:35.21,dialogue,,0,0,0,,What about the janitor?
+Dialogue: 0,0:08:35.21,0:08:36.96,dialogue,,0,0,0,,I guess?
+Dialogue: 0,0:08:36.96,0:08:37.96,dialogue,,0,0,0,,And your master?
+Dialogue: 0,0:08:37.96,0:08:40.04,dialogue,,0,0,0,,Master is Master!
+Dialogue: 0,0:08:40.29,0:08:42.53,dialogue,,0,0,0,,What about the four girls from Class B?
+Dialogue: 0,0:08:45.03,0:08:51.56,dialogue,,0,0,0,,I think they're more of Garp-kun\Nand Agares-kun's friends.
+Dialogue: 0,0:08:53.33,0:08:56.22,dialogue,,0,0,0,,Is... that so?
+Dialogue: 0,0:08:59.07,0:09:02.82,dialogue,,0,0,0,,Then what exactly is a "best friend"?
+Dialogue: 0,0:09:03.40,0:09:08.76,dialogue,,0,0,0,,It's like a friend\Nyou're especially close with.
+Dialogue: 0,0:09:08.76,0:09:09.82,dialogue,,0,0,0,,Then...
+Dialogue: 0,0:09:10.48,0:09:14.33,dialogue,,0,0,0,,doesn't that make us your best friends?
+Dialogue: 0,0:09:15.90,0:09:17.33,dialogue,,0,0,0,,Huh...
+Dialogue: 0,0:09:17.33,0:09:19.44,dialogue,,0,0,0,,R-Right!
+Dialogue: 0,0:09:19.44,0:09:22.64,dialogue,,0,0,0,,If the Class B girls are friends,\Nwe're definitely best friends!
+Dialogue: 0,0:09:22.65,0:09:25.97,dialogue,,0,0,0,,Mm! If we are to receive titles,\Nthe higher the better!
+Dialogue: 0,0:09:27.46,0:09:29.41,dialogue,,0,0,0,,"Best friend" has a nice ring to it!
+Dialogue: 0,0:09:29.41,0:09:32.03,dialogue,,0,0,0,,I guess I can grant you the honor\Nof being my best friend!
+Dialogue: 0,0:09:32.03,0:09:33.48,dialogue,,0,0,0,,Gladly, my queen!
+Dialogue: 0,0:09:33.48,0:09:34.74,dialogue,,0,0,0,,The pact is forged, then!
+Dialogue: 0,0:09:34.74,0:09:36.21,dialogue,,0,0,0,,An immutable bond.
+Dialogue: 0,0:09:36.21,0:09:37.48,dialogue,,0,0,0,,Master too.
+Dialogue: 0,0:09:41.30,0:09:43.01,dialogue,,0,0,0,,You mustn't, Iruma-sama!
+Dialogue: 0,0:09:43.01,0:09:45.74,dialogue,,0,0,0,,Lend not your ear to their honeyed words!
+Dialogue: 0,0:09:45.74,0:09:47.71,dialogue,,0,0,0,,There can only be two best friends!
+Dialogue: 0,0:09:47.71,0:09:48.83,dialogue,,0,0,0,,Nope, no more!
+Dialogue: 0,0:09:48.83,0:09:50.23,dialogue,,0,0,0,,Was that how it worked?!
+Dialogue: 0,0:09:50.24,0:09:52.49,dialogue,,0,0,0,,Best Friend Shield!
+Dialogue: 0,0:09:55.83,0:09:59.18,dialogue,,0,0,0,,Well, I guess it'd be wrong\Nto squeeze between them.
+Dialogue: 0,0:09:59.18,0:10:00.50,dialogue,,0,0,0,,Right.
+Dialogue: 0,0:10:01.54,0:10:04.31,dialogue,,0,0,0,,Having come to a vague\Nunderstanding of the difference
+Dialogue: 0,0:10:04.31,0:10:07.93,dialogue,,0,0,0,,between a friend and a best friend,
+Dialogue: 0,0:10:07.93,0:10:09.43,dialogue,,0,0,0,,the class decides to celebrate...
+Dialogue: 0,0:10:13.98,0:10:19.56,dialogue,,0,0,0,,...by tossing Iruma in the air\Nfor 6 sets of 666 seconds.
+Dialogue: 0,0:10:20.35,0:10:23.00,dialogue,,0,0,0,,Why?!
+Dialogue: 0,0:10:32.71,0:10:35.03,dialogue,,0,0,0,,"Lied's Lovey-Dovey Meeting"
+Dialogue: 0,0:10:39.27,0:10:43.92,dialogue,,0,0,0,,Garp-kun, Milord,\Nwanna hold a Sabbath sometime?
+Dialogue: 0,0:10:43.92,0:10:46.85,dialogue,,0,0,0,,Shh! Keep it down!
+Dialogue: 0,0:10:46.86,0:10:49.76,dialogue,,0,0,0,,It'll be a pain if someone hears you.
+Dialogue: 0,0:10:49.76,0:10:51.72,dialogue,,0,0,0,,Sorry about that.
+Dialogue: 0,0:10:51.73,0:10:54.67,dialogue,,0,0,0,,But you see, after your stellar\Nperformance at the Music Festival,
+Dialogue: 0,0:10:54.67,0:10:58.01,dialogue,,0,0,0,,there are tons of girls who want\Nto go on a Sabbath with you guys!
+Dialogue: 0,0:10:58.01,0:11:00.13,dialogue,,0,0,0,,I-Is that so?
+Dialogue: 0,0:11:00.13,0:11:03.28,dialogue,,0,0,0,,My circle of comrades expands yet again!
+Dialogue: 0,0:11:03.28,0:11:04.83,dialogue,,0,0,0,,You are in, yes?
+Dialogue: 0,0:11:06.05,0:11:07.12,dialogue,,0,0,0,,I guess.
+Dialogue: 0,0:11:07.12,0:11:08.27,dialogue,,0,0,0,,Yay!
+Dialogue: 0,0:11:08.27,0:11:14.55,dialogue,,0,0,0,,To love and to part, time and again,\Nthat is what builds a demon's life.
+Dialogue: 0,0:11:14.80,0:11:18.88,dialogue,,0,0,0,,Ah, the boy I met on the shoreline
+Dialogue: 0,0:11:18.88,0:11:22.08,dialogue,,0,0,0,,ended up drowning in the sea that is me,
+Dialogue: 0,0:11:22.08,0:11:24.99,dialogue,,0,0,0,,never to return.
+Dialogue: 0,0:11:24.99,0:11:26.34,dialogue,,0,0,0,,With that settled,
+Dialogue: 0,0:11:26.65,0:11:28.92,dialogue,,0,0,0,,shall we play the Demon King Game?
+Dialogue: 0,0:11:28.92,0:11:31.74,dialogue,,0,0,0,,Geez, Garp-kun,\Nyou're getting ahead of yourself.
+Dialogue: 0,0:11:31.74,0:11:33.80,dialogue,,0,0,0,,I spoke too soon, it seems.
+Dialogue: 0,0:11:47.36,0:11:52.36,dialogue,,0,0,0,,I want to flirt too.
+Dialogue: 0,0:11:53.92,0:11:56.61,dialogue,,0,0,0,,Geez, Lied-kun. Honestly.
+Dialogue: 0,0:11:57.19,0:11:58.59,dialogue,,0,0,0,,Poke!
+Dialogue: 0,0:12:00.05,0:12:02.36,dialogue,,0,0,0,,Nee-san, you're acting\Nlike a Nee-san again.
+Dialogue: 0,0:12:02.36,0:12:06.20,dialogue,,0,0,0,,Sheesh, you're such a Nee-san, Nee-san.
+Dialogue: 0,0:12:08.21,0:12:09.40,dialogue,,0,0,0,,Lied-kun!
+Dialogue: 0,0:12:10.60,0:12:13.06,dialogue,,0,0,0,,Nee-san!
+Dialogue: 0,0:12:13.54,0:12:16.27,dialogue,,0,0,0,,I wanna be all lovey-dovey too.\NWith Nee-san.
+Dialogue: 0,0:12:16.75,0:12:19.26,dialogue,,0,0,0,,We'd be all huggy hug, and flirty flirt...
+Dialogue: 0,0:12:19.26,0:12:22.98,dialogue,,0,0,0,,No, first, we have to add each other\Non Devicord, and then...
+Dialogue: 0,0:12:26.37,0:12:27.61,dialogue,,0,0,0,,Purson.
+Dialogue: 0,0:12:27.61,0:12:30.17,dialogue,,0,0,0,,You're there, aren't you?!\NRight here?! Hey!
+Dialogue: 0,0:12:30.18,0:12:31.67,dialogue,,0,0,0,,No, you're imagining things.
+Dialogue: 0,0:12:31.67,0:12:33.34,dialogue,,0,0,0,,Like hell I am!
+Dialogue: 0,0:12:34.30,0:12:35.35,dialogue,,0,0,0,,Don't worry!
+Dialogue: 0,0:12:35.35,0:12:37.27,dialogue,,0,0,0,,I definitely didn't hear\Nanything about you
+Dialogue: 0,0:12:37.27,0:12:38.92,dialogue,,0,0,0,,wanting to be all\Nlovey-dovey with Nee-san,
+Dialogue: 0,0:12:38.92,0:12:40.53,dialogue,,0,0,0,,or how you were grinning\Nlike a delusional idiot,
+Dialogue: 0,0:12:40.53,0:12:41.99,dialogue,,0,0,0,,or how you were practically drooling,
+Dialogue: 0,0:12:41.99,0:12:43.56,dialogue,,0,0,0,,or how you wanted\Nto exchange Devicords with her.
+Dialogue: 0,0:12:43.56,0:12:45.30,dialogue,,0,0,0,,Don't say it out loud!
+Dialogue: 0,0:12:45.31,0:12:46.65,dialogue,,0,0,0,,Or about the huggy hugs\Nand flirty flirts!
+Dialogue: 0,0:12:46.65,0:12:49.01,dialogue,,0,0,0,,- Just shut up already!\N- It sure is loud in here.
+Dialogue: 0,0:12:49.01,0:12:50.42,dialogue,,0,0,0,,Something happened again?
+Dialogue: 0,0:12:51.45,0:12:53.16,dialogue,,0,0,0,,And that's how it is.
+Dialogue: 0,0:12:55.87,0:13:00.41,dialogue,,0,0,0,,Which is why I've gathered\Nall the Misfit boys.
+Dialogue: 0,0:13:02.35,0:13:04.21,dialogue,,0,0,0,,Let us head back, Iruma-sama.
+Dialogue: 0,0:13:04.50,0:13:06.40,dialogue,,0,0,0,,At least think twice before ditching me!
+Dialogue: 0,0:13:06.40,0:13:08.50,dialogue,,0,0,0,,Your friend is in a crisis here!
+Dialogue: 0,0:13:08.51,0:13:09.87,dialogue,,0,0,0,,Stop shouting.
+Dialogue: 0,0:13:09.88,0:13:11.40,dialogue,,0,0,0,,Um...
+Dialogue: 0,0:13:11.40,0:13:13.07,dialogue,,0,0,0,,Yes, Garp-kun?!
+Dialogue: 0,0:13:13.07,0:13:20.57,dialogue,,0,0,0,,Should we begin by assuming\Nthat you l-like Elizabetta-dono?
+Dialogue: 0,0:13:20.58,0:13:22.65,dialogue,,0,0,0,,Well, uh...
+Dialogue: 0,0:13:27.14,0:13:29.11,dialogue,,0,0,0,,Rather than l-like...
+Dialogue: 0,0:13:29.11,0:13:30.49,dialogue,,0,0,0,,It's uh...
+Dialogue: 0,0:13:30.49,0:13:32.46,dialogue,,0,0,0,,I'm curious about her, and...
+Dialogue: 0,0:13:32.46,0:13:36.58,dialogue,,0,0,0,,Or maybe somewhere along those lines...
+Dialogue: 0,0:13:36.59,0:13:38.08,dialogue,,0,0,0,,He's all squirmy and wriggly.
+Dialogue: 0,0:13:38.09,0:13:39.35,dialogue,,0,0,0,,Make sense, man.
+Dialogue: 0,0:13:39.35,0:13:41.10,dialogue,,0,0,0,,Please keep it clear and logical.
+Dialogue: 0,0:13:41.10,0:13:42.24,dialogue,,0,0,0,,Then let me ask you instead?!
+Dialogue: 0,0:13:42.24,0:13:44.44,dialogue,,0,0,0,,Is there anyone here\Nwho actually hates Nee-san?!
+Dialogue: 0,0:13:44.44,0:13:46.38,dialogue,,0,0,0,,Absolutely not! We all love her!
+Dialogue: 0,0:13:46.38,0:13:47.52,dialogue,,0,0,0,,Right?!
+Dialogue: 0,0:13:47.52,0:13:51.02,dialogue,,0,0,0,,Yes! I love every single female\Nof every single living species!
+Dialogue: 0,0:13:51.02,0:13:53.08,dialogue,,0,0,0,,No one asked!
+Dialogue: 0,0:13:53.72,0:13:58.02,dialogue,,0,0,0,,In short, thou wishest\Nto deepen thy bond with Lady Eliza?
+Dialogue: 0,0:13:58.03,0:13:59.96,dialogue,,0,0,0,,Oh, in that case,
+Dialogue: 0,0:13:59.96,0:14:02.53,dialogue,,0,0,0,,how about you two\Nhang out alone together?
+Dialogue: 0,0:14:06.93,0:14:08.48,dialogue,,0,0,0,,Me and Nee-san?
+Dialogue: 0,0:14:09.12,0:14:10.56,dialogue,,0,0,0,,Just the two of us?
+Dialogue: 0,0:14:12.95,0:14:14.09,dialogue,,0,0,0,,{\pos(981.333,772.333)}Outing!
+Dialogue: 0,0:14:15.49,0:14:16.64,dialogue,,0,0,0,,{\pos(981.333,772.333)}Meal!
+Dialogue: 0,0:14:18.06,0:14:19.18,dialogue,,0,0,0,,{\pos(981.333,772.333)}Adventure!
+Dialogue: 0,0:14:20.67,0:14:21.72,dialogue,,0,0,0,,{\pos(981.333,772.333)}Danger!
+Dialogue: 0,0:14:28.15,0:14:29.64,dialogue,,0,0,0,,{\an8}Marriage!
+Dialogue: 0,0:14:31.66,0:14:35.10,dialogue,,0,0,0,,That was a lot of daydreaming\Nfor so few seconds.
+Dialogue: 0,0:14:35.86,0:14:38.49,dialogue,,0,0,0,,Fantasies are food for a man's soul.
+Dialogue: 0,0:14:38.49,0:14:40.70,dialogue,,0,0,0,,If it's Nee-san,\Nwe have plenty of options.
+Dialogue: 0,0:14:41.43,0:14:43.74,dialogue,,0,0,0,,Like shopping, or something.
+Dialogue: 0,0:14:43.74,0:14:45.16,dialogue,,0,0,0,,She'd probably love that.
+Dialogue: 0,0:14:45.16,0:14:46.48,dialogue,,0,0,0,,No, wait.
+Dialogue: 0,0:14:46.48,0:14:49.08,dialogue,,0,0,0,,Shopping is a girl's battlefield!
+Dialogue: 0,0:14:50.70,0:14:53.63,dialogue,,0,0,0,,A girl's battlefield?
+Dialogue: 0,0:14:54.23,0:14:57.01,dialogue,,0,0,0,,The girl will always be in control.
+Dialogue: 0,0:14:57.01,0:14:59.76,dialogue,,0,0,0,,Clothes will become the main focus,\Nyour time together will be short,
+Dialogue: 0,0:14:59.76,0:15:01.26,dialogue,,0,0,0,,and above all else...
+Dialogue: 0,0:15:02.35,0:15:04.97,dialogue,,0,0,0,,Your fashion sense\Nwill be put to the test!
+Dialogue: 0,0:15:05.58,0:15:07.42,dialogue,,0,0,0,,M-Makes sense.
+Dialogue: 0,0:15:09.66,0:15:11.03,dialogue,,0,0,0,,Hmm.
+Dialogue: 0,0:15:11.03,0:15:13.77,dialogue,,0,0,0,,How about Walter Park?
+Dialogue: 0,0:15:14.11,0:15:16.06,dialogue,,0,0,0,,But you two have already been there.
+Dialogue: 0,0:15:16.06,0:15:18.02,dialogue,,0,0,0,,Ah, then...
+Dialogue: 0,0:15:18.60,0:15:20.26,dialogue,,0,0,0,,What about Aqua Case?
+Dialogue: 0,0:15:21.43,0:15:22.74,dialogue,,0,0,0,,It was a lot of fun.
+Dialogue: 0,0:15:22.74,0:15:26.24,dialogue,,0,0,0,,What?! You can't just toss me\Ninto the deep end from day one!
+Dialogue: 0,0:15:26.24,0:15:27.88,dialogue,,0,0,0,,The heck's wrong with you?!
+Dialogue: 0,0:15:28.20,0:15:29.82,dialogue,,0,0,0,,That's a swimsuit place, remember?!
+Dialogue: 0,0:15:29.82,0:15:32.13,dialogue,,0,0,0,,I can't ask her out to a place like that!
+Dialogue: 0,0:15:32.14,0:15:33.24,dialogue,,0,0,0,,I'd be a pervert!
+Dialogue: 0,0:15:33.24,0:15:34.99,dialogue,,0,0,0,,- Lewd crime!\N- Agreed!
+Dialogue: 0,0:15:35.00,0:15:37.27,dialogue,,0,0,0,,- Ill-timed and premature!\N- You lecher!
+Dialogue: 0,0:15:38.11,0:15:39.73,dialogue,,0,0,0,,Am I actually a pervert?
+Dialogue: 0,0:15:39.74,0:15:40.95,dialogue,,0,0,0,,Cease this at once!
+Dialogue: 0,0:15:40.95,0:15:43.52,dialogue,,0,0,0,,Iruma-sama is utterly\Nabove such vulgarities!
+Dialogue: 0,0:15:43.52,0:15:44.76,dialogue,,0,0,0,,It's true, though.
+Dialogue: 0,0:15:45.88,0:15:47.72,dialogue,,0,0,0,,Listen well, Iruma-sama.
+Dialogue: 0,0:15:47.72,0:15:49.80,dialogue,,0,0,0,,If one is to invite a lady out,
+Dialogue: 0,0:15:49.80,0:15:52.90,dialogue,,0,0,0,,one must first arrange\Nan appointment through an attendant,
+Dialogue: 0,0:15:52.90,0:15:56.77,dialogue,,0,0,0,,then proceed to dinner\Nand repeatedly meet for trysts.
+Dialogue: 0,0:15:57.09,0:15:59.51,dialogue,,0,0,0,,{\an8}Furthermore, you must both attend the Devirum
+Dialogue: 0,0:15:59.51,0:16:01.95,dialogue,,0,0,0,,{\an8}and confirm your compatibility\Nwith one another.
+Dialogue: 0,0:16:02.38,0:16:05.82,dialogue,,0,0,0,,When the time is right, you introduce\Nyourselves to each other's parents, and...
+Dialogue: 0,0:16:05.82,0:16:07.52,dialogue,,0,0,0,,Too heavy! Way too heavy!
+Dialogue: 0,0:16:07.79,0:16:10.71,dialogue,,0,0,0,,Taking a courtship lightly, are we?
+Dialogue: 0,0:16:10.71,0:16:11.77,dialogue,,0,0,0,,How disgraceful.
+Dialogue: 0,0:16:11.77,0:16:12.83,dialogue,,0,0,0,,Ugh, handsome guys...
+Dialogue: 0,0:16:14.66,0:16:19.79,dialogue,,0,0,0,,But really, though.\NAsking Nee-san out is a high bar.
+Dialogue: 0,0:16:20.29,0:16:23.17,dialogue,,0,0,0,,Her beauty has only grown\Nsince the Music Festival!
+Dialogue: 0,0:16:23.17,0:16:25.97,dialogue,,0,0,0,,She has transcended demonhood\Nand entered the realm of the divine!
+Dialogue: 0,0:16:25.97,0:16:27.93,dialogue,,0,0,0,,She really is devi-gorgeous.
+Dialogue: 0,0:16:28.90,0:16:31.23,dialogue,,0,0,0,,Candy Rock-Paper-Scissors? I'm in!
+Dialogue: 0,0:16:31.51,0:16:34.09,dialogue,,0,0,0,,She's gentle and easygoing,\Nbut she's also a ton of fun to be around!
+Dialogue: 0,0:16:34.09,0:16:36.61,dialogue,,0,0,0,,She's such a stunning beauty,\Nyet she's so affectionate.
+Dialogue: 0,0:16:36.61,0:16:38.73,dialogue,,0,0,0,,I tried changing up my nails.
+Dialogue: 0,0:16:38.73,0:16:40.87,dialogue,,0,0,0,,She smells really good, too.
+Dialogue: 0,0:16:40.87,0:16:42.36,dialogue,,0,0,0,,Like some kind of scented oil.
+Dialogue: 0,0:16:44.10,0:16:46.04,dialogue,,0,0,0,,Right...
+Dialogue: 0,0:16:47.39,0:16:50.96,dialogue,,0,0,0,,Nee-san shone so bright\Nat the Music Festival.
+Dialogue: 0,0:16:50.96,0:16:52.22,dialogue,,0,0,0,,And then...
+Dialogue: 0,0:16:53.74,0:16:58.11,dialogue,,0,0,0,,some guys took advantage of that.
+Dialogue: 0,0:16:59.43,0:17:03.28,dialogue,,0,0,0,,Which is why\NI call this Demon Court to order!
+Dialogue: 0,0:17:06.07,0:17:09.49,dialogue,,0,0,0,,The charge: The Crime of Getting\NToo Cozy with Nee-san!
+Dialogue: 0,0:17:09.49,0:17:13.26,dialogue,,0,0,0,,I hereby accuse three demons\Nin this room!
+Dialogue: 0,0:17:15.04,0:17:16.26,dialogue,,0,0,0,,Three?
+Dialogue: 0,0:17:16.26,0:17:17.58,dialogue,,0,0,0,,Who?
+Dialogue: 0,0:17:21.01,0:17:22.78,dialogue,,0,0,0,,Order in the court!
+Dialogue: 0,0:17:22.78,0:17:25.53,dialogue,,0,0,0,,First up, Sabnock Sabro!
+Dialogue: 0,0:17:29.52,0:17:33.47,dialogue,,0,0,0,,The accused has committed\Na grave offense!
+Dialogue: 0,0:17:34.25,0:17:36.16,dialogue,,0,0,0,,And what exactly have I done?
+Dialogue: 0,0:17:36.53,0:17:39.29,dialogue,,0,0,0,,We have clear, undeniable evidence!
+Dialogue: 0,0:17:40.23,0:17:43.17,dialogue,,0,0,0,,Khet, a greedy tycoon...
+Dialogue: 0,0:17:44.98,0:17:47.57,dialogue,,0,0,0,,He was holding her hand real tight!
+Dialogue: 0,0:17:47.57,0:17:49.17,dialogue,,0,0,0,,Look, right here!
+Dialogue: 0,0:17:50.08,0:17:53.29,dialogue,,0,0,0,,On top of that, he had the nerve\Nto put her on his knee,
+Dialogue: 0,0:17:53.29,0:17:54.86,dialogue,,0,0,0,,this absolute scoundrel!
+Dialogue: 0,0:17:54.86,0:17:58.94,dialogue,,0,0,0,,Meanwhile, I got dumped\Nafter my very first move!
+Dialogue: 0,0:18:02.91,0:18:05.57,dialogue,,0,0,0,,But was that not merely\Na part of the script?
+Dialogue: 0,0:18:05.57,0:18:09.99,dialogue,,0,0,0,,Besides, Lady Eliza is of such a stature\Nthat I alone am capable of carrying her.
+Dialogue: 0,0:18:09.99,0:18:11.19,dialogue,,0,0,0,,What was that?!
+Dialogue: 0,0:18:11.19,0:18:14.58,dialogue,,0,0,0,,If I used Fractal, I could've easily\Ncarried her too, you know!
+Dialogue: 0,0:18:15.00,0:18:17.58,dialogue,,0,0,0,,The defendant shows absolutely\Nno remorse! Guilty!
+Dialogue: 0,0:18:18.17,0:18:19.30,dialogue,,0,0,0,,Next!
+Dialogue: 0,0:18:19.58,0:18:21.21,dialogue,,0,0,0,,Purson Soi!
+Dialogue: 0,0:18:22.35,0:18:25.20,dialogue,,0,0,0,,Somehow or another, you hogged\Nthe best parts all for yourself!
+Dialogue: 0,0:18:25.98,0:18:27.88,dialogue,,0,0,0,,It was straight out of a painting!
+Dialogue: 0,0:18:27.88,0:18:30.32,dialogue,,0,0,0,,A flawless and emotional work of art!
+Dialogue: 0,0:18:30.32,0:18:32.76,dialogue,,0,0,0,,Are you bitter, or are you praising him?
+Dialogue: 0,0:18:33.10,0:18:37.79,dialogue,,0,0,0,,Well, it was just the result of giving it\Nmy all as part of the music team.
+Dialogue: 0,0:18:38.29,0:18:39.65,dialogue,,0,0,0,,To be honest,
+Dialogue: 0,0:18:41.48,0:18:44.65,dialogue,,0,0,0,,I really did feel a deep connection\Nbetween our hearts.
+Dialogue: 0,0:18:44.65,0:18:47.06,dialogue,,0,0,0,,Cut it out, Purson!\NStop trying to be smooth!
+Dialogue: 0,0:18:47.64,0:18:48.92,dialogue,,0,0,0,,Guilty.
+Dialogue: 0,0:18:50.77,0:18:53.28,dialogue,,0,0,0,,C-Calm down, Lied-kun!
+Dialogue: 0,0:18:53.28,0:18:55.89,dialogue,,0,0,0,,Why're you acting as if this has\Nnothing to do with you?
+Dialogue: 0,0:18:58.04,0:19:00.79,dialogue,,0,0,0,,Defendant number three, Iruma-kun!
+Dialogue: 0,0:19:03.61,0:19:05.79,dialogue,,0,0,0,,Iruma-chi!
+Dialogue: 0,0:19:06.24,0:19:07.58,dialogue,,0,0,0,,Iruma-kun.
+Dialogue: 0,0:19:08.43,0:19:10.79,dialogue,,0,0,0,,Wait, me too?
+Dialogue: 0,0:19:10.79,0:19:14.61,dialogue,,0,0,0,,Despite already getting along\Nwith so many girls,
+Dialogue: 0,0:19:14.61,0:19:18.15,dialogue,,0,0,0,,he had the nerve\Nto give Nee-san a love letter!
+Dialogue: 0,0:19:19.80,0:19:21.45,dialogue,,0,0,0,,Undeniably guilty.
+Dialogue: 0,0:19:21.45,0:19:27.36,dialogue,,0,0,0,,Guilty.
+Dialogue: 0,0:19:27.36,0:19:28.52,dialogue,,0,0,0,,To the gallows with you!
+Dialogue: 0,0:19:28.52,0:19:29.58,dialogue,,0,0,0,,You too, Azz-kun...
+Dialogue: 0,0:19:29.58,0:19:30.31,dialogue,,0,0,0,,Gallows?!
+Dialogue: 0,0:19:35.75,0:19:36.51,dialogue,,0,0,0,,Alright!
+Dialogue: 0,0:19:38.51,0:19:40.96,dialogue,,0,0,0,,And don't think I forgot about you, Jazz!
+Dialogue: 0,0:19:41.58,0:19:45.59,dialogue,,0,0,0,,This Demon Court is now adjourned!
+Dialogue: 0,0:19:52.56,0:19:53.79,dialogue,,0,0,0,,Listen well,
+Dialogue: 0,0:19:54.34,0:19:57.45,dialogue,,0,0,0,,Nee-san is a noble, sacred being.
+Dialogue: 0,0:19:57.46,0:19:58.62,dialogue,,0,0,0,,Therefore,
+Dialogue: 0,0:19:59.39,0:20:03.67,dialogue,,0,0,0,,she is an absolute sanctuary that no\NBabyls student should ever intrude upon!
+Dialogue: 0,0:20:07.27,0:20:10.10,dialogue,,0,0,0,,I propose a treaty where\Nnobody makes a move on her!
+Dialogue: 0,0:20:10.10,0:20:11.15,dialogue,,0,0,0,,Yeah!
+Dialogue: 0,0:20:13.39,0:20:15.92,dialogue,,0,0,0,,Sure, come in.
+Dialogue: 0,0:20:18.42,0:20:20.40,dialogue,,0,0,0,,Hey there.
+Dialogue: 0,0:20:21.02,0:20:23.05,dialogue,,0,0,0,,Is Lied-kun here?
+Dialogue: 0,0:20:24.80,0:20:29.45,dialogue,,0,0,0,,Wh-Wh-What is it?
+Dialogue: 0,0:20:29.73,0:20:33.25,dialogue,,0,0,0,,You see, Clara-chan...
+Dialogue: 0,0:20:33.92,0:20:39.47,dialogue,,0,0,0,,said you really wanted\Nto add me on Devicord.
+Dialogue: 0,0:20:40.61,0:20:44.08,dialogue,,0,0,0,,So I was thinking\Nwe should add each other.
+Dialogue: 0,0:20:44.43,0:20:46.02,dialogue,,0,0,0,,Would that be alright?
+Dialogue: 0,0:20:46.55,0:20:48.85,dialogue,,0,0,0,,Y-Yes.
+Dialogue: 0,0:20:50.14,0:20:52.18,dialogue,,0,0,0,,There, all good.
+Dialogue: 0,0:20:52.47,0:20:55.73,dialogue,,0,0,0,,- Buh-bye!\N- Buh-bye!
+Dialogue: 0,0:21:14.95,0:21:17.37,dialogue,,0,0,0,,Looking up at the moon,
+Dialogue: 0,0:21:17.37,0:21:21.13,dialogue,,0,0,0,,a wish spanning past\Nand present is finally fulfilled,
+Dialogue: 0,0:21:21.13,0:21:25.05,dialogue,,0,0,0,,as I think of you\Nthrough this love letter.
+Dialogue: 0,0:21:25.05,0:21:27.48,dialogue,,0,0,0,,Lied-kun!
+Dialogue: 0,0:21:28.18,0:21:31.28,dialogue,,0,0,0,,And so the treaty was broken\Nfive seconds after it was made.
+Dialogue: 0,0:21:31.28,0:21:32.79,dialogue,,0,0,0,,Look at his face.
+Dialogue: 0,0:21:32.79,0:21:34.47,dialogue,,0,0,0,,Let us head back, Iruma-sama.
+Dialogue: 0,0:21:35.30,0:21:40.73,dialogue,,0,0,0,,And so, Lied managed to get closer\Nto Elizabetta by a single, tiny step.
+Dialogue: 0,0:21:40.73,0:21:44.14,dialogue,,0,0,0,,Lied-kun!
+Dialogue: 0,0:21:48.17,0:21:51.54,dialogue,,0,0,0,,Nee-san finally added me on Devicord.
+Dialogue: 0,0:21:51.54,0:21:54.65,dialogue,,0,0,0,,It feels like my phone's glowing!
+Dialogue: 0,0:21:55.31,0:21:56.53,dialogue,,0,0,0,,Alright!
+Dialogue: 0,0:21:56.54,0:21:59.29,dialogue,,0,0,0,,Time to send my first message.
+Dialogue: 0,0:22:03.16,0:22:04.53,dialogue,,0,0,0,,My first message...
+Dialogue: 0,0:22:15.28,0:22:16.28,dialogue,,0,0,0,,Wha...
+Dialogue: 0,0:22:17.05,0:22:21.17,dialogue,,0,0,0,,What the heck am I supposed to say?!
+Dialogue: 0,0:22:22.02,0:22:23.63,dialogue,,0,0,0,,And so,
+Dialogue: 0,0:22:24.32,0:22:26.44,dialogue,,0,0,0,,I hereby call\Nto order the strategy meeting:
+Dialogue: 0,0:22:26.44,0:22:28.81,dialogue,,0,0,0,,"Lied-kun's First Devicord Message\Nto Nee-san!"
+Dialogue: 0,0:22:28.81,0:22:30.49,dialogue,,0,0,0,,Let us head back, Iruma-sama.
+Dialogue: 0,0:22:32.72,0:22:34.65,dialogue,,0,0,0,,And so, we are back to square one.
+Dialogue: 0,0:22:39.07,0:22:41.14,dialogue,,0,0,0,,♪Alright, here we gooo!♪
+Dialogue: 0,0:22:41.14,0:22:42.51,dialogue,,0,0,0,,♪Win it! Win it!♪
+Dialogue: 0,0:22:42.51,0:22:43.64,dialogue,,0,0,0,,♪We're gonna win it!♪
+Dialogue: 0,0:22:43.64,0:22:44.89,dialogue,,0,0,0,,♪Win it! Win it!♪
+Dialogue: 0,0:22:44.89,0:22:46.14,dialogue,,0,0,0,,♪Win it on pure vibes!♪
+Dialogue: 0,0:22:46.14,0:22:47.39,dialogue,,0,0,0,,♪Win it! Win it!♪
+Dialogue: 0,0:22:47.39,0:22:48.64,dialogue,,0,0,0,,♪Keep on winning!♪
+Dialogue: 0,0:22:48.64,0:22:49.97,dialogue,,0,0,0,,♪Win it! Win it!♪
+Dialogue: 0,0:22:49.97,0:22:51.10,dialogue,,0,0,0,,♪We're gonna win it!♪
+Dialogue: 0,0:22:51.67,0:22:53.65,dialogue,,0,0,0,,♪Super win it song!♪
+Dialogue: 0,0:22:53.88,0:22:56.44,dialogue,,0,0,0,,♪Gooo! Go! Go! We're winning today!♪
+Dialogue: 0,0:22:56.45,0:22:58.86,dialogue,,0,0,0,,♪Happy! Happy! Boom! We're in top shape!♪
+Dialogue: 0,0:22:58.86,0:23:01.53,dialogue,,0,0,0,,♪Gooo! Go! Go! Perfect win again!♪
+Dialogue: 0,0:23:01.53,0:23:03.70,dialogue,,0,0,0,,♪Happy! Happy! Boom! We're in top shape!♪
+Dialogue: 0,0:23:03.70,0:23:05.08,dialogue,,0,0,0,,♪It's not that we won't lose♪
+Dialogue: 0,0:23:05.08,0:23:06.53,dialogue,,0,0,0,,♪It's that we just can't lose♪
+Dialogue: 0,0:23:06.54,0:23:09.08,dialogue,,0,0,0,,♪Trying our best is pretty fun♪
+Dialogue: 0,0:23:09.09,0:23:11.58,dialogue,,0,0,0,,♪Food tastes great, QOL's going up♪
+Dialogue: 0,0:23:11.59,0:23:14.38,dialogue,,0,0,0,,♪Nonstop growth spurt, big up, my bros♪
+Dialogue: 0,0:23:14.38,0:23:15.38,dialogue,,0,0,0,,♪Hey yo!♪
+Dialogue: 0,0:23:15.38,0:23:18.17,dialogue,,0,0,0,,♪Friends to compete with are the best!♪
+Dialogue: 0,0:23:18.17,0:23:20.88,dialogue,,0,0,0,,♪A self you can surpass makes you the best!♪
+Dialogue: 0,0:23:20.89,0:23:23.47,dialogue,,0,0,0,,♪Devilishly cute, dummy!♪
+Dialogue: 0,0:23:23.47,0:23:26.14,dialogue,,0,0,0,,♪I'm me, and that's never wrong!♪
+Dialogue: 0,0:23:26.58,0:23:27.52,dialogue,,0,0,0,,♪What did you expect?♪
+Dialogue: 0,0:23:27.52,0:23:30.18,dialogue,,0,0,0,,♪Pour your heart and soul and win it big♪
+Dialogue: 0,0:23:30.19,0:23:32.40,dialogue,,0,0,0,,♪We're stars, we're first place♪
+Dialogue: 0,0:23:32.63,0:23:35.27,dialogue,,0,0,0,,♪On the center stage, all our lives!♪
+Dialogue: 0,0:23:35.27,0:23:36.71,dialogue,,0,0,0,,♪Guaranteed win heroine!♪
+Dialogue: 0,0:23:36.71,0:23:37.71,dialogue,,0,0,0,,♪We'll win it!♪
+Dialogue: 0,0:23:37.71,0:23:38.32,dialogue,,0,0,0,,♪Bang bam boom♪
+Dialogue: 0,0:23:38.32,0:23:38.94,dialogue,,0,0,0,,♪Tap tap clap clap♪
+Dialogue: 0,0:23:38.95,0:23:39.90,dialogue,,0,0,0,,♪La la la la, scream and cheer♪
+Dialogue: 0,0:23:39.90,0:23:41.78,dialogue,,0,0,0,,♪It's our story and ours alone!♪
+Dialogue: 0,0:23:41.78,0:23:42.78,dialogue,,0,0,0,,♪Yeah, win it!♪
+Dialogue: 0,0:23:42.78,0:23:43.35,dialogue,,0,0,0,,♪Zoom zoom bang bang♪
+Dialogue: 0,0:23:43.35,0:23:43.99,dialogue,,0,0,0,,♪More more, pow pow♪
+Dialogue: 0,0:23:43.99,0:23:45.08,dialogue,,0,0,0,,♪Heart pounding, shout it out♪
+Dialogue: 0,0:23:45.08,0:23:47.66,dialogue,,0,0,0,,♪Motivation's off the charts!♪
+Dialogue: 0,0:23:47.66,0:23:49.69,dialogue,,0,0,0,,♪One and two and lights♪
+Dialogue: 0,0:23:49.69,0:23:50.16,dialogue,,0,0,0,,♪For me♪
+Dialogue: 0,0:23:50.16,0:23:52.19,dialogue,,0,0,0,,♪And one more bonus runway♪
+Dialogue: 0,0:23:52.19,0:23:52.67,dialogue,,0,0,0,,♪For me♪
+Dialogue: 0,0:23:52.67,0:23:54.02,dialogue,,0,0,0,,♪Win it! Win it!♪
+Dialogue: 0,0:23:54.02,0:23:55.13,dialogue,,0,0,0,,♪We're gonna win it!♪
+Dialogue: 0,0:23:55.13,0:23:56.46,dialogue,,0,0,0,,♪Win it! Win it!♪
+Dialogue: 0,0:23:56.46,0:23:57.59,dialogue,,0,0,0,,♪Win it on pure vibes!♪
+Dialogue: 0,0:23:57.59,0:23:59.04,dialogue,,0,0,0,,♪Win it! Win it!♪
+Dialogue: 0,0:23:59.05,0:24:00.04,dialogue,,0,0,0,,♪Keep on winning!♪
+Dialogue: 0,0:24:00.04,0:24:01.51,dialogue,,0,0,0,,♪Win it! Win it!♪
+Dialogue: 0,0:24:01.51,0:24:04.96,dialogue,,0,0,0,,♪We're gonna win it!♪
+Dialogue: 0,0:24:06.09,0:24:09.36,dialogue,,0,0,0,,Dedede-monmonmon-nichenicheniche!
+Dialogue: 0,0:24:13.85,0:24:15.56,dialogue,,0,0,0,,Now...
+Dialogue: 0,0:24:16.79,0:24:20.98,dialogue,,0,0,0,,Lose yourself in the waves that are me,
+Dialogue: 0,0:24:20.98,0:24:28.60,dialogue,,0,0,0,,and sleep peacefully enveloped\Nby my boundless love.
+Dialogue: 0,0:24:30.33,0:24:32.18,dialogue,,0,0,0,,Why hi there, I'm Dosanko.
+Dialogue: 0,0:24:32.19,0:24:34.37,dialogue,,0,0,0,,One look, and your cheeks start flushing.
+Dialogue: 0,0:24:34.37,0:24:37.05,dialogue,,0,0,0,,You want to get\Ncloser, touch their hand...
+Dialogue: 0,0:24:37.06,0:24:39.05,dialogue,,0,0,0,,We've all been there.
+Dialogue: 0,0:24:39.05,0:24:41.53,dialogue,,0,0,0,,But listen well. You shouldn't rush it.
+Dialogue: 0,0:24:41.53,0:24:45.44,dialogue,,0,0,0,,After all, it takes time and distance\Nfor your feelings to fully blossom.
+Dialogue: 0,0:24:45.44,0:24:47.50,dialogue,,0,0,0,,Next time on\NWelcome to Demon School! Iruma-kun:
+Dialogue: 0,0:24:47.50,0:24:49.39,dialogue,,0,0,0,,"A Distance of One Year\Nand One Centimeter".
+Dialogue: 0,0:24:49.39,0:24:55.01,dialogue,,0,0,0,,Ah, the faces of those who drifted through\Nmy life still drift back into my mind.

@@ -1,0 +1,418 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:04:03.01,0:04:08.01,5-normal,,0,0,0,,{\fs80\bord0\c&H53432F&\3c&H44452E&\pos(960,380)}May I {\c&H4C3EB9&}Cook {\c&H53432F&}This Thick Piece of Meat\NDown to the Bone With a Body Blow?
+Dialogue: 0,0:23:41.06,0:23:45.07,5-normal,,0,0,0,,{\fs80\bord0\c&H53432F&\3c&H44452E&\pos(960,380)}May I Turn Them Into Mince Meat\NSince They Seem a Bit {\c&H4C3EB9&}Undercooked{\c&H53432F&}?
+Dialogue: 0,0:00:06.96,0:00:09.88,dialogue,,0,0,0,,The monsters are on the way.
+Dialogue: 0,0:00:13.76,0:00:16.09,dialogue,,0,0,0,,Hasten the Snowind evacuation!
+Dialogue: 0,0:00:18.67,0:00:20.64,dialogue,,0,0,0,,We're leaving for the capital city!
+Dialogue: 0,0:00:20.64,0:00:22.64,dialogue,,0,0,0,,- Get ready, immediately!\N- Yes, Sir!
+Dialogue: 0,0:00:32.53,0:00:34.74,dialogue,,0,0,0,,While I was unconscious,
+Dialogue: 0,0:00:34.74,0:00:37.99,dialogue,,0,0,0,,there was a monster invasion\Nand two war declarations.
+Dialogue: 0,0:00:38.41,0:00:42.70,dialogue,,0,0,0,,I thought of returning Lady Diana's\NBlessing right away, but...
+Dialogue: 0,0:00:44.41,0:00:47.04,dialogue,,0,0,0,,...this is not the time for that.
+Dialogue: 0,0:00:51.67,0:00:52.92,dialogue,,0,0,0,,Prince Julius?
+Dialogue: 0,0:00:53.92,0:00:57.76,dialogue,,0,0,0,,I heard you were heading to the capital.\NWhen did you get here?
+Dialogue: 0,0:00:59.22,0:01:00.89,dialogue,,0,0,0,,Just now.
+Dialogue: 0,0:01:00.89,0:01:03.43,dialogue,,0,0,0,,I finally finished a task, so I came back.
+Dialogue: 0,0:01:04.10,0:01:07.90,dialogue,,0,0,0,,Why don't we play fetch\Nor something to unwind?
+Dialogue: 0,0:01:10.36,0:01:15.32,dialogue,,0,0,0,,You must be exhausted.\NWant me to pet you?
+Dialogue: 0,0:01:15.32,0:01:16.82,dialogue,,0,0,0,,You will?
+Dialogue: 0,0:01:17.99,0:01:22.29,dialogue,,0,0,0,,I-I'm not your dog!\NDon't expect me to enjoy that...
+Dialogue: 0,0:01:22.79,0:01:26.33,dialogue,,0,0,0,,Oh my, another duplicitous Prince Julius\Nis coming from over there!
+Dialogue: 0,0:01:26.33,0:01:29.33,dialogue,,0,0,0,,What?! I've made sure he's not here!
+Dialogue: 0,0:01:30.88,0:01:35.05,dialogue,,0,0,0,,I heard Beastkin can use illusion magic,
+Dialogue: 0,0:01:35.05,0:01:39.72,dialogue,,0,0,0,,but you're a terrible servant for trying\Nto deceive your master, Nanaka.
+Dialogue: 0,0:01:40.30,0:01:42.93,dialogue,,0,0,0,,She must have controlled you\Nwith her charm.
+Dialogue: 0,0:01:43.56,0:01:45.48,dialogue,,0,0,0,,Good work on getting home.
+Dialogue: 0,0:01:53.57,0:01:55.44,dialogue,,0,0,0,,Where am I?
+Dialogue: 0,0:01:55.44,0:01:58.53,dialogue,,0,0,0,,You're awake?\NWe're almost at the capital city.
+Dialogue: 0,0:01:58.53,0:02:01.70,dialogue,,0,0,0,,Scarlet... I am sorry.
+Dialogue: 0,0:02:02.28,0:02:04.62,dialogue,,0,0,0,,The Charm Blessing got me.
+Dialogue: 0,0:02:05.41,0:02:09.25,dialogue,,0,0,0,,Scarlet! The Palmian Faith\Nworked with several countries!
+Dialogue: 0,0:02:09.25,0:02:11.13,dialogue,,0,0,0,,The Sacred Stone was also their doing!
+Dialogue: 0,0:02:11.13,0:02:13.34,dialogue,,0,0,0,,Don't push yourself, Nanaka.
+Dialogue: 0,0:02:14.67,0:02:16.17,dialogue,,0,0,0,,Do not worry.
+Dialogue: 0,0:02:16.17,0:02:20.09,dialogue,,0,0,0,,We'll hold a meeting to plan how\Nto confront those
+Dialogue: 0,0:02:20.09,0:02:21.89,dialogue,,0,0,0,,threatening the Kingdom of Pallistan.
+Dialogue: 0,0:02:22.39,0:02:27.10,dialogue,,0,0,0,,Terenezza, Palmian Faith,\Nand the countries that follow them.
+Dialogue: 0,0:02:28.14,0:02:31.69,dialogue,,0,0,0,,The people I'd love to punch\Nhave gathered in a bunch.
+Dialogue: 0,0:02:45.95,0:02:48.46,dialogue,,0,0,0,,♪I was never quite the same as others♪
+Dialogue: 0,0:02:48.46,0:02:50.96,dialogue,,0,0,0,,♪Twisted emotions hidden behind a mask♪
+Dialogue: 0,0:02:50.96,0:02:53.42,dialogue,,0,0,0,,♪An urge I cannot hold back♪
+Dialogue: 0,0:02:53.42,0:02:55.84,dialogue,,0,0,0,,♪I want to destroy\Nwhat's real and fake so bad♪
+Dialogue: 0,0:02:55.84,0:02:58.34,dialogue,,0,0,0,,♪Breaking free from the rails\Nlaid before me♪
+Dialogue: 0,0:02:58.34,0:03:00.80,dialogue,,0,0,0,,♪I will surely find my fate again♪
+Dialogue: 0,0:03:00.80,0:03:03.26,dialogue,,0,0,0,,♪More than anything else in this world♪
+Dialogue: 0,0:03:03.26,0:03:05.76,dialogue,,0,0,0,,♪My soaring love gets excited♪
+Dialogue: 0,0:03:05.76,0:03:08.18,dialogue,,0,0,0,,♪(HEY) You idiot who can't understand words♪
+Dialogue: 0,0:03:08.18,0:03:10.64,dialogue,,0,0,0,,♪(HEY) I won't wait for the gong♪
+Dialogue: 0,0:03:10.64,0:03:13.44,dialogue,,0,0,0,,♪(HEY) My beloved sandbag♪
+Dialogue: 0,0:03:13.44,0:03:17.69,dialogue,,0,0,0,,♪I can't go easy on you♪
+Dialogue: 0,0:03:17.69,0:03:20.20,dialogue,,0,0,0,,♪This blood coursing through my body♪
+Dialogue: 0,0:03:20.20,0:03:22.61,dialogue,,0,0,0,,♪It is boiling and bursting in flame♪
+Dialogue: 0,0:03:22.61,0:03:25.12,dialogue,,0,0,0,,♪No matter what anyone says♪
+Dialogue: 0,0:03:25.12,0:03:27.62,dialogue,,0,0,0,,♪I will live without being swept away♪
+Dialogue: 0,0:03:27.62,0:03:30.08,dialogue,,0,0,0,,♪I have no intention to lose♪
+Dialogue: 0,0:03:30.08,0:03:32.46,dialogue,,0,0,0,,♪Until this body withers away♪
+Dialogue: 0,0:03:32.46,0:03:35.04,dialogue,,0,0,0,,♪As I have sworn I will devote myself♪
+Dialogue: 0,0:03:35.04,0:03:37.67,dialogue,,0,0,0,,♪To no one else but you♪
+Dialogue: 0,0:03:37.67,0:03:40.13,dialogue,,0,0,0,,♪O Flower of the Battlefield, dance♪
+Dialogue: 0,0:03:40.13,0:03:42.51,dialogue,,0,0,0,,♪Gorgeously in full bloom♪
+Dialogue: 0,0:03:42.51,0:03:45.22,dialogue,,0,0,0,,♪I never needed anyone's help♪
+Dialogue: 0,0:03:45.22,0:03:47.51,dialogue,,0,0,0,,♪Until the time I meet you♪
+Dialogue: 0,0:03:47.51,0:03:49.77,dialogue,,0,0,0,,♪I have no intention to lose♪
+Dialogue: 0,0:03:49.77,0:03:52.44,dialogue,,0,0,0,,♪Until this body withers away♪
+Dialogue: 0,0:03:52.44,0:03:54.94,dialogue,,0,0,0,,♪As I have sworn I will devote myself♪
+Dialogue: 0,0:03:54.94,0:03:57.40,dialogue,,0,0,0,,♪To no one else but you♪
+Dialogue: 0,0:03:57.40,0:04:00.07,dialogue,,0,0,0,,♪Just like a first kiss♪
+Dialogue: 0,0:04:00.07,0:04:02.53,dialogue,,0,0,0,,♪My unvanishing love will last forever♪
+Dialogue: 0,0:04:08.74,0:04:13.96,dialogue,,0,0,0,,Our country, the Kingdom of Pallistan,\Nis surrounded by countries on all sides.
+Dialogue: 0,0:04:14.79,0:04:16.88,dialogue,,0,0,0,,The Principality of Falconia in the north,
+Dialogue: 0,0:04:17.38,0:04:19.80,dialogue,,0,0,0,,the Holy Eldrand Empire in the west,
+Dialogue: 0,0:04:20.34,0:04:22.72,dialogue,,0,0,0,,the Vankish Empire in the east,
+Dialogue: 0,0:04:22.72,0:04:25.47,dialogue,,0,0,0,,and the United Kingdom\Nof Lindberg in the south.
+Dialogue: 0,0:04:26.14,0:04:30.10,dialogue,,0,0,0,,Each of them has a stronger military\Nand larger territory.
+Dialogue: 0,0:04:30.10,0:04:31.81,dialogue,,0,0,0,,They are nations to be wary of.
+Dialogue: 0,0:04:31.81,0:04:35.10,dialogue,,0,0,0,,Until now, each country\Nhas kept the others in check,
+Dialogue: 0,0:04:35.10,0:04:36.77,dialogue,,0,0,0,,and maintained the balance.
+Dialogue: 0,0:04:36.77,0:04:40.78,dialogue,,0,0,0,,However, after the Sacred Stone\Nin the north was destroyed,
+Dialogue: 0,0:04:40.78,0:04:45.11,dialogue,,0,0,0,,Falconia and Eldrand have\Ndeclared war on our country.
+Dialogue: 0,0:04:45.11,0:04:48.78,dialogue,,0,0,0,,Moreover, in each region, monsters\Npoured in through cracks in the barrier
+Dialogue: 0,0:04:48.78,0:04:51.24,dialogue,,0,0,0,,and invaded our territory.
+Dialogue: 0,0:04:51.24,0:04:53.83,dialogue,,0,0,0,,Their numbers are roughly 50,000.
+Dialogue: 0,0:04:54.71,0:04:57.79,dialogue,,0,0,0,,Even with all our forces,\Nwe may not be able to win!
+Dialogue: 0,0:04:57.79,0:05:02.63,dialogue,,0,0,0,,The advancing monsters seem\Nto be controlled by something.
+Dialogue: 0,0:05:02.63,0:05:05.01,dialogue,,0,0,0,,They're heading straight for the capital.
+Dialogue: 0,0:05:05.01,0:05:09.47,dialogue,,0,0,0,,And at the border, Eldrand and\NFalconia's armies are stationed.
+Dialogue: 0,0:05:11.43,0:05:15.31,dialogue,,0,0,0,,So far, there is no sign\Nof them advancing.
+Dialogue: 0,0:05:15.94,0:05:19.36,dialogue,,0,0,0,,They're waiting for us to be\Nworn out fighting the monsters,
+Dialogue: 0,0:05:19.36,0:05:21.78,dialogue,,0,0,0,,then they'll strike all at once, I bet.
+Dialogue: 0,0:05:25.07,0:05:29.70,dialogue,,0,0,0,,Now that we understand\Nhow dire the situation is,
+Dialogue: 0,0:05:29.70,0:05:31.95,dialogue,,0,0,0,,I'd like to begin the meeting, but...
+Dialogue: 0,0:05:34.87,0:05:38.17,dialogue,,0,0,0,,Why do you look like\Nyou're at a funeral?
+Dialogue: 0,0:05:39.50,0:05:41.46,dialogue,,0,0,0,,Whose fault is that?
+Dialogue: 0,0:05:41.46,0:05:45.05,dialogue,,0,0,0,,Let me share some good news with you.
+Dialogue: 0,0:05:45.05,0:05:46.30,dialogue,,0,0,0,,Good news?
+Dialogue: 0,0:05:47.18,0:05:51.56,dialogue,,0,0,0,,Yesterday, a group came to me in secret.
+Dialogue: 0,0:05:52.31,0:05:54.98,dialogue,,0,0,0,,They offered help in exchange\Nfor a massive debt,
+Dialogue: 0,0:05:54.98,0:05:57.02,dialogue,,0,0,0,,taking advantage of our desperation.
+Dialogue: 0,0:05:58.29,0:06:00.81,dialogue,,0,0,0,,The one who offered\Nan alliance to our country
+Dialogue: 0,0:06:00.81,0:06:02.94,dialogue,,0,0,0,,is the prince of the Vankish Empire.
+Dialogue: 0,0:06:02.94,0:06:06.15,dialogue,,0,0,0,,He is Prince Alphreim Rhea Vankish.
+Dialogue: 0,0:06:06.15,0:06:07.95,dialogue,,0,0,0,,What does this mean?!
+Dialogue: 0,0:06:08.49,0:06:12.87,dialogue,,0,0,0,,He's the perpetrator who used\NGodwin to lead our country to ruin!
+Dialogue: 0,0:06:12.87,0:06:14.93,dialogue,,0,0,0,,Prince Julius! Please consider!
+Dialogue: 0,0:06:14.93,0:06:15.87,dialogue,,0,0,0,,Prince Julius!
+Dialogue: 0,0:06:15.87,0:06:17.96,dialogue,,0,0,0,,May I have a word?
+Dialogue: 0,0:06:17.96,0:06:21.96,dialogue,,0,0,0,,I'm sure you've considered\Nthe merits and demerits
+Dialogue: 0,0:06:21.96,0:06:24.17,dialogue,,0,0,0,,before making your decision.
+Dialogue: 0,0:06:24.80,0:06:29.34,dialogue,,0,0,0,,But as those who were there back then,\Nwe still can't accept it.
+Dialogue: 0,0:06:30.44,0:06:33.60,dialogue,,0,0,0,,May I ask what motivated this alliance?
+Dialogue: 0,0:06:36.85,0:06:40.77,dialogue,,0,0,0,,I understand how you feel,\Nbut the decision can't be undone.
+Dialogue: 0,0:06:40.77,0:06:43.90,dialogue,,0,0,0,,This alliance is an agreement\Nbetween the two countries.
+Dialogue: 0,0:06:44.73,0:06:47.74,dialogue,,0,0,0,,It appears you misunderstand something.
+Dialogue: 0,0:06:50.11,0:06:54.08,dialogue,,0,0,0,,In this alliance, the Vankish Empire\Nis not involved at all.
+Dialogue: 0,0:06:54.08,0:06:56.75,dialogue,,0,0,0,,The one helping is me, personally.
+Dialogue: 0,0:06:57.87,0:07:01.00,dialogue,,0,0,0,,Don't tell me you're expecting\Nmy country's full army?
+Dialogue: 0,0:07:01.75,0:07:03.34,dialogue,,0,0,0,,Hold on, Sigurd.
+Dialogue: 0,0:07:03.34,0:07:05.71,dialogue,,0,0,0,,Let's hear his explanation first.
+Dialogue: 0,0:07:05.71,0:07:07.17,dialogue,,0,0,0,,Sir Sigurd,
+Dialogue: 0,0:07:07.17,0:07:10.18,dialogue,,0,0,0,,in times like these, instead of cutting\Nhim down with a single cut,
+Dialogue: 0,0:07:10.53,0:07:13.95,dialogue,,0,0,0,,it is best to punch him to a pulp\Nfrom all sides.
+Dialogue: 0,0:07:22.58,0:07:23.94,dialogue,,0,0,0,,Excuse me, if I may?
+Dialogue: 0,0:07:24.44,0:07:28.94,dialogue,,0,0,0,,Since that jerk Prince Alphreim\Nruined the conversation,
+Dialogue: 0,0:07:28.94,0:07:30.82,dialogue,,0,0,0,,I will speak on his behalf.
+Dialogue: 0,0:07:30.82,0:07:32.03,dialogue,,0,0,0,,My name is Jin.
+Dialogue: 0,0:07:32.03,0:07:35.24,dialogue,,0,0,0,,Did he just call his own prince a jerk?
+Dialogue: 0,0:07:35.24,0:07:36.79,dialogue,,0,0,0,,Just shut up, you!
+Dialogue: 0,0:07:36.79,0:07:39.83,dialogue,,0,0,0,,Our country, Vankish, doesn't\Nfollow a hereditary system.
+Dialogue: 0,0:07:39.83,0:07:43.88,dialogue,,0,0,0,,For generations, the most skilled\Nwarrior has inherited the throne.
+Dialogue: 0,0:07:44.46,0:07:48.84,dialogue,,0,0,0,,Thus, the battle for succession\Nin our country is very intense.
+Dialogue: 0,0:07:50.80,0:07:54.80,dialogue,,0,0,0,,I believe I won't lose\Nin one-on-one combat.
+Dialogue: 0,0:07:55.14,0:07:57.39,dialogue,,0,0,0,,However, an empire's throne
+Dialogue: 0,0:07:57.39,0:08:00.43,dialogue,,0,0,0,,is not something so simple\Nthat you can seize it alone.
+Dialogue: 0,0:08:00.82,0:08:03.27,dialogue,,0,0,0,,It might even lead to an all-out war.
+Dialogue: 0,0:08:03.27,0:08:06.98,dialogue,,0,0,0,,Which means, by indebting us now,
+Dialogue: 0,0:08:06.98,0:08:11.24,dialogue,,0,0,0,,you want our help in\NVankish's succession war?
+Dialogue: 0,0:08:11.99,0:08:13.57,dialogue,,0,0,0,,Indeed.
+Dialogue: 0,0:08:14.57,0:08:16.49,dialogue,,0,0,0,,I understand the motive.
+Dialogue: 0,0:08:16.49,0:08:21.04,dialogue,,0,0,0,,However, the enemy's size isn't\Nsomething you can handle alone.
+Dialogue: 0,0:08:21.37,0:08:24.12,dialogue,,0,0,0,,I didn't say I'm the only reinforcement.
+Dialogue: 0,0:08:24.12,0:08:25.71,dialogue,,0,0,0,,What?
+Dialogue: 0,0:08:25.71,0:08:27.21,dialogue,,0,0,0,,Urgent report, Sir!
+Dialogue: 0,0:08:27.21,0:08:31.46,dialogue,,0,0,0,,There are wyverns around\Nthe capital city's outskirts!
+Dialogue: 0,0:08:31.46,0:08:33.68,dialogue,,0,0,0,,We estimate around 1,000 of them!
+Dialogue: 0,0:08:33.88,0:08:36.51,dialogue,,0,0,0,,Don't fear, my ally!
+Dialogue: 0,0:08:36.85,0:08:41.47,dialogue,,0,0,0,,To our strongest air force,\Nthe proud Crimson Dragoons,
+Dialogue: 0,0:08:42.02,0:08:45.69,dialogue,,0,0,0,,a measly 50,000 monsters\Nare nothing to them!
+Dialogue: 0,0:08:45.69,0:08:50.44,dialogue,,0,0,0,,The Crimson Dragoons! They are\Nthe strongest air force on the continent!
+Dialogue: 0,0:08:50.44,0:08:54.65,dialogue,,0,0,0,,Are you saying the famous dragoons\Nare siding with us?!
+Dialogue: 0,0:08:56.57,0:08:59.37,dialogue,,0,0,0,,So you didn't come empty-handed?
+Dialogue: 0,0:08:59.37,0:09:02.79,dialogue,,0,0,0,,However, even if you're\Nthe strongest on the continent,
+Dialogue: 0,0:09:02.79,0:09:04.91,dialogue,,0,0,0,,what can 1,000 men really do?
+Dialogue: 0,0:09:04.91,0:09:09.59,dialogue,,0,0,0,,Day and night, they fight vicious fiends\Ncoming from the Pandemonium.
+Dialogue: 0,0:09:09.59,0:09:13.55,dialogue,,0,0,0,,We're not like Pallistan,\Nsoftened by peace behind a barrier.
+Dialogue: 0,0:09:14.13,0:09:15.30,dialogue,,0,0,0,,You're right.
+Dialogue: 0,0:09:15.30,0:09:19.26,dialogue,,0,0,0,,We don't have the force to fight\Nagainst demons that can't negotiate.
+Dialogue: 0,0:09:19.89,0:09:23.02,dialogue,,0,0,0,,But even such a nation has\Na strategy to avoid defeat.
+Dialogue: 0,0:09:23.02,0:09:25.23,dialogue,,0,0,0,,That is, to avoid starting a war.
+Dialogue: 0,0:09:25.23,0:09:30.82,dialogue,,0,0,0,,So you have a plan to hold off the\Ntwo nations and Lindberg at the border?
+Dialogue: 0,0:09:30.82,0:09:33.90,dialogue,,0,0,0,,We have already sent\Na messenger to Lindberg.
+Dialogue: 0,0:09:33.90,0:09:37.41,dialogue,,0,0,0,,They have informed us that\Nthey will be observing the situation.
+Dialogue: 0,0:09:37.41,0:09:40.49,dialogue,,0,0,0,,About the two nations\Nthat declared war...
+Dialogue: 0,0:09:41.03,0:09:45.00,dialogue,,0,0,0,,...I was expecting some good news\Nfrom you, Prince Alphreim.
+Dialogue: 0,0:09:45.50,0:09:48.21,dialogue,,0,0,0,,So you noticed that\Nwe detoured to the north
+Dialogue: 0,0:09:48.21,0:09:50.46,dialogue,,0,0,0,,and scouted there, did you?
+Dialogue: 0,0:09:50.96,0:09:55.72,dialogue,,0,0,0,,You remain calm in a situation where\None would have lost their will to fight.
+Dialogue: 0,0:09:55.72,0:09:58.18,dialogue,,0,0,0,,It seems coming here was worth it.
+Dialogue: 0,0:09:58.18,0:10:01.51,dialogue,,0,0,0,,No, I heard about the scout from Jin.
+Dialogue: 0,0:10:01.51,0:10:02.47,dialogue,,0,0,0,,What?!
+Dialogue: 0,0:10:02.47,0:10:06.27,dialogue,,0,0,0,,That stupid prince seems\Nto be taking this lightly,
+Dialogue: 0,0:10:06.27,0:10:08.23,dialogue,,0,0,0,,but it's never that simple.
+Dialogue: 0,0:10:08.23,0:10:11.31,dialogue,,0,0,0,,To gain their trust, I gave them\Nthe intel beforehand.
+Dialogue: 0,0:10:11.31,0:10:12.69,dialogue,,0,0,0,,I see!
+Dialogue: 0,0:10:13.23,0:10:15.99,dialogue,,0,0,0,,He's not angry about being\Nhumiliated by his underling.
+Dialogue: 0,0:10:15.99,0:10:18.28,dialogue,,0,0,0,,Maybe he is someone with a good heart.
+Dialogue: 0,0:10:18.28,0:10:19.91,dialogue,,0,0,0,,He's simply stupid.
+Dialogue: 0,0:10:21.07,0:10:23.58,dialogue,,0,0,0,,Everyone! Listen up!
+Dialogue: 0,0:10:23.58,0:10:27.41,dialogue,,0,0,0,,We spotted Falconia's army\Nin the northern forest.
+Dialogue: 0,0:10:27.41,0:10:29.08,dialogue,,0,0,0,,They're lightly armored.
+Dialogue: 0,0:10:29.08,0:10:31.79,dialogue,,0,0,0,,It's a mixed force of elves and beastkin.
+Dialogue: 0,0:10:32.63,0:10:35.13,dialogue,,0,0,0,,Although they are a scouting party,
+Dialogue: 0,0:10:35.13,0:10:38.34,dialogue,,0,0,0,,as a country that is launching\Na war campaign,
+Dialogue: 0,0:10:38.34,0:10:40.55,dialogue,,0,0,0,,they seem oddly passive.
+Dialogue: 0,0:10:40.80,0:10:41.89,dialogue,,0,0,0,,That's all!
+Dialogue: 0,0:10:41.90,0:10:43.55,dialogue,,0,0,0,,How unbearable.
+Dialogue: 0,0:10:43.56,0:10:47.48,dialogue,,0,0,0,,Until now, Falconia has never\Nbeen interested in expansion.
+Dialogue: 0,0:10:47.48,0:10:51.31,dialogue,,0,0,0,,It's likely they're being\Nencouraged by an outsider.
+Dialogue: 0,0:10:51.90,0:10:54.52,dialogue,,0,0,0,,If that's the case,\Nnegotiating should be easy.
+Dialogue: 0,0:10:54.52,0:10:57.82,dialogue,,0,0,0,,If Falconia withdraws,\Nthe situation will shift.
+Dialogue: 0,0:10:57.82,0:10:59.90,dialogue,,0,0,0,,Eldrand will also reassess their plan.
+Dialogue: 0,0:11:00.49,0:11:03.53,dialogue,,0,0,0,,In short, we first eliminate the monsters
+Dialogue: 0,0:11:03.53,0:11:06.58,dialogue,,0,0,0,,and negotiate a truce\Nwith Falconia, right?
+Dialogue: 0,0:11:06.58,0:11:08.96,dialogue,,0,0,0,,Indeed. The question is...
+Dialogue: 0,0:11:08.96,0:11:11.79,dialogue,,0,0,0,,...who should we send to negotiate?
+Dialogue: 0,0:11:13.46,0:11:16.52,dialogue,,0,0,0,,So that's why you brought me here, huh?
+Dialogue: 0,0:11:16.52,0:11:18.05,dialogue,,0,0,0,,Nothing gets past you.
+Dialogue: 0,0:11:18.05,0:11:20.93,dialogue,,0,0,0,,You're good at infiltrating\Nbehind enemy lines,
+Dialogue: 0,0:11:20.93,0:11:23.01,dialogue,,0,0,0,,right, dear Dios, ex-Inquisitor?
+Dialogue: 0,0:11:23.01,0:11:25.22,dialogue,,0,0,0,,Those words kind of hurt.
+Dialogue: 0,0:11:26.64,0:11:28.06,dialogue,,0,0,0,,I will go too.
+Dialogue: 0,0:11:28.06,0:11:30.85,dialogue,,0,0,0,,There may be people I know.
+Dialogue: 0,0:11:31.39,0:11:34.36,dialogue,,0,0,0,,Beastkins originally dislike fighting.
+Dialogue: 0,0:11:34.36,0:11:37.53,dialogue,,0,0,0,,I'm sure we can convince them\Nto stop the battle.
+Dialogue: 0,0:11:37.53,0:11:39.82,dialogue,,0,0,0,,Pallistan and Falconia...
+Dialogue: 0,0:11:39.82,0:11:42.49,dialogue,,0,0,0,,I don't want anyone\Nfrom either side to get hurt.
+Dialogue: 0,0:11:43.20,0:11:44.49,dialogue,,0,0,0,,Nanaka...
+Dialogue: 0,0:11:45.37,0:11:47.54,dialogue,,0,0,0,,Okay. That concludes the meeting.
+Dialogue: 0,0:11:47.54,0:11:49.62,dialogue,,0,0,0,,Please be ready for your missions.
+Dialogue: 0,0:11:49.62,0:11:51.46,dialogue,,0,0,0,,Yes, Sir!
+Dialogue: 0,0:11:58.71,0:12:00.59,dialogue,,0,0,0,,We must go from the east!
+Dialogue: 0,0:12:00.59,0:12:03.43,dialogue,,0,0,0,,It's easier to hide in the forest\Nand mountains!
+Dialogue: 0,0:12:03.43,0:12:06.60,dialogue,,0,0,0,,No, I'm sure the west is better!
+Dialogue: 0,0:12:06.60,0:12:09.52,dialogue,,0,0,0,,We don't have time\Nto take the long route!
+Dialogue: 0,0:12:11.48,0:12:13.77,dialogue,,0,0,0,,How long have they been at it?
+Dialogue: 0,0:12:13.77,0:12:15.98,dialogue,,0,0,0,,Since the meeting ended.
+Dialogue: 0,0:12:15.98,0:12:17.27,dialogue,,0,0,0,,Seriously.
+Dialogue: 0,0:12:17.27,0:12:20.82,dialogue,,0,0,0,,That mission can sway\Nthe fate of our country, too.
+Dialogue: 0,0:12:20.82,0:12:23.40,dialogue,,0,0,0,,Will all of you leave for the war as well?
+Dialogue: 0,0:12:23.40,0:12:28.28,dialogue,,0,0,0,,Yes. Tomorrow, we'll join the\NRoyal Knights who left ahead of us
+Dialogue: 0,0:12:28.28,0:12:30.91,dialogue,,0,0,0,,to face the invading Eldrand army.
+Dialogue: 0,0:12:30.91,0:12:36.88,dialogue,,0,0,0,,Once the invasion starts,\Nthe bloodshed will be immense.
+Dialogue: 0,0:12:40.88,0:12:43.09,dialogue,,0,0,0,,Lady Scarlet, you see...
+Dialogue: 0,0:12:43.59,0:12:45.80,dialogue,,0,0,0,,I'm a clumsy man.
+Dialogue: 0,0:12:45.80,0:12:49.01,dialogue,,0,0,0,,At a time like this,\NI don't know what to say
+Dialogue: 0,0:12:49.01,0:12:51.93,dialogue,,0,0,0,,to ease the worry\Nyou have in your heart.
+Dialogue: 0,0:12:52.98,0:12:54.69,dialogue,,0,0,0,,But I swear by this sword!
+Dialogue: 0,0:12:56.19,0:13:00.15,dialogue,,0,0,0,,We, the knights of the Kingdom of\NPallistan, will protect this country!
+Dialogue: 0,0:13:00.15,0:13:01.99,dialogue,,0,0,0,,So please, rest assured.
+Dialogue: 0,0:13:03.32,0:13:04.24,dialogue,,0,0,0,,I will.
+Dialogue: 0,0:13:05.11,0:13:07.03,dialogue,,0,0,0,,Let's protect this country together.
+Dialogue: 0,0:13:08.32,0:13:10.38,dialogue,,0,0,0,,I swear by my fists.
+Dialogue: 0,0:13:10.38,0:13:11.33,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:13:11.33,0:13:13.33,dialogue,,0,0,0,,Protect this country together.
+Dialogue: 0,0:13:16.57,0:13:17.70,dialogue,,0,0,0,,Fists?
+Dialogue: 0,0:13:18.29,0:13:21.84,dialogue,,0,0,0,,Now, let us go monster hunting.
+Dialogue: 0,0:13:41.02,0:13:42.90,dialogue,,0,0,0,,Hey, who are you?!
+Dialogue: 0,0:13:44.36,0:13:46.15,dialogue,,0,0,0,,Forgive my insolence.
+Dialogue: 0,0:13:46.15,0:13:48.70,dialogue,,0,0,0,,I'm Scarlet El Vandimion.
+Dialogue: 0,0:13:48.70,0:13:51.24,dialogue,,0,0,0,,May I have an audience\Nwith Prince Alphreim?
+Dialogue: 0,0:13:51.24,0:13:53.66,dialogue,,0,0,0,,Scarlet? Really?
+Dialogue: 0,0:13:53.66,0:13:55.71,dialogue,,0,0,0,,Is this person the boss's bride?
+Dialogue: 0,0:13:55.71,0:13:57.08,dialogue,,0,0,0,,Bride?
+Dialogue: 0,0:13:57.08,0:13:59.42,dialogue,,0,0,0,,Rex is a gift from the Prince!
+Dialogue: 0,0:13:59.42,0:14:00.63,dialogue,,0,0,0,,Gift?
+Dialogue: 0,0:14:00.63,0:14:03.55,dialogue,,0,0,0,,Oh! My Beloved!
+Dialogue: 0,0:14:03.55,0:14:05.63,dialogue,,0,0,0,,I'm glad that Rex looks well!
+Dialogue: 0,0:14:05.63,0:14:08.01,dialogue,,0,0,0,,Rex, incinerate him.
+Dialogue: 0,0:14:10.01,0:14:13.72,dialogue,,0,0,0,,She's using Dragon Breath\Nto greet her husband!
+Dialogue: 0,0:14:13.72,0:14:16.39,dialogue,,0,0,0,,What a woman with guts!
+Dialogue: 0,0:14:16.93,0:14:18.56,dialogue,,0,0,0,,Please save me, Brother.
+Dialogue: 0,0:14:18.56,0:14:22.48,dialogue,,0,0,0,,I don't think I can keep up\Nwith these people.
+Dialogue: 0,0:14:23.15,0:14:25.94,dialogue,,0,0,0,,Now, then! The dilly-dallying is over!
+Dialogue: 0,0:14:25.94,0:14:28.07,dialogue,,0,0,0,,Everyone, time to claim your hunt!
+Dialogue: 0,0:14:30.87,0:14:33.28,dialogue,,0,0,0,,You were also tempted\Nby the smell of battle
+Dialogue: 0,0:14:33.28,0:14:35.95,dialogue,,0,0,0,,and came since you couldn't stay put.
+Dialogue: 0,0:14:35.95,0:14:38.62,dialogue,,0,0,0,,Isn't that right, my dearest war maiden?
+Dialogue: 0,0:14:40.96,0:14:43.54,dialogue,,0,0,0,,Wreak havoc to your heart's content!
+Dialogue: 0,0:14:45.67,0:14:47.92,dialogue,,0,0,0,,You don't have to tell me.
+Dialogue: 0,0:14:48.26,0:14:50.55,dialogue,,0,0,0,,The quota is 100 per person.
+Dialogue: 0,0:14:51.14,0:14:54.97,dialogue,,0,0,0,,Come! We shall storm the battlefield!
+Dialogue: 0,0:15:07.57,0:15:09.20,dialogue,,0,0,0,,So these are monsters.
+Dialogue: 0,0:15:09.20,0:15:11.53,dialogue,,0,0,0,,They look quite punchable.
+Dialogue: 0,0:15:26.15,0:15:30.22,dialogue,,0,0,0,,I don't know if you can\Nunderstand human speech,
+Dialogue: 0,0:15:30.22,0:15:32.30,dialogue,,0,0,0,,but allow me to say one thing.
+Dialogue: 0,0:15:32.30,0:15:35.93,dialogue,,0,0,0,,Once you enter human territory,\Neven as monsters,
+Dialogue: 0,0:15:35.93,0:15:39.64,dialogue,,0,0,0,,I expect you to know\Nthe steps to a dance.
+Dialogue: 0,0:15:40.23,0:15:44.11,dialogue,,0,0,0,,This is a wonderful opportunity,\Nso I will grace you with my lesson.
+Dialogue: 0,0:15:46.52,0:15:49.11,dialogue,,0,0,0,,When you reach your hand out to a lady,
+Dialogue: 0,0:15:49.61,0:15:51.45,dialogue,,0,0,0,,it should be an open palm, not a fist.
+Dialogue: 0,0:15:53.53,0:15:55.41,dialogue,,0,0,0,,What a rude fellow.
+Dialogue: 0,0:15:55.41,0:15:57.49,dialogue,,0,0,0,,Once you have taken a lady's hand,
+Dialogue: 0,0:15:57.49,0:16:02.96,dialogue,,0,0,0,,you are obligated to dance\Nwith her until the end.
+Dialogue: 0,0:16:02.96,0:16:04.58,dialogue,,0,0,0,,Look, pay attention.
+Dialogue: 0,0:16:04.58,0:16:07.67,dialogue,,0,0,0,,Lean your weight firmly\Non your pivot foot.
+Dialogue: 0,0:16:07.67,0:16:09.92,dialogue,,0,0,0,,While holding back the centrifugal force,
+Dialogue: 0,0:16:09.92,0:16:13.84,dialogue,,0,0,0,,turn beautifully,\Njust like a blooming flower bud.
+Dialogue: 0,0:16:13.84,0:16:15.30,dialogue,,0,0,0,,How light! How easy!
+Dialogue: 0,0:16:15.30,0:16:19.72,dialogue,,0,0,0,,Your bodies and minds\Nfeel as light as feathers!
+Dialogue: 0,0:16:20.31,0:16:24.65,dialogue,,0,0,0,,Oh my, we haven't even\Nfinished dancing a full song.
+Dialogue: 0,0:16:28.15,0:16:31.57,dialogue,,0,0,0,,Does monster meat interest you,\NMy Beloved?
+Dialogue: 0,0:16:31.57,0:16:34.99,dialogue,,0,0,0,,No, I find them lacking bite.
+Dialogue: 0,0:16:34.99,0:16:39.99,dialogue,,0,0,0,,Usually, those who just met a monster\Nwould be revolted at their freakish looks.
+Dialogue: 0,0:16:39.99,0:16:44.67,dialogue,,0,0,0,,It is true that they are what we used\Nto call grotesque in appearance.
+Dialogue: 0,0:16:44.67,0:16:46.58,dialogue,,0,0,0,,But in terms of the heart,
+Dialogue: 0,0:16:46.58,0:16:50.38,dialogue,,0,0,0,,the people I've punched so far\Nwere far uglier.
+Dialogue: 0,0:16:52.42,0:16:54.34,dialogue,,0,0,0,,And that is my fiery bride!
+Dialogue: 0,0:16:55.09,0:16:56.80,dialogue,,0,0,0,,M-My Prince!
+Dialogue: 0,0:17:00.22,0:17:01.97,dialogue,,0,0,0,,What's wrong?
+Dialogue: 0,0:17:02.77,0:17:05.19,dialogue,,0,0,0,,A truly hideous pig just showed up!
+Dialogue: 0,0:17:05.19,0:17:07.44,dialogue,,0,0,0,,That must be a boss level!
+Dialogue: 0,0:17:07.44,0:17:10.02,dialogue,,0,0,0,,They even caught our pal Mitch!
+Dialogue: 0,0:17:10.02,0:17:12.32,dialogue,,0,0,0,,Prince, please help us!
+Dialogue: 0,0:17:12.99,0:17:16.07,dialogue,,0,0,0,,My Beloved, are you still hungry?
+Dialogue: 0,0:17:16.07,0:17:17.16,dialogue,,0,0,0,,Of course.
+Dialogue: 0,0:17:17.74,0:17:20.12,dialogue,,0,0,0,,I shall take the main dish.
+Dialogue: 0,0:17:26.42,0:17:28.50,dialogue,,0,0,0,,Oink! Oink!
+Dialogue: 0,0:17:32.26,0:17:33.92,dialogue,,0,0,0,,Thank you.
+Dialogue: 0,0:17:33.92,0:17:35.17,dialogue,,0,0,0,,Oink?
+Dialogue: 0,0:17:35.17,0:17:38.39,dialogue,,0,0,0,,For being born to be punched by me.
+Dialogue: 0,0:17:39.01,0:17:41.60,dialogue,,0,0,0,,Didn't expect you to say that.
+Dialogue: 0,0:17:41.60,0:17:45.23,dialogue,,0,0,0,,Humans are nothing\Nbut meals to be devoured!
+Dialogue: 0,0:17:45.23,0:17:46.44,dialogue,,0,0,0,,Oh my.
+Dialogue: 0,0:17:46.44,0:17:50.69,dialogue,,0,0,0,,You looked surprised that\Nwe can speak the human tongue.
+Dialogue: 0,0:17:50.69,0:17:54.61,dialogue,,0,0,0,,Indeed. I really thought\Nyou could only say oink.
+Dialogue: 0,0:17:54.61,0:17:56.86,dialogue,,0,0,0,,Enjoy that calm while it lasts!
+Dialogue: 0,0:17:56.86,0:17:59.78,dialogue,,0,0,0,,After being reborn at the hands\Nof the High Priestess of Palmia,
+Dialogue: 0,0:17:59.78,0:18:02.45,dialogue,,0,0,0,,I'm no longer a mere orc!
+Dialogue: 0,0:18:02.45,0:18:04.58,dialogue,,0,0,0,,I am God Orc!
+Dialogue: 0,0:18:05.96,0:18:08.42,dialogue,,0,0,0,,I knew it was Terenezza's doing.
+Dialogue: 0,0:18:08.42,0:18:13.25,dialogue,,0,0,0,,Those pesky insect-like humans\Nand the lizards allied with them
+Dialogue: 0,0:18:13.25,0:18:16.26,dialogue,,0,0,0,,are destined to be\Npunished by me, the God!
+Dialogue: 0,0:18:18.09,0:18:20.39,dialogue,,0,0,0,,You'll end up like this!
+Dialogue: 0,0:18:21.85,0:18:23.14,dialogue,,0,0,0,,Mitch!
+Dialogue: 0,0:18:23.14,0:18:25.31,dialogue,,0,0,0,,Taking a hostage?
+Dialogue: 0,0:18:25.52,0:18:27.77,dialogue,,0,0,0,,Hostage?
+Dialogue: 0,0:18:27.77,0:18:31.98,dialogue,,0,0,0,,Oink! Why would we do that\Nto our livestock?
+Dialogue: 0,0:18:31.98,0:18:34.19,dialogue,,0,0,0,,They are an example!
+Dialogue: 0,0:18:35.65,0:18:39.07,dialogue,,0,0,0,,Do you know what\Nan orc's favorite meal is?
+Dialogue: 0,0:18:39.74,0:18:41.99,dialogue,,0,0,0,,It is human children and women!
+Dialogue: 0,0:18:42.49,0:18:46.58,dialogue,,0,0,0,,Biting into children and women\Nwho cry and beg for mercy...
+Dialogue: 0,0:18:46.58,0:18:49.17,dialogue,,0,0,0,,...that is an orc's best meal!
+Dialogue: 0,0:18:49.17,0:18:50.88,dialogue,,0,0,0,,And now...
+Dialogue: 0,0:18:50.88,0:18:54.01,dialogue,,0,0,0,,...let me have a taste of your meat.
+Dialogue: 0,0:19:02.51,0:19:04.22,dialogue,,0,0,0,,What a coincidence.
+Dialogue: 0,0:19:04.22,0:19:06.89,dialogue,,0,0,0,,You are also my favorite meal.
+Dialogue: 0,0:19:06.89,0:19:11.94,dialogue,,0,0,0,,Pork that is so juicy and satisfying\Nto punch, truly just like you!
+Dialogue: 0,0:19:11.94,0:19:13.11,dialogue,,0,0,0,,Oink!
+Dialogue: 0,0:19:14.61,0:19:18.36,dialogue,,0,0,0,,You must be kidding.\NI can't believe it's over by one hit.
+Dialogue: 0,0:19:18.36,0:19:20.82,dialogue,,0,0,0,,Stand, Mr. Pig.
+Dialogue: 0,0:19:24.03,0:19:27.79,dialogue,,0,0,0,,Oink? You thought you won?
+Dialogue: 0,0:19:29.83,0:19:34.84,dialogue,,0,0,0,,I can freely move my head\Nto any part of my body.
+Dialogue: 0,0:19:34.84,0:19:38.96,dialogue,,0,0,0,,What you hit was just a lump\Nof meat shaped like my head!
+Dialogue: 0,0:19:38.96,0:19:41.68,dialogue,,0,0,0,,So you are like whack-a-mole.
+Dialogue: 0,0:19:42.35,0:19:45.31,dialogue,,0,0,0,,Come, come! Here! Over here!
+Dialogue: 0,0:19:47.93,0:19:49.81,dialogue,,0,0,0,,Oink! Oink! Oink!
+Dialogue: 0,0:19:50.31,0:19:52.85,dialogue,,0,0,0,,W-What are you doing?! Stop it!
+Dialogue: 0,0:19:52.85,0:19:56.57,dialogue,,0,0,0,,I won't stop. Allow me to punch you\Nuntil I hit the real one.
+Dialogue: 0,0:19:56.57,0:20:00.40,dialogue,,0,0,0,,Stop it! Even if you\Npunch me more than this,
+Dialogue: 0,0:20:00.40,0:20:02.82,dialogue,,0,0,0,,it will mean nothing!
+Dialogue: 0,0:20:03.53,0:20:08.58,dialogue,,0,0,0,,My flesh deflects blades\Nand absorbs blows! It's over!
+Dialogue: 0,0:20:08.58,0:20:11.04,dialogue,,0,0,0,,Super acidic pig lard!
+Dialogue: 0,0:20:17.80,0:20:19.76,dialogue,,0,0,0,,Oink!
+Dialogue: 0,0:20:23.18,0:20:25.34,dialogue,,0,0,0,,Annoying lizard.
+Dialogue: 0,0:20:26.30,0:20:29.93,dialogue,,0,0,0,,M-My stomach!\NWhat happened to my stomach?!
+Dialogue: 0,0:20:29.93,0:20:31.73,dialogue,,0,0,0,,So it's finally taking effect.
+Dialogue: 0,0:20:31.73,0:20:34.56,dialogue,,0,0,0,,Woman! What did you do?!
+Dialogue: 0,0:20:34.56,0:20:37.94,dialogue,,0,0,0,,It's true that the fat on\Nyour stomach is thick,
+Dialogue: 0,0:20:37.94,0:20:41.24,dialogue,,0,0,0,,and it's hard for a blow to get through.
+Dialogue: 0,0:20:41.24,0:20:45.16,dialogue,,0,0,0,,So I let myself land plenty of punches.
+Dialogue: 0,0:20:45.16,0:20:46.99,dialogue,,0,0,0,,At point-blank range.
+Dialogue: 0,0:20:48.66,0:20:51.12,dialogue,,0,0,0,,While slowing the flow of time,
+Dialogue: 0,0:20:51.12,0:20:54.83,dialogue,,0,0,0,,I twisted my hip and fired\Npunches like a piston.
+Dialogue: 0,0:20:54.83,0:20:58.29,dialogue,,0,0,0,,Landing hundreds of body blows\Nat point-blank range.
+Dialogue: 0,0:21:01.70,0:21:05.22,dialogue,,0,0,0,,It seems the thick meat is\Nperfectly cooked to the center.
+Dialogue: 0,0:21:07.07,0:21:08.68,dialogue,,0,0,0,,Thank you for the meal.
+Dialogue: 0,0:21:09.76,0:21:11.65,dialogue,,0,0,0,,Oink!
+Dialogue: 0,0:21:12.85,0:21:15.31,dialogue,,0,0,0,,You're so cool, Scarlady!
+Dialogue: 0,0:21:15.31,0:21:17.73,dialogue,,0,0,0,,They just gave me a strange nickname.
+Dialogue: 0,0:21:17.73,0:21:20.52,dialogue,,0,0,0,,You have saved Mitch's life!
+Dialogue: 0,0:21:20.52,0:21:21.86,dialogue,,0,0,0,,Thanks a bunch!
+Dialogue: 0,0:21:21.86,0:21:23.44,dialogue,,0,0,0,,We must thank her somehow!
+Dialogue: 0,0:21:23.44,0:21:25.40,dialogue,,0,0,0,,You're welcome.
+Dialogue: 0,0:21:25.40,0:21:30.83,dialogue,,0,0,0,,No need to thank me.\NI'm simply protecting my own country.
+Dialogue: 0,0:21:32.87,0:21:34.62,dialogue,,0,0,0,,So cool...
+Dialogue: 0,0:21:34.62,0:21:36.87,dialogue,,0,0,0,,Can we call you Sis?!
+Dialogue: 0,0:21:37.83,0:21:41.21,dialogue,,0,0,0,,All of you, please stay\Nin the Vankish Empire forever.
+Dialogue: 0,0:21:42.67,0:21:44.22,dialogue,,0,0,0,,Can you hear me?
+Dialogue: 0,0:21:44.22,0:21:47.18,dialogue,,0,0,0,,Long-distance message\Nthrough a wind sprite?
+Dialogue: 0,0:21:47.18,0:21:48.89,dialogue,,0,0,0,,Lady Scarlet!
+Dialogue: 0,0:21:50.30,0:21:53.10,dialogue,,0,0,0,,Isn't this Sir Dios's voice?
+Dialogue: 0,0:21:56.10,0:21:58.02,dialogue,,0,0,0,,We have a problem.
+Dialogue: 0,0:21:58.02,0:22:02.15,dialogue,,0,0,0,,We can't proceed with the\Nnegotiation mission to Falconia.
+Dialogue: 0,0:22:16.16,0:22:19.58,dialogue,,0,0,0,,♪I want to fight for love, love, love♪
+Dialogue: 0,0:22:19.58,0:22:23.42,dialogue,,0,0,0,,♪It's boring without competition♪
+Dialogue: 0,0:22:23.42,0:22:26.88,dialogue,,0,0,0,,♪Twisted, knotted, tangled emotions♪
+Dialogue: 0,0:22:26.88,0:22:28.26,dialogue,,0,0,0,,♪Jealousy, jealousy, hatred♪
+Dialogue: 0,0:22:28.26,0:22:30.51,dialogue,,0,0,0,,♪Jealousy, jealousy, envy♪
+Dialogue: 0,0:22:30.51,0:22:34.43,dialogue,,0,0,0,,♪I want to try making that\Nbeautiful face scrunch♪
+Dialogue: 0,0:22:34.43,0:22:37.94,dialogue,,0,0,0,,♪I even want to count the number of\Nwrinkles between those eyebrows♪
+Dialogue: 0,0:22:37.94,0:22:41.36,dialogue,,0,0,0,,♪I will script your lines for you♪
+Dialogue: 0,0:22:41.36,0:22:44.44,dialogue,,0,0,0,,♪Let's have an exchange,\Nthis kind of relationship♪
+Dialogue: 0,0:22:44.44,0:22:47.95,dialogue,,0,0,0,,♪Always dancing to somebody else's rhythm♪
+Dialogue: 0,0:22:47.95,0:22:49.78,dialogue,,0,0,0,,♪Steps entangled, out of sync♪
+Dialogue: 0,0:22:49.78,0:22:51.57,dialogue,,0,0,0,,♪Heartbeats going erratic♪
+Dialogue: 0,0:22:51.57,0:22:55.54,dialogue,,0,0,0,,♪I want to become a star too♪
+Dialogue: 0,0:22:55.54,0:22:59.21,dialogue,,0,0,0,,♪I want to be loved by someone too♪
+Dialogue: 0,0:22:59.21,0:23:04.92,dialogue,,0,0,0,,♪Taste the feelings you're lacking in folds♪
+Dialogue: 0,0:23:04.92,0:23:06.42,dialogue,,0,0,0,,♪Until it hurts♪
+Dialogue: 0,0:23:06.42,0:23:10.93,dialogue,,0,0,0,,♪Once you fall to the bottom,\NI will take pity on you there♪
+Dialogue: 0,0:23:10.93,0:23:13.22,dialogue,,0,0,0,,♪I will pat you♪
+Dialogue: 0,0:23:17.39,0:23:20.90,dialogue,,0,0,0,,♪On your heart brimming with love♪
+Dialogue: 0,0:23:24.44,0:23:28.44,dialogue,,0,0,0,,♪Let me carve jagged scars across♪

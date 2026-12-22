@@ -1,0 +1,459 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,75,&H00FFFFFF,&H0000EFF3,&H00000000,&H00000000,0,0,0,0,75.6501,100,0,0,1,1,1,2,8,8,10,1
+Style: FLIT - Dialogue,Noto Sans,100,&H00FFFFFF,&H0000EFF3,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,73,73,65,1
+Style: 大标题,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,2,8,8,65,1
+Style: 小标题,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,2,8,8,65,1
+Style: 屏幕-7,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,7,8,8,65,1
+Style: 屏幕-8,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,8,8,8,65,1
+Style: 屏幕-9,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,2,2,9,8,8,65,1
+Style: 对白,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00001E06,&H80000000,-1,0,0,0,75.6501,100,0,0,1,5,1.5,2,73,73,65,1
+Style: screen,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,73,73,65,1
+Style: 屏幕,Noto Sans,80,&H00FFFFFF,&H00182ACA,&H00001E06,&H80000000,0,0,0,0,75.6501,100,0,0,1,0,0,7,73,73,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:08.30,0:02:14.06,screen,,0,0,0,,{\fad(1500,1900)\bord3\c&H9ED2E4&\3c&H243C4D&\pos(925.828,220.667)\b1}My Heroic Husband
+Dialogue: 0,0:02:15.66,0:02:19.94,screen,,0,0,0,,{\b0\fad(900,1000)\fs80\pos(960,448)}Based on My Heroic Husband,\Na novel published by China Literature's Qidian.\N{\fs60}Created by The Angry Banana
+Dialogue: 0,0:02:40.66,0:02:44.54,screen,,0,0,0,,{\fad(600,1000)\c&H1D2224&\pos(1000,280)\b1}Chapter 9: {\c&H171393&}Getting on Board
+Dialogue: 0,0:02:52.26,0:02:53.98,screen,,0,0,0,,{\fad(200,0)\an5\fs45\blur0\bord2.5\b1\c&H0B0C0F&\3c&H535B6E&\frz350.5\pos(1274.984,881.6)}Imperial Bulletin
+Dialogue: 0,0:08:33.34,0:08:36.10,screen,,0,0,0,,{\an5\blur0\bord3\fs60\b1\c&H2D2A35&\3c&H93A2B4&\pos(539.773,329.46)}Dream Pool Essays
+Dialogue: 0,0:13:37.58,0:13:40.38,screen,,0,0,0,,{\an6\blur0\bord3\fs60\frz347\c&H13151C&\3c&HDEDCE4&\b1\pos(880.208,506.667)}Yongle
+Dialogue: 0,0:16:11.50,0:16:13.42,screen,,0,0,0,,{\an4\fad(220,0)\blur0\fs50\bord3\c&H241714&\3c&HBFAE9E&\frz17.63\b1\pos(776.17,368.19)}Governance Manual\Nfor the Badao Battalion
+Dialogue: 0,0:16:16.18,0:16:19.82,screen,,0,0,0,,{\an5\fs60\blur0\bord3\c&H1C181B&\3c&H615B5C&\move(990,192,942,192,20,3620)\b1}Grain Store
+Dialogue: 0,0:16:21.46,0:16:23.58,screen,,0,0,0,,{\an4\blur0\fs50\bord2.5\frz\c&H281E19&\3c&H33289B&\move(1116,432,1073.631,432,20,2100)\b1}Twelve coins per dou
+Dialogue: 0,0:16:53.52,0:17:00.90,screen,,0,0,0,,{\fad(700,0)\fs50\an5\blur0\bord2.5\c&H48525F&\3c&H1A1313&\pos(938.99,207.666)\b1}Wude Military Camp
+Dialogue: 0,0:02:20.74,0:02:21.48,FLIT - Dialogue,,0,0,0,,Tan'er!
+Dialogue: 0,0:02:24.96,0:02:25.74,FLIT - Dialogue,,0,0,0,,Miss,
+Dialogue: 0,0:02:26.64,0:02:28.71,FLIT - Dialogue,,0,0,0,,why do you keep following me?
+Dialogue: 0,0:02:28.88,0:02:30.59,FLIT - Dialogue,,0,0,0,,I'm not following you.
+Dialogue: 0,0:02:32.16,0:02:32.78,FLIT - Dialogue,,0,0,0,,I'm following
+Dialogue: 0,0:02:33.96,0:02:34.95,FLIT - Dialogue,,0,0,0,,the series.
+Dialogue: 0,0:02:36.36,0:02:37.39,FLIT - Dialogue,,0,0,0,,Brothers of the Badao Battalion,
+Dialogue: 0,0:02:38.20,0:02:39.39,FLIT - Dialogue,,0,0,0,,have you followed the series yet?
+Dialogue: 0,0:02:56.24,0:02:56.94,FLIT - Dialogue,,0,0,0,,Mr. Qin,
+Dialogue: 0,0:02:57.92,0:02:58.91,FLIT - Dialogue,,0,0,0,,don't let this get to you.
+Dialogue: 0,0:03:01.84,0:03:05.07,FLIT - Dialogue,,0,0,0,,Xiwen spent his life\Nupholding the morality of a true scholar.
+Dialogue: 0,0:03:06.52,0:03:09.04,FLIT - Dialogue,,0,0,0,,In the end, he fulfilled his duty through death.
+Dialogue: 0,0:03:10.12,0:03:10.95,FLIT - Dialogue,,0,0,0,,What a tragedy.
+Dialogue: 0,0:03:12.40,0:03:13.16,FLIT - Dialogue,,0,0,0,,What a loss.
+Dialogue: 0,0:03:15.20,0:03:16.28,FLIT - Dialogue,,0,0,0,,Lin An has fallen.
+Dialogue: 0,0:03:16.36,0:03:18.80,FLIT - Dialogue,,0,0,0,,If the rebels press their advantage
+Dialogue: 0,0:03:19.16,0:03:20.40,FLIT - Dialogue,,0,0,0,,and move north across the river,
+Dialogue: 0,0:03:20.76,0:03:22.08,FLIT - Dialogue,,0,0,0,,not only could our northern campaign fail,
+Dialogue: 0,0:03:22.76,0:03:26.32,FLIT - Dialogue,,0,0,0,,but Wu's century-old foundation\Ncould also be in serious jeopardy.
+Dialogue: 0,0:03:31.23,0:03:32.14,FLIT - Dialogue,,0,0,0,,Has the Secret Investigation Division
+Dialogue: 0,0:03:32.64,0:03:34.24,FLIT - Dialogue,,0,0,0,,received any word on Liheng?
+Dialogue: 0,0:03:35.48,0:03:36.99,FLIT - Dialogue,,0,0,0,,Yes, it has.
+Dialogue: 0,0:03:37.44,0:03:40.08,FLIT - Dialogue,,0,0,0,,Ning Liheng is in the rebel camp.
+Dialogue: 0,0:03:41.08,0:03:42.64,FLIT - Dialogue,,0,0,0,,When Mr. Qian took his own life,
+Dialogue: 0,0:03:42.64,0:03:43.10,FLIT - Dialogue,,0,0,0,,Ning...
+Dialogue: 0,0:03:45.56,0:03:47.63,FLIT - Dialogue,,0,0,0,,turned a blind eye.
+Dialogue: 0,0:04:03.76,0:04:04.70,FLIT - Dialogue,,0,0,0,,Check these.
+Dialogue: 0,0:04:06.36,0:04:06.84,FLIT - Dialogue,,0,0,0,,Look out.
+Dialogue: 0,0:04:10.16,0:04:11.00,FLIT - Dialogue,,0,0,0,,Be careful.
+Dialogue: 0,0:04:12.01,0:04:13.16,FLIT - Dialogue,,0,0,0,,Don't draw their attention.
+Dialogue: 0,0:04:20.32,0:04:21.12,FLIT - Dialogue,,0,0,0,,Scram.
+Dialogue: 0,0:04:21.52,0:04:22.11,FLIT - Dialogue,,0,0,0,,Get out of the way!
+Dialogue: 0,0:04:22.60,0:04:23.32,FLIT - Dialogue,,0,0,0,,Yes, sir.
+Dialogue: 0,0:04:31.24,0:04:32.78,FLIT - Dialogue,,0,0,0,,Please, have mercy on us.
+Dialogue: 0,0:04:32.78,0:04:33.76,FLIT - Dialogue,,0,0,0,,Sirs!
+Dialogue: 0,0:04:34.16,0:04:35.87,FLIT - Dialogue,,0,0,0,,Those corrupt officials gave us such a hard time.
+Dialogue: 0,0:04:35.87,0:04:37.80,FLIT - Dialogue,,0,0,0,,Please don't make things harder for us!
+Dialogue: 0,0:04:40.76,0:04:41.31,FLIT - Dialogue,,0,0,0,,What's going on?
+Dialogue: 0,0:04:41.36,0:04:42.16,FLIT - Dialogue,,0,0,0,,Commander Chen.
+Dialogue: 0,0:04:42.76,0:04:43.63,FLIT - Dialogue,,0,0,0,,These are all local merchants.
+Dialogue: 0,0:04:44.40,0:04:46.51,FLIT - Dialogue,,0,0,0,,The Xuanwei Battalion has been\Ncausing chaos in the city lately.
+Dialogue: 0,0:04:46.80,0:04:48.19,FLIT - Dialogue,,0,0,0,,Most of them have probably been robbed.
+Dialogue: 0,0:04:51.32,0:04:52.44,FLIT - Dialogue,,0,0,0,,Give them two sacks of rice
+Dialogue: 0,0:04:53.16,0:04:53.84,FLIT - Dialogue,,0,0,0,,and tell them to leave.
+Dialogue: 0,0:04:54.16,0:04:54.54,FLIT - Dialogue,,0,0,0,,Yes, sir.
+Dialogue: 0,0:04:55.50,0:04:56.83,FLIT - Dialogue,,0,0,0,,We are really...
+Dialogue: 0,0:04:56.83,0:04:57.37,FLIT - Dialogue,,0,0,0,,Enough.
+Dialogue: 0,0:04:57.58,0:04:58.67,FLIT - Dialogue,,0,0,0,,Quiet, everyone.
+Dialogue: 0,0:04:58.96,0:04:59.50,FLIT - Dialogue,,0,0,0,,Stop shouting!
+Dialogue: 0,0:04:59.50,0:05:00.54,FLIT - Dialogue,,0,0,0,,- Come with me. - Commander Chen.
+Dialogue: 0,0:05:01.00,0:05:01.66,FLIT - Dialogue,,0,0,0,,Commander Chen.
+Dialogue: 0,0:05:19.20,0:05:21.50,FLIT - Dialogue,,0,0,0,,"Oppressive taxes..."
+Dialogue: 0,0:05:22.57,0:05:23.12,FLIT - Dialogue,,0,0,0,,Go on in.
+Dialogue: 0,0:05:29.84,0:05:30.44,FLIT - Dialogue,,0,0,0,,Just stand right there.
+Dialogue: 0,0:05:32.96,0:05:34.11,FLIT - Dialogue,,0,0,0,,"I...
+Dialogue: 0,0:05:36.16,0:05:36.86,FLIT - Dialogue,,0,0,0,,I am
+Dialogue: 0,0:05:37.00,0:05:38.09,FLIT - Dialogue,,0,0,0,,Big Oaf Liu.
+Dialogue: 0,0:05:39.08,0:05:40.27,FLIT - Dialogue,,0,0,0,,In today's world..."
+Dialogue: 0,0:05:40.36,0:05:40.95,FLIT - Dialogue,,0,0,0,,Commander Liu.
+Dialogue: 0,0:05:41.88,0:05:44.32,FLIT - Dialogue,,0,0,0,,"The land... is strewn with the starving dead,
+Dialogue: 0,0:05:45.64,0:05:46.63,FLIT - Dialogue,,0,0,0,,and the people are destitute.
+Dialogue: 0,0:05:46.64,0:05:48.17,FLIT - Dialogue,,0,0,0,,The Emperor is unjust,
+Dialogue: 0,0:05:48.28,0:05:48.91,FLIT - Dialogue,,0,0,0,,and uh...
+Dialogue: 0,0:05:48.96,0:05:51.37,FLIT - Dialogue,,0,0,0,,oppressive taxes are rampant.
+Dialogue: 0,0:05:52.40,0:05:53.95,FLIT - Dialogue,,0,0,0,,The Wu's end is near,
+Dialogue: 0,0:05:54.08,0:05:56.03,FLIT - Dialogue,,0,0,0,,and that's what the people desire.
+Dialogue: 0,0:05:56.81,0:05:58.43,FLIT - Dialogue,,0,0,0,,Mr. Ning, I've long heard of your profound knowledge
+Dialogue: 0,0:05:58.52,0:06:00.11,FLIT - Dialogue,,0,0,0,,and the lofty ambition you've held since your youth.
+Dialogue: 0,0:06:01.04,0:06:02.20,FLIT - Dialogue,,0,0,0,,In times like these,
+Dialogue: 0,0:06:02.52,0:06:03.23,FLIT - Dialogue,,0,0,0,,it is up to people like us
+Dialogue: 0,0:06:03.24,0:06:04.88,FLIT - Dialogue,,0,0,0,,to channel our passion
+Dialogue: 0,0:06:04.96,0:06:06.36,FLIT - Dialogue,,0,0,0,,and wisdom
+Dialogue: 0,0:06:06.44,0:06:08.54,FLIT - Dialogue,,0,0,0,,into accomplishing greatness\Nthat none before us has achieved.
+Dialogue: 0,0:06:09.20,0:06:11.92,FLIT - Dialogue,,0,0,0,,The Revered Lord values talent,
+Dialogue: 0,0:06:12.20,0:06:15.07,FLIT - Dialogue,,0,0,0,,and we sincerely invite you\Nto join us in building a new empire."
+Dialogue: 0,0:06:16.00,0:06:17.44,FLIT - Dialogue,,0,0,0,,Join us,
+Dialogue: 0,0:06:17.60,0:06:18.33,FLIT - Dialogue,,0,0,0,,and you'll eat well,
+Dialogue: 0,0:06:18.44,0:06:18.99,FLIT - Dialogue,,0,0,0,,drink well,
+Dialogue: 0,0:06:19.16,0:06:20.17,FLIT - Dialogue,,0,0,0,,and be treated
+Dialogue: 0,0:06:20.28,0:06:21.07,FLIT - Dialogue,,0,0,0,,as an equal.
+Dialogue: 0,0:06:21.48,0:06:22.24,FLIT - Dialogue,,0,0,0,,As brothers,
+Dialogue: 0,0:06:22.48,0:06:24.57,FLIT - Dialogue,,0,0,0,,we don't ask to be born on the same day, but...
+Dialogue: 0,0:06:25.00,0:06:26.32,FLIT - Dialogue,,0,0,0,,Have I gone off-topic?
+Dialogue: 0,0:06:30.89,0:06:31.40,FLIT - Dialogue,,0,0,0,,Oh dear.
+Dialogue: 0,0:06:32.64,0:06:34.06,FLIT - Dialogue,,0,0,0,,You'd better stick to the script.
+Dialogue: 0,0:06:38.04,0:06:39.29,FLIT - Dialogue,,0,0,0,,"I, Big Oaf Liu..."
+Dialogue: 0,0:06:40.28,0:06:40.91,FLIT - Dialogue,,0,0,0,,Here it is.
+Dialogue: 0,0:06:42.00,0:06:43.42,FLIT - Dialogue,,0,0,0,,"I, Big Oaf Liu,
+Dialogue: 0,0:06:43.52,0:06:45.55,FLIT - Dialogue,,0,0,0,,am blessed with extraordinary talent\Nand exceptionally skilled in martial arts.
+Dialogue: 0,0:06:45.84,0:06:47.82,FLIT - Dialogue,,0,0,0,,As the new leader of the Southern Badao Battalion,
+Dialogue: 0,0:06:48.08,0:06:49.93,FLIT - Dialogue,,0,0,0,,I've surpassed those who came before me.
+Dialogue: 0,0:06:50.20,0:06:51.39,FLIT - Dialogue,,0,0,0,,I can capture dragons in the highest heavens
+Dialogue: 0,0:06:51.44,0:06:52.80,FLIT - Dialogue,,0,0,0,,and slay sea monsters in the deepest oceans.
+Dialogue: 0,0:06:52.92,0:06:54.57,FLIT - Dialogue,,0,0,0,,With one swing of my blade, no man can stand in my way.
+Dialogue: 0,0:06:54.68,0:06:56.22,FLIT - Dialogue,,0,0,0,,I'm bold, fearless, decisive,
+Dialogue: 0,0:06:56.28,0:06:57.66,FLIT - Dialogue,,0,0,0,,graceful, and...
+Dialogue: 0,0:06:58.33,0:06:59.15,FLIT - Dialogue,,0,0,0,,have a charming smile?"
+Dialogue: 0,0:07:06.16,0:07:06.73,FLIT - Dialogue,,0,0,0,,Chen Fan
+Dialogue: 0,0:07:06.80,0:07:08.41,FLIT - Dialogue,,0,0,0,,spent several nights perfecting the speech.
+Dialogue: 0,0:07:08.86,0:07:09.34,FLIT - Dialogue,,0,0,0,,And that's it?
+Dialogue: 0,0:07:09.60,0:07:10.51,FLIT - Dialogue,,0,0,0,,He spent several nights and came up with this?
+Dialogue: 0,0:07:11.88,0:07:13.07,FLIT - Dialogue,,0,0,0,,What a confident writer
+Dialogue: 0,0:07:13.07,0:07:14.22,FLIT - Dialogue,,0,0,0,,and an even more trusting speaker.
+Dialogue: 0,0:07:16.44,0:07:16.84,FLIT - Dialogue,,0,0,0,,Hey,
+Dialogue: 0,0:07:17.39,0:07:18.25,FLIT - Dialogue,,0,0,0,,this is the Badao Battalion.
+Dialogue: 0,0:07:18.56,0:07:19.39,FLIT - Dialogue,,0,0,0,,I've got over 4,000 people,
+Dialogue: 0,0:07:19.92,0:07:20.71,FLIT - Dialogue,,0,0,0,,but I'm not great at managing them,
+Dialogue: 0,0:07:20.80,0:07:21.71,FLIT - Dialogue,,0,0,0,,so I need someone to help.
+Dialogue: 0,0:07:22.16,0:07:22.91,FLIT - Dialogue,,0,0,0,,Can you do it?
+Dialogue: 0,0:07:24.76,0:07:26.24,FLIT - Dialogue,,0,0,0,,Yes, I suppose.
+Dialogue: 0,0:07:28.80,0:07:30.06,FLIT - Dialogue,,0,0,0,,From now on,
+Dialogue: 0,0:07:30.28,0:07:31.31,FLIT - Dialogue,,0,0,0,,you're one of my people.
+Dialogue: 0,0:07:31.92,0:07:33.71,FLIT - Dialogue,,0,0,0,,No one in Lin An will dare to harm you,
+Dialogue: 0,0:07:35.20,0:07:35.87,FLIT - Dialogue,,0,0,0,,but
+Dialogue: 0,0:07:36.12,0:07:37.55,FLIT - Dialogue,,0,0,0,,you're not allowed to hurt others either.
+Dialogue: 0,0:07:38.52,0:07:39.66,FLIT - Dialogue,,0,0,0,,Anyway, your rank isn't high,
+Dialogue: 0,0:07:39.72,0:07:40.62,FLIT - Dialogue,,0,0,0,,and you're a smart guy.
+Dialogue: 0,0:07:41.20,0:07:42.19,FLIT - Dialogue,,0,0,0,,I think I can trust your discretion.
+Dialogue: 0,0:07:42.88,0:07:44.04,FLIT - Dialogue,,0,0,0,,People are wary of your identity,
+Dialogue: 0,0:07:44.12,0:07:44.94,FLIT - Dialogue,,0,0,0,,so be careful with your actions.
+Dialogue: 0,0:07:46.17,0:07:46.67,FLIT - Dialogue,,0,0,0,,Understood,
+Dialogue: 0,0:07:47.29,0:07:48.35,FLIT - Dialogue,,0,0,0,,Your Highness.
+Dialogue: 0,0:07:49.66,0:07:50.67,FLIT - Dialogue,,0,0,0,,"Your Highness"?
+Dialogue: 0,0:07:51.40,0:07:52.17,FLIT - Dialogue,,0,0,0,,"Understood"?
+Dialogue: 0,0:07:53.52,0:07:54.24,FLIT - Dialogue,,0,0,0,,Interesting.
+Dialogue: 0,0:07:57.20,0:07:58.22,FLIT - Dialogue,,0,0,0,,From now on, every morning,
+Dialogue: 0,0:07:58.48,0:08:01.21,FLIT - Dialogue,,0,0,0,,someone will bring you a list of tasks to take care of.
+Dialogue: 0,0:08:01.80,0:08:03.32,FLIT - Dialogue,,0,0,0,,If I need you, I'll send for you,
+Dialogue: 0,0:08:04.04,0:08:05.55,FLIT - Dialogue,,0,0,0,,and if you need to talk to me, you can come find me.
+Dialogue: 0,0:08:06.72,0:08:09.00,FLIT - Dialogue,,0,0,0,,Sha and Ren can't be by your side all day.
+Dialogue: 0,0:08:09.72,0:08:10.73,FLIT - Dialogue,,0,0,0,,Lin An is large,
+Dialogue: 0,0:08:10.73,0:08:11.69,FLIT - Dialogue,,0,0,0,,and I need helpers any time.
+Dialogue: 0,0:08:13.28,0:08:15.26,FLIT - Dialogue,,0,0,0,,These are the things we found on you when we captured you.
+Dialogue: 0,0:08:15.72,0:08:16.48,FLIT - Dialogue,,0,0,0,,You can have them back now.
+Dialogue: 0,0:08:17.64,0:08:18.33,FLIT - Dialogue,,0,0,0,,As for gunpowder,
+Dialogue: 0,0:08:18.36,0:08:19.88,FLIT - Dialogue,,0,0,0,,I'm only giving you enough for self-defense.
+Dialogue: 0,0:08:21.44,0:08:22.51,FLIT - Dialogue,,0,0,0,,There are the books in the box
+Dialogue: 0,0:08:22.88,0:08:25.00,FLIT - Dialogue,,0,0,0,,that we recovered from your house and shop.
+Dialogue: 0,0:08:25.56,0:08:26.17,FLIT - Dialogue,,0,0,0,,That's all we could save.
+Dialogue: 0,0:08:28.20,0:08:29.10,FLIT - Dialogue,,0,0,0,,Thank you, Your Highness.
+Dialogue: 0,0:08:44.84,0:08:45.61,FLIT - Dialogue,,0,0,0,,Step aside.
+Dialogue: 0,0:08:46.06,0:08:46.95,FLIT - Dialogue,,0,0,0,,You can't even lift such a tiny box?
+Dialogue: 0,0:08:50.04,0:08:50.70,FLIT - Dialogue,,0,0,0,,Useless.
+Dialogue: 0,0:08:54.03,0:08:54.67,FLIT - Dialogue,,0,0,0,,One more thing.
+Dialogue: 0,0:08:55.68,0:08:57.21,FLIT - Dialogue,,0,0,0,,You've seen what it's like outside, right?
+Dialogue: 0,0:08:57.88,0:08:59.90,FLIT - Dialogue,,0,0,0,,The Badao Battalion is in charge of Lin An now.
+Dialogue: 0,0:09:00.48,0:09:01.42,FLIT - Dialogue,,0,0,0,,Come up with a plan for me.
+Dialogue: 0,0:09:03.52,0:09:04.35,FLIT - Dialogue,,0,0,0,,Yes, Your Highness.
+Dialogue: 0,0:09:05.77,0:09:06.36,FLIT - Dialogue,,0,0,0,,Oh, by the way,
+Dialogue: 0,0:09:07.12,0:09:08.51,FLIT - Dialogue,,0,0,0,,if your wife is in Huzhou,
+Dialogue: 0,0:09:08.60,0:09:10.08,FLIT - Dialogue,,0,0,0,,I'll send someone to bring her over soon.
+Dialogue: 0,0:09:10.68,0:09:11.44,FLIT - Dialogue,,0,0,0,,No need to worry.
+Dialogue: 0,0:09:14.28,0:09:15.04,FLIT - Dialogue,,0,0,0,,Why are you still here?
+Dialogue: 0,0:09:16.80,0:09:17.68,FLIT - Dialogue,,0,0,0,,You can go now.
+Dialogue: 0,0:09:20.20,0:09:20.84,FLIT - Dialogue,,0,0,0,,Yes, Your Highness.
+Dialogue: 0,0:09:53.52,0:09:54.55,FLIT - Dialogue,,0,0,0,,Chief Lou,
+Dialogue: 0,0:09:55.52,0:09:56.67,FLIT - Dialogue,,0,0,0,,this is going
+Dialogue: 0,0:09:57.24,0:09:58.64,FLIT - Dialogue,,0,0,0,,to be a tough show.
+Dialogue: 0,0:10:01.08,0:10:03.66,FLIT - Dialogue,,0,0,0,,Master Bao, Big Oaf already questioned you
+Dialogue: 0,0:10:04.20,0:10:06.11,FLIT - Dialogue,,0,0,0,,about your failure to capture the deserters.
+Dialogue: 0,0:10:07.00,0:10:09.36,FLIT - Dialogue,,0,0,0,,That's bound to have raised suspicions\Nwith the Revered Lord.
+Dialogue: 0,0:10:13.48,0:10:16.19,FLIT - Dialogue,,0,0,0,,Now that you're performing another ritual,
+Dialogue: 0,0:10:17.12,0:10:19.69,FLIT - Dialogue,,0,0,0,,you need to make it impressive.
+Dialogue: 0,0:10:26.30,0:10:28.09,FLIT - Dialogue,,0,0,0,,Evil spirits, be gone!
+Dialogue: 0,0:12:28.44,0:12:29.32,FLIT - Dialogue,,0,0,0,,Master Bao,
+Dialogue: 0,0:12:29.72,0:12:31.24,FLIT - Dialogue,,0,0,0,,what message does Heaven send us?
+Dialogue: 0,0:12:33.96,0:12:36.38,FLIT - Dialogue,,0,0,0,,The sign points north from the south.
+Dialogue: 0,0:12:36.52,0:12:38.11,FLIT - Dialogue,,0,0,0,,It is a most auspicious omen.
+Dialogue: 0,0:12:38.92,0:12:40.33,FLIT - Dialogue,,0,0,0,,As I see it,
+Dialogue: 0,0:12:42.72,0:12:44.65,FLIT - Dialogue,,0,0,0,,Heaven is telling us
+Dialogue: 0,0:12:45.02,0:12:47.13,FLIT - Dialogue,,0,0,0,,that a great sage will emerge in the south
+Dialogue: 0,0:12:48.32,0:12:50.25,FLIT - Dialogue,,0,0,0,,and bring immense fortune to the north.
+Dialogue: 0,0:12:51.28,0:12:52.08,FLIT - Dialogue,,0,0,0,,Could this sage
+Dialogue: 0,0:12:52.56,0:12:54.59,FLIT - Dialogue,,0,0,0,,be our Revered Lord?
+Dialogue: 0,0:12:57.04,0:12:58.57,FLIT - Dialogue,,0,0,0,,As for the great fortune in the north,
+Dialogue: 0,0:12:59.92,0:13:02.60,FLIT - Dialogue,,0,0,0,,it must mean that if the Shisan Army marches north,
+Dialogue: 0,0:13:02.72,0:13:04.03,FLIT - Dialogue,,0,0,0,,victory will be guaranteed!
+Dialogue: 0,0:13:04.41,0:13:05.29,FLIT - Dialogue,,0,0,0,,Is that so?
+Dialogue: 0,0:13:07.12,0:13:10.38,FLIT - Dialogue,,0,0,0,,Is that what you think, Master Bao?
+Dialogue: 0,0:13:11.79,0:13:13.21,FLIT - Dialogue,,0,0,0,,The Wu is on the decline,
+Dialogue: 0,0:13:13.58,0:13:16.99,FLIT - Dialogue,,0,0,0,,and Heaven made the earth dragon roll over\Nas a sign of its disfavor.
+Dialogue: 0,0:13:17.07,0:13:19.69,FLIT - Dialogue,,0,0,0,,Meanwhile, our Shisan Army's prestige grows by the day,
+Dialogue: 0,0:13:19.80,0:13:22.70,FLIT - Dialogue,,0,0,0,,and you, sir, are a hero born once in generations.
+Dialogue: 0,0:13:23.08,0:13:27.12,FLIT - Dialogue,,0,0,0,,Surely, the time has come to replace the old regime.
+Dialogue: 0,0:13:38.03,0:13:40.28,FLIT - Dialogue,,0,0,0,,"Yongle"?
+Dialogue: 0,0:13:46.22,0:13:47.31,FLIT - Dialogue,,0,0,0,,Qifo.
+Dialogue: 0,0:13:47.58,0:13:48.08,FLIT - Dialogue,,0,0,0,,Yes, sir.
+Dialogue: 0,0:13:48.84,0:13:51.32,FLIT - Dialogue,,0,0,0,,It seems I'll need to personally lead the campaign
+Dialogue: 0,0:13:51.84,0:13:52.86,FLIT - Dialogue,,0,0,0,,when we
+Dialogue: 0,0:13:53.53,0:13:55.28,FLIT - Dialogue,,0,0,0,,march north across the river.
+Dialogue: 0,0:13:58.24,0:13:59.90,FLIT - Dialogue,,0,0,0,,If you lead the army yourself, sir,
+Dialogue: 0,0:14:00.36,0:14:02.30,FLIT - Dialogue,,0,0,0,,our troops will certainly be unstoppable
+Dialogue: 0,0:14:02.56,0:14:04.35,FLIT - Dialogue,,0,0,0,,and indestructible!
+Dialogue: 0,0:14:09.52,0:14:10.25,FLIT - Dialogue,,0,0,0,,I am willing
+Dialogue: 0,0:14:10.36,0:14:11.80,FLIT - Dialogue,,0,0,0,,to lead Si Xingfang,
+Dialogue: 0,0:14:11.88,0:14:12.55,FLIT - Dialogue,,0,0,0,,Lu Shinang,
+Dialogue: 0,0:14:12.56,0:14:13.23,FLIT - Dialogue,,0,0,0,,and Shi Bao
+Dialogue: 0,0:14:13.48,0:14:14.70,FLIT - Dialogue,,0,0,0,,with an army of 100,000
+Dialogue: 0,0:14:15.12,0:14:15.87,FLIT - Dialogue,,0,0,0,,to pave the way
+Dialogue: 0,0:14:16.16,0:14:17.39,FLIT - Dialogue,,0,0,0,,by capturing Xiuzhou!
+Dialogue: 0,0:14:18.72,0:14:19.74,FLIT - Dialogue,,0,0,0,,Excellent.
+Dialogue: 0,0:14:34.96,0:14:35.63,FLIT - Dialogue,,0,0,0,,Ascending to the throne,
+Dialogue: 0,0:14:35.95,0:14:36.57,FLIT - Dialogue,,0,0,0,,marching north,
+Dialogue: 0,0:14:37.04,0:14:38.73,FLIT - Dialogue,,0,0,0,,and attacking Xiuzhou
+Dialogue: 0,0:14:38.84,0:14:40.72,FLIT - Dialogue,,0,0,0,,and Jia Xing.
+Dialogue: 0,0:14:41.28,0:14:42.65,FLIT - Dialogue,,0,0,0,,My godfather just believes everything the man says.
+Dialogue: 0,0:14:43.36,0:14:44.91,FLIT - Dialogue,,0,0,0,,And now he's even leading the campaign himself?
+Dialogue: 0,0:14:46.92,0:14:47.95,FLIT - Dialogue,,0,0,0,,Master Bao always said
+Dialogue: 0,0:14:48.56,0:14:49.64,FLIT - Dialogue,,0,0,0,,he couldn't reveal Heaven's secrets
+Dialogue: 0,0:14:49.64,0:14:50.99,FLIT - Dialogue,,0,0,0,,each time he finished the divination.
+Dialogue: 0,0:14:51.24,0:14:52.83,FLIT - Dialogue,,0,0,0,,Then, he'd shut himself away for days of repentance.
+Dialogue: 0,0:14:55.92,0:14:57.39,FLIT - Dialogue,,0,0,0,,I think he's just scared of losing his life in battle.
+Dialogue: 0,0:14:57.79,0:14:58.78,FLIT - Dialogue,,0,0,0,,Coward!
+Dialogue: 0,0:14:58.96,0:14:59.60,FLIT - Dialogue,,0,0,0,,Drink this while it's hot.
+Dialogue: 0,0:14:59.92,0:15:01.13,FLIT - Dialogue,,0,0,0,,He does have some skill, though.
+Dialogue: 0,0:15:01.72,0:15:02.73,FLIT - Dialogue,,0,0,0,,Master said
+Dialogue: 0,0:15:03.16,0:15:04.54,FLIT - Dialogue,,0,0,0,,he turned his hossu
+Dialogue: 0,0:15:05.28,0:15:07.10,FLIT - Dialogue,,0,0,0,,into a cloud dragon during the ritual.
+Dialogue: 0,0:15:08.88,0:15:09.51,FLIT - Dialogue,,0,0,0,,Really?
+Dialogue: 0,0:15:10.60,0:15:11.87,FLIT - Dialogue,,0,0,0,,Master saw it with his own eyes.
+Dialogue: 0,0:15:12.36,0:15:13.05,FLIT - Dialogue,,0,0,0,,How could it not be true?
+Dialogue: 0,0:15:14.20,0:15:16.04,FLIT - Dialogue,,0,0,0,,I learned there's a kind of Panaeolus from the Southwest,
+Dialogue: 0,0:15:16.64,0:15:17.95,FLIT - Dialogue,,0,0,0,,or maybe it's jimsonweed.
+Dialogue: 0,0:15:19.40,0:15:20.30,FLIT - Dialogue,,0,0,0,,When burned,
+Dialogue: 0,0:15:20.40,0:15:21.31,FLIT - Dialogue,,0,0,0,,it produces smoke
+Dialogue: 0,0:15:21.88,0:15:22.89,FLIT - Dialogue,,0,0,0,,that causes hallucinations
+Dialogue: 0,0:15:23.32,0:15:24.30,FLIT - Dialogue,,0,0,0,,if inhaled in large amounts.
+Dialogue: 0,0:15:25.76,0:15:26.57,FLIT - Dialogue,,0,0,0,,Hallucinations?
+Dialogue: 0,0:15:28.36,0:15:30.08,FLIT - Dialogue,,0,0,0,,Did Master Bao light an incense burner
+Dialogue: 0,0:15:30.92,0:15:32.19,FLIT - Dialogue,,0,0,0,,during the ritual?
+Dialogue: 0,0:15:42.16,0:15:43.77,FLIT - Dialogue,,0,0,0,,So it was all just a trick!
+Dialogue: 0,0:15:45.92,0:15:46.92,FLIT - Dialogue,,0,0,0,,He can fool people for a while,
+Dialogue: 0,0:15:46.94,0:15:47.92,FLIT - Dialogue,,0,0,0,,but not forever.
+Dialogue: 0,0:15:49.64,0:15:51.12,FLIT - Dialogue,,0,0,0,,If we want long-term stability,
+Dialogue: 0,0:15:51.64,0:15:53.00,FLIT - Dialogue,,0,0,0,,we need to be practical.
+Dialogue: 0,0:15:55.08,0:15:55.98,FLIT - Dialogue,,0,0,0,,Build high walls,
+Dialogue: 0,0:15:56.36,0:15:57.24,FLIT - Dialogue,,0,0,0,,store up grain,
+Dialogue: 0,0:15:57.72,0:15:58.65,FLIT - Dialogue,,0,0,0,,and take time before claiming kingship.
+Dialogue: 0,0:15:59.24,0:16:00.28,FLIT - Dialogue,,0,0,0,,Only by gaining the people's trust
+Dialogue: 0,0:16:00.52,0:16:02.09,FLIT - Dialogue,,0,0,0,,can the Revered Lord establish a lasting rule.
+Dialogue: 0,0:16:02.70,0:16:03.28,FLIT - Dialogue,,0,0,0,,What do you mean?
+Dialogue: 0,0:16:04.36,0:16:05.85,FLIT - Dialogue,,0,0,0,,Even though we've taken Lin An,
+Dialogue: 0,0:16:06.14,0:16:08.16,FLIT - Dialogue,,0,0,0,,the people still see us as bandits
+Dialogue: 0,0:16:08.48,0:16:09.44,FLIT - Dialogue,,0,0,0,,and don't trust us.
+Dialogue: 0,0:16:10.48,0:16:12.49,FLIT - Dialogue,,0,0,0,,If we want to make Lin An our home,
+Dialogue: 0,0:16:12.96,0:16:14.01,FLIT - Dialogue,,0,0,0,,our top priority
+Dialogue: 0,0:16:14.40,0:16:15.88,FLIT - Dialogue,,0,0,0,,is to win their hearts.
+Dialogue: 0,0:16:16.68,0:16:18.57,FLIT - Dialogue,,0,0,0,,Starting today, the Badao Battalion of the Shisan Army
+Dialogue: 0,0:16:18.64,0:16:19.76,FLIT - Dialogue,,0,0,0,,is selling rice!
+Dialogue: 0,0:16:20.24,0:16:21.10,FLIT - Dialogue,,0,0,0,,Come take a look!
+Dialogue: 0,0:16:21.88,0:16:23.53,FLIT - Dialogue,,0,0,0,,Twelve coins per dou!
+Dialogue: 0,0:16:23.85,0:16:25.10,FLIT - Dialogue,,0,0,0,,Even the government rice costs 15 coins per dou.
+Dialogue: 0,0:16:25.36,0:16:26.16,FLIT - Dialogue,,0,0,0,,They're only selling it just at 12?
+Dialogue: 0,0:16:26.16,0:16:27.23,FLIT - Dialogue,,0,0,0,,It's even cheaper than government rice!
+Dialogue: 0,0:16:27.24,0:16:28.08,FLIT - Dialogue,,0,0,0,,I'll take two dou.
+Dialogue: 0,0:16:29.92,0:16:30.57,FLIT - Dialogue,,0,0,0,,Me too!
+Dialogue: 0,0:16:30.57,0:16:31.24,FLIT - Dialogue,,0,0,0,,Me too.
+Dialogue: 0,0:16:31.44,0:16:32.99,FLIT - Dialogue,,0,0,0,,- I want some too. - I want some too.
+Dialogue: 0,0:16:33.04,0:16:34.30,FLIT - Dialogue,,0,0,0,,One person at a time.
+Dialogue: 0,0:16:34.40,0:16:35.24,FLIT - Dialogue,,0,0,0,,There's enough for everyone!
+Dialogue: 0,0:16:35.58,0:16:36.48,FLIT - Dialogue,,0,0,0,,I want some too.
+Dialogue: 0,0:16:37.02,0:16:38.71,FLIT - Dialogue,,0,0,0,,This is a good way to win people's hearts,
+Dialogue: 0,0:16:39.52,0:16:42.01,FLIT - Dialogue,,0,0,0,,but Lin An's grain stock can only last for two months.
+Dialogue: 0,0:16:43.96,0:16:45.80,FLIT - Dialogue,,0,0,0,,It's harvest season now,
+Dialogue: 0,0:16:46.28,0:16:47.74,FLIT - Dialogue,,0,0,0,,and Lin An is in a fertile region,
+Dialogue: 0,0:16:48.08,0:16:49.42,FLIT - Dialogue,,0,0,0,,all under Shisan Army's control.
+Dialogue: 0,0:16:49.80,0:16:51.04,FLIT - Dialogue,,0,0,0,,If we start harvesting now,
+Dialogue: 0,0:16:51.24,0:16:52.56,FLIT - Dialogue,,0,0,0,,we should be able to extend our supplies.
+Dialogue: 0,0:16:52.65,0:16:54.49,FLIT - Dialogue,,0,0,0,,We're now recruiting workers to harvest the grain.
+Dialogue: 0,0:16:54.60,0:16:55.58,FLIT - Dialogue,,0,0,0,,Follow me outside the city,
+Dialogue: 0,0:16:56.04,0:16:57.48,FLIT - Dialogue,,0,0,0,,and you'll get two dou of rice as a reward
+Dialogue: 0,0:16:57.64,0:16:59.02,FLIT - Dialogue,,0,0,0,,for every ten dan of grain you harvest!
+Dialogue: 0,0:16:59.08,0:16:59.77,FLIT - Dialogue,,0,0,0,,I'll go!
+Dialogue: 0,0:16:59.77,0:17:00.40,FLIT - Dialogue,,0,0,0,,I'll go!
+Dialogue: 0,0:17:00.62,0:17:01.88,FLIT - Dialogue,,0,0,0,,Count me in!
+Dialogue: 0,0:17:01.92,0:17:02.60,FLIT - Dialogue,,0,0,0,,Me too!
+Dialogue: 0,0:17:05.32,0:17:06.43,FLIT - Dialogue,,0,0,0,,Food is the people's top priority.
+Dialogue: 0,0:17:06.80,0:17:08.94,FLIT - Dialogue,,0,0,0,,With this mill and windmill to process the grain,
+Dialogue: 0,0:17:09.36,0:17:11.27,FLIT - Dialogue,,0,0,0,,we can provide refined rice for the people.
+Dialogue: 0,0:17:14.64,0:17:15.69,FLIT - Dialogue,,0,0,0,,Am I doing it right?
+Dialogue: 0,0:17:15.95,0:17:16.92,FLIT - Dialogue,,0,0,0,,Only 12 coins
+Dialogue: 0,0:17:17.12,0:17:18.38,FLIT - Dialogue,,0,0,0,,for a dou of refined rice?
+Dialogue: 0,0:17:20.33,0:17:21.20,FLIT - Dialogue,,0,0,0,,I want two dou.
+Dialogue: 0,0:17:22.72,0:17:23.69,FLIT - Dialogue,,0,0,0,,Besides selling grain,
+Dialogue: 0,0:17:24.00,0:17:25.55,FLIT - Dialogue,,0,0,0,,we also need to care for the children,\Nthe elderly, the sick, and the disabled.
+Dialogue: 0,0:17:25.87,0:17:26.24,FLIT - Dialogue,,0,0,0,,Come.
+Dialogue: 0,0:17:26.72,0:17:27.48,FLIT - Dialogue,,0,0,0,,Come here
+Dialogue: 0,0:17:27.48,0:17:28.41,FLIT - Dialogue,,0,0,0,,- and get steamed buns. - I want one.
+Dialogue: 0,0:17:28.73,0:17:29.60,FLIT - Dialogue,,0,0,0,,I want one too.
+Dialogue: 0,0:17:30.20,0:17:31.18,FLIT - Dialogue,,0,0,0,,- Here you go. - Miss.
+Dialogue: 0,0:17:31.60,0:17:33.23,FLIT - Dialogue,,0,0,0,,- I want one too. - Thank you, Miss.
+Dialogue: 0,0:17:33.23,0:17:33.52,FLIT - Dialogue,,0,0,0,,Here.
+Dialogue: 0,0:17:33.52,0:17:34.33,FLIT - Dialogue,,0,0,0,,This one is for you.
+Dialogue: 0,0:17:34.40,0:17:35.68,FLIT - Dialogue,,0,0,0,,Thanks, Miss!
+Dialogue: 0,0:17:35.68,0:17:36.88,FLIT - Dialogue,,0,0,0,,- Here. This is for you. - Thank you.
+Dialogue: 0,0:17:36.88,0:17:37.90,FLIT - Dialogue,,0,0,0,,- Thank you. - Ma'am,
+Dialogue: 0,0:17:37.90,0:17:38.54,FLIT - Dialogue,,0,0,0,,this is for you.
+Dialogue: 0,0:17:38.54,0:17:39.56,FLIT - Dialogue,,0,0,0,,- Please give me one. - There's more if it's not enough.
+Dialogue: 0,0:17:39.56,0:17:40.03,FLIT - Dialogue,,0,0,0,,Thank you.
+Dialogue: 0,0:17:40.76,0:17:42.52,FLIT - Dialogue,,0,0,0,,To achieve proper management,
+Dialogue: 0,0:17:42.52,0:17:44.33,FLIT - Dialogue,,0,0,0,,we should divide Lin An into ten zones
+Dialogue: 0,0:17:44.40,0:17:45.80,FLIT - Dialogue,,0,0,0,,and assign patrols to each.
+Dialogue: 0,0:17:45.80,0:17:47.11,FLIT - Dialogue,,0,0,0,,Ten zones?
+Dialogue: 0,0:17:48.04,0:17:50.24,FLIT - Dialogue,,0,0,0,,That means only 100 people per zone.
+Dialogue: 0,0:17:50.89,0:17:51.50,FLIT - Dialogue,,0,0,0,,That'll be enough.
+Dialogue: 0,0:17:52.49,0:17:53.29,FLIT - Dialogue,,0,0,0,,With this,
+Dialogue: 0,0:17:53.60,0:17:55.07,FLIT - Dialogue,,0,0,0,,we can increase efficiency tenfold.
+Dialogue: 0,0:17:55.07,0:17:55.63,FLIT - Dialogue,,0,0,0,,Impressive.
+Dialogue: 0,0:18:02.64,0:18:03.29,FLIT - Dialogue,,0,0,0,,Hey, old man!
+Dialogue: 0,0:18:08.40,0:18:09.04,FLIT - Dialogue,,0,0,0,,Remember,
+Dialogue: 0,0:18:09.44,0:18:10.35,FLIT - Dialogue,,0,0,0,,it's through kindness and virtue
+Dialogue: 0,0:18:10.68,0:18:11.84,FLIT - Dialogue,,0,0,0,,that we can truly win the people over.
+Dialogue: 0,0:18:12.54,0:18:13.85,FLIT - Dialogue,,0,0,0,,I mean, sir,
+Dialogue: 0,0:18:14.24,0:18:15.53,FLIT - Dialogue,,0,0,0,,this is your rice.
+Dialogue: 0,0:18:15.76,0:18:16.78,FLIT - Dialogue,,0,0,0,,Here you are.
+Dialogue: 0,0:18:20.24,0:18:22.11,FLIT - Dialogue,,0,0,0,,When did the rebels become so polite?
+Dialogue: 0,0:18:22.48,0:18:23.66,FLIT - Dialogue,,0,0,0,,Move aside!
+Dialogue: 0,0:18:23.66,0:18:24.96,FLIT - Dialogue,,0,0,0,,This child's fallen seriously ill!
+Dialogue: 0,0:18:26.86,0:18:27.74,FLIT - Dialogue,,0,0,0,,What just sped by?
+Dialogue: 0,0:18:27.76,0:18:28.70,FLIT - Dialogue,,0,0,0,,It was so fast.
+Dialogue: 0,0:18:28.88,0:18:29.85,FLIT - Dialogue,,0,0,0,,What is that thing?
+Dialogue: 0,0:18:30.40,0:18:31.12,FLIT - Dialogue,,0,0,0,,That guy's from the Badao Battalion.
+Dialogue: 0,0:18:33.90,0:18:34.52,FLIT - Dialogue,,0,0,0,,Your Highness,
+Dialogue: 0,0:18:34.89,0:18:36.91,FLIT - Dialogue,,0,0,0,,the city's order is steadily being restored,
+Dialogue: 0,0:18:37.32,0:18:39.72,FLIT - Dialogue,,0,0,0,,and the soldiers of the Badao Battalion\Nhave regained the people's trust.
+Dialogue: 0,0:18:40.36,0:18:41.10,FLIT - Dialogue,,0,0,0,,From now on,
+Dialogue: 0,0:18:41.48,0:18:42.75,FLIT - Dialogue,,0,0,0,,we must not engage in any banditry.
+Dialogue: 0,0:18:43.84,0:18:44.19,FLIT - Dialogue,,0,0,0,,Post
+Dialogue: 0,0:18:45.60,0:18:47.05,FLIT - Dialogue,,0,0,0,,this decree across the city:
+Dialogue: 0,0:18:47.64,0:18:49.50,FLIT - Dialogue,,0,0,0,,Any member of the Shisan Army caught oppressing the people
+Dialogue: 0,0:18:50.00,0:18:51.07,FLIT - Dialogue,,0,0,0,,will be punished according to military law.
+Dialogue: 0,0:18:51.60,0:18:52.48,FLIT - Dialogue,,0,0,0,,Let go!
+Dialogue: 0,0:18:52.56,0:18:53.90,FLIT - Dialogue,,0,0,0,,Please don't take it.
+Dialogue: 0,0:18:53.96,0:18:55.98,FLIT - Dialogue,,0,0,0,,This is medicine for my mother!
+Dialogue: 0,0:18:56.24,0:18:56.96,FLIT - Dialogue,,0,0,0,,Get lost!
+Dialogue: 0,0:18:58.48,0:18:59.24,FLIT - Dialogue,,0,0,0,,Tie him up!
+Dialogue: 0,0:19:01.52,0:19:02.95,FLIT - Dialogue,,0,0,0,,Please, have mercy!
+Dialogue: 0,0:19:02.96,0:19:04.06,FLIT - Dialogue,,0,0,0,,Spare my daughter!
+Dialogue: 0,0:19:04.67,0:19:05.36,FLIT - Dialogue,,0,0,0,,Scram!
+Dialogue: 0,0:19:05.92,0:19:06.83,FLIT - Dialogue,,0,0,0,,The Celestial Master wants her.
+Dialogue: 0,0:19:06.83,0:19:07.76,FLIT - Dialogue,,0,0,0,,It's her honor!
+Dialogue: 0,0:19:08.35,0:19:10.09,FLIT - Dialogue,,0,0,0,,- I'm begging you. - "Equality for all.
+Dialogue: 0,0:19:10.16,0:19:11.08,FLIT - Dialogue,,0,0,0,,No more high and low."
+Dialogue: 0,0:19:11.26,0:19:11.72,FLIT - Dialogue,,0,0,0,,Arrest them!
+Dialogue: 0,0:19:34.24,0:19:35.24,FLIT - Dialogue,,0,0,0,,Release him!
+Dialogue: 0,0:19:35.31,0:19:37.08,FLIT - Dialogue,,0,0,0,,- Hand him over! - Give Xue Dounan back to us!
+Dialogue: 0,0:19:37.08,0:19:37.88,FLIT - Dialogue,,0,0,0,,We want him back!
+Dialogue: 0,0:19:37.93,0:19:38.87,FLIT - Dialogue,,0,0,0,,Give him back to us!
+Dialogue: 0,0:19:38.88,0:19:40.72,FLIT - Dialogue,,0,0,0,,Hand him over!
+Dialogue: 0,0:19:40.83,0:19:41.90,FLIT - Dialogue,,0,0,0,,Let him go now!
+Dialogue: 0,0:19:48.48,0:19:51.77,FLIT - Dialogue,,0,0,0,,Master Bao, why are you here\Ninstead of staying in your camp,
+Dialogue: 0,0:19:51.92,0:19:53.11,FLIT - Dialogue,,0,0,0,,repenting for revealing Heaven's secrets?
+Dialogue: 0,0:19:56.36,0:20:00.08,FLIT - Dialogue,,0,0,0,,Commander Liu, you've done quite well\Nmanaging Lin An recently,
+Dialogue: 0,0:20:00.80,0:20:02.27,FLIT - Dialogue,,0,0,0,,but it oversteps your bounds
+Dialogue: 0,0:20:02.60,0:20:04.36,FLIT - Dialogue,,0,0,0,,when taking one of my men.
+Dialogue: 0,0:20:05.56,0:20:08.09,FLIT - Dialogue,,0,0,0,,Since the Xuanwei Battalion is stationed in Lin An,
+Dialogue: 0,0:20:08.52,0:20:09.56,FLIT - Dialogue,,0,0,0,,you fall under my command.
+Dialogue: 0,0:20:10.59,0:20:12.54,FLIT - Dialogue,,0,0,0,,My master is the future State Preceptor.
+Dialogue: 0,0:20:13.24,0:20:15.20,FLIT - Dialogue,,0,0,0,,The Xuanwei Battalion follows its own rules.
+Dialogue: 0,0:20:16.84,0:20:18.19,FLIT - Dialogue,,0,0,0,,Release Xue Dounan!
+Dialogue: 0,0:20:18.28,0:20:18.99,FLIT - Dialogue,,0,0,0,,Release him!
+Dialogue: 0,0:20:19.36,0:20:20.84,FLIT - Dialogue,,0,0,0,,He'll be returned to you
+Dialogue: 0,0:20:21.00,0:20:22.00,FLIT - Dialogue,,0,0,0,,once he's been properly punished.
+Dialogue: 0,0:20:22.48,0:20:23.24,FLIT - Dialogue,,0,0,0,,Brothers,
+Dialogue: 0,0:20:23.24,0:20:24.19,FLIT - Dialogue,,0,0,0,,let's storm the camp!
+Dialogue: 0,0:20:24.20,0:20:25.16,FLIT - Dialogue,,0,0,0,,Yes, sir!
+Dialogue: 0,0:20:26.32,0:20:27.00,FLIT - Dialogue,,0,0,0,,Nobody move!
+Dialogue: 0,0:20:28.52,0:20:29.93,FLIT - Dialogue,,0,0,0,,You think you can win just because you outnumber us?
+Dialogue: 0,0:20:30.24,0:20:30.72,FLIT - Dialogue,,0,0,0,,Bring it on!
+Dialogue: 0,0:20:32.92,0:20:33.71,FLIT - Dialogue,,0,0,0,,I'll take you down!
+Dialogue: 0,0:20:34.84,0:20:35.42,FLIT - Dialogue,,0,0,0,,Stop!
+Dialogue: 0,0:20:54.72,0:20:56.43,FLIT - Dialogue,,0,0,0,,Without rules, nothing can be done.
+Dialogue: 0,0:20:57.10,0:20:58.06,FLIT - Dialogue,,0,0,0,,Master Bao,
+Dialogue: 0,0:20:59.08,0:21:01.16,FLIT - Dialogue,,0,0,0,,Xue Dounan received 30 hits according to military law.
+Dialogue: 0,0:21:01.58,0:21:02.83,FLIT - Dialogue,,0,0,0,,He's admitted his wrongdoing and signed the confession.
+Dialogue: 0,0:21:03.23,0:21:03.74,FLIT - Dialogue,,0,0,0,,You can
+Dialogue: 0,0:21:03.79,0:21:04.60,FLIT - Dialogue,,0,0,0,,take him back now.
+Dialogue: 0,0:21:04.60,0:21:05.92,FLIT - Dialogue,,0,0,0,,It's you again.
+Dialogue: 0,0:21:05.92,0:21:07.44,FLIT - Dialogue,,0,0,0,,I'll chop off...!
+Dialogue: 0,0:21:11.12,0:21:13.61,FLIT - Dialogue,,0,0,0,,The laws of the Badao Battalion\Nhave been approved by the Revered Lord himself.
+Dialogue: 0,0:21:14.51,0:21:16.19,FLIT - Dialogue,,0,0,0,,If you disobey them,
+Dialogue: 0,0:21:17.16,0:21:18.72,FLIT - Dialogue,,0,0,0,,I can shoot you right here right now!
+Dialogue: 0,0:21:19.16,0:21:20.75,FLIT - Dialogue,,0,0,0,,Who do you think you are?
+Dialogue: 0,0:21:21.00,0:21:22.46,FLIT - Dialogue,,0,0,0,,Pull the trigger if you dare!
+Dialogue: 0,0:21:23.08,0:21:24.41,FLIT - Dialogue,,0,0,0,,As my strategist, you have the authority to shoot him.
+Dialogue: 0,0:21:24.67,0:21:25.72,FLIT - Dialogue,,0,0,0,,If anything happens, I'll take the responsibility.
+Dialogue: 0,0:21:26.28,0:21:27.04,FLIT - Dialogue,,0,0,0,,Big Oaf, you...!
+Dialogue: 0,0:21:27.04,0:21:27.76,FLIT - Dialogue,,0,0,0,,Zheng Biao!
+Dialogue: 0,0:21:34.20,0:21:36.44,FLIT - Dialogue,,0,0,0,,Take Xue Dounan back with us.
+Dialogue: 0,0:21:37.60,0:21:38.36,FLIT - Dialogue,,0,0,0,,We're leaving.
+Dialogue: 0,0:21:39.87,0:21:41.76,FLIT - Dialogue,,0,0,0,,You people from the Xuanwei Battalion had better behave.
+Dialogue: 0,0:21:42.20,0:21:43.16,FLIT - Dialogue,,0,0,0,,Don't start any trouble.
+Dialogue: 0,0:21:43.79,0:21:44.73,FLIT - Dialogue,,0,0,0,,Otherwise,
+Dialogue: 0,0:21:45.00,0:21:46.78,FLIT - Dialogue,,0,0,0,,the Badao Battalion will arrest you one by one.
+Dialogue: 0,0:21:47.24,0:21:48.65,FLIT - Dialogue,,0,0,0,,If the prison fills up,
+Dialogue: 0,0:21:49.04,0:21:49.93,FLIT - Dialogue,,0,0,0,,we'll start killing!
+Dialogue: 0,0:21:53.24,0:21:53.98,FLIT - Dialogue,,0,0,0,,Fine.
+Dialogue: 0,0:21:59.71,0:22:00.56,FLIT - Dialogue,,0,0,0,,Were you...
+Dialogue: 0,0:22:01.08,0:22:01.79,FLIT - Dialogue,,0,0,0,,trying to cause trouble?
+Dialogue: 0,0:22:04.40,0:22:06.48,FLIT - Dialogue,,0,0,0,,Zheng Biao is a key figure in the Xuanwei Battalion.
+Dialogue: 0,0:22:07.88,0:22:09.34,FLIT - Dialogue,,0,0,0,,Of course I wouldn't kill him just like that.
+Dialogue: 0,0:22:11.32,0:22:13.24,FLIT - Dialogue,,0,0,0,,So you knew he would back down?
+Dialogue: 0,0:22:14.68,0:22:15.56,FLIT - Dialogue,,0,0,0,,People like him
+Dialogue: 0,0:22:15.84,0:22:17.00,FLIT - Dialogue,,0,0,0,,who bully the weak
+Dialogue: 0,0:22:17.24,0:22:18.12,FLIT - Dialogue,,0,0,0,,fear death the most.
+Dialogue: 0,0:22:20.44,0:22:21.53,FLIT - Dialogue,,0,0,0,,Good point.
+Dialogue: 0,0:22:23.04,0:22:23.87,FLIT - Dialogue,,0,0,0,,Disperse, everyone.
+Dialogue: 0,0:22:24.44,0:22:26.04,FLIT - Dialogue,,0,0,0,,We've got plenty of work to do in the city tomorrow.
+Dialogue: 0,0:22:54.16,0:22:55.53,FLIT - Dialogue,,0,0,0,,"Better to live as a dog in peaceful times
+Dialogue: 0,0:22:56.36,0:22:57.58,FLIT - Dialogue,,0,0,0,,than to be a human in times of war."
+Dialogue: 0,0:23:04.80,0:23:05.76,FLIT - Dialogue,,0,0,0,,Your hearing has improved,
+Dialogue: 0,0:23:06.56,0:23:07.50,FLIT - Dialogue,,0,0,0,,but it's still not sharp enough.
+Dialogue: 0,0:23:14.28,0:23:15.60,FLIT - Dialogue,,0,0,0,,I still haven't fully grasped "Breaking Six Paths,"
+Dialogue: 0,0:23:15.92,0:23:16.59,FLIT - Dialogue,,0,0,0,,the book you gave me.
+Dialogue: 0,0:23:17.40,0:23:19.08,FLIT - Dialogue,,0,0,0,,I've only picked up a few breathing techniques.
+Dialogue: 0,0:23:20.84,0:23:21.96,FLIT - Dialogue,,0,0,0,,"Build high walls,
+Dialogue: 0,0:23:22.00,0:23:23.08,FLIT - Dialogue,,0,0,0,,store up grain,
+Dialogue: 0,0:23:23.24,0:23:24.35,FLIT - Dialogue,,0,0,0,,and take time before claiming kingship."
+Dialogue: 0,0:23:25.28,0:23:26.70,FLIT - Dialogue,,0,0,0,,Mr. Ning, your strategies
+Dialogue: 0,0:23:26.72,0:23:28.72,FLIT - Dialogue,,0,0,0,,have really helped the rebels thrive.
+Dialogue: 0,0:23:31.80,0:23:33.26,FLIT - Dialogue,,0,0,0,,If I'd stuck to the moral high ground,
+Dialogue: 0,0:23:33.56,0:23:34.56,FLIT - Dialogue,,0,0,0,,how would I have survived?
+Dialogue: 0,0:23:34.56,0:23:35.45,FLIT - Dialogue,,0,0,0,,Are you doing this just to survive?
+Dialogue: 0,0:23:39.44,0:23:40.09,FLIT - Dialogue,,0,0,0,,I'm also hoping
+Dialogue: 0,0:23:41.24,0:23:42.52,FLIT - Dialogue,,0,0,0,,to stir things up a bit.

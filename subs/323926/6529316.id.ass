@@ -1,0 +1,434 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.19,0:00:09.65,tanda-5,signs,0,0,0,,{\fs65\fad(125,0)\bord3\shad0\c&H8A8988&\frz12.43\move(894.8,339.8,900.571,343.857)\3c&HFEF1E8&}Menghubungkan
+Dialogue: 0,0:00:29.50,0:00:31.26,tanda-6,signs,0,0,0,,{\bord4\fs75\shad0\c&H121210&\3c&HFFFFFF&\pos(1156,352.667)\frz11.55}Sepatu Babi Penerjang\NRank B
+Dialogue: 0,0:00:35.01,0:00:43.02,tanda-4,signs,0,0,0,,{\bord3\fs65\shad0\c&H121210&\3c&HFFFFFF&\frz10.66\pos(496,355.556)}Sepatu Babi Penerjang\NRank B
+Dialogue: 0,0:00:35.01,0:00:43.02,tanda-4,signs,0,0,0,,{\bord3\fs55\shad0\c&H121210&\3c&HFFFFFF&\frz13.07\pos(335.714,686.143)}Pertahanan +80, Kecepatan +300\NSkill Perlengkapan: Terjang Membabi, Rank B\NDeskripsi: Dijatuhkan oleh Penguasa Hutan
+Comment: 0,0:00:35.01,0:00:43.02,tanda-4,signs,0,0,0,,{\blur0.5\bord2\fs50\shad0\c&H121210&\3c&HFFFFFF&\frz13.07\pos(340.8,673.6)}Skill Perlengkapan: Terjang Membabi, Rank B
+Comment: 0,0:00:35.01,0:00:43.02,tanda-4,signs,0,0,0,,{\blur0.5\bord2\fs50\shad0\c&H121210&\3c&HFFFFFF&\frz13.07\pos(353.6,712)}Deskripsi: Dijatuhkan oleh Penguasa Hutan
+Dialogue: 0,0:00:58.70,0:01:05.50,tanda-4,signs,0,0,0,,{\bord3\fs65\shad0\c&H121210&\3c&HF7F4F5&\frz12.39\pos(459.2,1022.4)}Saat skillnya digunakan, kecepatan gerak jadi dua kali lipat,\Ntapi pengguna tidak bisa berhenti sampai skillnya dibatalkan
+Dialogue: 0,0:01:12.46,0:01:17.43,tanda-5,signs,0,0,0,,{\fad(450,0)\shad4\bord3\fs90\c&HDD7874&\move(1626,76,1684,76,27,4991)\3c&HC91338&\4c&H2B7F74&}Tak Sabar...
+Dialogue: 0,0:01:19.35,0:01:20.97,tanda-5,signs,0,0,0,,{\bord3\fs65\shad0\c&HF4F4F4&\3c&H2B2B2B&\pos(1280,152)}Skill\NTerjang Membabi
+Dialogue: 0,0:01:24.14,0:01:28.77,tanda-5,signs,0,0,0,,{\bord3\fs75\shad0\c&HFFF8FD&\3c&HCD9B18&\4c&H1E1D60&\pos(305,116.444)}Kecepatan
+Dialogue: 0,0:01:25.64,0:01:28.77,tanda-4,signs,0,0,0,,{\fad(100,0)\bord4\fs80\shad0\3c&HC95547&\pos(180,610)}Lorna lengah! Berkat kenaikan level dan efek perlengkapannya,\Nkecepatannya naik dari 6 ke 346, \Nlalu berlipat ganda karena efek skill!
+Dialogue: 0,0:02:08.35,0:02:14.57,tanda-5,signs,0,0,0,,{\fad(180,0)\bord0\fs99\shad0\pos(960,124)\c&H000003&\3c&HFFFFFF&}Aku Memulai Hidup\NSebagai {\c&H0555F0&}Penyihir Terkuat {\c&H000003&}di Dunia
+Dialogue: 0,0:03:09.46,0:03:13.96,tanda-4,signs,0,0,0,,{\fad(450,500)\bord2\shad2\fs80\c&H040800&\3c&HFFFFFF&\pos(234,873)}Aku Mencoba Jadi {\c&H0A58F8&}Petualang{\c&H000000&}!
+Dialogue: 0,0:05:12.41,0:05:14.08,tanda-5,signs,0,0,0,,{\bord6\shad0\fs90\pos(780,58)\c&H1A1615&\3c&H130C12&\frz9.362}Deg
+Dialogue: 0,0:05:12.41,0:05:14.08,tanda-5,signs,0,0,0,,{\bord3\shad0\fs90\pos(780,58)\c&H1A1615&\3c&HFFFFFF&\frz9.362}Deg
+Dialogue: 0,0:10:52.42,0:10:54.42,tanda-5,signs,0,0,0,,{\bord4\fs80\shad0\pos(960,712)\c&HFCFCFC&\3c&H2B2B2B&}Kota Ifone
+Dialogue: 0,0:11:03.55,0:11:09.31,tanda-4,signs,0,0,0,,{\bord3\fs65\shad0\c&HFEFEFE&\3c&HF7D053&\pos(344.571,170.857)\frz11.09}Quest Sampingan
+Dialogue: 0,0:11:03.55,0:11:09.31,tanda-4,signs,0,0,0,,{\bord3\fs75\shad0\c&H0D0907&\3c&HFFFFFF&\pos(310.889,282.667)\frz11.22}Penjaga gerbang yang lututnya terkena panah
+Dialogue: 0,0:11:16.44,0:11:18.69,tanda-4,signs,0,0,0,,{\bord3\fs75\shad0\c&HFEFEFE&\3c&HF5C33E&\frz12.33\pos(500.889,555)}Deskripsi
+Dialogue: 0,0:11:16.44,0:11:18.69,tanda-4,signs,0,0,0,,{\bord4\fs75\shad0\c&H0D0907&\3c&HFEFEFE&\pos(677.333,949.333)\frz13.83}Makanan khas Kota Ifone.\NMemulihkan 10 HP dan 10 MP.
+Dialogue: 0,0:11:30.46,0:11:33.38,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(950,799)\3c&HC35A50&\c&HFFFFFF&}Lorna memilih berpura-pura tidak melihat apa pun!
+Dialogue: 0,0:12:21.42,0:12:23.93,tanda-4,signs,0,0,0,,{\fad(0,210)\bord4\fs90\shad0\pos(1016,166)\c&H55595A&\3c&HE9F4F7&}Punya uang {\c&HE59F37&}300 {\c&H55595A&}shil\Ndikurangi {\c&H5A49E9&}200 {\c&H55595A&}shil
+Dialogue: 0,0:12:23.72,0:12:27.26,tanda-5,signs,0,0,0,,{\fad(360,0)\bord4\fs90\shad0\c&H55595A&\3c&HE9F4F7&\pos(940,50)}Sisa {\c&HE59F37&}100 {\c&H55595A&}shil
+Dialogue: 0,0:12:38.94,0:12:43.28,tanda-5,signs,0,0,0,,{\fad(240,0)\bord3\fs70\shad0\pos(465,116)\c&H14FFFD&}Selamat! Anda menang undian!\N{\c&H0200A3&\3c&H3CDCFD&}Tekan ini untuk klaim hadiahnya!
+Dialogue: 0,0:12:43.15,0:12:51.04,tanda-5,signs,0,0,0,,{\fad(180,0)\bord3\fs80\shad0\pos(1147,634)\c&H3094EC&}Modal 100 ribu, {\c&H3314EA&}cuan 1 juta\N{\3c&HFFFFFF&\bord3}Edisi Permanen
+Dialogue: 0,0:12:43.13,0:12:51.06,tanda-5,signs,0,0,0,,{\fad(180,0)\bord4\fs80\shad0\pos(1147,734)\c&H68FFF9&\3c&H000000&}Mulai sekarang juga
+Dialogue: 0,0:13:08.26,0:13:10.26,tanda-5,signs,0,0,0,,{\bord4\fs85\shad0\pos(960,706)\c&HFDFDFD&\3c&H2E2C2C&}Serikat Petualang Ifone
+Dialogue: 0,0:13:27.41,0:13:30.20,tanda-5,signs,0,0,0,,{\bord4\fs85\shad0\pos(960,706)\c&HFDFDFD&\3c&H2E2C2C&}Jangan sampai mencolok
+Dialogue: 0,0:13:30.66,0:13:31.70,tanda-5,signs,0,0,0,,{\bord4\fs85\shad0\pos(960,706)\c&HFDFDFD&\3c&H2E2C2C&}Hei, Nona Kecil
+Dialogue: 0,0:13:31.95,0:13:33.20,tanda-5,signs,0,0,0,,{\bord4\fs85\shad0\pos(960,706)\c&HFDFDFD&\3c&H2E2C2C&}Kami tidak akan menyingkir
+Dialogue: 0,0:13:33.37,0:13:35.08,tanda-5,signs,0,0,0,,{\bord4\fs85\shad0\pos(960,706)\c&HFDFDFD&\3c&H2E2C2C&}Woahhhh!
+Dialogue: 0,0:13:36.17,0:13:39.42,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(950,799)\3c&HC35A50&\c&HFFFFFF&}Lorna menabrak orang saat berjalan agak cepat!
+Dialogue: 0,0:15:32.82,0:15:34.07,tanda-4,signs,0,0,0,,{\fs99\an7\bord3\shad0\pos(46,40)\c&H041E39&\3c&HCFDEE9&}Kartu Peserta Ujian Petualang
+Dialogue: 0,0:15:32.82,0:15:34.07,tanda-4,signs,0,0,0,,{\fs80\an7\bord3\shad0\pos(46,110)\c&H041E39&\3c&HCFDEE9&}Peserta Ujian: Lorna Hermit\NPenanggung Jawab: Elimina Manaflame
+Dialogue: 0,0:17:44.08,0:17:51.46,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(950,799)\3c&HC35A50&\c&HFFFFFF&}Ini cuma jus ipple, kok.
+Dialogue: 0,0:21:32.35,0:21:45.95,tanda-5,signs,0,0,0,,{\fad(450,0)\bord4\shad4\fs99\pos(300,64)\c&H43C9F8&\3c&H4248DD&\4c&H326BCF&}Kehidupan Elite
+Dialogue: 10,0:00:00.47,0:00:03.73,dialog,,0,0,0,,Jangan pernah mengaku\Nsebagai anggota keluarga Gugglekars.
+Dialogue: 10,0:00:03.93,0:00:06.16,dialog,,0,0,0,,Matilah telantar di hutan ini.
+Dialogue: 10,0:00:06.16,0:00:08.53,dialog,,0,0,0,,Eh?!
+Dialogue: 10,0:00:10.91,0:00:13.83,dialog,,0,0,0,,Meski aku diusir karena terlalu lemah,
+Dialogue: 10,0:00:13.83,0:00:16.84,dialog,,0,0,0,,sekarang, aku menguasai\Nskill bernama Internet,
+Dialogue: 10,0:00:17.98,0:00:20.42,dialog,,0,0,0,,dan aku tiba-tiba jadi kuat?!
+Dialogue: 10,0:00:22.80,0:00:25.38,dialog,,0,0,0,,Aku ambil batu sihirnya dulu, ah.
+Dialogue: 10,0:00:25.93,0:00:26.88,dialog,,0,0,0,,Tunggu.
+Dialogue: 10,0:00:27.89,0:00:29.51,dialog,,0,0,0,,Muncul sesuatu.
+Dialogue: 10,0:00:30.38,0:00:31.26,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:00:31.26,0:00:33.02,dialog,,0,0,0,,Kok bisa, sih?
+Dialogue: 10,0:00:33.38,0:00:35.33,dialog,,0,0,0,,Kenapa sudah berwujud barang jadi?
+Dialogue: 10,0:00:35.33,0:00:37.67,dialog,,0,0,0,,Selain itu, cukup kuat pula.
+Dialogue: 10,0:00:38.09,0:00:43.02,dialog,,0,0,0,,Yah, kebetulan sepatuku rusak,\Njadi aku syukuri saja rezeki ini.
+Dialogue: 10,0:00:44.00,0:00:46.42,dialog,,0,0,0,,Sip, dapat barang bagus, nih.
+Dialogue: 10,0:00:47.36,0:00:51.51,dialog,,0,0,0,,Jika dapat barang bagus,\Nhati pun jadi riang gembira.
+Dialogue: 10,0:00:51.51,0:00:53.51,dialog,,0,0,0,,Tapi, mulai dari tongkat sihir SSS ini,
+Dialogue: 10,0:00:53.51,0:00:57.16,dialog,,0,0,0,,aku dapat semuanya dengan mudah,\Nsampai-sampai rasanya agak hambar.
+Dialogue: 10,0:00:57.73,0:00:58.70,dialog,,0,0,0,,Baca dulu, ah.
+Dialogue: 10,0:00:59.00,0:01:02.78,dialog - atas,,0,0,0,,Sepatu ini punya skill\Nbernama "Terjang Membabi".
+Dialogue: 10,0:01:02.78,0:01:05.50,dialog - atas,,0,0,0,,Efeknya bisa menggandakan\Nkecepatan gerak pemakainya.
+Dialogue: 10,0:01:05.50,0:01:08.84,dialog,,0,0,0,,Tapi tidak bisa berhenti\Nsampai skillnya dibatalkan.
+Dialogue: 10,0:01:08.84,0:01:11.76,dialog,,0,0,0,,Ah, di Internet tertulis "bermanfaat".
+Dialogue: 10,0:01:12.87,0:01:16.58,dialog,,0,0,0,,Mumpung punya, aku coba pakai sebentar, ah.
+Dialogue: 10,0:01:17.96,0:01:18.93,dialog,,0,0,0,,Baiklah!
+Dialogue: 10,0:01:19.58,0:01:20.98,dialog,,0,0,0,,Terjang Membabi!
+Dialogue: 10,0:01:24.76,0:01:26.62,dialog - atas,,0,0,0,,Ini terlalu cepat!
+Dialogue: 10,0:01:26.62,0:01:28.16,dialog - atas,,0,0,0,,Kenapa?!
+Dialogue: 10,0:01:28.78,0:01:30.53,dialog - atas,,0,0,0,,Berhenti!
+Dialogue: 10,0:01:30.80,0:01:31.65,dialog,,0,0,0,,Batalkan skill!
+Dialogue: 10,0:01:35.71,0:01:37.91,dialog,,0,0,0,,Ah, aku sampai di kota!
+Dialogue: 10,0:03:10.09,0:03:11.63,dialog - atas,,0,0,0,,Apa itu?
+Dialogue: 10,0:03:12.02,0:03:14.88,dialog - atas,,0,0,0,,Apa yang terjadi di Hutan Ipple?
+Dialogue: 10,0:03:15.44,0:03:19.09,dialog,,0,0,0,,Yah, penjaga gerbang seperti kita\Ntidak bisa berbuat apa-apa soal itu.
+Dialogue: 10,0:03:19.09,0:03:20.73,dialog,,0,0,0,,Percuma saja memikirkannya.
+Dialogue: 10,0:03:21.09,0:03:24.81,dialog,,0,0,0,,Kalau jadi petualang,\Nmungkin kita bisa memeriksanya.
+Dialogue: 10,0:03:26.20,0:03:27.51,dialog,,0,0,0,,Maaf, Nak Rei.
+Dialogue: 10,0:03:28.71,0:03:30.90,dialog,,0,0,0,,Tidak apa-apa.
+Dialogue: 10,0:03:31.64,0:03:35.11,dialog,,0,0,0,,Sebenarnya, aku ingin berhenti\Njadi penjaga gerbang hari ini.
+Dialogue: 10,0:03:36.13,0:03:40.69,dialog,,0,0,0,,Awalnya, aku memilih pekerjaan ini\Nkarena aku suka melihat dunia luar.
+Dialogue: 10,0:03:41.13,0:03:45.66,dialog,,0,0,0,,Namun, begitu mendengar\Nkisah perjalanan dari pelancong,
+Dialogue: 10,0:03:45.66,0:03:47.11,dialog,,0,0,0,,aku merasa tersiksa.
+Dialogue: 10,0:03:48.53,0:03:53.16,dialog,,0,0,0,,Bahkan mantan dokter istana pun\Ntidak bisa menyembuhkan lututku.
+Dialogue: 10,0:03:54.07,0:03:58.91,dialog,,0,0,0,,Aku pernah dipanggil\NReinharte Highwind si Angin Kilat,
+Dialogue: 10,0:03:59.82,0:04:02.04,dialog,,0,0,0,,tapi aku tidak bisa jadi petualang lagi.
+Dialogue: 10,0:04:02.84,0:04:04.00,dialog,,0,0,0,,Nak Rei.
+Dialogue: 10,0:04:04.64,0:04:06.85,dialog,,0,0,0,,Sudah waktunya istirahat siang, kan?
+Dialogue: 10,0:04:07.78,0:04:09.96,dialog,,0,0,0,,Silakan istirahat duluan, Pak Wol.
+Dialogue: 10,0:04:10.71,0:04:11.91,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:04:18.02,0:04:20.82,dialog,,0,0,0,,Aku juga sudah terlalu dewasa\Nuntuk dipanggil "Nak Rei".
+Dialogue: 10,0:04:20.82,0:04:24.58,dialog,,0,0,0,,Aku akan segera berkeluarga\Ndan jauh dari dunia petualang...
+Dialogue: 10,0:04:24.58,0:04:26.12,dialog,,0,0,0,,Alamak!
+Dialogue: 10,0:04:26.96,0:04:28.29,dialog,,0,0,0,,Aduh, duh.
+Dialogue: 10,0:04:31.13,0:04:33.56,dialog,,0,0,0,,A-Apa kamu baik-baik saja?
+Dialogue: 10,0:04:34.04,0:04:36.09,dialog,,0,0,0,,Sepertinya aku baik-baik saja.
+Dialogue: 10,0:04:36.87,0:04:39.59,dialog,,0,0,0,,Jangan-jangan, kamu dari Hutan Ipple?
+Dialogue: 10,0:04:39.59,0:04:41.84,dialog,,0,0,0,,Eh? Be-Benar.
+Dialogue: 10,0:04:41.84,0:04:44.02,dialog,,0,0,0,,Aku kagum kamu selamat sampai sini.
+Dialogue: 10,0:04:44.89,0:04:46.73,dialog,,0,0,0,,Memangnya ada apa?
+Dialogue: 10,0:04:46.73,0:04:48.35,dialog,,0,0,0,,Lihat saja sendiri!
+Dialogue: 10,0:04:48.82,0:04:52.64,dialog,,0,0,0,,Bukankah terjadi bencana alam\Nsejak kemarin di hutan itu?
+Dialogue: 10,0:04:54.02,0:04:58.07,dialog,,0,0,0,,I-Itu bukan aku!\NAku tidak bersalah!
+Dialogue: 10,0:04:58.07,0:04:58.87,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:04:58.87,0:05:00.49,dialog,,0,0,0,,Ah, tidak.
+Dialogue: 10,0:05:00.49,0:05:03.96,dialog,,0,0,0,,O-Oh? Begitu, ya.
+Dialogue: 10,0:05:03.96,0:05:06.74,dialog,,0,0,0,,Aku tidak menyadarinya.\NSeram sekali.
+Dialogue: 10,0:05:07.38,0:05:09.60,dialog,,0,0,0,,Apa dia akan baik-baik saja?
+Dialogue: 10,0:05:09.91,0:05:12.29,dialog,,0,0,0,,Apa kamu punya tanda pengenal?
+Dialogue: 10,0:05:12.29,0:05:14.08,dialog,,0,0,0,,Eh, tanda pengenal?
+Dialogue: 10,0:05:14.38,0:05:17.00,dialog,,0,0,0,,Apa aku tidak bisa masuk kota tanpa itu?
+Dialogue: 10,0:05:17.00,0:05:21.11,dialog,,0,0,0,,Tidak, prosedurnya cuma\Njadi sedikit lebih merepotkan.
+Dialogue: 10,0:05:21.11,0:05:24.53,dialog,,0,0,0,,Pertama, apa kamu bersedia\Nmenyentuh tablet status ini?
+Dialogue: 10,0:05:24.53,0:05:27.40,dialog,,0,0,0,,Untuk memastikan kamu bersih\Ndari catatan kriminal.
+Dialogue: 10,0:05:27.40,0:05:28.77,dialog,,0,0,0,,Ah, iya.
+Dialogue: 10,0:05:32.00,0:05:34.53,dialog,,0,0,0,,Oh, Lorna Hermit.
+Dialogue: 10,0:05:35.58,0:05:37.04,dialog,,0,0,0,,Level 22?
+Dialogue: 10,0:05:37.42,0:05:40.19,dialog,,0,0,0,,Bukankah ini level petualang veteran?
+Dialogue: 10,0:05:40.53,0:05:42.93,dialog,,0,0,0,,He-Hebat sekali untuk usia segitu.
+Dialogue: 10,0:05:44.47,0:05:46.76,dialog,,0,0,0,,Apa?! MP-mu mencapai 90000?
+Dialogue: 10,0:05:47.96,0:05:49.87,dialog,,0,0,0,,Siapa sebenarnya gadis ini?
+Dialogue: 10,0:05:49.87,0:05:53.11,dialog,,0,0,0,,Mu-Mungkin tablet statusnya rusak.
+Dialogue: 10,0:05:53.11,0:05:55.98,dialog,,0,0,0,,Aku cuma pelancong biasa, kok.
+Dialogue: 10,0:05:55.98,0:05:58.47,dialog,,0,0,0,,O-Oh, benar juga.
+Dialogue: 10,0:05:58.47,0:06:01.64,dialog,,0,0,0,,Jika statusmu seperti ini,\Nkamu pasti bukan manusia.
+Dialogue: 10,0:06:02.90,0:06:04.09,dialog,,0,0,0,,Betul.
+Dialogue: 10,0:06:05.00,0:06:07.10,dialog,,0,0,0,,Katanya aku bukan manusia.
+Dialogue: 10,0:06:07.10,0:06:09.29,dialog,,0,0,0,,Sepertinya kamu bersih\Ndari catatan kriminal.
+Dialogue: 10,0:06:09.29,0:06:12.42,dialog,,0,0,0,,Kamu boleh masuk\Nsetelah membayar tarif gerbang 200 shil.
+Dialogue: 10,0:06:12.42,0:06:13.58,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:06:14.82,0:06:18.40,dialog,,0,0,0,,Apa kamu akan terus bepergian?
+Dialogue: 10,0:06:19.53,0:06:22.00,dialog,,0,0,0,,Ya, begitulah rencanaku.
+Dialogue: 10,0:06:22.00,0:06:26.20,dialog,,0,0,0,,Kalau begitu, sebaiknya kamu\Nmendaftar ke Serikat Petualang.
+Dialogue: 10,0:06:26.20,0:06:27.62,dialog,,0,0,0,,Petualang?
+Dialogue: 10,0:06:28.38,0:06:32.25,dialog,,0,0,0,,Bukankah itu tempatnya\Norang-orang berotot kekar?
+Dialogue: 10,0:06:33.73,0:06:36.96,dialog,,0,0,0,,Belakangan ini ada banyak\Nanggota perempuan sepertimu.
+Dialogue: 10,0:06:36.96,0:06:40.07,dialog,,0,0,0,,Kartu petualang bisa menjadi tanda pengenal,
+Dialogue: 10,0:06:40.07,0:06:42.98,dialog,,0,0,0,,jadi tidak ada ruginya mendaftar.
+Dialogue: 10,0:06:42.98,0:06:46.29,dialog,,0,0,0,,Kalau kesulitan uang,\Nkamu juga bisa cari kerja di sana.
+Dialogue: 10,0:06:46.29,0:06:47.51,dialog,,0,0,0,,Oh.
+Dialogue: 10,0:06:47.51,0:06:50.56,dialog,,0,0,0,,Dan yang paling penting,\Nurusan pajak jadi lebih mudah.
+Dialogue: 10,0:06:50.56,0:06:53.71,dialog,,0,0,0,,Pajak itu masalah paling\Nmerepotkan saat bepergian,
+Dialogue: 10,0:06:53.71,0:06:55.53,dialog,,0,0,0,,tapi kalau jadi anggota serikat,
+Dialogue: 10,0:06:55.53,0:06:58.49,dialog,,0,0,0,,kamu bisa bayar pajak\Nlewat pemotongan imbalan.
+Dialogue: 10,0:06:58.49,0:07:01.09,dialog,,0,0,0,,Kamu tidak perlu repot-repot\Nmemeriksa sistem pajak tiap kota,
+Dialogue: 10,0:07:01.09,0:07:03.47,dialog,,0,0,0,,dan bebas dari rasa takut\Nditangkap karena lupa bayar.
+Dialogue: 10,0:07:03.47,0:07:05.40,dialog,,0,0,0,,Itu saja sudah cukup bermanfaat.
+Dialogue: 10,0:07:05.89,0:07:07.53,dialog,,0,0,0,,Be-Begitu, ya.
+Dialogue: 10,0:07:08.29,0:07:11.41,dialog,,0,0,0,,Kalau begitu, aku akan\Nke Serikat Petualang dulu.
+Dialogue: 10,0:07:11.98,0:07:14.11,dialog,,0,0,0,,Ya, itu keputusan yang tepat.
+Dialogue: 10,0:07:15.73,0:07:17.89,dialog,,0,0,0,,Aku jadi iri padanya.
+Dialogue: 10,0:07:18.56,0:07:20.73,dialog,,0,0,0,,Mulai sekarang, dia akan jadi petualang,
+Dialogue: 10,0:07:20.73,0:07:23.21,dialog,,0,0,0,,dan mengalami banyak hal menakjubkan.
+Dialogue: 10,0:07:26.04,0:07:27.59,dialog,,0,0,0,,Omong-omong.
+Dialogue: 10,0:07:27.59,0:07:30.58,dialog,,0,0,0,,Kamu sangat paham soal petualang, ya?
+Dialogue: 10,0:07:31.56,0:07:32.72,dialog,,0,0,0,,Begitulah.
+Dialogue: 10,0:07:32.72,0:07:36.19,dialog,,0,0,0,,Aku juga pernah jadi petualang,
+Dialogue: 10,0:07:36.84,0:07:39.10,dialog,,0,0,0,,tapi lututku kena panah.
+Dialogue: 10,0:07:41.11,0:07:42.32,dialog,,0,0,0,,Lutut?
+Dialogue: 10,0:07:43.78,0:07:45.03,dialog,,0,0,0,,Ada apa?
+Dialogue: 10,0:07:45.03,0:07:47.47,dialog,,0,0,0,,Ah, tidak. Bukan apa-apa.
+Dialogue: 10,0:07:50.69,0:07:51.84,dialog,,0,0,0,,Petit Heal!
+Dialogue: 10,0:07:58.60,0:07:59.98,dialog,,0,0,0,,A-Apa yang kamu lakukan?
+Dialogue: 10,0:08:00.75,0:08:01.87,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:08:01.87,0:08:06.33,dialog,,0,0,0,,Ah, tidak. Ini cuma sihir penyembuh kecil\Nsebagai balas budi atas informasimu.
+Dialogue: 10,0:08:06.33,0:08:08.49,dialog,,0,0,0,,E-Ehem!
+Dialogue: 10,0:08:08.49,0:08:12.04,dialog,,0,0,0,,Semoga lututmu lekas sembuh, Reinharte.
+Dialogue: 10,0:08:12.98,0:08:14.45,dialog,,0,0,0,,Terima kasih.
+Dialogue: 10,0:08:16.02,0:08:17.48,dialog,,0,0,0,,Kenapa dia tahu namaku?
+Dialogue: 10,0:08:18.00,0:08:20.35,dialog,,0,0,0,,Kalau begitu, aku masuk kota dulu.
+Dialogue: 10,0:08:20.76,0:08:22.81,dialog,,0,0,0,,Ah, silakan.
+Dialogue: 10,0:08:23.38,0:08:24.32,dialog,,0,0,0,,Selamat datang
+Dialogue: 10,0:08:25.56,0:08:27.38,dialog,,0,0,0,,di Kota Ifone.
+Dialogue: 10,0:08:27.38,0:08:29.47,dialog,,0,0,0,,Kota ini menyambutmu.
+Dialogue: 10,0:08:30.38,0:08:31.84,dialog,,0,0,0,,Terima kasih!
+Dialogue: 10,0:08:34.00,0:08:37.67,dialog,,0,0,0,,Kurasa ini terakhir kalinya\Naku melepas kepergian petualang.
+Dialogue: 10,0:08:38.18,0:08:40.29,dialog,,0,0,0,,Hei, Nak Rei!
+Dialogue: 10,0:08:40.82,0:08:43.04,dialog,,0,0,0,,Kau juga istirahatlah.
+Dialogue: 10,0:08:43.04,0:08:44.18,dialog,,0,0,0,,Baik.
+Dialogue: 10,0:08:44.93,0:08:50.13,dialog,,0,0,0,,Oh, iya.\NSepertinya tablet statusnya rusak.
+Dialogue: 10,0:08:50.13,0:08:52.80,dialog,,0,0,0,,Hmm? Apa sudah waktunya diganti?
+Dialogue: 10,0:08:52.80,0:08:55.71,dialog,,0,0,0,,Yah, benda beginian sih\Nbisa normal lagi kalau dipukul.
+Dialogue: 10,0:08:56.40,0:08:57.89,dialog,,0,0,0,,Kuharap lututku juga.
+Dialogue: 10,0:08:59.22,0:09:02.18,dialog,,0,0,0,,Sudahlah. Aku tak perlu berpikir\Nmacam-macam.
+Dialogue: 10,0:09:03.93,0:09:04.71,dialog,,0,0,0,,Loh?
+Dialogue: 10,0:09:05.53,0:09:07.80,dialog,,0,0,0,,Tablet ini tidak rusak, kok.
+Dialogue: 10,0:09:10.02,0:09:11.03,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:09:11.62,0:09:15.56,dialog,,0,0,0,,Semoga lututmu lekas sembuh, Reinharte.
+Dialogue: 10,0:09:19.96,0:09:21.21,dialog,,0,0,0,,Nak Rei?
+Dialogue: 10,0:09:24.82,0:09:26.11,dialog,,0,0,0,,Kakiku...
+Dialogue: 10,0:09:27.07,0:09:28.24,dialog,,0,0,0,,Tidak sakit...
+Dialogue: 10,0:09:29.26,0:09:31.29,dialog,,0,0,0,,Kakiku bisa bergerak normal.
+Dialogue: 10,0:09:41.87,0:09:44.09,dialog,,0,0,0,,Ah, begitu rupanya.
+Dialogue: 10,0:09:45.29,0:09:48.11,dialog,,0,0,0,,Ternyata duniaku seluas ini
+Dialogue: 10,0:09:48.64,0:09:51.80,dialog,,0,0,0,,dan anginnya terasa sesejuk ini.
+Dialogue: 10,0:09:54.24,0:09:58.99,dialog,,0,0,0,,Aku bisa pergi ke mana saja di dunia ini.
+Dialogue: 10,0:09:59.84,0:10:01.41,dialog,,0,0,0,,Lebih jauh lagi.
+Dialogue: 10,0:10:04.16,0:10:06.71,dialog,,0,0,0,,Bahkan sampai melewati cakrawala.
+Dialogue: 10,0:10:08.27,0:10:10.13,dialog,,0,0,0,,Hei, kenapa?
+Dialogue: 10,0:10:10.42,0:10:11.73,dialog,,0,0,0,,Apa lututmu sakit?
+Dialogue: 10,0:10:12.04,0:10:14.20,dialog,,0,0,0,,Tidak, bukan.
+Dialogue: 10,0:10:15.38,0:10:16.51,dialog,,0,0,0,,Aku sangat senang.
+Dialogue: 10,0:10:17.60,0:10:19.96,dialog,,0,0,0,,Kau benar-benar sudah bisa berjalan, ya.
+Dialogue: 10,0:10:20.53,0:10:22.53,dialog,,0,0,0,,Tapi, apa yang terjadi?
+Dialogue: 10,0:10:22.53,0:10:23.76,dialog,,0,0,0,,Aku tidak tahu.
+Dialogue: 10,0:10:24.69,0:10:28.29,dialog,,0,0,0,,Cuma ada gadis misterius\Nyang memberiku sihir penyembuh.
+Dialogue: 10,0:10:29.53,0:10:30.36,dialog,,0,0,0,,Pak Wol.
+Dialogue: 10,0:10:31.40,0:10:34.93,dialog,,0,0,0,,Apa aku bisa jadi petualang lagi?
+Dialogue: 10,0:10:35.91,0:10:39.91,dialog,,0,0,0,,Ya, tentu saja bisa!\NIni adalah mukjizat!
+Dialogue: 10,0:10:40.44,0:10:42.38,dialog,,0,0,0,,Dewa telah menyembuhkanmu!
+Dialogue: 10,0:10:45.69,0:10:48.22,dialog,,0,0,0,,Mungkin itu benar.
+Dialogue: 10,0:10:50.31,0:10:51.20,dialog,,0,0,0,,Terima kasih.
+Dialogue: 10,0:10:54.84,0:10:57.16,dialog,,0,0,0,,Ah, aku tadi panik.
+Dialogue: 10,0:10:57.16,0:10:59.87,dialog,,0,0,0,,Aku hanya bermaksud\Nmenggunakan sihir penyembuh,
+Dialogue: 10,0:10:59.87,0:11:03.02,dialog,,0,0,0,,tapi siapa sangka sihirnya\Nkelihatan semenyilaukan itu.
+Dialogue: 10,0:11:03.91,0:11:07.33,dialog,,0,0,0,,Bahkan masalah pribadi\Norang pun bisa diketahui.
+Dialogue: 10,0:11:07.33,0:11:09.31,dialog,,0,0,0,,Internet memang seram.
+Dialogue: 10,0:11:09.67,0:11:13.31,dialog,,0,0,0,,Tapi, untung saja aku sudah\Nmengumpulkan informasi dulu.
+Dialogue: 10,0:11:13.76,0:11:15.93,dialog,,0,0,0,,Saatnya cari jajanan yang sudah kutandai.
+Dialogue: 10,0:11:17.16,0:11:20.89,dialog - atas,,0,0,0,,Pai ipple khas kota ini.\NSeperti apa rasanya, ya?
+Dialogue: 10,0:11:24.33,0:11:26.92,dialog,,0,0,0,,Kota ini sudah tidak aman!\NAyo lari!
+Dialogue: 10,0:11:26.92,0:11:29.38,dialog,,0,0,0,,Ada bencana alam di Hutan Ipple!
+Dialogue: 10,0:11:32.18,0:11:33.46,dialog - atas,,0,0,0,,Ah, itu dia!
+Dialogue: 10,0:11:34.07,0:11:35.63,dialog,,0,0,0,,Pai ipple khas kota ini!
+Dialogue: 10,0:11:36.00,0:11:37.09,dialog,,0,0,0,,Beli satu!
+Dialogue: 10,0:11:37.09,0:11:39.02,dialog,,0,0,0,,Eh? Ah, iya.
+Dialogue: 10,0:11:39.02,0:11:42.36,dialog,,0,0,0,,Kamu tenang sekali\Ndi situasi kacau begini, Nona.
+Dialogue: 10,0:11:42.36,0:11:44.02,dialog,,0,0,0,,Yah, aku sudah terbiasa.
+Dialogue: 10,0:11:45.89,0:11:48.53,dialog,,0,0,0,,Ini pertama kalinya aku jajan.
+Dialogue: 10,0:11:49.00,0:11:50.98,dialog,,0,0,0,,Selamat makan!
+Dialogue: 10,0:11:51.33,0:11:53.94,dialog,,0,0,0,,Panas! Panas!
+Dialogue: 10,0:11:54.38,0:11:57.49,dialog,,0,0,0,,Sari buahnya menyebar di mulut.
+Dialogue: 10,0:11:57.49,0:12:01.07,dialog,,0,0,0,,Disertai rasa manis yang lembut\Ndan rasa asam yang menyegarkan.
+Dialogue: 10,0:12:01.51,0:12:03.79,dialog,,0,0,0,,Kulit luarnya begitu renyah.
+Dialogue: 10,0:12:04.42,0:12:08.25,dialog,,0,0,0,,Aroma mentega dan kayu manisnya\Nmenggelitik hidung.
+Dialogue: 10,0:12:10.13,0:12:11.84,dialog,,0,0,0,,Enak!
+Dialogue: 10,0:12:13.07,0:12:16.00,dialog,,0,0,0,,Di rumah, aku tidak pernah\Nmendapatkan makanan enak.
+Dialogue: 10,0:12:16.00,0:12:18.84,dialog,,0,0,0,,Aku pun tidak bisa jajan begini.
+Dialogue: 10,0:12:19.24,0:12:21.43,dialog,,0,0,0,,Bepergian itu asyik banget.
+Dialogue: 10,0:12:22.00,0:12:23.62,dialog,,0,0,0,,Setelah jajan,
+Dialogue: 10,0:12:23.62,0:12:27.00,dialog,,0,0,0,,uangku tinggal 100 shil,\Ntapi aku tidak menyesal...
+Dialogue: 10,0:12:27.58,0:12:30.76,dialog,,0,0,0,,Ga-Gawat!\NTidak cukup buat sewa penginapan!
+Dialogue: 10,0:12:31.02,0:12:33.40,dialog,,0,0,0,,Apa ada jalan pintas buat dapat uang, ya?
+Dialogue: 10,0:12:33.73,0:12:38.93,dialog,,0,0,0,,Trading forex? Mata uang kripto?\NJudi online?
+Dialogue: 10,0:12:38.93,0:12:43.33,dialog,,0,0,0,,Eh? Aku bisa dapat uang\Njika menekan ini sekarang?!
+Dialogue: 10,0:12:43.33,0:12:47.04,dialog,,0,0,0,,Kerja sampingan yang menghasilkan\Nsejuta sebulan tanpa keahlian, ya?
+Dialogue: 10,0:12:47.04,0:12:51.04,dialog,,0,0,0,,Jika modalnya hanya buku murah,\Nsepertinya ini menguntungkan.
+Dialogue: 10,0:12:53.80,0:12:57.84,dialog,,0,0,0,,Internet itu bisa bikin lupa waktu.
+Dialogue: 10,0:12:57.84,0:13:01.00,dialog,,0,0,0,,Pertama, aku harus menjual\Nmaterial yang kubawa seperlunya
+Dialogue: 10,0:13:01.00,0:13:03.05,dialog,,0,0,0,,dan mengumpulkan uang sewa penginapan.
+Dialogue: 10,0:13:03.49,0:13:07.07,dialog,,0,0,0,,Lalu, mungkin daftar jadi petualang juga.
+Dialogue: 10,0:13:10.80,0:13:13.77,dialog,,0,0,0,,Apa yang terjadi?!\NHutannya sampai berubah!
+Dialogue: 10,0:13:14.07,0:13:16.49,dialog,,0,0,0,,Reaksi mana dari Penguasa Hutan\Njuga tidak terdeteksi.
+Dialogue: 10,0:13:16.49,0:13:18.19,dialog,,0,0,0,,Monster di sana sudah diberantas.
+Dialogue: 10,0:13:18.19,0:13:20.69,dialog,,0,0,0,,- Jangan-jangan, Raja Iblis bangkit?!\N- A-Aku jadi enggan masuk.
+Dialogue: 10,0:13:20.69,0:13:22.91,dialog,,0,0,0,,Pokoknya, aku tidak boleh mencolok.
+Dialogue: 10,0:13:23.29,0:13:25.96,dialog,,0,0,0,,Lihat tongkat sihir itu.\NKelihatannya cukup bagus.
+Dialogue: 10,0:13:27.41,0:13:30.69,dialog - atas,,0,0,0,,Jangan sampai mencolok!\NJangan sampai mencolok!
+Dialogue: 10,0:13:30.69,0:13:33.04,dialog - atas,,0,0,0,,Hei, Nona Kecil,\Nkami tidak akan menyingkir dari...
+Dialogue: 10,0:13:33.04,0:13:35.09,dialog - atas,,0,0,0,,Woahhhh!
+Dialogue: 10,0:13:35.09,0:13:37.36,dialog - atas,,0,0,0,,Maaf! Kalian baik-baik saja?
+Dialogue: 10,0:13:37.36,0:13:39.42,dialog - atas,,0,0,0,,- Orang bahaya terdeteksi.\N- Orang bahaya terdeteksi.
+Dialogue: 10,0:13:39.82,0:13:42.43,dialog,,0,0,0,,Kalian sampai jatuh begitu.
+Dialogue: 10,0:13:42.69,0:13:44.91,dialog,,0,0,0,,Ti-Tidak, kami baik-baik saja.
+Dialogue: 10,0:13:44.91,0:13:46.68,dialog,,0,0,0,,Loketnya di belakang kami.
+Dialogue: 10,0:13:48.67,0:13:50.09,dialog,,0,0,0,,Terima kasih.
+Dialogue: 10,0:13:50.81,0:13:54.56,dialog,,0,0,0,,Aku tidak terlalu paham,\Ntapi mereka kelihatan ramah.
+Dialogue: 10,0:13:57.67,0:13:58.57,dialog,,0,0,0,,Permisi.
+Dialogue: 10,0:13:58.93,0:14:01.16,dialog,,0,0,0,,Aku ingin menukar material dengan uang.
+Dialogue: 10,0:14:01.16,0:14:02.57,dialog,,0,0,0,,Baik.
+Dialogue: 10,0:14:03.16,0:14:05.09,dialog,,0,0,0,,Orang bahaya terdeteksi.
+Dialogue: 10,0:14:05.09,0:14:08.84,dialog,,0,0,0,,Selain itu, aku juga ingin\Nmendaftar jadi petualang.
+Dialogue: 10,0:14:08.84,0:14:11.29,dialog,,0,0,0,,Eh? Kamu belum daftar?
+Dialogue: 10,0:14:11.29,0:14:12.58,dialog,,0,0,0,,Memang kenapa?
+Dialogue: 10,0:14:13.31,0:14:16.50,dialog,,0,0,0,,Meski belum jadi petualang,\Nkamu punya material sebanyak ini?
+Dialogue: 10,0:14:16.96,0:14:18.49,dialog,,0,0,0,,Eh? Ah, tidak.
+Dialogue: 10,0:14:18.49,0:14:21.76,dialog,,0,0,0,,Aku hanya hoki karena kebetulan\Nmenemukan banyak batu sihir.
+Dialogue: 10,0:14:21.76,0:14:23.20,dialog,,0,0,0,,Oh.
+Dialogue: 10,0:14:23.20,0:14:27.62,dialog,,0,0,0,,Untuk mendaftar, kamu harus mengikuti ujian.
+Dialogue: 10,0:14:27.62,0:14:28.51,dialog,,0,0,0,,Eh?!
+Dialogue: 10,0:14:28.51,0:14:30.73,dialog,,0,0,0,,Ujiannya mudah, jadi tenang saja.
+Dialogue: 10,0:14:30.73,0:14:31.97,dialog,,0,0,0,,Oh, begitu.
+Dialogue: 10,0:14:32.73,0:14:34.39,dialog,,0,0,0,,Boleh tahu namamu?
+Dialogue: 10,0:14:34.80,0:14:36.19,dialog,,0,0,0,,Lorna Hermit.
+Dialogue: 10,0:14:37.33,0:14:41.48,dialog,,0,0,0,,Kali ini, aku akan turun tangan\Nuntuk menjadi pengawas ujian.
+Dialogue: 10,0:14:42.11,0:14:45.24,dialog,,0,0,0,,Jika Anda jadi pengawas,\Npeserta selalu dinyatakan gagal
+Dialogue: 10,0:14:45.24,0:14:47.04,dialog,,0,0,0,,dan bahkan ada yang terluka.
+Dialogue: 10,0:14:47.04,0:14:48.12,dialog,,0,0,0,,Kenapa?
+Dialogue: 10,0:14:48.53,0:14:50.31,dialog,,0,0,0,,Mau komplain?
+Dialogue: 10,0:14:50.31,0:14:52.36,dialog,,0,0,0,,Ma-Maafkan saya.
+Dialogue: 10,0:14:52.82,0:14:54.29,dialog,,0,0,0,,Jadi...
+Dialogue: 10,0:14:54.67,0:14:58.87,dialog,,0,0,0,,Ada gadis bernama "Lorna Hermit"\Nyang mengikuti ujian kali ini, kan?
+Dialogue: 10,0:14:58.87,0:15:01.93,dialog,,0,0,0,,Sepertinya ada peserta\Nyang punya nama seperti itu.
+Dialogue: 10,0:15:02.58,0:15:03.62,dialog,,0,0,0,,Begitu rupanya.
+Dialogue: 10,0:15:05.76,0:15:07.09,dialog,,0,0,0,,Mohon tenang!
+Dialogue: 10,0:15:07.58,0:15:11.09,dialog,,0,0,0,,Nona Elmina Manaflame\Nsang Penyihir Api Pemusnah!
+Dialogue: 10,0:15:12.38,0:15:15.60,dialog,,0,0,0,,Jika ada gadis bernama "Lorna Hermit"\Nyang mendaftar ke serikat,
+Dialogue: 10,0:15:15.60,0:15:18.61,dialog,,0,0,0,,siksa dia dalam ujian dan gagalkan dia.
+Dialogue: 10,0:15:18.96,0:15:20.87,dialog,,0,0,0,,Aku nantikan kabar baik darimu.
+Dialogue: 10,0:15:20.87,0:15:22.36,dialog,,0,0,0,,Serahkan pada saya.
+Dialogue: 10,0:15:22.36,0:15:26.15,dialog,,0,0,0,,Saya bersumpah atas nama\Nahli sihir pribadi Gugglekars.
+Dialogue: 10,0:15:26.93,0:15:30.26,dialog,,0,0,0,,Saya akan menyiksanya begitu keras
+Dialogue: 10,0:15:30.26,0:15:32.83,dialog,,0,0,0,,sampai dia tidak ingin\Nmenjadi petualang lagi.
+Dialogue: 10,0:15:34.36,0:15:37.21,dialog,,0,0,0,,Aku tidak tahu masalahnya.
+Dialogue: 10,0:15:37.21,0:15:42.00,dialog,,0,0,0,,Mungkin dia diusir\Nkarena skill-nya terlalu lemah.
+Dialogue: 10,0:15:43.76,0:15:46.76,dialog,,0,0,0,,Aku kasihan padanya\Nkarena bukan orang elite.
+Dialogue: 10,0:15:47.78,0:15:51.00,dialog,,0,0,0,,Padahal kekuatan itu mutlak di dunia ini.
+Dialogue: 10,0:15:52.98,0:15:57.07,dialog,,0,0,0,,Jika punya kekuatan,\Nkita bisa mendapatkan apa pun.
+Dialogue: 10,0:15:57.73,0:15:59.27,dialog,,0,0,0,,Kamu hebat, Elmina!
+Dialogue: 10,0:15:59.71,0:16:03.86,dialog,,0,0,0,,Kamu membangkitkan skill rank A,\Nyang paling hebat di antara rank lain!
+Dialogue: 10,0:16:04.36,0:16:08.15,dialog,,0,0,0,,Dia adalah Elmina Manaflame,\Norang yang memiliki skill rank A.
+Dialogue: 10,0:16:08.49,0:16:11.53,dialog,,0,0,0,,Tidak ada orang yang bisa\Nmenandingi Nona Elmina!
+Dialogue: 10,0:16:13.67,0:16:19.44,dialog,,0,0,0,,Aku menunjukmu, Elmina Manaflame,\Nsebagai ahli sihir pribadi Gugglekars.
+Dialogue: 10,0:16:21.13,0:16:24.00,dialog,,0,0,0,,Astaga, dunia ini terlalu mudah.
+Dialogue: 10,0:16:24.80,0:16:29.36,dialog,,0,0,0,,Hanya dengan skill rank A,\Naku bisa menempuh jalur elite.
+Dialogue: 10,0:16:32.11,0:16:33.14,dialog,,0,0,0,,Meski begitu,
+Dialogue: 10,0:16:33.67,0:16:38.02,dialog,,0,0,0,,aku belum puas dengan jabatan\Nketua serikat di tempat terpencil ini.
+Dialogue: 10,0:16:38.02,0:16:40.02,dialog,,0,0,0,,Aku akan mendekati keluarga Gugglekars,
+Dialogue: 10,0:16:40.02,0:16:43.15,dialog,,0,0,0,,dan naik tingkat pelan-pelan\Nsampai jadi bangsawan besar.
+Dialogue: 10,0:16:43.62,0:16:44.94,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:16:45.29,0:16:49.04,dialog,,0,0,0,,Kehidupan superelite Elmina Manaflame
+Dialogue: 10,0:16:49.04,0:16:50.91,dialog,,0,0,0,,akan dimulai dari sini!
+Dialogue: 10,0:16:53.82,0:16:54.80,dialog,,0,0,0,,Oke.
+Dialogue: 10,0:16:56.09,0:16:58.73,dialog,,0,0,0,,Cepat suruh para pesertanya ke sini.
+Dialogue: 10,0:16:58.73,0:17:01.76,dialog,,0,0,0,,Apa kamu mau membuang waktu elite-ku ini?
+Dialogue: 10,0:17:01.76,0:17:03.67,dialog,,0,0,0,,Ba-Baik! Segera!
+Dialogue: 10,0:17:06.22,0:17:08.58,dialog,,0,0,0,,Tumben banyak orang.
+Dialogue: 10,0:17:08.58,0:17:13.82,dialog,,0,0,0,,Mungkin karena sedang ada tren\N"pengin kaya, dungeon solusinya".
+Dialogue: 10,0:17:14.38,0:17:15.76,dialog,,0,0,0,,Duh, merepotkan.
+Dialogue: 10,0:17:17.47,0:17:19.23,dialog,,0,0,0,,Mana Search!
+Dialogue: 10,0:17:19.64,0:17:23.65,dialog,,0,0,0,,Tidak lulus. Tidak lulus.\NDia juga tidak lulus.
+Dialogue: 10,0:17:24.16,0:17:27.07,dialog,,0,0,0,,Mereka semua bukan orang elite.
+Dialogue: 10,0:17:27.51,0:17:30.27,dialog,,0,0,0,,Aku tidak tahu siapa Lorna Hermit,
+Dialogue: 10,0:17:30.27,0:17:33.57,dialog,,0,0,0,,tapi sepertinya tidak ada\Npemilik skill dengan rank tinggi.
+Dialogue: 10,0:17:34.00,0:17:37.49,dialog,,0,0,0,,Aku tidak mau repot,\Njadi semuanya kugagalkan saja.
+Dialogue: 10,0:17:39.58,0:17:41.38,dialog,,0,0,0,,Aku gugup banget.
+Dialogue: 10,0:17:45.11,0:17:48.02,dialog - atas,,0,0,0,,Eh, apa itu? Raja Iblis?
+Dialogue: 10,0:17:48.02,0:17:51.47,dialog - atas,,0,0,0,,Ti-Tidak.\NMana Search-ku pasti bermasalah.
+Dialogue: 10,0:17:51.47,0:17:54.14,dialog,,0,0,0,,Tidak mungkin ada manusia\Nyang punya mana sebanyak itu.
+Dialogue: 10,0:17:55.80,0:17:58.09,dialog,,0,0,0,,Oh, rusak?
+Dialogue: 10,0:17:58.09,0:18:02.04,dialog,,0,0,0,,Padahal itu bola kristal pengukur MP\Nyang berkualitas tinggi.
+Dialogue: 10,0:18:02.98,0:18:04.23,dialog,,0,0,0,,Nona Elmina?
+Dialogue: 10,0:18:04.60,0:18:06.27,dialog,,0,0,0,,Ada apa?
+Dialogue: 10,0:18:09.56,0:18:11.02,dialog,,0,0,0,,Tunggu, tunggu, tunggu!
+Dialogue: 10,0:18:11.02,0:18:12.78,dialog,,0,0,0,,Aku tidak tahu soal ini!\NAneh banget!
+Dialogue: 10,0:18:13.18,0:18:19.04,dialog,,0,0,0,,Secara teori, bola kristalnya bisa\Nmengukur MP orang hingga 999!
+Dialogue: 10,0:18:19.04,0:18:21.25,dialog,,0,0,0,,Dan itu hancur tanpa disentuh?!
+Dialogue: 10,0:18:21.91,0:18:25.60,dialog,,0,0,0,,Jangan-jangan, dia Lorna Hermit?
+Dialogue: 10,0:18:26.42,0:18:27.82,dialog,,0,0,0,,Kuharap bukan.
+Dialogue: 10,0:18:28.25,0:18:30.30,dialog,,0,0,0,,Masa mereka mengusir orang sehebat itu?
+Dialogue: 10,0:18:30.30,0:18:32.13,dialog,,0,0,0,,Itu tidak masuk akal.
+Dialogue: 10,0:18:33.11,0:18:35.76,dialog,,0,0,0,,Kumohon!\NKuharap bukan dia!
+Dialogue: 10,0:18:36.78,0:18:39.78,dialog,,0,0,0,,A-Aku Lorna Hermichu!
+Dialogue: 10,0:18:39.78,0:18:43.10,dialog,,0,0,0,,Ah, sialan!
+Dialogue: 10,0:18:43.51,0:18:45.98,dialog,,0,0,0,,Tidak, tidak, tidak! Ini aneh banget!
+Dialogue: 10,0:18:45.98,0:18:48.13,dialog,,0,0,0,,Kenapa monster sekuat ini malah diusir?!
+Dialogue: 10,0:18:48.13,0:18:49.07,dialog,,0,0,0,,Nona Elmina?
+Dialogue: 10,0:18:49.07,0:18:51.48,dialog,,0,0,0,,Mereka menganggapnya sampah\Nyang punya skill lemah?!
+Dialogue: 10,0:18:51.87,0:18:54.40,dialog,,0,0,0,,Apa mereka bodoh?!\NApa mereka rabun?!
+Dialogue: 10,0:18:54.40,0:18:57.60,dialog,,0,0,0,,Aku disuruh menggagalkan orang\Nyang mirip raja iblis ini?
+Dialogue: 10,0:18:57.60,0:19:02.22,dialog,,0,0,0,,Dan menyiksanya sampai\Ndia tidak ingin jadi petualang lagi?
+Dialogue: 10,0:19:02.22,0:19:05.18,dialog,,0,0,0,,Bagaimana caranya?\NHei, bagaimana caranya?!
+Dialogue: 10,0:19:05.71,0:19:09.20,dialog,,0,0,0,,Tenang dulu, Elmina.\NPasti masih ada cara.
+Dialogue: 10,0:19:09.20,0:19:14.26,dialog,,0,0,0,,Benar. Aku harus cari alasan\Nuntuk membuatnya pergi dulu.
+Dialogue: 10,0:19:14.58,0:19:18.04,dialog,,0,0,0,,Namamu Lorna, kan?\NKamu dinyatakan gagal.
+Dialogue: 10,0:19:18.04,0:19:19.13,dialog,,0,0,0,,- Eh?\N- Eh?
+Dialogue: 10,0:19:19.13,0:19:21.64,dialog,,0,0,0,,Beliau adalah Elmina Manaflame,
+Dialogue: 10,0:19:21.64,0:19:24.58,dialog,,0,0,0,,Penyihir Api Pemusnah\Nyang memiliki skill rank A.
+Dialogue: 10,0:19:25.02,0:19:27.13,dialog,,0,0,0,,Jika ada orang bodoh\Nyang merusak suasana hatinya,
+Dialogue: 10,0:19:27.13,0:19:29.29,dialog,,0,0,0,,maka orang itu tidak dibutuhkan.
+Dialogue: 10,0:19:29.29,0:19:32.04,dialog,,0,0,0,,Itulah yang selalu dikatakan Nona Elmina.
+Dialogue: 10,0:19:32.42,0:19:33.69,dialog,,0,0,0,,Ti-Tidak mungkin.
+Dialogue: 10,0:19:34.27,0:19:35.96,dialog,,0,0,0,,Hentikan! Hentikan! Hentikan!
+Dialogue: 10,0:19:35.96,0:19:38.16,dialog,,0,0,0,,Jangan bikin dia marah padaku!
+Dialogue: 10,0:19:38.60,0:19:42.82,dialog,,0,0,0,,Dari awal, level kita sudah berbeda.
+Dialogue: 10,0:19:42.82,0:19:46.66,dialog,,0,0,0,,Lagian, kenapa dia ingin jadi petualang?
+Dialogue: 10,0:19:46.66,0:19:49.62,dialog,,0,0,0,,- Eh? Mereka semua terlalu lemah\N- Yah, kalau dia gemetaran begitu,
+Dialogue: 10,0:19:49.62,0:19:52.36,dialog,,0,0,0,,- dan tidak menyadari kekuatannya?\N- wajar saja kalau dia gagal.
+Dialogue: 10,0:19:53.51,0:19:56.01,dialog,,0,0,0,,Dia marah?!\NKalau begini terus,
+Dialogue: 10,0:19:56.80,0:19:58.68,dialog,,0,0,0,,kami semua bisa dibunuh.
+Dialogue: 10,0:19:59.04,0:20:02.22,dialog,,0,0,0,,Hei, kalian!\NMinta maaf pada Lorna!
+Dialogue: 10,0:20:02.22,0:20:03.42,dialog,,0,0,0,,Eh?!
+Dialogue: 10,0:20:03.42,0:20:06.42,dialog,,0,0,0,,Na-Namun, bukankah Anda selalu\Nmenggagalkan orang yang tidak sopan?
+Dialogue: 10,0:20:06.52,0:20:10.18,dialog,,0,0,0,,Ujian harus dilakukan dengan adil!
+Dialogue: 10,0:20:10.18,0:20:11.31,dialog,,0,0,0,,Eh?!
+Dialogue: 10,0:20:11.31,0:20:15.24,dialog,,0,0,0,,Maafkan kami, Lorna.\NSilakan duduk di sini.
+Dialogue: 10,0:20:15.24,0:20:17.58,dialog,,0,0,0,,Ah, terima kasih.
+Dialogue: 10,0:20:18.78,0:20:20.96,dialog,,0,0,0,,Lambang itu...
+Dialogue: 10,0:20:22.64,0:20:25.76,dialog,,0,0,0,,Itu lambang kehormatan\Nkeluarga Gugglekars, kan?
+Dialogue: 10,0:20:25.76,0:20:28.60,dialog,,0,0,0,,Aku sudah dengar kabarnya,\Ntapi dia berhasil di usia segitu?
+Dialogue: 10,0:20:28.60,0:20:31.38,dialog,,0,0,0,,Jika keluarga itu marah,\Nnyawa pun bisa melayang.
+Dialogue: 10,0:20:33.44,0:20:34.75,dialog,,0,0,0,,Nona Elmina?!
+Dialogue: 10,0:20:34.75,0:20:36.56,dialog,,0,0,0,,A-Apa yang Anda lakukan?!
+Dialogue: 10,0:20:36.56,0:20:39.76,dialog,,0,0,0,,Sepertinya ada kotoran di bajuku.
+Dialogue: 10,0:20:40.53,0:20:42.64,dialog,,0,0,0,,Lorna Hermit sudah diusir.
+Dialogue: 10,0:20:42.64,0:20:46.09,dialog,,0,0,0,,Artinya, dia memusuhi\Nkeluarga Gugglekars, kan?
+Dialogue: 10,0:20:46.09,0:20:50.23,dialog,,0,0,0,,Dia bisa saja memusuhiku juga\Nkarena aku ahli sihir mereka.
+Dialogue: 10,0:20:50.67,0:20:56.40,dialog,,0,0,0,,Itu lambang Gugglekars\Nyang selalu Anda banggakan.
+Dialogue: 10,0:20:56.40,0:20:57.71,dialog,,0,0,0,,Ah, ternyata benar.
+Dialogue: 10,0:20:59.22,0:21:02.47,dialog,,0,0,0,,Oh? Kamu musuhku, ya?
+Dialogue: 10,0:21:02.47,0:21:04.28,dialog,,0,0,0,,Matilah!
+Dialogue: 10,0:21:04.28,0:21:07.11,dialog,,0,0,0,,Hancurlah, Gugglekars!
+Dialogue: 10,0:21:09.91,0:21:13.09,dialog,,0,0,0,,A-Apa itu tidak masalah?
+Dialogue: 10,0:21:13.89,0:21:15.96,dialog,,0,0,0,,Kenapa jadi begini?
+Dialogue: 10,0:21:15.96,0:21:18.93,dialog,,0,0,0,,Seharusnya aku sedang\Nmenjalani hidup di jalur elite.
+Dialogue: 10,0:21:19.29,0:21:21.78,dialog,,0,0,0,,Jika aku sembarangan\Nmenggagalkan Lorna Hermit,
+Dialogue: 10,0:21:21.78,0:21:23.33,dialog,,0,0,0,,aku akan dibunuh olehnya.
+Dialogue: 10,0:21:23.76,0:21:27.71,dialog,,0,0,0,,Tapi jika aku meloloskannya,\Nberarti aku mengkhianati Gugglekars,
+Dialogue: 10,0:21:27.71,0:21:29.93,dialog,,0,0,0,,dan aku akan disingkirkan.
+Dialogue: 10,0:21:31.02,0:21:32.35,dialog,,0,0,0,,Tidak mungkin!
+Dialogue: 10,0:21:32.89,0:21:35.53,dialog,,0,0,0,,Aku akan menjalani kehidupan elite!
+Dialogue: 10,0:21:35.53,0:21:37.96,dialog,,0,0,0,,Aku tidak boleh berakhir di sini!
+Dialogue: 10,0:21:37.96,0:21:41.04,dialog,,0,0,0,,Aku harus bisa menggagalkan Lorna Hermit
+Dialogue: 10,0:21:41.04,0:21:43.69,dialog,,0,0,0,,dan membuatnya tidak berani ikut ujian lagi.
+Dialogue: 10,0:21:44.36,0:21:45.95,dialog,,0,0,0,,Untuk itu...
+Dialogue: 10,0:21:47.13,0:21:49.45,dialog,,0,0,0,,Kita harus menggunakan cara itu.
+Dialogue: 10,0:21:51.69,0:21:55.96,dialog,,0,0,0,,Ujiannya akan diadakan\Ndi Kuil Bawah Tanah Senjakala.
+Dialogue: 10,0:21:55.96,0:21:58.09,dialog,,0,0,0,,Wah, dungeon!
+Dialogue: 10,0:21:58.73,0:22:02.73,dialog,,0,0,0,,Gembiralah selagi bisa, Lorna Hermit.
+Dialogue: 10,0:22:03.64,0:22:08.91,dialog,,0,0,0,,Mulai sekarang,\Nkamu akan masuk ke perangkapku.

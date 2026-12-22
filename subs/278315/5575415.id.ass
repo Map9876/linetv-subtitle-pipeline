@@ -1,0 +1,403 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 3840
+PlayResY: 2160
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,200,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,10,3,2,192,192,130,1
+Style: dialog - atas,Noto Sans,200,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,10,3,8,192,192,130,1
+Style: tanda,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0,0,0,1
+Style: judul ep,Noto Sans,140,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,0,1
+Style: judul main,Noto Sans,200,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:04:10.87,0:04:12.94,judul main,,0,0,0,,{\fad(225,0)\an5\blur\pos(1920,452)}Didihkan Saja Lever {\c&H000301&}si {\c&HFFFFFF&}Babi
+Dialogue: 0,0:15:16.56,0:15:19.56,judul ep,,0,0,0,,{\an5\fs160\frz339\pos(1898.667,1016.953)}Ungkapkanlah Perasaanmu dengan Jujur
+Dialogue: 10,0:00:08.32,0:00:10.11,dialog,,0,0,0,,Ikut bersama ke ibu kota kerajaan?
+Dialogue: 10,0:00:10.11,0:00:11.57,dialog,,0,0,0,,Apa maksudmu?
+Dialogue: 10,0:00:11.57,0:00:16.24,dialog,,0,0,0,,Kemampuan berpedangmu dan rekam jejakmu\Ndengan pemburu Yethma.
+Dialogue: 10,0:00:16.24,0:00:18.33,dialog,,0,0,0,,Untuk bisa ke ibu kota kerajaan\Ndengan selamat,
+Dialogue: 10,0:00:18.33,0:00:21.04,dialog,,0,0,0,,kurasa sosokmu sangat diperlukan.
+Dialogue: 10,0:00:21.04,0:00:22.17,dialog,,0,0,0,,Karena itu, kumohon.
+Dialogue: 10,0:00:22.17,0:00:24.07,dialog,,0,0,0,,Temani kami sebagai pendamping.
+Dialogue: 10,0:00:24.07,0:00:26.71,dialog,,0,0,0,,Kak Babi, ini berbeda\Ndengan yang dijanjikan!
+Dialogue: 10,0:00:27.12,0:00:31.30,dialog,,0,0,0,,Maaf, tanpa Naut pun,\Naku akan baik-baik saja.
+Dialogue: 10,0:00:31.30,0:00:33.16,dialog,,0,0,0,,Soalnya ada Kak Babi.
+Dialogue: 10,0:00:33.16,0:00:34.88,dialog,,0,0,0,,Apa menurutmu begitu?
+Dialogue: 10,0:00:34.88,0:00:37.60,dialog,,0,0,0,,Saat jadi sasaran di Kiltyrin itu\Nmasih bisa dihadapi.
+Dialogue: 10,0:00:37.60,0:00:39.89,dialog,,0,0,0,,Apalagi pria itu kakinya tidak bagus.
+Dialogue: 10,0:00:39.89,0:00:42.66,dialog,,0,0,0,,Kemampuan bertarungnya pun biasa saja.
+Dialogue: 10,0:00:42.66,0:00:45.57,dialog,,0,0,0,,Meski begitu,\Ntetap saja kita kewalahan, 'kan?
+Dialogue: 10,0:00:45.57,0:00:47.94,dialog,,0,0,0,,Namun, Ceres...
+Dialogue: 10,0:00:48.74,0:00:52.53,dialog,,0,0,0,,Ceres, apa kau bisa menyampaikan\Nperasaanmu dengan jujur?
+Dialogue: 10,0:00:52.53,0:00:55.00,dialog,,0,0,0,,Kalau kau tidak ungkapkan,\NNaut akan pergi, lo.
+Dialogue: 10,0:00:55.00,0:00:56.32,dialog,,0,0,0,,Tapi...
+Dialogue: 10,0:00:56.32,0:00:58.31,dialog,,0,0,0,,Apa maksudnya, Ceres?
+Dialogue: 10,0:01:00.18,0:01:02.48,dialog,,0,0,0,,Maaf, aku...
+Dialogue: 10,0:01:03.09,0:01:05.38,dialog,,0,0,0,,tidak ingin kamu pergi.
+Dialogue: 10,0:01:06.29,0:01:07.88,dialog,,0,0,0,,Soalnya aku...
+Dialogue: 10,0:01:09.57,0:01:10.67,dialog,,0,0,0,,menyukaimu.
+Dialogue: 10,0:01:12.77,0:01:19.62,dialog,,0,0,0,,Aku tahu diriku tidak pantas\Ndan bahkan kamu juga tidak melirikku.
+Dialogue: 10,0:01:20.08,0:01:24.19,dialog,,0,0,0,,Namun, saat berpikir\Nkita tidak akan bertemu lagi...
+Dialogue: 10,0:01:25.52,0:01:26.74,dialog,,0,0,0,,Tenang saja.
+Dialogue: 10,0:01:27.30,0:01:30.79,dialog,,0,0,0,,Naut akan pulang ke desa ini\Nsebelum memasuki ibu kota kerajaan.
+Dialogue: 10,0:01:30.79,0:01:33.28,dialog,,0,0,0,,Yang pergi bersama Jess hanyalah aku.
+Dialogue: 10,0:01:35.06,0:01:37.83,dialog,,0,0,0,,Apa kamu bisa berjanji padaku?
+Dialogue: 10,0:01:37.83,0:01:43.04,dialog,,0,0,0,,Tentu, soalnya Naut harus jadi Chabirone-mu\Nsaat kau berusia 16 tahun.
+Dialogue: 10,0:01:44.00,0:01:45.25,dialog,,0,0,0,,Kalau begitu...
+Dialogue: 10,0:01:45.25,0:01:48.58,dialog,,0,0,0,,Begitulah, Jess. Bagaimana?
+Dialogue: 10,0:01:49.57,0:01:53.63,dialog,,0,0,0,,Selama menurut Kak Babi diperlukan,
+Dialogue: 10,0:01:54.24,0:01:57.39,dialog,,0,0,0,,aku juga ingin Naut menemaniku pergi.
+Dialogue: 10,0:01:57.39,0:02:00.56,dialog,,0,0,0,,Jadi, Naut, sekarang tinggal keputusanmu.
+Dialogue: 10,0:02:05.35,0:02:08.02,dialog,,0,0,0,,Apa tidak masalah jika Jess dibunuh\Noleh pemburu Yethma?
+Dialogue: 10,0:02:08.53,0:02:12.79,dialog,,0,0,0,,Lalu kau akan membuat pedang baru\Ndengan tulang Jess?
+Dialogue: 10,0:02:13.20,0:02:14.24,dialog,,0,0,0,,Kau...!
+Dialogue: 10,0:02:14.24,0:02:16.24,dialog,,0,0,0,,Lakukanlah apa yang telah kau putuskan.
+Dialogue: 10,0:02:19.36,0:02:22.12,dialog,,0,0,0,,Aku mohon, bantulah Jess.
+Dialogue: 10,0:02:33.09,0:02:34.28,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:02:36.18,0:02:38.71,dialog,,0,0,0,,Kau jangan menyesal, Babi.
+Dialogue: 10,0:02:49.48,0:02:54.95,dialog,,0,0,0,,Apa pun yang terjadi, tetaplah tersenyum♪
+Dialogue: 10,0:02:55.07,0:03:00.66,dialog,,0,0,0,,Oh, wahai cermin,\Napakah aku bisa tersenyum dengan benar?♪
+Dialogue: 10,0:03:00.78,0:03:06.75,dialog,,0,0,0,,Dahulu ada pepatah♪
+Dialogue: 10,0:03:06.87,0:03:12.55,dialog,,0,0,0,,di mana aku terlalu patuh\Nseperti orang bodoh♪
+Dialogue: 10,0:03:12.67,0:03:15.39,dialog,,0,0,0,,Ingin merasa dibutuhkan♪
+Dialogue: 10,0:03:15.51,0:03:18.35,dialog,,0,0,0,,Tertawa demi orang lain♪
+Dialogue: 10,0:03:18.47,0:03:27.69,dialog,,0,0,0,,Selamat tinggal pada topeng\Nyang selalu kupercaya♪
+Dialogue: 10,0:03:27.81,0:03:33.40,dialog,,0,0,0,,Jangan mencari alasan\Nhanya untuk tertawa!♪
+Dialogue: 10,0:03:33.52,0:03:39.24,dialog,,0,0,0,,Karena itu terjadi\Nsecara alami bagai menguap♪
+Dialogue: 10,0:03:39.36,0:03:44.96,dialog,,0,0,0,,Waktu telah berlalu bagai panjatkan doa♪
+Dialogue: 10,0:03:45.08,0:03:51.05,dialog,,0,0,0,,Dua takdir telah memberitahuku jawabannya♪
+Dialogue: 10,0:03:51.17,0:03:55.67,dialog,,0,0,0,,Akhirnya bisa bertemu♪
+Dialogue: 10,0:03:58.09,0:04:03.81,dialog,,0,0,0,,Alasan aku bisa tertawa♪
+Dialogue: 10,0:04:03.81,0:04:10.80,dialog,,0,0,0,,adalah karena dirimu seorang♪
+Dialogue: 10,0:04:15.65,0:04:16.53,dialog,,0,0,0,,Eng...
+Dialogue: 10,0:04:18.96,0:04:21.38,dialog,,0,0,0,,Jangan khawatir, aku akan segera kembali.
+Dialogue: 10,0:04:23.08,0:04:23.86,dialog,,0,0,0,,Aku pergi dulu.
+Dialogue: 10,0:04:31.14,0:04:33.75,dialog,,0,0,0,,Aku pasti akan mengembalikan Naut.
+Dialogue: 10,0:04:34.39,0:04:35.88,dialog,,0,0,0,,Terima kasih bantuannya.
+Dialogue: 10,0:04:38.08,0:04:39.08,dialog,,0,0,0,,Ceres.
+Dialogue: 10,0:04:39.49,0:04:42.05,dialog,,0,0,0,,Terima kasih sudah banyak membantu.\NJaga diri, ya.
+Dialogue: 10,0:04:43.65,0:04:46.05,dialog,,0,0,0,,Semoga keinginan Kak Babi juga\Nbisa terkabul.
+Dialogue: 10,0:04:54.58,0:04:55.96,dialog,,0,0,0,,Tidak bisa dimaafkan.
+Dialogue: 10,0:04:59.96,0:05:06.10,dialog,,0,0,0,,Maaf, Rossi, rasanya geli.
+Dialogue: 10,0:05:08.22,0:05:09.10,dialog,,0,0,0,,Kak Babi?
+Dialogue: 10,0:05:21.22,0:05:22.23,dialog,,0,0,0,,Rossi!
+Dialogue: 10,0:05:23.27,0:05:25.25,dialog,,0,0,0,,Jangan menggodanya.
+Dialogue: 10,0:05:44.00,0:05:45.76,dialog,,0,0,0,,Omong-omong, Naut...
+Dialogue: 10,0:05:45.76,0:05:47.89,dialog,,0,0,0,,Butuh berapa lama\Nsampai ke ibu kota kerajaan?
+Dialogue: 10,0:05:47.89,0:05:49.21,dialog,,0,0,0,,Apa-apaan kau ini?
+Dialogue: 10,0:05:49.21,0:05:51.99,dialog,,0,0,0,,Melakukan perjalanan tanpa tahu apa-apa?
+Dialogue: 10,0:05:54.52,0:05:58.02,dialog,,0,0,0,,Kalau tidak ada hambatan, seharusnya akan\Nsampai di ibu kota kerajaan dalam lima hari.
+Dialogue: 10,0:05:58.02,0:05:59.14,dialog,,0,0,0,,Lima hari, ya?
+Dialogue: 10,0:05:59.14,0:06:02.36,dialog,,0,0,0,,Dengan mengikuti jalan ini,\Nsore nanti akan sampai di "lembah minyak".
+Dialogue: 10,0:06:02.36,0:06:04.57,dialog,,0,0,0,,Setelah menyeberang itu,\Nnanti tiba di Munires.
+Dialogue: 10,0:06:04.57,0:06:06.49,dialog,,0,0,0,,Malam ini kita akan menginap di sana.
+Dialogue: 10,0:06:08.91,0:06:12.87,dialog,,0,0,0,,Kemudian kita akan ke "Tanah Berbatu",\Ndan berkemah di sana.
+Dialogue: 10,0:06:12.87,0:06:16.00,dialog,,0,0,0,,Lalu lanjut lagi\Ndan akan terlihat ibu kota kerajaan.
+Dialogue: 10,0:06:16.00,0:06:19.25,dialog,,0,0,0,,Yang menyusahkan adalah hutan jarum\Nyang mengelilingi ibu kota.
+Dialogue: 10,0:06:20.00,0:06:23.80,dialog,,0,0,0,,Kita harus melewati tempat itu\Ndi mana itu adalah sarang pemburu Yethma,
+Dialogue: 10,0:06:23.80,0:06:25.80,dialog,,0,0,0,,atau kita tak akan bisa ke ibu kota kerajaan.
+Dialogue: 10,0:06:27.40,0:06:29.24,dialog,,0,0,0,,Hutan jarum, ya?
+Dialogue: 10,0:06:36.89,0:06:39.67,dialog,,0,0,0,,Hei, Jess. Apa yang kau lakukan?
+Dialogue: 10,0:06:39.67,0:06:45.40,dialog,,0,0,0,,Ya, rasanya aku melihat "kupu-kupu abadi"\Ndan mencoba menangkapnya.
+Dialogue: 10,0:06:45.40,0:06:46.61,dialog,,0,0,0,,Apa itu?
+Dialogue: 10,0:06:46.61,0:06:51.41,dialog,,0,0,0,,Itu adalah kupu-kupu kecil dan cantik\Nyang bersinar hijau.
+Dialogue: 10,0:06:51.41,0:06:52.95,dialog,,0,0,0,,Menurut legenda,
+Dialogue: 10,0:06:52.95,0:06:56.69,dialog,,0,0,0,,kalau bisa menangkapnya\Nakan dapat kebahagiaan abadi.
+Dialogue: 10,0:06:56.69,0:06:59.29,dialog,,0,0,0,,Jangan tertipu oleh legenda konyol.
+Dialogue: 10,0:06:59.67,0:07:02.45,dialog,,0,0,0,,Aku ada kenalan yang pernah menangkapnya,
+Dialogue: 10,0:07:02.45,0:07:04.88,dialog,,0,0,0,,tapi dia sama sekali tidak bahagia.
+Dialogue: 10,0:07:04.88,0:07:08.90,dialog,,0,0,0,,Kenapa kau bisa tahu\Nkalau dia tidak bahagia?
+Dialogue: 10,0:07:13.17,0:07:15.22,dialog,,0,0,0,,Entahlah. Ayo berangkat!
+Dialogue: 10,0:07:15.59,0:07:16.40,dialog,,0,0,0,,Rossi.
+Dialogue: 10,0:07:21.94,0:07:23.99,dialog,,0,0,0,,Mengenai tempat ini,
+Dialogue: 10,0:07:23.99,0:07:28.28,dialog,,0,0,0,,saat abad kegelapan, ribuan orang mati\Ndan darahnya menodai lembah tersebut.
+Dialogue: 10,0:07:28.28,0:07:31.32,dialog,,0,0,0,,Membuatnya terlihat seperti\Nminyak yang mengalir.
+Dialogue: 10,0:07:31.32,0:07:34.44,dialog,,0,0,0,,Makanya disebut sebagai "lembah minyak".
+Dialogue: 10,0:07:34.44,0:07:36.37,dialog,,0,0,0,,Abad kegelapan itu...
+Dialogue: 10,0:07:36.37,0:07:39.11,dialog,,0,0,0,,Zaman ketika para penyihir\Nsaling bertarung, 'kan?
+Dialogue: 10,0:07:39.11,0:07:40.12,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:07:40.12,0:07:44.87,dialog,,0,0,0,,Dikatakan juga banyak penyihir\Nyang memimpin ras lain
+Dialogue: 10,0:07:44.87,0:07:49.13,dialog,,0,0,0,,untuk berperang berulang kali\Ndemi mendapatkan kekuasaan tertinggi.
+Dialogue: 10,0:07:49.13,0:07:52.23,dialog,,0,0,0,,Padahal ada banyak, tapi semuanya mati.
+Dialogue: 10,0:07:52.23,0:07:55.14,dialog,,0,0,0,,Sekarang hanya tersisa satu keturunan?
+Dialogue: 10,0:07:55.14,0:07:59.89,dialog,,0,0,0,,Ke mana perginya penyihir\Nyang selamat dan bersembunyi?
+Dialogue: 10,0:07:59.89,0:08:01.17,dialog,,0,0,0,,Entahlah.
+Dialogue: 10,0:08:01.17,0:08:05.08,dialog,,0,0,0,,Mungkin dieksekusi oleh leluhur raja?
+Dialogue: 10,0:08:05.08,0:08:07.86,dialog,,0,0,0,,Hampir semua catatan sejarah\Nsebelum abad kegelapan
+Dialogue: 10,0:08:07.86,0:08:12.47,dialog,,0,0,0,,telah dimusnahkan,\Nsehingga dokumentasinya sangat sedikit.
+Dialogue: 10,0:08:12.47,0:08:15.52,dialog,,0,0,0,,Sudah jelas kalau\Nmereka semua itu dibunuh.
+Dialogue: 10,0:08:16.08,0:08:19.99,dialog,,0,0,0,,Yang berkuasa selalu jadi ancaman\Nbagi mereka yang masih hidup.
+Dialogue: 10,0:08:19.99,0:08:23.11,dialog,,0,0,0,,Jika ingin melindungi diri,\Nhal terbaik adalah membunuhnya.
+Dialogue: 10,0:08:23.63,0:08:28.21,dialog,,0,0,0,,Meskipun terus berlanjut, kalau perang\Ndengan ras sendiri yang ada malah punah, 'kan?
+Dialogue: 10,0:08:28.63,0:08:32.59,dialog,,0,0,0,,Apa penyihir itu\Nras yang dilahirkan untuk binasa?
+Dialogue: 10,0:08:38.34,0:08:39.49,dialog,,0,0,0,,Wah!
+Dialogue: 10,0:08:39.49,0:08:42.74,dialog,,0,0,0,,Kotanya lebih besar daripada Kiltyrie, ya.
+Dialogue: 10,0:08:42.74,0:08:47.77,dialog,,0,0,0,,Munires memiliki tentara dari keluarga kerajaan,\Nmembuatnya jadi kota yang relatif aman.
+Dialogue: 10,0:08:47.77,0:08:49.67,dialog,,0,0,0,,Malam ini kita menginap di sini.
+Dialogue: 10,0:08:52.20,0:08:56.70,dialog,,0,0,0,,Hei, Naut, kota ini memiliki\Nbanyak sarana transportasi.
+Dialogue: 10,0:08:56.70,0:09:00.48,dialog,,0,0,0,,Bukankah lebih aman dan cepat\Nkalau kita pakai kereta kuda?
+Dialogue: 10,0:09:00.48,0:09:02.83,dialog,,0,0,0,,- Eng...\N- Kau ini tidak tahu apa-apa, ya?
+Dialogue: 10,0:09:02.83,0:09:07.46,dialog,,0,0,0,,Di Mesteria, Yethma dilarang keras dalam\Nundang-undang untuk menggunakan transportasi.
+Dialogue: 10,0:09:08.02,0:09:11.36,dialog,,0,0,0,,Tidak hanya Yethma, siapa pun\Nyang membawa Yethma akan dihukum mati.
+Dialogue: 10,0:09:11.36,0:09:12.98,dialog,,0,0,0,,Ada aturan seperti itu?
+Dialogue: 10,0:09:13.51,0:09:15.54,dialog,,0,0,0,,Oh? Namun, apa alasannya?
+Dialogue: 10,0:09:15.54,0:09:17.35,dialog,,0,0,0,,Tidak ada alasan atau apa pun.
+Dialogue: 10,0:09:17.35,0:09:20.74,dialog,,0,0,0,,Selama diputuskan seperti itu,\Nmasyarakat hanya bisa menurutinya.
+Dialogue: 10,0:09:21.70,0:09:24.91,dialog,,0,0,0,,Sepertinya ada banyak aturan lain\Nyang aku tidak tahu.
+Dialogue: 10,0:09:24.91,0:09:27.22,dialog,,0,0,0,,Apa kau bisa menceritakannya padaku?
+Dialogue: 10,0:09:35.61,0:09:38.70,dialog,,0,0,0,,Ada dua aturan terkait dengan Yethma.
+Dialogue: 10,0:09:38.70,0:09:42.47,dialog,,0,0,0,,Pertama, seperti yang dikatakan\NNaut barusan.
+Dialogue: 10,0:09:42.47,0:09:45.28,dialog,,0,0,0,,Tidak boleh menaikkan Yethma ke kendaraan.
+Dialogue: 10,0:09:45.28,0:09:47.67,dialog,,0,0,0,,Dengan kata lain, dilarang mengangkutnya.
+Dialogue: 10,0:09:47.67,0:09:49.40,dialog,,0,0,0,,Yang satunya lagi...
+Dialogue: 10,0:09:50.25,0:09:52.63,dialog,,0,0,0,,Tidak boleh menodai Yethma.
+Dialogue: 10,0:09:54.16,0:09:57.61,dialog,,0,0,0,,Dengan kata lain, dilarang memerkosa.
+Dialogue: 10,0:10:02.87,0:10:05.10,dialog,,0,0,0,,Kalau dilanggar akan dihukum mati juga?
+Dialogue: 10,0:10:06.98,0:10:07.85,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:10:07.85,0:10:09.68,dialog,,0,0,0,,Dari kalimatnya,
+Dialogue: 10,0:10:09.68,0:10:12.44,dialog,,0,0,0,,kedengarannya ditujukan\Nuntuk Yethma perempuan.
+Dialogue: 10,0:10:12.44,0:10:14.44,dialog,,0,0,0,,Bagaimana dengan Yethma laki-laki?
+Dialogue: 10,0:10:14.44,0:10:17.52,dialog,,0,0,0,,Mana ada Yethma laki-laki, Babi Bodoh!
+Dialogue: 10,0:10:18.80,0:10:21.76,dialog,,0,0,0,,Hah? Yethma itu perempuan semua?
+Dialogue: 10,0:10:22.58,0:10:23.59,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:10:25.88,0:10:28.16,dialog,,0,0,0,,Terus, bagaimana Yethma berkembang biak?
+Dialogue: 10,0:10:28.16,0:10:29.38,dialog,,0,0,0,,Buang-buang waktu.
+Dialogue: 10,0:10:29.38,0:10:31.92,dialog,,0,0,0,,Ayo, cepat.\NKeburu matahari terbenam.
+Dialogue: 10,0:10:32.53,0:10:33.67,dialog,,0,0,0,,Tunggu, Naut!
+Dialogue: 10,0:10:33.67,0:10:37.88,dialog,,0,0,0,,Yang kau lakukan semalam itu\Ntidak melanggar aturan Yethma, 'kan?
+Dialogue: 10,0:10:38.39,0:10:39.34,dialog,,0,0,0,,Berisik!
+Dialogue: 10,0:10:39.34,0:10:40.84,dialog,,0,0,0,,Aku ini pemburu!
+Dialogue: 10,0:10:42.68,0:10:44.69,dialog,,0,0,0,,Pemburu adalah orang-orang bebas.
+Dialogue: 10,0:10:45.28,0:10:48.81,dialog,,0,0,0,,Kami menghormati hak-hak Yethma\Ndan memperlakukannya setara.
+Dialogue: 10,0:10:48.81,0:10:51.46,dialog,,0,0,0,,Tidak peduli mau ada\Nundang-undangnya atau tidak.
+Dialogue: 10,0:10:51.46,0:10:54.44,dialog,,0,0,0,,Berhati-hatilah kalau menyindir.
+Dialogue: 10,0:10:54.44,0:10:56.93,dialog,,0,0,0,,Menyindir? Apa maksudnya?
+Dialogue: 10,0:10:56.93,0:10:59.99,dialog,,0,0,0,,Kalau mau mengataiku soal semalam,\Nsilakan saja.
+Dialogue: 10,0:11:00.44,0:11:04.47,dialog,,0,0,0,,Namun, ada kalanya seorang pria\Nmenangis dan mengeluh.
+Dialogue: 10,0:11:04.98,0:11:09.02,dialog,,0,0,0,,Saat itu, alasanku menangis\Nadalah karena mabuk!
+Dialogue: 10,0:11:09.02,0:11:12.18,dialog,,0,0,0,,Biasanya, aku tidak pernah\Nmengeluarkan air mata!
+Dialogue: 10,0:11:12.80,0:11:16.07,dialog,,0,0,0,,Sepertinya yang aku dengar itu\Ncuma salah paham.
+Dialogue: 10,0:11:16.07,0:11:17.51,dialog,,0,0,0,,Ternyata dia menangis, ya?
+Dialogue: 10,0:11:22.61,0:11:26.24,dialog,,0,0,0,,Yah, aku tidak mendengar\Napa yang terjadi dari dalam kamar.
+Dialogue: 10,0:11:26.24,0:11:31.02,dialog,,0,0,0,,Makanya aku curiga kau melakukan hal\Nyang tidak pantas pada Jess.
+Dialogue: 10,0:11:31.02,0:11:32.34,dialog,,0,0,0,,Maaf.
+Dialogue: 10,0:11:32.34,0:11:33.27,dialog,,0,0,0,,Begitu?
+Dialogue: 10,0:11:35.54,0:11:36.20,dialog,,0,0,0,,Ah, tunggu!
+Dialogue: 10,0:11:36.20,0:11:38.61,dialog,,0,0,0,,Penginapannya di bangunan\Nyang atap merah itu.
+Dialogue: 10,0:11:38.61,0:11:39.75,dialog,,0,0,0,,Pergilah dulu.
+Dialogue: 10,0:11:50.72,0:11:51.59,dialog,,0,0,0,,Jess.
+Dialogue: 10,0:11:53.22,0:11:54.38,dialog,,0,0,0,,Maafkan aku.
+Dialogue: 10,0:11:54.38,0:11:57.04,dialog,,0,0,0,,Aku tahu seharusnya tidak bertanya.
+Dialogue: 10,0:11:57.43,0:11:59.73,dialog,,0,0,0,,Tidak, aku sendiri tidak apa-apa.
+Dialogue: 10,0:12:00.28,0:12:01.26,dialog,,0,0,0,,Namun,
+Dialogue: 10,0:12:02.09,0:12:04.30,dialog,,0,0,0,,Naut mungkin masih...
+Dialogue: 10,0:12:04.30,0:12:08.42,dialog,,0,0,0,,Ya, dia tidak bisa melupakan\NYethma yang meninggal itu, 'kan?
+Dialogue: 10,0:12:09.60,0:12:13.76,dialog,,0,0,0,,Tidak, sejak awal dia memang\Ntidak mungkin melupakannya.
+Dialogue: 10,0:12:14.36,0:12:18.21,dialog,,0,0,0,,Benar, makanya aku menjadikan Naut rekan.
+Dialogue: 10,0:12:18.21,0:12:22.86,dialog,,0,0,0,,Kalaupun tidak berutang budi pada kita,\Ndia pasti tetap menghabisi pemburu Yethma.
+Dialogue: 10,0:12:22.86,0:12:28.66,dialog,,0,0,0,,Obsesinya terhadap heckripon\Nadalah hasratnya yang sangat tinggi.
+Dialogue: 10,0:12:29.29,0:12:32.85,dialog,,0,0,0,,Tugasku adalah mengantarkan Jess\Nke ibu kota kerajaan dengan selamat.
+Dialogue: 10,0:12:33.33,0:12:36.58,dialog,,0,0,0,,Untuk melakukannya,\Naku harus melakukan segala cara.
+Dialogue: 10,0:12:37.30,0:12:39.04,dialog,,0,0,0,,Terima kasih.
+Dialogue: 10,0:12:39.64,0:12:42.93,dialog,,0,0,0,,Sampai memikirkan sejauh itu untuk diriku.
+Dialogue: 10,0:12:42.93,0:12:46.66,dialog,,0,0,0,,Hei, kalau kau seenaknya\Nmembaca pikiranku lagi
+Dialogue: 10,0:12:46.66,0:12:48.95,dialog,,0,0,0,,aku akan melihat celana dalammu\Ntanpa izin.
+Dialogue: 10,0:12:48.95,0:12:53.51,dialog,,0,0,0,,Maaf, soalnya terdengar begitu saja.
+Dialogue: 10,0:12:53.99,0:12:58.31,dialog,,0,0,0,,Karena itu, Kak Babi boleh melihat\Ncelana dalamku kapan saja.
+Dialogue: 10,0:12:59.67,0:13:02.53,dialog,,0,0,0,,Bukan seperti itu maksudnya.
+Dialogue: 10,0:13:13.56,0:13:16.45,dialog,,0,0,0,,Ada apa?\NKenapa bisa terluka seperti ini?
+Dialogue: 10,0:13:16.45,0:13:20.07,dialog,,0,0,0,,Berisik banget.\NAku cuma kena cakar beruang.
+Dialogue: 10,0:13:20.07,0:13:22.07,dialog,,0,0,0,,Aku bisa sembuhkan sendiri.
+Dialogue: 10,0:13:22.60,0:13:24.07,dialog,,0,0,0,,"Cuma"?
+Dialogue: 10,0:13:24.07,0:13:26.77,dialog,,0,0,0,,Duduk dulu di situ.\NAku mau ambil rista...
+Dialogue: 10,0:13:27.84,0:13:28.55,dialog,,0,0,0,,Tidak usah!
+Dialogue: 10,0:13:28.98,0:13:31.14,dialog,,0,0,0,,Aku ke sini cuma mau ambil perban...
+Dialogue: 10,0:13:31.91,0:13:33.20,dialog,,0,0,0,,Naut?!
+Dialogue: 10,0:13:33.50,0:13:34.66,dialog,,0,0,0,,Naut!
+Dialogue: 10,0:13:42.02,0:13:43.01,dialog,,0,0,0,,Di mana ini?
+Dialogue: 10,0:13:43.80,0:13:45.48,dialog,,0,0,0,,Sudah bangun, ya?
+Dialogue: 10,0:13:47.67,0:13:48.42,dialog,,0,0,0,,Eise?
+Dialogue: 10,0:13:50.55,0:13:51.22,dialog,,0,0,0,,Lukaku?
+Dialogue: 10,0:13:52.20,0:13:54.50,dialog,,0,0,0,,Sudah, kamu masih perlu tidur dulu.
+Dialogue: 10,0:13:55.91,0:13:57.94,dialog,,0,0,0,,Kau mengganti pakaianku juga?
+Dialogue: 10,0:13:57.94,0:13:59.56,dialog,,0,0,0,,Kamu merasa terganggu, ya?
+Dialogue: 10,0:13:59.96,0:14:02.07,dialog,,0,0,0,,Jangan terlalu memaksakan diri, ya.
+Dialogue: 10,0:14:02.07,0:14:05.11,dialog,,0,0,0,,Soalnya, Naut,\Nkamu masih punya masa depan.
+Dialogue: 10,0:14:05.11,0:14:07.33,dialog,,0,0,0,,Jadi, jaga dirimu baik-baik.
+Dialogue: 10,0:14:07.97,0:14:10.07,dialog,,0,0,0,,Aku yang menentukan masa depanku sendiri.
+Dialogue: 10,0:14:10.07,0:14:12.07,dialog,,0,0,0,,Kau tidak ada hubungannya!
+Dialogue: 10,0:14:14.40,0:14:19.70,dialog,,0,0,0,,Namun, bukankah kamu sendiri\Nyang bilang ingin menikahiku?
+Dialogue: 10,0:14:21.89,0:14:23.11,dialog,,0,0,0,,Aku sudah mendengarnya.
+Dialogue: 10,0:14:23.11,0:14:25.76,dialog,,0,0,0,,Sebentar lagi kau akan\Nmeninggalkan desa ini, 'kan?
+Dialogue: 10,0:14:25.92,0:14:28.59,dialog,,0,0,0,,Masa depanku tidak ada hubungannya\Ndengan Yethma!
+Dialogue: 10,0:14:30.95,0:14:33.56,dialog,,0,0,0,,Belakangan ini,\Naku merasa kamu menghindariku.
+Dialogue: 10,0:14:33.91,0:14:35.70,dialog,,0,0,0,,Ternyata itu alasannya, ya?
+Dialogue: 10,0:14:37.44,0:14:38.77,dialog,,0,0,0,,Jangan tertawa!
+Dialogue: 10,0:14:42.58,0:14:43.65,dialog,,0,0,0,,Memangnya tidak boleh?
+Dialogue: 10,0:14:46.32,0:14:49.43,dialog,,0,0,0,,Apa kamu tidak ingin aku pergi?
+Dialogue: 10,0:14:51.84,0:14:53.38,dialog,,0,0,0,,Apa tidak ada cara lain?
+Dialogue: 10,0:15:00.12,0:15:02.25,dialog,,0,0,0,,Ada satu cara.
+Dialogue: 10,0:15:02.68,0:15:04.44,dialog,,0,0,0,,Apa? Beri tahu aku.
+Dialogue: 10,0:15:04.90,0:15:06.17,dialog,,0,0,0,,Mudah.
+Dialogue: 10,0:15:06.56,0:15:08.72,dialog,,0,0,0,,Saat kamu sudah dewasa,
+Dialogue: 10,0:15:08.72,0:15:11.38,dialog,,0,0,0,,kamu hanya perlu ikut denganku saja.
+Dialogue: 10,0:15:22.18,0:15:23.17,dialog,,0,0,0,,Sial!
+Dialogue: 10,0:15:41.27,0:15:42.52,dialog,,0,0,0,,Hei, Jess.
+Dialogue: 10,0:15:43.24,0:15:45.17,dialog,,0,0,0,,Di sini juga ada kalung yang dipajang.
+Dialogue: 10,0:15:45.17,0:15:47.67,dialog,,0,0,0,,Apa itu buat jimat atau semacamnya?
+Dialogue: 10,0:15:49.24,0:15:51.24,dialog,,0,0,0,,Itu adalah lambang perak.
+Dialogue: 10,0:15:51.24,0:15:53.60,dialog,,0,0,0,,Dengan memajang lambang perak,
+Dialogue: 10,0:15:53.60,0:15:56.22,dialog,,0,0,0,,artinya itu jadi bukti\Nsebagai pelindung Yethma.
+Dialogue: 10,0:15:56.22,0:15:57.38,dialog,,0,0,0,,Artinya seperti itu?
+Dialogue: 10,0:15:57.38,0:16:01.41,dialog,,0,0,0,,Aku pikir orang yang mencurinya\Nbisa meniru benda itu dengan mudah.
+Dialogue: 10,0:16:01.41,0:16:03.41,dialog,,0,0,0,,Kalung Yethma itu
+Dialogue: 10,0:16:03.41,0:16:07.92,dialog,,0,0,0,,saat dilepas dari tubuh, nanti akan mengeluarkan\Nbanyak kekuatan sihir dan akhirnya rusak.
+Dialogue: 10,0:16:07.92,0:16:11.40,dialog,,0,0,0,,Namun, saat dipegang oleh orang\Nyang dipuja oleh Yethma,
+Dialogue: 10,0:16:11.40,0:16:13.54,dialog,,0,0,0,,kalungnya akan tetap utuh.
+Dialogue: 10,0:16:15.49,0:16:18.74,dialog,,0,0,0,,Sebaliknya, jika ada penyerang Yethma\Nyang datang mendekat,
+Dialogue: 10,0:16:18.74,0:16:22.04,dialog,,0,0,0,,kalungnya akan menghitam\Ndan akhirnya lenyap.
+Dialogue: 10,0:16:22.04,0:16:26.54,dialog,,0,0,0,,Jadi, selama itu bersinar,\Nartinya penginapan ini aman.
+Dialogue: 10,0:16:28.74,0:16:31.38,dialog,,0,0,0,,Namun, bisa saja itu kalung tiruan, 'kan?
+Dialogue: 10,0:16:31.38,0:16:33.01,dialog,,0,0,0,,Dasar babi banyak bicara.
+Dialogue: 10,0:16:33.01,0:16:35.93,dialog,,0,0,0,,Kalau Yethma yang melihat,\Nbakal langsung tahu asli atau bukan.
+Dialogue: 10,0:16:35.93,0:16:37.25,dialog,,0,0,0,,Benarkah?
+Dialogue: 10,0:16:37.64,0:16:39.12,dialog,,0,0,0,,Ya, benar.
+Dialogue: 10,0:16:39.64,0:16:42.28,dialog,,0,0,0,,Aku bisa melihat cahaya unik,
+Dialogue: 10,0:16:42.28,0:16:45.27,dialog,,0,0,0,,dan mendengar samar suara\Nseperti nyanyian.
+Dialogue: 10,0:16:45.75,0:16:49.86,dialog,,0,0,0,,Hei, kapan Yethma dipakaikan kalung?
+Dialogue: 10,0:16:49.86,0:16:53.92,dialog,,0,0,0,,Terlebih lagi, kenapa cuma ada Yethma perempuan?\NDari mana mereka datang?
+Dialogue: 10,0:16:53.92,0:16:57.24,dialog,,0,0,0,,Yang begitu saja tidak tahu,\Ntapi mau jadi Chabirone?
+Dialogue: 10,0:16:57.24,0:16:57.99,dialog,,0,0,0,,Dasar babi.
+Dialogue: 10,0:16:59.12,0:17:00.49,dialog,,0,0,0,,Biar aku beri tahu.
+Dialogue: 10,0:17:00.49,0:17:04.66,dialog,,0,0,0,,Yethma dilatih menjadi pembantu\Ndi ibu kota kerajaan sampai umur 8 tahun,
+Dialogue: 10,0:17:04.66,0:17:06.79,dialog,,0,0,0,,setelah itu dijual.
+Dialogue: 10,0:17:07.54,0:17:10.02,dialog,,0,0,0,,Setelah ada keluarga kaya raya\Nyang membeli Yethma,
+Dialogue: 10,0:17:10.55,0:17:13.17,dialog,,0,0,0,,lalu ketika dikirim\Nke keluarga pembeli tersebut,
+Dialogue: 10,0:17:13.17,0:17:15.17,dialog,,0,0,0,,kalungnya sudah terpasang.
+Dialogue: 10,0:17:15.55,0:17:18.31,dialog,,0,0,0,,Siapa orang tuanya?\NBagaimana kalungnya dipasang?
+Dialogue: 10,0:17:18.31,0:17:19.88,dialog,,0,0,0,,Atau latihan apa yang dijalani?
+Dialogue: 10,0:17:19.88,0:17:21.35,dialog,,0,0,0,,Itu tidak ada yang tahu.
+Dialogue: 10,0:17:21.35,0:17:25.56,dialog,,0,0,0,,Bahkan orangnya sendiri tidak punya ingatan\Napa yang terjadi sebelum dijual.
+Dialogue: 10,0:17:26.12,0:17:27.85,dialog,,0,0,0,,Apa-apaan itu?
+Dialogue: 10,0:17:27.85,0:17:29.69,dialog,,0,0,0,,Itu sama saja seperti...
+Dialogue: 10,0:17:29.69,0:17:33.32,dialog,,0,0,0,,Eng, Kak Buta, tidak apa-apa.
+Dialogue: 10,0:17:33.81,0:17:38.15,dialog,,0,0,0,,Kehidupan menjadi pembantu\Ntidaklah seburuk yang dipikirkan.
+Dialogue: 10,0:17:39.16,0:17:43.03,dialog,,0,0,0,,Aku sudah lama melayani keluarga Kiltyrin,
+Dialogue: 10,0:17:43.03,0:17:46.71,dialog,,0,0,0,,dan aku dibayar dengan baik\Njuga memiliki waktu bebas.
+Dialogue: 10,0:17:46.71,0:17:51.84,dialog,,0,0,0,,Aku juga diperbolehkan belajar.\NKurasa itu kehidupan yang menyenangkan.
+Dialogue: 10,0:17:57.38,0:17:58.34,dialog,,0,0,0,,Tidur, dah.
+Dialogue: 10,0:17:58.34,0:18:00.55,dialog,,0,0,0,,Besok bakal jadi hari yang panjang.
+Dialogue: 10,0:18:17.06,0:18:19.64,dialog,,0,0,0,,Ada apa? Cepatlah tidur.
+Dialogue: 10,0:18:20.13,0:18:21.30,dialog,,0,0,0,,Kak Babi.
+Dialogue: 10,0:18:22.45,0:18:24.61,dialog,,0,0,0,,Mau mengobrol sebentar?
+Dialogue: 10,0:18:25.86,0:18:28.12,dialog,,0,0,0,,Yah, boleh saja kalau cuma sebentar.
+Dialogue: 10,0:18:28.96,0:18:30.56,dialog,,0,0,0,,Kemarilah.
+Dialogue: 10,0:18:32.29,0:18:34.32,dialog,,0,0,0,,Ayo, cepat.
+Dialogue: 10,0:18:37.08,0:18:39.65,dialog,,0,0,0,,Jadi, mau mengobrol apa?
+Dialogue: 10,0:18:39.65,0:18:42.64,dialog,,0,0,0,,Tidak ada hal khusus\Nyang ingin dibicarakan.
+Dialogue: 10,0:18:43.57,0:18:47.64,dialog,,0,0,0,,Kak babi sendiri,\Napa ada yang ingin dibicarakan?
+Dialogue: 10,0:18:48.21,0:18:52.56,dialog,,0,0,0,,Yah, aku tidak sedang memikirkan apa pun.
+Dialogue: 10,0:18:53.32,0:18:54.42,dialog,,0,0,0,,Begitu, ya.
+Dialogue: 10,0:18:55.56,0:18:56.95,dialog,,0,0,0,,Kalau begitu, aku saja.
+Dialogue: 10,0:18:57.96,0:18:59.91,dialog,,0,0,0,,Eng, Kak Babi.
+Dialogue: 10,0:19:00.47,0:19:02.85,dialog,,0,0,0,,Sekali lagi aku ucapkan,
+Dialogue: 10,0:19:03.36,0:19:04.16,dialog,,0,0,0,,aku
+Dialogue: 10,0:19:04.16,0:19:05.91,dialog,,0,0,0,,ingin meminta maaf.
+Dialogue: 10,0:19:06.29,0:19:07.54,dialog,,0,0,0,,Untuk apa?
+Dialogue: 10,0:19:07.54,0:19:09.54,dialog,,0,0,0,,Soal semalam.
+Dialogue: 10,0:19:09.54,0:19:12.79,dialog,,0,0,0,,Minum arak dan membiarkan Naut\Nmasuk ke kamarku.
+Dialogue: 10,0:19:13.70,0:19:18.10,dialog,,0,0,0,,Menurutku... itu tidak baik.
+Dialogue: 10,0:19:18.10,0:19:20.42,dialog,,0,0,0,,Aku tidak merasa itu masalah.
+Dialogue: 10,0:19:22.22,0:19:26.35,dialog,,0,0,0,,Kau bisa membaca pikiran Naut\Ndan tahu dia tidak berbahaya.
+Dialogue: 10,0:19:26.35,0:19:28.85,dialog,,0,0,0,,Makanya tidak perlu meminta maaf.
+Dialogue: 10,0:19:28.85,0:19:34.23,dialog,,0,0,0,,Yah, kalau itu bikin kau mengantuk,\Nsebaiknya hindari minum arak.
+Dialogue: 10,0:19:35.40,0:19:38.36,dialog,,0,0,0,,Eng, bagaimana bilangnya?
+Dialogue: 10,0:19:38.36,0:19:43.41,dialog,,0,0,0,,Padahal Kak Babi sudah berjanji\Nakan berbagi takdir denganku.
+Dialogue: 10,0:19:43.41,0:19:47.20,dialog,,0,0,0,,Aku malah membiarkan\Nlaki-laki lain masuk ke kamarku.
+Dialogue: 10,0:19:47.20,0:19:50.10,dialog,,0,0,0,,Eh? Bo-Bodoh!\NJangan salah paham dulu!
+Dialogue: 10,0:19:50.10,0:19:53.67,dialog,,0,0,0,,Aku tidak pernah berpikir\Nuntuk mengekangmu.
+Dialogue: 10,0:19:53.67,0:19:55.09,dialog,,0,0,0,,Begitukah?
+Dialogue: 10,0:19:55.09,0:19:56.54,dialog,,0,0,0,,Tentu saja.
+Dialogue: 10,0:19:56.54,0:19:58.80,dialog,,0,0,0,,Selama kau baik-baik saja,
+Dialogue: 10,0:19:58.80,0:20:01.80,dialog,,0,0,0,,kau mau melakukan apa pun dengan siapa pun\Nitu bukan urusanku.
+Dialogue: 10,0:20:01.80,0:20:06.68,dialog,,0,0,0,,Kalaupun malam itu terjadi sesuatu\Nantara kau dan Naut, aku tidak peduli.
+Dialogue: 10,0:20:06.68,0:20:09.73,dialog,,0,0,0,,Intinya, jangan terlalu memikirkanku.
+Dialogue: 10,0:20:09.73,0:20:10.74,dialog,,0,0,0,,Aku justru terganggu.
+Dialogue: 10,0:20:10.74,0:20:12.53,dialog,,0,0,0,,Ma-Maafkan aku.
+Dialogue: 10,0:20:12.53,0:20:17.12,dialog,,0,0,0,,Benar juga.\NAku terlalu memikirkannya.
+Dialogue: 10,0:20:17.12,0:20:18.34,dialog,,0,0,0,,Maaf.
+Dialogue: 10,0:20:20.00,0:20:21.44,dialog,,0,0,0,,Tidak, maaf!
+Dialogue: 10,0:20:22.16,0:20:23.92,dialog,,0,0,0,,Kata-kataku terlalu kasar.
+Dialogue: 10,0:20:23.92,0:20:28.33,dialog,,0,0,0,,Yang jelas, apa yang kau lakukan itu\Ntidaklah salah.
+Dialogue: 10,0:20:28.33,0:20:30.88,dialog,,0,0,0,,Aku senang kau memikirkanku.
+Dialogue: 10,0:20:30.88,0:20:32.76,dialog,,0,0,0,,Namun, hubunganku dan kau itu...
+Dialogue: 10,0:20:32.76,0:20:36.20,dialog,,0,0,0,,Lebih "frank" atau semacamnya, begitu.
+Dialogue: 10,0:20:36.71,0:20:38.38,dialog,,0,0,0,,"Frank"?
+Dialogue: 10,0:20:38.38,0:20:39.83,dialog,,0,0,0,,Oh, iya!
+Dialogue: 10,0:20:39.83,0:20:42.26,dialog,,0,0,0,,Kalau diibaratkan itu\Nseperti saudara kandung!
+Dialogue: 10,0:20:42.26,0:20:45.48,dialog,,0,0,0,,Wajar kalau kakak laki-laki\Nmembantu adik perempuannya.
+Dialogue: 10,0:20:45.48,0:20:48.32,dialog,,0,0,0,,Begitu juga dengan sebaliknya.
+Dialogue: 10,0:20:48.87,0:20:51.27,dialog,,0,0,0,,Ya? Tidak apa-apa, 'kan?\NJadi saudara kandung.
+Dialogue: 10,0:20:51.27,0:20:53.27,dialog,,0,0,0,,Benar juga.
+Dialogue: 10,0:20:53.27,0:20:55.90,dialog,,0,0,0,,Mungkin itu hubungan yang cukup bagus.
+Dialogue: 10,0:20:55.90,0:20:57.25,dialog,,0,0,0,,Ya sudah, begitu saja.
+Dialogue: 10,0:20:57.25,0:20:59.91,dialog,,0,0,0,,Masalah itu kita akhiri begitu saja.
+Dialogue: 10,0:20:59.91,0:21:01.91,dialog,,0,0,0,,Saudara kandung itu luar biasa!
+Dialogue: 10,0:21:01.91,0:21:03.28,dialog,,0,0,0,,Itulah kesimpulannya.
+Dialogue: 10,0:21:03.28,0:21:05.43,dialog,,0,0,0,,Sudah larut malam. Waktunya tidur.
+Dialogue: 10,0:21:05.88,0:21:10.28,dialog,,0,0,0,,Lo? Apa yang kita bicarakan, ya?
+Dialogue: 10,0:21:10.28,0:21:12.61,dialog,,0,0,0,,Tidak perlu terlalu dipikirkan.
+Dialogue: 10,0:21:12.61,0:21:14.04,dialog,,0,0,0,,Cuma mengobrol biasa.
+Dialogue: 10,0:21:14.04,0:21:15.94,dialog,,0,0,0,,Ayo, kita tidur.
+Dialogue: 10,0:21:15.94,0:21:17.75,dialog,,0,0,0,,Besok bakal jadi perjalanan berat.
+Dialogue: 10,0:21:17.75,0:21:19.12,dialog,,0,0,0,,Ya sudah, selamat tidur.
+Dialogue: 10,0:21:21.54,0:21:23.89,dialog,,0,0,0,,Selamat tidur, Kakak.
+Dialogue: 10,0:21:23.89,0:21:24.63,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:21:42.85,0:21:43.65,dialog,,0,0,0,,Ada apa?
+Dialogue: 10,0:21:45.49,0:21:47.14,dialog,,0,0,0,,Aku mendengar suara.
+Dialogue: 10,0:21:47.73,0:21:48.55,dialog,,0,0,0,,Suara?
+Dialogue: 10,0:21:48.98,0:21:49.70,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:21:50.26,0:21:54.32,dialog,,0,0,0,,Seseorang bernama Brace\Nmencoba berbicara padaku.
+Dialogue: 10,0:21:54.93,0:21:57.71,dialog,,0,0,0,,Aku sendiri tidak mendengar apa pun.
+Dialogue: 10,0:21:57.71,0:22:01.13,dialog,,0,0,0,,Mungkin hanya terdengar oleh Yethma.
+Dialogue: 10,0:22:01.13,0:22:03.91,dialog,,0,0,0,,Apa Kak Babi juga ingin mendengarnya?
+Dialogue: 10,0:22:03.91,0:22:04.84,dialog,,0,0,0,,Ya...
+Dialogue: 10,0:22:07.75,0:22:09.84,dialog,,0,0,0,,Tolong selamatkan aku. Aku Brace.
+Dialogue: 10,0:22:09.84,0:22:10.53,dialog,,0,0,0,,Aku mohon.
+Dialogue: 10,0:22:10.53,0:22:14.64,dialog,,0,0,0,,Tolong selamatkan aku, Brace,\Ndari kegelapan mengerikan ini.
+Dialogue: 10,0:22:14.64,0:22:15.60,dialog,,0,0,0,,Aku mohon.
+Dialogue: 10,0:22:15.60,0:22:19.24,dialog,,0,0,0,,Tolong selamatkan aku, Brace,\Ndari kegelapan mengerikan ini.
+Dialogue: 10,0:22:19.24,0:22:20.37,dialog,,0,0,0,,Aku mohon.
+Dialogue: 10,0:22:20.37,0:22:22.37,dialog,,0,0,0,,Tolong selamatkan aku. Aku Brace.
+Dialogue: 10,0:22:22.37,0:22:23.17,dialog,,0,0,0,,Aku mohon.
+Dialogue: 10,0:22:23.17,0:22:26.86,dialog,,0,0,0,,Tolong selamatkan aku, Brace,\Ndari kegelapan mengerikan ini.
+Dialogue: 10,0:22:26.86,0:22:28.10,dialog,,0,0,0,,Aku mohon.
+Dialogue: 10,0:22:28.10,0:22:31.83,dialog,,0,0,0,,Tolong selamatkan aku, Brace,\Ndari kegelapan mengerikan ini.
+Dialogue: 10,0:22:31.83,0:22:32.72,dialog,,0,0,0,,Aku mohon.
+Dialogue: 10,0:22:32.72,0:22:34.40,dialog,,0,0,0,,Tolong aku dari kegelapan mengerikan ini.
+Dialogue: 10,0:22:36.29,0:22:41.88,dialog,,0,0,0,,Kini aku sudah tak sendiri lagi♪
+Dialogue: 10,0:22:50.10,0:22:55.31,dialog,,0,0,0,,Duniamu buatku jadi lebih kuat♪
+Dialogue: 10,0:22:55.31,0:23:00.28,dialog,,0,0,0,,Jantungku berdegup dengan kencang♪
+Dialogue: 10,0:23:00.28,0:23:05.62,dialog,,0,0,0,,Kehangatan ini begitu jauh\Nhingga nyaris tak kurasakan♪
+Dialogue: 10,0:23:05.62,0:23:10.29,dialog,,0,0,0,,Aku memilih sendiri karena ingin menyendiri♪
+Dialogue: 10,0:23:11.00,0:23:14.29,dialog,,0,0,0,,Setiap hari terasa tidak berguna♪
+Dialogue: 10,0:23:14.29,0:23:18.38,dialog,,0,0,0,,hingga malam mengeluarkan\Nair mata kecewa♪
+Dialogue: 10,0:23:18.38,0:23:23.22,dialog,,0,0,0,,Aku ingin tertawa bersamamu♪
+Dialogue: 10,0:23:23.26,0:23:26.30,dialog,,0,0,0,,Keinginan dan jawabanku♪
+Dialogue: 10,0:23:26.30,0:23:29.93,dialog,,0,0,0,,hanya ingin bersamamu♪
+Dialogue: 10,0:23:29.93,0:23:33.85,dialog,,0,0,0,,Kebaikan yang menyakitkan♪
+Dialogue: 10,0:23:33.85,0:23:38.94,dialog,,0,0,0,,Aku yakin akan mewarnai masa depan♪
+Dialogue: 10,0:23:38.94,0:23:42.03,dialog,,0,0,0,,Menjadikan kata-kata yang tak hilang ini♪
+Dialogue: 10,0:23:42.03,0:23:45.36,dialog,,0,0,0,,sebagai makna hidup♪
+Dialogue: 10,0:23:45.36,0:23:49.83,dialog,,0,0,0,,Mari tersenyum sesuka hati dan apa adanya♪
+Dialogue: 10,0:23:49.83,0:23:54.50,dialog,,0,0,0,,Aku akan bernyanyi dengan langkahku sendiri♪
+Dialogue: 10,0:23:54.50,0:24:00.34,dialog,,0,0,0,,Kini aku sudah tak sendiri lagi♪
+Comment: 0,0:15:16.56,0:15:19.56,judul ep,,0,0,0,,{\an1\frz339.5\pos(976,758.286)}Ungkapkanlah Perasaanmu dengan Jujur
+Comment: 0,0:04:10.87,0:04:12.94,judul main,,0,0,0,,{\fad(225,0)\an5\blur1.2\pos(1920,452)}Didihkan Saja Lever {\c&H000301&}si {\c&HFFFFFF&}Babi

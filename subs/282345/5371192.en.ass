@@ -1,0 +1,457 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:08.00,0:01:13.67,5-normal,,0,0,0,,{\fs100\fad(150,210)\bord0\b1\c&H221E23&\3c&H704E54&\pos(960,105)}Kaiju Girl Caramelise
+Dialogue: 0,0:02:29.04,0:02:32.54,5-normal,,0,0,0,,{\pos(960,348)\fs80\b1\bord2.5\shad3\c&HCBD2EE&\3c&H231432&\4c&H231432&}Episode 5
+Dialogue: 0,0:02:29.04,0:02:32.54,5-normal,,0,0,0,,{\pos(960,775)\fs100\b1\bord2.5\shad3\c&HCBD2EE&\3c&H231432&\4c&H231432&}Gal And Lipstick
+Dialogue: 0,0:02:55.73,0:02:58.69,4-normal,,0,0,0,,{\fax-0.1\fs70\b1\bord3\c&HA09A81&\3c&HFAF7FA&\pos(765,188.222)\frz352.5}\h\h\hI'll be waiting at the park.\h\h\h
+Dialogue: 0,0:02:55.73,0:02:58.69,4-normal,,0,0,0,,{\frz351.7\fax-0.1\fs70\b1\bord3\c&HA09A81&\3c&HFAF7FA&\pos(664.556,501.556)}\h\h\hNext to that round sculpture!\h\h\h
+Dialogue: 0,0:02:55.73,0:02:58.69,4-normal,,0,0,0,,{\fs65\bord0\b1\fax-0.1\c&HFDF7FF&\3c&H9868E1&\pos(756.085,70.593)\frz352.5}\h\h\hArata Minami:\h\h\h
+Dialogue: 0,0:07:48.03,0:07:48.69,5-normal,,0,0,0,,{\pos(863,227)\fs130\b1\bord0\c&H5C4D51&}Class B
+Dialogue: 0,0:07:48.90,0:07:49.53,5-normal,,0,0,0,,{\pos(952,416)\fs100\b1\bord0\c&H62555B&}Arata Minami
+Dialogue: 0,0:07:49.53,0:07:50.15,5-normal,,0,0,0,,{\pos(977,283)\fs130\b1\bord0\c&H5C4D51&}Class C
+Dialogue: 0,0:07:50.40,0:07:50.99,5-normal,,0,0,0,,{\pos(940,379)\fs100\b1\bord0\c&H62555B&}Kuroe Akaishi
+Dialogue: 0,0:10:20.18,0:10:22.60,5-normal,,0,0,0,,{\fs75\bord6\b1\c&HEADBF5&\3c&HFFFDFF&\pos(314.667,716.333)}Lip Scrub
+Dialogue: 0,0:10:20.18,0:10:22.60,5-normal,,0,0,0,,{\fs75\bord3\b1\c&HEADBF5&\3c&H9C73EA&\pos(314.667,716.333)}Lip Scrub
+Dialogue: 0,0:10:24.18,0:10:25.43,5-normal,,0,0,0,,{\fs75\bord6\b1\c&HEADBF5&\3c&HFFFDFF&\pos(280,704.19)}Lip Concealer
+Dialogue: 0,0:10:24.18,0:10:25.43,5-normal,,0,0,0,,{\fs75\bord3\b1\c&HEADBF5&\3c&HA784EB&\pos(280,704.19)}Lip Concealer
+Dialogue: 0,0:10:27.06,0:10:29.02,5-normal,,0,0,0,,{\fs75\bord6\b1\c&HEADBF5&\3c&HFFFDFF&\pos(1584.667,932.666)}Lipstick
+Dialogue: 0,0:10:27.06,0:10:29.02,5-normal,,0,0,0,,{\fs75\bord3\b1\c&HEBE0F4&\3c&H9F78ED&\pos(1584.667,932.666)}Lipstick
+Dialogue: 0,0:10:31.90,0:10:34.94,5-normal,,0,0,0,,{\fs75\bord6\b1\c&HEADBF5&\3c&HFFFDFF&\pos(275.81,709.904)}Lip Gloss
+Dialogue: 0,0:10:31.90,0:10:34.94,5-normal,,0,0,0,,{\fs75\bord3\b1\c&HEADBF5&\3c&HAF94E3&\pos(275.81,709.904)}Lip Gloss
+Dialogue: 0,0:11:34.59,0:11:36.55,4-normal,,0,0,0,,{\fs70\b1\bord3\c&H785C5D&\3c&HF5E3E2&\frz349.5\pos(638.4,783.333)}YSM's new lipstick! The color is...
+Dialogue: 0,0:00:02.37,0:00:04.58,dialogue,,0,0,0,,I always hated myself.
+Dialogue: 0,0:00:05.79,0:00:08.17,dialogue,,0,0,0,,I'm ugly and cynical.
+Dialogue: 0,0:00:08.17,0:00:09.76,dialogue,,0,0,0,,There's nothing cute about me at all.
+Dialogue: 0,0:00:10.67,0:00:13.05,dialogue,,0,0,0,,Love is nothing but terrifying.
+Dialogue: 0,0:00:13.05,0:00:14.93,dialogue,,0,0,0,,That is what I thought.
+Dialogue: 0,0:00:16.47,0:00:17.60,dialogue,,0,0,0,,Akaishi-san.
+Dialogue: 0,0:00:22.27,0:00:23.89,dialogue,,0,0,0,,I love you.
+Dialogue: 0,0:00:23.89,0:00:26.69,dialogue,,0,0,0,,Will you go out with me?
+Dialogue: 0,0:00:38.87,0:00:41.08,dialogue,,0,0,0,,A giant creature has appeared.
+Dialogue: 0,0:00:41.08,0:00:43.12,dialogue,,0,0,0,,A giant creature has appeared.
+Dialogue: 0,0:00:43.12,0:00:46.29,dialogue,,0,0,0,,Those near the Sumida River,\Nplease evacuate at once!
+Dialogue: 0,0:00:46.29,0:00:47.63,dialogue,,0,0,0,,Emergency alert!
+Dialogue: 0,0:00:47.63,0:00:48.88,dialogue,,0,0,0,,Emergency alert!
+Dialogue: 0,0:00:48.88,0:00:51.84,dialogue,,0,0,0,,We meet again!
+Dialogue: 0,0:00:51.84,0:00:52.92,dialogue,,0,0,0,,Kuro-tan...
+Dialogue: 0,0:00:52.92,0:00:54.80,dialogue,,0,0,0,,Not again!
+Dialogue: 0,0:01:14.49,0:01:19.74,dialogue,,0,0,0,,Everyone has a secret or two\Nthey can't tell anyone, right?
+Dialogue: 0,0:01:19.74,0:01:22.16,dialogue,,0,0,0,,No, seriously! Don't look, stop!
+Dialogue: 0,0:01:22.16,0:01:24.66,dialogue,,0,0,0,,It hits right at my deepest insecurities
+Dialogue: 0,0:01:24.66,0:01:27.25,dialogue,,0,0,0,,If I keep worrying about\Nwhat everyone says,
+Dialogue: 0,0:01:27.25,0:01:29.63,dialogue,,0,0,0,,It's just a downward spiral of misery
+Dialogue: 0,0:01:29.63,0:01:32.17,dialogue,,0,0,0,,No way, absolutely not!\NDon't come closer, no!
+Dialogue: 0,0:01:32.17,0:01:35.26,dialogue,,0,0,0,,Then I'll just have to change, I know
+Dialogue: 0,0:01:35.26,0:01:39.93,dialogue,,0,0,0,,I'll stomp out\Nall these painful dark feelings!
+Dialogue: 0,0:01:39.93,0:01:44.81,dialogue,,0,0,0,,I'll roar and burn up\Nall this annoying fear!
+Dialogue: 0,0:01:44.81,0:01:49.48,dialogue,,0,0,0,,So please, if you could,
+Dialogue: 0,0:01:49.48,0:01:54.03,dialogue,,0,0,0,,Just let me have a sweet dream, too
+Dialogue: 0,0:01:54.03,0:01:57.28,dialogue,,0,0,0,,Flames in my heart, blaze up!
+Dialogue: 0,0:01:57.28,0:01:59.11,dialogue,,0,0,0,,World, change!
+Dialogue: 0,0:01:59.11,0:02:04.04,dialogue,,0,0,0,,This chest that feels like bursting\Nmust be a sign of love
+Dialogue: 0,0:02:04.04,0:02:09.12,dialogue,,0,0,0,,That's right, for your sake and mine,\NI want to take on this challenge
+Dialogue: 0,0:02:09.12,0:02:14.92,dialogue,,0,0,0,,Notice me, Kaiju Girl! I'm right here
+Dialogue: 0,0:02:33.27,0:02:36.61,dialogue,,0,0,0,,Kuro-tan, what's gotten into you?
+Dialogue: 0,0:02:36.61,0:02:39.45,dialogue,,0,0,0,,You've been turning\Ninto a kaiju almost every day!
+Dialogue: 0,0:02:39.45,0:02:41.49,dialogue,,0,0,0,,Ever since that music festival...
+Dialogue: 0,0:02:43.70,0:02:46.91,dialogue,,0,0,0,,The new semester starts today.\NWill you be able to handle it?
+Dialogue: 0,0:02:50.71,0:02:53.09,dialogue,,0,0,0,,Dry yourself off first before you get out!
+Dialogue: 0,0:03:00.86,0:03:02.31,dialogue,,0,0,0,,I'm heading out!
+Dialogue: 0,0:03:04.64,0:03:05.91,dialogue,,0,0,0,,Geez...
+Dialogue: 0,0:03:07.93,0:03:10.31,dialogue,,0,0,0,,I haven't seen him in a while!
+Dialogue: 0,0:03:10.31,0:03:13.44,dialogue,,0,0,0,,We're going to be able\Nto see each other every day!
+Dialogue: 0,0:03:19.90,0:03:21.28,dialogue,,0,0,0,,Akaishi-san!
+Dialogue: 0,0:03:22.78,0:03:26.87,dialogue,,0,0,0,,He's shining even brighter than before!
+Dialogue: 0,0:03:29.29,0:03:30.71,dialogue,,0,0,0,,Good morning!
+Dialogue: 0,0:03:30.71,0:03:32.46,dialogue,,0,0,0,,It's bright today, huh?
+Dialogue: 0,0:03:35.79,0:03:37.96,dialogue,,0,0,0,,Maybe I should lay off\Nthe smartphone games.
+Dialogue: 0,0:03:37.96,0:03:39.51,dialogue,,0,0,0,,You should.
+Dialogue: 0,0:03:39.51,0:03:40.51,dialogue,,0,0,0,,Right?
+Dialogue: 0,0:03:45.39,0:03:47.51,dialogue,,0,0,0,,I hate changing classes.
+Dialogue: 0,0:03:47.51,0:03:48.60,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:03:48.60,0:03:52.35,dialogue,,0,0,0,,Oh, but even if we get put\Ninto different classes,
+Dialogue: 0,0:03:52.35,0:03:56.27,dialogue,,0,0,0,,I guess nothing much will change\Nbetween the two of us.
+Dialogue: 0,0:03:57.98,0:03:59.78,dialogue,,0,0,0,,We're already dating.
+Dialogue: 0,0:04:08.83,0:04:10.37,dialogue,,0,0,0,,Arata!
+Dialogue: 0,0:04:10.95,0:04:12.50,dialogue,,0,0,0,,Whatcha doin' all the way out here?
+Dialogue: 0,0:04:13.37,0:04:15.08,dialogue,,0,0,0,,I was waiting for my girlfriend.
+Dialogue: 0,0:04:15.77,0:04:16.79,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:04:16.79,0:04:20.09,dialogue,,0,0,0,,Don't you get all lovey-dovey\Non the first day of the semester!
+Dialogue: 0,0:04:20.09,0:04:21.72,dialogue,,0,0,0,,Introduce me to her later, got it?
+Dialogue: 0,0:04:21.72,0:04:22.72,dialogue,,0,0,0,,Sure.
+Dialogue: 0,0:04:24.80,0:04:26.14,dialogue,,0,0,0,,That was a close one!
+Dialogue: 0,0:04:26.64,0:04:29.22,dialogue,,0,0,0,,Wait... by girlfriend, he meant me.
+Dialogue: 0,0:04:29.22,0:04:30.89,dialogue,,0,0,0,,Introduce me?!
+Dialogue: 0,0:04:30.89,0:04:32.89,dialogue,,0,0,0,,It completely slipped my mind!
+Dialogue: 0,0:04:32.89,0:04:36.10,dialogue,,0,0,0,,If people find out that\NI'm Minami-kun's girlfriend!
+Dialogue: 0,0:04:36.10,0:04:37.98,dialogue,,0,0,0,,Are you serious?!
+Dialogue: 0,0:04:37.98,0:04:39.90,dialogue,,0,0,0,,Why Psycho, of all people?
+Dialogue: 0,0:04:39.90,0:04:41.82,dialogue,,0,0,0,,I'll stop liking your posts!
+Dialogue: 0,0:04:41.82,0:04:44.99,dialogue,,0,0,0,,He'll become a laughingstock\Nbecause of me!
+Dialogue: 0,0:04:47.49,0:04:48.66,dialogue,,0,0,0,,Oh, there you are!
+Dialogue: 0,0:04:52.41,0:04:54.58,dialogue,,0,0,0,,You're fast, Akaishi-san!
+Dialogue: 0,0:04:54.58,0:04:57.64,dialogue,,0,0,0,,Y-You mustn't walk beside me!
+Dialogue: 0,0:04:57.64,0:04:58.67,dialogue,,0,0,0,,Huh? Why?
+Dialogue: 0,0:04:58.67,0:05:01.13,dialogue,,0,0,0,,Because I want us to pretend\Nwe're strangers at school!
+Dialogue: 0,0:05:02.26,0:05:05.72,dialogue,,0,0,0,,People are going to give you\Nstrange looks when I'm with you!
+Dialogue: 0,0:05:05.72,0:05:09.43,dialogue,,0,0,0,,You're going to lose\Nboth your friends and likes because of me!
+Dialogue: 0,0:05:13.28,0:05:15.32,dialogue,,0,0,0,,I don't care about likes.
+Dialogue: 0,0:05:15.32,0:05:17.35,dialogue,,0,0,0,,Nor do I need friends like those.
+Dialogue: 0,0:05:17.85,0:05:20.23,dialogue,,0,0,0,,I can't pretend to not know you.
+Dialogue: 0,0:05:20.23,0:05:21.82,dialogue,,0,0,0,,Not when you're my girlfriend.
+Dialogue: 0,0:05:25.86,0:05:26.99,dialogue,,0,0,0,,No way!
+Dialogue: 0,0:05:26.99,0:05:28.32,dialogue,,0,0,0,,Hey! Wait a second!
+Dialogue: 0,0:05:29.87,0:05:30.95,dialogue,,0,0,0,,Akaishi-san, I'm...
+Dialogue: 0,0:05:30.95,0:05:31.91,dialogue,,0,0,0,,I'm sorry!
+Dialogue: 0,0:05:31.91,0:05:35.58,dialogue,,0,0,0,,It doesn't have to be strangers...
+Dialogue: 0,0:05:35.58,0:05:38.42,dialogue,,0,0,0,,But can we at least pretend\Nto just be friends?
+Dialogue: 0,0:05:41.29,0:05:42.38,dialogue,,0,0,0,,If that's what you want.
+Dialogue: 0,0:05:44.26,0:05:46.09,dialogue,,0,0,0,,I'm sorry for being so selfish.
+Dialogue: 0,0:05:46.76,0:05:51.05,dialogue,,0,0,0,,Well, I think you could stand\Nto be a little more selfish.
+Dialogue: 0,0:05:52.54,0:05:55.10,dialogue,,0,0,0,,All right, I'll make my way there first.
+Dialogue: 0,0:06:02.77,0:06:05.03,dialogue,,0,0,0,,He wants me to be more selfish?
+Dialogue: 0,0:06:05.03,0:06:06.49,dialogue,,0,0,0,,Me?
+Dialogue: 0,0:06:08.82,0:06:10.91,dialogue,,0,0,0,,I wish I had more confidence.
+Dialogue: 0,0:06:11.53,0:06:12.66,dialogue,,0,0,0,,Excuse me!
+Dialogue: 0,0:06:14.21,0:06:16.91,dialogue,,0,0,0,,Are you a student of Ginjuuji High School?
+Dialogue: 0,0:06:16.91,0:06:18.29,dialogue,,0,0,0,,I am?
+Dialogue: 0,0:06:18.29,0:06:21.71,dialogue,,0,0,0,,Mind giving this to my brother?
+Dialogue: 0,0:06:21.71,0:06:22.54,dialogue,,0,0,0,,He's a first-year...
+Dialogue: 0,0:06:22.54,0:06:26.17,dialogue,,0,0,0,,I mean, second-year called Arata Minami.
+Dialogue: 0,0:06:27.01,0:06:28.34,dialogue,,0,0,0,,I know him!
+Dialogue: 0,0:06:28.34,0:06:29.89,dialogue,,0,0,0,,No kidding!
+Dialogue: 0,0:06:29.89,0:06:31.47,dialogue,,0,0,0,,Way to go, big brother!
+Dialogue: 0,0:06:31.47,0:06:34.81,dialogue,,0,0,0,,Can you believe he said he took his lunch?
+Dialogue: 0,0:06:34.81,0:06:37.68,dialogue,,0,0,0,,He's been getting sloppy\Nnow that he has a girlfriend.
+Dialogue: 0,0:06:37.68,0:06:43.61,dialogue,,0,0,0,,With all that was going on with the kaiju,\Nhe didn't even notice the emergency alarm.
+Dialogue: 0,0:06:43.61,0:06:47.11,dialogue,,0,0,0,,He said his head\Nwas filled with Akaishi-san.
+Dialogue: 0,0:06:47.11,0:06:50.28,dialogue,,0,0,0,,How cute can this Akaishi-san be?
+Dialogue: 0,0:06:51.70,0:06:52.66,dialogue,,0,0,0,,Dear me!
+Dialogue: 0,0:06:52.66,0:06:54.58,dialogue,,0,0,0,,I'm counting on you!
+Dialogue: 0,0:07:03.13,0:07:05.42,dialogue,,0,0,0,,Minami-kun and Psycho?
+Dialogue: 0,0:07:05.42,0:07:07.63,dialogue,,0,0,0,,That's gotta be a mistake!
+Dialogue: 0,0:07:07.63,0:07:08.63,dialogue,,0,0,0,,He's here!
+Dialogue: 0,0:07:09.34,0:07:10.34,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:07:10.34,0:07:12.43,dialogue,,0,0,0,,He's by himself.
+Dialogue: 0,0:07:12.43,0:07:15.06,dialogue,,0,0,0,,Oh well. I guess it was a false alarm.
+Dialogue: 0,0:07:15.06,0:07:17.27,dialogue,,0,0,0,,There's no way he hooked up with Psycho.
+Dialogue: 0,0:07:17.27,0:07:19.52,dialogue,,0,0,0,,You almost gave me a heart attack!
+Dialogue: 0,0:07:23.44,0:07:27.23,dialogue,,0,0,0,,Your sister asked me\Nto pass you your lunch.
+Dialogue: 0,0:07:27.23,0:07:32.49,dialogue,,0,0,0,,And d-don't ignore the emergency alerts!
+Dialogue: 0,0:07:32.49,0:07:34.49,dialogue,,0,0,0,,Um... that's because...
+Dialogue: 0,0:07:34.49,0:07:36.45,dialogue,,0,0,0,,it's probably... going to...
+Dialogue: 0,0:07:38.41,0:07:41.62,dialogue,,0,0,0,,appear again tonight... the kaiju!
+Dialogue: 0,0:07:43.06,0:07:44.08,dialogue,,0,0,0,,Okay.
+Dialogue: 0,0:07:44.75,0:07:45.96,dialogue,,0,0,0,,I won't.
+Dialogue: 0,0:07:51.01,0:07:52.68,dialogue,,0,0,0,,They split us up.
+Dialogue: 0,0:07:54.22,0:07:57.60,dialogue,,0,0,0,,We might not be in the same class,\Nbut let's have lunch together!
+Dialogue: 0,0:07:57.60,0:07:58.60,dialogue,,0,0,0,,O-Okay.
+Dialogue: 0,0:08:00.39,0:08:01.85,dialogue,,0,0,0,,I'll see you later!
+Dialogue: 0,0:08:01.85,0:08:03.81,dialogue,,0,0,0,,See you...
+Dialogue: 0,0:08:03.81,0:08:07.77,dialogue,,0,0,0,,Congratulations on becoming a couple,\NKuroe-san!
+Dialogue: 0,0:08:07.77,0:08:10.86,dialogue,,0,0,0,,I'm so happy, it feels like\NI got a boyfriend, too!
+Dialogue: 0,0:08:10.86,0:08:12.24,dialogue,,0,0,0,,Thanks.
+Dialogue: 0,0:08:12.99,0:08:14.49,dialogue,,0,0,0,,Let's celebrate!
+Dialogue: 0,0:08:14.49,0:08:16.57,dialogue,,0,0,0,,Please invite Harugon while you're at it!
+Dialogue: 0,0:08:18.58,0:08:21.71,dialogue,,0,0,0,,I wanted to spend\Nmy second year in peace...
+Dialogue: 0,0:08:21.71,0:08:23.79,dialogue,,0,0,0,,Now I have so many things to worry about.
+Dialogue: 0,0:08:23.79,0:08:27.34,dialogue,,0,0,0,,I'm not looking forward to a new class...
+Dialogue: 0,0:08:27.34,0:08:30.34,dialogue,,0,0,0,,I'm so glad we're in the same class!
+Dialogue: 0,0:08:30.34,0:08:33.43,dialogue,,0,0,0,,What if another scary gal\Nsets her sights on me?
+Dialogue: 0,0:08:33.43,0:08:36.93,dialogue,,0,0,0,,If that happens, I'll be there\Nto protect you in Minami's stead!
+Dialogue: 0,0:08:37.40,0:08:38.81,dialogue,,0,0,0,,You will?
+Dialogue: 0,0:08:40.77,0:08:42.10,dialogue,,0,0,0,,That's reassuring!
+Dialogue: 0,0:08:43.73,0:08:46.48,dialogue,,0,0,0,,I gotta hand it to ya.
+Dialogue: 0,0:08:46.48,0:08:49.44,dialogue,,0,0,0,,How did you get close to Minami-kun?
+Dialogue: 0,0:08:49.44,0:08:50.82,dialogue,,0,0,0,,You got guts!
+Dialogue: 0,0:08:50.82,0:08:52.78,dialogue,,0,0,0,,Is this a jungle?!
+Dialogue: 0,0:08:52.78,0:08:53.78,dialogue,,0,0,0,,Manatsu-san!
+Dialogue: 0,0:08:53.78,0:08:56.16,dialogue,,0,0,0,,Tomosatsu-san, wanna go see this with me?
+Dialogue: 0,0:08:56.16,0:08:58.95,dialogue,,0,0,0,,I don't really watch\Nmovies with only humans.
+Dialogue: 0,0:08:58.95,0:09:01.16,dialogue,,0,0,0,,- Tomosatsu-san, gimme your number!\N- She's way too popular!
+Dialogue: 0,0:09:01.16,0:09:03.87,dialogue,,0,0,0,,- I don't have one~\N- You deaf or somethin'?
+Dialogue: 0,0:09:03.87,0:09:05.29,dialogue,,0,0,0,,Mornin'!
+Dialogue: 0,0:09:07.79,0:09:10.21,dialogue,,0,0,0,,I see a ton of familiar faces!
+Dialogue: 0,0:09:10.21,0:09:12.13,dialogue,,0,0,0,,I'm seriously on a roll!
+Dialogue: 0,0:09:12.13,0:09:14.34,dialogue,,0,0,0,,Rairi, you're looking cute today, too!
+Dialogue: 0,0:09:14.34,0:09:16.18,dialogue,,0,0,0,,The orange makeup really suits you!
+Dialogue: 0,0:09:16.18,0:09:17.30,dialogue,,0,0,0,,Doesn't it?
+Dialogue: 0,0:09:17.30,0:09:19.18,dialogue,,0,0,0,,I saw your makeup review yesterday!
+Dialogue: 0,0:09:19.18,0:09:20.22,dialogue,,0,0,0,,Thanks!
+Dialogue: 0,0:09:20.22,0:09:21.51,dialogue,,0,0,0,,Wh-Who's she?
+Dialogue: 0,0:09:21.51,0:09:23.02,dialogue,,0,0,0,,Her eyes are huge!
+Dialogue: 0,0:09:23.02,0:09:24.18,dialogue,,0,0,0,,He skin is so shiny!
+Dialogue: 0,0:09:24.18,0:09:26.23,dialogue,,0,0,0,,A girl at the top of the caste!
+Dialogue: 0,0:09:26.23,0:09:28.73,dialogue,,0,0,0,,If she decides to target me, I'm done for!
+Dialogue: 0,0:09:28.73,0:09:31.40,dialogue,,0,0,0,,Rairi, have you heard? About her?
+Dialogue: 0,0:09:32.15,0:09:34.49,dialogue,,0,0,0,,She's Minami-kun's new girlfriend.
+Dialogue: 0,0:09:41.79,0:09:43.27,dialogue,,0,0,0,,Sh-She's coming this way!
+Dialogue: 0,0:09:50.29,0:09:52.05,dialogue,,0,0,0,,Physical... assault!
+Dialogue: 0,0:09:55.55,0:09:57.38,dialogue,,0,0,0,,You're slouching, you know?
+Dialogue: 0,0:09:59.59,0:10:02.39,dialogue,,0,0,0,,Bad posture will make you look ugly!
+Dialogue: 0,0:10:02.39,0:10:03.56,dialogue,,0,0,0,,Stick your chest out!
+Dialogue: 0,0:10:04.85,0:10:07.44,dialogue,,0,0,0,,Your lips are super dry, too!
+Dialogue: 0,0:10:07.44,0:10:09.77,dialogue,,0,0,0,,What a waste of a pretty face!
+Dialogue: 0,0:10:09.77,0:10:10.90,dialogue,,0,0,0,,Over here.
+Dialogue: 0,0:10:12.65,0:10:14.86,dialogue,,0,0,0,,I wonder which color is best for you...
+Dialogue: 0,0:10:14.86,0:10:16.65,dialogue,,0,0,0,,Uh... Rairi?
+Dialogue: 0,0:10:16.65,0:10:18.24,dialogue,,0,0,0,,Right, let's go with this.
+Dialogue: 0,0:10:19.20,0:10:22.45,dialogue,,0,0,0,,First, we get your lips\Nready with a scrub.
+Dialogue: 0,0:10:23.20,0:10:25.45,dialogue,,0,0,0,,Then, we apply a concealer!
+Dialogue: 0,0:10:25.45,0:10:29.04,dialogue,,0,0,0,,We'll apply a bit of this lipstick\Nto the center of your lips,
+Dialogue: 0,0:10:29.04,0:10:31.92,dialogue,,0,0,0,,then use a finger\Nto spread it out to the sides!
+Dialogue: 0,0:10:31.92,0:10:34.80,dialogue,,0,0,0,,And lastly, we put\Non a dab of gloss and...
+Dialogue: 0,0:10:35.71,0:10:37.17,dialogue,,0,0,0,,we're done!
+Dialogue: 0,0:10:38.94,0:10:40.84,dialogue,,0,0,0,,Super cute, right?!
+Dialogue: 0,0:10:40.84,0:10:42.14,dialogue,,0,0,0,,I-I suppose...
+Dialogue: 0,0:10:42.14,0:10:44.56,dialogue,,0,0,0,,Her face does look a little brighter...
+Dialogue: 0,0:10:45.35,0:10:46.68,dialogue,,0,0,0,,You transformed big time!
+Dialogue: 0,0:10:47.23,0:10:49.14,dialogue,,0,0,0,,Positive Peace!
+Dialogue: 0,0:10:49.14,0:10:50.98,dialogue,,0,0,0,,P-Positive?!
+Dialogue: 0,0:10:50.98,0:10:52.61,dialogue,,0,0,0,,I'm Raimu Kono!
+Dialogue: 0,0:10:52.61,0:10:54.11,dialogue,,0,0,0,,Call me Rairi!
+Dialogue: 0,0:10:54.11,0:10:55.86,dialogue,,0,0,0,,Rairi, do me, too!
+Dialogue: 0,0:10:55.86,0:10:57.74,dialogue,,0,0,0,,You should totally do\Nsome makeup tutorials!
+Dialogue: 0,0:10:57.74,0:10:59.36,dialogue,,0,0,0,,Coming right up!
+Dialogue: 0,0:11:00.57,0:11:03.07,dialogue,,0,0,0,,There's no way a bit of lipstick\Nmade any difference.
+Dialogue: 0,0:11:03.07,0:11:04.66,dialogue,,0,0,0,,I'm a kaiju!
+Dialogue: 0,0:11:05.99,0:11:07.91,dialogue,,0,0,0,,But... for some reason...
+Dialogue: 0,0:11:09.16,0:11:10.58,dialogue,,0,0,0,,Next!
+Dialogue: 0,0:11:10.58,0:11:12.58,dialogue,,0,0,0,,I feel a little more...
+Dialogue: 0,0:11:12.59,0:11:15.42,dialogue,,0,0,0,,I-I'm Kuroe Akaishi.
+Dialogue: 0,0:11:15.42,0:11:17.71,dialogue,,0,0,0,,Don't be afraid to come talk to me.
+Dialogue: 0,0:11:17.71,0:11:19.55,dialogue,,0,0,0,,I'm pleased to meet you!
+Dialogue: 0,0:11:19.55,0:11:22.01,dialogue,,0,0,0,,- Pleased to meet you, too. -
+Dialogue: 0,0:11:22.01,0:11:24.01,dialogue,,0,0,0,,Very good. Next!
+Dialogue: 0,0:11:28.48,0:11:31.94,dialogue,,0,0,0,,I guess she's kind of a good person...?
+Dialogue: 0,0:11:39.99,0:11:42.11,dialogue,,0,0,0,,Wh-What is it?
+Dialogue: 0,0:11:42.11,0:11:44.82,dialogue,,0,0,0,,Something about you feels different.
+Dialogue: 0,0:11:44.82,0:11:47.62,dialogue,,0,0,0,,Oh? I thought so, too!
+Dialogue: 0,0:11:47.62,0:11:49.70,dialogue,,0,0,0,,I wonder if it's because of her lipstick?
+Dialogue: 0,0:11:49.70,0:11:52.67,dialogue,,0,0,0,,Her face has blossomed nicely...
+Dialogue: 0,0:11:52.67,0:11:56.59,dialogue,,0,0,0,,just like Biokaiju's first form!
+Dialogue: 0,0:11:57.17,0:11:58.67,dialogue,,0,0,0,,A k-kaiju?
+Dialogue: 0,0:12:00.26,0:12:01.97,dialogue,,0,0,0,,I'll go wash it off.
+Dialogue: 0,0:12:01.97,0:12:03.55,dialogue,,0,0,0,,But it's so pretty!
+Dialogue: 0,0:12:03.55,0:12:05.43,dialogue,,0,0,0,,It looks really good on you!
+Dialogue: 0,0:12:05.43,0:12:06.60,dialogue,,0,0,0,,You're very cute!
+Dialogue: 0,0:12:12.12,0:12:14.48,dialogue,,0,0,0,,Th-Thanks.
+Dialogue: 0,0:12:14.48,0:12:17.27,dialogue,,0,0,0,,Love really makes a girl focus\Non her appearance, doesn't it?
+Dialogue: 0,0:12:17.27,0:12:20.07,dialogue,,0,0,0,,N-No! Someone from class put this on me!
+Dialogue: 0,0:12:24.53,0:12:27.16,dialogue,,0,0,0,,It came off after I had lunch.
+Dialogue: 0,0:12:27.16,0:12:29.08,dialogue,,0,0,0,,It was such a pretty color, too...
+Dialogue: 0,0:12:29.08,0:12:32.21,dialogue,,0,0,0,,I wonder where they sell that lipstick.
+Dialogue: 0,0:12:32.21,0:12:34.17,dialogue,,0,0,0,,I wanna ask her.
+Dialogue: 0,0:12:37.50,0:12:39.21,dialogue,,0,0,0,,Nah, forget it.
+Dialogue: 0,0:12:41.57,0:12:43.34,dialogue,,0,0,0,,It looks really good on you!
+Dialogue: 0,0:12:43.34,0:12:44.38,dialogue,,0,0,0,,You're very cute!
+Dialogue: 0,0:12:47.30,0:12:49.01,dialogue,,0,0,0,,Tell me about it!
+Dialogue: 0,0:12:49.01,0:12:51.39,dialogue,,0,0,0,,U-Um... Rairi-san?!
+Dialogue: 0,0:12:52.02,0:12:54.98,dialogue,,0,0,0,,Where do they sell the lipstick\Nyou used just now?
+Dialogue: 0,0:12:57.29,0:12:58.76,dialogue,,0,0,0,,She's creeped out...
+Dialogue: 0,0:12:58.76,0:13:00.15,dialogue,,0,0,0,,and why wouldn't she be?
+Dialogue: 0,0:13:00.15,0:13:03.32,dialogue,,0,0,0,,How dare someone like me\Nwant to get pretty...
+Dialogue: 0,0:13:03.32,0:13:04.86,dialogue,,0,0,0,,Oh, that?
+Dialogue: 0,0:13:04.86,0:13:06.53,dialogue,,0,0,0,,Wanna go buy it together?
+Dialogue: 0,0:13:10.58,0:13:13.79,dialogue,,0,0,0,,Am I dreaming? I never thought\NI'd ever go shopping with a gal.
+Dialogue: 0,0:13:13.79,0:13:16.21,dialogue,,0,0,0,,What was your first name again?
+Dialogue: 0,0:13:16.21,0:13:17.83,dialogue,,0,0,0,,It's Kuroe.
+Dialogue: 0,0:13:17.83,0:13:19.25,dialogue,,0,0,0,,Kuro-taso it is!
+Dialogue: 0,0:13:20.96,0:13:22.09,dialogue,,0,0,0,,Taso?
+Dialogue: 0,0:13:26.51,0:13:27.76,dialogue,,0,0,0,,Here it is!
+Dialogue: 0,0:13:30.10,0:13:31.93,dialogue,,0,0,0,,Th-Thanks...
+Dialogue: 0,0:13:36.10,0:13:38.69,dialogue,,0,0,0,,Let's find a blush that goes with it!
+Dialogue: 0,0:13:38.69,0:13:40.82,dialogue,,0,0,0,,Yes, please...
+Dialogue: 0,0:13:40.82,0:13:43.28,dialogue,,0,0,0,,What's blush?
+Dialogue: 0,0:13:43.28,0:13:45.49,dialogue,,0,0,0,,Mind if I ask you something?
+Dialogue: 0,0:13:45.49,0:13:48.95,dialogue,,0,0,0,,Why did you want to become cuter?
+Dialogue: 0,0:13:48.95,0:13:49.99,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:13:49.99,0:13:53.04,dialogue,,0,0,0,,Just so I can factor that\Ninto my recommendation.
+Dialogue: 0,0:13:53.04,0:13:54.54,dialogue,,0,0,0,,W-Well...
+Dialogue: 0,0:13:54.54,0:13:56.41,dialogue,,0,0,0,,Um... Let's see...
+Dialogue: 0,0:13:57.29,0:14:01.59,dialogue,,0,0,0,,I've had this s-sickness\Nsince I was young...
+Dialogue: 0,0:14:01.59,0:14:04.76,dialogue,,0,0,0,,and I'm sensitive about the symptoms\Nthat break out all over my body.
+Dialogue: 0,0:14:04.76,0:14:07.55,dialogue,,0,0,0,,I just can't get along well with people.
+Dialogue: 0,0:14:07.55,0:14:10.80,dialogue,,0,0,0,,Because I'm afraid\Nto be honest, Minami-kun...
+Dialogue: 0,0:14:10.80,0:14:16.02,dialogue,,0,0,0,,I cause a lot of misunderstandings\Nwith the person I love.
+Dialogue: 0,0:14:16.02,0:14:20.73,dialogue,,0,0,0,,If I were just a little more confident,\NI could tell him how much I loved him.
+Dialogue: 0,0:14:21.36,0:14:22.57,dialogue,,0,0,0,,But today...
+Dialogue: 0,0:14:22.57,0:14:25.23,dialogue,,0,0,0,,when Minami-kun told me\Nthat he liked my lipstick,
+Dialogue: 0,0:14:25.23,0:14:28.91,dialogue,,0,0,0,,I felt all light and fluffy on the inside,\Nas if I could do anything.
+Dialogue: 0,0:14:30.61,0:14:36.16,dialogue,,0,0,0,,I'm sure that's how I build confidence!\NBy having a lot of those sparkly moments.
+Dialogue: 0,0:14:36.16,0:14:37.54,dialogue,,0,0,0,,Th-That's why...
+Dialogue: 0,0:14:37.54,0:14:41.21,dialogue,,0,0,0,,I want to do my best,\Neven if I can't be as cute as you.
+Dialogue: 0,0:14:45.51,0:14:47.63,dialogue,,0,0,0,,Wh-What's wrong?!
+Dialogue: 0,0:14:47.63,0:14:49.30,dialogue,,0,0,0,,My bad!
+Dialogue: 0,0:14:49.30,0:14:51.55,dialogue,,0,0,0,,You just reminded me about my own past.
+Dialogue: 0,0:14:52.30,0:14:55.10,dialogue,,0,0,0,,Don't worry! You'll be able to change!
+Dialogue: 0,0:14:56.77,0:14:58.68,dialogue,,0,0,0,,Thank you! Please come again!
+Dialogue: 0,0:15:01.40,0:15:02.81,dialogue,,0,0,0,,It's so noisy!
+Dialogue: 0,0:15:02.81,0:15:04.98,dialogue,,0,0,0,,There's construction going on everywhere!
+Dialogue: 0,0:15:04.98,0:15:07.74,dialogue,,0,0,0,,Especially around the school\Nbecause of the kaiju...
+Dialogue: 0,0:15:07.74,0:15:09.65,dialogue,,0,0,0,,You're making me feel bad...
+Dialogue: 0,0:15:09.65,0:15:10.95,dialogue,,0,0,0,,Wanna go snap a photo together?
+Dialogue: 0,0:15:10.95,0:15:14.70,dialogue,,0,0,0,,Um, you sure I don't need\Nto buy you a replacement?
+Dialogue: 0,0:15:14.70,0:15:17.66,dialogue,,0,0,0,,For the lipstick you used on me.
+Dialogue: 0,0:15:17.66,0:15:19.62,dialogue,,0,0,0,,Don't sweat it!
+Dialogue: 0,0:15:19.62,0:15:21.50,dialogue,,0,0,0,,It won't fit into my bag anyway!
+Dialogue: 0,0:15:25.84,0:15:28.38,dialogue,,0,0,0,,The water pipe burst!
+Dialogue: 0,0:15:30.03,0:15:31.26,dialogue,,0,0,0,,Rairi-san!
+Dialogue: 0,0:15:31.26,0:15:32.72,dialogue,,0,0,0,,Are you all right?
+Dialogue: 0,0:15:44.11,0:15:46.32,dialogue,,0,0,0,,R-Rairi-san?
+Dialogue: 0,0:16:02.25,0:16:03.50,dialogue,,0,0,0,,Rairi-san?!
+Dialogue: 0,0:16:03.50,0:16:05.08,dialogue,,0,0,0,,She's looking for something!
+Dialogue: 0,0:16:07.75,0:16:09.34,dialogue,,0,0,0,,I-Is this it?!
+Dialogue: 0,0:16:14.97,0:16:16.68,dialogue,,0,0,0,,What a scare that was!
+Dialogue: 0,0:16:17.76,0:16:19.85,dialogue,,0,0,0,,Did your clothes get wet?
+Dialogue: 0,0:16:19.85,0:16:21.43,dialogue,,0,0,0,,N-Nope.
+Dialogue: 0,0:16:21.43,0:16:24.27,dialogue,,0,0,0,,Wow! That came out of nowhere!
+Dialogue: 0,0:16:25.40,0:16:27.04,dialogue,,0,0,0,,Rairi-san, what was...
+Dialogue: 0,0:16:27.05,0:16:28.11,dialogue,,0,0,0,,Let's go!
+Dialogue: 0,0:16:38.41,0:16:40.75,dialogue,,0,0,0,,She sure is taking her time\Nin the bathroom.
+Dialogue: 0,0:16:45.29,0:16:48.16,dialogue,,0,0,0,,I-Is that you, Rairi-san?
+Dialogue: 0,0:16:54.51,0:16:55.97,dialogue,,0,0,0,,Do I gross you out?
+Dialogue: 0,0:16:55.97,0:16:57.22,dialogue,,0,0,0,,She spoke!
+Dialogue: 0,0:16:57.22,0:16:59.10,dialogue,,0,0,0,,U-Uh, no...
+Dialogue: 0,0:16:59.57,0:17:01.85,dialogue,,0,0,0,,I think I can share my story with you.
+Dialogue: 0,0:17:03.48,0:17:06.35,dialogue,,0,0,0,,Mind listening?
+Dialogue: 0,0:17:08.65,0:17:13.19,dialogue,,0,0,0,,People used to tease me\Nby calling me Gorirairi.
+Dialogue: 0,0:17:14.32,0:17:15.91,dialogue,,0,0,0,,It wasn't easy,
+Dialogue: 0,0:17:15.91,0:17:20.99,dialogue,,0,0,0,,but because I was always so cheerful,\NI leaned into it with gorilla jokes.
+Dialogue: 0,0:17:20.99,0:17:24.58,dialogue,,0,0,0,,And then, when I was in my\Nthird year of middle school,
+Dialogue: 0,0:17:24.58,0:17:27.54,dialogue,,0,0,0,,the classmate I had a crush\Non found my jokes really funny.
+Dialogue: 0,0:17:27.54,0:17:30.50,dialogue,,0,0,0,,And before I knew it,\Nwe became like a comedy duo.
+Dialogue: 0,0:17:31.05,0:17:33.67,dialogue,,0,0,0,,It was the first time I felt lucky\Nto be born a gorilla.
+Dialogue: 0,0:17:34.47,0:17:39.10,dialogue,,0,0,0,,I was happy that I could be beside him\Nand acted like a gorilla every day.
+Dialogue: 0,0:17:42.31,0:17:45.48,dialogue,,0,0,0,,I have the most fun when I'm with you!
+Dialogue: 0,0:17:46.44,0:17:48.69,dialogue,,0,0,0,,D-Don't say that!
+Dialogue: 0,0:17:48.69,0:17:50.82,dialogue,,0,0,0,,You're making me fall for you!
+Dialogue: 0,0:17:50.82,0:17:53.28,dialogue,,0,0,0,,Go ahead. I don't mind.
+Dialogue: 0,0:17:54.99,0:17:56.78,dialogue,,0,0,0,,But he already had a girlfriend.
+Dialogue: 0,0:17:58.28,0:17:59.87,dialogue,,0,0,0,,Gorirairi?
+Dialogue: 0,0:17:59.87,0:18:02.24,dialogue,,0,0,0,,I think she's into you, Yuu-kun.
+Dialogue: 0,0:18:02.24,0:18:04.66,dialogue,,0,0,0,,Nah, I'll pass on the gorilla.
+Dialogue: 0,0:18:10.29,0:18:12.75,dialogue,,0,0,0,,Rairi's been pretty down these days...
+Dialogue: 0,0:18:12.75,0:18:16.51,dialogue,,0,0,0,,Don't be a drag, Rairi!\NDo the thing you always do!
+Dialogue: 0,0:18:17.47,0:18:20.05,dialogue,,0,0,0,,Here you go! Your favorite!
+Dialogue: 0,0:18:24.47,0:18:27.89,dialogue,,0,0,0,,You wanna play with a gorilla?\NThen a gorilla is what you're gonna get!
+Dialogue: 0,0:18:27.89,0:18:29.56,dialogue,,0,0,0,,I hate you all!
+Dialogue: 0,0:18:29.56,0:18:31.86,dialogue,,0,0,0,,I hate idiots who can't\Nput themselves in another's shoes!
+Dialogue: 0,0:18:31.86,0:18:34.57,dialogue,,0,0,0,,I hate boys who lead others on\Neven when they already have a girlfriend!
+Dialogue: 0,0:18:34.57,0:18:36.78,dialogue,,0,0,0,,I hate this world that shuns ugly people!
+Dialogue: 0,0:18:36.78,0:18:37.99,dialogue,,0,0,0,,I hate my face!
+Dialogue: 0,0:18:37.99,0:18:39.45,dialogue,,0,0,0,,I hate myself!
+Dialogue: 0,0:18:39.45,0:18:42.03,dialogue,,0,0,0,,All of it!
+Dialogue: 0,0:18:46.95,0:18:50.08,dialogue,,0,0,0,,Luckily, I landed in some bushes\Non the side of the road
+Dialogue: 0,0:18:50.08,0:18:51.92,dialogue,,0,0,0,,and ended up in hospital for a month.
+Dialogue: 0,0:18:53.17,0:18:56.46,dialogue,,0,0,0,,Everyone came to visit me to apologize,
+Dialogue: 0,0:18:56.46,0:18:59.18,dialogue,,0,0,0,,but my heart remained frozen.
+Dialogue: 0,0:18:59.18,0:19:01.89,dialogue,,0,0,0,,They're still laughing\Nat me on the inside, I thought.
+Dialogue: 0,0:19:04.10,0:19:08.06,dialogue,,0,0,0,,But I was the one\Nwho hated myself the most.
+Dialogue: 0,0:19:11.19,0:19:14.02,dialogue,,0,0,0,,That's when I came across this.
+Dialogue: 0,0:19:14.65,0:19:19.61,dialogue,,0,0,0,,It came packaged with a magazine\Nand was a tie-in with a famous actress.
+Dialogue: 0,0:19:20.66,0:19:22.32,dialogue,,0,0,0,,As if this will work on a gorilla.
+Dialogue: 0,0:19:34.38,0:19:38.21,dialogue,,0,0,0,,Hold on, you look different today,\NRaimu-chan!
+Dialogue: 0,0:19:39.09,0:19:41.05,dialogue,,0,0,0,,Is it the makeup?
+Dialogue: 0,0:19:41.05,0:19:42.51,dialogue,,0,0,0,,You look so cute!
+Dialogue: 0,0:19:44.26,0:19:45.89,dialogue,,0,0,0,,Cute?
+Dialogue: 0,0:19:45.89,0:19:47.06,dialogue,,0,0,0,,Me?
+Dialogue: 0,0:19:53.60,0:19:56.94,dialogue,,0,0,0,,I was looking for something\Nto break through the darkness.
+Dialogue: 0,0:19:56.94,0:19:58.19,dialogue,,0,0,0,,For the longest time.
+Dialogue: 0,0:19:58.19,0:20:02.45,dialogue,,0,0,0,,I would dry my skin out\Nfrom practicing my makeup over and over.
+Dialogue: 0,0:20:02.45,0:20:05.66,dialogue,,0,0,0,,I would get uneasy\Nwhen no one complimented me.
+Dialogue: 0,0:20:05.66,0:20:07.91,dialogue,,0,0,0,,I felt like giving up many times.
+Dialogue: 0,0:20:07.91,0:20:09.41,dialogue,,0,0,0,,Whenever that happened,
+Dialogue: 0,0:20:09.41,0:20:13.92,dialogue,,0,0,0,,I would then cheer myself up\Nin front of the mirror by saying,
+Dialogue: 0,0:20:13.92,0:20:16.50,dialogue,,0,0,0,,"Don't worry! You're the cutest!\NPositive Peace!"
+Dialogue: 0,0:20:18.25,0:20:22.22,dialogue,,0,0,0,,It's only recently\Nthat I started to like myself.
+Dialogue: 0,0:20:22.65,0:20:23.83,dialogue,,0,0,0,,That's amazing!
+Dialogue: 0,0:20:23.83,0:20:27.35,dialogue,,0,0,0,,How much practice did you have\Nto do to become that good?
+Dialogue: 0,0:20:28.68,0:20:32.69,dialogue,,0,0,0,,But I still can't show my real face\Nto anyone I don't trust.
+Dialogue: 0,0:20:32.69,0:20:35.52,dialogue,,0,0,0,,Keep my past as a gorilla\Nsecret from the others, okay?
+Dialogue: 0,0:20:36.31,0:20:38.32,dialogue,,0,0,0,,I have a dream.
+Dialogue: 0,0:20:38.32,0:20:41.36,dialogue,,0,0,0,,A dream to launch\Nmy own brand of cosmetics.
+Dialogue: 0,0:20:41.36,0:20:44.11,dialogue,,0,0,0,,It's for all the girls like us\Nwho lack confidence
+Dialogue: 0,0:20:44.11,0:20:47.78,dialogue,,0,0,0,,and need a little push\Nto change themselves.
+Dialogue: 0,0:20:47.78,0:20:50.83,dialogue,,0,0,0,,That's why I do makeup reviews every day!
+Dialogue: 0,0:20:50.83,0:20:52.66,dialogue,,0,0,0,,So I can get brand sponsorships!
+Dialogue: 0,0:20:52.66,0:20:55.62,dialogue,,0,0,0,,You'll definitely be able to do it!
+Dialogue: 0,0:20:55.62,0:20:58.71,dialogue,,0,0,0,,Make something\Nthat can turn even a kaiju cute!
+Dialogue: 0,0:20:58.71,0:21:00.17,dialogue,,0,0,0,,Huh? A kaiju?
+Dialogue: 0,0:21:00.76,0:21:05.34,dialogue,,0,0,0,,Uh... I meant something\Nthat's super effective!
+Dialogue: 0,0:21:05.34,0:21:07.05,dialogue,,0,0,0,,Roger! I'll do just that!
+Dialogue: 0,0:21:07.05,0:21:10.93,dialogue,,0,0,0,,Everyone from gorillas\Nto kaiju can become cute!
+Dialogue: 0,0:21:11.93,0:21:14.06,dialogue,,0,0,0,,She's so strong!
+Dialogue: 0,0:21:15.14,0:21:18.48,dialogue,,0,0,0,,It looks like every wonderful person\Nhas a story behind them...
+Dialogue: 0,0:21:19.77,0:21:21.78,dialogue,,0,0,0,,I need to do my best, too!
+Dialogue: 0,0:21:22.69,0:21:23.90,dialogue,,0,0,0,,I'm home!
+Dialogue: 0,0:21:24.57,0:21:26.91,dialogue,,0,0,0,,Welcome back, Kuro-tan!
+Dialogue: 0,0:21:28.03,0:21:30.74,dialogue,,0,0,0,,What's wrong with your face?!\NIs that makeup?!
+Dialogue: 0,0:21:30.74,0:21:32.62,dialogue,,0,0,0,,Is it really that surprising?
+Dialogue: 0,0:21:32.62,0:21:33.87,dialogue,,0,0,0,,You too, Jumbo King?
+Dialogue: 0,0:21:35.46,0:21:38.96,dialogue,,0,0,0,,Well, I don't think it suits you.
+Dialogue: 0,0:21:38.96,0:21:41.46,dialogue,,0,0,0,,I like you just the way you are.
+Dialogue: 0,0:21:42.05,0:21:44.76,dialogue,,0,0,0,,I'll be the one to decide\Nwhich version of me I like the best!
+Dialogue: 0,0:21:45.80,0:21:47.89,dialogue,,0,0,0,,You're just doing that\Nfor Minami-kun, aren't you?
+Dialogue: 0,0:21:50.81,0:21:52.81,dialogue,,0,0,0,,Does it really not suit me?
+Dialogue: 0,0:21:52.81,0:21:55.94,dialogue,,0,0,0,,No, Rairi-san can't be wrong.
+Dialogue: 0,0:22:01.69,0:22:03.65,dialogue,,0,0,0,,Are you ready for the class field trip?
+Dialogue: 0,0:22:03.65,0:22:05.44,dialogue,,0,0,0,,I can't wait to visit Okutama!
+Dialogue: 0,0:22:05.44,0:22:07.53,dialogue,,0,0,0,,Class field trip?
+Dialogue: 0,0:22:07.53,0:22:10.20,dialogue,,0,0,0,,I wonder if we'll be able\Nto spend our free time together.
+Dialogue: 0,0:22:11.74,0:22:14.20,dialogue,,0,0,0,,I'll bring my lipstick along.
+Dialogue: 0,0:22:14.20,0:22:17.58,dialogue,,0,0,0,,It made Minami-kun happy after all...
+Dialogue: 0,0:22:17.58,0:22:18.71,dialogue,,0,0,0,,I think.
+Dialogue: 0,0:22:26.26,0:22:27.59,dialogue,,0,0,0,,Kuro-tan, dinner!
+Dialogue: 0,0:22:29.51,0:22:32.05,dialogue,,0,0,0,,Hey! Why did you scream so loudly?!
+Dialogue: 0,0:22:32.05,0:22:34.31,dialogue,,0,0,0,,You're disturbing\Nthe good people of Tokyo!
+Dialogue: 0,0:22:34.31,0:22:37.31,dialogue,,0,0,0,,Don't just barge in like that!
+Dialogue: 0,0:22:38.98,0:22:41.86,dialogue,,0,0,0,,Don't wake me up
+Dialogue: 0,0:22:41.86,0:22:45.78,dialogue,,0,0,0,,I know this is a dream
+Dialogue: 0,0:22:45.78,0:22:50.20,dialogue,,0,0,0,,Please, stop time
+Dialogue: 0,0:22:50.20,0:22:57.75,dialogue,,0,0,0,,Touched by that kindness of yours,
+Dialogue: 0,0:22:57.75,0:23:02.21,dialogue,,0,0,0,,Colors bloomed
+Dialogue: 0,0:23:05.75,0:23:08.47,dialogue,,0,0,0,,Don't stop loving me
+Dialogue: 0,0:23:08.47,0:23:12.51,dialogue,,0,0,0,,I won't get in your way
+Dialogue: 0,0:23:12.51,0:23:16.85,dialogue,,0,0,0,,I am a gray landscape
+Dialogue: 0,0:23:16.85,0:23:23.19,dialogue,,0,0,0,,Why are you interested in me?
+Dialogue: 0,0:23:23.19,0:23:27.44,dialogue,,0,0,0,,There's nothing good about me
+Dialogue: 0,0:23:27.44,0:23:29.90,dialogue,,0,0,0,,Love... Hate...
+Dialogue: 0,0:23:29.90,0:23:32.57,dialogue,,0,0,0,,I don't really know, but
+Dialogue: 0,0:23:32.57,0:23:35.62,dialogue,,0,0,0,,My heartbeat is glitching out
+Dialogue: 0,0:23:35.62,0:23:37.12,dialogue,,0,0,0,,It's your fault
+Dialogue: 0,0:23:37.41,0:23:41.96,dialogue,,0,0,0,,Even if it's not an ordinary romance
+Dialogue: 0,0:23:41.96,0:23:44.42,dialogue,,0,0,0,,Even if it's not beautiful
+Dialogue: 0,0:23:44.42,0:23:48.88,dialogue,,0,0,0,,Isn't being myself enough?
+Dialogue: 0,0:23:48.88,0:23:52.51,dialogue,,0,0,0,,I might be awkward,
+Dialogue: 0,0:23:52.51,0:23:56.51,dialogue,,0,0,0,,but there's something I want you to know
+Dialogue: 0,0:23:56.51,0:23:59.85,dialogue,,0,0,0,,It's a secret, but I'm serious
+Dialogue: 0,0:24:09.19,0:24:10.65,dialogue,,0,0,0,,Next week dessert is...
+Dialogue: 0,0:24:10.65,0:24:11.90,dialogue,,0,0,0,,Marshmallows!
+Dialogue: 0,0:24:11.90,0:24:14.07,dialogue,,0,0,0,,They're delicious both\Nas is and roasted!

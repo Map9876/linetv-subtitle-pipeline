@@ -1,0 +1,246 @@
+﻿[Script Info]
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+ScriptType: v4.00+
+Title: Bilibili Subtitle
+WrapStyle: 0
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,75,&H00FFFFFF,&H0000FFF1,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+Style: FLIT - Dialogue,Noto Sans,85,&H00FFFFFF,&H0000FFF1,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: 大标题,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,65,1
+Style: 小标题,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,65,1
+Style: 屏幕-7,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,7,10,10,65,1
+Style: 屏幕-8,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,8,10,10,65,1
+Style: 屏幕-9,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,9,10,10,65,1
+Style: 对白,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: screen,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,96,96,65,1
+Style: 屏幕,Noto Sans,80,&H00FFFFFF,&H001A1BBC,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,0,0,7,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:16.78,0:00:21.42,screen,,0,0,0,,{\fad(1220,460)\fs80\pos(867.2,515.2)}Adaptation of China Literature's author\NMaoni's novel Ever Night
+Dialogue: 0,0:00:50.98,0:00:52.90,screen,,0,0,0,,{\bord4\c&H1C2132&\3c&HADF7FD&\b1\frz355.6\pos(944,843.754)}Supreme Sense
+Dialogue: 0,0:01:11.82,0:01:14.18,screen,,0,0,0,,{\bord4\c&H1C2132&\3c&HADF7FD&\b1\frz358.2\pos(816,749.385)}Supreme Sense
+Dialogue: 0,0:03:51.06,0:03:54.38,screen,,0,0,0,,{\b1\fs120\fad(900,0)\c&HE1E4E1&\t(0,3300,\fs135)\pos(1296.356,462.4)}Ever Night\N{\3c&H271F82&\fs60\bord3}Season One
+Dialogue: 0,0:03:54.70,0:03:58.50,screen,,0,0,0,,{\fad(1180,940)\pos(960,500.8)\c&HD9D3D4&}Episode 2
+Dialogue: 0,0:09:39.02,0:09:41.22,screen,,0,0,0,,{\fad(340,380)\an1\fs80\b1\c&HFFFAFB&\pos(123.733,465.401)}Lv Qingchen
+Dialogue: 0,0:10:27.30,0:10:28.30,screen,,0,0,0,,{\bord4\fs50\c&H26130F&\3c&H866A61&\b1\pos(1016.229,501.486)}None
+Dialogue: 0,0:20:00.42,0:20:08.38,screen,,0,0,0,,{\c&H050E23&\b1\fs60\move(873.6,545.6,912,654.4,2100,6020)}Chang'an
+Dialogue: 0,0:20:08.38,0:20:08.78,screen,,0,0,0,,{\c&H070E16&\b1\fs60\pos(952,680.615)}Chang'an
+Dialogue: 0,0:20:05.46,0:20:10.06,screen,,0,0,0,,{\c&H0A103A&\b1\fs60\bord4\3c&H3E4E69&\move(711.771,335.754,1015.771,616.708,2900,3580)}Golden Horde
+Dialogue: 0,0:20:08.38,0:20:10.06,screen,,0,0,0,,{\c&H0A1328&\b1\fs80\move(1145.6,160.631,1577.6,567.831,20,660)}Wasteland
+Dialogue: 0,0:20:08.38,0:20:10.06,screen,,0,0,0,,{\c&H00010E&\b1\fs40\move(844.267,146.062,1133.867,543.862,20,660)}Helan City
+Dialogue: 0,0:20:08.78,0:20:10.06,screen,,0,0,0,,{\c&H0C151C&\b1\fs70\move(747.2,53.292,790.4,138.538,20,260)}North
+Dialogue: 0,0:20:10.10,0:20:10.66,screen,,0,0,0,,{\c&H0C0F1C&\b1\fs70\move(300.424,586.816,950.4,111.138,20,540)}Western Wasteland
+Dialogue: 0,0:20:10.30,0:20:12.26,screen,,0,0,0,,{\c&H0C0F1C&\b1\fs60\move(174.926,874.423,709.581,400.062,20,460)}Zhaoyang City
+Dialogue: 0,0:20:10.34,0:20:12.26,screen,,0,0,0,,{\c&H151741&\b1\fs70\move(213.038,665.469,620.218,284.469,20,420)}Yuelun Kingdom
+Dialogue: 0,0:20:12.38,0:20:13.78,screen,,0,0,0,,{\c&H0B131B&\b1\fs60\move(1521.057,1068.554,851.704,135.831,20,380)}Great Marsh
+Dialogue: 0,0:20:12.50,0:20:13.78,screen,,0,0,0,,{\bord4\c&H1D1953&\b1\fs70\move(1350.14,955.808,998.4,445.038,20,260)\3c&H45668B&}Southern Jin Kingdom
+Dialogue: 0,0:20:15.66,0:20:16.94,screen,,0,0,0,,{\c&H151633&\b1\bord4\3c&H3E4E69&\fs60\move(406.4,568,785.334,813,20,180)}Golden Horde
+Dialogue: 0,0:20:15.66,0:20:16.94,screen,,0,0,0,,{\c&H050E23&\b1\fs90\move(1152.801,295.962,1469.021,557.308,20,180)}Wasteland
+Dialogue: 0,0:20:15.66,0:20:16.94,screen,,0,0,0,,{\c&H14171E&\b1\fs60\move(709.298,291.5,1073.611,547.608,20,180)}Helan City
+Dialogue: 0,0:20:15.74,0:20:16.94,screen,,0,0,0,,{\c&H080F1B&\b1\fs70\move(586.397,69.738,673.589,107.354,20,100)}North
+Dialogue: 0,0:20:17.22,0:20:18.78,screen,,0,0,0,,{\c&H151119&\bord4\b1\fs80\move(1188.529,930.492,969.866,453.908,20,140)\3c&H476194&}Xiling
+Dialogue: 0,0:20:17.22,0:20:18.78,screen,,0,0,0,,{\c&H151119&\b1\bord4\fs70\move(1468.656,804.577,1289.466,255.7,20,140)\3c&H212E47&}Peach Mountain
+Dialogue: 0,0:20:18.78,0:20:20.82,screen,,0,0,0,,{\c&H151119&\b1\fs80\t(20,2020,\fs50)\move(971.2,481.6,1309.071,947.7,20,2020)}Xiling
+Dialogue: 0,0:20:18.78,0:20:20.82,screen,,0,0,0,,{\c&H151119&\b1\fs70\t(20,2020,\fs50)\move(1306.812,266.085,1468.761,904.4,20,2020)}Peach Mountain
+Dialogue: 0,0:20:20.30,0:21:51.82,screen,,0,0,0,,{\c&H0D1314&\b1\fs50\move(834.669,73.492,937.085,502.592,20,1420)}Chang'an
+Dialogue: 0,0:20:20.78,0:21:51.82,screen,,0,0,0,,{\c&H11143C&\b1\fs60\move(208.232,99.746,395.437,330.116,20,940)}Yuelun Kingdom
+Dialogue: 0,0:20:21.38,0:21:51.82,screen,,0,0,0,,{\c&H191836&\b1\fs50\move(1416.21,263.246,1399.718,329.692,20,340)}Yan Kingdom
+Dialogue: 0,0:21:53.42,0:21:58.30,screen,,0,0,0,,{\frz355.3\fad(620,0)\bord4\3c&H264255&\c&H010812&\b1\pos(952,877.654)}Supreme Sense
+Dialogue: 0,0:21:53.42,0:21:58.30,screen,,0,0,0,,{\an1\fs45\fad(620,0)\b1\c&HF5F5F5&\pos(33.334,384.977)}"May all beings be free from old age, death, and harm,\Nand enter the path of wisdom." \N- Ever Night Ch.7
+Dialogue: 0,0:21:58.30,0:22:03.30,screen,,0,0,0,,{\an1\fs45\fad(0,0)\b1\c&HF5F5F5&\pos(81.6,704)}Ning Que: "Sang Sang, never forget: \NWe fought so hard to survive.\N So we can't just die easily."\NFrom Chapter Eight of Volume One in Ever Night.
+Dialogue: 0,0:22:03.30,0:22:08.26,screen,,0,0,0,,{\an1\fs45\fad(0,700)\b1\c&HF5F5F5&\pos(40,712)}"Only a dead enemy is a safe, good enemy.\NOnly then might he salute the corpse with limited respect."\NFrom Chapter Twelve of Volume One in Ever Night.
+Dialogue: 0,0:00:37.60,0:00:38.36,对白,,0,0,0,,Keep up!
+Dialogue: 0,0:00:59.47,0:01:00.32,对白,,0,0,0,,Who are you?
+Dialogue: 0,0:01:00.74,0:01:01.73,对白,,0,0,0,,Is that your business?
+Dialogue: 0,0:01:02.62,0:01:04.88,对白,,0,0,0,,How could there be such a rogue in our Great Tang?
+Dialogue: 0,0:01:41.95,0:01:42.67,对白,,0,0,0,,Why the detour?
+Dialogue: 0,0:01:43.95,0:01:47.07,对白,,0,0,0,,My master switched to the Beishan Route\Nfor fear of word leaking out.
+Dialogue: 0,0:01:48.60,0:01:49.55,对白,,0,0,0,,I'm your guide.
+Dialogue: 0,0:01:49.72,0:01:50.69,对白,,0,0,0,,Just follow my lead,
+Dialogue: 0,0:01:51.03,0:01:52.16,对白,,0,0,0,,and no one can stop you.
+Dialogue: 0,0:01:53.25,0:01:55.00,对白,,0,0,0,,Just do your job.
+Dialogue: 0,0:01:56.38,0:01:57.64,对白,,0,0,0,,A sudden route change?
+Dialogue: 0,0:01:58.63,0:02:00.25,对白,,0,0,0,,You really think someone bold enough
+Dialogue: 0,0:02:00.25,0:02:01.81,对白,,0,0,0,,to assassinate a princess of Great Tang
+Dialogue: 0,0:02:01.81,0:02:03.21,对白,,0,0,0,,wouldn't have a backup plan?
+Dialogue: 0,0:02:04.16,0:02:06.59,对白,,0,0,0,,You really couldn't
+Dialogue: 0,0:02:07.14,0:02:08.50,对白,,0,0,0,,be any dumber.
+Dialogue: 0,0:04:13.93,0:04:14.64,对白,,0,0,0,,Sang Sang,
+Dialogue: 0,0:04:14.77,0:04:16.99,对白,,0,0,0,,we get them through this stretch, and then we leave.
+Dialogue: 0,0:04:18.47,0:04:19.68,对白,,0,0,0,,Can't we convince them?
+Dialogue: 0,0:04:20.70,0:04:22.95,对白,,0,0,0,,They must have got backup waiting ahead.
+Dialogue: 0,0:04:23.17,0:04:24.71,对白,,0,0,0,,So they won't listen to me.
+Dialogue: 0,0:04:25.75,0:04:28.48,对白,,0,0,0,,What about your question for that sir?
+Dialogue: 0,0:04:30.64,0:04:31.30,对白,,0,0,0,,Sang Sang.
+Dialogue: 0,0:04:31.98,0:04:33.91,对白,,0,0,0,,I found you among the dead.
+Dialogue: 0,0:04:34.75,0:04:36.63,对白,,0,0,0,,We fought so hard to survive.
+Dialogue: 0,0:04:37.10,0:04:39.51,对白,,0,0,0,,So we can't just die like that.
+Dialogue: 0,0:05:11.33,0:05:12.18,对白,,0,0,0,,What's the matter?
+Dialogue: 0,0:05:17.49,0:05:18.40,对白,,0,0,0,,How should I address you?
+Dialogue: 0,0:05:21.55,0:05:22.32,对白,,0,0,0,,Sang Sang.
+Dialogue: 0,0:05:23.40,0:05:24.86,对白,,0,0,0,,Chat with me a while, would you?
+Dialogue: 0,0:05:25.27,0:05:25.57,对白,,0,0,0,,Let's go.
+Dialogue: 0,0:05:45.28,0:05:46.54,对白,,0,0,0,,The young master saved my life.
+Dialogue: 0,0:05:46.96,0:05:47.99,对白,,0,0,0,,If not for him,
+Dialogue: 0,0:05:47.99,0:05:48.82,对白,,0,0,0,,I'd be dead by now.
+Dialogue: 0,0:06:02.75,0:06:04.16,对白,,0,0,0,,He really thinks he's important, huh?
+Dialogue: 0,0:06:05.45,0:06:06.06,对白,,0,0,0,,Sang Sang.
+Dialogue: 0,0:06:06.50,0:06:08.11,对白,,0,0,0,,Even if he saved your life,
+Dialogue: 0,0:06:08.72,0:06:10.04,对白,,0,0,0,,he can't treat you like this.
+Dialogue: 0,0:06:13.00,0:06:13.35,对白,,0,0,0,,Here.
+Dialogue: 0,0:06:14.40,0:06:15.55,对白,,0,0,0,,Look at your hands.
+Dialogue: 0,0:06:15.70,0:06:16.83,对白,,0,0,0,,They're cracked from work.
+Dialogue: 0,0:06:17.73,0:06:18.35,对白,,0,0,0,,It's nothing.
+Dialogue: 0,0:06:18.47,0:06:19.04,对白,,0,0,0,,I don't need it.
+Dialogue: 0,0:06:19.68,0:06:21.42,对白,,0,0,0,,Oh, you silly girl.
+Dialogue: 0,0:06:23.21,0:06:23.87,对白,,0,0,0,,Sang Sang,
+Dialogue: 0,0:06:24.53,0:06:25.89,对白,,0,0,0,,why are your hands so cold?
+Dialogue: 0,0:06:26.44,0:06:28.37,对白,,0,0,0,,Are you feeling unwell?
+Dialogue: 0,0:06:29.59,0:06:30.11,对白,,0,0,0,,I'm fine.
+Dialogue: 0,0:06:30.23,0:06:32.00,对白,,0,0,0,,I've always been like this.
+Dialogue: 0,0:06:32.31,0:06:34.46,对白,,0,0,0,,Sometimes I can't sleep because of it.
+Dialogue: 0,0:06:34.99,0:06:35.78,对白,,0,0,0,,The physician said
+Dialogue: 0,0:06:35.78,0:06:38.14,对白,,0,0,0,,I need to stay active to keep warm.
+Dialogue: 0,0:06:40.00,0:06:42.61,对白,,0,0,0,,The young master always brings me wine\Nafter gathering firewood.
+Dialogue: 0,0:06:43.91,0:06:44.49,对白,,0,0,0,,Don't worry.
+Dialogue: 0,0:06:44.91,0:06:46.29,对白,,0,0,0,,He's really good to me.
+Dialogue: 0,0:06:50.99,0:06:52.07,对白,,0,0,0,,I need to go back and help.
+Dialogue: 0,0:06:53.59,0:06:55.72,对白,,0,0,0,,This handkerchief must've cost a lot. Thanks.
+Dialogue: 0,0:07:07.28,0:07:08.00,对白,,0,0,0,,Oh,
+Dialogue: 0,0:07:09.75,0:07:10.71,对白,,0,0,0,,charge for the chat
+Dialogue: 0,0:07:10.95,0:07:12.09,对白,,0,0,0,,next time.
+Dialogue: 0,0:07:12.32,0:07:13.60,对白,,0,0,0,,We don't do it for free.
+Dialogue: 0,0:07:14.42,0:07:15.11,对白,,0,0,0,,Got it.
+Dialogue: 0,0:07:18.32,0:07:20.19,对白,,0,0,0,,We cooked at the center of the camp.
+Dialogue: 0,0:07:20.56,0:07:21.75,对白,,0,0,0,,Why not eat with us?
+Dialogue: 0,0:07:23.99,0:07:25.66,对白,,0,0,0,,Both of us are used to keeping to ourselves.
+Dialogue: 0,0:07:26.14,0:07:27.11,对白,,0,0,0,,We prefer
+Dialogue: 0,0:07:27.19,0:07:28.12,对白,,0,0,0,,to fend for ourselves.
+Dialogue: 0,0:07:30.11,0:07:32.90,对白,,0,0,0,,Is it because we didn't take the Huaxi Route, as you said,
+Dialogue: 0,0:07:33.14,0:07:34.39,对白,,0,0,0,,but the Beishan Route instead,
+Dialogue: 0,0:07:34.72,0:07:36.01,对白,,0,0,0,,so now you're holding a grudge?
+Dialogue: 0,0:07:38.87,0:07:40.60,对白,,0,0,0,,Who told you to change the route?
+Dialogue: 0,0:07:41.80,0:07:42.73,对白,,0,0,0,,There must be a reason
+Dialogue: 0,0:07:42.73,0:07:43.87,对白,,0,0,0,,for the master's arrangement.
+Dialogue: 0,0:07:44.39,0:07:45.16,对白,,0,0,0,,What would you know?
+Dialogue: 0,0:07:45.25,0:07:46.92,对白,,0,0,0,,You've got people waiting ahead, right?
+Dialogue: 0,0:07:47.71,0:07:50.07,对白,,0,0,0,,The next ten-odd li of this road are all dense forest.
+Dialogue: 0,0:07:50.61,0:07:52.14,对白,,0,0,0,,A few bandits could wipe us out.
+Dialogue: 0,0:07:53.02,0:07:53.91,对白,,0,0,0,,If you ask me,
+Dialogue: 0,0:07:54.15,0:07:55.12,对白,,0,0,0,,you nobles must've
+Dialogue: 0,0:07:55.67,0:07:58.24,对白,,0,0,0,,gone stupid living out on the grasslands.
+Dialogue: 0,0:07:58.24,0:07:58.86,对白,,0,0,0,,How dare you!
+Dialogue: 0,0:08:00.23,0:08:01.56,对白,,0,0,0,,There's no talking sense
+Dialogue: 0,0:08:01.71,0:08:02.58,对白,,0,0,0,,into idiots like you.
+Dialogue: 0,0:08:02.88,0:08:03.60,对白,,0,0,0,,Sang Sang, let's go.
+Dialogue: 0,0:08:05.12,0:08:06.10,对白,,0,0,0,,Who said you could leave?
+Dialogue: 0,0:08:07.69,0:08:09.23,对白,,0,0,0,,I'm not good at talking sense
+Dialogue: 0,0:08:09.55,0:08:10.21,对白,,0,0,0,,into idiots.
+Dialogue: 0,0:08:10.99,0:08:12.11,对白,,0,0,0,,How dare you treat me like air?
+Dialogue: 0,0:08:12.11,0:08:12.94,对白,,0,0,0,,No one is leaving!
+Dialogue: 0,0:08:14.51,0:08:16.87,对白,,0,0,0,,Maybe show her some respect.
+Dialogue: 0,0:08:17.03,0:08:17.95,对白,,0,0,0,,Respect?
+Dialogue: 0,0:08:19.80,0:08:21.32,对白,,0,0,0,,Ask the bandits if they'd show her any respect.
+Dialogue: 0,0:08:21.75,0:08:22.46,对白,,0,0,0,,Ning Que,
+Dialogue: 0,0:08:22.69,0:08:23.96,对白,,0,0,0,,you've got some guts.
+Dialogue: 0,0:08:24.47,0:08:25.94,对白,,0,0,0,,I'll report this to the master!
+Dialogue: 0,0:08:26.54,0:08:27.12,对白,,0,0,0,,Oh?
+Dialogue: 0,0:08:31.20,0:08:32.29,对白,,0,0,0,,Ning Que, you...
+Dialogue: 0,0:08:33.60,0:08:34.36,对白,,0,0,0,,Quiet.
+Dialogue: 0,0:08:39.07,0:08:39.96,对白,,0,0,0,,Enemy attack!
+Dialogue: 0,0:08:52.85,0:08:53.93,对白,,0,0,0,,Sang Sang, come here!
+Dialogue: 0,0:09:27.34,0:09:28.23,对白,,0,0,0,,Form up!
+Dialogue: 0,0:09:38.57,0:09:41.78,对白,,0,0,0,,Who dares cause trouble here?
+Dialogue: 0,0:09:44.51,0:09:45.12,对白,,0,0,0,,Swordmaster!
+Dialogue: 0,0:10:12.05,0:10:12.82,对白,,0,0,0,,Protect the princess!
+Dialogue: 0,0:11:07.92,0:11:08.96,对白,,0,0,0,,They're Marquis of Xia's men.
+Dialogue: 0,0:11:11.50,0:11:12.48,对白,,0,0,0,,They're all prepared to die.
+Dialogue: 0,0:11:57.30,0:11:58.31,对白,,0,0,0,,We can't hold them off.
+Dialogue: 0,0:12:01.04,0:12:01.65,对白,,0,0,0,,Follow me!
+Dialogue: 0,0:12:03.41,0:12:04.39,对白,,0,0,0,,The child is in the carriage!
+Dialogue: 0,0:12:05.09,0:12:05.63,对白,,0,0,0,,What?
+Dialogue: 0,0:12:05.63,0:12:06.43,对白,,0,0,0,,You have a child?
+Dialogue: 0,0:12:06.43,0:12:07.49,对白,,0,0,0,,It's the master's child.
+Dialogue: 0,0:12:09.04,0:12:09.68,对白,,0,0,0,,Young master.
+Dialogue: 0,0:12:09.98,0:12:11.56,对白,,0,0,0,,Ah, what a mess!
+Dialogue: 0,0:12:18.92,0:12:20.07,对白,,0,0,0,,Kill the witch!
+Dialogue: 0,0:12:48.36,0:12:48.99,对白,,0,0,0,,Hello.
+Dialogue: 0,0:12:49.35,0:12:50.32,对白,,0,0,0,,Young guide.
+Dialogue: 0,0:12:50.96,0:12:52.44,对白,,0,0,0,,Protect the little prince.
+Dialogue: 0,0:12:53.02,0:12:54.92,对白,,0,0,0,,I'll deal with the experts on the mountain.
+Dialogue: 0,0:12:55.71,0:12:56.16,对白,,0,0,0,,Alright.
+Dialogue: 0,0:14:04.83,0:14:05.60,对白,,0,0,0,,Go ahead.
+Dialogue: 0,0:14:05.99,0:14:07.46,对白,,0,0,0,,Stick to the plan.
+Dialogue: 0,0:14:44.56,0:14:45.71,对白,,0,0,0,,Stop him!
+Dialogue: 0,0:14:46.40,0:14:47.19,对白,,0,0,0,,Quick!
+Dialogue: 0,0:15:10.00,0:15:11.55,对白,,0,0,0,,I've got his bonded sword!
+Dialogue: 0,0:15:15.28,0:15:16.27,对白,,0,0,0,,Now, strike!
+Dialogue: 0,0:16:15.86,0:16:19.37,对白,,0,0,0,,Night veils the stars. The kingdom will know no peace!
+Dialogue: 0,0:16:23.48,0:16:25.34,对白,,0,0,0,,Die, witch!
+Dialogue: 0,0:17:14.64,0:17:16.92,对白,,0,0,0,,Witch...
+Dialogue: 0,0:17:20.63,0:17:22.34,对白,,0,0,0,,Ah, what a fierce guy.
+Dialogue: 0,0:19:50.99,0:19:51.81,对白,,0,0,0,,Actually,
+Dialogue: 0,0:19:52.15,0:19:53.65,对白,,0,0,0,,the Great Tang's tough folkways
+Dialogue: 0,0:19:53.87,0:19:54.81,对白,,0,0,0,,have a long tradition.
+Dialogue: 0,0:19:54.87,0:19:55.42,对白,,0,0,0,,How so?
+Dialogue: 0,0:19:56.07,0:19:56.75,对白,,0,0,0,,Once,
+Dialogue: 0,0:19:57.04,0:19:58.47,对白,,0,0,0,,a frontier village was raided
+Dialogue: 0,0:19:58.47,0:20:00.43,对白,,0,0,0,,in the days of the first emperor.
+Dialogue: 0,0:20:00.98,0:20:03.99,对白,,0,0,0,,So, he led the campaign himself\Nand wiped out the barbarians.
+Dialogue: 0,0:20:03.99,0:20:05.24,对白,,0,0,0,,Really?
+Dialogue: 0,0:20:06.19,0:20:08.00,对白,,0,0,0,,Great Tang is surrounded on all sides,
+Dialogue: 0,0:20:08.69,0:20:10.06,对白,,0,0,0,,neighbors the Left and Right Golden Hordes to the north,
+Dialogue: 0,0:20:10.61,0:20:11.91,对白,,0,0,0,,Yuelun Kingdom to the west,
+Dialogue: 0,0:20:12.59,0:20:13.47,对白,,0,0,0,,Southern Jin to the south,
+Dialogue: 0,0:20:13.92,0:20:15.11,对白,,0,0,0,,Song and Qi to the east,
+Dialogue: 0,0:20:15.83,0:20:16.92,对白,,0,0,0,,plus the two great powers,
+Dialogue: 0,0:20:17.04,0:20:18.73,对白,,0,0,0,,Xiling Divine Hall and the one in northern wasteland,
+Dialogue: 0,0:20:19.71,0:20:20.82,对白,,0,0,0,,as well as smaller states
+Dialogue: 0,0:20:20.94,0:20:23.02,对白,,0,0,0,,such as Great River and Yan Kingdom.
+Dialogue: 0,0:20:23.90,0:20:25.35,对白,,0,0,0,,But we built our nation on martial might.
+Dialogue: 0,0:20:25.83,0:20:28.76,对白,,0,0,0,,We didn't get called the strongest nation for nothing.
+Dialogue: 0,0:20:29.63,0:20:30.79,对白,,0,0,0,,But three years ago,
+Dialogue: 0,0:20:31.23,0:20:33.27,对白,,0,0,0,,a northern Golden Horde rebelled.
+Dialogue: 0,0:20:33.49,0:20:36.47,对白,,0,0,0,,This princess actually knelt before His Majesty,
+Dialogue: 0,0:20:36.56,0:20:37.82,对白,,0,0,0,,despite all the opposition,
+Dialogue: 0,0:20:38.20,0:20:39.92,对白,,0,0,0,,insisting on marrying into the grasslands
+Dialogue: 0,0:20:40.00,0:20:41.91,对白,,0,0,0,,to be the Golden Horde Chanyu's second wife.
+Dialogue: 0,0:20:42.56,0:20:45.03,对白,,0,0,0,,The Great Tang has never considered
+Dialogue: 0,0:20:45.22,0:20:47.56,对白,,0,0,0,,marriage alliances,
+Dialogue: 0,0:20:47.87,0:20:50.45,对白,,0,0,0,,such a disgrace.
+Dialogue: 0,0:20:51.22,0:20:52.46,对白,,0,0,0,,His Majesty boils
+Dialogue: 0,0:20:52.79,0:20:54.68,对白,,0,0,0,,with rage over this.
+Dialogue: 0,0:20:55.24,0:20:57.74,对白,,0,0,0,,But the princess's resolve was unswayed.
+Dialogue: 0,0:20:58.43,0:21:01.52,对白,,0,0,0,,The Golden Horde Chanyu felt greatly honored
+Dialogue: 0,0:21:02.00,0:21:03.60,对白,,0,0,0,,and admired her character.
+Dialogue: 0,0:21:04.22,0:21:04.67,对白,,0,0,0,,Therefore,
+Dialogue: 0,0:21:05.00,0:21:07.80,对白,,0,0,0,,the marriage brought years of peace\Nto the Great Tang's northwest.
+Dialogue: 0,0:21:08.47,0:21:09.05,对白,,0,0,0,,Of course,
+Dialogue: 0,0:21:09.59,0:21:10.83,对白,,0,0,0,,there's another version.
+Dialogue: 0,0:21:11.46,0:21:12.99,对白,,0,0,0,,The princess married into the grasslands
+Dialogue: 0,0:21:13.30,0:21:15.19,对白,,0,0,0,,to avoid the Queen,
+Dialogue: 0,0:21:15.41,0:21:17.73,对白,,0,0,0,,to defuse the escalating power struggle at court.
+Dialogue: 0,0:21:18.74,0:21:20.36,对白,,0,0,0,,But it's been only a few years,
+Dialogue: 0,0:21:20.48,0:21:21.32,对白,,0,0,0,,and the Chanyu is dead.
+Dialogue: 0,0:21:21.60,0:21:22.35,对白,,0,0,0,,Indeed.
+Dialogue: 0,0:21:23.21,0:21:25.05,对白,,0,0,0,,Truly a princess of the Great Tang.
+Dialogue: 0,0:21:26.07,0:21:28.85,对白,,0,0,0,,Look, General Ma,
+Dialogue: 0,0:21:29.06,0:21:30.25,对白,,0,0,0,,we've only got a map here.
+Dialogue: 0,0:21:30.48,0:21:31.83,对白,,0,0,0,,We need a sand table.
+Dialogue: 0,0:21:32.13,0:21:33.12,对白,,0,0,0,,Stuff like that
+Dialogue: 0,0:21:33.12,0:21:35.23,对白,,0,0,0,,is more like it.
+Dialogue: 0,0:21:35.51,0:21:35.83,对白,,0,0,0,,Hmph.
+Dialogue: 0,0:21:36.40,0:21:38.35,对白,,0,0,0,,Easy for you to say.
+Dialogue: 0,0:21:38.87,0:21:39.65,对白,,0,0,0,,We don't have the budget!
+Dialogue: 0,0:21:39.65,0:21:41.61,对白,,0,0,0,,Oh, next quarter,
+Dialogue: 0,0:21:41.76,0:21:43.14,对白,,0,0,0,,can we apply for more?
+Dialogue: 0,0:21:43.61,0:21:45.63,对白,,0,0,0,,That depends on what our audience says.
+Dialogue: 0,0:21:45.99,0:21:46.43,对白,,0,0,0,,Mm.
+Dialogue: 0,0:21:46.87,0:21:48.08,对白,,0,0,0,,Long live the audience!
+Dialogue: 0,0:21:48.35,0:21:49.31,对白,,0,0,0,,Please grant us more budget!

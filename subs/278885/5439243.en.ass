@@ -1,0 +1,412 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.32,0:00:10.82,6-normal,,0,0,0,,{\move(1003,373,1003,-428,21,3482)\fs100\b1\bord0\c&HFFFCF8&}Cinderella\NTakamine Takane
+Dialogue: 0,0:00:49.40,0:00:50.65,4-normal,,0,0,0,,{\frz\fs75\b1\bord0\c&HF7F4F5&\pos(40,200)}Cast for the Cinderella Play\NCinderella: Takane Takamine\NPrince: Shirota - (1 Vote)\NOji - (26 Votes)
+Dialogue: 0,0:01:20.10,0:01:24.14,5-normal,,0,0,0,,{\pos(1165,120)\fs80\b1\bord0\c&HF7F4F5&}Guard of the Prince:\NKoshi Shirota
+Dialogue: 0,0:02:38.13,0:02:45.39,5-normal,,0,0,0,,{\move(960,84,960,31,28,3990)\fs80\b1\bord3\c&H020001&\fad(4000,240)\3c&HFEFDFF&}Please Put Them On, Takamine-san
+Dialogue: 0,0:03:46.99,0:03:52.00,5-normal,,0,0,0,,{\pos(960,448)\fs75\b1\bord3\c&HFEFDFE&\3c&HC57FFD&}I'll Let You Do a Dry Run
+Dialogue: 0,0:04:03.30,0:04:08.56,4-normal,,0,0,0,,{\frz\fax0\fs60\b1\bord0\c&H181C2C&\fad(0,1100)\3c&HCCD8EE&\move(681.6,930,830,930,26,5240)}Cinderella
+Dialogue: 0,0:09:19.91,0:09:23.83,4-normal,,0,0,0,,{\fax-0.1\fs60\b1\bord0\c&H52533A&\frz332\pos(846.778,400.778)}\h\h\h(President) Come to the East Rooftop Entrance\h\h\h
+Dialogue: 0,0:14:16.96,0:14:19.37,5-normal,,0,0,0,,{\fax0.18\fs65\b1\bord5\c&H455567&\3c&H455567&\pos(1154.838,441.047)\frz350.7}\h\h\hFujihigashi Festival\h\h\h
+Dialogue: 0,0:14:16.96,0:14:19.37,5-normal,,0,0,0,,{\fax0.18\fs65\b1\bord2.5\c&HF3FAF9&\3c&H5B56BD&\pos(1154.838,441.047)\frz350.7}\h\h\hFujihigashi Festival\h\h\h
+Dialogue: 0,0:14:16.96,0:14:19.37,5-normal,,0,0,0,,{\fs55\b1\bord2.5\c&H6CDBF5&\3c&H7067C4&\pos(1427.333,252.667)}Haunted House
+Dialogue: 0,0:14:16.96,0:14:19.37,5-normal,,0,0,0,,{\frz\fax0\fs60\b1\bord3\c&H6CDBF5&\3c&H6291A5&\pos(1719.2,312.4)}Hall of{\c&HFFFFFF&} the {\c&H0801D3&}Spider
+Dialogue: 0,0:15:28.86,0:15:30.99,5-normal,,0,0,0,,{\pos(849,149)\frz15.18\fax-0.3\fs100\b1\bord4\shad4\c&H0A0BB8&\3c&HE5E5E5&\4c&HA1A0A2&}\h\h\hHall of the Spider\h\h\h
+Dialogue: 0,0:20:33.62,0:20:35.08,5-normal,,0,0,0,,{\pos(926,632)\frz349.4\fax0.15\fs80\b1\bord0\c&H636265&\fad(0,440)}\h\h\hWaiting Room\h\h\h
+Dialogue: 0,0:00:11.18,0:00:16.16,Default,,0,0,0,,Well, I'd like to decide on\Nthe other main role, the prince.
+Dialogue: 0,0:00:18.00,0:00:20.92,Default,,0,0,0,,I think I will be a candidate as well then.
+Dialogue: 0,0:00:23.25,0:00:26.07,Default,,0,0,0,,I knew he had his sights set on her.
+Dialogue: 0,0:00:27.99,0:00:29.88,Default,,0,0,0,,I will be a candidate as well!
+Dialogue: 0,0:00:30.91,0:00:32.18,Default,,0,0,0,,Who is he, even?
+Dialogue: 0,0:00:32.18,0:00:33.35,Default,,0,0,0,,Oh?
+Dialogue: 0,0:00:40.98,0:00:44.19,Default,,0,0,0,,I would like to open a vote\Nfor the role, then.
+Dialogue: 0,0:00:44.73,0:00:47.15,Default,,0,0,0,,Please submit your votes anonymously.
+Dialogue: 0,0:00:50.66,0:00:52.91,Default,,0,0,0,,Nooo!
+Dialogue: 0,0:00:55.33,0:00:56.99,Default,,0,0,0,,I'm so sorry...
+Dialogue: 0,0:00:56.99,0:00:59.00,Default,,0,0,0,,I couldn't get the role.
+Dialogue: 0,0:01:00.57,0:01:02.99,Default,,0,0,0,,I knew she was going to be mad...
+Dialogue: 0,0:01:04.04,0:01:08.01,Default,,0,0,0,,Um, so that thing about\Nmaking Ouji your closet...
+Dialogue: 0,0:01:09.17,0:01:09.97,Default,,0,0,0,,What?
+Dialogue: 0,0:01:10.72,0:01:12.76,Default,,0,0,0,,That was a joke, of course.
+Dialogue: 0,0:01:12.76,0:01:17.48,Default,,0,0,0,,My aim was to get you inspired\Nto try to get the Prince role.
+Dialogue: 0,0:01:17.48,0:01:17.93,Default,,0,0,0,,Huh?
+Dialogue: 0,0:01:18.39,0:01:20.81,Default,,0,0,0,,After you lost the vote,
+Dialogue: 0,0:01:20.81,0:01:24.15,Default,,0,0,0,,you applied for the role of Prince's Guard.
+Dialogue: 0,0:01:25.15,0:01:26.26,Default,,0,0,0,,Why's that?
+Dialogue: 0,0:01:26.26,0:01:27.61,Default,,0,0,0,,Well...
+Dialogue: 0,0:01:28.40,0:01:29.95,Default,,0,0,0,,If I'm the Prince's guard,
+Dialogue: 0,0:01:29.95,0:01:32.99,Default,,0,0,0,,I figure I'll get roughly\Nthe same amount of time as him,
+Dialogue: 0,0:01:32.99,0:01:37.41,Default,,0,0,0,,so then you won't need to ask Ouji\Nfor help because I can be there for you.
+Dialogue: 0,0:01:41.25,0:01:44.46,Default,,0,0,0,,Wait, she foresaw all of this?!
+Dialogue: 0,0:01:44.96,0:01:48.76,Default,,0,0,0,,Besides, it wouldn't be any good\Nif you hid away behind the scenes again
+Dialogue: 0,0:01:48.76,0:01:51.55,Default,,0,0,0,,and I had to see your gloomy face.
+Dialogue: 0,0:01:52.05,0:01:54.51,Default,,0,0,0,,If you try something new,
+Dialogue: 0,0:01:54.51,0:01:57.01,Default,,0,0,0,,you might be able to enjoy\Nthings more openly.
+Dialogue: 0,0:01:59.10,0:02:00.41,Default,,0,0,0,,Speaking of...
+Dialogue: 0,0:02:00.41,0:02:01.60,Default,,0,0,0,,What is it?
+Dialogue: 0,0:02:01.60,0:02:07.05,Default,,0,0,0,,If all you wanted was for me to try\Nto get the role of the prince,
+Dialogue: 0,0:02:07.05,0:02:09.75,Default,,0,0,0,,then I wonder who voted for me?
+Dialogue: 0,0:02:10.53,0:02:11.63,Default,,0,0,0,,Who knows.
+Dialogue: 0,0:02:14.20,0:02:16.20,Default,,0,0,0,,Someone must have unusual preferences.
+Dialogue: 0,0:03:47.00,0:03:50.79,Default,,0,0,0,,I'll let you do a dry run.
+Dialogue: 0,0:03:54.01,0:03:56.99,Default,,0,0,0,,In order to make our Cinderella play\Nthat we're putting on
+Dialogue: 0,0:03:56.99,0:03:59.47,Default,,0,0,0,,for the cultural festival a success,
+Dialogue: 0,0:03:59.47,0:04:03.31,Default,,0,0,0,,we used the time after class\Nand our homeroom time to prepare.
+Dialogue: 0,0:04:09.52,0:04:11.53,Default,,0,0,0,,Tomorrow is the big day!
+Dialogue: 0,0:04:11.53,0:04:15.53,Default,,0,0,0,,Anyone who's not busy, please go\Nsupport the groups that need help.
+Dialogue: 0,0:04:15.90,0:04:19.11,Default,,0,0,0,,Let's all work together\Nto get this over the finish line!
+Dialogue: 0,0:04:19.11,0:04:20.53,Default,,0,0,0,,I'm sorry, President.
+Dialogue: 0,0:04:20.53,0:04:23.83,Default,,0,0,0,,If you've got a minute, could you please\Nhelp us with the stage backdrops?
+Dialogue: 0,0:04:23.83,0:04:25.66,Default,,0,0,0,,Of course.
+Dialogue: 0,0:04:25.66,0:04:29.50,Default,,0,0,0,,If there's anyone else free,\Ncould you please come and help too?
+Dialogue: 0,0:04:29.50,0:04:31.38,Default,,0,0,0,,I'll come help.
+Dialogue: 0,0:04:31.38,0:04:33.59,Default,,0,0,0,,I'm almost done here,\Nso I'll come help too!
+Dialogue: 0,0:04:33.59,0:04:35.09,Default,,0,0,0,,I'll—
+Dialogue: 0,0:04:35.09,0:04:36.59,Default,,0,0,0,,Oh, sorry!
+Dialogue: 0,0:04:36.59,0:04:38.05,Default,,0,0,0,,It's fine.
+Dialogue: 0,0:04:38.05,0:04:40.59,Default,,0,0,0,,I guess they won't need my help.
+Dialogue: 0,0:04:41.84,0:04:42.68,Default,,0,0,0,,Shirota-kun.
+Dialogue: 0,0:04:43.51,0:04:45.64,Default,,0,0,0,,You're free as well, aren't you?
+Dialogue: 0,0:04:45.64,0:04:47.14,Default,,0,0,0,,Could you please give us a hand?
+Dialogue: 0,0:04:47.52,0:04:49.60,Default,,0,0,0,,It's the backdrop with the stairs.
+Dialogue: 0,0:04:49.60,0:04:51.37,Default,,0,0,0,,I need you to add a light.
+Dialogue: 0,0:04:51.37,0:04:53.23,Default,,0,0,0,,There's already one on the left side,
+Dialogue: 0,0:04:53.23,0:04:56.10,Default,,0,0,0,,so you can use that as reference\Nto add it on the right.
+Dialogue: 0,0:04:56.10,0:04:57.15,Default,,0,0,0,,S-Sure.
+Dialogue: 0,0:04:59.70,0:05:03.82,Default,,0,0,0,,Hey, did the President\Njust touch that Shirota guy?
+Dialogue: 0,0:05:03.82,0:05:05.91,Default,,0,0,0,,Why someone as forgettable as him?
+Dialogue: 0,0:05:05.91,0:05:08.41,Default,,0,0,0,,It's because President is like a goddess.
+Dialogue: 0,0:05:08.41,0:05:12.52,Default,,0,0,0,,I bet she just spoke to him because\Nhe's so lonely and isolated and pathetic.
+Dialogue: 0,0:05:12.52,0:05:14.17,Default,,0,0,0,,The pressure is intense...
+Dialogue: 0,0:05:14.99,0:05:16.46,Default,,0,0,0,,But, now that I think about it,
+Dialogue: 0,0:05:16.46,0:05:20.78,Default,,0,0,0,,she never used to interact\Nwith me in front of others.
+Dialogue: 0,0:05:21.30,0:05:22.64,Default,,0,0,0,,Is there some sort of reason?
+Dialogue: 0,0:05:24.00,0:05:25.09,Default,,0,0,0,,Is something wrong?
+Dialogue: 0,0:05:25.09,0:05:26.60,Default,,0,0,0,,N-No...
+Dialogue: 0,0:05:26.60,0:05:28.18,Default,,0,0,0,,Hey, Shirai!
+Dialogue: 0,0:05:28.18,0:05:30.83,Default,,0,0,0,,You made the left and right lights\Nexactly the same!
+Dialogue: 0,0:05:30.83,0:05:34.24,Default,,0,0,0,,Huh? Oh! I'm sorry!\NI'll fix it right away!
+Dialogue: 0,0:05:34.24,0:05:37.28,Default,,0,0,0,,We don't have time.\NJust leave it.
+Dialogue: 0,0:05:37.75,0:05:38.73,Default,,0,0,0,,Youch.
+Dialogue: 0,0:05:38.73,0:05:39.99,Default,,0,0,0,,Now he's done it.
+Dialogue: 0,0:05:46.99,0:05:48.83,Default,,0,0,0,,Eternal Virgin Road.
+Dialogue: 0,0:06:28.58,0:06:31.60,Default,,0,0,0,,We're back to before I started\Nworking on the backdrop?
+Dialogue: 0,0:06:31.60,0:06:32.70,Default,,0,0,0,,Why?
+Dialogue: 0,0:06:33.12,0:06:35.88,Default,,0,0,0,,Shirota-kun. Over here.
+Dialogue: 0,0:06:35.88,0:06:37.04,Default,,0,0,0,,C-Coming.
+Dialogue: 0,0:06:37.88,0:06:41.84,Default,,0,0,0,,Wait, did she do this to undo my mistake?
+Dialogue: 0,0:06:44.30,0:06:48.47,Default,,0,0,0,,Those stairs are for the important scene\Nwhere I drop my slipper.
+Dialogue: 0,0:06:48.47,0:06:50.52,Default,,0,0,0,,You better make it perfect.
+Dialogue: 0,0:06:50.52,0:06:52.06,Default,,0,0,0,,Yeah, go figure.
+Dialogue: 0,0:06:53.02,0:06:54.56,Default,,0,0,0,,If you've got it, hurry up.
+Dialogue: 0,0:06:54.56,0:06:55.52,Default,,0,0,0,,Right...
+Dialogue: 0,0:06:56.94,0:06:58.40,Default,,0,0,0,,President?
+Dialogue: 0,0:06:58.40,0:07:00.18,Default,,0,0,0,,Huh? President?
+Dialogue: 0,0:07:01.59,0:07:02.69,Default,,0,0,0,,What's up?
+Dialogue: 0,0:07:02.69,0:07:04.15,Default,,0,0,0,,Oh, there you are!
+Dialogue: 0,0:07:04.15,0:07:06.53,Default,,0,0,0,,We kind of need help\Nwith the backdrops...
+Dialogue: 0,0:07:06.53,0:07:08.62,Default,,0,0,0,,But what are you doing there?
+Dialogue: 0,0:07:08.62,0:07:13.00,Default,,0,0,0,,Oh, I was just checking behind the sets\Nto make sure everything's good.
+Dialogue: 0,0:07:13.00,0:07:14.04,Default,,0,0,0,,I see.
+Dialogue: 0,0:07:14.04,0:07:16.25,Default,,0,0,0,,Do you need help with something?
+Dialogue: 0,0:07:16.25,0:07:18.25,Default,,0,0,0,,Yeah. Once you're done there,
+Dialogue: 0,0:07:18.58,0:07:22.51,Default,,0,0,0,,do you think you could help\Nwith the backdrops?
+Dialogue: 0,0:07:22.51,0:07:26.38,Default,,0,0,0,,How can she remain so calm\Nin a situation like this?!
+Dialogue: 0,0:07:27.09,0:07:29.97,Default,,0,0,0,,Sure, I'm done here. I can help.
+Dialogue: 0,0:07:35.52,0:07:39.48,Default,,0,0,0,,If anyone else is free,\Ncould you please come and help too?
+Dialogue: 0,0:07:39.48,0:07:41.40,Default,,0,0,0,,I'll come help.
+Dialogue: 0,0:07:41.40,0:07:43.61,Default,,0,0,0,,I'm almost done here,\Nso I'll come help too!
+Dialogue: 0,0:07:47.49,0:07:48.91,Default,,0,0,0,,Here you go.
+Dialogue: 0,0:07:48.91,0:07:50.78,Default,,0,0,0,,Thanks, President!
+Dialogue: 0,0:07:50.78,0:07:51.99,Default,,0,0,0,,Be careful.
+Dialogue: 0,0:07:53.45,0:07:54.58,Default,,0,0,0,,Shirota-kun.
+Dialogue: 0,0:07:54.58,0:07:56.12,Default,,0,0,0,,You're free as well, aren't you?
+Dialogue: 0,0:07:56.12,0:07:57.48,Default,,0,0,0,,Could you please give us a hand?
+Dialogue: 0,0:07:57.48,0:07:58.83,Default,,0,0,0,,S-Sure...
+Dialogue: 0,0:07:59.96,0:08:02.17,Default,,0,0,0,,Um, I'm sorry.
+Dialogue: 0,0:08:02.17,0:08:04.34,Default,,0,0,0,,The panties are not fully on...
+Dialogue: 0,0:08:04.34,0:08:05.67,Default,,0,0,0,,I know.
+Dialogue: 0,0:08:05.67,0:08:07.22,Default,,0,0,0,,Did you think I wouldn't notice?
+Dialogue: 0,0:08:07.93,0:08:09.22,Default,,0,0,0,,I already took care of it.
+Dialogue: 0,0:08:09.22,0:08:10.93,Default,,0,0,0,,Wait, when?!
+Dialogue: 0,0:08:11.43,0:08:14.22,Default,,0,0,0,,When I caught that piece of wood,
+Dialogue: 0,0:08:14.22,0:08:17.23,Default,,0,0,0,,I spread my legs and engaged\Nthe gluteus maximus, gluteus medius,
+Dialogue: 0,0:08:17.23,0:08:20.90,Default,,0,0,0,,the femoral muscle, and the tensor tympani\Nmuscle to shift it into position.
+Dialogue: 0,0:08:20.90,0:08:22.15,Default,,0,0,0,,That's amazing.
+Dialogue: 0,0:08:22.65,0:08:26.07,Default,,0,0,0,,Do it quicker from now on\Nso this won't happen again.
+Dialogue: 0,0:08:26.07,0:08:28.70,Default,,0,0,0,,Slowta-kun—no, slowpoke.
+Dialogue: 0,0:08:28.70,0:08:30.97,Default,,0,0,0,,That's not even a nickname anymore!
+Dialogue: 0,0:08:30.97,0:08:32.79,Default,,0,0,0,,But anyway...
+Dialogue: 0,0:08:34.03,0:08:36.08,Default,,0,0,0,,let's continue with our preparations.
+Dialogue: 0,0:08:36.08,0:08:38.29,Default,,0,0,0,,R-Right...
+Dialogue: 0,0:09:05.19,0:09:07.78,Default,,0,0,0,,Everyone, really good work today!
+Dialogue: 0,0:09:08.19,0:09:12.24,Default,,0,0,0,,Let's get a lot of rest tonight and enjoy\Nthe cultural festival tomorrow!
+Dialogue: 0,0:09:12.24,0:09:13.74,Default,,0,0,0,,Good work!
+Dialogue: 0,0:09:15.20,0:09:18.79,Default,,0,0,0,,Wow, it's already so dark.\NI need to get home quick.
+Dialogue: 0,0:09:19.91,0:09:23.35,Default,,0,0,0,,Come to the Building A east rooftop entrance.
+Dialogue: 0,0:09:25.84,0:09:29.03,Default,,0,0,0,,What does she need me up here for?
+Dialogue: 0,0:09:29.03,0:09:31.93,Default,,0,0,0,,I'm pretty sure the\Nrooftop door is locked...
+Dialogue: 0,0:09:31.93,0:09:33.55,Default,,0,0,0,,Why bring me to this dead end?
+Dialogue: 0,0:09:34.05,0:09:36.56,Default,,0,0,0,,Did I do something to make her angry?
+Dialogue: 0,0:09:37.01,0:09:38.77,Default,,0,0,0,,Oh, you were quick.
+Dialogue: 0,0:09:39.27,0:09:40.48,Default,,0,0,0,,I'm impressed.
+Dialogue: 0,0:09:41.10,0:09:42.85,Default,,0,0,0,,Why are you so jumpy?
+Dialogue: 0,0:09:42.85,0:09:44.98,Default,,0,0,0,,Did you think I'd yell at you?
+Dialogue: 0,0:09:44.98,0:09:46.48,Default,,0,0,0,,So you won't?
+Dialogue: 0,0:09:46.48,0:09:47.94,Default,,0,0,0,,Wait, what?
+Dialogue: 0,0:09:49.86,0:09:51.90,Default,,0,0,0,,Isn't it off limits?
+Dialogue: 0,0:09:51.90,0:09:54.44,Default,,0,0,0,,I went to the staff office to get permission.
+Dialogue: 0,0:09:54.44,0:09:56.87,Default,,0,0,0,,That's our student council president for you.
+Dialogue: 0,0:09:57.33,0:09:59.81,Default,,0,0,0,,Wow, there are so many stars.
+Dialogue: 0,0:10:00.33,0:10:02.54,Default,,0,0,0,,But why bring me here?
+Dialogue: 0,0:10:02.54,0:10:06.46,Default,,0,0,0,,I mean, looking at this night sky by myself\Nwould be kind of dull.
+Dialogue: 0,0:10:06.84,0:10:10.73,Default,,0,0,0,,Also, the only reason\Nthat I invited you is
+Dialogue: 0,0:10:10.73,0:10:13.68,Default,,0,0,0,,that you were at the top of\Nmy LIME history.
+Dialogue: 0,0:10:13.68,0:10:16.80,Default,,0,0,0,,I'm sorry if you thought that\Nthere was more behind it.
+Dialogue: 0,0:10:16.80,0:10:19.35,Default,,0,0,0,,I'm quite all right with that...
+Dialogue: 0,0:10:19.89,0:10:24.14,Default,,0,0,0,,Besides... Staying at school this late...
+Dialogue: 0,0:10:24.14,0:10:27.06,Default,,0,0,0,,When I thought that this year\Nmight be the last time,
+Dialogue: 0,0:10:27.06,0:10:28.40,Default,,0,0,0,,I figured it would be a shame.
+Dialogue: 0,0:10:28.90,0:10:30.80,Default,,0,0,0,,The last time?
+Dialogue: 0,0:10:30.80,0:10:33.07,Default,,0,0,0,,But there's another\Ncultural festival next year.
+Dialogue: 0,0:10:33.57,0:10:36.49,Default,,0,0,0,,We're going to have\Nentrance exams next year.
+Dialogue: 0,0:10:36.49,0:10:38.87,Default,,0,0,0,,Think about the mood\Nthe class will be in.
+Dialogue: 0,0:10:38.87,0:10:44.08,Default,,0,0,0,,Nobody is going to pick a large-scale project\Nthat will require us to stay late.
+Dialogue: 0,0:10:44.08,0:10:45.58,Default,,0,0,0,,Oh, right.
+Dialogue: 0,0:10:46.58,0:10:49.73,Default,,0,0,0,,I like the evenings before events.
+Dialogue: 0,0:10:49.73,0:10:52.82,Default,,0,0,0,,The emotional high that you feel\Nduring the process,
+Dialogue: 0,0:10:52.82,0:10:54.72,Default,,0,0,0,,before something is about to begin.
+Dialogue: 0,0:10:54.72,0:10:55.89,Default,,0,0,0,,On top of that,
+Dialogue: 0,0:10:55.89,0:11:00.56,Default,,0,0,0,,I had an easy-to-use closet at my disposal\Nthis year, so it was even more enjoyable.
+Dialogue: 0,0:11:01.06,0:11:03.73,Default,,0,0,0,,If I had known how convenient you'd be,
+Dialogue: 0,0:11:03.73,0:11:07.27,Default,,0,0,0,,I would have made you my closet\Nfor the cultural festival last year.
+Dialogue: 0,0:11:07.65,0:11:09.82,Default,,0,0,0,,I really missed out.
+Dialogue: 0,0:11:09.82,0:11:11.58,Default,,0,0,0,,Uh-huh...
+Dialogue: 0,0:11:13.24,0:11:19.87,Default,,0,0,0,,Could it be that she invited me so that\NI could feel this emotional high as well?
+Dialogue: 0,0:11:21.87,0:11:25.66,Default,,0,0,0,,Well, there's still the year after next.
+Dialogue: 0,0:11:27.24,0:11:29.59,Default,,0,0,0,,If you mean repeating a year,\Nplease do that alone.
+Dialogue: 0,0:11:29.59,0:11:30.87,Default,,0,0,0,,No, that's not it!
+Dialogue: 0,0:11:30.87,0:11:32.82,Default,,0,0,0,,I mean the cultural festival at university!
+Dialogue: 0,0:11:33.88,0:11:38.18,Default,,0,0,0,,I'm sure the cultural festival will be\Neven bigger at the university,
+Dialogue: 0,0:11:38.18,0:11:43.01,Default,,0,0,0,,so we'll stay even later,\Nmaybe even spend the night to work.
+Dialogue: 0,0:11:43.01,0:11:45.06,Default,,0,0,0,,We'd have plenty of time to stargaze, too.
+Dialogue: 0,0:11:45.60,0:11:52.11,Default,,0,0,0,,Besides, I also intend to be by your side\Nto support you at university.
+Dialogue: 0,0:11:55.53,0:11:56.90,Default,,0,0,0,,Stay the night?
+Dialogue: 0,0:11:56.90,0:12:00.57,Default,,0,0,0,,What kind of work\Nare you thinking of? Pervert.
+Dialogue: 0,0:12:00.57,0:12:04.29,Default,,0,0,0,,Wha?! I-I-I wasn't\Nthinking anything like that!
+Dialogue: 0,0:12:11.46,0:12:13.59,Default,,0,0,0,,Why did it get so quiet?
+Dialogue: 0,0:12:13.59,0:12:14.71,Default,,0,0,0,,It's so awkward.
+Dialogue: 0,0:12:14.71,0:12:17.93,Default,,0,0,0,,I'm starting to feel like\Nwhat I said was really embarrassing...
+Dialogue: 0,0:12:18.55,0:12:19.64,Default,,0,0,0,,You know...
+Dialogue: 0,0:12:19.64,0:12:20.22,Default,,0,0,0,,Yes?
+Dialogue: 0,0:12:21.30,0:12:24.39,Default,,0,0,0,,Back when I read Cinderella\Nfor the first time,
+Dialogue: 0,0:12:24.39,0:12:26.14,Default,,0,0,0,,I felt repulsed by it.
+Dialogue: 0,0:12:26.68,0:12:31.69,Default,,0,0,0,,I mean, even though that girl\Nwants something, she stays passive.
+Dialogue: 0,0:12:32.19,0:12:35.86,Default,,0,0,0,,If you want something,\Nyou ought to be proactive, shouldn't you?
+Dialogue: 0,0:12:35.86,0:12:39.48,Default,,0,0,0,,It's not like a fairy godmother\Nwill show up in real life.
+Dialogue: 0,0:12:40.70,0:12:43.37,Default,,0,0,0,,But to be honest,\Nalong with that repulsion,
+Dialogue: 0,0:12:43.37,0:12:45.69,Default,,0,0,0,,I also felt empathy.
+Dialogue: 0,0:12:45.69,0:12:47.41,Default,,0,0,0,,Not being able to muster the courage,
+Dialogue: 0,0:12:47.41,0:12:49.87,Default,,0,0,0,,your pride getting in the way...
+Dialogue: 0,0:12:49.87,0:12:53.42,Default,,0,0,0,,the more important things are,\Nthe harder it is to act...
+Dialogue: 0,0:12:53.42,0:12:56.05,Default,,0,0,0,,It makes you want to wait\Nfor something to come to you...
+Dialogue: 0,0:12:58.59,0:12:59.72,Default,,0,0,0,,But...
+Dialogue: 0,0:13:00.80,0:13:02.26,Default,,0,0,0,,I can say it now.
+Dialogue: 0,0:13:03.35,0:13:04.35,Default,,0,0,0,,In fact,
+Dialogue: 0,0:13:07.31,0:13:10.27,Default,,0,0,0,,I think now is the only time I can say it.
+Dialogue: 0,0:13:27.41,0:13:29.12,Default,,0,0,0,,I-I...
+Dialogue: 0,0:13:29.83,0:13:30.83,Default,,0,0,0,,I am...
+Dialogue: 0,0:13:35.42,0:13:37.27,Default,,0,0,0,,I'm sorry, President.
+Dialogue: 0,0:13:37.27,0:13:39.00,Default,,0,0,0,,I didn't realize.
+Dialogue: 0,0:13:39.63,0:13:42.63,Default,,0,0,0,,You want to leave because it's cold!
+Dialogue: 0,0:13:43.47,0:13:46.22,Default,,0,0,0,,You should have just said something!
+Dialogue: 0,0:13:46.22,0:13:48.97,Default,,0,0,0,,Your hands are so icy already.
+Dialogue: 0,0:13:48.97,0:13:50.56,Default,,0,0,0,,No, it's not—
+Dialogue: 0,0:13:52.14,0:13:53.90,Default,,0,0,0,,Please wear this on your way home.
+Dialogue: 0,0:13:53.90,0:13:55.85,Default,,0,0,0,,It would be terrible if you caught a cold.
+Dialogue: 0,0:14:00.24,0:14:03.16,Default,,0,0,0,,Sheesh, you should have noticed\Nwithout me saying anything.
+Dialogue: 0,0:14:03.16,0:14:04.24,Default,,0,0,0,,Useless!
+Dialogue: 0,0:14:04.24,0:14:06.24,Default,,0,0,0,,I'm sorry...
+Dialogue: 0,0:14:20.38,0:14:25.14,Default,,0,0,0,,We're going to hold a dress rehearsal prior\Nto the performance before noon,
+Dialogue: 0,0:14:25.14,0:14:28.14,Default,,0,0,0,,so you're all free\Nto enjoy yourselves until then.
+Dialogue: 0,0:14:28.14,0:14:30.10,Default,,0,0,0,,All right.
+Dialogue: 0,0:14:30.10,0:14:33.60,Default,,0,0,0,,Weird, where's Ouji? Is he late?
+Dialogue: 0,0:14:33.60,0:14:35.81,Default,,0,0,0,,Pretty ballsy for having a lead role.
+Dialogue: 0,0:14:36.31,0:14:38.90,Default,,0,0,0,,Crap... I'm so freaking nervous!
+Dialogue: 0,0:14:38.90,0:14:41.44,Default,,0,0,0,,I already have cold sweat\Nrunning down my spine...
+Dialogue: 0,0:14:41.44,0:14:43.99,Default,,0,0,0,,And I only have two lines.
+Dialogue: 0,0:14:46.49,0:14:48.83,Default,,0,0,0,,Shirota-kun, do you have a minute?
+Dialogue: 0,0:14:48.83,0:14:50.08,Default,,0,0,0,,Uh, sure.
+Dialogue: 0,0:14:51.62,0:14:53.62,Default,,0,0,0,,Um, President, where are we going?
+Dialogue: 0,0:14:53.62,0:14:57.02,Default,,0,0,0,,I couldn't leave you alone\Nbecause you're so obviously nervous.
+Dialogue: 0,0:14:57.50,0:15:00.63,Default,,0,0,0,,Go enjoy some of the offerings to relax.
+Dialogue: 0,0:15:00.63,0:15:02.01,Default,,0,0,0,,I'll come along with you.
+Dialogue: 0,0:15:02.51,0:15:05.22,Default,,0,0,0,,Oh, she's looking out for me?
+Dialogue: 0,0:15:05.22,0:15:07.85,Default,,0,0,0,,I have the lead role in this play.
+Dialogue: 0,0:15:07.85,0:15:10.56,Default,,0,0,0,,Your role is so minor\Nthat it could be left out entirely,
+Dialogue: 0,0:15:10.56,0:15:13.85,Default,,0,0,0,,but I will not allow you to sully\Nthe play even the slightest bit.
+Dialogue: 0,0:15:13.85,0:15:14.94,Default,,0,0,0,,That makes more sense...
+Dialogue: 0,0:15:15.60,0:15:16.90,Default,,0,0,0,,But...
+Dialogue: 0,0:15:16.90,0:15:19.57,Default,,0,0,0,,Is the President holding that guy's hand?!
+Dialogue: 0,0:15:19.57,0:15:21.00,Default,,0,0,0,,Who the hell is he?!
+Dialogue: 0,0:15:21.00,0:15:23.19,Default,,0,0,0,,With that kind of useless loser?!
+Dialogue: 0,0:15:23.19,0:15:26.16,Default,,0,0,0,,This situation is putting me\Nunder a different kind of pressure.
+Dialogue: 0,0:15:26.16,0:15:28.87,Default,,0,0,0,,L-Let's go in here, then!
+Dialogue: 0,0:15:28.87,0:15:30.16,Default,,0,0,0,,Sure.
+Dialogue: 0,0:15:31.54,0:15:33.87,Default,,0,0,0,,This is the Hall of the Spider.
+Dialogue: 0,0:15:33.87,0:15:38.00,Default,,0,0,0,,All who enter shall be inflicted\Nwith the mysterious spider's curse.
+Dialogue: 0,0:15:38.00,0:15:43.21,Default,,0,0,0,,Should you wish to proceed regardless,\Nyou best steel your resolve first...
+Dialogue: 0,0:15:43.71,0:15:47.18,Default,,0,0,0,,We're not really exposed\Nto the eyes of the public in here.
+Dialogue: 0,0:15:47.18,0:15:48.89,Default,,0,0,0,,And unless someone gets really close,
+Dialogue: 0,0:15:48.89,0:15:50.89,Default,,0,0,0,,they won't be able to identify us.
+Dialogue: 0,0:15:50.89,0:15:54.92,Default,,0,0,0,,There shouldn't be any rumors of\NPresident walking around with a pathetic guy.
+Dialogue: 0,0:15:54.92,0:15:58.36,Default,,0,0,0,,It was a snap decision,\Nbut I really did quite well!
+Dialogue: 0,0:15:58.36,0:16:00.36,Default,,0,0,0,,Should we get going then?
+Dialogue: 0,0:16:02.77,0:16:06.32,Default,,0,0,0,,C-Could it be that President\Nis afraid of this kind of stuff?!
+Dialogue: 0,0:16:06.78,0:16:09.16,Default,,0,0,0,,Now that I think about it,\Nthe thunder scared her, too.
+Dialogue: 0,0:16:09.16,0:16:11.20,Default,,0,0,0,,So I guess she's not good\Nwith jump scares...
+Dialogue: 0,0:16:11.99,0:16:16.04,Default,,0,0,0,,Um, if you're not good with this,\Nwe can turn back.
+Dialogue: 0,0:16:16.04,0:16:18.04,Default,,0,0,0,,What? Not good?
+Dialogue: 0,0:16:18.04,0:16:21.25,Default,,0,0,0,,Are you suggesting that this\Nfake kid stuff will scare me?
+Dialogue: 0,0:16:21.25,0:16:22.75,Default,,0,0,0,,- Just so you know—\N- Be gone!
+Dialogue: 0,0:16:23.09,0:16:25.21,Default,,0,0,0,,You must not enter this place!
+Dialogue: 0,0:16:27.76,0:16:30.01,Default,,0,0,0,,This is the Hall of the Spider.
+Dialogue: 0,0:16:30.01,0:16:34.22,Default,,0,0,0,,All who enter shall be inflicted\Nwith the mysterious spider's curse.
+Dialogue: 0,0:16:34.22,0:16:36.06,Default,,0,0,0,,Should you wish to proceed regardless,
+Dialogue: 0,0:16:36.06,0:16:39.23,Default,,0,0,0,,- you best steel your resolve first...\N- Um, President, why don't we just leave?
+Dialogue: 0,0:16:39.73,0:16:41.27,Default,,0,0,0,,It's downward social comparison.
+Dialogue: 0,0:16:41.27,0:16:42.27,Default,,0,0,0,,Downward what?
+Dialogue: 0,0:16:42.27,0:16:45.03,Default,,0,0,0,,By comparing yourself to individuals\Nyou perceive as worse off,
+Dialogue: 0,0:16:45.03,0:16:47.07,Default,,0,0,0,,you can gain a boost in self-esteem.
+Dialogue: 0,0:16:47.07,0:16:52.41,Default,,0,0,0,,In order to help you shake off your nerves,\NI over-exaggerated my shock for you.
+Dialogue: 0,0:16:52.41,0:16:53.70,Default,,0,0,0,,R-Really now?
+Dialogue: 0,0:16:54.70,0:16:57.41,Default,,0,0,0,,Come on, let's move towards the exit.
+Dialogue: 0,0:16:57.41,0:16:58.94,Default,,0,0,0,,R-Right...
+Dialogue: 0,0:17:02.42,0:17:04.25,Default,,0,0,0,,Please help meeeeee!
+Dialogue: 0,0:17:04.25,0:17:05.42,Default,,0,0,0,,- The spiders are in my bodyyyy...\N- Shirota-kun!
+Dialogue: 0,0:17:05.42,0:17:06.34,Default,,0,0,0,,- The spiders are in my bodyyyy...\N- Behind you!
+Dialogue: 0,0:17:06.34,0:17:07.34,Default,,0,0,0,,- The spiders are in my bodyyyy...\N- Spider! Spider!
+Dialogue: 0,0:17:07.34,0:17:08.84,Default,,0,0,0,,- The spiders are in my bodyyyy...\N- Wait!
+Dialogue: 0,0:17:10.34,0:17:12.14,Default,,0,0,0,,A-Are you all right, Shirota-kun?!
+Dialogue: 0,0:17:12.14,0:17:14.10,Default,,0,0,0,,What about the spider?!\NDid you get cursed?!
+Dialogue: 0,0:17:14.10,0:17:16.35,Default,,0,0,0,,It's fine, President! Please calm down!
+Dialogue: 0,0:17:16.35,0:17:19.76,Default,,0,0,0,,Remember? This is a haunted house!\NIt's not real!
+Dialogue: 0,0:17:21.56,0:17:23.23,Default,,0,0,0,,Huh?
+Dialogue: 0,0:17:23.23,0:17:25.57,Default,,0,0,0,,This is the Hall of the Spider.
+Dialogue: 0,0:17:25.57,0:17:29.86,Default,,0,0,0,,All who enter shall be inflicted\Nwith the mysterious spider's curse.
+Dialogue: 0,0:17:29.86,0:17:34.62,Default,,0,0,0,,Should you wish to proceed regardless,\Nyou best steel your resolve first...
+Dialogue: 0,0:17:35.66,0:17:37.12,Default,,0,0,0,,Downward social comparison.
+Dialogue: 0,0:17:37.12,0:17:39.37,Default,,0,0,0,,Since you are slow on the uptake,
+Dialogue: 0,0:17:39.37,0:17:40.87,Default,,0,0,0,,I put on an act for you again.
+Dialogue: 0,0:17:40.87,0:17:42.54,Default,,0,0,0,,That excuse is so sad!
+Dialogue: 0,0:17:43.13,0:17:50.13,Default,,0,0,0,,But she's really here toughing it out\Nin this haunted house so that I can relax...
+Dialogue: 0,0:17:50.13,0:17:54.72,Default,,0,0,0,,Compared to her in the lead role,\Nmy nerves aren't really anything significant.
+Dialogue: 0,0:17:54.72,0:17:58.27,Default,,0,0,0,,For her sake, too, I want to\Nmake sure the play goes well.
+Dialogue: 0,0:17:58.27,0:17:59.25,Default,,0,0,0,,But still...
+Dialogue: 0,0:17:59.25,0:18:01.23,Default,,0,0,0,,President being scared of the haunted house...
+Dialogue: 0,0:18:01.23,0:18:02.48,Default,,0,0,0,,is so cute.
+Dialogue: 0,0:18:03.31,0:18:05.23,Default,,0,0,0,,What are you grinning about?
+Dialogue: 0,0:18:05.23,0:18:09.19,Default,,0,0,0,,Why can't you be proactive\Nand walk ahead as my escort?
+Dialogue: 0,0:18:09.19,0:18:10.44,Default,,0,0,0,,Oh, I'm sorry.
+Dialogue: 0,0:18:10.44,0:18:11.70,Default,,0,0,0,,Sheesh.
+Dialogue: 0,0:18:17.58,0:18:19.08,Default,,0,0,0,,S-S-S-Spider! Spider!
+Dialogue: 0,0:18:19.08,0:18:20.79,Default,,0,0,0,,Please calm down!
+Dialogue: 0,0:18:20.79,0:18:23.75,Default,,0,0,0,,Ahhh, th-these...\NThese are her breasts pushing against me!
+Dialogue: 0,0:18:26.38,0:18:27.79,Default,,0,0,0,,H-Huge spider!
+Dialogue: 0,0:18:27.79,0:18:29.71,Default,,0,0,0,,A huge spider has my leg!
+Dialogue: 0,0:18:29.71,0:18:31.05,Default,,0,0,0,,It's fine!
+Dialogue: 0,0:18:36.26,0:18:38.22,Default,,0,0,0,,Please wait, President!
+Dialogue: 0,0:18:39.39,0:18:40.81,Default,,0,0,0,,It's dangerous to run like that!
+Dialogue: 0,0:18:43.81,0:18:45.02,Default,,0,0,0,,Shirota-kun!
+Dialogue: 0,0:18:45.02,0:18:46.86,Default,,0,0,0,,M-My body won't move!
+Dialogue: 0,0:18:46.86,0:18:48.82,Default,,0,0,0,,Is it the curse?! Am I paralyzed?!
+Dialogue: 0,0:18:48.82,0:18:50.11,Default,,0,0,0,,Please calm down!
+Dialogue: 0,0:18:50.11,0:18:52.61,Default,,0,0,0,,You just got stuck in the spider web set!
+Dialogue: 0,0:18:52.61,0:18:55.70,Default,,0,0,0,,Maybe you crashed into it when you were\Nrunning without looking ahead.
+Dialogue: 0,0:18:57.20,0:19:00.16,Default,,0,0,0,,Well, since I displayed this much shock,
+Dialogue: 0,0:19:00.16,0:19:03.58,Default,,0,0,0,,I'm sure the students from this class\Nwere quite happy as well.
+Dialogue: 0,0:19:03.58,0:19:05.25,Default,,0,0,0,,She's still acting tough?!
+Dialogue: 0,0:19:05.75,0:19:08.42,Default,,0,0,0,,Please wait. I'll untie you right away.
+Dialogue: 0,0:19:10.34,0:19:12.17,Default,,0,0,0,,You're really stuck, huh...
+Dialogue: 0,0:19:12.17,0:19:14.42,Default,,0,0,0,,Ahh! It grabbed my leg!
+Dialogue: 0,0:19:14.42,0:19:15.80,Default,,0,0,0,,Damn, that was close!
+Dialogue: 0,0:19:16.51,0:19:18.68,Default,,0,0,0,,The next guests have caught up to us?!
+Dialogue: 0,0:19:18.68,0:19:22.02,Default,,0,0,0,,This is bad. If they were\Nto see President in this state...
+Dialogue: 0,0:19:23.06,0:19:24.48,Default,,0,0,0,,P-President?!
+Dialogue: 0,0:19:24.48,0:19:27.31,Default,,0,0,0,,Um, that's pretty avant-garde...
+Dialogue: 0,0:19:28.40,0:19:31.16,Default,,0,0,0,,President's pure image will be destroyed.
+Dialogue: 0,0:19:31.98,0:19:33.15,Default,,0,0,0,,What do I do?!
+Dialogue: 0,0:19:33.15,0:19:34.61,Default,,0,0,0,,What should we do?!
+Dialogue: 0,0:19:34.61,0:19:36.86,Default,,0,0,0,,They've put quite some effort into it, huh?
+Dialogue: 0,0:19:36.86,0:19:38.87,Default,,0,0,0,,Yeah, the atmosphere is pretty good, too.
+Dialogue: 0,0:19:40.62,0:19:44.54,Default,,0,0,0,,Oh foolish intruders unfazed by the curse...
+Dialogue: 0,0:19:45.12,0:19:48.54,Default,,0,0,0,,Shall I also turn you into spider people...?
+Dialogue: 0,0:19:49.75,0:19:51.92,Default,,0,0,0,,Is it me or did the quality just tank?
+Dialogue: 0,0:19:51.92,0:19:53.02,Default,,0,0,0,,What a joke.
+Dialogue: 0,0:19:53.51,0:19:56.30,Default,,0,0,0,,Couldn't you think of anything better?
+Dialogue: 0,0:19:56.80,0:19:58.01,Default,,0,0,0,,I'm sorry...
+Dialogue: 0,0:20:01.10,0:20:04.47,Default,,0,0,0,,I'm sorry. You went through\Nso much for my sake...
+Dialogue: 0,0:20:05.06,0:20:07.81,Default,,0,0,0,,I don't know how you\Nmisinterpreted the situation,
+Dialogue: 0,0:20:07.81,0:20:10.24,Default,,0,0,0,,but everything went according to my plan.
+Dialogue: 0,0:20:10.24,0:20:11.25,Default,,0,0,0,,Huh?
+Dialogue: 0,0:20:11.25,0:20:14.90,Default,,0,0,0,,Didn't you realize that not only\Ndid you relax in the haunted house,
+Dialogue: 0,0:20:14.90,0:20:17.57,Default,,0,0,0,,you also got to act in front of other people?
+Dialogue: 0,0:20:18.03,0:20:22.66,Default,,0,0,0,,I got rid of your nerves, and by pretending\Nto get into a sticky situation,
+Dialogue: 0,0:20:22.66,0:20:26.54,Default,,0,0,0,,I seamlessly enabled you to do a rehearsal.
+Dialogue: 0,0:20:27.25,0:20:30.04,Default,,0,0,0,,I-I see. Thank you very much.
+Dialogue: 0,0:20:30.54,0:20:33.22,Default,,0,0,0,,It's impressive that she can come up\Nwith such an excuse.
+Dialogue: 0,0:20:38.97,0:20:40.59,Default,,0,0,0,,There's some sort of commotion...
+Dialogue: 0,0:20:44.31,0:20:45.64,Default,,0,0,0,,Did something happen?
+Dialogue: 0,0:20:46.14,0:20:49.44,Default,,0,0,0,,Well, it seems Ouji\Nstill hasn't come to school!
+Dialogue: 0,0:20:49.44,0:20:51.65,Default,,0,0,0,,What? Did he call in sick?
+Dialogue: 0,0:20:51.65,0:20:54.69,Default,,0,0,0,,No, but we can't reach him\Non his phone either...
+Dialogue: 0,0:20:54.69,0:20:58.20,Default,,0,0,0,,Without Ouji, we won't\Nbe able to put on the play!
+Dialogue: 0,0:21:00.11,0:21:01.87,Default,,0,0,0,,Hey, sorry about that.
+Dialogue: 0,0:21:01.87,0:21:02.95,Default,,0,0,0,,I'm late.
+Dialogue: 0,0:21:02.95,0:21:03.83,Default,,0,0,0,,Dude, Ouji!
+Dialogue: 0,0:21:03.83,0:21:05.20,Default,,0,0,0,,We worried abo—
+Dialogue: 0,0:21:05.20,0:21:07.04,Default,,0,0,0,,What?!!
+Dialogue: 0,0:21:07.04,0:21:10.42,Default,,0,0,0,,Yeah, well, I had a bit of a run-in...\Nwith a dump truck.
+Dialogue: 0,0:21:10.42,0:21:11.75,Default,,0,0,0,,A dump truck?!
+Dialogue: 0,0:21:11.75,0:21:13.50,Default,,0,0,0,,It's fine.
+Dialogue: 0,0:21:13.50,0:21:14.96,Default,,0,0,0,,Not a proble— arghh.
+Dialogue: 0,0:21:14.96,0:21:15.96,Default,,0,0,0,,He's seriously hurt!
+Dialogue: 0,0:21:15.96,0:21:18.38,Default,,0,0,0,,- Who's on first aid duty?!\N- President, I'll put some on you right away.
+Dialogue: 0,0:21:18.38,0:21:19.42,Default,,0,0,0,,- Take him to the nurse's office!\N- You can make it so
+Dialogue: 0,0:21:19.42,0:21:20.80,Default,,0,0,0,,Oji didn't have an accident.
+Dialogue: 0,0:21:21.38,0:21:22.68,Default,,0,0,0,,Let go of me!
+Dialogue: 0,0:21:22.68,0:21:24.80,Default,,0,0,0,,I can still do it!
+Dialogue: 0,0:21:24.80,0:21:27.47,Default,,0,0,0,,I am the Oji—
+Dialogue: 0,0:21:27.47,0:21:28.97,Default,,0,0,0,,Let's find a replacement.
+Dialogue: 0,0:21:28.97,0:21:29.98,Default,,0,0,0,,A replacement?!
+Dialogue: 0,0:21:30.39,0:21:32.27,Default,,0,0,0,,Why take such a risk?!
+Dialogue: 0,0:21:32.27,0:21:35.40,Default,,0,0,0,,I thought she wanted to make\N100% sure this play goes well...
+Dialogue: 0,0:21:35.94,0:21:38.21,Default,,0,0,0,,We have one hour until the start.
+Dialogue: 0,0:21:38.69,0:21:41.91,Default,,0,0,0,,It might be tight, but we\Nshould be ready on time.
+Dialogue: 0,0:21:43.11,0:21:45.99,Default,,0,0,0,,Okay, but who's supposed to be the Prince?
+Dialogue: 0,0:21:45.99,0:21:48.37,Default,,0,0,0,,We all have our own roles already...
+Dialogue: 0,0:21:48.37,0:21:49.66,Default,,0,0,0,,You're right.
+Dialogue: 0,0:21:49.66,0:21:52.12,Default,,0,0,0,,Why don't we do this, then?
+Dialogue: 0,0:21:52.50,0:21:56.63,Default,,0,0,0,,We pick a role where cutting it\Nwon't affect the story much.
+Dialogue: 0,0:21:56.63,0:21:59.51,Default,,0,0,0,,That actor will then step in for the Prince.
+Dialogue: 0,0:22:03.80,0:22:06.18,Default,,0,0,0,,That's you, Shirota-kun.
+Dialogue: 0,0:22:06.18,0:22:10.43,Default,,0,0,0,,I-I'm supposed to replace Oji?!
+Dialogue: 0,0:04:03.31,0:04:06.18,Default Above,,0,0,0,,And now, we're just one day away
+Dialogue: 0,0:04:06.18,0:04:08.56,Default Above,,0,0,0,,from the big event.

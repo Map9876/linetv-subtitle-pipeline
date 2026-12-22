@@ -1,0 +1,441 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.23,0:00:06.11,5-normal,,0,0,0,,{\move(536,277,536,718,23,2859)\fs100\b1\bord9\c&H2A3752&\3c&H2A3752&}The Messengers
+Dialogue: 0,0:00:03.23,0:00:06.11,5-normal,,0,0,0,,{\move(536,277,536,718,23,2859)\fs100\b1\bord5\c&H242772&\3c&HEFF1F3&}The Messengers
+Dialogue: 0,0:05:54.41,0:05:59.92,4-normal,,0,0,0,,{\move(660,142,784,142,27,5491)\frz0\fs65\b1\bord3\c&H271737&\3c&HCAA7C1&}Broadcasting\NClub (Temp)
+Dialogue: 0,0:06:31.49,0:06:36.66,5-normal,,0,0,0,,{\pos(499,100)\fs65\b1\bord3\c&H160C11&\3c&H876466&}No entry
+Comment: 0,0:06:52.18,0:06:56.35,4-normal,,0,0,0,,{\pos(126,188)\fs50\b1\bord4\c&H1D1B19&\3c&HA6A5A1&}Broadcasting \NClub (Temp)
+Comment: 0,0:06:59.40,0:07:02.94,4-normal,,0,0,0,,{\pos(126,188)\fs50\b1\bord4\c&H1D1B19&\3c&HA6A5A1&}Broadcasting \NClub (Temp)
+Dialogue: 0,0:07:04.94,0:07:07.94,5-normal,,0,0,0,,{\pos(960,386)\fs100\b1\bord0}I Can't Tell Our Voices Apart
+Dialogue: 0,0:07:18.12,0:07:18.95,5-normal,,0,0,0,,{\pos(569,350)\fs100\b1\bord3\shad0\c&HFCFAFF&\3c&H609E35&\fad(400,193)}Shinobu Uzuki
+Dialogue: 0,0:07:19.96,0:07:21.08,6-normal,,0,0,0,,{\fs100\b1\bord3\c&HFCFAFF&\shad0\3c&HF4E232&\fad(300,193)\pos(1544,82)}Iko Kirino
+Dialogue: 0,0:07:21.83,0:07:22.96,5-normal,,0,0,0,,{\pos(601,743)\fs100\b1\bord3\c&HFCFAFF&\3c&HA049E5&\fad(400,193)}Nene Himekawa
+Dialogue: 0,0:07:23.58,0:07:25.00,4-normal,,0,0,0,,{\pos(316,88)\fs100\b1\bord3\c&HFCFAFF&\3c&H5F6BDD&\fad(300,477)}Rikka Inohana
+Dialogue: 0,0:07:24.54,0:07:27.46,5-normal,,0,0,0,,{\pos(910,395)\fax-0.3\fs95\b1\bord0\c&H000000&\fad(450,0)}\h\h\hTune In to the Midnight Heart\h\h\h
+Dialogue: 0,0:08:00.25,0:08:01.33,5-normal,,0,0,0,,{\pos(960,86)\fs100\b1\bord4\c&H020202&\3c&HF0F4F6&}Apollo?!
+Dialogue: 0,0:08:35.57,0:08:37.74,5-normal,,0,0,0,,{\pos(910,295)\fax-0.3\fs100\b1\bord6.5\c&HF39BEA&\3c&HEAA1F6&\fad(483,360)}\h\h\hTune In to the Midnight Heart\h\h\h
+Dialogue: 0,0:08:35.57,0:08:37.74,5-normal,,0,0,0,,{\pos(910,295)\fax-0.3\fs100\b1\bord3\c&HEAA1F6&\3c&HFFFFFF&\fad(483,360)}\h\h\hTune In to the Midnight Heart\h\h\h
+Dialogue: 0,0:08:37.32,0:08:37.95,5-normal,,0,0,0,,{\pos(910,295)\fax-0.3\fs100\b1\bord5\c&H3F3731&\3c&HFFFFFF&\fad(330,0)}\h\h\hTune In to the Midnight Heart\h\h\h
+Dialogue: 0,0:08:40.91,0:08:42.87,5-normal,,0,0,0,,{\frz10.4\fax-0.25\fs70\b1\bord3\c&H0F2695&\3c&H19819C&\pos(574.556,389.667)}\h\h\hRed Team\h\h\h
+Dialogue: 0,0:08:40.91,0:08:42.87,5-normal,,0,0,0,,{\frz10.18\fax-0.18\fs70\b1\bord2.5\c&H938EA1&\3c&H254866&\pos(1105,300)}\h\h\hWhite Team\h\h\h
+Dialogue: 0,0:16:20.95,0:16:23.96,5-normal,,0,0,0,,{\pos(960,396)\fs100\b1\bord0\c&H000000&}He's Arisu Yamabuki
+Dialogue: 0,0:21:20.96,0:21:23.01,5-normal,,0,0,0,,{\pos(1076,344)\frz349\fax-0.1\fs80\b1\bord0\c&H8F98B2&\fad(0,52)}\h\h\hApollo started streaming\h\h\h
+Dialogue: 0,0:21:20.96,0:21:23.01,5-normal,,0,0,0,,{\pos(944,735)\frz349\fax-0.1\fs80\b1\bord0\c&H622EAA&\fad(0,52)}\h\h\hMidnight Heart Tune\h\h\h
+Dialogue: 0,0:21:22.96,0:21:24.22,4-normal,,0,0,0,,{\frz350.6\fax-0.12\bord3\fs80\b1\c&H9A9EB7&\3c&H2C231B&\fad(62,0)\pos(667,370.444)}\h\h\hSee you in the broadcasting room\h\h\h
+Dialogue: 0,0:22:17.69,0:22:20.69,5-normal,,0,0,0,,{\pos(960,440)\fs100\b1\bord0}Flyby Anomaly
+Dialogue: 0,0:00:03.23,0:00:06.11,Default,,0,0,0,,The Messengers, huh?
+Dialogue: 0,0:00:06.11,0:00:07.54,Default,,0,0,0,,Y-Yeah!
+Dialogue: 0,0:00:07.54,0:00:10.09,Default,,0,0,0,,We thought of doing this in the afternoon!
+Dialogue: 0,0:00:10.09,0:00:14.09,Default,,0,0,0,,You're aware that the school prohibits\Nstudents from dating, right?
+Dialogue: 0,0:00:14.09,0:00:16.03,Default,,0,0,0,,We figured it wasn't worth\Nbeing found out.
+Dialogue: 0,0:00:16.03,0:00:18.37,Default,,0,0,0,,But it's not an actively\Nenforced rule, is it?
+Dialogue: 0,0:00:18.37,0:00:20.09,Default,,0,0,0,,I take we're in the clear?
+Dialogue: 0,0:00:20.09,0:00:21.37,Default,,0,0,0,,Sounds like a hassle, so no.
+Dialogue: 0,0:00:21.37,0:00:23.32,Default,,0,0,0,,I knew you'd say that!
+Dialogue: 0,0:00:23.32,0:00:25.45,Default,,0,0,0,,Absolutely not when\NI'm the one taking the heat.
+Dialogue: 0,0:00:25.45,0:00:27.98,Default,,0,0,0,,Augh, Lemon-chan,\Nyou always play things too safely!
+Dialogue: 0,0:00:27.98,0:00:31.81,Default,,0,0,0,,My life's goal is to die\Nwithout ever rocking the boat.
+Dialogue: 0,0:00:31.81,0:00:34.38,Default,,0,0,0,,I can't even imagine\Nwhy she became a teacher.
+Dialogue: 0,0:00:35.18,0:00:36.38,Default,,0,0,0,,Ando-sensei.
+Dialogue: 0,0:00:36.38,0:00:38.14,Default,,0,0,0,,It's a pleasure to meet you.
+Dialogue: 0,0:00:38.46,0:00:44.22,Default,,0,0,0,,Please give me, Yamabuki, the chance to\Nexplain how you stand to benefit from this.
+Dialogue: 0,0:00:44.22,0:00:45.46,Default,,0,0,0,,Too annoying. You're fired.
+Dialogue: 0,0:00:45.46,0:00:46.32,Default,,0,0,0,,What?!
+Dialogue: 0,0:00:46.32,0:00:49.21,Default,,0,0,0,,I never wanted to have a guy in here.
+Dialogue: 0,0:00:49.21,0:00:53.08,Default,,0,0,0,,All they think about is\Nshowing off for attention.
+Dialogue: 0,0:00:53.08,0:00:54.60,Default,,0,0,0,,Th-This is tyranny!
+Dialogue: 0,0:00:58.42,0:00:59.61,Default,,0,0,0,,Lemon-chan, please!
+Dialogue: 0,0:01:00.06,0:01:01.86,Default,,0,0,0,,I really want to do this!
+Dialogue: 0,0:01:02.27,0:01:05.25,Default,,0,0,0,,Never thought I'd see you this adamant.
+Dialogue: 0,0:01:05.25,0:01:06.24,Default,,0,0,0,,However, a no is a no.
+Dialogue: 0,0:01:06.72,0:01:08.23,Default,,0,0,0,,Not when it's not worth the trouble.
+Dialogue: 0,0:01:08.23,0:01:11.01,Default,,0,0,0,,Why did she even become a teacher?
+Dialogue: 0,0:01:11.01,0:01:12.96,Default,,0,0,0,,But it works in your favour, too, you know?
+Dialogue: 0,0:01:14.02,0:01:18.71,Default,,0,0,0,,Last year's club was a disaster, but don't\Nyou agree we've been perfect this year?
+Dialogue: 0,0:01:18.71,0:01:19.76,Default,,0,0,0,,I suppose so.
+Dialogue: 0,0:01:19.76,0:01:23.81,Default,,0,0,0,,Did you know? The school's opinion\Nof you is at an all-time high.
+Dialogue: 0,0:01:24.81,0:01:28.10,Default,,0,0,0,,Throw in a successful club event,
+Dialogue: 0,0:01:28.57,0:01:31.87,Default,,0,0,0,,and your stock as a teacher\Nwill shoot through the roof!
+Dialogue: 0,0:01:32.52,0:01:34.77,Default,,0,0,0,,A risk-free life is nice,
+Dialogue: 0,0:01:34.77,0:01:37.45,Default,,0,0,0,,but so is the view when\None stands high above others.
+Dialogue: 0,0:01:42.71,0:01:44.37,Default,,0,0,0,,Well, don't just stand there.
+Dialogue: 0,0:01:45.31,0:01:46.45,Default,,0,0,0,,Time for work.
+Dialogue: 0,0:01:46.76,0:01:48.67,Default,,0,0,0,,What a status seeker!
+Dialogue: 0,0:01:48.67,0:01:50.93,Default,,0,0,0,,Okay, what's first on the agenda?
+Dialogue: 0,0:01:50.93,0:01:53.20,Default,,0,0,0,,We'll hand out these fliers in secret.
+Dialogue: 0,0:01:53.20,0:01:55.05,Default,,0,0,0,,Not happening.
+Dialogue: 0,0:01:55.05,0:01:56.10,Default,,0,0,0,,Observe.
+Dialogue: 0,0:01:56.92,0:01:58.25,Default,,0,0,0,,Listen up!
+Dialogue: 0,0:01:58.25,0:02:00.36,Default,,0,0,0,,Boys and girls, take breaks separately!
+Dialogue: 0,0:02:00.36,0:02:02.41,Default,,0,0,0,,No mingling until you're 20!
+Dialogue: 0,0:02:02.41,0:02:04.51,Default,,0,0,0,,- Ugh, it's Samejima the PE teacher...\N- Back off!
+Dialogue: 0,0:02:04.51,0:02:08.32,Default,,0,0,0,,He's watching students\Nlike a hawk all through recess.
+Dialogue: 0,0:02:09.05,0:02:11.73,Default,,0,0,0,,Can you picture what will\Nhappen if he catches you?
+Dialogue: 0,0:02:11.73,0:02:13.46,Default,,0,0,0,,You'd be in for hell.
+Dialogue: 0,0:02:13.46,0:02:14.45,Default,,0,0,0,,Point taken...
+Dialogue: 0,0:02:14.45,0:02:17.90,Default,,0,0,0,,What then? No one will come\Nunless we get the word out.
+Dialogue: 0,0:02:17.90,0:02:19.65,Default,,0,0,0,,How about using the group chat?
+Dialogue: 0,0:02:19.65,0:02:22.61,Default,,0,0,0,,We may not get through\Nto everyone outside our grade then.
+Dialogue: 0,0:02:22.61,0:02:26.21,Default,,0,0,0,,Hey now, what do you think I'm here for?
+Dialogue: 0,0:02:26.21,0:02:27.40,Default,,0,0,0,,To play hooky.
+Dialogue: 0,0:02:27.40,0:02:29.50,Default,,0,0,0,,I'll draw Samejima's attention.
+Dialogue: 0,0:02:29.92,0:02:33.59,Default,,0,0,0,,For 10 minutes at best.\NThat's your window of opportunity.
+Dialogue: 0,0:02:34.14,0:02:35.43,Default,,0,0,0,,Lemon-chan.
+Dialogue: 0,0:02:35.77,0:02:36.99,Default,,0,0,0,,Thank you!
+Dialogue: 0,0:02:38.19,0:02:39.68,Default,,0,0,0,,The clock's ticking!
+Dialogue: 0,0:02:40.18,0:02:41.92,Default,,0,0,0,,Operation Lemon starts now!
+Dialogue: 0,0:02:41.92,0:02:43.54,Default,,0,0,0,,Yeah, no.
+Dialogue: 0,0:02:43.54,0:02:44.69,Default,,0,0,0,,This isn't yours.
+Dialogue: 0,0:02:46.26,0:02:48.98,Default,,0,0,0,,You there! No needlessly talking to girls!
+Dialogue: 0,0:02:48.98,0:02:52.61,Default,,0,0,0,,Any rule breakers will have to\Nsubmit a written apology!
+Dialogue: 0,0:02:52.61,0:02:53.42,Default,,0,0,0,,Shut up, man.
+Dialogue: 0,0:02:53.42,0:02:54.65,Default,,0,0,0,,Gross-ass pecs.
+Dialogue: 0,0:02:54.65,0:02:58.20,Default,,0,0,0,,You'll never escape my watch!
+Dialogue: 0,0:02:58.20,0:03:00.12,Default,,0,0,0,,Samejima-sensei.
+Dialogue: 0,0:03:00.58,0:03:02.57,Default,,0,0,0,,Thank you for all your hard work.
+Dialogue: 0,0:03:02.57,0:03:05.78,Default,,0,0,0,,Why don't we teachers take a short break?
+Dialogue: 0,0:03:05.78,0:03:09.46,Default,,0,0,0,,I-I'd love to, except it's my duty\Nto watch the students.
+Dialogue: 0,0:03:09.46,0:03:12.76,Default,,0,0,0,,What. Say. You. Sir?
+Dialogue: 0,0:03:12.76,0:03:15.53,Default,,0,0,0,,Yes, I'm free until the next century!
+Dialogue: 0,0:03:15.53,0:03:17.65,Default,,0,0,0,,Why don't we do it under some shade?
+Dialogue: 0,0:03:17.65,0:03:18.91,Default,,0,0,0,,Okay!
+Dialogue: 0,0:03:21.26,0:03:23.09,Default,,0,0,0,,That's one shitty wink.
+Dialogue: 0,0:03:23.09,0:03:25.02,Default,,0,0,0,,Great! Now's our chance!
+Dialogue: 0,0:03:26.41,0:03:28.09,Default,,0,0,0,,We're the broadcasting club!
+Dialogue: 0,0:03:28.09,0:03:30.42,Default,,0,0,0,,We're having an event throughout lunch.
+Dialogue: 0,0:03:30.42,0:03:32.48,Default,,0,0,0,,We'd love you to take part.
+Dialogue: 0,0:03:32.48,0:03:34.54,Default,,0,0,0,,Keep this from the teachers, okay?
+Dialogue: 0,0:03:34.54,0:03:35.61,Default,,0,0,0,,What's up?!
+Dialogue: 0,0:03:35.61,0:03:36.82,Default,,0,0,0,,Sounds fun!
+Dialogue: 0,0:03:37.98,0:03:40.66,Default,,0,0,0,,Himekawa-san gave me a handout!
+Dialogue: 0,0:03:40.66,0:03:42.83,Default,,0,0,0,,Keep your voice down, please!
+Dialogue: 0,0:03:43.12,0:03:47.53,Default,,0,0,0,,That said, we can't reach the entire\Nstudent body without some attention.
+Dialogue: 0,0:03:47.53,0:03:51.31,Default,,0,0,0,,What should we do?\NThe teachers will notice if we're too loud.
+Dialogue: 0,0:03:51.31,0:03:53.16,Default,,0,0,0,,Something to draw attention...
+Dialogue: 0,0:03:53.98,0:03:55.77,Default,,0,0,0,,Gather around!
+Dialogue: 0,0:03:57.45,0:03:59.23,Default,,0,0,0,,Not you, gofer boy.\NYou're dismissed!
+Dialogue: 0,0:04:01.38,0:04:04.01,Default,,0,0,0,,I just had a great idea.
+Dialogue: 0,0:04:04.01,0:04:04.77,Default,,0,0,0,,What is it?
+Dialogue: 0,0:04:04.77,0:04:05.92,Default,,0,0,0,,So...
+Dialogue: 0,0:04:07.56,0:04:08.90,Default,,0,0,0,,No way!
+Dialogue: 0,0:04:08.90,0:04:10.33,Default,,0,0,0,,Wouldn't it be fun?
+Dialogue: 0,0:04:10.33,0:04:11.89,Default,,0,0,0,,Sounds like it'll work.
+Dialogue: 0,0:04:11.89,0:04:12.97,Default,,0,0,0,,I'm not against it.
+Dialogue: 0,0:04:12.97,0:04:14.23,Default,,0,0,0,,Well, I am!
+Dialogue: 0,0:04:14.23,0:04:15.99,Default,,0,0,0,,It's do or die, Rikka!
+Dialogue: 0,0:04:15.99,0:04:19.09,Default,,0,0,0,,We have to reward\NShinobu for planning this!
+Dialogue: 0,0:04:21.04,0:04:22.14,Default,,0,0,0,,Look, over there!
+Dialogue: 0,0:04:22.14,0:04:24.14,Default,,0,0,0,,Holy crap! What?!
+Dialogue: 0,0:04:24.87,0:04:26.81,Default,,0,0,0,,This is the broadcasting club speaking!
+Dialogue: 0,0:04:26.81,0:04:30.53,Default,,0,0,0,,We're holding an interactive\Nevent this afternoon.
+Dialogue: 0,0:04:30.53,0:04:32.75,Default,,0,0,0,,P-Please come take part.
+Dialogue: 0,0:04:32.75,0:04:34.67,Default,,0,0,0,,Have a flier!
+Dialogue: 0,0:04:34.67,0:04:37.02,Default,,0,0,0,,Ohmigosh, Rikka-chan, you're adorable!
+Dialogue: 0,0:04:37.02,0:04:38.56,Default,,0,0,0,,Uzuki-san, you slay!
+Dialogue: 0,0:04:38.56,0:04:40.38,Default,,0,0,0,,Over here, Nene-chan!
+Dialogue: 0,0:04:40.38,0:04:42.61,Default,,0,0,0,,What's that?! Let's check it out!
+Dialogue: 0,0:04:42.61,0:04:45.65,Default,,0,0,0,,Good thing we had\Nthese costumes lying around.
+Dialogue: 0,0:04:45.65,0:04:47.89,Default,,0,0,0,,Th-They're a little embarrassing to wear.
+Dialogue: 0,0:04:47.89,0:04:49.16,Default,,0,0,0,,I have a 'stache...
+Dialogue: 0,0:04:49.16,0:04:52.27,Default,,0,0,0,,Shinobu, you owe us a cake.
+Dialogue: 0,0:04:53.26,0:04:55.40,Default,,0,0,0,,Aha, the heavy-handed approach.
+Dialogue: 0,0:04:55.75,0:04:58.32,Default,,0,0,0,,I can see why I wasn't needed.
+Dialogue: 0,0:04:58.32,0:05:00.32,Default,,0,0,0,,Y-Yamabuki!
+Dialogue: 0,0:05:01.74,0:05:04.62,Default,,0,0,0,,I've had enough! The operation's off!
+Dialogue: 0,0:05:04.62,0:05:06.38,Default,,0,0,0,,You sure can run!
+Dialogue: 0,0:05:06.38,0:05:08.29,Default,,0,0,0,,What the?! Why did you bring him this way?!
+Dialogue: 0,0:05:09.37,0:05:11.12,Default,,0,0,0,,Why are they gathered there?
+Dialogue: 0,0:05:11.44,0:05:13.39,Default,,0,0,0,,You there! What are you doing?!
+Dialogue: 0,0:05:14.58,0:05:15.29,Default,,0,0,0,,Crap...
+Dialogue: 0,0:05:15.57,0:05:16.38,Default,,0,0,0,,Disperse!
+Dialogue: 0,0:05:17.22,0:05:20.09,Default,,0,0,0,,Hold it! Name yourselves!
+Dialogue: 0,0:05:23.34,0:05:25.89,Default,,0,0,0,,Whew, that got dicey.
+Dialogue: 0,0:05:25.89,0:05:27.92,Default,,0,0,0,,I lost my pom poms.
+Dialogue: 0,0:05:27.92,0:05:29.50,Default,,0,0,0,,It sure was thrilling.
+Dialogue: 0,0:05:29.50,0:05:30.98,Default,,0,0,0,,I'm never doing this again.
+Dialogue: 0,0:05:30.98,0:05:33.27,Default,,0,0,0,,But hey, we have everything ready!
+Dialogue: 0,0:05:33.64,0:05:36.68,Default,,0,0,0,,All that's left is to pray\Nfor students to drop by!
+Dialogue: 0,0:05:38.36,0:05:40.74,Default,,0,0,0,,Let's go over the process again.
+Dialogue: 0,0:05:41.22,0:05:47.01,Default,,0,0,0,,First, we have participants wait in\Nthe next classroom, where we'll also be.
+Dialogue: 0,0:05:47.01,0:05:48.45,Default,,0,0,0,,Our job is to act as guides.
+Dialogue: 0,0:05:48.45,0:05:52.41,Default,,0,0,0,,The lights will be off,\Nso no one knows who's who.
+Dialogue: 0,0:05:52.41,0:05:54.42,Default,,0,0,0,,That takes care of any privacy issues.
+Dialogue: 0,0:05:54.42,0:05:56.45,Default,,0,0,0,,Once their turn comes,
+Dialogue: 0,0:05:56.45,0:05:59.92,Default,,0,0,0,,they'll stand in front of the clubroom\Nand speak through the string phone.
+Dialogue: 0,0:05:59.92,0:06:03.43,Default,,0,0,0,,Shinobu, can you handle\Nthe confessions by yourself?
+Dialogue: 0,0:06:03.43,0:06:05.76,Default,,0,0,0,,Sure. I want to give it a shot.
+Dialogue: 0,0:06:06.58,0:06:07.68,Default,,0,0,0,,That so?
+Dialogue: 0,0:06:07.68,0:06:09.64,Default,,0,0,0,,Let's make this a success!
+Dialogue: 0,0:06:09.64,0:06:10.43,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:06:13.42,0:06:16.31,Default,,0,0,0,,This is the year where everything\Ngoes off without a hitch!
+Dialogue: 0,0:06:16.31,0:06:17.92,Default,,0,0,0,,Let's go!
+Dialogue: 0,0:06:20.47,0:06:22.73,Default,,0,0,0,,I let myself be swept up by the momentum.
+Dialogue: 0,0:06:22.73,0:06:25.78,Default,,0,0,0,,Oh geez, my nerves are getting to me.
+Dialogue: 0,0:06:27.11,0:06:30.21,Default,,0,0,0,,Stay sharp!\NIf I can't do this much, then I...
+Dialogue: 0,0:06:31.50,0:06:33.69,Default,,0,0,0,,What, already?!
+Dialogue: 0,0:06:33.69,0:06:35.65,Default,,0,0,0,,We're supposed to start during recess.
+Dialogue: 0,0:06:35.65,0:06:36.67,Default,,0,0,0,,O-Okay.
+Dialogue: 0,0:06:36.67,0:06:38.57,Default,,0,0,0,,I'll be right there.
+Dialogue: 0,0:06:40.48,0:06:42.80,Default,,0,0,0,,Go ahead and confess.
+Dialogue: 0,0:06:44.26,0:06:46.71,Default,,0,0,0,,You're getting punished\Nif you bungle this up.
+Dialogue: 0,0:06:46.71,0:06:48.84,Default,,0,0,0,,Keep calm and carry on talking!
+Dialogue: 0,0:06:49.64,0:06:52.18,Default,,0,0,0,,Hey! No pranks!
+Dialogue: 0,0:06:52.18,0:06:53.55,Default,,0,0,0,,Sheesh...
+Dialogue: 0,0:06:53.55,0:06:55.56,Default,,0,0,0,,Which one of you said that?
+Dialogue: 0,0:06:56.35,0:06:58.45,Default,,0,0,0,,I wonder who?
+Dialogue: 0,0:06:58.45,0:06:59.98,Default,,0,0,0,,Did you listen carefully?
+Dialogue: 0,0:06:59.98,0:07:01.66,Default,,0,0,0,,I did...
+Dialogue: 0,0:07:03.36,0:07:04.95,Default,,0,0,0,,It's just, with the string phone...
+Dialogue: 0,0:08:39.80,0:08:42.88,Default,,0,0,0,,The morning matches\Nconcluded with Team White in the lead.
+Dialogue: 0,0:08:43.46,0:08:45.49,Default,,0,0,0,,It is now time for recess.
+Dialogue: 0,0:08:45.49,0:08:49.28,Default,,0,0,0,,The Messengers will now\Noperate as advertised.
+Dialogue: 0,0:08:50.14,0:08:51.28,Default,,0,0,0,,Messengers?
+Dialogue: 0,0:08:51.28,0:08:53.15,Default,,0,0,0,,Samejima-sensei.
+Dialogue: 0,0:08:55.32,0:08:57.73,Default,,0,0,0,,Would you like to have lunch with me?
+Dialogue: 0,0:08:57.73,0:09:00.10,Default,,0,0,0,,Yes! I always have room for you!
+Dialogue: 0,0:09:00.10,0:09:02.29,Default,,0,0,0,,Those with a confession to make,
+Dialogue: 0,0:09:02.29,0:09:05.69,Default,,0,0,0,,please head to the empty classroom\Nin the middle wing's 3rd floor.
+Dialogue: 0,0:09:06.56,0:09:07.82,Default,,0,0,0,,Please and thank you.
+Dialogue: 0,0:09:21.11,0:09:23.25,Default,,0,0,0,,Here comes our first confession.
+Dialogue: 0,0:09:23.61,0:09:26.69,Default,,0,0,0,,"I've been in love with someone."
+Dialogue: 0,0:09:27.59,0:09:30.95,Default,,0,0,0,,"It's Shindo-kun from Class 2-A."
+Dialogue: 0,0:09:33.46,0:09:37.85,Default,,0,0,0,,"I fell for you ever since the day we met."
+Dialogue: 0,0:09:38.39,0:09:44.11,Default,,0,0,0,,"If you know who I am,\Nand want to accept my feelings,
+Dialogue: 0,0:09:44.11,0:09:45.52,Default,,0,0,0,,will you please stand up?"
+Dialogue: 0,0:09:49.06,0:09:51.86,Default,,0,0,0,,"That's all I have to say."
+Dialogue: 0,0:09:52.24,0:09:54.50,Default,,0,0,0,,What's this broadcast?
+Dialogue: 0,0:09:55.46,0:09:57.05,Default,,0,0,0,,Hey, I like it.
+Dialogue: 0,0:09:57.05,0:09:59.37,Default,,0,0,0,,Samejima-sensei will lose his head, though.
+Dialogue: 0,0:09:59.67,0:10:02.51,Default,,0,0,0,,W-Would you like to have\Nprotein with me someday?
+Dialogue: 0,0:10:02.51,0:10:04.71,Default,,0,0,0,,Wow, amazing.
+Dialogue: 0,0:10:05.02,0:10:06.88,Default,,0,0,0,,And now, for our next confession.
+Dialogue: 0,0:10:06.88,0:10:08.55,Default,,0,0,0,,I think I'll give it a shot.
+Dialogue: 0,0:10:08.55,0:10:09.59,Default,,0,0,0,,Wanna sneak off?
+Dialogue: 0,0:10:09.59,0:10:12.67,Default,,0,0,0,,Shindo! The lucky dog!
+Dialogue: 0,0:10:12.67,0:10:15.05,Default,,0,0,0,,I hadn't ruled out the possibility\Nof no participants.
+Dialogue: 0,0:10:15.05,0:10:17.68,Default,,0,0,0,,Looks like I have nothing to worry about.
+Dialogue: 0,0:10:18.17,0:10:21.40,Default,,0,0,0,,Whew, we have everyone talking.
+Dialogue: 0,0:10:21.40,0:10:23.74,Default,,0,0,0,,People do love this kinda tea.
+Dialogue: 0,0:10:23.74,0:10:25.29,Default,,0,0,0,,Shut the curtain, Nene.
+Dialogue: 0,0:10:25.29,0:10:27.71,Default,,0,0,0,,Can't risk exposing who's who.
+Dialogue: 0,0:10:27.71,0:10:29.48,Default,,0,0,0,,Sorry about that!
+Dialogue: 0,0:10:30.45,0:10:33.35,Default,,0,0,0,,Doesn't this seem like a huge success?
+Dialogue: 0,0:10:33.35,0:10:35.92,Default,,0,0,0,,Hell yeah! Go us!
+Dialogue: 0,0:10:35.92,0:10:38.35,Default,,0,0,0,,Go Shinobu, to be exact.
+Dialogue: 0,0:10:38.35,0:10:39.78,Default,,0,0,0,,We're partying tonight.
+Dialogue: 0,0:10:39.78,0:10:43.80,Default,,0,0,0,,Anyway, looks like Shinobu\Ngot exactly what she wanted.
+Dialogue: 0,0:10:43.80,0:10:47.79,Default,,0,0,0,,Instead of written confessions,\Nshe wanted people to speak.
+Dialogue: 0,0:10:48.08,0:10:50.17,Default,,0,0,0,,A personal phone call is too daunting.
+Dialogue: 0,0:10:50.17,0:10:51.96,Default,,0,0,0,,That's where The Messengers come in.
+Dialogue: 0,0:10:51.96,0:10:53.71,Default,,0,0,0,,The perfect middlemen.
+Dialogue: 0,0:10:53.71,0:10:56.72,Default,,0,0,0,,"Takahashi-san from Class 1-D. I love you!"
+Dialogue: 0,0:10:56.72,0:10:58.55,Default,,0,0,0,,I'm sorry, whoever you are!
+Dialogue: 0,0:10:58.55,0:11:00.36,Default,,0,0,0,,I'm already taken!
+Dialogue: 0,0:11:01.35,0:11:02.96,Default,,0,0,0,,Oh no, someone was turned down!
+Dialogue: 0,0:11:02.96,0:11:04.73,Default,,0,0,0,,Stop opening the curtain!
+Dialogue: 0,0:11:05.01,0:11:09.23,Default,,0,0,0,,By the way, do either of you\Nhave anything to confess?
+Dialogue: 0,0:11:12.35,0:11:16.72,Default,,0,0,0,,I mean, it doesn't have to be about love.
+Dialogue: 0,0:11:16.72,0:11:18.95,Default,,0,0,0,,I, uh, knew that!
+Dialogue: 0,0:11:21.78,0:11:25.39,Default,,0,0,0,,I suppose I do have something\NI can't say in person.
+Dialogue: 0,0:11:25.39,0:11:26.33,Default,,0,0,0,,Me, too.
+Dialogue: 0,0:11:27.50,0:11:32.30,Default,,0,0,0,,There's this person who's\Nbeen working hard to help me.
+Dialogue: 0,0:11:32.30,0:11:34.38,Default,,0,0,0,,I end up butting heads\Nto hide my embarrassment,
+Dialogue: 0,0:11:34.76,0:11:37.51,Default,,0,0,0,,and it's not like I care how I'm seen.
+Dialogue: 0,0:11:38.76,0:11:42.09,Default,,0,0,0,,Still, I'd like to at least say I'm sorry.
+Dialogue: 0,0:11:42.09,0:11:43.56,Default,,0,0,0,,I see.
+Dialogue: 0,0:11:44.45,0:11:47.50,Default,,0,0,0,,A confession... Right.
+Dialogue: 0,0:11:47.93,0:11:50.61,Default,,0,0,0,,There's someone I was cold towards.
+Dialogue: 0,0:11:51.02,0:11:55.53,Default,,0,0,0,,I want him to know that the fault\Nwas entirely with me, not him.
+Dialogue: 0,0:11:57.27,0:12:00.08,Default,,0,0,0,,I'm probably not making\Nany sense right now.
+Dialogue: 0,0:12:02.17,0:12:03.15,Default,,0,0,0,,How about you, Iko?
+Dialogue: 0,0:12:03.15,0:12:07.33,Default,,0,0,0,,Well, I was in a voice chat once.
+Dialogue: 0,0:12:07.66,0:12:11.56,Default,,0,0,0,,I suddenly went silent on them\Nand made them panic.
+Dialogue: 0,0:12:11.96,0:12:16.72,Default,,0,0,0,,I guess... I'd like to tell them\Nnot to be hung up over it.
+Dialogue: 0,0:12:20.71,0:12:22.05,Default,,0,0,0,,Excuse me.
+Dialogue: 0,0:12:24.07,0:12:26.02,Default,,0,0,0,,We'd like to participate.
+Dialogue: 0,0:12:26.02,0:12:26.93,Default,,0,0,0,,More guests!
+Dialogue: 0,0:12:26.93,0:12:28.33,Default,,0,0,0,,Please, come right in!
+Dialogue: 0,0:12:28.33,0:12:30.44,Default,,0,0,0,,Relax, you can't be seen in here.
+Dialogue: 0,0:12:45.86,0:12:47.53,Default,,0,0,0,,Huh? What happened?
+Dialogue: 0,0:12:47.53,0:12:49.83,Default,,0,0,0,,Things were just getting good!
+Dialogue: 0,0:12:52.69,0:12:55.77,Default,,0,0,0,,Why? It's not responding!
+Dialogue: 0,0:12:59.94,0:13:00.80,Default,,0,0,0,,I can't do it.
+Dialogue: 0,0:13:01.14,0:13:03.93,Default,,0,0,0,,I don't want to risk making things\Nworse with my fiddling!
+Dialogue: 0,0:13:07.06,0:13:09.48,Default,,0,0,0,,This is the problem with me.
+Dialogue: 0,0:13:09.48,0:13:11.71,Default,,0,0,0,,I always fall short\Nduring critical moments.
+Dialogue: 0,0:13:12.09,0:13:15.57,Default,,0,0,0,,All I'm doing is proving her right.
+Dialogue: 0,0:13:16.58,0:13:19.07,Default,,0,0,0,,Shoot, I'm gonna cry...
+Dialogue: 0,0:13:19.47,0:13:21.07,Default,,0,0,0,,Shinobu! You okay?!
+Dialogue: 0,0:13:21.50,0:13:23.19,Default,,0,0,0,,Girls...
+Dialogue: 0,0:13:23.19,0:13:26.20,Default,,0,0,0,,Oh, geez. I figured you'd be like this.
+Dialogue: 0,0:13:26.20,0:13:28.91,Default,,0,0,0,,The equipment stopped working!
+Dialogue: 0,0:13:28.91,0:13:32.50,Default,,0,0,0,,Just when we had everyone hyped up!
+Dialogue: 0,0:13:33.22,0:13:35.19,Default,,0,0,0,,I can't make heads or tails of this.
+Dialogue: 0,0:13:35.19,0:13:40.05,Default,,0,0,0,,The old equipment might not be running well\Nwith the new ones we recently got.
+Dialogue: 0,0:13:40.05,0:13:42.29,Default,,0,0,0,,What's our gofer boy doing?!
+Dialogue: 0,0:13:42.29,0:13:45.02,Default,,0,0,0,,Looks like we have no choice\Nbut to put the event on hold.
+Dialogue: 0,0:13:45.02,0:13:48.47,Default,,0,0,0,,On hold? Recess will be over by then!
+Dialogue: 0,0:13:48.47,0:13:49.80,Default,,0,0,0,,There's only one option left.
+Dialogue: 0,0:13:55.31,0:13:58.15,Default,,0,0,0,,I'll have to shout from the window.
+Dialogue: 0,0:13:58.15,0:14:01.61,Default,,0,0,0,,That's crazy talk! No one will hear you\Nunless you yell really loudly!
+Dialogue: 0,0:14:01.61,0:14:02.81,Default,,0,0,0,,Think of your throat!
+Dialogue: 0,0:14:02.81,0:14:04.24,Default,,0,0,0,,You have to rethink this.
+Dialogue: 0,0:14:04.24,0:14:07.15,Default,,0,0,0,,But it's over unless we do something!
+Dialogue: 0,0:14:07.15,0:14:08.59,Default,,0,0,0,,Precisely.
+Dialogue: 0,0:14:09.82,0:14:10.79,Default,,0,0,0,,It's over.
+Dialogue: 0,0:14:11.66,0:14:15.88,Default,,0,0,0,,That is, unless you have the bright\Nassistance of me, Yamabuki.
+Dialogue: 0,0:14:15.88,0:14:17.63,Default,,0,0,0,,Wait, isn't that...
+Dialogue: 0,0:14:17.63,0:14:21.01,Default,,0,0,0,,Yes. I took it from Samejima-sensei.
+Dialogue: 0,0:14:21.01,0:14:23.01,Default,,0,0,0,,Oh my gosh, a UFO!
+Dialogue: 0,0:14:23.01,0:14:24.41,Default,,0,0,0,,Wait, where?
+Dialogue: 0,0:14:24.41,0:14:27.89,Default,,0,0,0,,All thanks to the exquisite tag team\Nbetween Lemon-sensei and me.
+Dialogue: 0,0:14:29.47,0:14:32.29,Default,,0,0,0,,There's no telling when technical\Nproblems will be resolved.
+Dialogue: 0,0:14:32.29,0:14:35.73,Default,,0,0,0,,Therefore, we must change our plans\Nto adapt to the problem.
+Dialogue: 0,0:14:36.20,0:14:38.15,Default,,0,0,0,,We'll deliver the messages from here.
+Dialogue: 0,0:14:38.41,0:14:39.44,Default,,0,0,0,,Get going.
+Dialogue: 0,0:14:39.44,0:14:40.82,Default,,0,0,0,,Your audience waits.
+Dialogue: 0,0:14:40.82,0:14:42.82,Default,,0,0,0,,Hurry before they lose interest.
+Dialogue: 0,0:14:47.28,0:14:49.49,Default,,0,0,0,,Thanks, Yamabuki-kun.
+Dialogue: 0,0:14:49.49,0:14:50.95,Default,,0,0,0,,I knew we could count on you.
+Dialogue: 0,0:14:50.95,0:14:52.42,Default,,0,0,0,,That was a slick move!
+Dialogue: 0,0:14:54.26,0:14:57.79,Default,,0,0,0,,We're partners in crime, after all.\NIt's the least I could do.
+Dialogue: 0,0:14:58.97,0:14:59.67,Default,,0,0,0,,Go on.
+Dialogue: 0,0:15:02.13,0:15:06.05,Default,,0,0,0,,Time's running out,\Nand we have participants waiting.
+Dialogue: 0,0:15:06.05,0:15:09.33,Default,,0,0,0,,S-Sorry. You're right!
+Dialogue: 0,0:15:11.60,0:15:15.92,Default,,0,0,0,,We aren't using the PA system from here on.
+Dialogue: 0,0:15:16.42,0:15:17.60,Default,,0,0,0,,It's Shinobu-chan!
+Dialogue: 0,0:15:17.60,0:15:22.73,Default,,0,0,0,,Instead, The Messengers will relay\Nconfessions using this megaphone!
+Dialogue: 0,0:15:23.19,0:15:26.24,Default,,0,0,0,,Please gather in the quadrangle.
+Dialogue: 0,0:15:26.24,0:15:27.75,Default,,0,0,0,,The quadrangle!
+Dialogue: 0,0:15:27.75,0:15:28.57,Default,,0,0,0,,Come on!
+Dialogue: 0,0:15:29.02,0:15:33.24,Default,,0,0,0,,"Mihara-kun from Class 3-A, I love you."
+Dialogue: 0,0:15:33.24,0:15:35.83,Default,,0,0,0,,Goddammit, Mihara!
+Dialogue: 0,0:15:35.83,0:15:39.00,Default,,0,0,0,,It's like Uzuki-san's the one\Nconfessing her feelings!
+Dialogue: 0,0:15:39.00,0:15:42.46,Default,,0,0,0,,"We first met at the band club."
+Dialogue: 0,0:15:43.22,0:15:45.33,Default,,0,0,0,,Good thing it worked out.
+Dialogue: 0,0:15:45.33,0:15:48.11,Default,,0,0,0,,We should hurry back to the next room.
+Dialogue: 0,0:15:48.11,0:15:50.32,Default,,0,0,0,,Wait, where's Yamabuki-kun?
+Dialogue: 0,0:15:51.69,0:15:57.69,Default,,0,0,0,,"If you know who I am, I'll be waiting at\Nthe same spot at the end of the day."
+Dialogue: 0,0:15:58.09,0:15:58.94,Default,,0,0,0,,That's all.
+Dialogue: 0,0:16:02.77,0:16:04.38,Default,,0,0,0,,Glad this worked.
+Dialogue: 0,0:16:06.28,0:16:07.40,Default,,0,0,0,,Next one already?!
+Dialogue: 0,0:16:07.40,0:16:09.95,Default,,0,0,0,,I'll be right there.
+Dialogue: 0,0:16:10.93,0:16:12.53,Default,,0,0,0,,Thank you for waiting!
+Dialogue: 0,0:16:12.53,0:16:15.01,Default,,0,0,0,,What would you like to confess?
+Dialogue: 0,0:16:18.26,0:16:20.21,Default,,0,0,0,,There's someone I want to confess to.
+Dialogue: 0,0:16:25.88,0:16:26.97,Default,,0,0,0,,"I have a confession."
+Dialogue: 0,0:16:27.58,0:16:31.84,Default,,0,0,0,,"I made the hole behind\Nthe gymnasium wall."
+Dialogue: 0,0:16:31.84,0:16:33.06,Default,,0,0,0,,"Sorry about that!"
+Dialogue: 0,0:16:34.14,0:16:36.60,Default,,0,0,0,,Alright, who confessed to their crime?!
+Dialogue: 0,0:16:36.60,0:16:39.02,Default,,0,0,0,,The hell are you making Shinobu-chan say?!
+Dialogue: 0,0:16:39.27,0:16:41.23,Default,,0,0,0,,Yamabuki, why are you in your uniform?
+Dialogue: 0,0:16:41.23,0:16:44.12,Default,,0,0,0,,I no longer have any matches to be in.
+Dialogue: 0,0:16:44.12,0:16:46.26,Default,,0,0,0,,Does it not make sense to change back?
+Dialogue: 0,0:16:46.26,0:16:47.32,Default,,0,0,0,,Really?
+Dialogue: 0,0:16:47.32,0:16:50.56,Default,,0,0,0,,The broadcasting club will be\Nmuch busier later in the day.
+Dialogue: 0,0:16:50.56,0:16:53.49,Default,,0,0,0,,One can never be too prepared.
+Dialogue: 0,0:16:55.17,0:16:56.49,Default,,0,0,0,,Dweeb!
+Dialogue: 0,0:16:56.49,0:16:58.75,Default,,0,0,0,,Recess is almost over.
+Dialogue: 0,0:16:59.15,0:17:01.29,Default,,0,0,0,,This will be our final confession.
+Dialogue: 0,0:17:01.29,0:17:03.17,Default,,0,0,0,,Aww!
+Dialogue: 0,0:17:03.17,0:17:07.13,Default,,0,0,0,,I'm sorry we couldn't deliver\Neveryone's messages.
+Dialogue: 0,0:17:08.22,0:17:11.84,Default,,0,0,0,,She hasn't flubbed her words once today.
+Dialogue: 0,0:17:12.36,0:17:13.72,Default,,0,0,0,,"I have a confession."
+Dialogue: 0,0:17:14.26,0:17:19.02,Default,,0,0,0,,"There's someone who kept\Nsupporting me, and three years ago,
+Dialogue: 0,0:17:19.58,0:17:22.18,Default,,0,0,0,,I betrayed him,\Ndisappearing from his life."
+Dialogue: 0,0:17:22.97,0:17:26.07,Default,,0,0,0,,"I gave him no warning or reason because
+Dialogue: 0,0:17:26.62,0:17:30.31,Default,,0,0,0,,I felt I didn't deserve\Nto talk to him anymore."
+Dialogue: 0,0:17:32.74,0:17:34.69,Default,,0,0,0,,What's this about?
+Dialogue: 0,0:17:34.69,0:17:36.24,Default,,0,0,0,,Did they break up?
+Dialogue: 0,0:17:37.84,0:17:40.62,Default,,0,0,0,,"I ran from facing you."
+Dialogue: 0,0:17:41.12,0:17:44.08,Default,,0,0,0,,"That's because I felt I couldn't keep\Nto my end of our promise."
+Dialogue: 0,0:17:44.57,0:17:47.42,Default,,0,0,0,,Is this...\NNo, it couldn't be...
+Dialogue: 0,0:17:47.42,0:17:48.88,Default,,0,0,0,,It's a promise.
+Dialogue: 0,0:17:48.88,0:17:50.84,Default,,0,0,0,,I'll work my butt off.
+Dialogue: 0,0:17:50.84,0:17:52.93,Default,,0,0,0,,Let's become pros together.
+Dialogue: 0,0:17:53.92,0:17:57.97,Default,,0,0,0,,"That's why I was shocked to hear you again."
+Dialogue: 0,0:17:58.30,0:18:00.43,Default,,0,0,0,,"At the same time, I was lost."
+Dialogue: 0,0:18:00.90,0:18:04.58,Default,,0,0,0,,"I wasn't sure if you were upset\Nabout our broken promise."
+Dialogue: 0,0:18:05.82,0:18:06.82,Default,,0,0,0,,"And yet..."
+Dialogue: 0,0:18:06.82,0:18:07.98,Default,,0,0,0,,I promise you this.
+Dialogue: 0,0:18:07.98,0:18:12.53,Default,,0,0,0,,The girls of the broadcasting club shall\Nbecome professionals under my guidance.
+Dialogue: 0,0:18:12.53,0:18:15.66,Default,,0,0,0,,"You repeated those same words to me."
+Dialogue: 0,0:18:19.43,0:18:24.08,Default,,0,0,0,,Which is why I will also\Nrepeat myself to you.
+Dialogue: 0,0:18:26.83,0:18:27.91,Default,,0,0,0,,Arisu.
+Dialogue: 0,0:18:29.82,0:18:31.00,Default,,0,0,0,,I love you.
+Dialogue: 0,0:18:36.16,0:18:39.26,Default,,0,0,0,,That's the end of The Messengers.
+Dialogue: 0,0:18:39.89,0:18:42.23,Default,,0,0,0,,Good luck to everyone\Ncompeting in the afternoon!
+Dialogue: 0,0:18:42.23,0:18:43.65,Default,,0,0,0,,See you!
+Dialogue: 0,0:18:46.82,0:18:48.46,Default,,0,0,0,,Oh, what?!
+Dialogue: 0,0:18:48.46,0:18:50.44,Default,,0,0,0,,Did someone confess their love?!
+Dialogue: 0,0:18:50.44,0:18:51.57,Default,,0,0,0,,Arisu...
+Dialogue: 0,0:18:51.57,0:18:53.54,Default,,0,0,0,,Could it be Yamabuki?!
+Dialogue: 0,0:18:54.33,0:18:56.82,Default,,0,0,0,,Start talking, Yamabuki!
+Dialogue: 0,0:18:58.38,0:19:02.62,Default,,0,0,0,,Apollo's "I love you" was nothing\Nmore than a catchphrase.
+Dialogue: 0,0:19:02.90,0:19:06.08,Default,,0,0,0,,Just as it was here.\NAt least, it should...
+Dialogue: 0,0:19:06.36,0:19:09.88,Default,,0,0,0,,Except she never\Ndirected it at a specific person.
+Dialogue: 0,0:19:10.63,0:19:12.71,Default,,0,0,0,,I have to know!
+Dialogue: 0,0:19:13.17,0:19:14.88,Default,,0,0,0,,Where are you going, dude?!
+Dialogue: 0,0:19:27.31,0:19:29.40,Default,,0,0,0,,I said it.
+Dialogue: 0,0:19:30.12,0:19:31.11,Default,,0,0,0,,Uzuki!
+Dialogue: 0,0:19:32.03,0:19:34.18,Default,,0,0,0,,Sorry, can we talk?!
+Dialogue: 0,0:19:34.18,0:19:36.32,Default,,0,0,0,,Who was the last person who confe...
+Dialogue: 0,0:19:37.86,0:19:41.17,Default,,0,0,0,,I-I said what I did as part\Nof The Messengers!
+Dialogue: 0,0:19:41.17,0:19:43.81,Default,,0,0,0,,I have no clue who gave the confession!
+Dialogue: 0,0:19:43.81,0:19:45.99,Default,,0,0,0,,W-Wasn't me, okay?!
+Dialogue: 0,0:19:45.99,0:19:47.42,Default,,0,0,0,,Calm down! I know that!
+Dialogue: 0,0:19:49.23,0:19:50.84,Default,,0,0,0,,Was she nervous?
+Dialogue: 0,0:19:51.30,0:19:55.86,Default,,0,0,0,,To discover Apollo's identity now\Nwould defeat The Messengers' purpose.
+Dialogue: 0,0:19:56.22,0:19:58.89,Default,,0,0,0,,My apologies, Uzuki.\NI lost my cool.
+Dialogue: 0,0:19:58.89,0:20:01.56,Default,,0,0,0,,I won't ask about who that was anymore.
+Dialogue: 0,0:20:02.18,0:20:05.55,Default,,0,0,0,,You were a fine messenger.
+Dialogue: 0,0:20:05.55,0:20:08.68,Default,,0,0,0,,I came here to let you know that\Nyour project was fantastic.
+Dialogue: 0,0:20:13.02,0:20:15.55,Default,,0,0,0,,Thank you so much!
+Dialogue: 0,0:20:15.55,0:20:16.78,Default,,0,0,0,,Why are you crying?!
+Dialogue: 0,0:20:17.05,0:20:20.87,Default,,0,0,0,,'Cause this was my first selfish act.
+Dialogue: 0,0:20:20.87,0:20:23.72,Default,,0,0,0,,I was so worried about\Nwhat would happen if it failed!
+Dialogue: 0,0:20:23.72,0:20:26.45,Default,,0,0,0,,I'd be giving everyone so much trouble!
+Dialogue: 0,0:20:26.45,0:20:29.51,Default,,0,0,0,,I-I understand.\NLet's take this somewhere quiet.
+Dialogue: 0,0:20:29.51,0:20:31.96,Default,,0,0,0,,I fear the misconception\Nthis scene would cause.
+Dialogue: 0,0:20:31.96,0:20:34.58,Default,,0,0,0,,Should Samejima-sensei see us...
+Dialogue: 0,0:20:37.84,0:20:40.09,Default,,0,0,0,,Fine, let people have the wrong idea.
+Dialogue: 0,0:20:40.09,0:20:42.62,Default,,0,0,0,,We can be chewed out by\NSamejima-sensei together.
+Dialogue: 0,0:20:43.16,0:20:46.19,Default,,0,0,0,,We're partners in crime, aren't we?
+Dialogue: 0,0:20:48.77,0:20:50.73,Default,,0,0,0,,I suppose we are.
+Dialogue: 0,0:20:53.23,0:20:55.66,Default,,0,0,0,,Chop-chop, put everything away.
+Dialogue: 0,0:20:55.66,0:20:57.91,Default,,0,0,0,,Sports day doesn't end until we clean up.
+Dialogue: 0,0:20:57.91,0:20:59.90,Default,,0,0,0,,Lemon-chan, lend us a hand here!
+Dialogue: 0,0:20:59.90,0:21:02.38,Default,,0,0,0,,I'm off the clock now that sports day's over.
+Dialogue: 0,0:21:02.38,0:21:05.12,Default,,0,0,0,,You just contradicted yourself!
+Dialogue: 0,0:21:05.77,0:21:09.62,Default,,0,0,0,,Samejima-sensei gave me hell\Nover the megaphone.
+Dialogue: 0,0:21:09.98,0:21:13.00,Default,,0,0,0,,Rats, I couldn't help with cleaning up.
+Dialogue: 0,0:21:13.00,0:21:15.32,Default,,0,0,0,,The club members will be so upset.
+Dialogue: 0,0:21:36.36,0:21:37.56,Default,,0,0,0,,Long time no speak.
+Dialogue: 0,0:21:41.61,0:21:44.21,Default,,0,0,0,,Why use the string phone?
+Dialogue: 0,0:21:44.21,0:21:45.84,Default,,0,0,0,,Because I'm embarrassed to face you.
+Dialogue: 0,0:21:48.23,0:21:51.04,Default,,0,0,0,,It's been three years\Nsince we spoke in person.
+Dialogue: 0,0:21:51.04,0:21:54.50,Default,,0,0,0,,Why did you confess to the public?
+Dialogue: 0,0:21:54.93,0:21:58.26,Default,,0,0,0,,I thought of making my feelings known.
+Dialogue: 0,0:21:58.82,0:22:01.20,Default,,0,0,0,,I couldn't stand how I ran\Nfrom my radio show,
+Dialogue: 0,0:22:01.20,0:22:03.89,Default,,0,0,0,,and was fed up with staying hidden.
+Dialogue: 0,0:22:04.38,0:22:08.34,Default,,0,0,0,,Why don't you show yourself\Nwhile you're at it?
+Dialogue: 0,0:22:09.74,0:22:10.93,Default,,0,0,0,,Just kidding.
+Dialogue: 0,0:22:10.93,0:22:13.77,Default,,0,0,0,,What if I said I would?
+Dialogue: 0,0:22:14.76,0:22:17.69,Default,,0,0,0,,It's why I called you here\Nin the first place.

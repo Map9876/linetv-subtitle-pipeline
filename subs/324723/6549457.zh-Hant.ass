@@ -1,0 +1,508 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:50.27,0:02:56.53,5-normal,,0,0,0,,{\fad(526,0)\fs100\b1\bord4\c&HF6FDF8&\3c&HDE7F33&\move(960,209,960,147.67,25,6240)}The Iceblade Sorcerer {\c&HE28A28&\3c&HF6FDF8&}Shall Rule {\c&H000000&}the {\c&HF6FDF8&\3c&HE99D47&}World {\c&H7A06B0&\3c&HFFFFFF&}II
+Dialogue: 0,0:04:11.48,0:04:15.44,5-normal,,0,0,0,,{\pos(960,176)\fs100\b1\bord4\c&HF6FDF8&\3c&HDE7F33&}The Iceblade Sorcerer {\c&HE28A28&\3c&HF6FDF8&}Shall Rule {\c&H5B5048&}the {\c&HF6FDF8&\3c&HDE7F33&}World {\c&H7A06B0&\3c&HFFFFFF&}II
+Dialogue: 0,0:04:16.19,0:04:19.98,5-normal,,0,0,0,,{\pos(960,325)\fs80\b1\bord6\c&HEBA353&\3c&HEBA353&\fad(180,0)}Episode 8
+Dialogue: 0,0:04:16.19,0:04:19.98,5-normal,,0,0,0,,{\pos(960,325)\fs80\b1\bord3\c&HFEF9F4&\3c&HAC3118&\fad(180,0)}Episode 8
+Dialogue: 0,0:04:16.19,0:04:19.98,5-normal,,0,0,0,,{\pos(960,625)\fs80\b1\bord6\c&HEBA353&\3c&HEBA353&\fad(180,0)}The World's Strongest Sorcerer Boy Welcomes the New Students
+Dialogue: 0,0:04:16.19,0:04:19.98,5-normal,,0,0,0,,{\pos(960,625)\fs80\b1\bord3\c&HFEF9F4&\3c&HAC3118&\fad(180,0)}The World's Strongest Sorcerer Boy Welcomes the New Students
+Dialogue: 0,0:23:48.82,0:23:52.32,5-normal,,0,0,0,,{\pos(967,440)\fax-0.1\fs80\b1\bord6\c&HFF63E0&\3c&HFF63E0&}Next Episode Preview
+Dialogue: 0,0:23:48.82,0:23:52.32,5-normal,,0,0,0,,{\pos(967,440)\fax-0.1\fs80\b1\bord3\c&HFDFFFF&\3c&HE45B2F&}Next Episode Preview
+Dialogue: 0,0:24:05.29,0:24:09.42,5-normal,,0,0,0,,{\pos(960,209)\fs100\b1\bord4\c&HF6FDF8&\3c&HE99D47&}The Iceblade Sorcerer {\c&HE28A28&\3c&HF6FDF8&}Shall Rule {\c&H000000&}the {\c&HF6FDF8&\3c&HE99D47&}World {\c&H7A06B0&\3c&HFFFFFF&}II
+Dialogue: 0,0:24:09.42,0:24:15.01,5-normal,,0,0,0,,{\pos(960,325)\fs80\b1\bord6\c&HEBA353&\3c&HEBA353&}Episode 9
+Dialogue: 0,0:24:09.42,0:24:15.01,5-normal,,0,0,0,,{\pos(960,325)\fs80\b1\bord3\c&HFEF9F4&\3c&HAC3118&}Episode 9
+Dialogue: 0,0:24:09.42,0:24:15.01,5-normal,,0,0,0,,{\pos(960,625)\fs80\b1\bord6\c&HEBA353&\3c&HEBA353&}The World's Strongest Sorcerer Girl Protects the Princess
+Dialogue: 0,0:24:09.42,0:24:15.01,5-normal,,0,0,0,,{\pos(960,625)\fs80\b1\bord3\c&HFEF9F4&\3c&HAC3118&}The World's Strongest Sorcerer Girl Protects the Princess
+Dialogue: 0,0:00:01.40,0:00:04.65,Default,,0,0,0,,Today, I will be enrolling\Nin this academy.
+Dialogue: 0,0:00:05.82,0:00:07.49,Default,,0,0,0,,Look at that girl.
+Dialogue: 0,0:00:07.49,0:00:09.49,Default,,0,0,0,,Is she the delinquent we've\Nheard rumors about?
+Dialogue: 0,0:00:09.49,0:00:11.49,Default,,0,0,0,,Isn't she the young lady\Nof the Bradley family?
+Dialogue: 0,0:00:12.37,0:00:14.99,Default,,0,0,0,,I'm used to being on my own,
+Dialogue: 0,0:00:16.00,0:00:19.00,Default,,0,0,0,,so I don't expect anything to change.
+Dialogue: 0,0:00:19.42,0:00:24.17,Default,,0,0,0,,But there's someone I want\Nto see here at this academy.
+Dialogue: 0,0:00:24.17,0:00:26.51,Default,,0,0,0,,Ah! It's Maria!
+Dialogue: 0,0:00:26.51,0:00:28.51,Default,,0,0,0,,Heeey!
+Dialogue: 0,0:00:28.51,0:00:29.43,Default,,0,0,0,,Stella...
+Dialogue: 0,0:00:29.43,0:00:31.89,Default,,0,0,0,,Maria!
+Dialogue: 0,0:00:34.18,0:00:37.64,Default,,0,0,0,,Hey! Are you trying to send me\Nto the hospital on my first day?!
+Dialogue: 0,0:00:37.64,0:00:40.85,Default,,0,0,0,,Huh? But I'm always like this\Nwith my big brother, right?
+Dialogue: 0,0:00:40.85,0:00:45.40,Default,,0,0,0,,Yeah. But I'm probably the only person\Nin the world who can handle that hug.
+Dialogue: 0,0:00:45.40,0:00:46.69,Default,,0,0,0,,I see.
+Dialogue: 0,0:00:48.28,0:00:51.03,Default,,0,0,0,,We'll be together starting today!\NLet's get along!
+Dialogue: 0,0:00:51.03,0:00:52.11,Default,,0,0,0,,Y-Yeah...
+Dialogue: 0,0:00:52.11,0:00:56.13,Default,,0,0,0,,Maria, this is my adorable\Nand sweet little sister.
+Dialogue: 0,0:00:56.13,0:00:58.16,Default,,0,0,0,,I look forward to getting\Nalong with you too.
+Dialogue: 0,0:00:58.16,0:00:59.66,Default,,0,0,0,,Um, yeah...
+Dialogue: 0,0:00:59.66,0:01:02.29,Default,,0,0,0,,I look forward to getting\Nalong with you too.
+Dialogue: 0,0:01:02.29,0:01:03.79,Default,,0,0,0,,- Lady Olivia?\N- It's Olivia!
+Dialogue: 0,0:01:03.79,0:01:06.75,Default,,0,0,0,,I will be enrolling in this\Nacademy starting today.
+Dialogue: 0,0:01:06.75,0:01:08.59,Default,,0,0,0,,My name is Olivia Arnold.
+Dialogue: 0,0:01:08.59,0:01:09.76,Default,,0,0,0,,Huh? Lady Olivia?
+Dialogue: 0,0:01:09.76,0:01:10.76,Default,,0,0,0,,The princess?
+Dialogue: 0,0:01:13.39,0:01:15.05,Default,,0,0,0,,Nice to meet you, senior.
+Dialogue: 0,0:01:15.05,0:01:18.31,Default,,0,0,0,,Senior, huh? That's rather refreshing.
+Dialogue: 0,0:01:18.31,0:01:19.48,Default,,0,0,0,,Right?
+Dialogue: 0,0:01:19.48,0:01:22.77,Default,,0,0,0,,Olivia is here too! Yay!
+Dialogue: 0,0:01:22.77,0:01:25.06,Default,,0,0,0,,Yes! Let's get along!
+Dialogue: 0,0:01:25.06,0:01:26.07,Default,,0,0,0,,You too, Maria.
+Dialogue: 0,0:01:27.44,0:01:29.74,Default,,0,0,0,,Um, it's been a while...
+Dialogue: 0,0:01:29.74,0:01:32.32,Default,,0,0,0,,That uniform looks very good on you.
+Dialogue: 0,0:01:32.32,0:01:33.86,Default,,0,0,0,,Yeah, really.
+Dialogue: 0,0:01:34.62,0:01:35.95,Default,,0,0,0,,Are you making fun of me?
+Dialogue: 0,0:01:35.95,0:01:39.45,Default,,0,0,0,,Not at all. I think your slightly\Ndisheveled look is stylish.
+Dialogue: 0,0:01:39.45,0:01:41.75,Default,,0,0,0,,I think it's a style that\Nonly you could pull off.
+Dialogue: 0,0:01:43.50,0:01:47.21,Default,,0,0,0,,Good morning, Princess Olivia.
+Dialogue: 0,0:01:47.21,0:01:48.88,Default,,0,0,0,,Oh, hello, Rebecca.
+Dialogue: 0,0:01:48.88,0:01:50.51,Default,,0,0,0,,We are in public.
+Dialogue: 0,0:01:50.51,0:01:53.80,Default,,0,0,0,,I would advise you to refrain\Nfrom drawing too much attention.
+Dialogue: 0,0:01:53.80,0:01:55.09,Default,,0,0,0,,Kinokon.
+Dialogue: 0,0:01:55.09,0:01:56.26,Default,,0,0,0,,Is that so?
+Dialogue: 0,0:01:56.26,0:01:59.89,Default,,0,0,0,,Personally, I'd like to get to know\Nmy senior a little better.
+Dialogue: 0,0:01:59.89,0:02:01.27,Default,,0,0,0,,Kirikabu!
+Dialogue: 0,0:02:01.27,0:02:03.23,Default,,0,0,0,,You should keep that\Nto a reasonable extent.
+Dialogue: 0,0:02:03.23,0:02:06.23,Default,,0,0,0,,- Such behavior is rather unbecoming\N- Kinokon.
+Dialogue: 0,0:02:06.23,0:02:08.48,Default,,0,0,0,,- of a princess in public.\N- Kirikabu!
+Dialogue: 0,0:02:08.77,0:02:10.19,Default,,0,0,0,,What is this pressure?
+Dialogue: 0,0:02:10.19,0:02:12.11,Default,,0,0,0,,And what are these strange animals?
+Dialogue: 0,0:02:12.49,0:02:14.41,Default,,0,0,0,,- I'm gonna fly to the sky!\N- I guess you have a point, senior.
+Dialogue: 0,0:02:14.41,0:02:15.74,Default,,0,0,0,,Kinokon?
+Dialogue: 0,0:02:16.24,0:02:17.99,Default,,0,0,0,,Well then, shall we go?
+Dialogue: 0,0:02:18.28,0:02:20.37,Default,,0,0,0,,To our entrance ceremony!
+Dialogue: 0,0:02:20.37,0:02:21.66,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:02:21.66,0:02:23.00,Default,,0,0,0,,Yeah...
+Dialogue: 0,0:02:26.92,0:02:28.38,Default,,0,0,0,,Lady Olivia, you say?
+Dialogue: 0,0:02:28.92,0:02:32.51,Default,,0,0,0,,Yes. She strongly wishes\Nto enroll in this academy.
+Dialogue: 0,0:02:32.76,0:02:35.76,Default,,0,0,0,,Please keep an eye on her discreetly.\NI'm counting on you.
+Dialogue: 0,0:02:35.76,0:02:37.14,Default,,0,0,0,,Understood.
+Dialogue: 0,0:02:40.68,0:02:43.64,Default,,0,0,0,,Congratulations on your enrollment.
+Dialogue: 0,0:03:56.09,0:03:58.38,Default,,0,0,0,,Maria! We'll be sharing\Na room starting today!
+Dialogue: 0,0:03:58.38,0:03:59.75,Default,,0,0,0,,Ah, yeah. Let's get along.
+Dialogue: 0,0:03:59.75,0:04:01.64,Default,,0,0,0,,Huh? Maria, don't you\Nhave a private room?
+Dialogue: 0,0:04:01.64,0:04:02.64,Default,,0,0,0,,Um, well...
+Dialogue: 0,0:04:02.64,0:04:04.22,Default,,0,0,0,,Do you like Stella that much?
+Dialogue: 0,0:04:04.22,0:04:05.31,Default,,0,0,0,,Maria!
+Dialogue: 0,0:04:05.31,0:04:06.85,Default,,0,0,0,,No, that's not what I meant!
+Dialogue: 0,0:04:21.32,0:04:23.12,Default,,0,0,0,,Welcome, everyone.
+Dialogue: 0,0:04:23.12,0:04:27.00,Default,,0,0,0,,This academy of sorcery is the greatest\Ninstitution of learning in the world.
+Dialogue: 0,0:04:27.00,0:04:28.83,Default,,0,0,0,,Those of you gathered here today
+Dialogue: 0,0:04:28.83,0:04:31.92,Default,,0,0,0,,have been recognized for\Nyour talent as sorcerers.
+Dialogue: 0,0:04:32.33,0:04:34.50,Default,,0,0,0,,However, do not become arrogant.
+Dialogue: 0,0:04:34.50,0:04:37.97,Default,,0,0,0,,I can't believe even\NLady Olivia enrolled here...
+Dialogue: 0,0:04:37.97,0:04:41.39,Default,,0,0,0,,Stella really stands out wherever she goes.
+Dialogue: 0,0:04:41.39,0:04:44.89,Default,,0,0,0,,She's shining with a cuteness\Nas dazzling as a precious jewel!
+Dialogue: 0,0:04:44.89,0:04:46.04,Default,,0,0,0,,That concludes my speech.
+Dialogue: 0,0:04:46.04,0:04:50.39,Default,,0,0,0,,I am Abbie Garnet, headmaster\Nof Arnold Academy of Sorcery.
+Dialogue: 0,0:04:50.39,0:04:53.19,Default,,0,0,0,,Thank you, Headmaster.
+Dialogue: 0,0:04:53.19,0:04:56.71,Default,,0,0,0,,Next, we'll hear a speech from\Nthe student representative!
+Dialogue: 0,0:04:57.36,0:05:00.78,Default,,0,0,0,,I am Nate Hoskins, representative\Nof this year's freshmen.
+Dialogue: 0,0:05:00.78,0:05:05.08,Default,,0,0,0,,I am truly honored to have\Nthe opportunity to speak on behalf
+Dialogue: 0,0:05:05.08,0:05:07.91,Default,,0,0,0,,of the new students at\NArnold Academy of Sorcery.
+Dialogue: 0,0:05:08.58,0:05:11.71,Default,,0,0,0,,So Nate is the student representative.
+Dialogue: 0,0:05:11.71,0:05:13.00,Default,,0,0,0,,You know him?
+Dialogue: 0,0:05:13.00,0:05:13.92,Default,,0,0,0,,Yes.
+Dialogue: 0,0:05:13.92,0:05:15.04,Default,,0,0,0,,The Hoskins family.
+Dialogue: 0,0:05:15.04,0:05:17.80,Default,,0,0,0,,They're one of the noble houses\Ncurrently rising to prominence.
+Dialogue: 0,0:05:18.13,0:05:19.59,Default,,0,0,0,,And he's the eldest son.
+Dialogue: 0,0:05:22.38,0:05:25.80,Default,,0,0,0,,And finally, let me introduce\Nour newly appointed teacher!
+Dialogue: 0,0:05:27.31,0:05:28.14,Default,,0,0,0,,Ah!
+Dialogue: 0,0:05:28.14,0:05:29.43,Default,,0,0,0,,Shhh!
+Dialogue: 0,0:05:30.31,0:05:31.69,Default,,0,0,0,,Master?
+Dialogue: 0,0:05:31.69,0:05:32.94,Default,,0,0,0,,Ah, well...
+Dialogue: 0,0:05:32.94,0:05:35.94,Default,,0,0,0,,I'm not very good at giving speeches,\Nso I'll keep this brief.
+Dialogue: 0,0:05:35.94,0:05:38.19,Default,,0,0,0,,I'm Lydia Ainsworth.
+Dialogue: 0,0:05:38.19,0:05:40.44,Default,,0,0,0,,I'm a genius sorcerer.\NNice to meet you.
+Dialogue: 0,0:05:40.44,0:05:41.99,Default,,0,0,0,,Lydia Ainsworth?
+Dialogue: 0,0:05:41.99,0:05:43.32,Default,,0,0,0,,The sorcery researcher?
+Dialogue: 0,0:05:43.32,0:05:44.66,Default,,0,0,0,,Isn't she incredibly famous?
+Dialogue: 0,0:05:44.66,0:05:45.95,Default,,0,0,0,,Is she really the real deal?
+Dialogue: 0,0:05:45.95,0:05:49.45,Default,,0,0,0,,We've invited Ms. Lydia Ainsworth\Nas an external instructor.
+Dialogue: 0,0:05:49.45,0:05:51.25,Default,,0,0,0,,Ms. Lydia's classes...
+Dialogue: 0,0:05:51.25,0:05:54.58,Default,,0,0,0,,This year, she'll mainly be teaching\Nclasses for the new students.
+Dialogue: 0,0:05:55.58,0:05:57.25,Default,,0,0,0,,Ray, did you know about this?
+Dialogue: 0,0:05:57.25,0:05:59.67,Default,,0,0,0,,No, not at all.
+Dialogue: 0,0:06:00.96,0:06:04.72,Default,,0,0,0,,And now, your new homeroom teacher is...
+Dialogue: 0,0:06:05.08,0:06:06.85,Default,,0,0,0,,Me! Caro-Caro!
+Dialogue: 0,0:06:06.85,0:06:08.22,Default,,0,0,0,,Nice to meetcha!
+Dialogue: 0,0:06:12.73,0:06:15.73,Default,,0,0,0,,Finally! I'm in the same\Nclass as everyone else!
+Dialogue: 0,0:06:18.23,0:06:19.86,Default,,0,0,0,,You're Ray White, aren't you?
+Dialogue: 0,0:06:20.82,0:06:23.74,Default,,0,0,0,,You are... Nate Hoskins?
+Dialogue: 0,0:06:24.86,0:06:27.37,Default,,0,0,0,,That was an excellent speech earlier.
+Dialogue: 0,0:06:27.37,0:06:28.62,Default,,0,0,0,,Congratulations on your enroll...
+Dialogue: 0,0:06:29.79,0:06:32.62,Default,,0,0,0,,I know you're up to something shady!
+Dialogue: 0,0:06:32.62,0:06:34.87,Default,,0,0,0,,Hey, what are you talking\Nabout all of a sudden?
+Dialogue: 0,0:06:34.87,0:06:38.54,Default,,0,0,0,,You're an Ordinary, yet you had\Nthe nerve to set foot in this academy,
+Dialogue: 0,0:06:38.54,0:06:42.26,Default,,0,0,0,,and you've been accepted by the Three\NGreat Families and other high-ranking nobles.
+Dialogue: 0,0:06:42.26,0:06:44.30,Default,,0,0,0,,I don't know what\Nconnections you used,
+Dialogue: 0,0:06:44.30,0:06:46.64,Default,,0,0,0,,but your position here\Ndoesn't make any sense!
+Dialogue: 0,0:06:46.64,0:06:49.22,Default,,0,0,0,,I see. So that's how the world sees me.
+Dialogue: 0,0:06:49.22,0:06:51.52,Default,,0,0,0,,You're supposed to defend yourself, Ray.
+Dialogue: 0,0:06:51.52,0:06:54.27,Default,,0,0,0,,You filthy sewer rat! Have some shame!
+Dialogue: 0,0:06:54.27,0:06:55.31,Default,,0,0,0,,That's enough.
+Dialogue: 0,0:06:56.52,0:06:58.02,Default,,0,0,0,,Albert Allium.
+Dialogue: 0,0:06:58.02,0:07:00.82,Default,,0,0,0,,What happened to your\Npride of a high-ranking noble?
+Dialogue: 0,0:07:00.82,0:07:03.40,Default,,0,0,0,,Aren't you ashamed to associate\Nwith a sewer rat like him?
+Dialogue: 0,0:07:03.40,0:07:06.03,Default,,0,0,0,,Not as ashamed as I am\Nof your behavior right now.
+Dialogue: 0,0:07:06.03,0:07:07.07,Default,,0,0,0,,What did you say?
+Dialogue: 0,0:07:07.07,0:07:08.07,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:07:08.91,0:07:10.24,Default,,0,0,0,,Is there some kind of trouble?
+Dialogue: 0,0:07:10.24,0:07:10.85,Default,,0,0,0,,Not really...
+Dialogue: 0,0:07:10.85,0:07:12.41,Default,,0,0,0,,A-A-Amelia!
+Dialogue: 0,0:07:12.74,0:07:14.87,Default,,0,0,0,,I-It's been a long time!
+Dialogue: 0,0:07:15.21,0:07:17.50,Default,,0,0,0,,Congratulations on your enrollment, Nate.
+Dialogue: 0,0:07:17.50,0:07:18.79,Default,,0,0,0,,I'm honored!
+Dialogue: 0,0:07:18.79,0:07:21.30,Default,,0,0,0,,Your speech as student representative\Nwas wonderful, too.
+Dialogue: 0,0:07:21.30,0:07:22.92,Default,,0,0,0,,Thank you very much.
+Dialogue: 0,0:07:22.92,0:07:24.05,Default,,0,0,0,,Actually, I heard that
+Dialogue: 0,0:07:24.05,0:07:26.80,Default,,0,0,0,,- you were last year's student rep...\N- We were just talking about lunch.
+Dialogue: 0,0:07:26.80,0:07:28.51,Default,,0,0,0,,- So I thought I'd use your speech\N- Sure, let's go.
+Dialogue: 0,0:07:28.51,0:07:29.97,Default,,0,0,0,,as a reference for my own.
+Dialogue: 0,0:07:29.97,0:07:31.81,Default,,0,0,0,,- Speech, I mean.\N- See you later, Nate.
+Dialogue: 0,0:07:31.81,0:07:34.20,Default,,0,0,0,,- See you.\N- Yes! See you...
+Dialogue: 0,0:07:36.31,0:07:38.56,Default,,0,0,0,,Ray White!
+Dialogue: 0,0:07:38.56,0:07:42.44,Default,,0,0,0,,Was it true that you've\Nbeen seducing Amelia?
+Dialogue: 0,0:07:42.44,0:07:43.44,Default,,0,0,0,,Huh?
+Dialogue: 0,0:07:43.44,0:07:48.57,Default,,0,0,0,,Amelia is the most beautiful among\Nthe young ladies of the Three Great Families!
+Dialogue: 0,0:07:48.57,0:07:50.53,Default,,0,0,0,,She's more elegant and charming
+Dialogue: 0,0:07:50.53,0:07:54.95,Default,,0,0,0,,than that stuck-up older sister\Nor that rebellious Bradley girl!
+Dialogue: 0,0:07:56.08,0:08:01.00,Default,,0,0,0,,And she's more intelligent and talented\Nthan that muscle-brained Olgren!
+Dialogue: 0,0:08:02.38,0:08:03.59,Default,,0,0,0,,Huh?
+Dialogue: 0,0:08:03.59,0:08:04.80,Default,,0,0,0,,- Um, could you...\N- No matter how I look at it,
+Dialogue: 0,0:08:04.80,0:08:06.76,Default,,0,0,0,,this is completely ridiculous!
+Dialogue: 0,0:08:06.76,0:08:08.63,Default,,0,0,0,,You don't deserve to be here!
+Dialogue: 0,0:08:08.63,0:08:10.97,Default,,0,0,0,,Well, we're friends, after all.
+Dialogue: 0,0:08:11.60,0:08:14.93,Default,,0,0,0,,Shut up! I'll expose your schemes,\Nno matter what!
+Dialogue: 0,0:08:14.93,0:08:17.98,Default,,0,0,0,,I'll tear off that fake mask of yours\Nand reveal your true nature!
+Dialogue: 0,0:08:17.98,0:08:19.56,Default,,0,0,0,,I swear it!
+Dialogue: 0,0:08:25.98,0:08:28.15,Default,,0,0,0,,Welcome back!
+Dialogue: 0,0:08:30.57,0:08:32.28,Default,,0,0,0,,Tch.
+Dialogue: 0,0:08:32.28,0:08:35.49,Default,,0,0,0,,My heart isn't going to be able\Nto take it if you do this every time...
+Dialogue: 0,0:08:38.50,0:08:39.83,Default,,0,0,0,,Maria!
+Dialogue: 0,0:08:39.83,0:08:40.79,Default,,0,0,0,,What?
+Dialogue: 0,0:08:40.79,0:08:42.50,Default,,0,0,0,,My big brother told me about you.
+Dialogue: 0,0:08:42.50,0:08:47.88,Default,,0,0,0,,He said, "Rebecca's little sister may seem\Nsharp and prickly at first glance,
+Dialogue: 0,0:08:47.88,0:08:51.84,Default,,0,0,0,,but she's a kind, sensitive person,\Na beautiful girl with a heart of gold,
+Dialogue: 0,0:08:51.84,0:08:54.26,Default,,0,0,0,,and she's really, really cute."
+Dialogue: 0,0:08:54.26,0:08:55.76,Default,,0,0,0,,W-What?
+Dialogue: 0,0:08:55.76,0:08:57.27,Default,,0,0,0,,You two are close, right?
+Dialogue: 0,0:08:57.27,0:09:00.52,Default,,0,0,0,,I'm really happy that I get\Nto be friends with you too!
+Dialogue: 0,0:09:01.94,0:09:03.02,Default,,0,0,0,,Too bright...
+Dialogue: 0,0:09:03.40,0:09:05.32,Default,,0,0,0,,Geez, I get it already...
+Dialogue: 0,0:09:05.32,0:09:06.53,Default,,0,0,0,,Yes!
+Dialogue: 0,0:09:13.32,0:09:14.62,Default,,0,0,0,,How's the academy?
+Dialogue: 0,0:09:14.62,0:09:15.78,Default,,0,0,0,,It's fun!
+Dialogue: 0,0:09:16.08,0:09:17.62,Default,,0,0,0,,I've made some friends, too!
+Dialogue: 0,0:09:17.62,0:09:20.87,Default,,0,0,0,,I'm especially close\Nwith Maria and Olivia.
+Dialogue: 0,0:09:20.87,0:09:23.29,Default,,0,0,0,,I see. That's good to hear.
+Dialogue: 0,0:09:23.29,0:09:26.80,Default,,0,0,0,,Olivia keeps asking me\Nall sorts of things about you.
+Dialogue: 0,0:09:26.80,0:09:29.80,Default,,0,0,0,,Like stories from your past\Nand the things you like.
+Dialogue: 0,0:09:30.17,0:09:33.14,Default,,0,0,0,,She really loves you too, doesn't she?
+Dialogue: 0,0:09:33.14,0:09:34.97,Default,,0,0,0,,Ah, is that so?
+Dialogue: 0,0:09:34.97,0:09:36.56,Default,,0,0,0,,And also...
+Dialogue: 0,0:09:36.56,0:09:40.81,Default,,0,0,0,,Maria was saying something\Nabout her older sister.
+Dialogue: 0,0:09:41.89,0:09:45.23,Default,,0,0,0,,Do you know someone named Lily?
+Dialogue: 0,0:09:45.81,0:09:47.32,Default,,0,0,0,,I see.
+Dialogue: 0,0:09:47.65,0:09:49.44,Default,,0,0,0,,Let's pick up the pace, Stella.
+Dialogue: 0,0:09:49.44,0:09:50.40,Default,,0,0,0,,Okay!
+Dialogue: 0,0:09:54.32,0:09:57.16,Default,,0,0,0,,Good mor... ning?
+Dialogue: 0,0:09:59.20,0:10:00.83,Default,,0,0,0,,What's wrong, Ray?
+Dialogue: 0,0:10:00.83,0:10:02.23,Default,,0,0,0,,No, it's just...
+Dialogue: 0,0:10:02.23,0:10:03.33,Default,,0,0,0,,Is something the matter?
+Dialogue: 0,0:10:03.33,0:10:04.75,Default,,0,0,0,,Your clothes look diffe...
+Dialogue: 0,0:10:04.75,0:10:06.25,Default,,0,0,0,,They're the same as always.
+Dialogue: 0,0:10:07.34,0:10:10.34,Default,,0,0,0,,Now, let's get ready to welcome\Nour new recruits!
+Dialogue: 0,0:10:10.34,0:10:12.34,Default,,0,0,0,,Yes, Sir!
+Dialogue: 0,0:10:13.51,0:10:17.10,Default,,0,0,0,,Welcome, enthusiastic new students!
+Dialogue: 0,0:10:17.10,0:10:21.68,Default,,0,0,0,,I'm Elio Grave, and I've been appointed\Nas the new club president this year!
+Dialogue: 0,0:10:22.48,0:10:27.23,Default,,0,0,0,,I promise I'll be a club president\Nworthy of the seniors who came before me!
+Dialogue: 0,0:10:27.23,0:10:30.28,Default,,0,0,0,,Thank you all for coming to\Nexperience our club activities.
+Dialogue: 0,0:10:30.28,0:10:34.24,Default,,0,0,0,,As in previous years, you'll experience\Nour training during this trial period.
+Dialogue: 0,0:10:34.70,0:10:36.91,Default,,0,0,0,,Our club activities\Nare extremely rigorous.
+Dialogue: 0,0:10:36.91,0:10:39.24,Default,,0,0,0,,Anyone who can't keep up\Nwill be eliminated!
+Dialogue: 0,0:10:39.24,0:10:41.24,Default,,0,0,0,,So be prepared!
+Dialogue: 0,0:10:41.24,0:10:42.49,Default,,0,0,0,,Yes, Sir!
+Dialogue: 0,0:10:52.51,0:10:54.51,Default,,0,0,0,,Amazing.
+Dialogue: 0,0:10:56.55,0:10:59.05,Default,,0,0,0,,Looks like we've got\Nanother promising talent.
+Dialogue: 0,0:11:03.83,0:11:07.85,Default,,0,0,0,,Now then, freshmen,\Nplease introduce yourselves.
+Dialogue: 0,0:11:07.85,0:11:08.65,Default,,0,0,0,,Yes!
+Dialogue: 0,0:11:08.65,0:11:10.52,Default,,0,0,0,,My name is Olivia Arnold.
+Dialogue: 0,0:11:10.52,0:11:15.07,Default,,0,0,0,,I'd like you all to treat me\Nas an ordinary student like yourselves.
+Dialogue: 0,0:11:15.07,0:11:19.07,Default,,0,0,0,,I've heard that the Gardening Club\Nmembers are traditionally noble ladies,
+Dialogue: 0,0:11:19.07,0:11:22.29,Default,,0,0,0,,but apparently Senior Ray White\Njoined last year...
+Dialogue: 0,0:11:22.29,0:11:25.00,Default,,0,0,0,,So I'm very interested\Nin getting to know him.
+Dialogue: 0,0:11:25.00,0:11:26.17,Default,,0,0,0,,Wink!
+Dialogue: 0,0:11:27.54,0:11:28.54,Default,,0,0,0,,Ray.
+Dialogue: 0,0:11:28.54,0:11:30.17,Default,,0,0,0,,Yes, what is it?
+Dialogue: 0,0:11:30.17,0:11:32.05,Default,,0,0,0,,What is this pressure?
+Dialogue: 0,0:11:32.05,0:11:34.17,Default,,0,0,0,,- She is royalty.\N- Kinokon.
+Dialogue: 0,0:11:34.17,0:11:37.68,Default,,0,0,0,,Please be careful about\Nhow you interact with her.
+Dialogue: 0,0:11:37.68,0:11:39.68,Default,,0,0,0,,- O-Of course...\N- Kirikabu.
+Dialogue: 0,0:11:39.68,0:11:41.97,Default,,0,0,0,,Let's get along, Senior Ray.
+Dialogue: 0,0:11:41.97,0:11:42.97,Default,,0,0,0,,Yes...
+Dialogue: 0,0:11:42.97,0:11:43.80,Default,,0,0,0,,Kirikabu.
+Dialogue: 0,0:11:43.80,0:11:44.68,Default,,0,0,0,,Kinokon.
+Dialogue: 0,0:11:44.68,0:11:47.02,Default,,0,0,0,,Don't tell me... Even Lady Olivia?
+Dialogue: 0,0:11:48.69,0:11:51.23,Default,,0,0,0,,Today's lesson is practical swordsmanship.
+Dialogue: 0,0:11:51.23,0:11:53.98,Default,,0,0,0,,Don't get careless just because\Nwe're using wooden swords.
+Dialogue: 0,0:11:53.98,0:11:54.69,Default,,0,0,0,,Yes!
+Dialogue: 0,0:11:54.69,0:11:57.20,Default,,0,0,0,,Nate is really good at this.
+Dialogue: 0,0:11:57.20,0:12:00.89,Default,,0,0,0,,He's a top student. So he'd be\Nthe best at practical training, too.
+Dialogue: 0,0:12:01.78,0:12:04.08,Default,,0,0,0,,There's no need to state the obvious.
+Dialogue: 0,0:12:06.58,0:12:09.68,Default,,0,0,0,,W-What...?
+Dialogue: 0,0:12:10.50,0:12:12.09,Default,,0,0,0,,Impressive,
+Dialogue: 0,0:12:12.59,0:12:13.42,Default,,0,0,0,,Stella.
+Dialogue: 0,0:12:13.42,0:12:15.09,Default,,0,0,0,,Thank you, Teach.
+Dialogue: 0,0:12:15.59,0:12:17.51,Default,,0,0,0,,Are you okay?
+Dialogue: 0,0:12:17.51,0:12:18.09,Default,,0,0,0,,Huh?
+Dialogue: 0,0:12:18.53,0:12:20.09,Default,,0,0,0,,Are you hurt?
+Dialogue: 0,0:12:20.09,0:12:22.35,Default,,0,0,0,,Stella... White...
+Dialogue: 0,0:12:22.35,0:12:23.72,Default,,0,0,0,,White...
+Dialogue: 0,0:12:24.35,0:12:26.32,Default,,0,0,0,,White!
+Dialogue: 0,0:12:27.89,0:12:30.52,Default,,0,0,0,,When I was around their age,
+Dialogue: 0,0:12:30.52,0:12:33.15,Default,,0,0,0,,I could never fit in with\Nthe people around me.
+Dialogue: 0,0:12:34.39,0:12:36.65,Default,,0,0,0,,I'd loved sorcery ever since I was little,
+Dialogue: 0,0:12:36.65,0:12:41.36,Default,,0,0,0,,and I believed that devoting\Nmy entire life to it was my purpose.
+Dialogue: 0,0:12:41.36,0:12:44.83,Default,,0,0,0,,I had no friends, but I thought\Nthat was perfectly fine.
+Dialogue: 0,0:12:46.04,0:12:47.87,Default,,0,0,0,,I am the true genius!
+Dialogue: 0,0:12:47.87,0:12:48.54,Default,,0,0,0,,Yeah, yeah, sure.
+Dialogue: 0,0:12:48.54,0:12:52.04,Default,,0,0,0,,Then I met Lydia, and everything changed.
+Dialogue: 0,0:12:52.04,0:12:56.05,Default,,0,0,0,,Her extraordinary magical talent,\Nher overwhelming charisma...
+Dialogue: 0,0:12:56.05,0:13:00.84,Default,,0,0,0,,Ah, so this is what\Na true genius looks like.
+Dialogue: 0,0:13:00.84,0:13:05.56,Default,,0,0,0,,Watching how freely she lived made me\Nfeel that perhaps I could change, too.
+Dialogue: 0,0:13:05.56,0:13:08.06,Default,,0,0,0,,Carol! What's with that outfit?
+Dialogue: 0,0:13:08.06,0:13:09.35,Default,,0,0,0,,Is it bad?
+Dialogue: 0,0:13:09.35,0:13:10.56,Default,,0,0,0,,You're going to get scolded.
+Dialogue: 0,0:13:11.81,0:13:13.56,Default,,0,0,0,,But it's cute, isn't it?
+Dialogue: 0,0:13:13.56,0:13:14.48,Default,,0,0,0,,Well...
+Dialogue: 0,0:13:15.36,0:13:17.23,Default,,0,0,0,,I think it's fine. It suits you.
+Dialogue: 0,0:13:17.23,0:13:19.57,Default,,0,0,0,,I'm glad I met those two.
+Dialogue: 0,0:13:19.57,0:13:22.53,Default,,0,0,0,,Just having them by my side\Nwas enough to save me.
+Dialogue: 0,0:13:25.58,0:13:27.49,Default,,0,0,0,,Youth sure is wonderful.
+Dialogue: 0,0:13:27.49,0:13:30.21,Default,,0,0,0,,Why are you spacing out, stupid pink hair?
+Dialogue: 0,0:13:30.21,0:13:31.58,Default,,0,0,0,,Get back to the story.
+Dialogue: 0,0:13:31.58,0:13:33.08,Default,,0,0,0,,Okaay.
+Dialogue: 0,0:13:34.67,0:13:36.09,Default,,0,0,0,,Rumors about Stella?
+Dialogue: 0,0:13:36.09,0:13:39.38,Default,,0,0,0,,Yeah. Seems like they've added\Na little bit of blah-blah,
+Dialogue: 0,0:13:39.38,0:13:44.51,Default,,0,0,0,,yadda-yadda, yiddy-yiddy\Nthingamajig to them.
+Dialogue: 0,0:13:44.51,0:13:47.39,Default,,0,0,0,,I wonder if Stella is going to be okay...
+Dialogue: 0,0:13:47.39,0:13:48.22,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:13:48.64,0:13:50.27,Default,,0,0,0,,They can only be good rumors!
+Dialogue: 0,0:13:50.27,0:13:52.79,Default,,0,0,0,,Because Stella is an angel\Nwho descended upon this earth!
+Dialogue: 0,0:13:56.77,0:13:58.17,Default,,0,0,0,,Good morning, Stella.
+Dialogue: 0,0:13:59.11,0:14:00.15,Default,,0,0,0,,Big brother...
+Dialogue: 0,0:14:02.40,0:14:05.30,Default,,0,0,0,,Big brother!
+Dialogue: 0,0:14:06.24,0:14:07.58,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:14:08.87,0:14:12.87,Default,,0,0,0,,Everyone's calling me a monster!
+Dialogue: 0,0:14:12.87,0:14:16.00,Default,,0,0,0,,Did you know? Apparently,\Nthere's an incredible new student.
+Dialogue: 0,0:14:16.00,0:14:19.80,Default,,0,0,0,,She's two meters tall, and her presence\Nmakes plants and trees catch fire.
+Dialogue: 0,0:14:19.80,0:14:22.88,Default,,0,0,0,,Her fists can split the earth\Nand even shatter mountains.
+Dialogue: 0,0:14:23.32,0:14:26.80,Default,,0,0,0,,Don't worry. You're the cutest girl\Nin the entire universe, Stella.
+Dialogue: 0,0:14:26.80,0:14:27.73,Default,,0,0,0,,Really?
+Dialogue: 0,0:14:27.73,0:14:28.39,Default,,0,0,0,,Of course.
+Dialogue: 0,0:14:28.89,0:14:32.18,Default,,0,0,0,,But just in case, can you tell me\Nthe names of those spreading rumors?
+Dialogue: 0,0:14:32.18,0:14:34.31,Default,,0,0,0,,No, wait! What are you planning to do?
+Dialogue: 0,0:14:34.31,0:14:36.02,Default,,0,0,0,,I just want to have a little talk...
+Dialogue: 0,0:14:37.27,0:14:41.28,Default,,0,0,0,,It's okay. As long as big brother\Nunderstands me, that's all that matters.
+Dialogue: 0,0:14:41.86,0:14:43.28,Default,,0,0,0,,You're strong, Stella.
+Dialogue: 0,0:14:43.65,0:14:45.57,Default,,0,0,0,,Just as I'd expect from my little sister.
+Dialogue: 0,0:14:45.57,0:14:46.53,Default,,0,0,0,,Yes!
+Dialogue: 0,0:14:47.95,0:14:52.79,Default,,0,0,0,,With the arrival of the new students,\Nthe situation is beginning to change.
+Dialogue: 0,0:14:52.79,0:14:54.79,Default,,0,0,0,,Princess Olivia in particular...
+Dialogue: 0,0:14:54.79,0:14:56.79,Default,,0,0,0,,Don't you think she's dangerous?
+Dialogue: 0,0:14:56.79,0:14:58.67,Default,,0,0,0,,She's certainly a bold woman.
+Dialogue: 0,0:14:58.67,0:15:02.46,Default,,0,0,0,,Despite being royalty, she doesn't care\Nmuch about what others think.
+Dialogue: 0,0:15:02.46,0:15:03.64,Default,,0,0,0,,Is that so?
+Dialogue: 0,0:15:03.64,0:15:04.30,Default,,0,0,0,,Yes.
+Dialogue: 0,0:15:04.30,0:15:07.39,Default,,0,0,0,,Ever since our trip to Alferia,\NElisa has changed as well.
+Dialogue: 0,0:15:07.72,0:15:08.55,Default,,0,0,0,,In any case,
+Dialogue: 0,0:15:08.55,0:15:11.06,Default,,0,0,0,,things are changing!
+Dialogue: 0,0:15:11.06,0:15:11.85,Default,,0,0,0,,Yes.
+Dialogue: 0,0:15:11.85,0:15:15.89,Default,,0,0,0,,It wouldn't be surprising if we started\Nhearing talk of marriage proposals soon.
+Dialogue: 0,0:15:15.89,0:15:17.06,Default,,0,0,0,,Marriage proposals?
+Dialogue: 0,0:15:17.06,0:15:21.07,Default,,0,0,0,,Well, my circumstances\Nwere a little unusual.
+Dialogue: 0,0:15:21.39,0:15:24.69,Default,,0,0,0,,Even though Ray is an Ordinary,\Nhe's also the Iceblade Sorcerer,
+Dialogue: 0,0:15:24.69,0:15:27.41,Default,,0,0,0,,the strongest of the Seven Great Sorcerers.
+Dialogue: 0,0:15:27.41,0:15:30.37,Default,,0,0,0,,He's certainly a worthy candidate\Nto become the fiancé of one of us
+Dialogue: 0,0:15:30.37,0:15:32.24,Default,,0,0,0,,from the Three Great Families.
+Dialogue: 0,0:15:32.24,0:15:36.46,Default,,0,0,0,,However, the same applies to\NPrincess Olivia, the Second Princess.
+Dialogue: 0,0:15:36.46,0:15:38.17,Default,,0,0,0,,Yes, that's true.
+Dialogue: 0,0:15:38.17,0:15:40.21,Default,,0,0,0,,So, I have a proposal.
+Dialogue: 0,0:15:40.21,0:15:43.09,Default,,0,0,0,,How about we cooperate for a little while?
+Dialogue: 0,0:15:43.09,0:15:46.47,Default,,0,0,0,,If we keep competing against each other,\Nnothing will ever change.
+Dialogue: 0,0:15:46.47,0:15:50.01,Default,,0,0,0,,Now that Princess Olivia has joined the fray,\Nthings have become more chaotic.
+Dialogue: 0,0:15:50.01,0:15:53.60,Default,,0,0,0,,That's why we should work together\Nand give each other a fair chance.
+Dialogue: 0,0:15:53.60,0:15:55.02,Default,,0,0,0,,Specifically?
+Dialogue: 0,0:15:55.02,0:15:57.10,Default,,0,0,0,,Going on one-on-one dates with Ray!
+Dialogue: 0,0:15:57.10,0:15:57.98,Default,,0,0,0,,- Date?\N- One-on-one?
+Dialogue: 0,0:15:57.98,0:16:02.86,Default,,0,0,0,,Yes! We'll draw lots to decide when\Neach of us gets to go on a date with Ray.
+Dialogue: 0,0:16:02.86,0:16:05.74,Default,,0,0,0,,During that time,\Nthe others must not interfere.
+Dialogue: 0,0:16:05.74,0:16:08.41,Default,,0,0,0,,- Wouldn't it be better to share chances\N- One-on-one...
+Dialogue: 0,0:16:08.41,0:16:10.28,Default,,0,0,0,,- fairly instead of fighting for nothing?\N- No interruptions... Just the two of us...
+Dialogue: 0,0:16:10.28,0:16:12.78,Default,,0,0,0,,I see. Ariane, it's a date.
+Dialogue: 0,0:16:12.78,0:16:13.74,Default,,0,0,0,,What?
+Dialogue: 0,0:16:15.33,0:16:18.67,Default,,0,0,0,,A date?
+Dialogue: 0,0:16:18.67,0:16:21.41,Default,,0,0,0,,Wow, this really feels like a date.
+Dialogue: 0,0:16:21.41,0:16:23.25,Default,,0,0,0,,We're still inside the academy, you know?
+Dialogue: 0,0:16:24.42,0:16:29.34,Default,,0,0,0,,This academy is so huge.\NI'm glad you get to show me around.
+Dialogue: 0,0:16:29.34,0:16:31.26,Default,,0,0,0,,I'm glad to hear that.
+Dialogue: 0,0:16:31.26,0:16:33.20,Default,,0,0,0,,Um... It's almost time.
+Dialogue: 0,0:16:33.93,0:16:36.02,Default,,0,0,0,,Oh, is it already?
+Dialogue: 0,0:16:36.36,0:16:37.84,Default,,0,0,0,,Please show me around again tomo...
+Dialogue: 0,0:16:40.02,0:16:41.44,Default,,0,0,0,,Are you all right?
+Dialogue: 0,0:16:43.15,0:16:44.69,Default,,0,0,0,,I'm fine.
+Dialogue: 0,0:16:44.69,0:16:46.07,Default,,0,0,0,,H-Hey!
+Dialogue: 0,0:16:47.15,0:16:48.32,Default,,0,0,0,,Isn't that?
+Dialogue: 0,0:16:49.15,0:16:52.24,Default,,0,0,0,,The princess was together\Nwith an Ordinary!
+Dialogue: 0,0:16:52.24,0:16:54.58,Default,,0,0,0,,Could it be that they're dating?
+Dialogue: 0,0:16:54.58,0:16:56.33,Default,,0,0,0,,I heard they were hugging!
+Dialogue: 0,0:16:56.33,0:16:58.29,Default,,0,0,0,,I even heard they kissed!
+Dialogue: 0,0:17:00.58,0:17:04.96,Default,,0,0,0,,Seriously, is that little girl serious?\NShould I teach her a lesson?
+Dialogue: 0,0:17:04.96,0:17:07.80,Default,,0,0,0,,Lady Lydia, are you planning\Nto overthrow the government?
+Dialogue: 0,0:17:07.80,0:17:08.55,Default,,0,0,0,,Tch.
+Dialogue: 0,0:17:08.55,0:17:09.63,Default,,0,0,0,,Good grief.
+Dialogue: 0,0:17:09.63,0:17:14.05,Default,,0,0,0,,Her free-spirited nature isn't bad,\Nbut this is getting out of hand.
+Dialogue: 0,0:17:15.18,0:17:18.31,Default,,0,0,0,,Lady Olivia seems to be\Nenjoying academy life, too.
+Dialogue: 0,0:17:18.31,0:17:19.39,Default,,0,0,0,,Overthrow...
+Dialogue: 0,0:17:19.39,0:17:21.56,Default,,0,0,0,,- That might not be a bad idea... Huh?\N- What about you, Lydia?
+Dialogue: 0,0:17:21.56,0:17:24.19,Default,,0,0,0,,How does it feel to return to society\Nafter living in seclusion?
+Dialogue: 0,0:17:24.19,0:17:27.19,Default,,0,0,0,,It's nice to breathe the air\Nof the outside world again after so long.
+Dialogue: 0,0:17:27.19,0:17:28.82,Default,,0,0,0,,That's a bit of a scary way to put it!
+Dialogue: 0,0:17:28.82,0:17:31.36,Default,,0,0,0,,Looking after the younger generation...
+Dialogue: 0,0:17:31.36,0:17:33.57,Default,,0,0,0,,Yeah, it's not so bad.
+Dialogue: 0,0:17:33.57,0:17:35.20,Default,,0,0,0,,That's good to hear.
+Dialogue: 0,0:17:35.20,0:17:38.08,Default,,0,0,0,,I hope these days can go on forever.
+Dialogue: 0,0:17:38.08,0:17:40.21,Default,,0,0,0,,Yeah, you're right.
+Dialogue: 0,0:17:40.91,0:17:41.83,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:17:42.33,0:17:45.13,Default,,0,0,0,,About the person Lydia\Nencountered in Alferia...
+Dialogue: 0,0:17:45.13,0:17:47.59,Default,,0,0,0,,What was his name? Julius?
+Dialogue: 0,0:17:47.92,0:17:50.59,Default,,0,0,0,,A sorcerer who could\Nrival Lydia's abilities, huh?
+Dialogue: 0,0:17:50.59,0:17:53.59,Default,,0,0,0,,If I had to guess who he really is...
+Dialogue: 0,0:17:53.59,0:17:56.10,Default,,0,0,0,,Freesia Rosenkreuz.
+Dialogue: 0,0:17:56.10,0:17:58.35,Default,,0,0,0,,The progenitor of sorcery?
+Dialogue: 0,0:17:58.35,0:18:01.23,Default,,0,0,0,,That's a historical figure from\Nseveral generations ago.
+Dialogue: 0,0:18:01.23,0:18:04.60,Default,,0,0,0,,If that's the case, then what exactly do\Nthey mean by the Magic Release?
+Dialogue: 0,0:18:05.36,0:18:07.36,Default,,0,0,0,,The revival of magic.
+Dialogue: 0,0:18:10.69,0:18:13.36,Default,,0,0,0,,The conditions are falling into place.
+Dialogue: 0,0:18:13.36,0:18:15.78,Default,,0,0,0,,We need to establish a connection\Nto Akasha next.
+Dialogue: 0,0:18:15.78,0:18:17.37,Default,,0,0,0,,Lord Julius,
+Dialogue: 0,0:18:17.37,0:18:19.83,Default,,0,0,0,,Bianca Miller has once again\Nbeen acting on her own.
+Dialogue: 0,0:18:19.83,0:18:23.37,Default,,0,0,0,,Well, just let her do as she pleases.
+Dialogue: 0,0:18:23.37,0:18:26.38,Default,,0,0,0,,For now, at least.
+Dialogue: 0,0:18:26.38,0:18:27.71,Default,,0,0,0,,This is ridiculous...
+Dialogue: 0,0:18:27.71,0:18:29.46,Default,,0,0,0,,Unforgivable!\NWho are those people?
+Dialogue: 0,0:18:29.46,0:18:31.71,Default,,0,0,0,,- So, how's school?\N- I'll expose his scheme no matter what!
+Dialogue: 0,0:18:31.71,0:18:32.80,Default,,0,0,0,,It's the worst!
+Dialogue: 0,0:18:32.80,0:18:34.92,Default,,0,0,0,,I can't even stand Ray White as it is,
+Dialogue: 0,0:18:34.92,0:18:37.43,Default,,0,0,0,,and now his little sister\Nis using something too! Dammit!
+Dialogue: 0,0:18:37.43,0:18:39.39,Default,,0,0,0,,I see.
+Dialogue: 0,0:18:41.72,0:18:45.35,Default,,0,0,0,,Nate, you are stronger than anyone else.
+Dialogue: 0,0:18:45.90,0:18:49.36,Default,,0,0,0,,There isn't a single student in\Nthis world who can defeat you.
+Dialogue: 0,0:18:49.36,0:18:52.94,Default,,0,0,0,,Both Ray White and\NStella White are cheating.
+Dialogue: 0,0:18:52.94,0:18:54.40,Default,,0,0,0,,Yes, that's right.
+Dialogue: 0,0:18:54.40,0:18:58.41,Default,,0,0,0,,Isn't it your duty as the eldest son\Nof the Hoskins family to expose them?
+Dialogue: 0,0:18:58.41,0:19:00.58,Default,,0,0,0,,Yes. It's my duty.
+Dialogue: 0,0:19:00.58,0:19:02.91,Default,,0,0,0,,Then you need to work even harder.
+Dialogue: 0,0:19:02.91,0:19:05.54,Default,,0,0,0,,So, how are things with Amelia Rose?
+Dialogue: 0,0:19:05.92,0:19:08.00,Default,,0,0,0,,Lady Amelia is beautiful!
+Dialogue: 0,0:19:08.00,0:19:10.59,Default,,0,0,0,,Her looks are a perfect balance\Nof elegance and cuteness!
+Dialogue: 0,0:19:10.59,0:19:13.51,Default,,0,0,0,,Her presence radiates tenderness,\Npoignancy, and strength.
+Dialogue: 0,0:19:13.51,0:19:16.43,Default,,0,0,0,,She's already at the very top\Nof the Three Great Families!
+Dialogue: 0,0:19:16.43,0:19:21.18,Default,,0,0,0,,She excels in both academics and athletics!\NHeaven showered her with a hundred gifts!
+Dialogue: 0,0:19:21.18,0:19:22.43,Default,,0,0,0,,Just being near her makes my heart—
+Dialogue: 0,0:19:22.43,0:19:24.68,Default,,0,0,0,,- makes my heart flutter...\N- Okay, okay, I get it!
+Dialogue: 0,0:19:24.68,0:19:27.48,Default,,0,0,0,,This guy... He's under a spell, isn't he?
+Dialogue: 0,0:19:27.48,0:19:31.32,Default,,0,0,0,,Anyway, keep observing them\Ncarefully from now on.
+Dialogue: 0,0:19:31.32,0:19:33.44,Default,,0,0,0,,Yes... Lady Amelia...
+Dialogue: 0,0:19:33.44,0:19:35.24,Default,,0,0,0,,He's such an easy pawn to manipulate.
+Dialogue: 0,0:19:35.24,0:19:37.24,Default,,0,0,0,,A little troublesome at times, though.
+Dialogue: 0,0:19:37.24,0:19:39.45,Default,,0,0,0,,I'm nothing like Helena Grady.
+Dialogue: 0,0:19:39.99,0:19:43.70,Default,,0,0,0,,I need to find a way to kill Ray White.
+Dialogue: 0,0:19:43.70,0:19:47.54,Default,,0,0,0,,Powerful sorcerers are beginning\Nto gather around him.
+Dialogue: 0,0:19:47.54,0:19:52.09,Default,,0,0,0,,It's no coincidence that their powers\Nare starting to awaken.
+Dialogue: 0,0:19:52.09,0:19:56.47,Default,,0,0,0,,The Seven Great Sorcerers' cycle.\NThat cycle will never come to an end.
+Dialogue: 0,0:19:56.97,0:20:00.35,Default,,0,0,0,,To keep Ray White functioning\Nas the world's deterrent,
+Dialogue: 0,0:20:00.35,0:20:03.35,Default,,0,0,0,,the world grants power\Nto others besides him.
+Dialogue: 0,0:20:03.72,0:20:07.77,Default,,0,0,0,,Honestly, the system that man\Nleft behind is such a pain.
+Dialogue: 0,0:20:12.52,0:20:14.07,Default,,0,0,0,,Time to head home.
+Dialogue: 0,0:20:30.50,0:20:33.00,Default,,0,0,0,,I've been feeling your gaze\Nthe whole time.
+Dialogue: 0,0:20:33.00,0:20:36.01,Default,,0,0,0,,Spying on me? How disgusting.
+Dialogue: 0,0:20:36.38,0:20:39.76,Default,,0,0,0,,If you're one of my fans,\Nyou should learn to behave yourself.
+Dialogue: 0,0:20:39.76,0:20:41.76,Default,,0,0,0,,Because that's annoying!
+Dialogue: 0,0:20:47.48,0:20:49.39,Default,,0,0,0,,I knew it was you,
+Dialogue: 0,0:20:49.39,0:20:50.94,Default,,0,0,0,,Helena Grady!
+Dialogue: 0,0:20:51.31,0:20:54.02,Default,,0,0,0,,Bianca Miller! What are you after?
+Dialogue: 0,0:20:54.02,0:20:57.78,Default,,0,0,0,,Is that why you've been stalking me\Nall this time? What a creep!
+Dialogue: 0,0:20:57.78,0:20:59.32,Default,,0,0,0,,Tell me.
+Dialogue: 0,0:20:59.32,0:21:03.03,Default,,0,0,0,,What is Eugenics...\NNo, what is Julius Orpheus' objective?
+Dialogue: 0,0:21:03.03,0:21:07.70,Default,,0,0,0,,Dunno. Our interests just happen\Nto align, so we're working together.
+Dialogue: 0,0:21:07.70,0:21:08.71,Default,,0,0,0,,Don't play dumb!
+Dialogue: 0,0:21:08.71,0:21:10.04,Default,,0,0,0,,I'm not playing dumb.
+Dialogue: 0,0:21:10.04,0:21:11.42,Default,,0,0,0,,Answer me!
+Dialogue: 0,0:21:14.54,0:21:15.55,Default,,0,0,0,,What is that?
+Dialogue: 0,0:21:15.55,0:21:18.72,Default,,0,0,0,,Akashic Material.\NNever seen it before?
+Dialogue: 0,0:21:18.72,0:21:20.43,Default,,0,0,0,,Is this your first time?
+Dialogue: 0,0:21:20.43,0:21:23.05,Default,,0,0,0,,Then I'll be gentle with you!
+Dialogue: 0,0:21:24.18,0:21:25.43,Default,,0,0,0,,So fast!
+Dialogue: 0,0:21:26.68,0:21:28.14,Default,,0,0,0,,Too fast!
+Dialogue: 0,0:21:28.14,0:21:29.68,Default,,0,0,0,,This is...
+Dialogue: 0,0:21:34.19,0:21:36.11,Default,,0,0,0,,She escaped, huh?
+Dialogue: 0,0:21:36.11,0:21:37.61,Default,,0,0,0,,Well, whatever.
+Dialogue: 0,0:21:37.61,0:21:40.70,Default,,0,0,0,,As long as she stays quiet\Nfor a while, that's fine.
+Dialogue: 0,0:21:51.96,0:21:54.08,Default,,0,0,0,,Akashic Material...
+Dialogue: 0,0:21:54.08,0:21:58.05,Default,,0,0,0,,I see! That's Eugenics' objective...!
+Dialogue: 0,0:22:03.34,0:22:06.47,Default,,0,0,0,,You know, I'm actually a rather\Nweak person by nature.
+Dialogue: 0,0:22:07.01,0:22:09.39,Default,,0,0,0,,I don't have the charisma of Abbie,
+Dialogue: 0,0:22:09.39,0:22:12.60,Default,,0,0,0,,nor Lydia's strength or\Nsense of responsibility.
+Dialogue: 0,0:22:12.60,0:22:16.02,Default,,0,0,0,,Maybe I was never meant\Nto become a soldier in the first place.
+Dialogue: 0,0:22:16.02,0:22:17.48,Default,,0,0,0,,That's not true.
+Dialogue: 0,0:22:19.57,0:22:24.49,Default,,0,0,0,,The Far East War would have been\Nfar worse without you, Carol.
+Dialogue: 0,0:22:24.49,0:22:28.03,Default,,0,0,0,,So many people survived thanks to you.
+Dialogue: 0,0:22:28.03,0:22:31.00,Default,,0,0,0,,I've been right there beside you,\Nwatching it all happen.
+Dialogue: 0,0:22:33.12,0:22:36.42,Default,,0,0,0,,You're right. I certainly had the ability.
+Dialogue: 0,0:22:36.42,0:22:39.25,Default,,0,0,0,,But my heart just couldn't take it anymore.
+Dialogue: 0,0:22:39.25,0:22:43.80,Default,,0,0,0,,The reason I'm able to live like this\Nnow is thanks to Abbie and Lydia.
+Dialogue: 0,0:22:43.80,0:22:45.51,Default,,0,0,0,,And of course, you too, Ray.
+Dialogue: 0,0:22:46.64,0:22:47.85,Default,,0,0,0,,I see.
+Dialogue: 0,0:22:49.51,0:22:50.52,Default,,0,0,0,,Carol...
+Dialogue: 0,0:22:51.39,0:22:53.35,Default,,0,0,0,,I want you to be happy.
+Dialogue: 0,0:22:59.07,0:23:02.53,Default,,0,0,0,,I feel like I had a really nice dream.
+Dialogue: 0,0:23:04.40,0:23:07.03,Default,,0,0,0,,All right! Let's give it our best today!
+Dialogue: 0,0:23:11.29,0:23:12.87,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:23:13.54,0:23:15.62,Default,,0,0,0,,- Are you okay? Hey!\N- Hang in there!
+Dialogue: 0,0:23:15.62,0:23:18.79,Default,,0,0,0,,What do you think you're doing,\NNate Hoskins?
+Dialogue: 0,0:23:18.79,0:23:21.55,Default,,0,0,0,,Shut up, Albert Allium!
+Dialogue: 0,0:23:21.55,0:23:23.09,Default,,0,0,0,,Hey, hey!
+Dialogue: 0,0:23:23.97,0:23:26.05,Default,,0,0,0,,No fighting!
+Dialogue: 0,0:23:26.05,0:23:28.76,Default,,0,0,0,,That's not allowed!\NYou all need to get along!
+Dialogue: 0,0:23:28.76,0:23:29.56,Default,,0,0,0,,Say what?
+Dialogue: 0,0:23:30.06,0:23:32.22,Default,,0,0,0,,Shut up and mind your own business!
+Dialogue: 0,0:23:32.22,0:23:34.64,Default,,0,0,0,,You annoying, cutesy,\Nfake-sweet pink old hag!
+Dialogue: 0,0:23:34.64,0:23:40.44,Default,,0,0,0,,Old hag!
+Dialogue: 0,0:23:41.44,0:23:44.90,Default,,0,0,0,,A delinquent!
+Dialogue: 0,0:23:49.07,0:23:52.33,Default,,0,0,0,,Carol Caroline here. I'm currently\Nsuffering from heartbreak.
+Dialogue: 0,0:23:52.33,0:23:55.54,Default Above,,0,0,0,,I haven't even been teaching for a year,\Nand my student has already yelled at me.
+Dialogue: 0,0:23:55.54,0:23:57.17,Default Above,,0,0,0,,Shut up! You're always nagging!
+Dialogue: 0,0:23:57.17,0:23:58.08,Default Above,,0,0,0,,Stop fighting!
+Dialogue: 0,0:23:58.08,0:23:59.04,Default Above,,0,0,0,,Mind your own business!
+Dialogue: 0,0:23:59.04,0:24:01.21,Default Above,,0,0,0,,The academy is in chaos, but a beautiful\Ngirl makes a dazzling entrance?
+Dialogue: 0,0:24:01.21,0:24:02.84,Default Above,,0,0,0,,Beautiful lilies, white as the snow!
+Dialogue: 0,0:24:02.84,0:24:05.30,Default,,0,0,0,,Next time! The Iceblade Sorcerer\NShall Rule the World...
+Dialogue: 0,0:24:05.30,0:24:07.01,Default,,0,0,0,,Two!
+Dialogue: 0,0:24:07.01,0:24:09.43,Default,,0,0,0,,The Lily Blooms, Episode 9!
+Dialogue: 0,0:24:09.43,0:24:12.89,Default,,0,0,0,,The World's Strongest Sorcerer Girl\NProtects the Princess!

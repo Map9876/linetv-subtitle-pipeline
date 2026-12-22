@@ -1,0 +1,478 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,90,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: Atas,Noto Sans,90,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:50.40,0:00:57.32,5-normal,,0,0,0,,{\move(960,129,961.6,58.6,21,5068)\fs100\b1\bord0\shad4\c&H4122E6&\4c&HB9B9B9&\fad(1,352)}The Family {\c&H8D2962&}Circumstances of {\c&H2166ED&}the Imbalanced Witch
+Dialogue: 0,0:01:58.01,0:02:03.02,5-normal,,0,0,0,,{\pos(960,432)\fs85\b1\bord0\c&H167275&}The Cooking Story of the Cursed Witch
+Dialogue: 0,0:05:01.45,0:05:03.82,5-normal,,0,0,0,,{\b1\bord10\pos(960,260)\c&H4578DF&\3c&H4578DF&\fs80}Gurgling...
+Dialogue: 0,0:05:01.45,0:05:03.82,5-normal,,0,0,0,,{\b1\bord5\pos(960,260)\c&H2A2A7A&\3c&HE8F6FE&\fs80}Gurgling...
+Dialogue: 0,0:05:03.82,0:05:04.95,5-normal,,0,0,0,,{\b1\bord10\pos(960,260)\c&HBB81E6&\3c&HBB81E6&\fs80}Ding
+Dialogue: 0,0:05:03.82,0:05:04.95,5-normal,,0,0,0,,{\b1\bord5\pos(960,260)\c&H3836E8&\3c&HE8F6FE&\fs80}Ding
+Dialogue: 0,0:06:39.55,0:06:44.80,5-normal,,0,0,0,,{\fad(266,1)\b1\c&H0B151E&\bord0\fs75\pos(202,515)}Verse
+Dialogue: 0,0:06:39.55,0:06:44.80,5-normal,,0,0,0,,{\fad(266,1)\b1\c&H0B151E&\bord0\fs75\pos(1720,515)}Chorus
+Dialogue: 0,0:09:08.32,0:09:13.32,5-normal,,0,0,0,,{\pos(960,432)\fs85\b1\bord0\c&H8F6924&}The Story of the Immortal Bird
+Dialogue: 0,0:09:20.58,0:09:22.08,5-normal,,0,0,0,,{\fs80\b1\c&H162930&\3c&HF8F8F8&\pos(429,608)}Sheeta
+Dialogue: 0,0:09:20.58,0:09:22.08,5-normal,,0,0,0,,{\fs70\b1\c&H162930&\3c&HF8F8F8&\pos(429,924)}Young Lady of Fiatoio Family
+Dialogue: 0,0:10:00.37,0:10:02.37,5-normal,,0,0,0,,{\fs80\b1\c&H162930&\3c&HF8F8F8&\pos(1517,433)}Kicla
+Dialogue: 0,0:10:00.37,0:10:02.37,5-normal,,0,0,0,,{\fs70\b1\c&H162930&\3c&HF8F8F8&\pos(1502,815)}Doctor, and Nurse of Mushroom Hospital
+Dialogue: 0,0:19:27.56,0:19:30.27,5-normal,,0,0,0,,{\pos(960,778)\fs80\b1\bord0\c&H683528&\fad(523,1)}Preview of Next Episode
+Dialogue: 0,0:20:33.25,0:20:34.50,5-normal,,0,0,0,,{\bord4\fs80\b1\pos(216,784)\c&H192137&\3c&HFFF1FE&}The End
+Dialogue: 0,0:21:15.30,0:21:16.67,5-normal,,0,0,0,,{\bord4\fs80\b1\pos(216,784)\c&H192137&\3c&HFFF1FE&}The End
+Dialogue: 0,0:21:38.69,0:21:39.95,5-normal,,0,0,0,,{\bord4\fs80\b1\pos(216,784)\c&H192137&\3c&HFFF1FE&}The End
+Dialogue: 0,0:22:55.65,0:22:59.90,4-normal,,0,0,0,,{\fs70\b1\c&H162930&\3c&HF8F8F8&\pos(1381,134)}Big Wolf, Fennel
+Dialogue: 0,0:23:21.80,0:23:28.55,4-normal,,0,0,0,,{\fs80\b1\c&H162930&\3c&HF8F8F8&\pos(1364,89)}Hunter, Fennel
+Dialogue: 0,0:23:37.06,0:23:37.56,5-normal,,0,0,0,,{\bord4\fs80\b1\pos(216,784)\c&H192137&\3c&HFFF1FE&}The End
+Dialogue: 0,0:23:37.56,0:23:39.98,5-normal,,0,0,0,,{\pos(960,432)\fs85\b1\bord0\c&H913D82&}Irregular Fairy Tale Theatre
+Dialogue: 0,0:23:37.56,0:23:39.98,5-normal,,0,0,0,,{\fs90\b1\bord0\c&H913D82&\pos(1593,754)}End
+Dialogue: 0,0:00:03.78,0:00:05.57,Default,,0,0,0,,It looks so delicious.
+Dialogue: 0,0:00:05.57,0:00:09.32,Default,,0,0,0,,Why are you bringing\Nso many ingredients here?
+Dialogue: 0,0:00:09.32,0:00:11.37,Default,,0,0,0,,Actually, I have something to ask you.
+Dialogue: 0,0:00:12.12,0:00:14.12,Default,,0,0,0,,Please teach me how to cook.
+Dialogue: 0,0:00:14.12,0:00:15.37,Default,,0,0,0,,No.
+Dialogue: 0,0:00:17.66,0:00:19.42,Default,,0,0,0,,Please teach me how to cook.
+Dialogue: 0,0:00:19.75,0:00:20.38,Default,,0,0,0,,No.
+Dialogue: 0,0:00:20.38,0:00:21.13,Default,,0,0,0,,Please teach—
+Dialogue: 0,0:00:21.13,0:00:22.63,Default,,0,0,0,,Absolutely no!
+Dialogue: 0,0:00:23.29,0:00:28.01,Default,,0,0,0,,It's the first time I've seen\Nmy mom being so assertive.
+Dialogue: 0,0:01:59.35,0:02:02.10,Default,,0,0,0,,The Cooking Story of the Cursed Witch.
+Dialogue: 0,0:02:03.52,0:02:06.27,Default,,0,0,0,,Don't be so ruthless with me, please!
+Dialogue: 0,0:02:06.27,0:02:08.07,Default,,0,0,0,,I'm really sorry.
+Dialogue: 0,0:02:08.07,0:02:10.03,Default,,0,0,0,,But please don't cook in my house.
+Dialogue: 0,0:02:10.03,0:02:12.68,Default,,0,0,0,,W-Why is mom so resistant?
+Dialogue: 0,0:02:12.68,0:02:15.16,Default,,0,0,0,,It's no big deal.\NWhy don't you just cook together?
+Dialogue: 0,0:02:15.16,0:02:16.62,Default,,0,0,0,,That's right!
+Dialogue: 0,0:02:16.62,0:02:18.28,Default,,0,0,0,,It's a really big deal!
+Dialogue: 0,0:02:18.58,0:02:21.20,Default,,0,0,0,,Our kitchen might explode!
+Dialogue: 0,0:02:21.20,0:02:22.29,Default,,0,0,0,,Is that so?!
+Dialogue: 0,0:02:22.29,0:02:24.71,Default,,0,0,0,,If that happens,\NI'll make sure to pay you in full!
+Dialogue: 0,0:02:24.71,0:02:26.29,Default,,0,0,0,,Will it really explode?!
+Dialogue: 0,0:02:26.75,0:02:27.84,Default,,0,0,0,,Before,
+Dialogue: 0,0:02:27.84,0:02:31.88,Default,,0,0,0,,didn't I tell you my family\Nhas been fortunetellers for generations?
+Dialogue: 0,0:02:31.88,0:02:33.26,Default,,0,0,0,,Among them,
+Dialogue: 0,0:02:33.26,0:02:37.18,Default,,0,0,0,,there are also particularly\Npowerful witches.
+Dialogue: 0,0:02:37.18,0:02:42.85,Default,,0,0,0,,They have accurate divination ability,\Nbut at the same time,
+Dialogue: 0,0:02:42.85,0:02:45.23,Default,,0,0,0,,they suffer from a disastrous curse.
+Dialogue: 0,0:02:45.23,0:02:47.11,Default,,0,0,0,,And I'm one of them.
+Dialogue: 0,0:02:47.11,0:02:50.44,Default,,0,0,0,,The price is I can't cook.
+Dialogue: 0,0:02:50.44,0:02:52.90,Default,,0,0,0,,Well, it's a curse,\Nbut the symptoms are light.
+Dialogue: 0,0:02:52.90,0:02:54.20,Default,,0,0,0,,That's lucky.
+Dialogue: 0,0:02:54.55,0:02:58.45,Default,,0,0,0,,But not being able to eat delicious food\Nmust be hard for you, isn't it?
+Dialogue: 0,0:02:58.45,0:02:59.78,Default,,0,0,0,,It's fine.
+Dialogue: 0,0:02:59.78,0:03:01.91,Default,,0,0,0,,There's a chef who usually cooks for me.
+Dialogue: 0,0:03:01.91,0:03:03.58,Default,,0,0,0,,So I don't have to worry about it.
+Dialogue: 0,0:03:03.87,0:03:07.04,Default,,0,0,0,,By the way, Auntie,\Nyour family seems to be rich, right?
+Dialogue: 0,0:03:07.04,0:03:09.96,Default,,0,0,0,,That's why I don't usually cook.
+Dialogue: 0,0:03:09.96,0:03:13.09,Default,,0,0,0,,But once in a while,\NI suddenly feel like cooking.
+Dialogue: 0,0:03:13.09,0:03:15.56,Default,,0,0,0,,Although it's good to challenge yourself,
+Dialogue: 0,0:03:15.56,0:03:18.26,Default,,0,0,0,,you should also consider\Nthe feelings of us who get involved.
+Dialogue: 0,0:03:18.26,0:03:20.10,Default,,0,0,0,,Is it that terrible?
+Dialogue: 0,0:03:22.10,0:03:24.56,Default,,0,0,0,,It would be quicker to just show you.
+Dialogue: 0,0:03:24.56,0:03:28.35,Default,,0,0,0,,Then I'll try to make a sandwich.
+Dialogue: 0,0:03:28.35,0:03:30.98,Default,,0,0,0,,Cut the ingredients first,
+Dialogue: 0,0:03:32.86,0:03:34.11,Default,,0,0,0,,and tuck them into the bread.
+Dialogue: 0,0:03:34.55,0:03:35.45,Default,,0,0,0,,And done.
+Dialogue: 0,0:03:36.61,0:03:38.45,Default,,0,0,0,,No matter what I make,
+Dialogue: 0,0:03:38.45,0:03:41.37,Default,,0,0,0,,it will become some weird thing.
+Dialogue: 0,0:03:41.37,0:03:43.66,Default,,0,0,0,,This curse is a biological type.
+Dialogue: 0,0:03:43.66,0:03:45.87,Default,,0,0,0,,This is beyond the level you can't cook!
+Dialogue: 0,0:03:47.87,0:03:49.50,Default,,0,0,0,,Now you understand, right?
+Dialogue: 0,0:03:49.50,0:03:50.83,Default,,0,0,0,,It's okay if it's just me.
+Dialogue: 0,0:03:50.83,0:03:53.38,Default,,0,0,0,,But if anything happened to Viola,\NI wouldn't stand it.
+Dialogue: 0,0:03:53.38,0:03:56.63,Default,,0,0,0,,Even if it costs me my life,\NI'll keep you both safe.
+Dialogue: 0,0:03:56.63,0:03:57.56,Default,,0,0,0,,Trust me.
+Dialogue: 0,0:03:57.56,0:04:00.14,Default,,0,0,0,,This is not the conversation\Nwe should have before cooking.
+Dialogue: 0,0:04:00.14,0:04:02.51,Default,,0,0,0,,I'm okay with it.
+Dialogue: 0,0:04:02.51,0:04:05.02,Default,,0,0,0,,I feel sorry for Auntie\Nif you turned her away.
+Dialogue: 0,0:04:05.48,0:04:07.02,Default,,0,0,0,,Since Viola said so...
+Dialogue: 0,0:04:07.02,0:04:08.31,Default,,0,0,0,,Aww!
+Dialogue: 0,0:04:08.31,0:04:11.15,Default,,0,0,0,,In the end, you'll cook with me.\NI like you the best.
+Dialogue: 0,0:04:12.02,0:04:14.57,Default,,0,0,0,,But, are you going to throw away\Nthe food you made?
+Dialogue: 0,0:04:14.57,0:04:16.65,Default,,0,0,0,,Isn't that a waste of food?
+Dialogue: 0,0:04:16.65,0:04:18.78,Default,,0,0,0,,Don't worry about it.
+Dialogue: 0,0:04:18.78,0:04:22.41,Default,,0,0,0,,Giriko will take them\Nas super rare materials.
+Dialogue: 0,0:04:22.41,0:04:24.04,Default,,0,0,0,,Although I don't quite get it,
+Dialogue: 0,0:04:24.04,0:04:25.80,Default,,0,0,0,,she seems to really like them.
+Dialogue: 0,0:04:27.66,0:04:29.58,Default,,0,0,0,,She accepts Auntie's dishes happily.
+Dialogue: 0,0:04:29.58,0:04:31.92,Default,,0,0,0,,The ice cream is being served\Nwith a crunchy texture.
+Dialogue: 0,0:04:33.92,0:04:37.38,Default,,0,0,0,,So let's make a salad first.
+Dialogue: 0,0:04:37.38,0:04:38.17,Default,,0,0,0,,Okay.
+Dialogue: 0,0:04:39.34,0:04:42.68,Default,,0,0,0,,She immediately disrupted\Nthe law of conservation of mass.
+Dialogue: 0,0:04:42.68,0:04:45.18,Default,,0,0,0,,But it's kind of vegetable-like
+Dialogue: 0,0:04:45.18,0:04:46.60,Default,,0,0,0,,and close to the original!
+Dialogue: 0,0:04:46.60,0:04:47.93,Default,,0,0,0,,You're super positive.
+Dialogue: 0,0:04:48.31,0:04:51.44,Default,,0,0,0,,Maybe it's because mom is a good teacher.
+Dialogue: 0,0:04:51.44,0:04:54.94,Default,,0,0,0,,I-I don't want to be responsible for this!
+Dialogue: 0,0:04:55.36,0:04:57.74,Default,,0,0,0,,Then let's make a soup.
+Dialogue: 0,0:04:57.74,0:05:00.40,Default,,0,0,0,,This is the first dish\Nof the day that uses fire.
+Dialogue: 0,0:05:00.40,0:05:01.45,Default,,0,0,0,,I will do my best.
+Dialogue: 0,0:05:06.24,0:05:07.95,Default,,0,0,0,,It's not even liquid anymore!
+Dialogue: 0,0:05:08.91,0:05:11.12,Default,,0,0,0,,Can I use it as Fennel's chair?
+Dialogue: 0,0:05:11.12,0:05:13.46,Default,,0,0,0,,He will become like a lollipop!
+Dialogue: 0,0:05:16.30,0:05:19.84,Default,,0,0,0,,Now let's make something harder.\NHow about a hamburger steak?
+Dialogue: 0,0:05:19.84,0:05:22.51,Default,,0,0,0,,Maybe we can succeed if we work together.
+Dialogue: 0,0:05:22.51,0:05:23.72,Default,,0,0,0,,Okay~
+Dialogue: 0,0:05:24.14,0:05:25.72,Default,,0,0,0,,A few minutes later.
+Dialogue: 0,0:05:28.02,0:05:30.14,Default,,0,0,0,,Yeah, we succeeded!
+Dialogue: 0,0:05:31.02,0:05:32.73,Default,,0,0,0,,You can't take it lightly.
+Dialogue: 0,0:05:33.27,0:05:34.94,Default,,0,0,0,,This is a mimic type.
+Dialogue: 0,0:05:35.46,0:05:37.86,Default,,0,0,0,,As soon as you cut it open,\Nit's like this inside.
+Dialogue: 0,0:05:37.86,0:05:39.99,Default,,0,0,0,,So scary...
+Dialogue: 0,0:05:42.28,0:05:44.37,Default,,0,0,0,,Let's make something simple...
+Dialogue: 0,0:05:44.37,0:05:46.62,Default,,0,0,0,,Like snacks or pudding.
+Dialogue: 0,0:05:46.62,0:05:49.00,Default,,0,0,0,,I'm pretty good at making desserts.
+Dialogue: 0,0:05:51.29,0:05:52.00,Default,,0,0,0,,Amazing.
+Dialogue: 0,0:05:52.00,0:05:53.92,Default,,0,0,0,,It doesn't seem that bad.
+Dialogue: 0,0:05:53.92,0:05:55.93,Default,,0,0,0,,It is terrible in a general way.
+Dialogue: 0,0:05:55.93,0:05:57.25,Default,,0,0,0,,They were complimenting her.
+Dialogue: 0,0:06:03.26,0:06:06.26,Default,,0,0,0,,It just tastes funny when I eat it!
+Dialogue: 0,0:06:06.26,0:06:08.01,Default,,0,0,0,,Great!
+Dialogue: 0,0:06:08.01,0:06:09.52,Default,,0,0,0,,She felt genuinely happy.
+Dialogue: 0,0:06:11.52,0:06:13.48,Default,,0,0,0,,Good, let's keep it up.
+Dialogue: 0,0:06:13.48,0:06:15.19,Default,,0,0,0,,Then let's make a chocolate.
+Dialogue: 0,0:06:15.19,0:06:17.77,Default,,0,0,0,,It's finally simplified\Nto just mixing with powder.
+Dialogue: 0,0:06:17.77,0:06:20.94,Default,,0,0,0,,I mean, the drinks are excluded!
+Dialogue: 0,0:06:20.94,0:06:24.03,Default,,0,0,0,,You've seen me make tea, haven't you?
+Dialogue: 0,0:06:24.70,0:06:26.07,Default,,0,0,0,,I remember it. That's true.
+Dialogue: 0,0:06:26.07,0:06:26.78,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:06:27.16,0:06:30.58,Default,,0,0,0,,My cooking is also like\Nwhat you have just seen.
+Dialogue: 0,0:06:30.58,0:06:32.91,Default,,0,0,0,,They are edible, but won't kill you.\NDon't worry.
+Dialogue: 0,0:06:32.91,0:06:34.04,Default,,0,0,0,,Do you mean these?
+Dialogue: 0,0:06:34.33,0:06:38.36,Default,,0,0,0,,I mean it! My dad once\Naccidentally ate them,
+Dialogue: 0,0:06:38.36,0:06:39.64,Default,,0,0,0,,and there was just music
+Dialogue: 0,0:06:39.64,0:06:42.42,Default,,0,0,0,,coming out of his nipples for three days.
+Dialogue: 0,0:06:42.42,0:06:44.80,Default,,0,0,0,,There's no way I don't worry, okay?
+Dialogue: 0,0:06:45.84,0:06:48.30,Default,,0,0,0,,I think I smell something weird.
+Dialogue: 0,0:06:48.30,0:06:49.31,Default,,0,0,0,,Phoenix.
+Dialogue: 0,0:06:49.72,0:06:52.06,Default,,0,0,0,,We're cooking right now.\NDo you want to try it?
+Dialogue: 0,0:06:52.60,0:06:54.44,Default,,0,0,0,,Let me try some.
+Dialogue: 0,0:06:55.77,0:06:56.73,Default,,0,0,0,,Wait...!
+Dialogue: 0,0:06:56.73,0:06:59.69,Default,,0,0,0,,Even Phoenix, we don't know\Nwhat will happen to him!
+Dialogue: 0,0:07:09.08,0:07:11.16,Default,,0,0,0,,Phoenix!
+Dialogue: 0,0:07:18.04,0:07:20.46,Default,,0,0,0,,Is this me?
+Dialogue: 0,0:07:20.46,0:07:23.09,Default,,0,0,0,,Alyssa has given up.
+Dialogue: 0,0:07:24.22,0:07:28.01,Default,,0,0,0,,Cooking is really funny.
+Dialogue: 0,0:07:28.01,0:07:31.10,Default,,0,0,0,,I'm glad that you're happy.
+Dialogue: 0,0:07:31.10,0:07:32.35,Default,,0,0,0,,Anyway, what's the real deal?
+Dialogue: 0,0:07:33.14,0:07:34.60,Default,,0,0,0,,So you've noticed it?
+Dialogue: 0,0:07:34.60,0:07:35.85,Default,,0,0,0,,Because...
+Dialogue: 0,0:07:35.85,0:07:39.86,Default,,0,0,0,,...you only want to cook\Nwhen you're thinking about something.
+Dialogue: 0,0:07:39.86,0:07:42.19,Default,,0,0,0,,I think you came to my house to cook
+Dialogue: 0,0:07:42.19,0:07:45.44,Default,,0,0,0,,because you want\Nto tell me something, right?
+Dialogue: 0,0:07:45.44,0:07:48.36,Default,,0,0,0,,Actually, I saw it.
+Dialogue: 0,0:07:48.78,0:07:51.37,Default,,0,0,0,,That guy will come soon.
+Dialogue: 0,0:07:52.12,0:07:54.12,Default,,0,0,0,,W-What does that mean?
+Dialogue: 0,0:07:54.12,0:07:56.04,Default,,0,0,0,,How can I avoid this?
+Dialogue: 0,0:07:56.04,0:07:57.71,Default,,0,0,0,,I've made the fortunetelling about it.
+Dialogue: 0,0:07:57.71,0:08:00.46,Default,,0,0,0,,But it only said unavoidable.
+Dialogue: 0,0:08:00.46,0:08:02.25,Default,,0,0,0,,Maybe you made a mistake!
+Dialogue: 0,0:08:02.25,0:08:05.63,Default,,0,0,0,,You know how good\Nmy fortunetelling is, right?
+Dialogue: 0,0:08:05.63,0:08:06.72,Default,,0,0,0,,However,
+Dialogue: 0,0:08:06.72,0:08:10.59,Default,,0,0,0,,you did a pretty good job\Nkeeping him in the dark for 16 years.
+Dialogue: 0,0:08:10.59,0:08:13.64,Default,,0,0,0,,Mom, Auntie.
+Dialogue: 0,0:08:13.97,0:08:18.14,Default,,0,0,0,,The sandwich that Auntie made looks weird...
+Dialogue: 0,0:08:26.49,0:08:31.03,Default,,0,0,0,,So it's not a biological type,\Nbut an explosive type, huh?
+Dialogue: 0,0:08:31.03,0:08:32.70,Default,,0,0,0,,Viola, are you okay?
+Dialogue: 0,0:08:32.70,0:08:33.70,Default,,0,0,0,,Mom.
+Dialogue: 0,0:08:33.70,0:08:38.04,Default,,0,0,0,,In the end, she compensated\Nin full as agreed.
+Dialogue: 0,0:08:45.80,0:08:48.05,Default,,0,0,0,,Mom is acting strange.
+Dialogue: 0,0:08:48.05,0:08:51.05,Default,,0,0,0,,Starting from last week,\Nshe's been worried about something.
+Dialogue: 0,0:08:51.05,0:08:53.55,Default,,0,0,0,,Auntie Luna said something\Nto her at that time.
+Dialogue: 0,0:08:53.55,0:08:55.31,Default,,0,0,0,,I think that's why Mom has been worried.
+Dialogue: 0,0:08:56.02,0:08:59.31,Default,,0,0,0,,But no matter how much I ask,\Nshe just mumbles and doesn't tell me at all.
+Dialogue: 0,0:08:59.31,0:09:01.56,Default,,0,0,0,,And there's something else that worries me.
+Dialogue: 0,0:09:05.69,0:09:08.32,Default,,0,0,0,,Phoenix looks weird, too...
+Dialogue: 0,0:09:09.28,0:09:13.32,Default,,0,0,0,,The Story of the Immortal Bird.
+Dialogue: 0,0:09:15.70,0:09:18.08,Default,,0,0,0,,You two are Miss Alyssa\Nand Miss Viola, right?
+Dialogue: 0,0:09:18.08,0:09:20.58,Default,,0,0,0,,What's wrong with you today?
+Dialogue: 0,0:09:22.08,0:09:24.34,Default,,0,0,0,,Phoenix looks weird!
+Dialogue: 0,0:09:25.09,0:09:26.34,Default,,0,0,0,,Indeed.
+Dialogue: 0,0:09:28.71,0:09:29.83,Default,,0,0,0,,I see.
+Dialogue: 0,0:09:29.83,0:09:32.80,Default,,0,0,0,,He had an unexplained transformation\Nafter eating something.
+Dialogue: 0,0:09:32.80,0:09:34.60,Default,,0,0,0,,May I ask what he ate?
+Dialogue: 0,0:09:34.60,0:09:37.89,Default,,0,0,0,,What did he eat?
+Dialogue: 0,0:09:37.89,0:09:39.60,Default,,0,0,0,,I guess it's just something weird.
+Dialogue: 0,0:09:39.60,0:09:43.19,Default,,0,0,0,,Although he doesn't care\Nand seems energetic,
+Dialogue: 0,0:09:43.19,0:09:46.40,Default,,0,0,0,,we are worried because\Nhe has been like this for days.
+Dialogue: 0,0:09:46.40,0:09:47.73,Default,,0,0,0,,I knew it.
+Dialogue: 0,0:09:47.73,0:09:50.36,Default,,0,0,0,,After all, it may be some problem\Nthat is not visible.
+Dialogue: 0,0:09:50.95,0:09:54.62,Default,,0,0,0,,But a species like him\Nis not Grandpa's specialty.
+Dialogue: 0,0:09:56.70,0:10:00.41,Default,,0,0,0,,Oh, my. It's the immortal bird.
+Dialogue: 0,0:10:03.00,0:10:04.83,Default,,0,0,0,,My sister, who specializes in the field
+Dialogue: 0,0:10:04.83,0:10:07.75,Default,,0,0,0,,of mysterious beasts,\Njust came back from a study tour.
+Dialogue: 0,0:10:07.75,0:10:08.88,Default,,0,0,0,,I see.
+Dialogue: 0,0:10:10.13,0:10:14.09,Default,,0,0,0,,Thank you. I will cherish it.
+Dialogue: 0,0:10:15.34,0:10:17.14,Default,,0,0,0,,Someone robbed the bird!
+Dialogue: 0,0:10:19.35,0:10:21.85,Default,,0,0,0,,He's not a gift, but a patient.
+Dialogue: 0,0:10:21.85,0:10:23.52,Default,,0,0,0,,I've explained it to you, haven't I?
+Dialogue: 0,0:10:23.52,0:10:24.85,Default,,0,0,0,,Sorry...
+Dialogue: 0,0:10:24.85,0:10:28.69,Default,,0,0,0,,- I was too happy to hear it.\N- No. We're not going to sell you.
+Dialogue: 0,0:10:28.69,0:10:30.65,Default,,0,0,0,,Phinney, don't worry!
+Dialogue: 0,0:10:34.28,0:10:36.28,Default,,0,0,0,,I see.
+Dialogue: 0,0:10:36.28,0:10:37.41,Default,,0,0,0,,What do you think?
+Dialogue: 0,0:10:38.74,0:10:42.04,Default,,0,0,0,,I'm not sure what the problem is yet.
+Dialogue: 0,0:10:42.54,0:10:45.83,Default,,0,0,0,,Please allow me to dissect him\Nwithout violating ethics.
+Dialogue: 0,0:10:45.83,0:10:48.17,Default,,0,0,0,,Your statement is already contrary, though!
+Dialogue: 0,0:10:48.75,0:10:50.17,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:10:50.17,0:10:52.59,Default,,0,0,0,,I don't know what my sister will do
+Dialogue: 0,0:10:52.59,0:10:55.33,Default,,0,0,0,,once she's intrigued.
+Dialogue: 0,0:10:55.33,0:10:58.35,Default,,0,0,0,,But don't be fooled by her behavior.\NShe's a pretty good doctor.
+Dialogue: 0,0:10:58.35,0:11:01.18,Default,,0,0,0,,And we're short-staffed right now,\Nso we can't fire her.
+Dialogue: 0,0:11:01.18,0:11:03.73,Default,,0,0,0,,The dark side of the medical industry...
+Dialogue: 0,0:11:03.73,0:11:06.94,Default,,0,0,0,,Don't worry. I'll supervise her.
+Dialogue: 0,0:11:07.44,0:11:09.57,Default,,0,0,0,,We haven't had any medical incidents so far.
+Dialogue: 0,0:11:10.91,0:11:13.44,Default,,0,0,0,,Feels like the first one\Nis about to happen today!
+Dialogue: 0,0:11:14.95,0:11:18.20,Default,,0,0,0,,Sister, please don't upset the patient.
+Dialogue: 0,0:11:18.57,0:11:20.62,Default,,0,0,0,,You are too excited.
+Dialogue: 0,0:11:20.62,0:11:21.74,Default,,0,0,0,,What's wrong with you?
+Dialogue: 0,0:11:21.74,0:11:23.33,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:11:23.33,0:11:24.96,Default,,0,0,0,,But the immortal birds...
+Dialogue: 0,0:11:25.29,0:11:28.88,Default,,0,0,0,,...are extremely rare.
+Dialogue: 0,0:11:28.88,0:11:31.75,Default,,0,0,0,,Their ecology is completely mysterious.
+Dialogue: 0,0:11:31.75,0:11:32.96,Default,,0,0,0,,About their medical cases,
+Dialogue: 0,0:11:32.96,0:11:36.48,Default,,0,0,0,,there are only a few so far.\NWe don't know if they're real or not.
+Dialogue: 0,0:11:36.48,0:11:38.51,Default,,0,0,0,,And that creature now\Nappears in front of me,
+Dialogue: 0,0:11:38.51,0:11:41.76,Default,,0,0,0,,and he even said I could do\Nwhatever I wanted with him.
+Dialogue: 0,0:11:41.76,0:11:42.97,Default,,0,0,0,,I didn't.
+Dialogue: 0,0:11:43.27,0:11:44.85,Default,,0,0,0,,I know I can't,
+Dialogue: 0,0:11:44.85,0:11:47.73,Default,,0,0,0,,and I know it's a bad thing to do...
+Dialogue: 0,0:11:47.73,0:11:50.90,Default,,0,0,0,,So it makes me lose my logic!
+Dialogue: 0,0:11:50.90,0:11:54.23,Default,,0,0,0,,Someone! Save us!
+Dialogue: 0,0:11:54.74,0:11:55.74,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:11:55.74,0:11:58.07,Default,,0,0,0,,I'll go ask my grandpa to check on him.
+Dialogue: 0,0:11:58.07,0:11:59.32,Default,,0,0,0,,No...!
+Dialogue: 0,0:11:59.32,0:12:01.08,Default,,0,0,0,,No, I accept the challenge.
+Dialogue: 0,0:12:01.08,0:12:02.99,Default,,0,0,0,,You don't have to accept it!
+Dialogue: 0,0:12:03.41,0:12:05.54,Default,,0,0,0,,Her endless thirst for knowledge
+Dialogue: 0,0:12:05.54,0:12:10.13,Default,,0,0,0,,is the light of possibility held\Nby those who have a limited life.
+Dialogue: 0,0:12:10.13,0:12:13.50,Default,,0,0,0,,I like the figure that struggles\Nbetween reason and impulse...
+Dialogue: 0,0:12:13.50,0:12:15.13,Default,,0,0,0,,...very much.
+Dialogue: 0,0:12:15.13,0:12:16.63,Default,,0,0,0,,Well said.
+Dialogue: 0,0:12:16.63,0:12:18.30,Default,,0,0,0,,Are you sure about this?
+Dialogue: 0,0:12:18.30,0:12:21.14,Default,,0,0,0,,When you encounter something you hate,\Nyou have to reject it.
+Dialogue: 0,0:12:21.14,0:12:22.55,Default,,0,0,0,,If I really can't stand it,
+Dialogue: 0,0:12:22.55,0:12:25.81,Default,,0,0,0,,I'll turn everything to ashes,\Nso no problem.
+Dialogue: 0,0:12:25.81,0:12:27.75,Default,,0,0,0,,That's the spirit of the strong.
+Dialogue: 0,0:12:27.75,0:12:29.65,Default,,0,0,0,,But you can't turn everything to ashes.
+Dialogue: 0,0:12:31.65,0:12:35.44,Default,,0,0,0,,Well, then let's get started.
+Dialogue: 0,0:12:35.44,0:12:38.65,Default,,0,0,0,,After all, I don't have much time left.
+Dialogue: 0,0:12:38.65,0:12:40.41,Default,,0,0,0,,Is that your last word?
+Dialogue: 0,0:12:40.41,0:12:43.08,Default,,0,0,0,,Since you are the immortal bird,
+Dialogue: 0,0:12:43.08,0:12:46.16,Default,,0,0,0,,I don't think you'll die\Nif some organs get removed, right?
+Dialogue: 0,0:12:46.58,0:12:50.92,Default,,0,0,0,,It seems that the time left\Nuntil now is much less.
+Dialogue: 0,0:12:50.92,0:12:56.05,Default,,0,0,0,,It's a little sensitive to talk about it\Nto someone I've just met.
+Dialogue: 0,0:12:56.05,0:12:57.67,Default,,0,0,0,,The organs are very important!
+Dialogue: 0,0:12:57.67,0:12:58.92,Default,,0,0,0,,Is that the problem?!
+Dialogue: 0,0:12:59.26,0:13:00.22,Default,,0,0,0,,What?
+Dialogue: 0,0:13:00.22,0:13:01.30,Default,,0,0,0,,If I can't ask you that,
+Dialogue: 0,0:13:01.30,0:13:03.89,Default,,0,0,0,,doesn't that mean I have nothing to ask?
+Dialogue: 0,0:13:03.89,0:13:06.18,Default,,0,0,0,,What do you really want to ask?!
+Dialogue: 0,0:13:06.89,0:13:10.35,Default,,0,0,0,,But maybe there's a chance\Nif we get along well, right?
+Dialogue: 0,0:13:10.35,0:13:12.81,Default,,0,0,0,,Let's start as friends then.
+Dialogue: 0,0:13:12.81,0:13:14.77,Default,,0,0,0,,Everything depends on fate.
+Dialogue: 0,0:13:14.77,0:13:16.11,Default,,0,0,0,,Phoenix, no way!
+Dialogue: 0,0:13:16.11,0:13:17.94,Default,,0,0,0,,That person is after your body.
+Dialogue: 0,0:13:20.45,0:13:24.12,Default,,0,0,0,,Well, it's amazing\Nhis appearance has changed a lot.
+Dialogue: 0,0:13:24.95,0:13:28.70,Default,,0,0,0,,Is it because the activation of cells\Nchanges the structure of the body?
+Dialogue: 0,0:13:28.70,0:13:30.66,Default,,0,0,0,,From the perspective of magic medicine,
+Dialogue: 0,0:13:30.66,0:13:33.98,Default,,0,0,0,,it could be a magic displacement reaction.
+Dialogue: 0,0:13:35.21,0:13:39.01,Default,,0,0,0,,Sheeta, prepare for various tests.
+Dialogue: 0,0:13:39.01,0:13:39.72,Default,,0,0,0,,Okay.
+Dialogue: 0,0:13:40.09,0:13:43.18,Default,,0,0,0,,Miss Kicla looks cool when she's serious.
+Dialogue: 0,0:13:43.18,0:13:45.72,Default,,0,0,0,,Looks like she's a pretty good doctor.
+Dialogue: 0,0:13:46.81,0:13:49.27,Default,,0,0,0,,So while we're waiting,
+Dialogue: 0,0:13:49.27,0:13:54.81,Default,,0,0,0,,l-let's do a little palpation.
+Dialogue: 0,0:13:54.81,0:13:57.48,Default,,0,0,0,,And it's so scary\Nwhen she loses her sanity!
+Dialogue: 0,0:13:58.03,0:14:00.74,Default,,0,0,0,,I'm sorry for showing you\Nsomething so unsightly.
+Dialogue: 0,0:14:00.74,0:14:03.24,Default,,0,0,0,,She won't do a palpation. Don't worry.
+Dialogue: 0,0:14:03.24,0:14:05.12,Default,,0,0,0,,O-Okay.
+Dialogue: 0,0:14:05.12,0:14:06.70,Default,,0,0,0,,I'm sorry for saying this...
+Dialogue: 0,0:14:06.70,0:14:09.91,Default,,0,0,0,,But can she proceed with\Nthe examination like this?
+Dialogue: 0,0:14:09.91,0:14:10.95,Default,,0,0,0,,No problem.
+Dialogue: 0,0:14:10.95,0:14:13.75,Default,,0,0,0,,I'm going to carry out her orders.
+Dialogue: 0,0:14:14.33,0:14:17.00,Default,,0,0,0,,Sister, what should I do next?
+Dialogue: 0,0:14:17.54,0:14:19.63,Default,,0,0,0,,I want blood.
+Dialogue: 0,0:14:19.63,0:14:20.76,Default,,0,0,0,,A blood sample, right?
+Dialogue: 0,0:14:21.13,0:14:25.22,Default,,0,0,0,,My blood is only for the chosen one.
+Dialogue: 0,0:14:25.22,0:14:28.26,Default,,0,0,0,,It's the first time\NI've been rejected for such a reason.
+Dialogue: 0,0:14:28.26,0:14:30.52,Default,,0,0,0,,If both blood and organs are not allowed,
+Dialogue: 0,0:14:30.52,0:14:32.52,Default,,0,0,0,,you can at least give me a feather.
+Dialogue: 0,0:14:32.52,0:14:33.39,Default,,0,0,0,,No.
+Dialogue: 0,0:14:33.39,0:14:37.40,Default,,0,0,0,,My mystery does not\Ngo public so easily.
+Dialogue: 0,0:14:37.40,0:14:39.19,Default,,0,0,0,,Although I admire your spirit,
+Dialogue: 0,0:14:39.19,0:14:42.28,Default,,0,0,0,,I have no intention\Nof giving you my power.
+Dialogue: 0,0:14:43.78,0:14:46.32,Default,,0,0,0,,But when I had a cold before,
+Dialogue: 0,0:14:46.32,0:14:48.49,Default,,0,0,0,,you gave it to me very casually.
+Dialogue: 0,0:14:48.49,0:14:50.04,Default,,0,0,0,,Is that okay?
+Dialogue: 0,0:14:50.41,0:14:52.54,Default,,0,0,0,,Because you are the chosen one.
+Dialogue: 0,0:14:52.54,0:14:54.46,Default,,0,0,0,,I'll give you as long as you want it.
+Dialogue: 0,0:14:55.37,0:14:57.29,Default,,0,0,0,,It sounds quite embarrassing.
+Dialogue: 0,0:14:58.94,0:15:01.55,Default,,0,0,0,,It's becoming like a love triangle...
+Dialogue: 0,0:15:04.01,0:15:06.05,Default,,0,0,0,,Then we won't take the sample.
+Dialogue: 0,0:15:06.05,0:15:08.05,Default,,0,0,0,,Let's proceed with the vision test next.
+Dialogue: 0,0:15:08.93,0:15:11.31,Default,,0,0,0,,Can you see where\Nthe missing corner is heading?
+Dialogue: 0,0:15:11.31,0:15:12.71,Default,,0,0,0,,To the right.
+Dialogue: 0,0:15:12.71,0:15:14.14,Default,,0,0,0,,You're correct.
+Dialogue: 0,0:15:14.14,0:15:16.56,Default,,0,0,0,,But please judge with your eyes.
+Dialogue: 0,0:15:17.23,0:15:19.86,Default,,0,0,0,,Next, proceed with the hearing test.
+Dialogue: 0,0:15:19.86,0:15:22.32,Default,,0,0,0,,Please signal me\Nif you hear anything.
+Dialogue: 0,0:15:23.99,0:15:27.82,Default,,0,0,0,,I hear the voices of the elves\Nthat dwell here.
+Dialogue: 0,0:15:28.14,0:15:30.83,Default,,0,0,0,,Please ignore the elf's voice.
+Dialogue: 0,0:15:31.37,0:15:33.33,Default,,0,0,0,,I want a heart...
+Dialogue: 0,0:15:33.95,0:15:35.66,Default,,0,0,0,,You mean a chest auscultation, right?
+Dialogue: 0,0:15:35.66,0:15:38.42,Default,,0,0,0,,Please take a breath.
+Dialogue: 0,0:15:38.42,0:15:39.59,Default,,0,0,0,,Exhale.
+Dialogue: 0,0:15:40.34,0:15:41.80,Default,,0,0,0,,Phinney!
+Dialogue: 0,0:15:42.67,0:15:45.13,Default,,0,0,0,,What's wrong? Do you want\Nto turn her into ashes?!
+Dialogue: 0,0:15:45.13,0:15:47.68,Default,,0,0,0,,No, I just slipped my throat just now.
+Dialogue: 0,0:15:47.68,0:15:49.09,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:15:49.09,0:15:51.10,Default,,0,0,0,,Miss Kicla, are you alright?
+Dialogue: 0,0:15:51.39,0:15:53.85,Default,,0,0,0,,I want to remember what beams feel like.
+Dialogue: 0,0:15:53.85,0:15:55.89,Default,,0,0,0,,Can you launch it again?
+Dialogue: 0,0:15:55.89,0:15:59.35,Default,,0,0,0,,S-She's a freak who's willing\Nto sacrifice her life for her hobby...
+Dialogue: 0,0:16:01.36,0:16:04.61,Default,,0,0,0,,So, about the result of the examination...
+Dialogue: 0,0:16:04.61,0:16:06.74,Default,,0,0,0,,...we didn't find anything about it.
+Dialogue: 0,0:16:06.74,0:16:07.61,Default,,0,0,0,,I thought so.
+Dialogue: 0,0:16:07.97,0:16:09.82,Default,,0,0,0,,As long as he's healthy, it's fine.
+Dialogue: 0,0:16:09.82,0:16:12.03,Default,,0,0,0,,He's always been kind of weird anyway.
+Dialogue: 0,0:16:12.03,0:16:13.37,Default,,0,0,0,,Well indeed...
+Dialogue: 0,0:16:14.87,0:16:16.62,Default,,0,0,0,,Even if you are his contractor,
+Dialogue: 0,0:16:16.62,0:16:18.79,Default,,0,0,0,,you're being so casual.
+Dialogue: 0,0:16:18.79,0:16:20.88,Default,,0,0,0,,Please don't cause more chaos!
+Dialogue: 0,0:16:22.88,0:16:24.88,Default,,0,0,0,,Why can't I?
+Dialogue: 0,0:16:24.88,0:16:26.00,Default,,0,0,0,,I'll show you mine,
+Dialogue: 0,0:16:26.00,0:16:28.13,Default,,0,0,0,,and you must show me\Neverything about you too!
+Dialogue: 0,0:16:28.13,0:16:31.39,Default,,0,0,0,,Help! Someone save us!
+Dialogue: 0,0:16:31.72,0:16:32.93,Default,,0,0,0,,I'm here!
+Dialogue: 0,0:16:32.93,0:16:35.89,Default,,0,0,0,,Is it true that Kicla is treating someone?
+Dialogue: 0,0:16:35.89,0:16:37.92,Default,,0,0,0,,Doctor, you came just in time.
+Dialogue: 0,0:16:40.37,0:16:42.02,Default,,0,0,0,,Muscle relaxant spore.
+Dialogue: 0,0:16:44.82,0:16:47.65,Default,,0,0,0,,I'm so sorry as a doctor at this hospital.
+Dialogue: 0,0:16:47.65,0:16:50.86,Default,,0,0,0,,Can I ask you to accept mediation?
+Dialogue: 0,0:16:50.86,0:16:53.16,Default,,0,0,0,,We won't sue you.\NRest assured.
+Dialogue: 0,0:16:53.45,0:16:57.87,Default,,0,0,0,,When her curiosity is satisfied,\Nshe is indeed a good child.
+Dialogue: 0,0:16:57.87,0:17:02.96,Default,,0,0,0,,I thought she would become more prudent\Nafter making a study tour.
+Dialogue: 0,0:17:02.96,0:17:04.92,Default,,0,0,0,,I-I'm sorry.
+Dialogue: 0,0:17:04.92,0:17:08.84,Default,,0,0,0,,We accidentally introduced her\Nto a creature full of mysteries.
+Dialogue: 0,0:17:08.84,0:17:10.68,Default,,0,0,0,,Don't sigh, old man.
+Dialogue: 0,0:17:10.68,0:17:12.76,Default,,0,0,0,,Compared to the boring feeling of fullness,
+Dialogue: 0,0:17:12.76,0:17:16.68,Default,,0,0,0,,growing hunger in life\Nis the most important thing.
+Dialogue: 0,0:17:16.68,0:17:18.76,Default,,0,0,0,,Mr. Immortal Bird.
+Dialogue: 0,0:17:18.76,0:17:22.23,Default,,0,0,0,,Although it's not nice\Nto say that after all this trouble,
+Dialogue: 0,0:17:22.23,0:17:26.15,Default,,0,0,0,,I really haven't seen my sister\Nthis energetic in a long time.
+Dialogue: 0,0:17:26.15,0:17:29.07,Default,,0,0,0,,Well, it's a good thing\Nto be keen on learning.
+Dialogue: 0,0:17:29.07,0:17:29.70,Default,,0,0,0,,In other words,
+Dialogue: 0,0:17:29.70,0:17:32.66,Default,,0,0,0,,she's going to be like this\Nuntil she loses interest in Phoenix.
+Dialogue: 0,0:17:32.66,0:17:37.08,Default,,0,0,0,,Okay, as an apology, you won't have\Nto pay for visits from now on!
+Dialogue: 0,0:17:39.08,0:17:42.21,Default,,0,0,0,,Then let me examine you again.
+Dialogue: 0,0:17:42.21,0:17:43.96,Default,,0,0,0,,Let me start with a basic question.
+Dialogue: 0,0:17:43.96,0:17:46.59,Default,,0,0,0,,Did you have a normal poop\Nafter eating something weird?
+Dialogue: 0,0:17:55.20,0:17:57.10,Default,,0,0,0,,He's changed back!
+Dialogue: 0,0:17:57.72,0:18:00.60,Default,,0,0,0,,Come to think of it,\NI haven't pooped since then.
+Dialogue: 0,0:18:00.60,0:18:03.10,Default,,0,0,0,,Even though I didn't\Nfigure it out until the end,
+Dialogue: 0,0:18:03.10,0:18:04.98,Default,,0,0,0,,it's good to have you back.
+Dialogue: 0,0:18:04.98,0:18:07.61,Default,,0,0,0,,Wait!
+Dialogue: 0,0:18:07.61,0:18:09.82,Default,,0,0,0,,Did you flush it?!
+Dialogue: 0,0:18:09.82,0:18:11.61,Default,,0,0,0,,Don't come out.
+Dialogue: 0,0:18:12.36,0:18:14.11,Default,,0,0,0,,Please take care of yourself.
+Dialogue: 0,0:18:14.49,0:18:17.62,Default,,0,0,0,,Well, it's a good thing\NPhinney isn't sick.
+Dialogue: 0,0:18:17.62,0:18:20.66,Default,,0,0,0,,Right, health is the most important thing.
+Dialogue: 0,0:18:20.66,0:18:22.12,Default,,0,0,0,,Exactly.
+Dialogue: 0,0:18:22.41,0:18:23.86,Default,,0,0,0,,- If I'm healthy,\N- Don't leave!
+Dialogue: 0,0:18:23.86,0:18:25.83,Default,,0,0,0,,- I don't need to go to the hospital.\N- Don't leave!
+Dialogue: 0,0:18:25.83,0:18:29.88,Default,,0,0,0,,She suddenly got excited again\Nwhen we were about to leave.
+Dialogue: 0,0:18:30.38,0:18:34.22,Default,,0,0,0,,But for some reason,\Nmy body seems to be getting heavy.
+Dialogue: 0,0:18:34.22,0:18:37.47,Default,,0,0,0,,Huh? Did you get sick right away?
+Dialogue: 0,0:18:37.47,0:18:41.14,Default,,0,0,0,,No, I don't think so.
+Dialogue: 0,0:18:41.14,0:18:45.02,Default,,0,0,0,,The number of people who were not\Nlooking well ended up increasing.
+Dialogue: 0,0:19:28.06,0:19:29.06,Default,,0,0,0,,I am Giriko.
+Dialogue: 0,0:19:29.06,0:19:30.27,Default,,0,0,0,,I am Luna.
+Dialogue: 0,0:19:30.27,0:19:33.66,Default,,0,0,0,,Next episode in The Family Circumstances\Nof the Imbalanced Witch...
+Dialogue: 0,0:19:33.66,0:19:35.70,Default,,0,0,0,,Viola is about to learn\Nabout her mom's past.
+Dialogue: 0,0:19:35.70,0:19:38.41,Default,,0,0,0,,Alyssa's secret is out after all.
+Dialogue: 0,0:19:38.41,0:19:40.45,Default,,0,0,0,,Mom's Great Secret.
+Dialogue: 0,0:19:40.45,0:19:42.49,Default,,0,0,0,,A Suspicious Person's Family Chaos.
+Dialogue: 0,0:19:42.49,0:19:43.91,Default,,0,0,0,,That guy is coming.
+Dialogue: 0,0:19:43.91,0:19:45.21,Default,,0,0,0,,He is coming.
+Dialogue: 0,0:20:08.40,0:20:11.48,Default,,0,0,0,,Irregular Fairy Tale Theatre.
+Dialogue: 0,0:20:11.82,0:20:13.23,Default,,0,0,0,,Aly Snow White.
+Dialogue: 0,0:20:13.90,0:20:15.86,Default,,0,0,0,,Once upon a time, in some place,
+Dialogue: 0,0:20:15.86,0:20:18.99,Default,,0,0,0,,there was a very beautiful queen.
+Dialogue: 0,0:20:21.30,0:20:22.49,Default,,0,0,0,,Mirror, mirror on the wall,
+Dialogue: 0,0:20:22.87,0:20:25.66,Default,,0,0,0,,who is the most beautiful person\Nin the world?
+Dialogue: 0,0:20:25.66,0:20:27.50,Default,,0,0,0,,My queen,
+Dialogue: 0,0:20:27.85,0:20:30.50,Default,,0,0,0,,that would be Aly Snow White.
+Dialogue: 0,0:20:32.25,0:20:33.25,Default,,0,0,0,,You're right!
+Dialogue: 0,0:20:34.92,0:20:39.76,Default,,0,0,0,,Golden Axe, Silver Axe,\NAnd Third "Oh, no!"
+Dialogue: 0,0:20:46.31,0:20:48.77,Default,,0,0,0,,Hi, lucky boy.
+Dialogue: 0,0:20:49.23,0:20:53.27,Default,,0,0,0,,Did you drop the golden axe,\Nthe silver axe,
+Dialogue: 0,0:20:53.27,0:20:56.78,Default,,0,0,0,,or this monster\Nwho calls itself the axe?
+Dialogue: 0,0:20:57.15,0:20:58.78,Default,,0,0,0,,I dropped a regular axe.
+Dialogue: 0,0:20:59.20,0:21:02.74,Default,,0,0,0,,Really? Are you sure?\NTake a closer look.
+Dialogue: 0,0:21:02.74,0:21:04.58,Default,,0,0,0,,How could I get this wrong?!
+Dialogue: 0,0:21:04.58,0:21:06.29,Default,,0,0,0,,Just give it back to me!
+Dialogue: 0,0:21:06.95,0:21:10.04,Default,,0,0,0,,Well, as a reward for your honesty,\NI'll give you all this.
+Dialogue: 0,0:21:10.04,0:21:10.98,Default,,0,0,0,,Goodbye.
+Dialogue: 0,0:21:11.50,0:21:12.58,Default,,0,0,0,,Hey!
+Dialogue: 0,0:21:12.58,0:21:15.30,Default,,0,0,0,,Don't leave me alone with this thing!
+Dialogue: 0,0:21:17.17,0:21:18.67,Default,,0,0,0,,Half-Orc And the Pea.
+Dialogue: 0,0:21:21.05,0:21:24.18,Default,,0,0,0,,Good. I'm going to sell the cow today.
+Dialogue: 0,0:21:24.72,0:21:27.03,Default,,0,0,0,,Hello, boy over there.
+Dialogue: 0,0:21:28.06,0:21:33.19,Default,,0,0,0,,Would you like to trade\Nthat cow for this pea?
+Dialogue: 0,0:21:33.50,0:21:36.27,Default,,0,0,0,,Instead of a cow,\Nwhat do you think of me?
+Dialogue: 0,0:21:36.27,0:21:38.69,Default,,0,0,0,,Aww, you're a good salesman.
+Dialogue: 0,0:21:40.49,0:21:42.20,Default,,0,0,0,,Muscle Fish Princess.
+Dialogue: 0,0:21:42.91,0:21:45.95,Default,,0,0,0,,You stab the prince in the heart\Nwith this knife,
+Dialogue: 0,0:21:45.95,0:21:49.70,Default,,0,0,0,,then you can turn back into a mermaid.
+Dialogue: 0,0:21:49.70,0:21:50.96,Default,,0,0,0,,Take it.
+Dialogue: 0,0:21:56.04,0:21:56.96,Default,,0,0,0,,Only with a bare hand?!
+Dialogue: 0,0:21:57.34,0:22:00.72,Default,,0,0,0,,I'm not down enough\Nto sell out the man I love.
+Dialogue: 0,0:22:01.08,0:22:02.63,Default,,0,0,0,,Amazing.
+Dialogue: 0,0:22:02.63,0:22:05.47,Default,,0,0,0,,Just from her look,\NI can tell what she wants to say.
+Dialogue: 0,0:22:05.76,0:22:07.81,Default,,0,0,0,,I heard your conversation.
+Dialogue: 0,0:22:07.81,0:22:09.10,Default,,0,0,0,,Prince!
+Dialogue: 0,0:22:09.10,0:22:11.94,Default,,0,0,0,,Come on, finish me off.
+Dialogue: 0,0:22:11.94,0:22:14.65,Default,,0,0,0,,Instead of letting the one\NI love turn into bubbles,
+Dialogue: 0,0:22:14.65,0:22:16.86,Default,,0,0,0,,I'd rather die foaming at the mouth.
+Dialogue: 0,0:22:16.86,0:22:20.24,Default,,0,0,0,,You might want to say something nice,\Nbut somehow it's getting on my nerves.
+Dialogue: 0,0:22:20.24,0:22:22.15,Default,,0,0,0,,Idiot!
+Dialogue: 0,0:22:22.15,0:22:24.82,Default,,0,0,0,,Don't say something like that!
+Dialogue: 0,0:22:24.82,0:22:26.99,Default,,0,0,0,,Do you understand your position?
+Dialogue: 0,0:22:27.37,0:22:28.74,Default,,0,0,0,,Muscle Fish Princess,
+Dialogue: 0,0:22:29.08,0:22:33.50,Default,,0,0,0,,No, you mean the world to me!
+Dialogue: 0,0:22:34.25,0:22:37.34,Default,,0,0,0,,Wait, don't fight!
+Dialogue: 0,0:22:37.34,0:22:39.00,Default,,0,0,0,,By the way,
+Dialogue: 0,0:22:39.50,0:22:42.13,Default,,0,0,0,,don't you guys talk and love each other?
+Dialogue: 0,0:22:42.63,0:22:44.63,Default,,0,0,0,,Aly Hood.
+Dialogue: 0,0:22:45.39,0:22:47.47,Default,,0,0,0,,Once upon a time, in some place,
+Dialogue: 0,0:22:47.47,0:22:50.43,Default,,0,0,0,,there was a girl named Ali Hood.
+Dialogue: 0,0:22:50.43,0:22:51.18,Default,,0,0,0,,One day,
+Dialogue: 0,0:22:51.18,0:22:55.65,Default,,0,0,0,,Aly Hood helped her mom to deliver\Nsomething to her grandma.
+Dialogue: 0,0:22:55.65,0:22:57.40,Default,,0,0,0,,Is it really okay?
+Dialogue: 0,0:22:57.40,0:22:59.90,Default,,0,0,0,,Is it really okay for me to play\Nsuch an important role?
+Dialogue: 0,0:23:02.99,0:23:04.78,Default,,0,0,0,,Thanks to the hunter,
+Dialogue: 0,0:23:04.78,0:23:07.32,Default,,0,0,0,,the peace of the forest is maintained.
+Dialogue: 0,0:23:08.66,0:23:10.79,Default,,0,0,0,,Aly Hood TAKE2
+Dialogue: 0,0:23:11.70,0:23:13.71,Default,,0,0,0,,Once upon a time, in some place,
+Dialogue: 0,0:23:13.71,0:23:16.92,Default,,0,0,0,,there was a girl named Aly Hood.
+Dialogue: 0,0:23:16.92,0:23:21.80,Default,,0,0,0,,One day, Aly Hood helped her mom\Nto deliver something to her grandma.
+Dialogue: 0,0:23:21.80,0:23:23.63,Default,,0,0,0,,I thought about it.
+Dialogue: 0,0:23:23.63,0:23:27.30,Default,,0,0,0,,The role of saving her from danger\Nwill definitely be much more important!
+Dialogue: 0,0:23:31.56,0:23:33.98,Default,,0,0,0,,Facing the overwhelming\Npower of the beast,
+Dialogue: 0,0:23:33.98,0:23:37.06,Default,,0,0,0,,the hunter was completely helpless.
+Dialogue: 0,0:23:37.56,0:23:39.98,Default,,0,0,0,,End of the story.

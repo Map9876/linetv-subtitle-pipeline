@@ -1,0 +1,507 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 1080
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.19,0:00:11.28,tanda-5,signs,0,0,0,,{\fs70\bord3\fad(300,0)\b1\c&HF1FBF8&\3c&HA4AF5C&\pos(1504,673.333)\frz13.4}Bus 1 Hari
+Dialogue: 0,0:00:08.52,0:00:11.28,tanda-5,signs,0,0,0,,{\fs80\bord3\c&HCCFFFF&\b1\3c&H7342AA&\pos(1615.867,88)}Panduan Wisata
+Dialogue: 0,0:00:08.52,0:00:11.28,tanda-5,signs,0,0,0,,{\fs70\bord4\c&H6D29A7&\b1\3c&HF6F7F7&\pos(1576,469.333)}Hari 2: Aktivitas Grup
+Dialogue: 0,0:00:24.79,0:00:27.67,tanda-5,signs,0,0,0,,{\fs65\bord3\c&H41FFBD&\b1\3c&HF16213&\pos(1027,406.667)}Dia
+Dialogue: 0,0:01:08.33,0:01:13.97,tanda-5,signs,0,0,0,,{\fs80\bord3\c&HBB85F0&\b1\3c&H66006F&\pos(1370,45)}Dia
+Dialogue: 0,0:01:16.97,0:01:17.97,tanda-5,signs,0,0,0,,{\fad(0,480)\fs90\bord4\c&HC9FDF9&\b1\3c&HA1A51B&\pos(363.6,446.8)}Menampiknya
+Dialogue: 0,0:01:19.14,0:01:20.97,tanda-5,signs,0,0,0,,{\fad(240,0)\fs80\bord4\c&HAF42EF&\b1\3c&HFFFFFF&\pos(254,370)}Tapi aku selamat...
+Dialogue: 0,0:01:33.40,0:01:38.20,tanda-5,signs,0,0,0,,{\fs100\bord0\c&H000000&\3c&H400177&\b1\pos(935.999,326.001)}You and I are Polar Opposites
+Dialogue: 0,0:02:54.02,0:02:56.28,tanda-5,signs,0,0,0,,{\fs75\bord7\c&H709D9F&\b1\3c&H8ACFF6&\pos(957.333,910)}Batu Ramalan Cinta
+Dialogue: 0,0:02:54.02,0:02:56.28,tanda-5,signs,0,0,0,,{\fs75\bord3\c&H709D9F&\b1\3c&H154071&\pos(957.333,910)}Batu Ramalan Cinta
+Dialogue: 0,0:04:09.60,0:04:21.74,tanda-5,signs,0,0,0,,{\fs75\bord3\c&HA200E4&\b1\3c&HF8F6F4&\move(1783.444,375,2151.923,375,24,12120)}Ramai
+Dialogue: 0,0:04:09.60,0:04:21.74,tanda-5,signs,0,0,0,,{\fs70\bord3\c&H8FBE10&\b1\3c&HF9F8F4&\move(1743.444,595,2111.923,595,24,12120)}Ramai
+Dialogue: 0,0:04:09.60,0:04:21.74,tanda-5,signs,0,0,0,,{\fs75\bord3.5\c&H86FFF9&\b1\3c&HA50068&\move(1328.444,75,1696.923,75,24,12120)}Tertawa
+Dialogue: 0,0:04:09.60,0:04:21.74,tanda-6,signs,0,0,0,,{\fs70\bord3\c&H8735EB&\b1\3c&HF1F2F4&\move(898.444,230,1266.923,230,24,12120)}Bising
+Dialogue: 0,0:04:09.60,0:04:21.74,tanda-4,signs,0,0,0,,{\fs80\bord3\c&H73FFC8&\b1\3c&H8FC014&\move(508.444,70,876.923,70,24,12120)}Tertawa
+Dialogue: 0,0:04:09.60,0:04:21.74,tanda-5,signs,0,0,0,,{\fs70\bord3\c&H8735EB&\b1\3c&HF1F2F4&\move(58.444,270,426.923,270,24,12120)}Bising
+Dialogue: 0,0:04:09.60,0:04:21.74,tanda-4,signs,0,0,0,,{\fs80\bord3\c&H9E0061&\b1\3c&HF1F2F4&\move(-192,120.462,200.923,120.462,24,12120)}Ramai
+Dialogue: 0,0:04:37.88,0:04:38.88,tanda-5,signs,0,0,0,,{\fs85\bord3\c&HEFEDF2&\b1\3c&H3143D8&\pos(966,794)}Cinta
+Dialogue: 0,0:05:01.53,0:05:03.53,tanda-5,signs,0,0,0,,{\fs85\bord3\c&H83EDFC&\b1\3c&H323BF0&\pos(558.182,206.727)}Hehe
+Dialogue: 0,0:05:10.16,0:05:13.16,tanda-5,signs,0,0,0,,{\fs75\bord3\c&H2681F2&\b1\3c&HEFF5FE&\pos(740,990)}Menarik peruntungan
+Dialogue: 0,0:05:26.84,0:05:28.84,tanda-5,signs,0,0,0,,{\fs80\bord0\c&HF8F5F6&\b1\3c&H3143D8&\frz16.3\pos(589.79,176.457)}Yamada, Nisshi, Hon
+Dialogue: 0,0:06:01.25,0:06:03.38,tanda-6,signs,0,0,0,,{\fs78\bord3\c&H5A09E6&\b1\3c&HEFF1FD&\pos(1285,114.933)}Bagus sekali, Nisshi
+Dialogue: 0,0:06:05.01,0:06:13.26,tanda-4,signs,0,0,0,,{\fs65\bord3\c&H414141&\b1\3c&HFFFFFF&\frz16.3\move(777.334,634.667,777.334,1142.667,21,8238)}Foto sebelumnya
+Dialogue: 0,0:06:05.01,0:06:12.51,tanda-5,signs,0,0,0,,{\fs75\bord3.5\c&H59FFFB&\b1\3c&H4F2DEB&\frz17.2\move(978.667,704,978.667,1156,21,7487)}Terima kasih
+Dialogue: 0,0:06:23.77,0:06:26.28,tanda-5,signs,0,0,0,,{\fs70\bord3\c&HFDFCF8&\b1\3c&HD1B06F&\pos(960,295)}Pesan belum dibaca
+Dialogue: 0,0:06:23.77,0:06:26.28,tanda-4,signs,0,0,0,,{\fs75\bord3\c&H3F3F3F&\b1\3c&HFFFFFF&\pos(520,680)}Bisakah kau keluar sekarang?
+Dialogue: 0,0:06:45.42,0:06:48.42,tanda-4,signs,0,0,0,,{\fs75\bord0\c&H403D3F&\b1\3c&HEFF1FD&\pos(672,746)}Aku di lobi dengan banyak kursi.
+Dialogue: 0,0:07:20.96,0:07:22.08,tanda-5,signs,0,0,0,,{\frz338.1\fs60\bord3\fad(300,0)\c&HBBB6B7&\3c&H3E393A&\pos(985.333,733.667)}Tambahkan Teman
+Dialogue: 0,0:07:28.13,0:07:29.47,tanda-5,signs,0,0,0,,{\fs90\fad(400,0)\frz20.27\bord4\c&HE6E5BF&\b1\3c&HC59A61&\pos(229.371,173.4)}Ketahuan...
+Dialogue: 0,0:08:53.17,0:08:54.55,tanda-5,signs,0,0,0,,{\fs80\bord3\c&HAF9B1A&\b1\3c&HF4F3F0&\frz17.48\pos(345.429,500.857)}Tambahkan\NTeman
+Dialogue: 0,0:08:54.80,0:08:57.18,tanda-5,signs,0,0,0,,{\fs66\fad(150,0)\bord0\c&H3D3D3D&\b1\3c&HFFFFFF&\frz16.41\pos(1015.714,451.143)}Taira: Sudah hampir giliran kita mandi.
+Dialogue: 0,0:09:30.96,0:09:36.97,tanda-5,signs,0,0,0,,{\fs85\bord3\fad(360,0)\c&H9A1A58&\b1\3c&HFDEAF1&\pos(1440,548)\frz343.6}Benarkah?
+Dialogue: 0,0:09:31.84,0:09:36.97,tanda-5,signs,0,0,0,,{\fs80\fad(450,0)\bord3\c&H9A1A58&\b1\3c&HFDEAF1&\frz17.22\pos(362,838)}Boleh kuanggap serius?
+Dialogue: 0,0:09:32.71,0:09:36.97,tanda-5,signs,0,0,0,,{\fs80\fad(450,0)\bord3\c&H9A1A58&\b1\3c&HFDEAF1&\frz335.9\pos(1774.4,381.333)}Kenapa\Nharus aku?
+Dialogue: 0,0:09:52.65,0:09:58.03,tanda-5,signs,0,0,0,,{\fs85\bord3.5\c&HCDFCF9&\b1\3c&H9F58EC&\frz25.17\pos(434.8,501.6)}Fiuh
+Dialogue: 0,0:09:52.65,0:09:58.03,tanda-5,signs,0,0,0,,{\fs80\bord3\c&HB06D0B&\b1\3c&HF9E9D0&\pos(1464.533,354)\frz340.6}Sementara itu,\Ndi tempat lain
+Dialogue: 0,0:10:29.69,0:10:32.31,tanda-5,signs,0,0,0,,{\fs80\bord3\c&HCBFFFC&\b1\3c&H65459D&\pos(1598,108)\frz336.2}Panduan Wisata
+Dialogue: 0,0:10:29.69,0:10:32.31,tanda-5,signs,0,0,0,,{\fs75\bord3\c&H6A29A4&\b1\3c&HECFFFF&\pos(1466,405.333)\frz336.2}Hari 3: Aktivitas Kelas
+Dialogue: 0,0:11:15.57,0:11:19.61,tanda-4,signs,0,0,0,,{\fad(450,0)\fs75\bord3\c&H7A2147&\b1\3c&HFFCBEF&\frz347.6\move(1471.333,475.199,1423.2,446.4,22,4026)}Azuma tahu\Ndiriku yang lama.
+Dialogue: 0,0:11:16.11,0:11:19.61,tanda-4,signs,0,0,0,,{\fad(450,0)\fs75\bord3\c&H7A2147&\b1\3c&HFFCBEF&\move(742.667,145.6,745.6,145.6,24,3486)}Aku biasa terpuruk.
+Dialogue: 0,0:11:16.61,0:11:19.61,tanda-4,signs,0,0,0,,{\fad(450,0)\fs75\bord3\c&H7A2147&\b1\3c&HFFCBEF&\move(542,819.2,540.4,763.2,24,2986)}Aku tak mau dia berpikir\NAku mencoba bersikap keren.
+Dialogue: 0,0:11:40.88,0:11:45.64,tanda-5,signs,0,0,0,,{\fad(120,0)\fs85\bord4\c&H055A87&\b1\3c&HCCF5F8&\pos(944,117.333)}Menatap
+Dialogue: 0,0:12:28.06,0:12:33.14,tanda-5,signs,0,0,0,,{\fs80\bord3\c&H8C18E6&\b1\3c&HEED5F7&\pos(890,830)}Mengurus Permainan Bus
+Dialogue: 0,0:12:42.44,0:12:46.57,tanda-5,signs,0,0,0,,{\fad(700,0)\fs85\bord8\c&HC08FDE&\b1\3c&HEAE5E0&\pos(654.667,669)}Tani
+Dialogue: 0,0:12:42.44,0:12:46.57,tanda-5,signs,0,0,0,,{\fad(700,0)\fs85\bord4\c&HC08FDE&\b1\3c&H59007D&\pos(654.667,669)}Tani
+Dialogue: 0,0:12:42.44,0:12:46.57,tanda-5,signs,0,0,0,,{\fad(700,0)\fs85\bord4\b1\c&H59007C&\3c&HEBE8DF&\pos(840,669)}Terpuruk
+Dialogue: 0,0:12:52.83,0:12:58.21,5-normal,,0,0,0,,{\move(-263,716,1240,716,25,3654)\fs80\b1\bord4\c&HFFFDF9&\3c&H9C5E50&\fad(0,276)}Suzuki\NMengatur Permainan
+Dialogue: 0,0:12:52.83,0:12:58.21,5-normal,,0,0,0,,{\move(201,702,1704,702,25,3654)\fs80\b1\bord4\c&HFFFDF9&\3c&H9C5E50&\fad(0,276)}Tani\NPindah Kursi
+Dialogue: 0,0:12:52.83,0:12:58.21,5-normal,,0,0,0,,{\move(657,715,2160,715,25,3654)\fs80\b1\bord4\c&HFFFDF9&\3c&H9C5E50&\fad(0,276)}Yamada\NMengatur Permainan
+Comment: 0,0:12:52.83,0:12:56.08,tanda-5,signs,0,0,0,,{\fad(0,210)\fs80\bord4\c&HF5F5F5&\b1\3c&H94594C&\move(647.714,700,2154,700,25,3696)}Yamada\NMengatur Permainan
+Comment: 0,0:12:52.83,0:12:58.13,tanda-5,signs,0,0,0,,{\fad(0,210)\fs80\bord4\c&HF5F5F5&\b1\3c&H94594C&\move(193.714,700,1700,700,25,3696)}Tani\NPindah Kursi
+Comment: 0,0:12:55.83,0:12:58.21,tanda-5,signs,0,0,0,,{\fad(200,210)\fs80\bord4\c&HF5F5F5&\b1\3c&H94594C&\pos(1247.6,706.4)}Suzuki\NMengatur Permainan
+Dialogue: 0,0:13:17.48,0:13:19.23,tanda-5,signs,0,0,0,,{\fs80\bord3\c&HCC3372&\b1\3c&HF8C9D3&\pos(390,292)}Permen Karet Rolet Rusia
+Dialogue: 0,0:13:48.97,0:13:51.47,tanda-5,signs,0,0,0,,{\fs70\bord3\c&H942BE6&\b1\3c&HE6FDFE&\pos(1042.889,55.333)}Merpati
+Dialogue: 0,0:14:42.69,0:14:44.40,tanda-5,signs,0,0,0,,{\fs80\bord3\fad(150,0)\c&H383838&\b1\3c&HFFFFFF&\pos(375,995.333)}Dia baca di internet
+Dialogue: 0,0:14:45.36,0:14:48.78,tanda-5,signs,0,0,0,,{\fad(700,0)\fs85\bord4\c&H6F1157&\b1\3c&HF4F1F2&\pos(930.666,314)}Astaga
+Dialogue: 0,0:16:50.90,0:16:58.41,tanda-5,signs,0,0,0,,{\fs75\bord3\c&H4C5E81&\b1\3c&HDAFCFB&\frz336.2\pos(1400.667,365.333)}Sementara itu,{\c&H4D5C81&}\Ndi tempat lain 2
+Dialogue: 0,0:16:51.03,0:16:58.41,tanda-5,signs,0,0,0,,{\fs66\fad(150,0)\bord3\c&H9930EC&\b1\3c&HFAF6FB&\pos(563.81,670.763)}Jantung\Nberdebar
+Dialogue: 0,0:16:54.66,0:16:58.41,tanda-5,signs,0,0,0,,{\fs70\bord3\c&H7100AF&\b1\3c&HF2E5FE&\pos(394,247.2)}Masih gugup
+Dialogue: 0,0:16:56.03,0:16:58.41,tanda-5,signs,0,0,0,,{\fs70\bord3\c&HAA8F17&\b1\3c&HFBFDE1&\pos(1483.334,950)}Sudah pulih\Nsejak lama
+Dialogue: 0,0:17:00.95,0:17:03.79,tanda-5,signs,0,0,0,,{\fs85\bord3\fad(150,0)\c&HCCFFFE&\b1\3c&H62419E&\pos(460,78)}Panduan Wisata
+Dialogue: 0,0:17:00.91,0:17:03.79,tanda-5,signs,0,0,0,,{\fs75\fad(150,0)\bord4\c&H7030A9&\b1\3c&HF7F5F8&\pos(387.697,477.515)}Hari Terakhir: Waktu Bebas
+Dialogue: 0,0:20:07.64,0:20:09.02,tanda-5,signs,0,0,0,,{\fs85\bord3.5\c&HCFB1F4&\b1\3c&H670A94&\move(612.095,161.143,593,144,25,1359)\frz29.55}Penghargaan\NCemas Tahunan
+Dialogue: 0,0:20:44.47,0:20:46.68,tanda-5,signs,0,0,0,,{\fad(180,0)\fs80\bord3\c&H54D112&\b1\3c&HE2F9E9&\pos(525.333,597.333)\frz23.17}Panggilan\Nakrab
+Dialogue: 0,0:21:34.73,0:21:38.61,tanda-5,signs,0,0,0,,{\fs85\bord3\c&HE85763&\b1\3c&HF8D5CF&\pos(1532,620)}Sekelompok anjing
+Dialogue: 0,0:21:35.85,0:21:38.61,tanda-5,signs,0,0,0,,{\fs80\bord3\c&H88A80C&\b1\3c&HB3FFC2&\pos(298,590)}Sapaan ramah
+Dialogue: 0,0:21:39.15,0:21:41.11,tanda-5,signs,0,0,0,,{\fad(900,0)\fs85\bord3.5\c&H76C510&\b1\3c&HF5F6F5&\pos(1492,91.334)}Menatap...
+Dialogue: 0,0:21:50.91,0:21:54.87,tanda-5,signs,0,0,0,,{\fad(900,0)\fs80\bord3\c&H85DC13&\b1\3c&HF0FFF6&\pos(1368.667,47.333)}Aku tak percaya kau memakai itu...
+Dialogue: 0,0:22:19.35,0:22:22.02,tanda-5,signs,0,0,0,,{\fs85\bord4\fad(1500,0)\c&HC093F1&\3c&H0D0A0D&\b1\pos(1392,827.2)}Sampai{\c&H77F2F0&} jumpa{\c&HBFE477&} episode{\c&HBA90F1&} berikutnya...
+Dialogue: 10,0:00:06.65,0:00:11.23,dialog,,0,0,0,,Wisata Kelulusan Hari 2: Aktivitas Grup.
+Dialogue: 10,0:00:12.57,0:00:15.32,dialog,,0,0,0,,Daun musim gugur\Ndan tamannya sungguh indah.
+Dialogue: 10,0:00:15.74,0:00:17.49,dialog,,0,0,0,,Daun musim gugur memang indah,
+Dialogue: 10,0:00:17.91,0:00:19.74,dialog,,0,0,0,,tapi waktu kita enggak pernah pas.
+Dialogue: 10,0:00:19.82,0:00:21.54,dialog,,0,0,0,,Apa maksudmu?
+Dialogue: 10,0:00:21.62,0:00:23.16,dialog,,0,0,0,,Kau pura-pura enggak tahu?
+Dialogue: 10,0:00:23.70,0:00:24.75,dialog,,0,0,0,,Bukankah kau pergi
+Dialogue: 10,0:00:24.83,0:00:26.13,dialog,,0,0,0,,ke tempat yang sama dengannya?
+Dialogue: 10,0:00:26.16,0:00:27.75,dialog,,0,0,0,,Enggak, begini…
+Dialogue: 10,0:00:27.83,0:00:31.09,dialog,,0,0,0,,Aku hanya berharap\Nkita kebetulan bertemu.
+Dialogue: 10,0:00:31.71,0:00:35.42,dialog,,0,0,0,,Aku sudah senang\Nbisa mengambil foto yang bagus.
+Dialogue: 10,0:00:35.92,0:00:38.64,dialog,,0,0,0,,Sejujurnya, aku sempat berharap…
+Dialogue: 10,0:00:39.85,0:00:43.27,dialog,,0,0,0,,Jangan cuma berharap pada kebetulan.
+Dialogue: 10,0:00:43.35,0:00:45.98,dialog,,0,0,0,,Kenapa kalian enggak\Nmembuat rencana bertemu?
+Dialogue: 10,0:00:47.48,0:00:50.15,dialog,,0,0,0,,Berduaan di luar sekolah?
+Dialogue: 10,0:00:50.98,0:00:52.60,dialog,,0,0,0,,Aku enggak mungkin berani melakukannya.
+Dialogue: 10,0:00:53.48,0:00:57.78,dialog,,0,0,0,,Tapi aku enggak tega\Nmeninggalkanmu sendirian.
+Dialogue: 10,0:00:59.07,0:01:02.70,dialog,,0,0,0,,Apa? Itu alasanmu? Yang benar saja?
+Dialogue: 10,0:01:03.54,0:01:06.54,dialog,,0,0,0,,Maafkan aku. Aku membuat alasan konyol.
+Dialogue: 10,0:01:06.62,0:01:07.91,dialog,,0,0,0,,Baiklah, aku memaafkanmu.
+Dialogue: 10,0:01:08.42,0:01:11.38,dialog,,0,0,0,,Aku benci orang yang berbohong\Ndemi menyembunyikan perasaannya.
+Dialogue: 10,0:01:11.46,0:01:13.80,dialog,,0,0,0,,Maafkan aku.
+Dialogue: 10,0:01:14.17,0:01:16.80,dialog,,0,0,0,,Apa yang kalian bicarakan?
+Dialogue: 10,0:01:16.88,0:01:18.13,dialog,,0,0,0,,Bukan apa-apa.
+Dialogue: 10,0:01:18.76,0:01:19.59,dialog,,0,0,0,,Dia berbohong.
+Dialogue: 10,0:02:56.59,0:02:58.80,dialog,,0,0,0,,Batu ini membawa\Nkeberuntungan cinta!
+Dialogue: 10,0:02:58.88,0:02:59.88,dialog,,0,0,0,,Luar biasa.
+Dialogue: 10,0:02:59.97,0:03:03.64,dialog,,0,0,0,,Jika kau berjalan ke arah batu itu\Ndengan mata terpejam,
+Dialogue: 10,0:03:03.72,0:03:05.68,dialog,,0,0,0,,harapan cintamu akan terwujud.
+Dialogue: 10,0:03:07.56,0:03:09.77,dialog,,0,0,0,,Meski begitu, rasanya tetap memalukan.
+Dialogue: 10,0:03:09.85,0:03:11.39,dialog,,0,0,0,,Aku! Biar aku saja!
+Dialogue: 10,0:03:17.07,0:03:18.73,dialog,,0,0,0,,Kau pasti bisa, Yamada!
+Dialogue: 10,0:03:18.82,0:03:20.40,dialog,,0,0,0,,Ayo!
+Dialogue: 10,0:03:20.49,0:03:21.57,dialog,,0,0,0,,Yamada-man!
+Dialogue: 10,0:03:21.65,0:03:22.90,dialog,,0,0,0,,Yamada berhasil melakukannya.
+Dialogue: 10,0:03:23.36,0:03:24.41,dialog,,0,0,0,,Kanan!
+Dialogue: 10,0:03:24.49,0:03:25.49,dialog,,0,0,0,,Kiri!
+Dialogue: 10,0:03:25.57,0:03:26.41,dialog,,0,0,0,,Kiri, kanan!
+Dialogue: 10,0:03:26.49,0:03:27.49,dialog,,0,0,0,,Ke arah mana?
+Dialogue: 10,0:03:29.12,0:03:31.25,dialog,,0,0,0,,Perjuangan yang bagus!
+Dialogue: 10,0:03:31.33,0:03:33.00,dialog,,0,0,0,,Aku senang kau menemukan cintamu.
+Dialogue: 10,0:03:33.62,0:03:34.88,dialog,,0,0,0,,Morimo!
+Dialogue: 10,0:03:34.96,0:03:37.25,dialog,,0,0,0,,Sedang apa kau? Jangan halangi aku!
+Dialogue: 10,0:03:37.34,0:03:38.30,dialog,,0,0,0,,Enggak mau!
+Dialogue: 10,0:03:38.38,0:03:42.13,dialog,,0,0,0,,Badanku lebih besar dari batu ini,\Nberkatnya pasti jauh lebih kuat.
+Dialogue: 10,0:03:42.22,0:03:43.63,dialog,,0,0,0,,Logika aneh macam apa itu?
+Dialogue: 10,0:03:49.64,0:03:51.68,dialog,,0,0,0,,Banyak orang memakai\Nseragam sekolah kita di sini.
+Dialogue: 10,0:03:53.35,0:03:54.90,dialog,,0,0,0,,Apa itu Kelas 7?
+Dialogue: 10,0:03:55.90,0:03:57.06,dialog,,0,0,0,,Sapa saja dia.
+Dialogue: 10,0:03:57.81,0:04:00.36,dialog,,0,0,0,,Tapi dia sedang bersama teman-temannya.
+Dialogue: 10,0:04:00.44,0:04:02.53,dialog,,0,0,0,,Aku mungkin mengganggu obrolan mereka.
+Dialogue: 10,0:04:03.53,0:04:07.03,dialog,,0,0,0,,Jika kau pikir begitu, lupakan saja.
+Dialogue: 10,0:04:07.53,0:04:09.45,dialog,,0,0,0,,Ayo, lihat ke sini.
+Dialogue: 10,0:04:09.87,0:04:11.20,dialog,,0,0,0,,Hei, Tani, tersenyumlah.
+Dialogue: 10,0:04:11.29,0:04:13.37,dialog,,0,0,0,,Wajah macam apa itu di depan kamera?
+Dialogue: 10,0:04:13.46,0:04:15.67,dialog,,0,0,0,,Ayo, lihat kamera dan tersenyumlah.
+Dialogue: 10,0:04:15.75,0:04:16.79,dialog,,0,0,0,,Apa ini studio foto anak?
+Dialogue: 10,0:04:16.88,0:04:18.79,dialog,,0,0,0,,Suzuki, wajahmu kaku sekali.
+Dialogue: 10,0:04:18.88,0:04:20.46,dialog,,0,0,0,,Suzuki, wajahmu aneh.
+Dialogue: 10,0:04:20.55,0:04:21.71,dialog,,0,0,0,,Wajahku aneh?
+Dialogue: 10,0:04:22.13,0:04:23.42,dialog,,0,0,0,,Cepat potret.
+Dialogue: 10,0:04:24.26,0:04:25.63,dialog,,0,0,0,,Ternyata kau memotretnya.
+Dialogue: 10,0:04:26.09,0:04:27.30,dialog,,0,0,0,,Ini lumayan bagus.
+Dialogue: 10,0:04:28.05,0:04:31.81,dialog,,0,0,0,,Wisata kelulusan dengan pacar\Nterdengar menyenangkan.
+Dialogue: 10,0:04:33.81,0:04:37.44,dialog,,0,0,0,,Kalaupun punya pacar,\Naku takkan seterbuka itu.
+Dialogue: 10,0:04:39.19,0:04:40.52,dialog,,0,0,0,,Aku baru saja membeli jimat.
+Dialogue: 10,0:04:40.61,0:04:42.53,dialog,,0,0,0,,Aku menantikan masa depanku.
+Dialogue: 10,0:04:42.61,0:04:44.95,dialog,,0,0,0,,Licik sekali.\NKau kemari hanya untuk menggangguku.
+Dialogue: 10,0:04:45.32,0:04:47.82,dialog,,0,0,0,,Aku juga ingin mendapat berkat.
+Dialogue: 10,0:04:47.91,0:04:49.32,dialog,,0,0,0,,Yamada.
+Dialogue: 10,0:04:54.54,0:04:56.87,dialog,,0,0,0,,Maaf kalau mendadak.
+Dialogue: 10,0:04:56.96,0:04:58.50,dialog,,0,0,0,,Aku kebetulan melihatmu.
+Dialogue: 10,0:05:03.92,0:05:07.72,dialog,,0,0,0,,Aku hanya ingin mengobrol denganmu.
+Dialogue: 10,0:05:11.56,0:05:12.72,dialog - atas,,0,0,0,,Ada apa?
+Dialogue: 10,0:05:13.43,0:05:14.85,dialog,,0,0,0,,Itu Nishi!
+Dialogue: 10,0:05:14.93,0:05:16.35,dialog,,0,0,0,,Mari kita berfoto bersama.
+Dialogue: 10,0:05:19.27,0:05:21.06,dialog,,0,0,0,,Pemandangannya sangat indah.
+Dialogue: 10,0:05:21.15,0:05:22.65,dialog,,0,0,0,,Kenapa mendadak begini?
+Dialogue: 10,0:05:29.16,0:05:31.58,dialog,,0,0,0,,Yamada mengirim foto yang baru diambil.
+Dialogue: 10,0:05:32.58,0:05:35.50,dialog,,0,0,0,,Ada banyak pasangan enggak terduga\Ndi foto-foto ini.
+Dialogue: 10,0:05:35.58,0:05:36.91,dialog,,0,0,0,,Kau benar.
+Dialogue: 10,0:05:37.29,0:05:39.33,dialog,,0,0,0,,Jika bukan\Nkarena wisata kelulusan,
+Dialogue: 10,0:05:39.42,0:05:40.92,dialog,,0,0,0,,kita takkan pernah berfoto bersama.
+Dialogue: 10,0:05:46.05,0:05:47.51,dialog,,0,0,0,,Sejujurnya, ini kesempatan langka.
+Dialogue: 10,0:05:47.59,0:05:49.29,dialog,,0,0,0,,Kenapa kalian berdua enggak berfoto saja?
+Dialogue: 10,0:05:50.30,0:05:52.39,dialog,,0,0,0,,Boleh aku berfoto denganmu?
+Dialogue: 10,0:05:54.51,0:05:57.02,dialog,,0,0,0,,Aku enggak bisa, terlalu banyak orang.
+Dialogue: 10,0:05:57.39,0:06:01.23,dialog,,0,0,0,,Mengajaknya bicara saja\Nsudah menguras seluruh tenagaku.
+Dialogue: 10,0:06:01.31,0:06:03.64,dialog,,0,0,0,,Kau sudah berusaha sangat keras.
+Dialogue: 10,0:06:04.02,0:06:06.32,dialog - atas,,0,0,0,,Omong-omong, Yamada itu bodoh.
+Dialogue: 10,0:06:06.40,0:06:07.75,dialog - atas,,0,0,0,,Jangan tambahkan aku ke grup obrolan.
+Dialogue: 10,0:06:07.78,0:06:09.95,dialog - atas,,0,0,0,,Kenapa dia enggak mengirimnya ke Nishi?
+Dialogue: 10,0:06:10.03,0:06:11.13,dialog - atas,,0,0,0,,Bodohnya. Dia enggak tahu apa-apa.
+Dialogue: 10,0:06:11.16,0:06:13.24,dialog - atas,,0,0,0,,Bukankah ini kesempatan bagus\Nuntuk menghubunginya?
+Dialogue: 10,0:06:14.99,0:06:16.04,dialog,,0,0,0,,Ada pesan baru.
+Dialogue: 10,0:06:16.12,0:06:17.79,dialog,,0,0,0,,Apa itu foto?
+Dialogue: 10,0:06:22.54,0:06:23.71,dialog,,0,0,0,,Foto apa itu?
+Dialogue: 10,0:06:27.34,0:06:29.51,dialog,,0,0,0,,Apa pesan ini untukku?
+Dialogue: 10,0:06:29.59,0:06:31.72,dialog,,0,0,0,,Apa? Pukul berapa ini?
+Dialogue: 10,0:06:31.80,0:06:33.09,dialog,,0,0,0,,Apa yang harus kulakukan?
+Dialogue: 10,0:06:35.26,0:06:36.52,dialog,,0,0,0,,Nishi, temuilah dia!
+Dialogue: 10,0:06:36.85,0:06:39.27,dialog,,0,0,0,,Tapi aku enggak tega meninggalkanmu\Nsendirian di kamar.
+Dialogue: 10,0:06:39.35,0:06:42.48,dialog,,0,0,0,,Ada siaran langsung yang ingin kutonton,\Njadi enggak masalah.
+Dialogue: 10,0:06:42.56,0:06:43.73,dialog,,0,0,0,,Yang benar saja.
+Dialogue: 10,0:06:44.73,0:06:45.57,dialog - atas,,0,0,0,,Hei,
+Dialogue: 10,0:06:45.65,0:06:47.52,dialog - atas,,0,0,0,,tunggu aku!
+Dialogue: 10,0:06:48.90,0:06:52.41,dialog,,0,0,0,,Ternyata lebih banyak orang berkeliaran\Ndaripada dugaanku.
+Dialogue: 10,0:06:53.66,0:06:55.78,dialog,,0,0,0,,- Itu Yamada.\N- Hei, Yamada!
+Dialogue: 10,0:06:56.45,0:06:57.29,dialog,,0,0,0,,- Ada\N- Hai.
+Dialogue: 10,0:06:57.37,0:06:58.88,dialog,,0,0,0,,- beberapa gadis yang enggak kukenal.\N- Hai.
+Dialogue: 10,0:06:58.91,0:07:00.08,dialog,,0,0,0,,Semua berjalan lancar?
+Dialogue: 10,0:07:00.16,0:07:01.33,dialog,,0,0,0,,- Ya.\N- Apa?
+Dialogue: 10,0:07:01.41,0:07:05.54,dialog,,0,0,0,,Jangan-jangan dia enggak\Nhanya meneleponku?
+Dialogue: 10,0:07:05.92,0:07:06.75,dialog,,0,0,0,,Dah.
+Dialogue: 10,0:07:06.84,0:07:08.38,dialog,,0,0,0,,- Mereka pergi.\N- Dah.
+Dialogue: 10,0:07:08.46,0:07:09.56,dialog,,0,0,0,,- Saat kupikirkan itu,\N- Hai.
+Dialogue: 10,0:07:09.59,0:07:10.92,dialog,,0,0,0,,ada orang lain lagi yang datang.
+Dialogue: 10,0:07:11.01,0:07:14.09,dialog,,0,0,0,,Mereka saling menyapa dengan gaya\Nyang hanya ada di luar negeri.
+Dialogue: 10,0:07:14.18,0:07:18.56,dialog,,0,0,0,,Kalau dipikir-pikir, Yamada\Nsepertinya sering bergaul dengan gadis.
+Dialogue: 10,0:07:19.18,0:07:20.31,dialog,,0,0,0,,Aneh.
+Dialogue: 10,0:07:21.02,0:07:22.18,dialog,,0,0,0,,Aku merasa…
+Dialogue: 10,0:07:22.31,0:07:25.23,dialog,,0,0,0,,Selama ini, aku selalu menganggap\Nsikap Yamada kepadaku
+Dialogue: 10,0:07:25.31,0:07:27.36,dialog,,0,0,0,,sebagai tanda sayangnya.
+Dialogue: 10,0:07:27.44,0:07:28.37,dialog,,0,0,0,,Aku terlalu memikirkan semuanya
+Dialogue: 10,0:07:28.40,0:07:29.44,dialog,,0,0,0,,sendirian.
+Dialogue: 10,0:07:30.03,0:07:34.07,dialog,,0,0,0,,Bagaimana jika ini hanya kesalahpahaman\Nyang sangat memalukan?
+Dialogue: 10,0:07:34.16,0:07:35.99,dialog,,0,0,0,,Hal yang langka bagiku
+Dialogue: 10,0:07:36.07,0:07:38.74,dialog,,0,0,0,,mungkin saja sangat normal bagi Yamada.
+Dialogue: 10,0:07:38.83,0:07:40.92,dialog,,0,0,0,,Apa yang harus kulakukan?\NAku sangat enggak berpengalaman.
+Dialogue: 10,0:07:40.95,0:07:43.87,dialog,,0,0,0,,Aku bahkan enggak pernah berpikir\Nuntuk meragukannya.
+Dialogue: 10,0:07:43.96,0:07:44.92,dialog,,0,0,0,,Hei.
+Dialogue: 10,0:07:45.00,0:07:46.91,dialog,,0,0,0,,Karena kau di sini,\Nseharusnya kau meneleponku.
+Dialogue: 10,0:07:49.38,0:07:53.63,dialog,,0,0,0,,Aku melihatmu bersama orang lain.
+Dialogue: 10,0:07:54.22,0:07:55.72,dialog,,0,0,0,,Kau enggak mau terlihat?
+Dialogue: 10,0:07:56.09,0:07:58.31,dialog,,0,0,0,,Itu…
+Dialogue: 10,0:07:58.39,0:08:00.93,dialog,,0,0,0,,Astaga, aku terlalu peduli omongan orang.
+Dialogue: 10,0:08:01.02,0:08:02.85,dialog,,0,0,0,,Kau benar.
+Dialogue: 10,0:08:03.64,0:08:05.19,dialog,,0,0,0,,Aku juga enggak suka sekarang.
+Dialogue: 10,0:08:06.02,0:08:07.36,dialog,,0,0,0,,"Sekarang"…
+Dialogue: 10,0:08:08.11,0:08:09.11,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:08:09.44,0:08:11.65,dialog,,0,0,0,,Ayo ke tempat yang tenang\Ndan bicara berdua saja.
+Dialogue: 10,0:08:17.45,0:08:20.87,dialog,,0,0,0,,Semua pikiran negatif\Nyang berantakan di benakku
+Dialogue: 10,0:08:20.95,0:08:23.16,dialog,,0,0,0,,lenyap seketika.
+Dialogue: 10,0:08:30.46,0:08:34.88,dialog,,0,0,0,,Ucapan dan sikap Yamada selalu lugas.
+Dialogue: 10,0:08:37.89,0:08:40.47,dialog,,0,0,0,,Apa kucing ini masih di sini\Nsaat kau lewat tadi?
+Dialogue: 10,0:08:41.01,0:08:42.14,dialog,,0,0,0,,Enggak.
+Dialogue: 10,0:08:42.22,0:08:43.23,dialog,,0,0,0,,Manis sekali.
+Dialogue: 10,0:08:43.93,0:08:46.10,dialog,,0,0,0,,Ini Taira, yang baru kusebutkan.
+Dialogue: 10,0:08:46.44,0:08:48.56,dialog,,0,0,0,,Kurasa aku pernah melihatnya.
+Dialogue: 10,0:08:48.65,0:08:50.27,dialog,,0,0,0,,Ini Azuma.
+Dialogue: 10,0:08:50.36,0:08:51.61,dialog,,0,0,0,,Dia bersikap seperti kakak.
+Dialogue: 10,0:08:51.69,0:08:53.25,dialog,,0,0,0,,Cowok berbadan besar\Ndan berambut cepak ini adalah Morimo.
+Dialogue: 10,0:08:53.28,0:08:54.32,dialog,,0,0,0,,Morimo?
+Dialogue: 10,0:08:57.41,0:08:58.87,dialog,,0,0,0,,Kita harus kembali.
+Dialogue: 10,0:08:58.95,0:09:00.78,dialog,,0,0,0,,Kau benar.
+Dialogue: 10,0:09:04.83,0:09:05.91,dialog,,0,0,0,,Hei.
+Dialogue: 10,0:09:07.33,0:09:10.42,dialog,,0,0,0,,Setelah wisata kelulusan ini,\Nkau mau jalan-jalan?
+Dialogue: 10,0:09:12.75,0:09:15.67,dialog,,0,0,0,,Ke tempat di mana kita\Ntakkan bertemu teman sekelas.
+Dialogue: 10,0:09:15.76,0:09:16.93,dialog,,0,0,0,,Di mana saja boleh.
+Dialogue: 10,0:09:17.43,0:09:18.59,dialog,,0,0,0,,Hanya kita berdua.
+Dialogue: 10,0:09:21.10,0:09:22.10,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:09:22.93,0:09:24.18,dialog,,0,0,0,,Aku harus menjawab apa?
+Dialogue: 10,0:09:31.40,0:09:33.78,dialog,,0,0,0,,Saat mulai memikirkan perasaan Yamada,
+Dialogue: 10,0:09:33.86,0:09:36.07,dialog,,0,0,0,,ada banyak hal yang enggak bisa kupahami.
+Dialogue: 10,0:09:37.28,0:09:40.62,dialog,,0,0,0,,Aku benci orang yang berbohong\Nuntuk menyembunyikan perasaannya.
+Dialogue: 10,0:09:41.53,0:09:43.87,dialog,,0,0,0,,Aku enggak bisa lagi menyembunyikan…
+Dialogue: 10,0:09:45.87,0:09:47.83,dialog,,0,0,0,,perasaanku ini.
+Dialogue: 10,0:09:49.46,0:09:50.71,dialog,,0,0,0,,Aku menyukainya.
+Dialogue: 10,0:09:54.88,0:09:56.88,dialog,,0,0,0,,Biasku memang yang terbaik!
+Dialogue: 10,0:09:59.02,0:10:00.43,dialog,,0,0,0,,Saat SMP,
+Dialogue: 10,0:10:00.52,0:10:01.61,dialog,,0,0,0,,aku enggan ikut wisata kelulusan,
+Dialogue: 10,0:10:01.64,0:10:02.57,dialog,,0,0,0,,tapi enggak bisa menolaknya.
+Dialogue: 10,0:10:02.60,0:10:03.98,dialog,,0,0,0,,Jadi, aku pergi dengan terpaksa.
+Dialogue: 10,0:10:04.06,0:10:08.02,dialog,,0,0,0,,Aku hanya ingin segera pulang,\Nmenahannya sepanjang jalan.
+Dialogue: 10,0:10:09.53,0:10:11.44,dialog,,0,0,0,,Tapi sekarang…
+Dialogue: 10,0:10:21.91,0:10:23.54,dialog,,0,0,0,,Sejujurnya,
+Dialogue: 10,0:10:24.25,0:10:27.00,dialog,,0,0,0,,aku merasa sangat bahagia.
+Dialogue: 10,0:10:27.79,0:10:29.50,dialog,,0,0,0,,Wisata Kelulusan Hari 3:
+Dialogue: 10,0:10:29.59,0:10:31.34,dialog,,0,0,0,,Aktivitas Kelas.
+Dialogue: 10,0:10:36.26,0:10:38.93,dialog,,0,0,0,,Bu Guru, bolehkah kami beli es krim?
+Dialogue: 10,0:10:39.01,0:10:40.22,dialog,,0,0,0,,Kau ini santai sekali.
+Dialogue: 10,0:10:40.77,0:10:41.60,dialog,,0,0,0,,Ya, boleh.
+Dialogue: 10,0:10:41.68,0:10:42.93,dialog,,0,0,0,,Benarkah?
+Dialogue: 10,0:10:43.02,0:10:45.40,dialog,,0,0,0,,Sepertinya kita selesai lebih awal\Ndari rencana.
+Dialogue: 10,0:10:45.48,0:10:46.52,dialog,,0,0,0,,Benar, kan?
+Dialogue: 10,0:10:46.61,0:10:49.19,dialog,,0,0,0,,Tanpa disadari,\Nenggak ada kelas lain di sekitar sini.
+Dialogue: 10,0:10:49.69,0:10:51.94,dialog,,0,0,0,,Selama kalian kembali\Nsebelum bus berangkat,
+Dialogue: 10,0:10:52.03,0:10:53.78,dialog,,0,0,0,,kalian bebas pergi ke mana pun.
+Dialogue: 10,0:10:53.86,0:10:55.41,dialog,,0,0,0,,Hore!
+Dialogue: 10,0:10:55.49,0:10:56.49,dialog,,0,0,0,,Asyik!
+Dialogue: 10,0:10:56.57,0:10:57.45,dialog,,0,0,0,,Hore…
+Dialogue: 10,0:10:57.53,0:10:58.78,dialog,,0,0,0,,Ayo kita beli es krim.
+Dialogue: 10,0:10:59.58,0:11:00.83,dialog,,0,0,0,,Ada apa?
+Dialogue: 10,0:11:00.91,0:11:01.87,dialog,,0,0,0,,Bukan apa-apa.
+Dialogue: 10,0:11:01.95,0:11:03.54,dialog,,0,0,0,,Jangan menatapku seperti itu.
+Dialogue: 10,0:11:06.00,0:11:08.17,dialog,,0,0,0,,Bahkan saat akhirnya aku bebas\Ndari kampung halamanku
+Dialogue: 10,0:11:08.25,0:11:10.75,dialog,,0,0,0,,dan nyaris terbawa suasana,
+Dialogue: 10,0:11:11.21,0:11:14.67,dialog,,0,0,0,,saat aku berkaca pada diriku sendiri,\Naku mulai menahan diri.
+Dialogue: 10,0:11:14.76,0:11:15.88,dialog,,0,0,0,,Terutama saat
+Dialogue: 10,0:11:15.97,0:11:17.02,dialog,,0,0,0,,aku bersama Azuma.
+Dialogue: 10,0:11:17.05,0:11:18.65,dialog,,0,0,0,,Segala macam pikiran selalu muncul.
+Dialogue: 10,0:11:20.10,0:11:22.97,dialog,,0,0,0,,Harga diriku yang setengah matang\Nserta rasa rendah diriku…
+Dialogue: 10,0:11:23.64,0:11:24.89,dialog,,0,0,0,,Kenapa tiba-tiba membahas ini?
+Dialogue: 10,0:11:25.77,0:11:28.65,dialog,,0,0,0,,Aku ingin membeli biskuit rusa.
+Dialogue: 10,0:11:29.02,0:11:30.79,dialog,,0,0,0,,Satu bungkus isi sepuluh potong.\NAku akan membaginya.
+Dialogue: 10,0:11:30.82,0:11:31.82,dialog,,0,0,0,,Astaga.
+Dialogue: 10,0:11:32.65,0:11:33.49,dialog,,0,0,0,,Ada apa?
+Dialogue: 10,0:11:33.57,0:11:34.53,dialog,,0,0,0,,Bukan apa-apa.
+Dialogue: 10,0:11:34.61,0:11:37.11,dialog,,0,0,0,,Taira, ayo kita bagi ini.
+Dialogue: 10,0:11:37.49,0:11:38.41,dialog,,0,0,0,,Tentu.
+Dialogue: 10,0:11:41.79,0:11:43.91,dialog,,0,0,0,,Kita sudah ditunggu.
+Dialogue: 10,0:11:44.00,0:11:45.66,dialog,,0,0,0,,Sepertinya rusa-rusa itu terbiasa diberi makan.
+Dialogue: 10,0:11:47.42,0:11:48.75,dialog,,0,0,0,,Banyak sekali yang datang.
+Dialogue: 10,0:11:49.38,0:11:51.63,dialog,,0,0,0,,Tunggu, ini mulai terasa menakutkan.
+Dialogue: 10,0:11:52.50,0:11:53.34,dialog,,0,0,0,,Air liur.
+Dialogue: 10,0:11:53.42,0:11:54.55,dialog,,0,0,0,,Tenanglah.
+Dialogue: 10,0:11:54.63,0:11:56.09,dialog,,0,0,0,,Diam… Tunggu, diam…
+Dialogue: 10,0:11:56.17,0:11:57.51,dialog,,0,0,0,,Hei, diamlah…
+Dialogue: 10,0:11:57.59,0:12:00.26,dialog,,0,0,0,,- Hei, tunggu…\N- Yamada terus mengajak rusa bicara.
+Dialogue: 10,0:12:00.93,0:12:05.85,dialog,,0,0,0,,Rusa itu memakannya dan langsung pergi.
+Dialogue: 10,0:12:06.31,0:12:08.48,dialog,,0,0,0,,Kurasa bukan itu masalahnya.
+Dialogue: 10,0:12:08.85,0:12:10.15,dialog,,0,0,0,,Sudah habis!
+Dialogue: 10,0:12:10.23,0:12:12.19,dialog,,0,0,0,,Taira sangat populer di kalangan rusa.
+Dialogue: 10,0:12:13.98,0:12:16.11,dialog,,0,0,0,,Hei, jangan hanya tertawa! Bantu aku!
+Dialogue: 10,0:12:23.79,0:12:24.79,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:12:28.42,0:12:30.92,dialog - atas,,0,0,0,,Sampai kita tiba di hotel nanti,
+Dialogue: 10,0:12:31.00,0:12:33.25,dialog - atas,,0,0,0,,bersabarlah denganku sebentar.
+Dialogue: 10,0:12:33.80,0:12:37.59,dialog,,0,0,0,,Angkat tangan\Nyang masih semangat berpesta!
+Dialogue: 10,0:12:37.67,0:12:39.22,dialog,,0,0,0,,Hore!
+Dialogue: 10,0:12:39.30,0:12:41.43,dialog,,0,0,0,,Jangan meniru pembawa acara konser!
+Dialogue: 10,0:12:41.89,0:12:45.52,dialog - atas,,0,0,0,,Tani di barisan depan,\Nbagaimana mabuk daratmu?
+Dialogue: 10,0:12:46.81,0:12:49.31,dialog,,0,0,0,,Pembawa acara ini sangat bias.
+Dialogue: 10,0:12:49.39,0:12:50.52,dialog,,0,0,0,,Taira.
+Dialogue: 10,0:12:51.44,0:12:52.61,dialog,,0,0,0,,Duduklah di sini.
+Dialogue: 10,0:12:52.94,0:12:53.83,dialog - atas,,0,0,0,,Berikutnya,
+Dialogue: 10,0:12:53.86,0:12:55.04,dialog - atas,,0,0,0,,kita akan bermain
+Dialogue: 10,0:12:55.07,0:12:56.78,dialog - atas,,0,0,0,,teka-teki.
+Dialogue: 10,0:12:56.86,0:12:57.99,dialog - atas,,0,0,0,,Teka-teki pertama!
+Dialogue: 10,0:12:58.78,0:13:00.07,dialog,,0,0,0,,Dua hewan apa
+Dialogue: 10,0:13:00.16,0:13:03.28,dialog,,0,0,0,,- yang bersembunyi di tanggal 1 April?\N- Aku beli banyak camilan. Ayo makan.
+Dialogue: 10,0:13:03.37,0:13:04.92,dialog,,0,0,0,,Itu terlalu banyak!
+Dialogue: 10,0:13:04.95,0:13:05.83,dialog,,0,0,0,,Ini mirip
+Dialogue: 10,0:13:05.91,0:13:07.84,dialog,,0,0,0,,- camilan karyawisata anak SD.\N- Ada yang tahu jawabannya?
+Dialogue: 10,0:13:07.87,0:13:08.83,dialog,,0,0,0,,Sangat bernostalgia.
+Dialogue: 10,0:13:08.91,0:13:10.55,dialog,,0,0,0,,- Nabe yang merekomendasikannya.\N- Yamada, jawablah.
+Dialogue: 10,0:13:10.58,0:13:11.42,dialog,,0,0,0,,- Apa?\N- Entahlah.
+Dialogue: 10,0:13:11.50,0:13:13.31,dialog,,0,0,0,,- Ada masalah dengan pilihanku?\N- Jangan menjawab terlalu keras!
+Dialogue: 10,0:13:13.34,0:13:16.17,dialog,,0,0,0,,- Aku enggak mengeluh. Duduklah.\N- Jawabannya ada di tanggal 1 April.
+Dialogue: 10,0:13:16.59,0:13:19.26,dialog,,0,0,0,,Taira, salah satunya adalah kejutan.
+Dialogue: 10,0:13:19.34,0:13:22.09,dialog,,0,0,0,,Ini, ambillah. Beri tahu aku\Njika kau yang beruntung.
+Dialogue: 10,0:13:24.60,0:13:26.64,dialog,,0,0,0,,Aku yakin kau enggak akan mengerti.
+Dialogue: 10,0:13:28.35,0:13:29.31,dialog,,0,0,0,,Asam sekali.
+Dialogue: 10,0:13:29.39,0:13:30.86,dialog,,0,0,0,,- Reaksi yang sangat membosankan.\N- Berikutnya, teka-teki ketiga!
+Dialogue: 10,0:13:30.89,0:13:32.60,dialog,,0,0,0,,Bukankah itu reaksi yang normal?
+Dialogue: 10,0:13:32.69,0:13:33.58,dialog,,0,0,0,,Jangan terlalu berharap.
+Dialogue: 10,0:13:33.61,0:13:36.78,dialog,,0,0,0,,Apa sebutan untuk sembilan burung\Nyang berkumpul?
+Dialogue: 10,0:13:37.90,0:13:39.07,dialog,,0,0,0,,Aku tahu!
+Dialogue: 10,0:13:39.15,0:13:41.78,dialog,,0,0,0,,Zuma, terima kasih\Natas partisipasi aktifmu!
+Dialogue: 10,0:13:41.86,0:13:42.82,dialog,,0,0,0,,Burung myna!
+Dialogue: 10,0:13:42.91,0:13:43.74,dialog,,0,0,0,,Salah!
+Dialogue: 10,0:13:43.82,0:13:45.66,dialog,,0,0,0,,- Sayang sekali!\N- Dia salah.
+Dialogue: 10,0:13:46.08,0:13:49.87,dialog,,0,0,0,,- Apa? Padahal aku sangat yakin.\N- Sayang sekali. Jawabannya merpati.
+Dialogue: 10,0:13:49.96,0:13:51.04,dialog,,0,0,0,,Kenapa merpati?
+Dialogue: 10,0:13:51.12,0:13:52.25,dialog,,0,0,0,,- Apa?\N- Karena memakai
+Dialogue: 10,0:13:52.33,0:13:54.22,dialog,,0,0,0,,- Kau terkejut aku salah?\N- huruf kanji "sembilan" dan "burung".
+Dialogue: 10,0:13:54.25,0:13:55.93,dialog,,0,0,0,,- Enggak.\N- Yamada, bisa menulis kanji 'merpati'?
+Dialogue: 10,0:13:55.96,0:13:58.51,dialog,,0,0,0,,- Apa Azuma\N- Itu nyaris mustahil.
+Dialogue: 10,0:13:58.59,0:14:00.63,dialog,,0,0,0,,- selalu seperti ini?\N- Kau baik-baik saja?
+Dialogue: 10,0:14:04.93,0:14:07.01,dialog,,0,0,0,,Tani, kau baik-baik saja?
+Dialogue: 10,0:14:07.39,0:14:09.06,dialog,,0,0,0,,Makan malam hari ini prasmanan.
+Dialogue: 10,0:14:09.14,0:14:09.98,dialog,,0,0,0,,Kau bisa makan?
+Dialogue: 10,0:14:10.06,0:14:11.14,dialog,,0,0,0,,Daging!
+Dialogue: 10,0:14:11.69,0:14:13.77,dialog,,0,0,0,,Jangan membuat dia membayangkannya.
+Dialogue: 10,0:14:13.85,0:14:16.48,dialog,,0,0,0,,Aku ingin cari udara segar.\NKalian pergilah.
+Dialogue: 10,0:14:16.94,0:14:18.19,dialog,,0,0,0,,Jaga dirimu.
+Dialogue: 10,0:14:18.28,0:14:20.57,dialog,,0,0,0,,Hubungi aku jika kau bingung arahnya.
+Dialogue: 10,0:14:20.65,0:14:21.95,dialog,,0,0,0,,Terima kasih.
+Dialogue: 10,0:14:22.03,0:14:25.28,dialog,,0,0,0,,Kenapa harus kehabisan teh saat ini…
+Dialogue: 10,0:14:25.37,0:14:27.62,dialog,,0,0,0,,Enggak apa-apa. Terima kasih.
+Dialogue: 10,0:14:32.46,0:14:34.08,dialog,,0,0,0,,Minum soda sebelum prasmanan?
+Dialogue: 10,0:14:36.42,0:14:38.46,dialog,,0,0,0,,Kau enggak perlu seterkejut itu.
+Dialogue: 10,0:14:39.00,0:14:42.47,dialog,,0,0,0,,Enggak, kudengar minum soda
+Dialogue: 10,0:14:42.55,0:14:44.56,dialog - atas,,0,0,0,,bisa meredakan mabuk darat.
+Dialogue: 10,0:14:44.59,0:14:46.26,dialog,,0,0,0,,Kau sungguh perhatian!
+Dialogue: 10,0:14:46.34,0:14:48.68,dialog,,0,0,0,,Sudah kubilang jangan bersikap begitu!
+Dialogue: 10,0:14:49.64,0:14:52.52,dialog,,0,0,0,,Apa kau sering mabuk darat?
+Dialogue: 10,0:14:52.60,0:14:54.77,dialog,,0,0,0,,Enggak juga.
+Dialogue: 10,0:14:54.85,0:14:55.99,dialog,,0,0,0,,Aku juga enggak tahu kenapa.
+Dialogue: 10,0:14:56.02,0:14:57.73,dialog,,0,0,0,,Tapi aku sudah baik-baik saja sekarang.
+Dialogue: 10,0:14:57.81,0:14:59.27,dialog,,0,0,0,,Syukurlah.
+Dialogue: 10,0:14:59.36,0:15:03.53,dialog,,0,0,0,,Kau sedang enggak enak badan?\NMasih ada satu hari lagi besok.
+Dialogue: 10,0:15:03.61,0:15:04.99,dialog,,0,0,0,,Aku baik-baik saja.
+Dialogue: 10,0:15:05.07,0:15:08.58,dialog,,0,0,0,,Di luar agak dingin,\Nayo kembali ke dalam dan mencari…
+Dialogue: 10,0:15:13.33,0:15:15.67,dialog,,0,0,0,,Tetaplah bersamaku sedikit lebih lama.
+Dialogue: 10,0:15:18.79,0:15:20.00,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:15:36.44,0:15:39.11,dialog,,0,0,0,,Apa-apaan itu? Sia-sia saja aku cemas!
+Dialogue: 10,0:15:42.44,0:15:43.40,dialog,,0,0,0,,Astaga.
+Dialogue: 10,0:15:43.49,0:15:46.36,dialog,,0,0,0,,Berjiwa muda sekali! Aku terkejut.
+Dialogue: 10,0:15:46.91,0:15:48.57,dialog,,0,0,0,,Pemandangannya indah. Sangat seru.
+Dialogue: 10,0:15:48.66,0:15:51.41,dialog,,0,0,0,,Ini sama sekali enggak bagus atau seru.
+Dialogue: 10,0:15:51.79,0:15:54.54,dialog,,0,0,0,,Terserah, aku akan meminumnya sendiri.
+Dialogue: 10,0:15:58.75,0:16:00.00,dialog,,0,0,0,,Apa-apaan ini?
+Dialogue: 10,0:16:02.13,0:16:04.63,dialog,,0,0,0,,Tunggu, aku enggak kuat. Perutku sakit!
+Dialogue: 10,0:16:04.71,0:16:06.68,dialog,,0,0,0,,Jangan menertawakan penderitaan orang!
+Dialogue: 10,0:16:06.76,0:16:08.80,dialog,,0,0,0,,Wajar untuk tertawa dalam situasi ini.
+Dialogue: 10,0:16:15.73,0:16:17.10,dialog,,0,0,0,,Entah kenapa…
+Dialogue: 10,0:16:17.19,0:16:19.23,dialog,,0,0,0,,kau lebih terasa seperti
+Dialogue: 10,0:16:20.48,0:16:22.27,dialog,,0,0,0,,teman sekelasku daripada yang kuduga.
+Dialogue: 10,0:16:28.95,0:16:30.62,dialog,,0,0,0,,Bukankah itu sudah jelas?
+Dialogue: 10,0:16:32.20,0:16:33.58,dialog,,0,0,0,,Memangnya apa lagi?
+Dialogue: 10,0:16:33.87,0:16:36.66,dialog,,0,0,0,,Kita kan selalu mengobrol dengan santai,
+Dialogue: 10,0:16:36.75,0:16:39.54,dialog,,0,0,0,,dan kita sekelas juga tahun lalu, kan?
+Dialogue: 10,0:16:40.00,0:16:43.50,dialog,,0,0,0,,Itu benar…
+Dialogue: 10,0:16:44.21,0:16:47.05,dialog,,0,0,0,,Aku ingin bilang bahwa dia sudah berubah.
+Dialogue: 10,0:16:47.13,0:16:50.09,dialog,,0,0,0,,Enggak, untuk apa kukatakan itu?\NItu menjijikkan.
+Dialogue: 10,0:16:51.01,0:16:53.47,dialog,,0,0,0,,Apa? Apa itu tadi?
+Dialogue: 10,0:16:53.56,0:16:55.39,dialog,,0,0,0,,Itu enggak adil! Dia sangat manis!
+Dialogue: 10,0:16:58.73,0:17:00.91,dialog,,0,0,0,,Hari terakhir wisata kelulusan!
+Dialogue: 10,0:17:00.94,0:17:02.52,dialog,,0,0,0,,Waktu bebas!
+Dialogue: 10,0:17:07.11,0:17:08.67,dialog,,0,0,0,,Wahana mana yang harus kita naiki dulu?
+Dialogue: 10,0:17:08.70,0:17:11.24,dialog,,0,0,0,,Tapi waktu kita enggak banyak.
+Dialogue: 10,0:17:11.32,0:17:13.20,dialog,,0,0,0,,Kalian akan pergi berduaan saja, kan?
+Dialogue: 10,0:17:13.78,0:17:14.92,dialog,,0,0,0,,Tebakanmu terang-terangan sekali.
+Dialogue: 10,0:17:14.95,0:17:16.66,dialog,,0,0,0,,Kalau begitu, selamat berkencan!
+Dialogue: 10,0:17:16.75,0:17:19.01,dialog,,0,0,0,,Kalaupun kita berpapasan,\Nkami akan pura-pura enggak melihat.
+Dialogue: 10,0:17:19.04,0:17:21.29,dialog,,0,0,0,,Enggak, enggak perlu berlebihan begitu.
+Dialogue: 10,0:17:21.50,0:17:23.88,dialog,,0,0,0,,Pasangan sering bertengkar\Nsaat kencan di taman hiburan.
+Dialogue: 10,0:17:23.96,0:17:25.05,dialog,,0,0,0,,Berhati-hatilah.
+Dialogue: 10,0:17:25.13,0:17:27.26,dialog,,0,0,0,,Kau mulai lagi…
+Dialogue: 10,0:17:27.59,0:17:31.30,dialog,,0,0,0,,Jika pria menunjukkan sifat aslinya\Nsaat mengantre atau menyetir,
+Dialogue: 10,0:17:31.38,0:17:33.43,dialog,,0,0,0,,anggap saja itu sifat aslinya.
+Dialogue: 10,0:17:33.51,0:17:35.43,dialog,,0,0,0,,Kau enggak bicara dari pengalaman, kan?
+Dialogue: 10,0:17:37.35,0:17:38.81,dialog,,0,0,0,,Kita harus melakukan apa dulu?
+Dialogue: 10,0:17:39.39,0:17:41.23,dialog,,0,0,0,,Ada tempat yang ingin kudatangi\Nlebih dulu.
+Dialogue: 10,0:17:41.60,0:17:42.44,dialog,,0,0,0,,Ini dia!
+Dialogue: 10,0:17:42.52,0:17:44.27,dialog,,0,0,0,,Ember berondong jagung.
+Dialogue: 10,0:17:44.36,0:17:46.61,dialog,,0,0,0,,Aku ingin mengalungkannya\Ndan berjalan-jalan.
+Dialogue: 10,0:17:46.69,0:17:47.90,dialog,,0,0,0,,Sangat manis, bukan?
+Dialogue: 10,0:17:47.98,0:17:49.44,dialog,,0,0,0,,Manis sekali…
+Dialogue: 10,0:17:52.41,0:17:53.74,dialog,,0,0,0,,Kurasa kau akan menyukainya.
+Dialogue: 10,0:17:54.74,0:17:57.20,dialog,,0,0,0,,Aku juga ingin melihat topi dan bando.
+Dialogue: 10,0:17:58.58,0:18:00.66,dialog,,0,0,0,,Aku sangat bersemangat!
+Dialogue: 10,0:18:06.71,0:18:08.67,dialog,,0,0,0,,Pilihan Tani enggak terduga.
+Dialogue: 10,0:18:08.76,0:18:09.76,dialog,,0,0,0,,Yang ini…
+Dialogue: 10,0:18:10.47,0:18:11.84,dialog,,0,0,0,,Kurasa kau akan cocok memakainya.
+Dialogue: 10,0:18:12.84,0:18:14.34,dialog,,0,0,0,,Kau pikir aku akan memakainya?
+Dialogue: 10,0:18:15.18,0:18:16.81,dialog,,0,0,0,,Maksudmu ini akan cocok untukku?
+Dialogue: 10,0:18:17.47,0:18:18.47,dialog,,0,0,0,,Astaga.
+Dialogue: 10,0:18:18.93,0:18:22.10,dialog,,0,0,0,,Kira-kira mana yang cocok untukmu?
+Dialogue: 10,0:18:22.94,0:18:24.31,dialog,,0,0,0,,Aku enggak butuh itu.
+Dialogue: 10,0:18:25.40,0:18:27.40,dialog,,0,0,0,,Benarkah?
+Dialogue: 10,0:18:28.36,0:18:31.65,dialog,,0,0,0,,Sial, aku terlalu bersemangat\Nsendirian lagi.
+Dialogue: 10,0:18:31.74,0:18:32.70,dialog,,0,0,0,,Kendalikan dirimu.
+Dialogue: 10,0:18:32.78,0:18:36.74,dialog,,0,0,0,,Kalau enggak, aku bakal kelihatan\Naneh sendiri di sebelahnya.
+Dialogue: 10,0:18:37.16,0:18:42.54,dialog,,0,0,0,,Tapi di lubuk hatiku, aku berharap\Nbisa memakai bando yang sama.
+Dialogue: 10,0:18:42.62,0:18:44.75,dialog,,0,0,0,,Dia bukan tipe orang seperti itu, kan?
+Dialogue: 10,0:18:46.92,0:18:48.38,dialog,,0,0,0,,Haruskah kita beli bando yang sama?
+Dialogue: 10,0:18:48.67,0:18:51.01,dialog,,0,0,0,,Mari beli barang seperti sebelumnya saja.
+Dialogue: 10,0:18:57.10,0:19:00.14,dialog,,0,0,0,,Beli barang dagangan boleh,\Ntapi bando enggak?
+Dialogue: 10,0:19:00.22,0:19:03.94,dialog,,0,0,0,,Aku enggak bisa membayangkan diriku\Nmemakai barang seperti itu.
+Dialogue: 10,0:19:04.31,0:19:05.73,dialog,,0,0,0,,Itu cocok untukmu,
+Dialogue: 10,0:19:05.81,0:19:07.69,dialog,,0,0,0,,tapi akan terlihat aneh padaku, kan?
+Dialogue: 10,0:19:07.77,0:19:09.90,dialog,,0,0,0,,Sama sekali enggak aneh.
+Dialogue: 10,0:19:09.98,0:19:13.61,dialog,,0,0,0,,Sebenarnya, ini tempat untuk bersantai.
+Dialogue: 10,0:19:13.70,0:19:15.49,dialog,,0,0,0,,Sayang sekali jika enggak membebaskan diri.
+Dialogue: 10,0:19:16.16,0:19:19.33,dialog,,0,0,0,,Keluarlah dari cangkangmu, Yusuke.
+Dialogue: 10,0:19:21.20,0:19:22.70,dialog,,0,0,0,,Kau tampak sangat enggan.
+Dialogue: 10,0:19:22.79,0:19:24.96,dialog,,0,0,0,,Enggak apa-apa. Jangan memaksakan diri.
+Dialogue: 10,0:19:29.63,0:19:31.51,dialog,,0,0,0,,Mau coba? Silakan.
+Dialogue: 10,0:19:31.59,0:19:32.71,dialog,,0,0,0,,Terima kasih.
+Dialogue: 10,0:19:38.30,0:19:41.60,dialog,,0,0,0,,Kurasa aku mulai merasa ini manis.
+Dialogue: 10,0:19:41.68,0:19:43.81,dialog,,0,0,0,,Kau baru merasa ini manis sekarang?
+Dialogue: 10,0:19:56.61,0:19:58.16,dialog,,0,0,0,,Aku senang sekali!
+Dialogue: 10,0:19:59.91,0:20:02.70,dialog,,0,0,0,,Nabe dan yang lainnya bilang\Nantreannya sangat panjang.
+Dialogue: 10,0:20:02.79,0:20:05.66,dialog,,0,0,0,,Mereka menyuruhku berhati-hati\Nagar enggak bertengkar denganmu.
+Dialogue: 10,0:20:05.96,0:20:08.87,dialog,,0,0,0,,Tapi lebih sulit untuk enggak menikmatinya.
+Dialogue: 10,0:20:10.00,0:20:11.29,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:20:11.96,0:20:15.05,dialog,,0,0,0,,Tapi kurasa kita enggak punya waktu\Nuntuk mengantre.
+Dialogue: 10,0:20:15.13,0:20:17.13,dialog,,0,0,0,,Waktunya hampir habis?
+Dialogue: 10,0:20:19.39,0:20:20.89,dialog,,0,0,0,,Aku dapat pesan dari Azu.
+Dialogue: 10,0:20:22.26,0:20:24.39,dialog,,0,0,0,,Sepertinya semua orang sudah berkumpul.
+Dialogue: 10,0:20:24.77,0:20:27.31,dialog,,0,0,0,,Mari kita temui mereka juga.
+Dialogue: 10,0:20:28.31,0:20:32.07,dialog,,0,0,0,,Kita sudah harus kembali?\NSayang sekali.
+Dialogue: 10,0:20:36.07,0:20:37.24,dialog,,0,0,0,,Mi
+Dialogue: 10,0:20:43.29,0:20:44.29,dialog,,0,0,0,,yu…
+Dialogue: 10,0:20:47.50,0:20:48.83,dialog,,0,0,0,,Ada apa?
+Dialogue: 10,0:20:49.42,0:20:50.83,dialog,,0,0,0,,Begini…
+Dialogue: 10,0:20:52.04,0:20:55.21,dialog,,0,0,0,,Mari kita cari jalan memutar.
+Dialogue: 10,0:20:57.88,0:21:02.22,dialog,,0,0,0,,Yusuke, aku agak…
+Dialogue: 10,0:21:02.30,0:21:04.18,dialog,,0,0,0,,Hari ini…
+Dialogue: 10,0:21:04.26,0:21:06.22,dialog,,0,0,0,,Maksudku, kemarin juga.
+Dialogue: 10,0:21:06.31,0:21:08.60,dialog,,0,0,0,,Enggak, bahkan sebelum itu.
+Dialogue: 10,0:21:09.48,0:21:11.02,dialog,,0,0,0,,Apa kau mencoba membunuhku?
+Dialogue: 10,0:21:13.32,0:21:14.61,dialog,,0,0,0,,Bagaimana mengatakannya, ya?
+Dialogue: 10,0:21:15.53,0:21:16.86,dialog,,0,0,0,,Kurasa…
+Dialogue: 10,0:21:17.32,0:21:19.61,dialog,,0,0,0,,aku juga menjadi aneh.
+Dialogue: 10,0:21:20.91,0:21:22.66,dialog,,0,0,0,,Kenapa kau tertawa?
+Dialogue: 10,0:21:28.21,0:21:29.54,dialog,,0,0,0,,Mereka tampak lucu.
+Dialogue: 10,0:21:29.62,0:21:31.00,dialog,,0,0,0,,Kenapa kalian memakai itu?
+Dialogue: 10,0:21:31.08,0:21:32.21,dialog,,0,0,0,,Ada apa dengan kalian?
+Dialogue: 10,0:21:32.29,0:21:33.33,dialog,,0,0,0,,Hanya ingin tampil manis.
+Dialogue: 10,0:21:33.71,0:21:34.59,dialog,,0,0,0,,Staf mengejek kami
+Dialogue: 10,0:21:34.67,0:21:35.77,dialog,,0,0,0,,ke mana pun kami pergi.
+Dialogue: 10,0:21:35.80,0:21:36.93,dialog - atas,,0,0,0,,Aku enggak tahu mereka akan bicara
+Dialogue: 10,0:21:36.96,0:21:38.63,dialog - atas,,0,0,0,,dengan orang seperti itu.
+Dialogue: 10,0:21:49.35,0:21:50.56,dialog,,0,0,0,,Taira…
+Dialogue: 10,0:21:50.89,0:21:51.78,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:21:51.81,0:21:54.89,dialog,,0,0,0,,Kenapa kau hanya bereaksi begitu padaku?
+Dialogue: 10,0:21:55.32,0:21:57.86,dialog,,0,0,0,,Hei, ayo berfoto bersama.
+Dialogue: 10,0:21:57.94,0:21:59.78,dialog,,0,0,0,,Hore!
+Dialogue: 10,0:22:01.86,0:22:05.28,dialog,,0,0,0,,Apa kau berpikir seharusnya\Nkau bersantai dan mengikuti alurnya?
+Dialogue: 10,0:22:05.37,0:22:06.41,dialog,,0,0,0,,Enggak…
+Dialogue: 10,0:22:06.49,0:22:08.20,dialog,,0,0,0,,Baiklah, bersiap ya.
+Dialogue: 10,0:22:08.29,0:22:09.37,dialog,,0,0,0,,Sedikit.
+Dialogue: 10,0:22:10.50,0:22:12.17,dialog,,0,0,0,,- Kalau begitu…\N- Baik, senyum!
+Dialogue: 10,0:22:13.33,0:22:15.13,dialog,,0,0,0,,Ayo kembali lagi kapan-kapan.

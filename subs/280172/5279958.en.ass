@@ -1,0 +1,326 @@
+﻿[Script Info]
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+ScriptType: v4.00+
+Title: Bilibili Subtitle
+WrapStyle: 0
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,75,&H00FFFFFF,&H0000FFF1,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+Style: FLIT - Dialogue,Noto Sans,85,&H00FFFFFF,&H0000FFF1,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: 大标题,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,65,1
+Style: 小标题,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,65,1
+Style: 屏幕-7,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,7,10,10,65,1
+Style: 屏幕-8,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,8,10,10,65,1
+Style: 屏幕-9,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,9,10,10,65,1
+Style: 对白,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: screen,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,96,96,65,1
+Style: 屏幕,Noto Sans,80,&H00FFFFFF,&H001A1BBC,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,0,0,7,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:16.62,0:00:21.42,screen,,0,0,0,,{\fad(1220,860)\fs80\pos(897.2,505.2)}Adaptation of China Literature's author\NMaoni's novel Ever Night
+Dialogue: 0,0:02:08.38,0:02:11.70,screen,,0,0,0,,{\b1\fs120\fad(900,0)\c&HE1E4E1&\t(0,3300,\fs135)\pos(1296.356,462.4)}Ever Night\N{\3c&H271F82&\fs60\bord3}Season One
+Dialogue: 0,0:02:11.86,0:02:15.70,screen,,0,0,0,,{\fad(1340,1140)\pos(950,490.8)\c&HD9D3D4&}Episode 11
+Dialogue: 0,0:02:15.82,0:02:19.74,screen,,0,0,0,,{\fs80\bord4\c&H54B8E1&\b1\3c&H5A5E6D&\frz345.9\t(20,3900,\frz352)\move(1042.244,168.042,1065.534,168.042,20,3900)}Administration Hall
+Dialogue: 0,0:05:39.62,0:05:43.30,screen,,0,0,0,,{\fad(980,1060)\fs90\c&HF6FBF9&\b1\pos(1454.644,121.54)}Xu Chongshan
+Dialogue: 0,0:05:53.14,0:05:55.14,screen,,0,0,0,,{\c&H000103&\b1\frz38.46\move(1003.67,748.776,1000.759,643.042,20,1980)}Fish jump freely in the vast sea
+Dialogue: 0,0:06:02.18,0:06:05.22,screen,,0,0,0,,{\c&H000103&\b1\frz38.89\move(1047.339,694.021,1061.896,580.734,20,3020)}Fish jump freely in the vast sea
+Dialogue: 0,0:06:14.86,0:06:16.74,screen,,0,0,0,,{\c&H414143&\b1\frz36.9\move(659.409,413.496,672.51,379.51,20,1860)}Fish jump freely in the vast sea
+Dialogue: 0,0:06:20.06,0:06:23.02,screen,,0,0,0,,{\c&H000103&\fs70\b1\frz11.04\move(381.38,234.126,407.582,237.902,20,2940)}Fish jump freely in the vast sea.\NFlowers blossom on the other shore.
+Dialogue: 0,0:12:48.22,0:12:55.98,screen,,0,0,0,,{\bord4\fs60\c&H7288A7&\3c&H394151&\b1\move(963.734,240.167,966.197,252.948,20,7740)}Administration Hall
+Dialogue: 0,0:13:45.94,0:13:48.66,screen,,0,0,0,,{\fad(940,980)\fs90\c&HF9F4F9&\b1\pos(1302.145,115.44)}Li Qingshan
+Dialogue: 0,0:15:06.54,0:15:09.34,screen,,0,0,0,,{\fad(1140,900)\fs90\c&HF6FBF9&\b1\pos(1527.521,120.233)}He Mingchi
+Dialogue: 0,0:15:56.58,0:15:58.74,screen,,0,0,0,,{\c&H8AC8E0&\fs120\b1\pos(1293.137,637.457)\frz4.946}Tally
+Dialogue: 0,0:16:51.06,0:16:52.26,screen,,0,0,0,,{\fad(540,340)\fs90\c&HF6FBF9&\b1\pos(1323.082,120.234)}Qi the Fourth
+Dialogue: 0,0:16:52.70,0:16:53.98,screen,,0,0,0,,{\fad(380,540)\fs90\c&HF6FBF9&\b1\pos(489.317,121.831)}Liu the Fifth
+Dialogue: 0,0:16:56.18,0:16:58.14,screen,,0,0,0,,{\fad(620,460)\fs80\c&HF2F9FB&\b1\pos(1703.245,164.557)}Chang the Third
+Dialogue: 0,0:16:56.26,0:16:58.14,screen,,0,0,0,,{\fad(620,460)\fs80\c&HF2F9FB&\b1\pos(714.692,172.955)}Fei the Sixth
+Dialogue: 0,0:02:19.09,0:02:19.68,对白,,0,0,0,,Enough.
+Dialogue: 0,0:02:20.28,0:02:21.28,对白,,0,0,0,,I'm tired.
+Dialogue: 0,0:02:21.96,0:02:22.88,对白,,0,0,0,,Leave here.
+Dialogue: 0,0:02:23.88,0:02:25.52,对白,,0,0,0,,Thank you, Your Majesty.
+Dialogue: 0,0:02:32.20,0:02:33.48,对白,,0,0,0,,You, wait a moment.
+Dialogue: 0,0:02:41.40,0:02:42.17,对白,,0,0,0,,Look at me.
+Dialogue: 0,0:02:43.27,0:02:44.28,对白,,0,0,0,,I dare not.
+Dialogue: 0,0:02:45.05,0:02:46.16,对白,,0,0,0,,You dare not?
+Dialogue: 0,0:02:47.32,0:02:48.93,对白,,0,0,0,,You are so daring.
+Dialogue: 0,0:02:50.28,0:02:51.28,对白,,0,0,0,,When
+Dialogue: 0,0:02:51.76,0:02:53.67,对白,,0,0,0,,did Wang Jinglue begin to work for you?
+Dialogue: 0,0:02:55.32,0:02:55.96,对白,,0,0,0,,Huh?
+Dialogue: 0,0:02:56.72,0:02:58.32,对白,,0,0,0,,Do you have a problem because I sent him
+Dialogue: 0,0:02:59.40,0:03:00.16,对白,,0,0,0,,to the army?
+Dialogue: 0,0:03:01.60,0:03:02.45,对白,,0,0,0,,I dare not.
+Dialogue: 0,0:03:03.74,0:03:07.52,对白,,0,0,0,,It's good to temper him by following Xu Shi.
+Dialogue: 0,0:03:08.36,0:03:09.80,对白,,0,0,0,,Our Great Tang lacks talent.
+Dialogue: 0,0:03:10.05,0:03:11.22,对白,,0,0,0,,But our people
+Dialogue: 0,0:03:11.72,0:03:13.60,对白,,0,0,0,,can only be used by our Great Tang.
+Dialogue: 0,0:03:13.99,0:03:16.08,对白,,0,0,0,,They shouldn't be yours alone.
+Dialogue: 0,0:03:17.83,0:03:21.45,对白,,0,0,0,,I also heard about the people\Nfrom the Southern Jin and Yuelun Kingdoms.
+Dialogue: 0,0:03:32.08,0:03:33.84,对白,,0,0,0,,You are my brother.
+Dialogue: 0,0:03:34.58,0:03:35.82,对白,,0,0,0,,So you should know
+Dialogue: 0,0:03:35.82,0:03:37.16,对白,,0,0,0,,what to do
+Dialogue: 0,0:03:37.66,0:03:38.87,对白,,0,0,0,,and who to contact.
+Dialogue: 0,0:03:40.56,0:03:41.80,对白,,0,0,0,,Do not
+Dialogue: 0,0:03:42.34,0:03:44.02,对白,,0,0,0,,do stupid things again.
+Dialogue: 0,0:03:48.00,0:03:48.47,对白,,0,0,0,,Well,
+Dialogue: 0,0:03:49.10,0:03:49.94,对白,,0,0,0,,haven't I
+Dialogue: 0,0:03:50.47,0:03:52.52,对白,,0,0,0,,granted you many good things in the past years?
+Dialogue: 0,0:03:53.73,0:03:55.58,对白,,0,0,0,,The Treasure has been short of money.
+Dialogue: 0,0:03:56.00,0:03:56.76,对白,,0,0,0,,How about you
+Dialogue: 0,0:03:57.16,0:03:58.59,对白,,0,0,0,,donate them?
+Dialogue: 0,0:04:03.01,0:04:03.76,对白,,0,0,0,,I will
+Dialogue: 0,0:04:04.68,0:04:06.13,对白,,0,0,0,,keep your kindness in mind.
+Dialogue: 0,0:04:08.77,0:04:10.08,对白,,0,0,0,,Thank you, Your Majesty.
+Dialogue: 0,0:04:24.25,0:04:25.51,对白,,0,0,0,,Greetings, Uncle Chao.
+Dialogue: 0,0:04:28.44,0:04:29.41,对白,,0,0,0,,I'm flattered.
+Dialogue: 0,0:04:30.24,0:04:33.55,对白,,0,0,0,,When my father let guards take me\Nto hang out in my childhood,
+Dialogue: 0,0:04:34.61,0:04:35.84,对白,,0,0,0,,I met you several times at the casino.
+Dialogue: 0,0:04:36.71,0:04:39.69,对白,,0,0,0,,You even held me back then.
+Dialogue: 0,0:04:39.96,0:04:41.37,对白,,0,0,0,,I am flustered
+Dialogue: 0,0:04:41.66,0:04:42.68,对白,,0,0,0,,to hear that, Your Highness.
+Dialogue: 0,0:04:42.95,0:04:44.28,对白,,0,0,0,,How do I deserve
+Dialogue: 0,0:04:44.52,0:04:46.44,对白,,0,0,0,,to be your elder?
+Dialogue: 0,0:04:48.40,0:04:49.45,对白,,0,0,0,,Was that lad
+Dialogue: 0,0:04:50.16,0:04:50.93,对白,,0,0,0,,useful?
+Dialogue: 0,0:04:53.32,0:04:54.32,对白,,0,0,0,,Your Highness.
+Dialogue: 0,0:04:55.24,0:04:57.28,对白,,0,0,0,,I just asked for Brother Ning Que's help
+Dialogue: 0,0:04:57.99,0:04:58.88,对白,,0,0,0,,and didn't take advantage of him.
+Dialogue: 0,0:04:59.74,0:05:02.60,对白,,0,0,0,,When did he become your brother?
+Dialogue: 0,0:05:04.04,0:05:07.18,对白,,0,0,0,,The world in his eyes is colder than mine.
+Dialogue: 0,0:05:08.14,0:05:08.72,对白,,0,0,0,,Your Highness.
+Dialogue: 0,0:05:10.06,0:05:11.80,对白,,0,0,0,,Since he doesn't want others to know it,
+Dialogue: 0,0:05:12.54,0:05:15.21,对白,,0,0,0,,please keep that secret for him.
+Dialogue: 0,0:05:16.70,0:05:17.75,对白,,0,0,0,,Does that fool really think
+Dialogue: 0,0:05:18.08,0:05:20.44,对白,,0,0,0,,he can keep it from others?
+Dialogue: 0,0:05:20.72,0:05:22.48,对白,,0,0,0,,He is going to get into the Academy.
+Dialogue: 0,0:05:22.75,0:05:25.52,对白,,0,0,0,,Then he won't fear being taken advantage of.
+Dialogue: 0,0:05:26.00,0:05:27.38,对白,,0,0,0,,Get into the Academy?
+Dialogue: 0,0:05:28.58,0:05:30.32,对白,,0,0,0,,You think so highly of him?
+Dialogue: 0,0:05:31.72,0:05:32.23,对白,,0,0,0,,Yes.
+Dialogue: 0,0:05:40.67,0:05:41.92,对白,,0,0,0,,That rascal,
+Dialogue: 0,0:05:42.48,0:05:43.36,对白,,0,0,0,,where is he?
+Dialogue: 0,0:05:46.16,0:05:47.28,对白,,0,0,0,,Nice brush.
+Dialogue: 0,0:05:49.48,0:05:50.60,对白,,0,0,0,,Nice ink.
+Dialogue: 0,0:05:52.00,0:05:52.85,对白,,0,0,0,,Nice paper.
+Dialogue: 0,0:05:58.08,0:05:59.32,对白,,0,0,0,,But the calligraphy
+Dialogue: 0,0:06:00.32,0:06:01.68,对白,,0,0,0,,is not so nice.
+Dialogue: 0,0:06:08.20,0:06:10.15,对白,,0,0,0,,Let me tear it up after writing.
+Dialogue: 0,0:06:11.88,0:06:12.95,对白,,0,0,0,,Where did he go?
+Dialogue: 0,0:06:20.73,0:06:22.10,对白,,0,0,0,,So nice.
+Dialogue: 0,0:06:28.36,0:06:29.25,对白,,0,0,0,,Is he in there?
+Dialogue: 0,0:06:34.92,0:06:35.92,对白,,0,0,0,,I...
+Dialogue: 0,0:06:44.62,0:06:45.28,对白,,0,0,0,,Oh, no.
+Dialogue: 0,0:06:52.64,0:06:53.11,对白,,0,0,0,,You!
+Dialogue: 0,0:06:53.60,0:06:54.78,对白,,0,0,0,,Who let you enter?
+Dialogue: 0,0:06:55.24,0:06:56.65,对白,,0,0,0,,Lord Lin allowed me.
+Dialogue: 0,0:06:56.72,0:06:57.85,对白,,0,0,0,,You have a problem?
+Dialogue: 0,0:07:05.28,0:07:06.44,对白,,0,0,0,,That bastard Chao
+Dialogue: 0,0:07:06.76,0:07:07.88,对白,,0,0,0,,should've taught you some rules.
+Dialogue: 0,0:07:08.16,0:07:09.28,对白,,0,0,0,,General.
+Dialogue: 0,0:07:09.48,0:07:10.68,对白,,0,0,0,,You know Brother Chao?
+Dialogue: 0,0:07:11.64,0:07:11.97,对白,,0,0,0,,I...
+Dialogue: 0,0:07:12.32,0:07:12.96,对白,,0,0,0,,Come down.
+Dialogue: 0,0:07:13.36,0:07:13.84,对白,,0,0,0,,Now.
+Dialogue: 0,0:07:15.60,0:07:17.30,对白,,0,0,0,,You know how much effort it took me to bring you here?
+Dialogue: 0,0:07:17.68,0:07:18.96,对白,,0,0,0,,What have you done?
+Dialogue: 0,0:07:20.56,0:07:22.04,对白,,0,0,0,,General, please take it easy.
+Dialogue: 0,0:07:22.77,0:07:24.80,对白,,0,0,0,,Look at your boisterous manners.
+Dialogue: 0,0:07:25.32,0:07:26.61,对白,,0,0,0,,You are not like what Chao talked about.
+Dialogue: 0,0:07:26.93,0:07:29.24,对白,,0,0,0,,Because you are too imposing.
+Dialogue: 0,0:07:30.16,0:07:31.88,对白,,0,0,0,,Now you know who he works for?
+Dialogue: 0,0:07:33.23,0:07:35.36,对白,,0,0,0,,Brother Chao works for you?
+Dialogue: 0,0:07:36.52,0:07:37.64,对白,,0,0,0,,I don't have the guts
+Dialogue: 0,0:07:37.79,0:07:39.29,对白,,0,0,0,,to boss around Chao from the Spring Breeze Pavilion.
+Dialogue: 0,0:07:39.56,0:07:40.13,对白,,0,0,0,,One more thing,
+Dialogue: 0,0:07:40.64,0:07:41.98,对白,,0,0,0,,don't call him Brother Chao from now on
+Dialogue: 0,0:07:42.40,0:07:43.72,对白,,0,0,0,,because we usually call him Second Brother.
+Dialogue: 0,0:07:44.16,0:07:45.12,对白,,0,0,0,,Second Brother?
+Dialogue: 0,0:07:45.72,0:07:46.44,对白,,0,0,0,,Haha.
+Dialogue: 0,0:07:47.56,0:07:48.96,对白,,0,0,0,,Why did you help him yesterday?
+Dialogue: 0,0:07:49.28,0:07:50.88,对白,,0,0,0,,Well, I got a lot of silver from him.
+Dialogue: 0,0:07:51.08,0:07:51.60,对白,,0,0,0,,Wow.
+Dialogue: 0,0:07:52.08,0:07:53.44,对白,,0,0,0,,You did work after being paid.
+Dialogue: 0,0:07:54.48,0:07:54.88,对白,,0,0,0,,Good.
+Dialogue: 0,0:07:55.52,0:07:56.76,对白,,0,0,0,,One last question.
+Dialogue: 0,0:07:57.76,0:08:01.44,对白,,0,0,0,,Will you sacrifice everything to the Great Tang?
+Dialogue: 0,0:08:02.04,0:08:04.52,对白,,0,0,0,,Are you telling me to enter the palace?
+Dialogue: 0,0:08:06.08,0:08:08.76,对白,,0,0,0,,That's also an option when the situation calls for it.
+Dialogue: 0,0:08:11.92,0:08:13.56,对白,,0,0,0,,But I won't become a eunuch.
+Dialogue: 0,0:08:13.60,0:08:14.52,对白,,0,0,0,,What are you talking about?
+Dialogue: 0,0:08:15.16,0:08:17.88,对白,,0,0,0,,You'll be a member of the Imperial Guards.
+Dialogue: 0,0:08:17.89,0:08:19.86,对白,,0,0,0,,I've become that after one fight?
+Dialogue: 0,0:08:20.36,0:08:23.15,对白,,0,0,0,,Wasn't the Yuloong Gang brought out of the shadows\Nby some idiots?
+Dialogue: 0,0:08:24.28,0:08:25.19,对白,,0,0,0,,Don't mind.
+Dialogue: 0,0:08:25.73,0:08:26.71,对白,,0,0,0,,The word "idiots"
+Dialogue: 0,0:08:26.71,0:08:29.00,对白,,0,0,0,,was the comment given by His Majesty furiously last night.
+Dialogue: 0,0:08:29.60,0:08:31.96,对白,,0,0,0,,So we need new people.
+Dialogue: 0,0:08:33.28,0:08:33.96,对白,,0,0,0,,Here.
+Dialogue: 0,0:08:34.56,0:08:36.16,对白,,0,0,0,,You'll still take the Academy's exam.
+Dialogue: 0,0:08:36.80,0:08:38.39,对白,,0,0,0,,Since you'll still serve the Court after graduation,
+Dialogue: 0,0:08:38.48,0:08:39.16,对白,,0,0,0,,they don't conflict.
+Dialogue: 0,0:08:39.88,0:08:40.92,对白,,0,0,0,,Hold on, General.
+Dialogue: 0,0:08:42.26,0:08:43.98,对白,,0,0,0,,You haven't told me what to do yet.
+Dialogue: 0,0:08:44.32,0:08:45.19,对白,,0,0,0,,Will I be an agent?
+Dialogue: 0,0:08:45.32,0:08:46.44,对白,,0,0,0,,What agent?
+Dialogue: 0,0:08:46.68,0:08:48.17,对白,,0,0,0,,There will be no agents in Chang'an.
+Dialogue: 0,0:08:49.15,0:08:50.05,对白,,0,0,0,,I'll tell you afterwards.
+Dialogue: 0,0:08:51.72,0:08:52.60,对白,,0,0,0,,Remember.
+Dialogue: 0,0:08:53.29,0:08:54.10,对白,,0,0,0,,You've never
+Dialogue: 0,0:08:54.38,0:08:55.17,对白,,0,0,0,,entered that room.
+Dialogue: 0,0:08:55.20,0:08:55.62,对白,,0,0,0,,Right.
+Dialogue: 0,0:09:02.68,0:09:03.72,对白,,0,0,0,,From today on,
+Dialogue: 0,0:09:04.20,0:09:07.02,对白,,0,0,0,,there must be a place\Nfor Chao from the Spring Breeze Pavilion.
+Dialogue: 0,0:09:08.61,0:09:10.17,对白,,0,0,0,,Since you've jumped out of the sea,
+Dialogue: 0,0:09:10.92,0:09:11.83,对白,,0,0,0,,I'm sure
+Dialogue: 0,0:09:12.44,0:09:13.88,对白,,0,0,0,,you can't keep out of this.
+Dialogue: 0,0:09:16.24,0:09:17.12,对白,,0,0,0,,When I was a kid,
+Dialogue: 0,0:09:17.44,0:09:18.15,对白,,0,0,0,,you held my younger brother
+Dialogue: 0,0:09:18.84,0:09:19.88,对白,,0,0,0,,and me.
+Dialogue: 0,0:09:20.56,0:09:21.75,对白,,0,0,0,,You also met my mother.
+Dialogue: 0,0:09:22.80,0:09:24.53,对白,,0,0,0,,I'm sure my mom, who is in Heaven,
+Dialogue: 0,0:09:25.32,0:09:26.76,对白,,0,0,0,,also hopes
+Dialogue: 0,0:09:28.52,0:09:30.91,对白,,0,0,0,,that you can help us.
+Dialogue: 0,0:09:33.09,0:09:35.87,对白,,0,0,0,,Your Highness, you are really like your mother.
+Dialogue: 0,0:09:36.59,0:09:37.68,对白,,0,0,0,,So brilliant.
+Dialogue: 0,0:09:38.40,0:09:40.80,对白,,0,0,0,,However, this is his domestic business after all.
+Dialogue: 0,0:09:41.36,0:09:43.84,对白,,0,0,0,,I'm just a small fish in this vast sea
+Dialogue: 0,0:09:44.52,0:09:46.00,对白,,0,0,0,,who can't do so much.
+Dialogue: 0,0:09:48.79,0:09:49.86,对白,,0,0,0,,Chao Xiaoshu!
+Dialogue: 0,0:09:54.84,0:09:56.49,对白,,0,0,0,,If you are really so unappreciative,
+Dialogue: 0,0:09:56.84,0:09:58.18,对白,,0,0,0,,I'll deal with you.
+Dialogue: 0,0:09:59.13,0:10:01.44,对白,,0,0,0,,You can deal with me as you want.
+Dialogue: 0,0:10:04.80,0:10:06.14,对白,,0,0,0,,How to deal with you?
+Dialogue: 0,0:10:07.56,0:10:08.99,对白,,0,0,0,,How to deal with you?
+Dialogue: 0,0:10:10.24,0:10:11.73,对白,,0,0,0,,I haven't made up my mind!
+Dialogue: 0,0:10:15.44,0:10:17.63,对白,,0,0,0,,You are such an extremely stubborn guy.
+Dialogue: 0,0:10:19.60,0:10:20.00,对白,,0,0,0,,Good.
+Dialogue: 0,0:10:21.40,0:10:22.93,对白,,0,0,0,,Very good.
+Dialogue: 0,0:10:23.68,0:10:25.24,对白,,0,0,0,,Let me ask you one last time.
+Dialogue: 0,0:10:26.74,0:10:27.92,对白,,0,0,0,,Will you stay
+Dialogue: 0,0:10:28.56,0:10:29.58,对白,,0,0,0,,or not?
+Dialogue: 0,0:10:31.20,0:10:31.76,对白,,0,0,0,,No.
+Dialogue: 0,0:10:32.04,0:10:33.14,对白,,0,0,0,,Chao Xiaoshu!
+Dialogue: 0,0:10:46.68,0:10:48.04,对白,,0,0,0,,I'm a small fish.
+Dialogue: 0,0:10:49.22,0:10:49.89,对白,,0,0,0,,However,
+Dialogue: 0,0:10:50.84,0:10:52.68,对白,,0,0,0,,I don't want to stay in a pond,
+Dialogue: 0,0:10:53.58,0:10:55.60,对白,,0,0,0,,even if it's a pond as big as the sea.
+Dialogue: 0,0:10:56.60,0:10:59.28,对白,,0,0,0,,If I really have to make a choice,
+Dialogue: 0,0:11:00.96,0:11:02.92,对白,,0,0,0,,I think I'll go ashore.
+Dialogue: 0,0:11:03.70,0:11:05.32,对白,,0,0,0,,But can you find a pond
+Dialogue: 0,0:11:05.88,0:11:08.20,对白,,0,0,0,,bigger than our Great Tang?
+Dialogue: 0,0:11:11.00,0:11:12.20,对白,,0,0,0,,Jianghu is smaller,
+Dialogue: 0,0:11:13.28,0:11:14.00,对白,,0,0,0,,but it's far enough away,
+Dialogue: 0,0:11:15.80,0:11:16.88,对白,,0,0,0,,so it's free.
+Dialogue: 0,0:11:20.38,0:11:21.76,对白,,0,0,0,,Free to do what?
+Dialogue: 0,0:11:23.44,0:11:24.94,对白,,0,0,0,,Free to make no choice.
+Dialogue: 0,0:11:29.64,0:11:30.31,对白,,0,0,0,,Chao.
+Dialogue: 0,0:11:38.36,0:11:40.28,对白,,0,0,0,,When I sneaked out of the palace,
+Dialogue: 0,0:11:41.36,0:11:43.88,对白,,0,0,0,,you took me to the casino secretly.
+Dialogue: 0,0:11:45.56,0:11:46.61,对白,,0,0,0,,Do you still remember those days?
+Dialogue: 0,0:11:49.00,0:11:51.16,对白,,0,0,0,,When you were detained in the Academy
+Dialogue: 0,0:11:51.92,0:11:52.93,对白,,0,0,0,,and kept in the city east,
+Dialogue: 0,0:11:54.68,0:11:55.81,对白,,0,0,0,,did you blame me?
+Dialogue: 0,0:13:27.44,0:13:29.39,对白,,0,0,0,,So, you also don't want to stay here.
+Dialogue: 0,0:13:34.52,0:13:35.20,对白,,0,0,0,,Wait.
+Dialogue: 0,0:13:47.01,0:13:48.52,对白,,0,0,0,,Chao Xiaoshu?
+Dialogue: 0,0:14:15.76,0:14:17.96,对白,,0,0,0,,Having been caged for so long,
+Dialogue: 0,0:14:18.36,0:14:20.75,对白,,0,0,0,,I finally returned to where I belong.
+Dialogue: 0,0:14:57.48,0:14:58.56,对白,,0,0,0,,That is...
+Dialogue: 0,0:15:00.04,0:15:01.79,对白,,0,0,0,,the Fulfillment Realm?
+Dialogue: 0,0:15:10.96,0:15:12.15,对白,,0,0,0,,The Fulfillment Realm.
+Dialogue: 0,0:15:13.21,0:15:14.20,对白,,0,0,0,,It's a shame
+Dialogue: 0,0:15:15.29,0:15:17.87,对白,,0,0,0,,that he was born more than a decade late.
+Dialogue: 0,0:15:20.93,0:15:23.03,对白,,0,0,0,,You still dream of taking a concubine?
+Dialogue: 0,0:15:23.03,0:15:24.70,对白,,0,0,0,,Why can't I take one?
+Dialogue: 0,0:15:24.70,0:15:26.48,对白,,0,0,0,,The tyke Ning Que next door
+Dialogue: 0,0:15:26.48,0:15:28.56,对白,,0,0,0,,could have a maid, though he is so young.
+Dialogue: 0,0:15:28.56,0:15:30.54,对白,,0,0,0,,Why can't I have a woman to warm my feet?
+Dialogue: 0,0:15:31.16,0:15:32.04,对白,,0,0,0,,Don't even think about it.
+Dialogue: 0,0:15:32.04,0:15:32.80,对白,,0,0,0,,- Huh? - Listen up.
+Dialogue: 0,0:15:32.80,0:15:34.39,对白,,0,0,0,,- Why do that old couple - Unless Ning Que
+Dialogue: 0,0:15:34.39,0:15:35.87,对白,,0,0,0,,- get me involved? - becomes an Emperor.
+Dialogue: 0,0:15:35.87,0:15:37.64,对白,,0,0,0,,They even judge a courtier.
+Dialogue: 0,0:15:37.72,0:15:39.27,对白,,0,0,0,,What are you talking about? How could it be possible?
+Dialogue: 0,0:15:39.40,0:15:40.24,对白,,0,0,0,,Shut up. That's enough.
+Dialogue: 0,0:15:40.24,0:15:41.69,对白,,0,0,0,,I'll impeach them
+Dialogue: 0,0:15:41.90,0:15:42.81,对白,,0,0,0,,when I enter the palace.
+Dialogue: 0,0:15:43.17,0:15:44.62,对白,,0,0,0,,So their whole family will be executed.
+Dialogue: 0,0:15:45.29,0:15:46.98,对白,,0,0,0,,You are in such a good mood.
+Dialogue: 0,0:15:47.98,0:15:49.60,对白,,0,0,0,,I wonder if someone still remembers
+Dialogue: 0,0:15:49.68,0:15:51.57,对白,,0,0,0,,that he'll take the Academy's entrance exam.
+Dialogue: 0,0:15:51.76,0:15:54.20,对白,,0,0,0,,I certainly remember that.
+Dialogue: 0,0:15:54.48,0:15:56.11,对白,,0,0,0,,But I have a different identity now.
+Dialogue: 0,0:15:56.24,0:15:56.82,对白,,0,0,0,,See?
+Dialogue: 0,0:15:57.07,0:15:58.44,对白,,0,0,0,,The Imperial Guard.
+Dialogue: 0,0:16:01.12,0:16:03.44,对白,,0,0,0,,How much can you make a month?
+Dialogue: 0,0:16:03.87,0:16:05.32,对白,,0,0,0,,General Xu didn't tell me.
+Dialogue: 0,0:16:05.70,0:16:08.49,对白,,0,0,0,,I guess it'll be about 40 or 50 taels a month.
+Dialogue: 0,0:16:09.84,0:16:10.71,对白,,0,0,0,,Not so much.
+Dialogue: 0,0:16:11.84,0:16:12.88,对白,,0,0,0,,Come on. Sang Sang.
+Dialogue: 0,0:16:13.24,0:16:16.32,对白,,0,0,0,,We have 2,000 taels of silver now.
+Dialogue: 0,0:16:16.76,0:16:18.30,对白,,0,0,0,,So we should be generous
+Dialogue: 0,0:16:18.68,0:16:19.90,对白,,0,0,0,,in the future.
+Dialogue: 0,0:16:21.02,0:16:22.59,对白,,0,0,0,,Be generous.
+Dialogue: 0,0:16:22.59,0:16:23.88,对白,,0,0,0,,Yes. Generous.
+Dialogue: 0,0:16:24.08,0:16:24.95,对白,,0,0,0,,Generous.
+Dialogue: 0,0:16:24.95,0:16:26.28,对白,,0,0,0,,Haha.
+Dialogue: 0,0:16:26.71,0:16:27.25,对白,,0,0,0,,Young master.
+Dialogue: 0,0:16:35.21,0:16:36.60,对白,,0,0,0,,Mister Ning, greetings.
+Dialogue: 0,0:16:37.49,0:16:38.61,对白,,0,0,0,,Greetings, Second Brother.
+Dialogue: 0,0:16:39.00,0:16:41.15,对白,,0,0,0,,Did that brat Xu Chongshan tell you so?
+Dialogue: 0,0:16:41.92,0:16:42.96,对白,,0,0,0,,You've got a problem?
+Dialogue: 0,0:16:43.40,0:16:43.88,对白,,0,0,0,,No.
+Dialogue: 0,0:16:44.14,0:16:46.12,对白,,0,0,0,,It's been so many years since I was called that.
+Dialogue: 0,0:16:47.46,0:16:48.91,对白,,0,0,0,,I'm going to leave Chang'an.
+Dialogue: 0,0:16:49.31,0:16:51.00,对白,,0,0,0,,So I've brought my brothers to see you.
+Dialogue: 0,0:16:51.29,0:16:52.35,对白,,0,0,0,,You've met Qi the Fourth.
+Dialogue: 0,0:16:52.95,0:16:53.89,对白,,0,0,0,,That's Liu the Fifth.
+Dialogue: 0,0:16:54.88,0:16:55.45,对白,,0,0,0,,Chang the Third.
+Dialogue: 0,0:16:55.88,0:16:56.38,对白,,0,0,0,,Fei the Sixth.
+Dialogue: 0,0:16:57.48,0:16:58.64,对白,,0,0,0,,We are all brothers.
+Dialogue: 0,0:16:59.43,0:16:59.79,对白,,0,0,0,,Yes.
+Dialogue: 0,0:17:00.00,0:17:01.36,对白,,0,0,0,,Should you have business,
+Dialogue: 0,0:17:01.72,0:17:02.96,对白,,0,0,0,,ask them for help anytime.
+Dialogue: 0,0:17:03.92,0:17:06.11,对白,,0,0,0,,And, please take care of them if they have any trouble.
+Dialogue: 0,0:17:06.52,0:17:06.96,对白,,0,0,0,,Certainly.
+Dialogue: 0,0:17:07.60,0:17:08.01,对白,,0,0,0,,Yes.
+Dialogue: 0,0:17:10.06,0:17:11.20,对白,,0,0,0,,Bye, brother.
+Dialogue: 0,0:17:15.44,0:17:16.58,对白,,0,0,0,,So, we are brothers now?
+Dialogue: 0,0:17:23.06,0:17:24.08,对白,,0,0,0,,We need time
+Dialogue: 0,0:17:24.72,0:17:26.96,对白,,0,0,0,,to prove if we can be brothers.
+Dialogue: 0,0:17:27.54,0:17:29.07,对白,,0,0,0,,Won't it be embarrassing if I agree
+Dialogue: 0,0:17:29.32,0:17:30.54,对白,,0,0,0,,once you say we are brothers?
+Dialogue: 0,0:17:35.02,0:17:36.37,对白,,0,0,0,,I guess we can be brothers
+Dialogue: 0,0:17:36.44,0:17:37.84,对白,,0,0,0,,in a few years.
+Dialogue: 0,0:17:38.17,0:17:40.40,对白,,0,0,0,,But since you are leaving suddenly,
+Dialogue: 0,0:17:40.60,0:17:42.22,对白,,0,0,0,,I'm still embarrassed.
+Dialogue: 0,0:17:50.80,0:17:51.27,对白,,0,0,0,,Young master.
+Dialogue: 0,0:17:51.42,0:17:52.47,对白,,0,0,0,,It's late.
+Dialogue: 0,0:17:52.64,0:17:53.42,对白,,0,0,0,,Time to eat noodles.
+Dialogue: 0,0:17:55.48,0:17:56.70,对白,,0,0,0,,One life.
+Dialogue: 0,0:17:56.88,0:17:58.08,对白,,0,0,0,,Two bowls of noodles
+Dialogue: 0,0:17:58.38,0:18:00.81,对白,,0,0,0,,with a fried egg.
+Dialogue: 0,0:18:12.67,0:18:14.18,对白,,0,0,0,,I will be the eldest brother.
+Dialogue: 0,0:18:14.59,0:18:15.04,对白,,0,0,0,,Xiaoshu,
+Dialogue: 0,0:18:15.33,0:18:16.28,对白,,0,0,0,,you are the second.
+Dialogue: 0,0:18:16.52,0:18:17.44,对白,,0,0,0,,I'll call you Second Brother.
+Dialogue: 0,0:18:17.72,0:18:18.50,对白,,0,0,0,,And you guys,
+Dialogue: 0,0:18:18.65,0:18:19.28,对白,,0,0,0,,Chang the Third,
+Dialogue: 0,0:18:19.28,0:18:19.80,对白,,0,0,0,,Qi the Fourth,
+Dialogue: 0,0:18:19.84,0:18:20.39,对白,,0,0,0,,Liu the Fifth,
+Dialogue: 0,0:18:20.88,0:18:21.28,对白,,0,0,0,,and Fei the Sixth.
+Dialogue: 0,0:18:21.80,0:18:22.76,对白,,0,0,0,,The capital
+Dialogue: 0,0:18:23.12,0:18:24.60,对白,,0,0,0,,belongs to our Yuloong Gang from now on.
+Dialogue: 0,0:21:16.72,0:21:17.46,对白,,0,0,0,,What do you want?
+Dialogue: 0,0:21:17.84,0:21:18.44,对白,,0,0,0,,Young master.
+Dialogue: 0,0:21:18.72,0:21:20.34,对白,,0,0,0,,It's just a few days before the exam.
+Dialogue: 0,0:21:21.68,0:21:22.67,对白,,0,0,0,,You mean that?
+Dialogue: 0,0:21:22.92,0:21:23.80,对白,,0,0,0,,Don't worry.
+Dialogue: 0,0:21:23.92,0:21:25.86,对白,,0,0,0,,I will pass.
+Dialogue: 0,0:21:31.33,0:21:33.00,对白,,0,0,0,,Have you finished those real exam questions?
+Dialogue: 0,0:21:36.33,0:21:38.55,对白,,0,0,0,,Why can't I avoid you anywhere?
+Dialogue: 0,0:21:38.88,0:21:44.69,对白,,0,0,0,,Have you no sense of anti-involution?

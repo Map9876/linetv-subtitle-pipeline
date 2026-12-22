@@ -1,0 +1,437 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0,0,0,1
+Style: judul,Noto Sans,60,&H007938E4,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,0,0,0,1
+Style: judul ep1,Noto Sans,70,&H000F0500,&H000000FF,&H00FAF9F1,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,0,0,0,1
+Style: judul ep2,Noto Sans,70,&H00FFFFFF,&H000000FF,&H001E7683,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0,0,0,1
+Style: Copy of dialog,Noto Sans,70,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,4,3,0,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:21.75,0:00:25.25,tanda,,0,0,0,,{\fad(200,200)\an8\fs100\bord5\blur0\3c&H3C0050&\c&HEBEDFC&\pos(690,20)}Kejutan
+Dialogue: 0,0:02:07.98,0:02:10.99,tanda,,0,0,0,,{\fs100\fax0.3\an5\blur0\c&H363733&\frz341\move(1015,262.4,1015,345.6,23,2984)}\h\hLaboratorium Kimia\h\h
+Dialogue: 0,0:15:13.07,0:15:16.08,tanda,,0,0,0,,{\bord2\fad(700,200)\fs65\an5\blur0\pos(1694.4,312)\c&H010705&\3c&HD8FAED&}Rentaro sedikit\Nsalah paham
+Dialogue: 0,0:18:16.82,0:18:18.32,tanda,,0,0,0,,{\fad(300,0)\an5\fs70\c&H12180C&\pos(1144,678.4)}Untuk 1 orang
+Dialogue: 0,0:18:16.07,0:18:18.32,tanda,,0,0,0,,{\fad(300,0)\an5\fs70\c&H12180C&\pos(1001.6,384)}Untuk 5 orang
+Dialogue: 0,0:18:51.61,0:18:53.90,tanda,,0,0,0,,{\fad(100,100)\fs70\bord5\an5\blur0\c&H0E0E0E&\3c&HF7FFF4&\pos(1704,78.4)}Besar
+Dialogue: 0,0:18:51.88,0:18:53.90,tanda,,0,0,0,,{\fad(100,100)\fs70\bord5\an5\blur0\c&H0E0E0E&\3c&HF7FFF4&\pos(1702.4,507.2)}Untuk cowok
+Dialogue: 0,0:18:52.25,0:18:53.90,tanda,,0,0,0,,{\fad(100,100)\fs70\bord5\an5\blur0\c&H0E0E0E&\3c&HF7FFF4&\pos(942.4,80)}Imut
+Dialogue: 0,0:18:52.50,0:18:53.90,tanda,,0,0,0,,{\fad(100,100)\fs70\bord5\an5\blur0\c&H0E0E0E&\3c&HF7FFF4&\pos(929.6,516.8)}Untuk cewek
+Dialogue: 10,0:00:01.06,0:00:02.99,dialog,,0,0,0,,Ayo cepat, Rentaro!
+Dialogue: 10,0:00:02.99,0:00:04.94,dialog,,0,0,0,,Hari ini kita pasti akan makan
+Dialogue: 10,0:00:04.94,0:00:08.42,dialog,,0,0,0,,Panekuk Gairah Cinta, yang cuma dibatasi\Nuntuk lima pasangan pertama!
+Dialogue: 10,0:00:08.42,0:00:12.53,dialog,,0,0,0,,"Kita, Empat Raja Langit\Nharus menduduki empat negara."
+Dialogue: 10,0:00:12.53,0:00:15.12,dialog,,0,0,0,,Jangan bilang aku akan\Nmakan porsi empat orang?!
+Dialogue: 10,0:00:15.12,0:00:16.81,dialog,,0,0,0,,Tentu saja!
+Dialogue: 10,0:00:26.75,0:00:31.12,dialog,,0,0,0,,Akan lebih efisien jika Aijo Rentaro\Nmeminum porsinya setelah diblender.
+Dialogue: 10,0:00:31.12,0:00:33.57,dialog,,0,0,0,,Itu tidak akan cocok\Nuntuk dimasukkan Instagram!
+Dialogue: 10,0:00:33.57,0:00:35.02,dialog,,0,0,0,,Ayo kita bergegas!
+Dialogue: 10,0:00:38.02,0:00:44.16,dialog,,0,0,0,,Aku sayang, aku sangat suka, sangatlah cinta,\Ntak terhentikan♪
+Dialogue: 10,0:00:44.16,0:00:46.68,dialog,,0,0,0,,Perasaan egois ini♪
+Dialogue: 10,0:00:46.68,0:00:52.32,dialog,,0,0,0,,Di dunia ini, hanya kamu kekasih hatiku♪
+Dialogue: 10,0:00:52.32,0:00:54.01,dialog,,0,0,0,,(Serius! Cenut!)\NAku sangat cinta♪
+Dialogue: 10,0:01:04.00,0:01:08.73,dialog,,0,0,0,,Apa pun takdirnya,\Nmata kita sudah saling merasakan♪
+Dialogue: 10,0:01:08.73,0:01:12.12,dialog,,0,0,0,,Gravitasi saling menarik satu sama lain\Nsudah sejak dahulu kala♪
+Dialogue: 10,0:01:12.12,0:01:14.34,dialog,,0,0,0,,Karena cintamu bagaikan cahaya mentari♪
+Dialogue: 10,0:01:14.34,0:01:17.01,dialog,,0,0,0,,Setiap kamu nekat melakukan sesuatu♪
+Dialogue: 10,0:01:17.01,0:01:19.57,dialog,,0,0,0,,Terlihat begitu manis♪
+Dialogue: 10,0:01:19.57,0:01:22.14,dialog,,0,0,0,,Aku bangga karena kamu menyukaiku♪
+Dialogue: 10,0:01:22.14,0:01:24.57,dialog,,0,0,0,,Hatiku menemukan penemuan baru♪
+Dialogue: 10,0:01:24.57,0:01:29.66,dialog,,0,0,0,,Kalau kamu memandang dengan begitu tulus♪
+Dialogue: 10,0:01:29.66,0:01:32.12,dialog,,0,0,0,,Aku tidak tahu harus berbuat apa♪
+Dialogue: 10,0:01:32.12,0:01:34.89,dialog,,0,0,0,,Rasanya kamu bisa melakukan apa saja♪
+Dialogue: 10,0:01:34.89,0:01:38.70,dialog,,0,0,0,,Apa saja untukmu, ya♪
+Dialogue: 10,0:01:38.70,0:01:44.20,dialog,,0,0,0,,Hai kekasih yang sangat amat kucintai♪
+Dialogue: 10,0:01:44.20,0:01:46.63,dialog,,0,0,0,,Kapasitas cintaku tak ada batasnya♪
+Dialogue: 10,0:01:46.63,0:01:49.16,dialog,,0,0,0,,Aku juga, lo♪
+Dialogue: 10,0:01:49.16,0:01:54.97,dialog,,0,0,0,,Makanya kan terus kunyatakan\Nbahwa aku sangat amat mencintaimu♪
+Dialogue: 10,0:01:54.97,0:01:58.57,dialog,,0,0,0,,Jadi cepat peluk dan cium aku♪
+Dialogue: 10,0:01:58.57,0:02:03.51,dialog,,0,0,0,,Mandikan aku dengan cintamu x100\Nbukan yang seperseratus♪
+Dialogue: 10,0:02:03.99,0:02:05.43,dialog,,0,0,0,,Aku sayang kamu♪\N(Muah)
+Dialogue: 10,0:02:11.72,0:02:13.19,dialog,,0,0,0,,Apa dia ada di sini?
+Dialogue: 10,0:02:13.99,0:02:18.49,dialog,,0,0,0,,Kejutan yang kurasakan kemarin di sini,\Ndia adalah jodohku.
+Dialogue: 10,0:02:20.05,0:02:22.50,dialog,,0,0,0,,Permisi.
+Dialogue: 10,0:02:26.98,0:02:28.88,dialog,,0,0,0,,Selamat datang di ekskul kimia!
+Dialogue: 10,0:02:30.37,0:02:31.64,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:02:31.64,0:02:34.61,dialog,,0,0,0,,Orang itu tidak ada di sini, ya?
+Dialogue: 10,0:02:34.61,0:02:36.10,dialog,,0,0,0,,Namamu siapa?
+Dialogue: 10,0:02:36.10,0:02:38.64,dialog,,0,0,0,,Namaku Aijo Rentaro.
+Dialogue: 10,0:02:38.64,0:02:41.29,dialog,,0,0,0,,Rentaro, ya?\NSenang berkenalan denganmu!
+Dialogue: 10,0:02:41.29,0:02:44.27,dialog,,0,0,0,,Yakuzen Kusuri ini adalah\Nanggota dari ekskul kimia, nanoda!
+Dialogue: 10,0:02:44.27,0:02:45.41,dialog,,0,0,0,,Nanoda?!
+Dialogue: 10,0:02:45.41,0:02:47.90,dialog,,0,0,0,,Nanoda kan kata-kata\Nyang jarang dipakai...
+Dialogue: 10,0:02:47.90,0:02:51.40,dialog,,0,0,0,,Silakan minum tehnya, nanoda.
+Dialogue: 10,0:02:51.40,0:02:53.03,dialog,,0,0,0,,Di gelas kimia?!
+Dialogue: 10,0:02:53.03,0:02:55.22,dialog,,0,0,0,,Tidak perlu repot-repot!
+Dialogue: 10,0:02:55.22,0:02:56.44,dialog,,0,0,0,,Aku hanya...
+Dialogue: 10,0:02:56.44,0:02:57.94,dialog,,0,0,0,,Kamu sedang beruntung!
+Dialogue: 10,0:02:57.94,0:03:02.13,dialog,,0,0,0,,Kusuri baru saja menyelesaikan\Nobat yang menarik, nanoda!
+Dialogue: 10,0:03:03.54,0:03:07.44,dialog,,0,0,0,,Aku ke sini untuk mencari seseorang\Nbukan untuk tugas sekolah...
+Dialogue: 10,0:03:07.44,0:03:09.46,dialog,,0,0,0,,Kamu tunggu di sana sambil minum tehnya.
+Dialogue: 10,0:03:09.46,0:03:11.13,dialog,,0,0,0,,Begini...
+Dialogue: 10,0:03:11.13,0:03:14.18,dialog,,0,0,0,,Jangan mengintip!\NKamu tunggu dulu di sana, nanoda!
+Dialogue: 10,0:03:14.18,0:03:17.83,dialog,,0,0,0,,Percuma, dia tidak mendengarkanku sama sekali.
+Dialogue: 10,0:03:20.71,0:03:23.97,dialog,,0,0,0,,Tidak ada salahnya melihat\Napa yang ingin ia perlihatkan padaku.
+Dialogue: 10,0:03:23.97,0:03:27.94,dialog,,0,0,0,,Tapi aku mungkin tidak akan\Nbisa mengerti bagusnya di mana,
+Dialogue: 10,0:03:27.94,0:03:30.77,dialog,,0,0,0,,karena aku bukan ahli kimia.
+Dialogue: 10,0:03:30.77,0:03:35.01,dialog,,0,0,0,,Lihat ini!\NObat yang menjadikanmu manusia magnet!
+Dialogue: 10,0:03:35.01,0:03:37.29,dialog,,0,0,0,,Ini sudah bisa menang penghargaan Nobel!
+Dialogue: 10,0:03:37.29,0:03:40.51,dialog,,0,0,0,,Ketika paku ditarik magnet,
+Dialogue: 10,0:03:40.51,0:03:44.49,dialog,,0,0,0,,paku itu akan mendapatkan\Ndaya magnet untuk sementara.
+Dialogue: 10,0:03:45.35,0:03:48.71,dialog,,0,0,0,,Sederhananya, obat ini adalah\Nmagnet siap minum!
+Dialogue: 10,0:03:48.71,0:03:54.13,dialog,,0,0,0,,Dengan meminumnya, obat ini memengaruhi\Nzat besi dalam darah seperti paku itu
+Dialogue: 10,0:03:54.13,0:03:56.01,dialog,,0,0,0,,dan membuatnya memiliki\Ndaya magnet!
+Dialogue: 10,0:03:56.01,0:03:57.85,dialog,,0,0,0,,Begitu, ya...?
+Dialogue: 10,0:03:57.85,0:03:59.99,dialog,,0,0,0,,Kamu akan mengerti setelah meminumnya!
+Dialogue: 10,0:03:59.99,0:04:01.28,dialog,,0,0,0,,Kamu ingin aku meminumnya?!
+Dialogue: 10,0:04:01.28,0:04:06.26,dialog,,0,0,0,,Untuk mengetahui seperti apa efeknya,\NKusuri harus mencobanya sendiri.
+Dialogue: 10,0:04:06.26,0:04:07.23,dialog,,0,0,0,,Misalnya...
+Dialogue: 10,0:04:07.23,0:04:09.78,dialog,,0,0,0,,Nark*ba itu contoh yang bagus.
+Dialogue: 10,0:04:09.78,0:04:11.99,dialog,,0,0,0,,Kamu sudah pernah mencoba nark*ba?!
+Dialogue: 10,0:04:12.78,0:04:16.10,dialog,,0,0,0,,Sejujurnya, sebagai anggota ekskul kimia,\NKusuri tertarik mencobanya.
+Dialogue: 10,0:04:16.10,0:04:17.65,dialog,,0,0,0,,Aku mohon, jangan mencobanya!
+Dialogue: 10,0:04:18.61,0:04:21.64,dialog,,0,0,0,,Cepatlah minum!
+Dialogue: 10,0:04:26.14,0:04:27.25,dialog,,0,0,0,,Ini luar biasa!
+Dialogue: 10,0:04:27.25,0:04:30.39,dialog,,0,0,0,,Tubuhku bereaksi seperti magnet.
+Dialogue: 10,0:04:31.30,0:04:35.51,dialog,,0,0,0,,Ini adalah kekuatan obat yang diciptakan\Noleh Yakuzen Kusuri ini!
+Dialogue: 10,0:04:35.51,0:04:38.67,dialog,,0,0,0,,Oh ya, setelah minum obat itu,
+Dialogue: 10,0:04:38.67,0:04:42.98,dialog,,0,0,0,,kamu akan sembelit selama tiga hari tiga malam,\Njadi persiapkan dirimu!
+Dialogue: 10,0:04:42.98,0:04:44.55,dialog,,0,0,0,,Aku jadi kelinci percobaan?!
+Dialogue: 10,0:04:44.55,0:04:46.66,dialog,,0,0,0,,Kemudian...
+Dialogue: 10,0:04:46.66,0:04:52.02,dialog,,0,0,0,,Apa jadinya kalau Kusuri minum obat yang\Nkutubnya berbeda dari yang Rentaro minum?
+Dialogue: 10,0:05:02.74,0:05:05.04,dialog,,0,0,0,,Kita akan melekat seperti ini.
+Dialogue: 10,0:05:07.68,0:05:12.91,dialog,,0,0,0,,Apa-apaan makhluk mungil dan imut ini?!
+Dialogue: 10,0:05:12.91,0:05:14.30,dialog,,0,0,0,,Omong-omong,
+Dialogue: 10,0:05:14.30,0:05:20.43,dialog,,0,0,0,,kalau kita meminum dengan kutub yang sama,\Nkita akan melekat seperti ini.
+Dialogue: 10,0:05:20.43,0:05:22.47,dialog,,0,0,0,,Kalau sudah tahu jangan bilang, dong!
+Dialogue: 10,0:05:22.47,0:05:24.67,dialog,,0,0,0,,Ini aneh sekali...
+Dialogue: 10,0:05:24.67,0:05:28.47,dialog,,0,0,0,,Efek daya magnetnya lebih kuat dari\Nyang Kusuri bayangkan, kita tidak bisa lepas.
+Dialogue: 10,0:05:29.15,0:05:33.29,dialog,,0,0,0,,Tapi tidak masalah,\Nefeknya akan hilang setelah lewat 10 menit!
+Dialogue: 10,0:05:33.29,0:05:35.82,dialog,,0,0,0,,Untunglah.
+Dialogue: 10,0:05:37.30,0:05:40.24,dialog,,0,0,0,,Oh ya, Kusuri sudah menahan\Nbuang air kecil dari tadi.
+Dialogue: 10,0:05:40.24,0:05:41.84,dialog,,0,0,0,,Kamu otak udang?!
+Dialogue: 10,0:05:41.84,0:05:44.90,dialog,,0,0,0,,Kamu akan buang air kecil selagi\Nkita melekat seperti ini?!
+Dialogue: 10,0:05:44.90,0:05:47.85,dialog,,0,0,0,,Pergi ke kamar kecil\Nsaat melakukan eksperimen itu merepotkan.
+Dialogue: 10,0:05:47.85,0:05:49.75,dialog,,0,0,0,,Tapi jangan khawatir.
+Dialogue: 10,0:05:49.75,0:05:54.34,dialog,,0,0,0,,Kusuri selalu pakai popok,\Njadi buang air kecil di sini pun tidak masalah!
+Dialogue: 10,0:05:54.34,0:05:55.66,dialog,,0,0,0,,Ya tetap masalah, dong!
+Dialogue: 10,0:05:55.66,0:05:57.94,dialog,,0,0,0,,Kusuri sudah di ujung tanduk.
+Dialogue: 10,0:05:57.94,0:05:59.01,dialog,,0,0,0,,Ah...
+Dialogue: 10,0:05:59.01,0:06:05.51,dialog,,0,0,0,,Hentikan!\NKamu akan membuka dunia baru untukku!
+Dialogue: 10,0:06:06.74,0:06:09.41,dialog,,0,0,0,,Akhirnya efek obatnya habis.
+Dialogue: 10,0:06:09.41,0:06:13.14,dialog,,0,0,0,,Apa kamu mengerti betapa luar biasanya\Nobat-obatan sekarang, Rentaro?
+Dialogue: 10,0:06:13.14,0:06:13.86,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:06:13.86,0:06:18.55,dialog,,0,0,0,,Kusuri suka membuat obat hebat semacam ini!
+Dialogue: 10,0:06:18.55,0:06:20.31,dialog,,0,0,0,,Ada lagi yang lainnya!
+Dialogue: 10,0:06:20.31,0:06:23.06,dialog,,0,0,0,,Ini obat yang bisa membuatmu\Nmelihat dalam kegelapan.
+Dialogue: 10,0:06:23.06,0:06:25.68,dialog,,0,0,0,,Sedangkan ini obat yang bisa memperlambat\Nsuara yang didengarkan!
+Dialogue: 10,0:06:25.68,0:06:27.50,dialog,,0,0,0,,Kemudian...!
+Dialogue: 10,0:06:29.35,0:06:32.55,dialog,,0,0,0,,Dia benar-benar menyukai obat-obatan, ya?
+Dialogue: 10,0:06:33.25,0:06:36.76,dialog,,0,0,0,,Gadis ini tampak sangat berkilau.
+Dialogue: 10,0:06:36.76,0:06:38.40,dialog,,0,0,0,,Tunggu, bukan itu!
+Dialogue: 10,0:06:38.40,0:06:41.14,dialog,,0,0,0,,Aku datang kemari untuk bertemu jodoh\Nyang aku lihat kemarin!
+Dialogue: 10,0:06:42.23,0:06:45.51,dialog,,0,0,0,,Tadinya begitu, tapi...
+Dialogue: 10,0:06:45.51,0:06:49.19,dialog,,0,0,0,,Kenapa aku malah tertarik\Ndengan gadis ini?
+Dialogue: 10,0:06:50.91,0:06:55.74,dialog,,0,0,0,,Kamu pasti sedang terkagum\Ndengan keimutan Kusuri, 'kan?
+Dialogue: 10,0:06:55.74,0:06:57.40,dialog,,0,0,0,,Kenapa kamu tahu?!
+Dialogue: 10,0:06:57.40,0:07:03.40,dialog,,0,0,0,,Sejujurnya, Kusuri memasukkan ramuan cinta\Ndi dalam teh yang kamu minum!
+Dialogue: 10,0:07:03.40,0:07:04.53,dialog,,0,0,0,,Apa?!
+Dialogue: 10,0:07:05.96,0:07:07.84,dialog,,0,0,0,,Kamu tahu,
+Dialogue: 10,0:07:10.92,0:07:14.01,dialog,,0,0,0,,Kusuri jatuh cinta dengan Rentaro\Npada pandangan pertama!
+Dialogue: 10,0:07:14.01,0:07:18.17,dialog,,0,0,0,,Kusuri jatuh cinta padamu, Rentaro!\NJadilah pacarku!
+Dialogue: 10,0:07:19.29,0:07:24.30,dialog,,0,0,0,,Tapi dengan ramuan cinta itu,\Ntidak mungkin kamu bisa menolakku...
+Dialogue: 10,0:07:25.70,0:07:27.30,dialog,,0,0,0,,Muntah?!
+Dialogue: 10,0:07:28.18,0:07:30.95,dialog,,0,0,0,,Kenapa kamu malah muntah\Nsaat lagi ditembak cewek?!
+Dialogue: 10,0:07:30.95,0:07:32.18,dialog,,0,0,0,,Kurang ajar!
+Dialogue: 10,0:07:32.18,0:07:34.27,dialog,,0,0,0,,Apa kamu tidak punya sopan santun?!
+Dialogue: 10,0:07:34.27,0:07:37.57,dialog,,0,0,0,,Aku tidak mau diceramahi begitu\Noleh orang yang pipis di celana orang lain!
+Dialogue: 10,0:07:38.92,0:07:40.48,dialog,,0,0,0,,Jangan salah paham.
+Dialogue: 10,0:07:40.48,0:07:42.82,dialog,,0,0,0,,Yang kumuntahkan adalah ramuan cintanya.
+Dialogue: 10,0:07:44.57,0:07:47.84,dialog,,0,0,0,,Kenapa?\NKamu seharusnya jatuh cinta padaku.
+Dialogue: 10,0:07:47.84,0:07:49.58,dialog,,0,0,0,,Apa obatnya tidak efektif?
+Dialogue: 10,0:07:49.58,0:07:52.08,dialog,,0,0,0,,Tidak, bukan seperti itu...
+Dialogue: 10,0:07:52.08,0:07:57.14,dialog,,0,0,0,,Apa kamu sebegitu tidak inginnya\Nberpacaran dengan Kusuri?
+Dialogue: 10,0:08:01.30,0:08:04.83,dialog,,0,0,0,,Padahal Kusuri begitu mencintaimu!
+Dialogue: 10,0:08:04.83,0:08:08.10,dialog,,0,0,0,,Apa Kusuri bukan tipemu?!
+Dialogue: 10,0:08:08.10,0:08:09.34,dialog,,0,0,0,,Biar kubuat kamu overdosis!
+Dialogue: 10,0:08:09.34,0:08:10.10,dialog,,0,0,0,,Kamu salah!
+Dialogue: 10,0:08:11.09,0:08:15.35,dialog,,0,0,0,,Aku ingin menjawab pengakuan cintamu\Ndengan perasaanku sendiri!
+Dialogue: 10,0:08:15.35,0:08:17.32,dialog,,0,0,0,,Bukan dari pengaruh obat-obatan!
+Dialogue: 10,0:08:17.32,0:08:18.48,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:08:26.76,0:08:29.04,dialog,,0,0,0,,Itu adalah reaksi penolakan obat!
+Dialogue: 10,0:08:29.04,0:08:34.25,dialog,,0,0,0,,Apa Kusuri membuatnya terlalu kuat\Nkarena ingin bikin dia jatuh cinta padaku?
+Dialogue: 10,0:08:34.25,0:08:36.00,dialog,,0,0,0,,Rentaro!
+Dialogue: 10,0:08:36.00,0:08:40.75,dialog,,0,0,0,,Minum obat penetral ini!
+Dialogue: 10,0:08:41.98,0:08:43.51,dialog,,0,0,0,,Gawat!
+Dialogue: 10,0:08:43.51,0:08:47.26,dialog,,0,0,0,,Reaksi penolakannya terlalu kuat,\Ntidak mungkin dia bisa meminumnya!
+Dialogue: 10,0:08:48.34,0:08:51.33,dialog,,0,0,0,,Kalau seperti ini, tidak ada pilihan\Nselain memaksanya minum!
+Dialogue: 10,0:09:06.77,0:09:11.09,dialog,,0,0,0,,Syukurlah, reaksi penolakannya sudah mereda.
+Dialogue: 10,0:09:11.09,0:09:15.79,dialog,,0,0,0,,Dengan ini, efek ramuan cinta\Njuga akan menghilang.
+Dialogue: 10,0:09:21.16,0:09:26.30,dialog,,0,0,0,,Tapi kamu masih terlihat imut?
+Dialogue: 10,0:09:34.05,0:09:37.85,dialog,,0,0,0,,Efek obatnya seharusnya sudah hilang.
+Dialogue: 10,0:09:37.85,0:09:40.55,dialog,,0,0,0,,Apakah reaksi penolakan itu terjadi
+Dialogue: 10,0:09:40.55,0:09:43.05,dialog,,0,0,0,,karena dia sudah jatuh cinta pada Kusuri?
+Dialogue: 10,0:09:43.05,0:09:46.93,dialog,,0,0,0,,Jadi tidak bisa untuk jatuh cinta lagi?!
+Dialogue: 10,0:09:46.93,0:09:48.70,dialog,,0,0,0,,Rentaro!
+Dialogue: 10,0:09:49.40,0:09:50.70,dialog,,0,0,0,,Iya?!
+Dialogue: 10,0:09:50.70,0:09:53.57,dialog,,0,0,0,,Tolong, jadilah pacar Kusuri!
+Dialogue: 10,0:09:53.57,0:09:54.95,dialog,,0,0,0,,Menembak sambil sujud sempurna?!
+Dialogue: 10,0:09:54.95,0:09:56.69,dialog,,0,0,0,,Kusuri sangat mencintaimu!
+Dialogue: 10,0:09:56.69,0:09:59.41,dialog,,0,0,0,,Setara dengan cintaku kepada obat-obatan.
+Dialogue: 10,0:09:59.41,0:10:02.71,dialog,,0,0,0,,Kusuri akan mendengarkan apa pun,\Njadi tolong!
+Dialogue: 10,0:10:02.71,0:10:06.71,dialog,,0,0,0,,Tolong angkat kepalamu dulu!
+Dialogue: 10,0:10:18.50,0:10:19.48,dialog,,0,0,0,,Cewek yang kemarin?!
+Dialogue: 10,0:10:20.72,0:10:22.86,dialog,,0,0,0,,Begitu, ya?
+Dialogue: 10,0:10:22.86,0:10:27.06,dialog,,0,0,0,,Ini karena efek obat penetral\Nyang Kusuri berikan padamu tadi.
+Dialogue: 10,0:10:27.06,0:10:29.59,dialog,,0,0,0,,Sepertinya Kusuri juga\Ntidak sengaja meminumnya.
+Dialogue: 10,0:10:29.59,0:10:31.91,dialog,,0,0,0,,Efek obat?
+Dialogue: 10,0:10:31.91,0:10:34.87,dialog,,0,0,0,,Ini adalah wujud asliku.
+Dialogue: 10,0:10:34.87,0:10:40.19,dialog,,0,0,0,,Kusuri biasanya jadi seperti itu\Nkarena efek gagal dari obat keabadian.
+Dialogue: 10,0:10:40.19,0:10:42.38,dialog,,0,0,0,,Kamu membuat benda\Nkayak bos terakhir di gim?!
+Dialogue: 10,0:10:42.38,0:10:46.88,dialog,,0,0,0,,Tapi efeknya cuma bisa bertahan\Nbeberapa menit.
+Dialogue: 10,0:10:46.88,0:10:52.13,dialog,,0,0,0,,Begini-begini, Kusuri adalah\Nsiswi kelas tiga dan ketua ekskul kimia.
+Dialogue: 10,0:10:52.13,0:10:54.72,dialog,,0,0,0,,Lo? Kakak kelas, dong?!
+Dialogue: 10,0:10:54.72,0:10:58.90,dialog,,0,0,0,,Tubuh ini penglihatannya kurang bagus,\Ndan rambutnya suka menghalangi.
+Dialogue: 10,0:10:58.90,0:11:02.10,dialog,,0,0,0,,Jadi, tubuh kecil tadi lebih cocok\Nketika melakukan eksperimen.
+Dialogue: 10,0:11:03.94,0:11:09.70,dialog,,0,0,0,,Jadi, gadis kecil itu, adalah kakak kelasku,\Ndan juga cewek yang kemarin?
+Dialogue: 10,0:11:09.70,0:11:11.61,dialog,,0,0,0,,Dengan kata lain, jodohku?!
+Dialogue: 10,0:11:11.61,0:11:13.56,dialog,,0,0,0,,Tolong jaga aku juga!
+Dialogue: 10,0:11:13.56,0:11:15.36,dialog,,0,0,0,,Kamu menjawab tembakanku dengan sujud?!
+Dialogue: 10,0:11:15.36,0:11:19.68,dialog,,0,0,0,,Kamu membuat Kusuri senang!
+Dialogue: 10,0:11:20.62,0:11:23.12,dialog,,0,0,0,,Dia masih tetap centil\Nmeski tubuhnya seperti ini?!
+Dialogue: 10,0:11:23.12,0:11:24.53,dialog,,0,0,0,,Ini bahaya!
+Dialogue: 10,0:11:24.53,0:11:27.12,dialog,,0,0,0,,Oh iya, Kusuri harus ganti popok.
+Dialogue: 10,0:11:27.12,0:11:30.00,dialog,,0,0,0,,Bahas popok dengan tampilan begini?!
+Dialogue: 10,0:11:30.62,0:11:33.01,dialog,,0,0,0,,Dengan begitu...
+Dialogue: 10,0:11:33.01,0:11:38.37,dialog,,0,0,0,,Maukah kalian berempat menerima\NYakuzen Kusuri menjadi pacar baruku?
+Dialogue: 10,0:11:38.37,0:11:39.43,dialog,,0,0,0,,Halo!
+Dialogue: 10,0:11:39.43,0:11:41.89,dialog,,0,0,0,,Senang bertemu kalian!\NNamaku Yakuzen Kusuri!
+Dialogue: 10,0:11:41.89,0:11:45.81,dialog,,0,0,0,,Berpacaran pada waktu yang sama\Nmemang efisien.
+Dialogue: 10,0:11:45.81,0:11:46.75,dialog,,0,0,0,,Kamu hebat.
+Dialogue: 10,0:11:46.75,0:11:49.65,dialog,,0,0,0,,Aku tidak berpacaran dengan kalian\Nkarena masalah efisien, ya!
+Dialogue: 10,0:11:49.65,0:11:53.31,dialog,,0,0,0,,Lanjutkan perkenalanmu.
+Dialogue: 10,0:11:53.31,0:11:55.28,dialog,,0,0,0,,Baiklah, Kusuri itu...
+Dialogue: 10,0:11:55.28,0:11:58.87,dialog,,0,0,0,,Sangat, amat, benar-benar menyukai obat-obatan.
+Dialogue: 10,0:11:58.87,0:12:01.23,dialog,,0,0,0,,Kamu yakin dia waras?!
+Dialogue: 10,0:12:01.23,0:12:03.67,dialog,,0,0,0,,Jangan khawatir,\Ndia bilang belum mencoba nark*ba.
+Dialogue: 10,0:12:03.67,0:12:06.54,dialog,,0,0,0,,Cara meyakinkanmu justru\Nbikin tambah khawatir!
+Dialogue: 10,0:12:06.63,0:12:12.01,dialog,,0,0,0,,Dia sebenarnya kakak kelas tahun ketiga,\Nwujudnya seperti ini karena efek obat.
+Dialogue: 10,0:12:12.01,0:12:14.77,dialog,,0,0,0,,Bukankah obat-obatan itu\Nsudah merusak hidupnya?!
+Dialogue: 10,0:12:14.77,0:12:17.52,dialog,,0,0,0,,Kusuri telah membuat obat untuk kalian.
+Dialogue: 10,0:12:17.52,0:12:18.31,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:12:18.31,0:12:21.31,dialog,,0,0,0,,Ini adalah obat pembesar dada untuk Karane.
+Dialogue: 10,0:12:21.31,0:12:22.74,dialog,,0,0,0,,Apa makusdmu?!
+Dialogue: 10,0:12:22.74,0:12:24.63,dialog,,0,0,0,,Kamu tidak mau?
+Dialogue: 10,0:12:24.63,0:12:26.19,dialog,,0,0,0,,Kalau begitu...
+Dialogue: 10,0:12:26.19,0:12:28.31,dialog,,0,0,0,,Obat untuk membuat jujur\Ndengan diri sendiri!
+Dialogue: 10,0:12:28.31,0:12:29.94,dialog,,0,0,0,,Sumpah, apa maksudmu?!
+Dialogue: 10,0:12:29.94,0:12:32.08,dialog,,0,0,0,,Lalu, obat untuk meningkatkan feminitas!
+Dialogue: 10,0:12:32.08,0:12:33.39,dialog,,0,0,0,,Apa coba?!
+Dialogue: 10,0:12:33.39,0:12:34.26,dialog,,0,0,0,,Tahu dari mana?!
+Dialogue: 10,0:12:34.26,0:12:37.00,dialog,,0,0,0,,Kapan dan di mana kamu melakukan riset itu?
+Dialogue: 10,0:12:37.00,0:12:38.66,dialog,,0,0,0,,Aku tanya Rentaro.
+Dialogue: 10,0:12:38.66,0:12:40.60,dialog,,0,0,0,,Kamu jahat!
+Dialogue: 10,0:12:40.60,0:12:43.57,dialog,,0,0,0,,Rentaro bajingan,\Njadi itu yang kamu pikirkan soal diriku?!
+Dialogue: 10,0:12:43.57,0:12:44.92,dialog,,0,0,0,,Aku benci kamu!
+Dialogue: 10,0:12:44.92,0:12:45.90,dialog,,0,0,0,,Kamu salah!
+Dialogue: 10,0:12:45.90,0:12:52.30,dialog,,0,0,0,,Dia bilang, tubuhmu yang langsing dan ramping\Nitu manis, dan terlihat imut saat tidak jujur!
+Dialogue: 10,0:12:52.30,0:12:55.31,dialog,,0,0,0,,Maaf, tadi aku bohong.
+Dialogue: 10,0:12:55.31,0:12:58.85,dialog,,0,0,0,,Membencimu tidak mungkin\Nterlintas di pikiranku.
+Dialogue: 10,0:12:58.85,0:13:00.24,dialog,,0,0,0,,Sakit, tidak?
+Dialogue: 10,0:13:00.24,0:13:03.76,dialog,,0,0,0,,Jangan khawatir,\Njustru ini adalah hadiah bagiku.
+Dialogue: 10,0:13:03.76,0:13:05.43,dialog,,0,0,0,,Masokhis natural, ya?
+Dialogue: 10,0:13:05.43,0:13:09.40,dialog,,0,0,0,,Untuk Hakari,\Nobat untuk meningkatkan keseksian.
+Dialogue: 10,0:13:09.40,0:13:11.44,dialog,,0,0,0,,Keseksian?
+Dialogue: 10,0:13:11.44,0:13:16.07,dialog,,0,0,0,,Jika aku bisa menggoda Rentaro\Ndengan ini...
+Dialogue: 10,0:13:17.24,0:13:24.32,dialog,,0,0,0,,Wow!
+Dialogue: 10,0:13:25.70,0:13:27.77,dialog,,0,0,0,,Aku tidak bisa menahannya lagi!
+Dialogue: 10,0:13:27.77,0:13:29.19,dialog,,0,0,0,,Ya ampun.
+Dialogue: 10,0:13:29.19,0:13:32.59,dialog,,0,0,0,,Mungkin dia akan melakukan\N"ini" atau "itu" padaku!
+Dialogue: 10,0:13:33.46,0:13:34.67,dialog,,0,0,0,,Selamat minum!
+Dialogue: 10,0:13:34.67,0:13:38.59,dialog,,0,0,0,,Hakari, kamu seharusnya\Nberpikir dua kali sebelum minum itu...
+Dialogue: 10,0:13:40.72,0:13:41.83,dialog,,0,0,0,,Hampir saja!
+Dialogue: 10,0:13:41.83,0:13:43.60,dialog,,0,0,0,,Terima kasih...
+Dialogue: 10,0:13:44.47,0:13:47.08,dialog,,0,0,0,,Aku berkeringat?
+Dialogue: 10,0:13:48.61,0:13:50.21,dialog,,0,0,0,,Apa ini?!
+Dialogue: 10,0:13:51.97,0:13:55.46,dialog,,0,0,0,,Obat ini membuat keringatmu\Nbisa melelehkan pakaian!
+Dialogue: 10,0:13:55.46,0:13:57.23,dialog,,0,0,0,,Seksi bisa diartikan dengan telanjang!
+Dialogue: 10,0:13:57.23,0:13:57.99,dialog,,0,0,0,,Apa?!
+Dialogue: 10,0:13:57.99,0:14:01.07,dialog,,0,0,0,,Penampilan yang memalukan ini\Nsudah melewati batas!
+Dialogue: 10,0:14:01.07,0:14:02.24,dialog,,0,0,0,,Hakari!
+Dialogue: 10,0:14:02.24,0:14:05.96,dialog,,0,0,0,,Aku menggunakan baju olahraga ini\Nsaat pelajaran olahraga tadi,
+Dialogue: 10,0:14:05.96,0:14:07.25,dialog,,0,0,0,,pakai saja ini!
+Dialogue: 10,0:14:07.25,0:14:09.38,dialog,,0,0,0,,Terima kasih banyak!
+Dialogue: 10,0:14:15.24,0:14:21.51,dialog,,0,0,0,,Baju olahraga bekas pakai Rentaro!\NSenangnya dalam hati, pakai baju Rentaro!
+Dialogue: 10,0:14:21.51,0:14:24.76,dialog,,0,0,0,,Tapi efek obatnya\Nakan melelehkan baju ini juga...
+Dialogue: 10,0:14:24.76,0:14:28.02,dialog,,0,0,0,,Efeknya cuma sekali saja.
+Dialogue: 10,0:14:29.56,0:14:32.40,dialog,,0,0,0,,Kerja bagus, Ayunda Kusuri!
+Dialogue: 10,0:14:33.39,0:14:34.98,dialog,,0,0,0,,Endus-endus...
+Dialogue: 10,0:14:34.98,0:14:37.10,dialog,,0,0,0,,Untuk Shizuka yang sangat menyukai buku,
+Dialogue: 10,0:14:37.10,0:14:40.64,dialog,,0,0,0,,ini obat yang membuatmu\Nseperti kelinci di dunia fantasi.
+Dialogue: 10,0:14:40.64,0:14:43.01,dialog,,0,0,0,,"Aku sangat berterima kasih."
+Dialogue: 10,0:14:50.66,0:14:53.17,dialog,,0,0,0,,Inkarnasi dari keimutan!
+Dialogue: 10,0:14:53.17,0:14:55.51,dialog,,0,0,0,,Aku sangat berterima kasih!
+Dialogue: 10,0:14:55.51,0:14:57.30,dialog,,0,0,0,,"Pujian itu tidak pantas untukku."
+Dialogue: 10,0:14:57.30,0:14:59.30,dialog,,0,0,0,,Tapi ini luar biasa.
+Dialogue: 10,0:14:59.30,0:15:02.32,dialog,,0,0,0,,Ini seperti efek khusus\Nyang digunakan di film.
+Dialogue: 10,0:15:02.32,0:15:05.35,dialog,,0,0,0,,Maaf!\NKamu dapat merasakannya?!
+Dialogue: 10,0:15:07.64,0:15:11.56,dialog,,0,0,0,,"Pintu yang mengarah ke dunia baru.\NIni adalah sebuah sensasi baru."
+Dialogue: 10,0:15:11.56,0:15:14.07,dialog,,0,0,0,,Apakah seperti ini?
+Dialogue: 10,0:15:16.08,0:15:17.82,dialog,,0,0,0,,Ayo kita lakukan lagi.
+Dialogue: 10,0:15:17.82,0:15:19.94,dialog,,0,0,0,,Bagaimana?
+Dialogue: 10,0:15:19.94,0:15:21.82,dialog,,0,0,0,,"A-Abangku!"
+Dialogue: 10,0:15:21.82,0:15:26.33,dialog,,0,0,0,,"Apakah ini tempat impian kita, Shangri-La?!"
+Dialogue: 10,0:15:27.62,0:15:31.63,dialog,,0,0,0,,Untuk Nano yang mengutamakan efisiensi,\Nobat manipulasi rambut!
+Dialogue: 10,0:15:31.63,0:15:35.89,dialog,,0,0,0,,Ini membuatmu dapat menggerakkan rambut\Nlayaknya mendapat tangan tambahan.
+Dialogue: 10,0:15:35.89,0:15:38.91,dialog,,0,0,0,,Ini bisa menambah efisiensi dalam\Nmelakukan sesuatu, tidak buruk.
+Dialogue: 10,0:15:38.91,0:15:42.08,dialog,,0,0,0,,Dasar gadis efisien,\Nlangsung tenggak habis, dong.
+Dialogue: 10,0:15:42.08,0:15:44.76,dialog,,0,0,0,,Ada debu di wajahmu, Aijo Rentaro.
+Dialogue: 10,0:15:47.43,0:15:49.18,dialog,,0,0,0,,Rambutnya harum sekali!
+Dialogue: 10,0:15:58.71,0:15:59.95,dialog,,0,0,0,,Aku menyukai ini.
+Dialogue: 10,0:15:59.95,0:16:01.72,dialog,,0,0,0,,Aku juga menyukai ini.
+Dialogue: 10,0:16:01.72,0:16:03.95,dialog,,0,0,0,,Ambillah, masih ada banyak!
+Dialogue: 10,0:16:03.95,0:16:07.45,dialog,,0,0,0,,Efek satu dosis ini\Nhanya bertahan 10 menit,
+Dialogue: 10,0:16:07.45,0:16:11.80,dialog,,0,0,0,,tapi jika kamu terlalu banyak meminumnya,\Nada kemungkinan besar kamu akan jadi botak.
+Dialogue: 10,0:16:11.80,0:16:13.96,dialog,,0,0,0,,Dampak dari terlalu banyak\Nmempekerjakan folikel rambut!
+Dialogue: 10,0:16:13.96,0:16:17.19,dialog,,0,0,0,,Kebotakan dapat menghemat waktu\Ndari perawatan rambut, itu efisien.
+Dialogue: 10,0:16:17.19,0:16:19.26,dialog,,0,0,0,,Nano, apa kamu yakin?
+Dialogue: 10,0:16:19.26,0:16:24.09,dialog,,0,0,0,,Kamu tetap akan mencintaiku\Nmeski aku jadi botak, 'kan?
+Dialogue: 10,0:16:24.09,0:16:25.30,dialog,,0,0,0,,Tentu saja!
+Dialogue: 10,0:16:25.30,0:16:30.98,dialog,,0,0,0,,Aku akan tetap mencintaimu meski kamu botak,\Njadi gendut, atau dikendalikan Alien!
+Dialogue: 10,0:16:31.70,0:16:33.63,dialog,,0,0,0,,Yang terakhir itu sudah bukan aku lagi.
+Dialogue: 10,0:16:33.63,0:16:35.23,dialog,,0,0,0,,Tapi...
+Dialogue: 10,0:16:35.23,0:16:40.23,dialog,,0,0,0,,Aku menyukai rambut indahmu ini, Nano.
+Dialogue: 10,0:16:44.11,0:16:46.20,dialog,,0,0,0,,Aku tidak memerlukan obat ini.
+Dialogue: 10,0:16:46.20,0:16:49.45,dialog,,0,0,0,,Padahal ini obat yang menarik...
+Dialogue: 10,0:16:50.31,0:16:54.50,dialog,,0,0,0,,Aku rasa obat-obatan ini tidak terlalu buruk.
+Dialogue: 10,0:16:54.50,0:16:57.45,dialog,,0,0,0,,Kamu benar!\NObat-obatan adalah yang terbaik!
+Dialogue: 10,0:16:57.45,0:17:03.67,dialog,,0,0,0,,Bukannya aku tertarik, tapi aku penasaran\Ndengan efek obat pembesar dada itu.
+Dialogue: 10,0:17:04.72,0:17:07.81,dialog,,0,0,0,,Beginilah kira-kira tampilanmu\Nsetelah meminumnya!
+Dialogue: 10,0:17:08.75,0:17:10.05,dialog,,0,0,0,,Itu otot dada!
+Dialogue: 10,0:17:10.05,0:17:12.89,dialog,,0,0,0,,Kusuri sudah banyak membuat\Nberbagai macam obat.
+Dialogue: 10,0:17:12.89,0:17:18.87,dialog,,0,0,0,,Kusuri kini sangat antusias untuk melamar\Ndi tim ilmuwan yang Kusuri kagumi!
+Dialogue: 10,0:17:18.87,0:17:19.94,dialog,,0,0,0,,Tim ilmuwan?
+Dialogue: 10,0:17:19.94,0:17:22.01,dialog,,0,0,0,,Itu adalah impian Kusuri!
+Dialogue: 10,0:17:22.01,0:17:26.70,dialog,,0,0,0,,Kusuri ingin membuat dan meneliti\Nobat lebih banyak lagi bersama tim itu!
+Dialogue: 10,0:17:26.70,0:17:29.51,dialog,,0,0,0,,"Sungguh cita-cita yang luar biasa!"
+Dialogue: 10,0:17:31.71,0:17:33.79,dialog,,0,0,0,,Kak Kusuri?\NKamu kenapa?
+Dialogue: 10,0:17:33.79,0:17:36.27,dialog,,0,0,0,,Kusuri tiba-tiba ingin buang air kecil.
+Dialogue: 10,0:17:36.27,0:17:36.98,dialog,,0,0,0,,Eh?!
+Dialogue: 10,0:17:36.98,0:17:39.19,dialog,,0,0,0,,Tidak masalah!\NKusuri kan pakai popok!
+Dialogue: 10,0:17:39.19,0:17:39.98,dialog,,0,0,0,,Apa?!
+Dialogue: 10,0:17:39.98,0:17:42.09,dialog,,0,0,0,,Tolong pergi ke kamar kecil!
+Dialogue: 10,0:17:43.29,0:17:45.09,dialog,,0,0,0,,Seharusnya aku yang mengatakan itu!
+Dialogue: 10,0:17:45.09,0:17:49.12,dialog,,0,0,0,,Kalau begitu, aku yang akan\Nmenuangkan tehnya.
+Dialogue: 10,0:17:49.12,0:17:54.47,dialog,,0,0,0,,Tunggu! Teh khusus Rentaro\Nberbeda dari yang lain!
+Dialogue: 10,0:17:54.47,0:17:57.02,dialog,,0,0,0,,Kenapa ada teh khusus untukku?
+Dialogue: 10,0:17:57.93,0:18:00.85,dialog,,0,0,0,,Maksudnya tehmu memiliki rasa favorit cowok,
+Dialogue: 10,0:18:00.85,0:18:03.86,dialog,,0,0,0,,sedangkan yang lain favorit cewek!
+Dialogue: 10,0:18:04.82,0:18:07.21,dialog,,0,0,0,,Kami mengerti!\NCepatlah pergi ke kamar kecil!
+Dialogue: 10,0:18:07.21,0:18:08.32,dialog,,0,0,0,,Pokoknya!
+Dialogue: 10,0:18:08.32,0:18:11.72,dialog,,0,0,0,,Kalian akan mengerti\Nkalau melihat dari termosnya!
+Dialogue: 10,0:18:12.32,0:18:14.07,dialog,,0,0,0,,Mari kita lihat...
+Dialogue: 10,0:18:14.07,0:18:18.33,dialog,,0,0,0,,Ada termos yang besar, dan ada yang kecil...
+Dialogue: 10,0:18:22.31,0:18:24.18,dialog,,0,0,0,,Maaf membuat kalian menunggu.
+Dialogue: 10,0:18:24.18,0:18:26.09,dialog,,0,0,0,,Karena semuanya sudah berkumpul...
+Dialogue: 10,0:18:26.09,0:18:28.94,dialog,,0,0,0,,Selamat makan!
+Dialogue: 10,0:18:29.59,0:18:32.08,dialog,,0,0,0,,Kue ini lumayan juga.
+Dialogue: 10,0:18:32.08,0:18:33.72,dialog,,0,0,0,,"Rasa manis yang menggiurkan."
+Dialogue: 10,0:18:33.72,0:18:36.23,dialog,,0,0,0,,Lebih efisien dibandingkan\Ndengan yang bermerek.
+Dialogue: 10,0:18:36.23,0:18:38.18,dialog,,0,0,0,,Apakah itu pujian?
+Dialogue: 10,0:18:38.18,0:18:39.29,dialog,,0,0,0,,Itu pujian.
+Dialogue: 10,0:18:40.91,0:18:43.18,dialog,,0,0,0,,Kusuri berhasil!
+Dialogue: 10,0:18:43.18,0:18:43.98,dialog,,0,0,0,,Eh?!
+Dialogue: 10,0:18:43.98,0:18:46.11,dialog,,0,0,0,,Bukankah ini...
+Dialogue: 10,0:18:46.11,0:18:48.53,dialog,,0,0,0,,Teh khusus Rentaro?!
+Dialogue: 10,0:18:48.53,0:18:49.81,dialog,,0,0,0,,Tapi kenapa?!
+Dialogue: 10,0:18:49.81,0:18:54.62,dialog,,0,0,0,,Padahal Kusuri sudah membedakan\Ntermos untuk cowok dan cewek!
+Dialogue: 10,0:18:54.62,0:18:57.70,dialog,,0,0,0,,Kalian semua!\NItu teh yang salah!
+Dialogue: 10,0:18:57.70,0:18:59.83,dialog,,0,0,0,,Muntahkan teh itu sekarang!
+Dialogue: 10,0:18:59.83,0:19:02.83,dialog,,0,0,0,,Cepat muntahkan!
+Dialogue: 10,0:19:02.83,0:19:06.09,dialog,,0,0,0,,Tidak masalah, 'kan?\NCuma rasa tehnya yang berbeda.
+Dialogue: 10,0:19:06.09,0:19:07.73,dialog,,0,0,0,,Kamu salah!
+Dialogue: 10,0:19:07.73,0:19:08.84,dialog,,0,0,0,,Di dalam teh itu...
+Dialogue: 10,0:19:08.84,0:19:13.09,dialog,,0,0,0,,Kusuri mencampurkan obat yang membuatmu\Ningin mencium orang yang dicintai!
+Dialogue: 10,0:19:13.09,0:19:16.72,dialog,,0,0,0,,Kusuri membuatnya untuk bikin kamu\Nmencium Kusuri terus!
+Dialogue: 10,0:19:18.41,0:19:20.73,dialog,,0,0,0,,Bukan seperti waktu itu...
+Dialogue: 10,0:19:21.62,0:19:25.73,dialog,,0,0,0,,Kusuri ingin ciuman yang sesungguhnya!
+Dialogue: 10,0:19:25.73,0:19:28.02,dialog,,0,0,0,,Tapi...
+Dialogue: 10,0:19:28.02,0:19:32.53,dialog,,0,0,0,,Tidak perlu obat seperti itu pun,\Naku masih ingin menciummu!
+Dialogue: 10,0:19:32.92,0:19:34.20,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:19:34.20,0:19:38.18,dialog,,0,0,0,,Rentaro!
+Dialogue: 10,0:19:42.29,0:19:43.64,dialog,,0,0,0,,Karane?!
+Dialogue: 10,0:19:45.04,0:19:47.21,dialog,,0,0,0,,Api kecemburuan\Nyang bisa memanggang orang!
+Dialogue: 10,0:19:47.21,0:19:48.67,dialog,,0,0,0,,Kak Kusuri!
+Dialogue: 10,0:19:48.67,0:19:50.03,dialog,,0,0,0,,Cium...
+Dialogue: 10,0:19:51.21,0:19:52.29,dialog,,0,0,0,,Cium...
+Dialogue: 10,0:19:52.29,0:19:53.93,dialog,,0,0,0,,Kalian semua?
+Dialogue: 10,0:19:59.93,0:20:01.29,dialog,,0,0,0,,Kak Kusuri!
+Dialogue: 10,0:20:01.29,0:20:02.56,dialog,,0,0,0,,Cium...
+Dialogue: 10,0:20:04.12,0:20:05.57,dialog,,0,0,0,,Ada apa dengan kalian semua?
+Dialogue: 10,0:20:10.94,0:20:13.95,dialog,,0,0,0,,Kusuri mengulanginya lagi...
+Dialogue: 10,0:20:20.45,0:20:23.95,dialog,,0,0,0,,Kesalahan yang sama seperti waktu itu...
+Dialogue: 10,0:20:26.49,0:20:28.38,dialog,,0,0,0,,Larilah, Rentaro!
+Dialogue: 10,0:20:31.88,0:20:34.37,dialog,,0,0,0,,Ini adalah efek samping obat itu!
+Dialogue: 10,0:20:34.37,0:20:37.66,dialog,,0,0,0,,Kamu mencoba membuatku\Nuntuk menjadi seperti itu?!
+Dialogue: 10,0:20:37.66,0:20:38.68,dialog,,0,0,0,,Tidak!
+Dialogue: 10,0:20:38.68,0:20:41.86,dialog,,0,0,0,,Obat ini tidak boleh diminum perempuan!
+Dialogue: 10,0:20:41.86,0:20:42.56,dialog,,0,0,0,,Eh?!
+Dialogue: 10,0:20:42.56,0:20:48.58,dialog,,0,0,0,,Hasrat seksual laki-laki itu mengarah pada\Nkenikmatan fisik, dengan kata lain erotisme!
+Dialogue: 10,0:20:48.58,0:20:51.92,dialog,,0,0,0,,Dibandingkan hasrat seksual perempuan\Nyang mengarah pada kenikmatan jiwa!
+Dialogue: 10,0:20:51.92,0:20:53.45,dialog,,0,0,0,,Dengan kata lain, ciuman!
+Dialogue: 10,0:20:53.45,0:20:55.42,dialog,,0,0,0,,Apa benar begitu?
+Dialogue: 10,0:20:55.42,0:21:00.07,dialog,,0,0,0,,Jadi, sebaiknya jangan menambahkan\Nhasrat mencium lagi kepada mereka!
+Dialogue: 10,0:21:01.25,0:21:05.94,dialog,,0,0,0,,Sekarang, mereka berempat kehilangan\Ndiri mereka kepada insting untuk mencium.
+Dialogue: 10,0:21:05.94,0:21:07.93,dialog,,0,0,0,,Dengan batasan akal sehat yang hilang,
+Dialogue: 10,0:21:07.93,0:21:11.25,dialog,,0,0,0,,mereka dapat mengerahkan 100%\Nkemampuan mereka!
+Dialogue: 10,0:21:11.25,0:21:14.98,dialog,,0,0,0,,Mereka sekarang tidak memikirkan apa-apa\Nkecuali mencium orang yang mereka cintai!
+Dialogue: 10,0:21:14.98,0:21:18.51,dialog,,0,0,0,,Kehilangan kepribadian,\Nberkeliaran menghantui, dengan kata lain
+Dialogue: 10,0:21:18.51,0:21:19.89,dialog,,0,0,0,,mereka adalah zombi Kecupan!
+Dialogue: 10,0:21:19.89,0:21:23.64,dialog,,0,0,0,,Cium! Cium!\NCium! Cium!
+Dialogue: 10,0:21:23.64,0:21:28.59,dialog,,0,0,0,,Sekali kamu tertangkap,\Nkamu tidak akan bisa melarikan diri...
+Dialogue: 10,0:21:28.59,0:21:31.90,dialog,,0,0,0,,Kamu akan dicium\Nterus menerus seumur hidup.
+Dialogue: 10,0:21:31.90,0:21:34.08,dialog,,0,0,0,,Apa?!
+Dialogue: 10,0:21:34.08,0:21:38.31,dialog,,0,0,0,,Bukankah itu adalah\Ncontoh paripurna dari surga dunia?!
+Dialogue: 10,0:21:38.31,0:21:39.52,dialog,,0,0,0,,Cium, cium, cium, cium.
+Dialogue: 10,0:21:39.52,0:21:44.87,dialog,,0,0,0,,Jika mereka tidak segera minum obat penetral\Nsebelum obatnya menyebar ke seluruh tubuh,
+Dialogue: 10,0:21:44.87,0:21:46.90,dialog,,0,0,0,,mereka akan seperti itu selamanya!
+Dialogue: 10,0:21:46.90,0:21:48.66,dialog,,0,0,0,,Mengirim kepribadian mereka ke surga?!
+Dialogue: 10,0:21:49.38,0:21:52.81,dialog,,0,0,0,,Berapa banyak waktu yang kita miliki\Nsebelum obatnya menyebar ke seluruh tubuh?
+Dialogue: 10,0:21:52.81,0:21:56.67,dialog,,0,0,0,,Tergantung pada orangnya,\Ntapi kita punya sekitar satu jam!
+Dialogue: 10,0:21:57.44,0:22:00.64,dialog,,0,0,0,,Sebelum itu terjadi, kita harus memberikan\Nobat penetral ke mereka!
+Dialogue: 10,0:22:00.64,0:22:01.97,dialog,,0,0,0,,Cium!
+Dialogue: 10,0:22:02.92,0:22:09.35,dialog,,0,0,0,,Resident Evil: Edisi Ciuman yang dibintangi\NRentaro dan pacar-pacarnya telah dimulai!
+Dialogue: 10,0:22:28.01,0:22:32.39,dialog,,0,0,0,,Tak bisa diduga, tak bisa dipercaya♪
+Dialogue: 10,0:22:32.39,0:22:36.89,dialog,,0,0,0,,Di tempat berbeda, musim silih berganti♪
+Dialogue: 10,0:22:36.89,0:22:41.38,dialog,,0,0,0,,Kamu yang setia menjadi pusat dunia♪
+Dialogue: 10,0:22:41.38,0:22:47.89,dialog,,0,0,0,,Aku akan melukis warna yang takkan pudar♪
+Dialogue: 10,0:22:54.10,0:22:58.68,dialog,,0,0,0,,Kata-kata yang kau telan tengah tersesat♪
+Dialogue: 10,0:22:58.68,0:23:02.81,dialog,,0,0,0,,Pandanganmu yang terhuyung tengah mencari♪
+Dialogue: 10,0:23:02.81,0:23:07.48,dialog,,0,0,0,,Aku tetap bisa dengar meski saling memunggungi♪
+Dialogue: 10,0:23:07.48,0:23:10.28,dialog,,0,0,0,,Ritme yang sedang naik ini♪
+Dialogue: 10,0:23:10.28,0:23:11.83,dialog,,0,0,0,,Ah ah♪
+Dialogue: 10,0:23:11.83,0:23:16.32,dialog,,0,0,0,,Sembari merasakan hangat tubuhmu♪
+Dialogue: 10,0:23:16.32,0:23:20.55,dialog,,0,0,0,,Kuingin selalu memandang wajahmu dari samping♪
+Dialogue: 10,0:23:20.55,0:23:24.84,dialog,,0,0,0,,Tetap bersamamu meski dalam duka♪
+Dialogue: 10,0:23:24.84,0:23:32.38,dialog,,0,0,0,,Kuingin memastikan pertanda manis ini♪
+Dialogue: 10,0:06:27.50,0:06:33.25,dialog - atas,,0,0,0,,Ini obat untuk membuat tubuh besar dan kecil,\Nyang ini obat ganti kelamin.
+Comment: 0,0:00:21.75,0:00:25.25,tanda,,0,0,0,,{\fad(200,200)\an8\fs100\bord5\blur0.5\3c&H3C0050&\c&HEBEDFC&\pos(690,20)}Kejutan
+Comment: 0,0:02:07.98,0:02:10.99,tanda,,0,0,0,,{\fs100\fax0.3\an5\blur0.5\c&H363733&\frz341.8\move(995.2,262.4,992,345.6,23,2984)}Laboratorium Kimia
+Comment: 0,0:15:13.07,0:15:16.08,tanda,,0,0,0,,{\bord2\fad(700,200)\an5\blur0.5\pos(1694.4,312)\c&H010705&\3c&HD8FAED&}Rentaro sedikit\Nsalah paham
+Comment: 0,0:18:16.09,0:18:18.32,tanda,,0,0,0,,{\fad(300,0)\an5\c&H12180C&\pos(1144,678.4)}Untuk 1 orang
+Comment: 0,0:18:16.84,0:18:18.32,tanda,,0,0,0,,{\fad(300,0)\an5\c&H12180C&\pos(1001.6,384)}Untuk 5 orang
+Comment: 0,0:18:51.61,0:18:53.90,tanda,,0,0,0,,{\fad(100,100)\fs70\bord5\an5\blur0.5\c&H100E0E&\3c&HF7FFF4&\pos(1704,78.4)}Besar
+Comment: 0,0:18:51.88,0:18:53.90,tanda,,0,0,0,,{\fad(100,100)\fs70\bord5\an5\blur0.5\c&H1D171D&\3c&HF7FFF4&\pos(1702.4,507.2)}Untuk cowok
+Comment: 0,0:18:52.25,0:18:53.90,tanda,,0,0,0,,{\fad(100,100)\fs70\bord5\an5\blur0.5\c&H1D171D&\3c&HF7FFF4&\pos(942.4,80)}Imut
+Comment: 0,0:18:52.50,0:18:53.90,tanda,,0,0,0,,{\fad(100,100)\fs70\bord5\an5\blur0.5\c&H1D171D&\3c&HF7FFF4&\pos(929.6,516.8)}Untuk cewek

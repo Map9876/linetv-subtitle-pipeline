@@ -1,0 +1,635 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: tanda-5,Noto Sans,80,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:29.98,0:01:40.24,6-normal,,0,0,0,,{\move(1493,626,1970,626,27,10245)\fs70\b1\bord4\c&H373053&\3c&HFFFFFF&}I, Konoha Sato, a working adult, got into\Nan accident on my way home from work
+Dialogue: 0,0:01:29.98,0:01:40.24,4-normal,,0,0,0,,{\move(1102,260,1579,260,27,10245)\fs70\b1\bord4\c&H373053&\3c&HFFFFFF&}And was reincarnated as\Nthe villainess Iana Magnolia
+Dialogue: 0,0:01:29.98,0:01:40.24,4-normal,,0,0,0,,{\move(-66,500,411,500,27,10245)\fs70\b1\bord4\c&H373053&\3c&HFFFFFF&}In a story I had written as\Nmy fantasy back in middle school.
+Dialogue: 0,0:01:40.24,0:01:45.50,6-normal,,0,0,0,,{\fs65\b1\bord4\c&H372B52&\3c&HFFFFFF&\pos(1564,368)}In order to change my fate\Nof being killed by my butler,
+Dialogue: 0,0:01:40.24,0:01:45.50,4-normal,,0,0,0,,{\fs65\b1\bord4\c&H372B52&\3c&HFFFFFF&\pos(362,368)}I work hard every day\Nto avoid death flags!
+Dialogue: 0,0:01:40.24,0:01:45.50,5-normal,,0,0,0,,{\fs75\bord3\3c&HFFFFFF&\c&H1A0531&\pos(541.288,852)\b1}Little sister
+Comment: 0,0:01:40.25,0:01:45.50,5-normal,,0,0,0,,{\pos(539,867)\fs50\b1\bord4\c&H372B52&\3c&HFFFFFF&}Little sister
+Dialogue: 0,0:01:40.24,0:01:45.50,5-normal,,0,0,0,,{\fs75\bord3\3c&HFFFFFF&\c&H1A0531&\pos(1441.288,852)\b1}Big sister
+Dialogue: 0,0:01:45.50,0:01:51.88,tanda-5,signs,0,0,0,,{\fs60\bord3\3c&HF1F1F1&\c&H514563&\pos(495.288,1039)}Childhood friend Yomi
+Dialogue: 0,0:01:45.50,0:01:51.88,tanda-5,signs,0,0,0,,{\fs70\bord2.5\3c&HE4DEE8&\c&H312046&\pos(810.288,509)}(Unappeared)
+Dialogue: 0,0:01:45.50,0:01:51.88,tanda-5,signs,0,0,0,,{\fs70\bord2.5\3c&HE4DEE8&\c&H312046&\pos(190,509)}(Unappeared)
+Dialogue: 0,0:01:45.50,0:01:51.88,tanda-5,signs,0,0,0,,{\fs60\bord3\3c&HF1F1F1&\c&H514563&\pos(822.288,903.426)}Fiancée candidate Yatori
+Dialogue: 0,0:01:45.50,0:01:51.88,tanda-5,signs,0,0,0,,{\fs60\bord3\3c&HF1F1F1&\c&H514563&\pos(1140,1039)}Police Cheneau
+Dialogue: 0,0:01:45.50,0:01:51.88,tanda-5,signs,0,0,0,,{\fs60\bord3\3c&HF1F1F1&\c&H514563&\pos(1443.288,900.426)}Assassin Butler Sol
+Dialogue: 0,0:01:45.50,0:01:51.88,tanda-5,signs,0,0,0,,{\fs60\bord3\3c&HF1F1F1&\c&H514563&\pos(1737.288,1039)}Hero Ginoford
+Dialogue: 0,0:01:45.50,0:01:51.88,tanda-5,signs,0,0,0,,{\fs60\bord3\3c&HF1F1F1&\c&H514563&\pos(186.288,903.426)}Priest Isaac
+Dialogue: 0,0:01:50.38,0:01:51.88,tanda-5,signs,0,0,0,,{\fs60\frz15.37\bord3\3c&HA7E8E8&\c&H3F5673&\pos(613,727.714)}Flash
+Dialogue: 0,0:01:51.88,0:01:57.18,tanda-5,signs,0,0,0,,{\pos(984,849.333)\fs80\fad(0,900)\bord3\c&HCA6EAF&\3c&HF8F7FA&}Yomi Blacksarena {\c&H857994&}(16)
+Dialogue: 0,0:01:59.89,0:02:02.89,tanda-5,signs,0,0,0,,{\fs70\bord3\pos(960,353.999)\c&H9E4E65&\3c&HFFFFFF&}The Dark History of the Reincarnated Villainess: Side Story
+Dialogue: 0,0:01:59.89,0:02:02.89,tanda-5,signs,0,0,0,,{\fs87\bord0\c&H5E353F&\3c&HFFFFFF&\pos(960,755)}Yomi, Jealousy, and a Birthday
+Dialogue: 0,0:02:03.64,0:02:09.69,tanda-5,signs,0,0,0,,{\fs75\bord3\3c&HFFFFFF&\c&H3B2D57&\pos(960,862.094)}Rose kingdom, Royal capital Count Magnolia's residence
+Dialogue: 0,0:02:24.95,0:02:26.75,5-normal,,0,0,0,,{\pos(240.38,179.04)\frz335.6\fs75\b1\bord3\c&H4A2C4B&\3c&HF0E3E7&}Stare
+Dialogue: 0,0:02:26.83,0:02:27.62,5-normal,,0,0,0,,{\pos(1643.14,330.57)\frz350\fs80\b1\bord3\3c&HFFFFFF&\c&H78605E&\fad(150,0)}Ugh
+Dialogue: 0,0:02:27.62,0:02:29.37,5-normal,,0,0,0,,{\move(240.38,179.04,178.38,152.54,27,1738)\frz335.6\fs75\b1\bord3\c&H4A2C4B&\3c&HF0E3E7&}Stare
+Dialogue: 0,0:02:39.01,0:02:40.34,5-normal,,0,0,0,,{\pos(868.57,229.72)\fs95\b1\bord0\c&H796888&\fad(360,0)\frz21.23}Sigh...
+Dialogue: 0,0:02:49.81,0:02:55.78,4-normal,,0,0,0,,{\pos(1323,74)\fs65\b1\bord3\c&H766074&\3c&HFBF7FB&}Sniff sniff
+Dialogue: 0,0:02:49.81,0:02:55.78,5-normal,,0,0,0,,{\move(854.22,364.44,839.11,308.44,26,5949)\frz18.57\fs65\b1\bord0\c&H98714D&}This and\Nthat happened
+Dialogue: 0,0:03:02.70,0:03:03.78,5-normal,,0,0,0,,{\fad(500,0)\fs80\bord3\frz20.34\3c&HF0F0F0&\c&H313078&\b1\pos(455.666,960.002)}Sweet aroma
+Dialogue: 0,0:03:15.17,0:03:16.38,tanda-5,signs,0,0,0,,{\bord0\fad(300,0)\blur0\fs100\3c&H9E5585&\frz0\c&HE0E9E8&\pos(928,146)}Hmm
+Dialogue: 0,0:03:16.38,0:03:23.76,tanda-5,signs,0,0,0,,{\fs80\bord3\c&HCB016D&\3c&HFF92EA&\frz3\pos(207.138,167.392)}Feeling uneasy
+Dialogue: 0,0:03:23.76,0:03:25.60,tanda-5,signs,0,0,0,,{\an4\fs80\bord3\c&H080258&\3c&HFFFFFF&\pos(50,810)}Super panacea
+Dialogue: 0,0:03:23.76,0:03:25.60,tanda-5,signs,0,0,0,,{\an4\bord3\fs80\c&H1C32DC&\3c&HFFFFFF&\pos(50,875)}Extremely rare
+Dialogue: 0,0:03:23.76,0:03:25.60,tanda-5,signs,0,0,0,,{\an4\fs80\bord3\c&H080258&\3c&HFFFFFF&\pos(50,940)\c&H080258&}Now in stock.
+Dialogue: 0,0:03:23.76,0:03:25.60,tanda-5,signs,0,0,0,,{\an4\bord3\c&H080258&\3c&HFFFFFF&\pos(50,1000)\fs65}Image is for illustration purposes
+Dialogue: 0,0:03:42.86,0:03:44.37,tanda-5,signs,0,0,0,,{\fad(500,0)\fs65\c&H000000&\3c&H5ED15C&\frz4.378\pos(818.153,828.763)}Shrinking\Nmedicine
+Dialogue: 0,0:03:44.37,0:03:46.16,tanda-5,signs,0,0,0,,{\fs75\3c&HF6F6F6&\c&H372852&\pos(950,855)}Rose kingdom, Castle town
+Dialogue: 0,0:03:47.91,0:03:52.33,tanda-5,signs,0,0,0,,{\fs65\frz9.992\bord2.5\fad(0,500)\c&H271640&\3c&HFBFBFE&\move(1228.999,477,327.999,459,26,4781)}Hmm\Nhmm
+Dialogue: 0,0:03:59.46,0:04:01.05,5-normal,,0,0,0,,{\pos(976,149.33)\fs80\bord2.5\b1\3c&HDAF5FF&\c&H374178&\fad(150,0)}I want this merchandise...\NBut I have to hold off...
+Dialogue: 0,0:04:01.72,0:04:05.22,5-normal,,0,0,0,,{\pos(960,145.33)\bord2.5\fs80\b1\3c&HDAF5FF&\c&H374178&\fad(120,0)}I really want that!
+Dialogue: 0,0:04:07.47,0:04:10.14,5-normal,,0,0,0,,{\fad(150,0)\bord3\fs70\3c&HF9F9F9&\c&H53416C&\pos(1490,706.894)\b1}Heroine who hides her face\Nwith glasses (instantly found out)
+Dialogue: 0,0:04:08.10,0:04:10.14,5-normal,,0,0,0,,{\fad(120,0)\fs85\bord3\3c&HF1F1F1&\c&H564471&\pos(526.287,839.094)\b1}Fully prepared
+Dialogue: 0,0:04:07.47,0:04:10.14,5-normal,,0,0,0,,{\frz12.29\bord2.5\fs62\b1\3c&HD5FFEB&\c&H4ABA91&\fad(150,0)\pos(1775.4,352.2)}Lady Konoha~
+Comment: 0,0:04:07.47,0:04:10.14,5-normal,,0,0,0,,{\bord2.5\frz353.4\fs62\b1\c&H4ABA91&\3c&HD6F4E8&\fad(150,0)\pos(1190.667,349)}Lady Konoha~
+Dialogue: 0,0:04:08.56,0:04:10.14,5-normal,,0,0,0,,{\fs65\bord3\b1\3c&HF1F6FC&\c&HB8B3C1&\pos(1594.6,42.867)}Eek...
+Dialogue: 0,0:04:09.06,0:04:10.14,6-normal,,0,0,0,,{\bord3\fs65\b1\3c&HF1F6FC&\c&HB2B1B5&\frz24.36\pos(1413.33,241.664)}Are you okay,\NKonoha?
+Dialogue: 0,0:04:10.14,0:04:12.31,tanda-5,signs,0,0,0,,{\an4\fs80\c&H080258&\3c&HFFFFFF&\pos(50,738)}Super panacea
+Dialogue: 0,0:04:10.14,0:04:12.31,tanda-5,signs,0,0,0,,{\an4\fs80\c&H2136DE&\3c&HFFFFFF&\pos(50,803)}Extremely rare
+Dialogue: 0,0:04:10.14,0:04:12.31,tanda-5,signs,0,0,0,,{\an4\fs80\c&H080258&\3c&HFFFFFF&\c&H080258&\pos(50,868)}Now in stock.
+Dialogue: 0,0:04:28.87,0:04:29.87,5-normal,,0,0,0,,{\pos(1606,73)\fs80\b1\bord4\c&HC48DF1&\3c&H786797&}A...
+Dialogue: 0,0:04:29.87,0:04:30.75,5-normal,,0,0,0,,{\pos(339,138)\fs80\b1\bord4\c&HC48DF1&\3c&H786797&}A...
+Dialogue: 0,0:04:28.99,0:04:29.37,5-normal,,0,0,0,,{\pos(1592,654)\fs70\b1\bord4\c&HB685E2&\3c&HA055B7&}Crack
+Dialogue: 0,0:04:29.99,0:04:30.37,5-normal,,0,0,0,,{\pos(1592,654)\fs70\b1\bord4\c&HB685E2&\3c&HA055B7&}Crack
+Dialogue: 0,0:04:32.12,0:04:35.63,6-normal,,0,0,0,,{\bord3\fs75\3c&HFFFFFF&\c&H382152&\pos(1798,695.6)\b1}Stay calm from the outside
+Dialogue: 0,0:04:50.39,0:04:50.77,5-normal,,0,0,0,,{\fs80\b1\bord8\c&H9A5B6C&\3c&HFFFDFF&\pos(980.933,739.467)}No
+Dialogue: 0,0:04:50.39,0:04:50.77,5-normal,,0,0,0,,{\fs80\b1\bord4\c&H9A5B6C&\3c&H321D42&\pos(980.933,739.467)}No
+Dialogue: 0,0:04:50.77,0:04:51.14,5-normal,,0,0,0,,{\fs80\b1\bord8\c&H9A5B6C&\3c&HFFFDFF&\frz28.71\pos(417.933,515.267)}No
+Dialogue: 0,0:04:50.77,0:04:51.14,5-normal,,0,0,0,,{\fs80\b1\bord4\c&H9A5B6C&\3c&H321D42&\frz28.71\pos(417.933,515.267)}No
+Dialogue: 0,0:04:51.14,0:04:51.52,5-normal,,0,0,0,,{\fs80\b1\bord8\c&H9A5B6C&\3c&HFFFDFF&\pos(980.933,739.467)}No
+Dialogue: 0,0:04:51.14,0:04:51.52,5-normal,,0,0,0,,{\fs80\b1\bord4\c&H9A5B6C&\3c&H321D42&\pos(980.933,739.467)}No
+Dialogue: 0,0:04:51.52,0:04:51.64,5-normal,,0,0,0,,{\fs80\b1\bord8\c&H9A5B6C&\3c&HFFFDFF&\frz28.71\pos(417.933,515.267)}No
+Dialogue: 0,0:04:51.52,0:04:51.64,5-normal,,0,0,0,,{\fs80\b1\bord4\c&H9A5B6C&\3c&H321D42&\frz28.71\pos(417.933,515.267)}No
+Dialogue: 0,0:05:02.86,0:05:06.86,5-normal,,0,0,0,,{\c&H3E3059&\3c&HFFFFFF&\bord0\fs72\frz347.4\pos(1160.065,104.226)\b1}Aieeeee
+Dialogue: 0,0:05:07.91,0:05:14.62,5-normal,,0,0,0,,{\pos(719.99,60)\fs80\b1\bord3\c&H817594&\3c&HF9F9F9&\fad(150,0)}Iana Magnolia kidnapped a handsome boy!
+Dialogue: 0,0:05:07.91,0:05:14.62,5-normal,,0,0,0,,{\fs65\b1\bord0\c&H905D87&\3c&HFFFFFF&\fad(150,0)\pos(571,395.333)}Waaah
+Dialogue: 0,0:05:07.91,0:05:14.62,5-normal,,0,0,0,,{\fs70\b1\bord3\c&HF89DEF&\3c&H95638A&\fad(150,0)\pos(264.222,275.889)}Pervert
+Dialogue: 0,0:05:07.91,0:05:14.62,5-normal,,0,0,0,,{\fs70\b1\bord3\c&HF89DEF&\3c&H95638A&\fad(150,0)\pos(179.67,573.78)}Pervert
+Dialogue: 0,0:05:07.91,0:05:14.62,5-normal,,0,0,0,,{\frz12.5\fs70\b1\bord3\c&H727D93&\3c&HE4FBFB&\fad(150,0)\pos(472,641)}A pervert
+Dialogue: 0,0:05:13.16,0:05:14.62,4-normal,,0,0,0,,{\bord3\fs70\b1\c&H875C80&\3c&HFFF5FB&\fad(120,0)\frz0\pos(814.333,669.19)}What a terrible\Nmisunderstanding...
+Dialogue: 0,0:05:27.22,0:05:29.10,5-normal,,0,0,0,,{\pos(288,92.57)\fs100\b1\bord3\c&H72687E&\3c&HFFFFE8&}Yap yap
+Dialogue: 0,0:05:56.00,0:06:01.96,tanda-5,signs,0,0,0,,{\fs65\an4\3c&HF9F9F9&\c&H394038&\pos(993.4,505.001)}Closed today
+Dialogue: 0,0:06:01.96,0:06:06.38,tanda-5,signs,0,0,0,,{\fs90\an4\3c&HF9F9F9&\c&H394038&\pos(1216.067,566.334)}Closed today
+Dialogue: 0,0:06:10.18,0:06:11.60,tanda-5,signs,0,0,0,,{\fad(150,0)\fs80\bord2.5\frz16.27\3c&HFCF7FF&\c&H170A1A&\move(197.334,927.047,357.333,915.047,23,1400)}Mm
+Dialogue: 0,0:06:11.60,0:06:13.68,tanda-5,signs,0,0,0,,{\fad(360,420)\fs80\3c&HFEFEFE&\c&H4D4665&\frz15.12\pos(1197.003,170.665)}Returning home
+Dialogue: 0,0:06:36.66,0:06:44.21,5-normal,,0,0,0,,{\frz12.27\fs80\b1\bord3\c&H3A2C54&\3c&HE2CEFF&\fad(150,0)\pos(322.33,198.219)}This is for me? \NI'm so happy!
+Dialogue: 0,0:06:56.56,0:07:00.06,tanda-5,signs,0,0,0,,{\fs90\3c&HFFFFFF&\c&H2B4627&\frz5.976\pos(855.999,175.904)}Closed today
+Dialogue: 0,0:07:24.21,0:07:24.92,tanda-5,signs,0,0,0,,{\fad(75,120)\bord2.5\fs66\3c&HF2EDF6&\c&H25113E&\frz\pos(581.666,47.334)}Wake up
+Dialogue: 0,0:07:52.15,0:07:54.20,tanda-5,signs,0,0,0,,{\3c&H35145B&\c&H1A1AB9&\frz0\fs90\pos(145.867,104.4)\bord4}Blush
+Dialogue: 0,0:08:14.64,0:08:16.51,tanda-5,signs,0,0,0,,{\an5\fad(120,120)\fs75\3c&HE5D0D4&\c&H93232C&\pos(960,80)}Rumble
+Comment: 0,0:08:14.64,0:08:15.39,5-normal,,0,0,0,,{\pos(329.14,481.14)\fs60\b1\bord3\c&H952B2E&\3c&HC9C9C9&\fad(188,104)}Rumble
+Comment: 0,0:08:15.27,0:08:16.02,5-normal,,0,0,0,,{\pos(1477.72,328)\fs60\b1\bord3\c&H952B2E&\3c&HC9C9C9&\fad(188,104)}Rumble
+Comment: 0,0:08:15.77,0:08:16.52,5-normal,,0,0,0,,{\pos(1634.29,603.43)\fs60\b1\bord3\c&H952B2E&\3c&HC9C9C9&\fad(188,104)}Rumble
+Dialogue: 0,0:08:49.46,0:08:50.71,tanda-5,signs,0,0,0,,{\fs70\bord\3c&HFFFFFF&\c&H36244E&\frz0\pos(1482.487,924.094)}Knock
+Dialogue: 0,0:09:27.75,0:09:30.63,tanda-5,signs,0,0,0,,{\fad(0,1100)\an5\3c&HD3D2DD&\c&H3D2E55&\frz17.73\pos(518.971,226.057)}Dash
+Dialogue: 0,0:09:33.17,0:09:35.80,5-normal,,0,0,0,,{\frz0\fs85\b1\bord0\c&H2C1F4E&\pos(1550.473,67.231)}Welcome
+Dialogue: 0,0:09:35.80,0:09:38.30,tanda-5,signs,0,0,0,,{\fs80\3c&HFEFEFE&\c&H352051&\pos(950,271.094)}The rumored panacea
+Dialogue: 0,0:09:38.64,0:09:39.14,5-normal,,0,0,0,,{\pos(796.8,285)\fs65\frz0\bord1.5\c&H996DDF&\3c&HD7CAF0&\b1}Yaay
+Dialogue: 0,0:09:39.14,0:09:39.64,5-normal,,0,0,0,,{\pos(691.2,607)\fs65\frz0\bord1.5\c&H996DDF&\3c&HD7CAF0&\b1}Yaay
+Dialogue: 0,0:09:39.64,0:09:40.14,5-normal,,0,0,0,,{\pos(1201.14,344)\fs65\frz0\bord1.5\c&H996DDF&\3c&HD7CAF0&\b1}Yaay
+Dialogue: 0,0:09:40.14,0:09:40.30,5-normal,,0,0,0,,{\pos(796.8,285)\fs65\frz0\bord1.5\c&H996DDF&\3c&HD7CAF0&\b1}Yaay
+Dialogue: 0,0:09:55.40,0:09:57.53,tanda-5,signs,0,0,0,,{\fs95\3c&HFDFDFD&\c&H5A4871&\pos(960,155)}Yomi's birthday
+Dialogue: 0,0:09:57.53,0:10:00.24,tanda-5,signs,0,0,0,,{\fad(0,400)\fs75\3c&HFFFFFF&\c&H322447&\pos(960,852)}Count Magnolia's residence
+Dialogue: 0,0:10:14.67,0:10:20.55,tanda-5,signs,0,0,0,,{\fs65\fad(330,000)\3c&HF2F0F0&\c&HC5B7E6&\frz20.44\pos(350.67,155.99)}I'm having a birthday\Nparty at my house.\NPlease come! Konoha Sato
+Dialogue: 0,0:10:16.72,0:10:20.55,tanda-5,signs,0,0,0,,{\fs70\fad(120,000)\frz341.8\3c&HE0DBF7&\c&H3F2E59&\pos(1558.135,131.469)}An invitation for me? Sure. I'll go.
+Dialogue: 0,0:10:20.55,0:10:25.06,5-normal,,0,0,0,,{\pos(1023.33,791.33)\fs80\b1\bord3\c&H2C1E48&\3c&HFFFFFF&}Sato!
+Dialogue: 0,0:10:20.55,0:10:25.06,5-normal,,0,0,0,,{\pos(237.33,242.67)\fs80\b1\bord3\c&H2C1E48&\3c&HFFFFFF&}We're here!
+Dialogue: 0,0:10:21.10,0:10:25.06,5-normal,,0,0,0,,{\move(1592,944,1597,790,20,1188)\frz27.98\fs80\b1\bord3\c&H322E5B&\3c&HEEFDF5&\fad(187,0)}The usual two\Ncouldn't make it
+Dialogue: 0,0:10:25.06,0:10:28.31,5-normal,,0,0,0,,{\fs80\bord3\3c&HFEF8F6&\c&H2E1942&\pos(625.287,312.76)\b1}An awkward atmosphere
+Dialogue: 0,0:10:28.31,0:10:35.61,5-normal,,0,0,0,,{\fs65\3c&HFFFFFF&\c&H322747&\bord3\b1\pos(925.887,997.125)\frz11.98}Unopened snacks
+Dialogue: 0,0:10:28.31,0:10:35.61,5-normal,,0,0,0,,{\fs70\bord3\c&H080836&\frz14.84\3c&HEFFDFD&\pos(1472.531,885.066)\b1}Popcorn
+Dialogue: 0,0:10:28.44,0:10:35.61,5-normal,,0,0,0,,{\fs70\b1\bord3\c&H393053&\3c&HFFFFFF&\fad(150,0)\pos(1562,533.6)}I've got stuff to do,\Nso I'm heading home.
+Dialogue: 0,0:10:30.56,0:10:35.61,5-normal,,0,0,0,,{\pos(739,492)\fs70\b1\bord3\c&H393053&\3c&HFFFFFF&\fad(210,0)}Oh, okay...
+Dialogue: 0,0:10:47.33,0:10:48.58,5-normal,,0,0,0,,{\fs65\fad(0,400)\bord3\c&H7D4E44&\3c&HFFFFFF&\frz9.284\pos(1015.2,784.8)\b1}To Yomi:\N{\c&HAF83F4&}Happy birthday
+Dialogue: 0,0:11:36.50,0:11:38.51,5-normal,,0,0,0,,{\fs80\b1\bord2\c&H6DA4F9&\3c&H4E779B&\fad(450,0)\pos(1657.07,404.8)}Smile
+Dialogue: 0,0:11:36.50,0:11:38.51,5-normal,,0,0,0,,{\pos(1465.33,676)\fs80\b1\bord2\c&H6DA4F9&\3c&H4E779B&\fad(450,0)}Smile
+Dialogue: 0,0:11:36.50,0:11:38.51,5-normal,,0,0,0,,{\pos(145.34,989.33)\fs80\b1\bord2\c&H6DA4F9&\3c&H1B7493&\fad(450,0)}Smile
+Dialogue: 0,0:11:38.51,0:11:41.47,5-normal,,0,0,0,,{\pos(956.67,158.34)\fs70\b1\bord2\c&H311D4C&\3c&HFFFFFF&\frz0}Smile
+Dialogue: 0,0:11:38.51,0:11:44.97,5-normal,,0,0,0,,{\fs70\b1\bord2\c&H311D4C&\3c&HFFFFFF&\pos(398.286,49.857)\frz16.31}Smile
+Dialogue: 0,0:11:38.51,0:11:41.51,5-normal,,0,0,0,,{\fs70\b1\bord2\c&H311D4C&\3c&HFFFFFF&\pos(168.333,283.444)\frz19.6}Smile
+Dialogue: 0,0:11:42.97,0:11:44.97,6-normal,,0,0,0,,{\pos(1808.91,925)\fs65\b1\c&H000000&\3c&HFFFFFF&\bord3\fad(300,0)}The Dark History of the Reincarnated Villainess - Side Story
+Dialogue: 0,0:11:50.06,0:11:53.52,tanda-5,signs,0,0,0,,{\fs60\3c&HFFFFFF&\c&H352644&\pos(471.43,663)}Childhood\Nfriend Yomi
+Dialogue: 0,0:11:50.06,0:11:53.52,tanda-5,signs,0,0,0,,{\fs60\3c&HFFFFFF&\c&H352644&\pos(796.658,663)}Fiancée candidate\NYatori
+Dialogue: 0,0:11:50.06,0:11:53.52,tanda-5,signs,0,0,0,,{\fs60\3c&HFFFFFF&\c&H352644&\pos(1097,690.094)}Police Cheneau
+Dialogue: 0,0:11:50.06,0:11:53.52,tanda-5,signs,0,0,0,,{\fs60\3c&HFFFFFF&\c&H352644&\pos(1402.687,673)}Assassin\NButler Sol
+Dialogue: 0,0:11:50.06,0:11:53.52,tanda-5,signs,0,0,0,,{\fs60\3c&HFFFFFF&\c&H352644&\pos(1728.287,690.094)}Hero Ginoford
+Dialogue: 0,0:11:50.06,0:11:53.52,tanda-5,signs,0,0,0,,{\fs60\3c&HFFFFFF&\c&H352644&\pos(190,690.094)}Priest Isaac
+Dialogue: 0,0:11:57.52,0:12:02.40,tanda-5,signs,0,0,0,,{\pos(960,862)\3c&HE5E7E7&\c&H854300&}Sol Nemophila (17)
+Dialogue: 0,0:12:02.40,0:12:05.91,tanda-5,signs,0,0,0,,{\fad(450,700)\fs77\c&HB1CD49&\3c&HFBFBFB&\pos(1409.416,890.131)}Iana and Sol: A Feverish Day
+Dialogue: 0,0:12:24.55,0:12:30.47,5-normal,,0,0,0,,{\move(1001,414,1001,731,27,5908)\frz26.11\fs80\b1\bord3.5\c&HD31E86&\3c&H331F42&}Uugh...
+Dialogue: 0,0:14:21.09,0:14:32.68,5-normal,,0,0,0,,{\frz11.53\fad(500,0)\bord2.5\fs65\c&H8D83A4&\3c&HFFFFFF&\b1\pos(1093.03,72)}Imaginary friend 1
+Dialogue: 0,0:14:21.09,0:14:32.68,5-normal,,0,0,0,,{\frz11.53\fad(500,0)\bord2.5\fs65\c&H5E526D&\3c&HFFFFFF&\b1\pos(1574.4,58.98)}Imaginary friend 2
+Dialogue: 0,0:15:23.40,0:15:27.11,tanda-5,signs,0,0,0,,{\3c&HFFFFFF&\bord0\fs70\c&H204CAE&\pos(846,1019.2)}Ginoford
+Dialogue: 0,0:15:23.40,0:15:27.11,tanda-5,signs,0,0,0,,{\3c&HFFFFFF&\c&H983BB3&\bord0\fs70\pos(1108.868,1019.2)}Konoha
+Dialogue: 0,0:15:23.40,0:15:27.11,tanda-5,signs,0,0,0,,{\3c&HF2F1F4&\fs70\c&H686884&\frz8.063\pos(988.2,353.2)}Iana
+Dialogue: 0,0:15:53.89,0:15:56.51,5-normal,,0,0,0,,{\fs80\b1\bord3\c&H484F6D&\3c&HF6F6F6&\pos(1618,392)}Imagination
+Dialogue: 0,0:18:08.77,0:18:13.15,5-normal,,0,0,0,,{\frz18.61\fs70\b1\bord3\c&H6E5E86&\3c&HFFFFFF&\fad(0,240)\pos(185.143,206.857)}A character that\Nhasn't appeared\Nin anime:
+Dialogue: 0,0:18:08.77,0:18:13.15,5-normal,,0,0,0,,{\fad(0,240)\bord4\fs75\3c&H0800ED&\c&H26B3F5&\pos(960,1014)\b1}Yatori Ranunculus
+Dialogue: 0,0:18:08.77,0:18:13.15,6-normal,,0,0,0,,{\pos(1789.33,908)\fs70\b1\bord3\c&H332A51&\3c&HFFFFFF&\fad(0,240)}A certified magical\Nphysician and\NGinoford's best friend
+Dialogue: 0,0:18:49.23,0:18:50.40,tanda-5,signs,0,0,0,,{\fad(300,0)\fs80\3c&HF1F1F1&\c&H2C1645&\pos(1396,842)}2 days later
+Dialogue: 0,0:18:59.61,0:19:01.78,tanda-5,signs,0,0,0,,{\fs62\3c&HF3F3F3&\c&H0B173E&\frz348.2\move(581.763,368.189,568.571,368.571,28,2156)}A private room\Nthat Konoha gave\Nto her servants
+Dialogue: 0,0:19:19.80,0:19:23.93,5-normal,,0,0,0,,{\pos(590.85,137)\fs75\bord2.5\c&H664A7D&\3c&HFEEEFF&\b1}Munch
+Dialogue: 0,0:19:19.80,0:19:23.93,5-normal,,0,0,0,,{\fs75\bord2.5\c&H2A1F4D&\3c&HFEEEFF&\b1\pos(1295.2,392.8)}Munch
+Dialogue: 0,0:19:24.35,0:19:27.81,4-normal,,0,0,0,,{\fad(75,0)\bord2.5\fs75\an4\c&H664A7D&\3c&HFEEEFF&\pos(903,119.333)\b1}Get better quickly!
+Dialogue: 0,0:20:00.34,0:20:03.84,tanda-5,signs,0,0,0,,{\3c&HFFFFFF&\c&H473564&\pos(789,58)}The past Iana
+Dialogue: 0,0:21:16.67,0:21:17.88,tanda-5,signs,0,0,0,,{\fs100\bord4\3c&HF7F6F8&\c&H281341&\pos(980,711)}1 hour later
+Dialogue: 0,0:21:22.88,0:21:25.63,tanda-5,signs,0,0,0,,{\fs80\3c&HFEF9FB&\bord4\c&H2E1942&\frz13.13\move(312,222,312,807,27,2738)}A character that hasn't\Nappeared in anime
+Dialogue: 0,0:21:23.34,0:21:25.63,tanda-5,signs,0,0,0,,{\fs80\bord4\3c&HFEF9FB&\c&H2E1942&\frz0\move(1540.287,-60.094,1540.287,439.094,25,2278)}There you go again
+Dialogue: 0,0:21:25.63,0:21:29.55,tanda-5,signs,0,0,0,,{\fs75\bord4\3c&HF8F7FB&\c&H3F325D&\frz0\pos(1670.687,965.227)}The grown-up\Nfool Ognis.
+Dialogue: 0,0:21:25.63,0:21:29.55,tanda-4,signs,0,0,0,,{\fs65\bord3\3c&HFFFFFF&\c&H50406C&\pos(469.2,221.6)}He was sold together with Sol when a child.\NA self-proclaimed highly skilled\Nin assassination techniques\Nand Sol's former partner
+Dialogue: 0,0:21:27.14,0:21:29.55,tanda-5,signs,0,0,0,,{\fad(75,0)\bord5\3c&HFFFFFF&\c&H469451&\pos(997,1020)}Ognis
+Dialogue: 0,0:21:46.40,0:21:48.16,tanda-5,signs,0,0,0,,{\fs78\3c&HFEFEFE&\c&H301E49&\pos(1456.287,215)}Just go back\Nfrom shopping
+Dialogue: 0,0:21:49.24,0:21:50.49,5-normal,,0,0,0,,{\pos(1816,152)\frz338.3\fs80\b1\bord0\c&H010005&}Waah
+Dialogue: 0,0:21:49.24,0:21:50.49,5-normal,,0,0,0,,{\frz344\fs80\b1\bord0\c&H010005&\pos(1513.6,54.94)}Waah
+Dialogue: 0,0:21:49.24,0:21:50.49,5-normal,,0,0,0,,{\pos(298.66,50.66)\frz18.33\fs80\b1\bord0\c&H010005&}Waah
+Dialogue: 0,0:21:49.24,0:21:50.49,5-normal,,0,0,0,,{\frz18.33\fs80\b1\bord0\c&H010005&\pos(82.33,107)}Waah
+Dialogue: 0,0:22:03.13,0:22:10.01,tanda-5,signs,0,0,0,,{\fs80\bord0\3c&HF1F1F1&\c&H2F1849&\pos(1440,260)}Imagining Nis X Sol
+Dialogue: 0,0:11:50.06,0:11:52.27,Default Above,,0,0,0,,And for this time...
+Dialogue: 0,0:01:30.63,0:01:34.55,Default,,0,0,0,,I, Konoha Sato, a working adult, got into\Nan accident on my way home from work
+Dialogue: 0,0:01:34.55,0:01:37.03,Default,,0,0,0,,and was reincarnated as\Nthe villainess Iana Magnolia
+Dialogue: 0,0:01:37.03,0:01:39.89,Default,,0,0,0,,in a story I had written as\Nmy fantasy back in middle school.
+Dialogue: 0,0:01:40.25,0:01:42.90,Default Above,,0,0,0,,In order to change my fate\Nof being killed by my butler,
+Dialogue: 0,0:01:42.90,0:01:45.50,Default Above,,0,0,0,,I work hard every day \Nto avoid death flags!
+Dialogue: 0,0:01:45.50,0:01:47.30,Default Above,,0,0,0,,Now then, this time is a side story.
+Dialogue: 0,0:01:47.30,0:01:48.41,Default Above,,0,0,0,,Whose story will it be?
+Dialogue: 0,0:01:48.41,0:01:51.12,Default Above,,0,0,0,,there are some characters who\Nhaven't appeared in the anime yet.
+Dialogue: 0,0:01:51.12,0:01:51.88,Default Above,,0,0,0,,Wah!
+Dialogue: 0,0:01:51.88,0:01:57.11,Default Above,,0,0,0,,This is about when I tried to give a birthday \Npresent to Yomi Blacksarena (16),
+Dialogue: 0,0:01:57.11,0:01:59.89,Default Above,,0,0,0,,the son of a count's family\Nand Iana's childhood friend.
+Dialogue: 0,0:02:01.11,0:02:03.06,Default,,0,0,0,,Yomi, Jealousy, and a Birthday.
+Dialogue: 0,0:02:04.58,0:02:07.71,Default Above,,0,0,0,,That's why I keep telling you\Nto stop doing that, don't I?
+Dialogue: 0,0:02:08.36,0:02:09.69,Default Above,,0,0,0,,Absolutely not!
+Dialogue: 0,0:02:09.69,0:02:12.98,Default,,0,0,0,,Why do you try to cook yourself\Ninstead of relying on the servants?
+Dialogue: 0,0:02:12.98,0:02:14.95,Default,,0,0,0,,That's why you end up getting burned!
+Dialogue: 0,0:02:15.59,0:02:19.57,Default,,0,0,0,,Sorry, controlling the heat is difficult.\NI'll be careful next time.
+Dialogue: 0,0:02:19.57,0:02:20.97,Default,,0,0,0,,There won't be a next time!
+Dialogue: 0,0:02:20.97,0:02:23.64,Default,,0,0,0,,Iana, you're not allowed to use\Nthe kitchen anymore!
+Dialogue: 0,0:02:23.64,0:02:24.96,Default,,0,0,0,,Yomi...
+Dialogue: 0,0:02:24.96,0:02:25.91,Default,,0,0,0,,Stare...
+Dialogue: 0,0:02:25.91,0:02:26.75,Default,,0,0,0,,Meow.
+Dialogue: 0,0:02:27.63,0:02:28.68,Default,,0,0,0,,Stare...
+Dialogue: 0,0:02:28.68,0:02:29.38,Default,,0,0,0,,Meow.
+Dialogue: 0,0:02:30.95,0:02:32.97,Default,,0,0,0,,Geez, you're so stubborn!
+Dialogue: 0,0:02:32.97,0:02:34.07,Default,,0,0,0,,Thud thud thud!
+Dialogue: 0,0:02:34.07,0:02:39.01,Default,,0,0,0,,We usually get along well,\Nbut I ended up falling out with Yomi.
+Dialogue: 0,0:02:40.35,0:02:44.73,Default,,0,0,0,,I was supposed to secretly make a cake\Nby myself and celebrate Yomi's birthday,
+Dialogue: 0,0:02:44.73,0:02:46.48,Default,,0,0,0,,but I failed...
+Dialogue: 0,0:02:46.48,0:02:48.86,Default,,0,0,0,,Hm? What's wrong, Iana?
+Dialogue: 0,0:02:49.82,0:02:51.73,Default,,0,0,0,,Big sis...
+Dialogue: 0,0:02:51.73,0:02:53.62,Default,,0,0,0,,Sniff sniff... This and that happened...
+Dialogue: 0,0:02:53.62,0:02:55.78,Default,,0,0,0,,What? You had a fight with Yomi?
+Dialogue: 0,0:02:55.78,0:02:58.53,Default,,0,0,0,,Well, I'm sure he was\Njust worried about you.
+Dialogue: 0,0:02:58.53,0:03:01.41,Default,,0,0,0,,It's pathetic that I made him worry...
+Dialogue: 0,0:03:01.41,0:03:03.79,Default,,0,0,0,,Meow meow...
+Dialogue: 0,0:03:03.79,0:03:06.40,Default,,0,0,0,,Konoha's really good\Nat making sweets.
+Dialogue: 0,0:03:06.40,0:03:08.70,Default,,0,0,0,,Want to make it together again?\NI'll teach you.
+Dialogue: 0,0:03:08.70,0:03:12.41,Default,,0,0,0,,No, if you're going to make it,\Nthen I'll prepare something else.
+Dialogue: 0,0:03:12.41,0:03:13.79,Default,,0,0,0,,I want to eat too, after all.
+Dialogue: 0,0:03:13.79,0:03:15.13,Default,,0,0,0,,What will you give him?
+Dialogue: 0,0:03:16.38,0:03:18.71,Default,,0,0,0,,Something useful for Yomi, maybe.
+Dialogue: 0,0:03:18.71,0:03:22.01,Default,,0,0,0,,He seems busy lately taking on\Nmedicine-related requests.
+Dialogue: 0,0:03:22.01,0:03:23.22,Default,,0,0,0,,That's true.
+Dialogue: 0,0:03:23.77,0:03:25.60,Default,,0,0,0,,{\pos(1114,1015)}Iana? What's wrong?
+Dialogue: 0,0:03:26.98,0:03:28.94,Default,,0,0,0,,Th-This is it!
+Dialogue: 0,0:03:28.94,0:03:29.71,Default,,0,0,0,,Swosh!
+Dialogue: 0,0:03:29.71,0:03:31.44,Default,,0,0,0,,Big sis! I'm heading out for a bit!
+Dialogue: 0,0:03:31.44,0:03:32.01,Default,,0,0,0,,Woosh!
+Dialogue: 0,0:03:32.01,0:03:32.94,Default,,0,0,0,,Huh? Iana?
+Dialogue: 0,0:03:32.94,0:03:34.14,Default,,0,0,0,,Where are you going?
+Dialogue: 0,0:03:34.14,0:03:35.19,Default,,0,0,0,,To town!
+Dialogue: 0,0:03:35.19,0:03:35.85,Default,,0,0,0,,Charge!
+Dialogue: 0,0:03:35.85,0:03:38.61,Default,,0,0,0,,To town?! It's been a bit dangerous lately!
+Dialogue: 0,0:03:38.61,0:03:41.12,Default,,0,0,0,,Oh no! I have to go after her quickly!
+Dialogue: 0,0:03:44.84,0:03:46.16,Default Above,,0,0,0,,I know it very well.
+Dialogue: 0,0:03:46.16,0:03:51.17,Default,,0,0,0,,It's not a good idea for a count's daughter\Nto go to town alone,
+Dialogue: 0,0:03:51.17,0:03:53.53,Default,,0,0,0,,but it's not just a matter\Nof personal responsibility.
+Dialogue: 0,0:03:53.53,0:03:54.67,Default,,0,0,0,,But still...
+Dialogue: 0,0:03:55.10,0:03:59.23,Default,,0,0,0,,Even when I was a working adult, I acted\Non my emotions (mostly material desires).
+Dialogue: 0,0:03:59.23,0:04:01.02,Default,,0,0,0,,I want this merchandise...\NBut I have to hold off...
+Dialogue: 0,0:04:01.02,0:04:02.13,Default,,0,0,0,,And if I held myself back,
+Dialogue: 0,0:04:02.13,0:04:04.05,Default,,0,0,0,,- I'd just end up exploding from stress.\N- I really want that!
+Dialogue: 0,0:04:04.05,0:04:05.23,Default,,0,0,0,,- What does it even mean to be an adult?\N- I really want that!
+Dialogue: 0,0:04:05.23,0:04:07.67,Default Above,,0,0,0,,Well, as long as I'm not to reveal\Nmy identity, I should be fine.
+Dialogue: 0,0:04:07.67,0:04:09.13,Default Above,,0,0,0,,As long as no one finds out I'm a villainess.
+Dialogue: 0,0:04:09.13,0:04:10.15,Default Above,,0,0,0,,Are you okay, Konoha?
+Dialogue: 0,0:04:10.15,0:04:12.32,Default,,0,0,0,,Anyway, right now it's all about Yomi's present!
+Dialogue: 0,0:04:12.69,0:04:15.14,Default,,0,0,0,,I wonder if a panacea is valuable.
+Dialogue: 0,0:04:15.14,0:04:17.29,Default,,0,0,0,,It just says "For Sale" like it's nothing.
+Dialogue: 0,0:04:17.29,0:04:19.91,Default,,0,0,0,,Could it be a scam?
+Dialogue: 0,0:04:19.91,0:04:21.67,Default,,0,0,0,,Well, I'll just go check it out for now.
+Dialogue: 0,0:04:21.67,0:04:24.54,Default,,0,0,0,,H-Hey, miss over there!\NWhat are you doing?
+Dialogue: 0,0:04:26.21,0:04:28.87,Default,,0,0,0,,Did you get lost?\NWant me to guide you?
+Dialogue: 0,0:04:28.87,0:04:32.13,Default,,0,0,0,,A... A... A handsome boy appeared!
+Dialogue: 0,0:04:32.13,0:04:34.54,Default,,0,0,0,,And what are you doing out here all by yourself?
+Dialogue: 0,0:04:34.54,0:04:35.90,Default,,0,0,0,,Where are your parents?
+Dialogue: 0,0:04:35.90,0:04:36.86,Default,,0,0,0,,Huh? Oh...
+Dialogue: 0,0:04:36.86,0:04:39.57,Default,,0,0,0,,There's no way this handsome\Nboy should be out alone!
+Dialogue: 0,0:04:39.57,0:04:43.27,Default,,0,0,0,,This is my hometown,\Nso I'm fine on my own.
+Dialogue: 0,0:04:43.27,0:04:48.63,Default,,0,0,0,,Is that so? But this lady is fine too,\Nthanks for worrying.
+Dialogue: 0,0:04:48.63,0:04:50.17,Default,,0,0,0,,Actually, want me to walk you home?
+Dialogue: 0,0:04:50.17,0:04:51.65,Default,,0,0,0,,No, no, no!
+Dialogue: 0,0:04:53.22,0:04:55.91,Default,,0,0,0,,You're not a "lady."
+Dialogue: 0,0:04:56.53,0:05:00.03,Default,,0,0,0,,You're cute, big sis.\NYou should be more aware of that!
+Dialogue: 0,0:05:00.03,0:05:01.40,Default,,0,0,0,,Gaah! My mask is turning to ash!
+Dialogue: 0,0:05:01.40,0:05:02.87,Default,,0,0,0,,What is this purifying power?!
+Dialogue: 0,0:05:02.87,0:05:05.40,Default,,0,0,0,,Anyway, walking around alone is dangerous!
+Dialogue: 0,0:05:05.40,0:05:06.87,Default,,0,0,0,,I'll go with you!
+Dialogue: 0,0:05:06.87,0:05:07.77,Default,,0,0,0,,Eh?!
+Dialogue: 0,0:05:07.77,0:05:10.60,Default,,0,0,0,,Iana Magnolia kidnapped a handsome boy!
+Dialogue: 0,0:05:10.60,0:05:13.03,Default,,0,0,0,,Wouldn't that increase the danger
+Dialogue: 0,0:05:13.03,0:05:14.63,Default,,0,0,0,,- What a terrible misunderstanding...\N- if people find out I'm a villainess?!
+Dialogue: 0,0:05:17.25,0:05:20.59,Default,,0,0,0,,So you're going to buy\Na present for someone important.
+Dialogue: 0,0:05:20.59,0:05:23.09,Default,,0,0,0,,What kind of person needs a panacea?
+Dialogue: 0,0:05:23.09,0:05:27.10,Default,,0,0,0,,Do you have someone around you who can make\Nuse of something that valuable? Is it a man?
+Dialogue: 0,0:05:27.10,0:05:27.96,Default,,0,0,0,,What kind of person is he?
+Dialogue: 0,0:05:27.96,0:05:29.10,Default,,0,0,0,,What does he look like? What does he do?
+Dialogue: 0,0:05:29.10,0:05:30.31,Default,,0,0,0,,So many questions...
+Dialogue: 0,0:05:30.31,0:05:31.12,Default,,0,0,0,,A man?
+Dialogue: 0,0:05:31.12,0:05:32.14,Default,,0,0,0,,Yeah, a man.
+Dialogue: 0,0:05:32.14,0:05:32.85,Default,,0,0,0,,Eh?!
+Dialogue: 0,0:05:34.00,0:05:34.94,Default,,0,0,0,,I see.
+Dialogue: 0,0:05:34.94,0:05:36.53,Default,,0,0,0,,Huh? Was that strange?
+Dialogue: 0,0:05:36.53,0:05:39.31,Default,,0,0,0,,Is a panacea not something\Nyou give to a man?
+Dialogue: 0,0:05:39.31,0:05:42.31,Default,,0,0,0,,No... it's not that...
+Dialogue: 0,0:05:42.82,0:05:43.56,Default,,0,0,0,,...maybe it is.
+Dialogue: 0,0:05:43.56,0:05:45.07,Default,,0,0,0,,You've got to be kidding?!
+Dialogue: 0,0:05:46.36,0:05:48.95,Default,,0,0,0,,That's not the kind\Nof reaction I was expecting...
+Dialogue: 0,0:05:48.95,0:05:49.92,Default,,0,0,0,,So big!
+Dialogue: 0,0:05:49.92,0:05:52.96,Default,,0,0,0,,Don't tell me...\Nit's some kind of aphrodisiac item?
+Dialogue: 0,0:05:52.96,0:05:55.08,Default,,0,0,0,,Iana... you pervert.
+Dialogue: 0,0:05:55.08,0:05:56.00,Default,,0,0,0,,Ah.
+Dialogue: 0,0:05:56.50,0:05:58.64,Default,,0,0,0,,Looks like the shop's closed today.
+Dialogue: 0,0:05:58.64,0:05:59.56,Default,,0,0,0,,Eh?
+Dialogue: 0,0:05:59.56,0:06:01.97,Default,,0,0,0,,This place is basically irregular.
+Dialogue: 0,0:06:01.97,0:06:03.19,Default,,0,0,0,,Why not just give up?
+Dialogue: 0,0:06:03.19,0:06:06.39,Default,,0,0,0,,Nope. It's unfortunate this time,\Nbut I won't give up.
+Dialogue: 0,0:06:06.39,0:06:08.64,Default,,0,0,0,,It's something I want to give\Nto someone important.
+Dialogue: 0,0:06:12.33,0:06:13.94,Default,,0,0,0,,I'm home...
+Dialogue: 0,0:06:13.94,0:06:16.31,Default,,0,0,0,,Slowly... Slowly...
+Dialogue: 0,0:06:16.31,0:06:16.92,Default,,0,0,0,,Iana.
+Dialogue: 0,0:06:16.92,0:06:17.57,Default,,0,0,0,,Eek!
+Dialogue: 0,0:06:18.09,0:06:20.32,Default,,0,0,0,,Ah, Yomi. Good day for you.
+Dialogue: 0,0:06:23.49,0:06:25.90,Default,,0,0,0,,Umm... Well...
+Dialogue: 0,0:06:25.90,0:06:27.19,Default,,0,0,0,,Konoha was calling for you.
+Dialogue: 0,0:06:27.19,0:06:27.95,Default,,0,0,0,,Huh?
+Dialogue: 0,0:06:27.95,0:06:29.19,Default,,0,0,0,,I've told you.
+Dialogue: 0,0:06:29.19,0:06:30.49,Default,,0,0,0,,Ah, okay...
+Dialogue: 0,0:06:30.49,0:06:34.13,Default,,0,0,0,,Is Yomi still mad?
+Dialogue: 0,0:06:36.74,0:06:39.72,Default,,0,0,0,,If I check the medicine's effects\Nand it seems safe,
+Dialogue: 0,0:06:39.72,0:06:41.74,Default,,0,0,0,,I'll give it to him and make up.
+Dialogue: 0,0:06:41.74,0:06:44.22,Default,,0,0,0,,This is for me? I'm so happy!
+Dialogue: 0,0:06:44.22,0:06:48.18,Default,,0,0,0,,After that, I kept going to\Nthe shop for several days.
+Dialogue: 0,0:06:48.18,0:06:50.59,Default,,0,0,0,,For some reason, that handsome boy\Nshowed up every time
+Dialogue: 0,0:06:50.59,0:06:52.06,Default,,0,0,0,,and kept tagging along.
+Dialogue: 0,0:06:52.06,0:06:52.81,Default,,0,0,0,,Crack!
+Dialogue: 0,0:06:52.81,0:06:56.56,Default,,0,0,0,,- Hello!\N- Rainy days, windy days, even cloudy days.
+Dialogue: 0,0:06:56.56,0:06:59.01,Default,,0,0,0,,But I still couldn't manage to buy it.
+Dialogue: 0,0:06:59.01,0:07:00.07,Default,,0,0,0,,And then it happened...
+Dialogue: 0,0:07:01.04,0:07:03.51,Default,,0,0,0,,Yomi collapsed from exhaustion.
+Dialogue: 0,0:07:03.94,0:07:04.82,Default,,0,0,0,,Yomi!
+Dialogue: 0,0:07:05.26,0:07:06.03,Default,,0,0,0,,Iana.
+Dialogue: 0,0:07:06.03,0:07:07.68,Default,,0,0,0,,How's his condition?
+Dialogue: 0,0:07:07.68,0:07:10.28,Default,,0,0,0,,It's okay. But please calm\Nyourself down first.
+Dialogue: 0,0:07:10.28,0:07:11.70,Default,,0,0,0,,Ah, okay...
+Dialogue: 0,0:07:11.70,0:07:13.54,Default,,0,0,0,,He just seems a bit tired.
+Dialogue: 0,0:07:13.54,0:07:16.04,Default,,0,0,0,,Because he was really busy lately.
+Dialogue: 0,0:07:17.56,0:07:18.70,Default,,0,0,0,,Yomi...
+Dialogue: 0,0:07:20.15,0:07:22.55,Default,,0,0,0,,Iana...
+Dialogue: 0,0:07:24.60,0:07:25.78,Default,,0,0,0,,I've gotta work.
+Dialogue: 0,0:07:25.78,0:07:28.31,Default,,0,0,0,,Eh? No, you really need\Nto get some more sleep!
+Dialogue: 0,0:07:28.31,0:07:29.95,Default,,0,0,0,,But I have to work.
+Dialogue: 0,0:07:29.95,0:07:32.18,Default,,0,0,0,,Work, huh... Yeah...
+Dialogue: 0,0:07:32.18,0:07:34.70,Default,,0,0,0,,Okay! But please rest\Nfor another 15 minutes!
+Dialogue: 0,0:07:34.70,0:07:36.56,Default,,0,0,0,,Even that little bit will make a difference.
+Dialogue: 0,0:07:36.56,0:07:38.81,Default,,0,0,0,,It's delicate work, isn't it?\NPreparing medicine.
+Dialogue: 0,0:07:38.81,0:07:40.77,Default,,0,0,0,,If you don't rest even a little,\Nit's dangerous.
+Dialogue: 0,0:07:40.77,0:07:43.12,Default,,0,0,0,,I'll go make some relaxing tea!
+Dialogue: 0,0:07:43.12,0:07:44.44,Default,,0,0,0,,I think we have something good.
+Dialogue: 0,0:07:44.44,0:07:46.78,Default,,0,0,0,,I told you not to go\Ninto the kitchen, didn't I?
+Dialogue: 0,0:07:47.33,0:07:50.32,Default,,0,0,0,,If you would just behave,\NI wouldn't get tired.
+Dialogue: 0,0:07:54.20,0:07:55.82,Default,,0,0,0,,S-Sorry...
+Dialogue: 0,0:07:55.82,0:07:57.16,Default,,0,0,0,,Ah, no!
+Dialogue: 0,0:07:57.16,0:07:59.87,Default,,0,0,0,,Oh, right, I had a stack of books.
+Dialogue: 0,0:07:59.87,0:08:02.17,Default,,0,0,0,,I meant to read them slowly\Nin my room, but I forgot.
+Dialogue: 0,0:08:02.17,0:08:04.39,Default,,0,0,0,,- Iana...\N- If I keep talking I'll just get in the way.
+Dialogue: 0,0:08:04.39,0:08:06.17,Default,,0,0,0,,Yomi, good luck with your work!
+Dialogue: 0,0:08:06.17,0:08:07.85,Default,,0,0,0,,Iana...
+Dialogue: 0,0:08:08.51,0:08:09.82,Default,,0,0,0,,How embarrassing.
+Dialogue: 0,0:08:09.82,0:08:10.90,Default,,0,0,0,,Ugh...
+Dialogue: 0,0:08:10.90,0:08:14.99,Default,,0,0,0,,I tried to make him happy,\Nbut ended up cornering him instead...
+Dialogue: 0,0:08:16.60,0:08:20.56,Default,,0,0,0,,Drip, drip, drip.
+Dialogue: 0,0:08:21.00,0:08:22.65,Default,,0,0,0,,Iana looks so down.
+Dialogue: 0,0:08:22.65,0:08:24.19,Default,,0,0,0,,I wonder if something happened?
+Dialogue: 0,0:08:24.19,0:08:25.99,Default,,0,0,0,,She's like a wilted vegetable.
+Dialogue: 0,0:08:25.99,0:08:27.32,Default,,0,0,0,,Iana...
+Dialogue: 0,0:08:27.32,0:08:28.80,Default,,0,0,0,,I'm worried about her.
+Dialogue: 0,0:08:31.38,0:08:34.79,Default,,0,0,0,,I won't give up. It's something I want\Nto give to someone important.
+Dialogue: 0,0:08:38.79,0:08:39.93,Default,,0,0,0,,Iana...
+Dialogue: 0,0:08:43.75,0:08:46.27,Default,,0,0,0,,I wonder if the item shop is open today...
+Dialogue: 0,0:08:46.27,0:08:49.79,Default Above,,0,0,0,,No, I should stop. I feel bad for Yomi\Nafter making him say those things.
+Dialogue: 0,0:08:51.05,0:08:51.97,Default,,0,0,0,,The handsome boy!
+Dialogue: 0,0:08:52.38,0:08:53.23,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:08:53.23,0:08:55.43,Default,,0,0,0,,Big sis! The shop is open today!
+Dialogue: 0,0:08:56.21,0:08:58.45,Default,,0,0,0,,Ah, sorry. It's fine now.
+Dialogue: 0,0:08:58.45,0:08:59.69,Default,,0,0,0,,No, it's not!
+Dialogue: 0,0:08:59.69,0:09:01.94,Default,,0,0,0,,You said it was for someone really important.
+Dialogue: 0,0:09:01.94,0:09:04.06,Default,,0,0,0,,You were trying so hard, weren't you?
+Dialogue: 0,0:09:05.15,0:09:09.71,Default,,0,0,0,,Let's go! I want to cherish\Nyour important feelings too!
+Dialogue: 0,0:09:18.16,0:09:21.69,Default,,0,0,0,,The rain's heavy,\Nso I'm closing early today.
+Dialogue: 0,0:09:21.69,0:09:25.54,Default,,0,0,0,,- Wait! Old man! Why are you closing?!\N- Hmm? I feel like I hear something...
+Dialogue: 0,0:09:25.54,0:09:26.80,Default,,0,0,0,,Old man!
+Dialogue: 0,0:09:26.80,0:09:27.76,Default,,0,0,0,,What?
+Dialogue: 0,0:09:27.76,0:09:30.63,Default,,0,0,0,,Please give me a panacea!
+Dialogue: 0,0:09:30.63,0:09:33.09,Default,,0,0,0,,Argh! Two monsters!
+Dialogue: 0,0:09:33.09,0:09:35.07,Default,,0,0,0,,Welcome.
+Dialogue: 0,0:09:35.81,0:09:36.65,Default,,0,0,0,,Ta-da!
+Dialogue: 0,0:09:36.65,0:09:38.31,Default,,0,0,0,,I finally bought it!
+Dialogue: 0,0:09:38.31,0:09:40.31,Default,,0,0,0,,Thank you! Thank you!
+Dialogue: 0,0:09:40.31,0:09:42.47,Default,,0,0,0,,Now I can surprise him!
+Dialogue: 0,0:09:42.47,0:09:44.23,Default,,0,0,0,,And thanks to you too, handsome boy...
+Dialogue: 0,0:09:44.23,0:09:45.73,Default,,0,0,0,,Wait, he's gone?!
+Dialogue: 0,0:09:45.73,0:09:49.00,Default,,0,0,0,,Hey! Where did you go?!
+Dialogue: 0,0:09:58.11,0:09:59.40,Default Above,,0,0,0,,I prepared everything,
+Dialogue: 0,0:09:59.40,0:10:01.67,Default Above,,0,0,0,,but Yomi ended up bedridden with a cold.
+Dialogue: 0,0:10:01.67,0:10:03.44,Default,,0,0,0,,Three days ago, for some reason,
+Dialogue: 0,0:10:03.44,0:10:05.93,Default,,0,0,0,,he came home completely\Nsoaked in the rain.
+Dialogue: 0,0:10:05.93,0:10:07.04,Default,,0,0,0,,Yomi...
+Dialogue: 0,0:10:07.48,0:10:10.64,Default,,0,0,0,,Hurry and make up with me\Nso I can celebrate you.
+Dialogue: 0,0:10:13.28,0:10:14.55,Default,,0,0,0,,Back in middle school,
+Dialogue: 0,0:10:14.95,0:10:17.00,Default,,0,0,0,,I admired the birthday parties in manga
+Dialogue: 0,0:10:17.00,0:10:20.56,Default,,0,0,0,,and sent invitations to a few girls in my class.
+Dialogue: 0,0:10:20.56,0:10:22.95,Default Above,,0,0,0,,But the few who came couldn't really refuse,
+Dialogue: 0,0:10:22.95,0:10:25.06,Default Above,,0,0,0,,and we weren't especially close.
+Dialogue: 0,0:10:25.06,0:10:28.32,Default,,0,0,0,,After 30 minutes,\Nwe ran out of things to talk about.
+Dialogue: 0,0:10:28.32,0:10:30.57,Default Above,,0,0,0,,I've got stuff to do, so I'm heading home.
+Dialogue: 0,0:10:30.57,0:10:31.91,Default Above,,0,0,0,,Oh, okay...
+Dialogue: 0,0:10:31.91,0:10:35.61,Default Above,,0,0,0,,Birthdays are supposed to be fun,\Nbright, and happy.
+Dialogue: 0,0:10:39.56,0:10:40.66,Default,,0,0,0,,Iana?
+Dialogue: 0,0:10:41.71,0:10:44.32,Default,,0,0,0,,Have you been by my side this whole time?
+Dialogue: 0,0:10:44.32,0:10:45.33,Default,,0,0,0,,Yomi...
+Dialogue: 0,0:10:45.33,0:10:46.71,Default,,0,0,0,,Geez...
+Dialogue: 0,0:10:50.81,0:10:53.30,Default,,0,0,0,,This is... Panacea?
+Dialogue: 0,0:10:53.86,0:10:55.43,Default,,0,0,0,,I won't give up.
+Dialogue: 0,0:10:55.43,0:10:58.09,Default,,0,0,0,,It's something I want to give\Nto someone important.
+Dialogue: 0,0:10:58.58,0:11:01.43,Default,,0,0,0,,Could it be... Was this meant for me?
+Dialogue: 0,0:11:01.98,0:11:03.64,Default,,0,0,0,,Yomi...
+Dialogue: 0,0:11:05.43,0:11:06.77,Default,,0,0,0,,Goodness me.
+Dialogue: 0,0:11:09.66,0:11:10.79,Default,,0,0,0,,Iana.
+Dialogue: 0,0:11:14.41,0:11:16.99,Default,,0,0,0,,Iana? Has Yomi woken up?
+Dialogue: 0,0:11:17.33,0:11:18.37,Default,,0,0,0,,Oh, my.
+Dialogue: 0,0:11:18.37,0:11:21.09,Default,,0,0,0,,You two look very happy.
+Dialogue: 0,0:11:23.67,0:11:27.01,Default,,0,0,0,,Yomi and Iana are childhood friends\Nwho have always been together.
+Dialogue: 0,0:11:27.01,0:11:30.54,Default,,0,0,0,,No matter what happens,\Nthat will never change until death.
+Dialogue: 0,0:11:30.90,0:11:33.37,Default,,0,0,0,,The story heading toward\Ndeath can be changed,
+Dialogue: 0,0:11:33.37,0:11:35.86,Default,,0,0,0,,but this fate cannot be altered.
+Dialogue: 0,0:11:36.77,0:11:38.51,Default,,0,0,0,,Good morning, Iana.
+Dialogue: 0,0:11:38.51,0:11:40.31,Default,,0,0,0,,Hmm? Yomi?
+Dialogue: 0,0:11:40.31,0:11:41.85,Default,,0,0,0,,You're so cute.
+Dialogue: 0,0:11:41.85,0:11:44.03,Default Above,,0,0,0,,My bed hair!
+Dialogue: 0,0:11:53.53,0:11:57.53,Default,,0,0,0,,It's a story about a heated day with\NSol Nemophila (17), the assassin butler
+Dialogue: 0,0:11:57.53,0:12:01.55,Default Above,,0,0,0,,who is the natural enemy of me, the villainess,\Nand protects the heroine.
+Dialogue: 0,0:12:08.10,0:12:09.63,Default,,0,0,0,,Ah, Sol!
+Dialogue: 0,0:12:09.63,0:12:11.92,Default,,0,0,0,,If you were going shopping,\NI could have done it for you.
+Dialogue: 0,0:12:11.92,0:12:13.46,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:12:13.84,0:12:15.97,Default,,0,0,0,,I happened to have things to buy as well.
+Dialogue: 0,0:12:16.40,0:12:17.47,Default,,0,0,0,,Are you alright?
+Dialogue: 0,0:12:17.47,0:12:19.89,Default,,0,0,0,,Would you like something warm to drink?
+Dialogue: 0,0:12:19.89,0:12:23.45,Default,,0,0,0,,No, I must go check on Lady Iana.
+Dialogue: 0,0:12:24.56,0:12:28.66,Default,,0,0,0,,I'll change right away,\Nso could you prepare some ice?
+Dialogue: 0,0:12:28.66,0:12:30.48,Default,,0,0,0,,On a chilly day,
+Dialogue: 0,0:12:30.89,0:12:31.40,Default,,0,0,0,,Oww...
+Dialogue: 0,0:12:31.40,0:12:34.98,Default,,0,0,0,,I went outside to catch\Nan injured cat and ended up...
+Dialogue: 0,0:12:35.82,0:12:37.13,Default,,0,0,0,,...catching a cold myself.
+Dialogue: 0,0:12:37.13,0:12:39.54,Default,,0,0,0,,Spin... Spin...
+Dialogue: 0,0:12:39.54,0:12:40.96,Default,,0,0,0,,Excuse me.
+Dialogue: 0,0:12:40.96,0:12:42.62,Default,,0,0,0,,Oh, Sol.
+Dialogue: 0,0:12:42.62,0:12:45.12,Default,,0,0,0,,Lady Iana, you're awake?
+Dialogue: 0,0:12:45.12,0:12:48.44,Default,,0,0,0,,Yes, I'm fine... I'll get up now...
+Dialogue: 0,0:12:48.44,0:12:50.58,Default,,0,0,0,,You are not fine!
+Dialogue: 0,0:12:50.58,0:12:52.69,Default,,0,0,0,,Please lie down right away.
+Dialogue: 0,0:12:53.46,0:12:54.52,Default,,0,0,0,,Your fever...
+Dialogue: 0,0:12:54.52,0:12:55.86,Default,,0,0,0,,Forehead bump.
+Dialogue: 0,0:12:55.86,0:12:57.62,Default,,0,0,0,,is still high.
+Dialogue: 0,0:12:58.55,0:13:00.57,Default,,0,0,0,,Medicine, water...
+Dialogue: 0,0:13:00.57,0:13:03.85,Default,,0,0,0,,Apparently, I rarely get sick.
+Dialogue: 0,0:13:03.85,0:13:05.81,Default,,0,0,0,,The servants think the same.
+Dialogue: 0,0:13:05.81,0:13:09.61,Default,,0,0,0,,If anything, it was Konoha\Nwho was frail and needed to take care
+Dialogue: 0,0:13:09.61,0:13:11.35,Default,,0,0,0,,of her health during this season.
+Dialogue: 0,0:13:11.35,0:13:14.23,Default,,0,0,0,,Um, Sol, what's all that?
+Dialogue: 0,0:13:14.23,0:13:17.76,Default,,0,0,0,,I have brought everything that\Nmight possibly be needed.
+Dialogue: 0,0:13:17.76,0:13:18.44,Default,,0,0,0,,That's a lot!
+Dialogue: 0,0:13:18.44,0:13:21.70,Default,,0,0,0,,Why? He seems like the type\Nwho hates wasting money.
+Dialogue: 0,0:13:21.70,0:13:24.34,Default,,0,0,0,,There are three kinds of apples.
+Dialogue: 0,0:13:24.34,0:13:25.68,Default,,0,0,0,,And 10 kinds of grapes.
+Dialogue: 0,0:13:25.68,0:13:26.70,Default,,0,0,0,,But why?!
+Dialogue: 0,0:13:26.70,0:13:27.80,Default,,0,0,0,,Ehe.
+Dialogue: 0,0:13:27.80,0:13:30.91,Default,,0,0,0,,Even though I'm sick,\Nthis kind of feels like a birthday.
+Dialogue: 0,0:13:31.87,0:13:33.52,Default,,0,0,0,,Is that so?
+Dialogue: 0,0:13:34.13,0:13:36.68,Default,,0,0,0,,Play along, my butler!\NIt's lonely otherwise!
+Dialogue: 0,0:13:36.68,0:13:39.88,Default,,0,0,0,,Then, since the timing is right,\Nshall I give you a present?
+Dialogue: 0,0:13:41.16,0:13:41.96,Default,,0,0,0,,Here you go.
+Dialogue: 0,0:13:42.63,0:13:44.55,Default,,0,0,0,,Huh?! What?!
+Dialogue: 0,0:13:44.55,0:13:45.94,Default,,0,0,0,,It's grated apple.
+Dialogue: 0,0:13:45.94,0:13:49.22,Default,,0,0,0,,I thought it might be hard\Nto eat whole, so I grated it.
+Dialogue: 0,0:13:49.22,0:13:50.80,Default,,0,0,0,,Um, I can eat it myself...
+Dialogue: 0,0:13:50.80,0:13:53.71,Default,,0,0,0,,Your hands are shaking,\Nso please leave it to me.
+Dialogue: 0,0:14:00.45,0:14:01.28,Default,,0,0,0,,What was that?!
+Dialogue: 0,0:14:01.71,0:14:02.74,Default,,0,0,0,,Thunder?
+Dialogue: 0,0:14:02.74,0:14:03.16,Default,,0,0,0,,Yes.
+Dialogue: 0,0:14:03.16,0:14:06.91,Default,,0,0,0,,It wasn't thundering\Nwhen I went shopping.
+Dialogue: 0,0:14:06.91,0:14:08.38,Default,,0,0,0,,I'll go take a look.
+Dialogue: 0,0:14:09.41,0:14:12.02,Default,,0,0,0,,Please rest as you are, Lady Iana.
+Dialogue: 0,0:14:12.77,0:14:13.92,Default,,0,0,0,,Back in middle school,
+Dialogue: 0,0:14:14.34,0:14:17.53,Default,,0,0,0,,whenever I caught a cold,\Nmy imagination would go into overdrive.
+Dialogue: 0,0:14:17.53,0:14:20.97,Default,,0,0,0,,I'd picture myself as a heroine
+Dialogue: 0,0:14:20.97,0:14:23.32,Default,,0,0,0,,afflicted with a status ailment in a game,
+Dialogue: 0,0:14:23.32,0:14:26.70,Default,,0,0,0,,collapsing after using up all my sacred power\Nto protect my companions.
+Dialogue: 0,0:14:26.70,0:14:30.45,Default,,0,0,0,,I protected everyone...
+Dialogue: 0,0:14:30.45,0:14:31.12,Default,,0,0,0,,didn't I...?
+Dialogue: 0,0:14:31.12,0:14:33.18,Default,,0,0,0,,The reason I played alone
+Dialogue: 0,0:14:33.18,0:14:36.04,Default,,0,0,0,,was because my parents both\Nworked and were always busy,
+Dialogue: 0,0:14:36.04,0:14:39.19,Default,,0,0,0,,so ever since I was little, no one\Never took care of me when I was sick.
+Dialogue: 0,0:14:39.19,0:14:40.39,Default,,0,0,0,,I'm heading out.
+Dialogue: 0,0:14:40.39,0:14:41.69,Default,,0,0,0,,Go earn some money.
+Dialogue: 0,0:14:41.69,0:14:44.83,Default,,0,0,0,,So I spent my days getting through it\Nby imagining being nursed
+Dialogue: 0,0:14:44.83,0:14:45.90,Default,,0,0,0,,by fictional companions.
+Dialogue: 0,0:14:45.90,0:14:47.68,Default,,0,0,0,,Konoha, you're pushing yourself too hard.
+Dialogue: 0,0:14:47.68,0:14:49.08,Default,,0,0,0,,Sir Ginoford...
+Dialogue: 0,0:14:49.08,0:14:50.83,Default,,0,0,0,,I also played games!
+Dialogue: 0,0:14:50.83,0:14:54.83,Default,,0,0,0,,Some people might think, "Don't play games\Nwhen you're home sick from school!"
+Dialogue: 0,0:14:54.83,0:14:58.80,Default,,0,0,0,,But when you're alone, you get bored!\NI wanted to protect my mental health!
+Dialogue: 0,0:14:58.80,0:15:03.72,Default,,0,0,0,,If I closed my eyes, there they were,\Nmy beloved characters.
+Dialogue: 0,0:15:03.72,0:15:06.99,Default,,0,0,0,,Back then, I never really felt lonely.
+Dialogue: 0,0:15:06.99,0:15:09.01,Default,,0,0,0,,But now that I have people around me,
+Dialogue: 0,0:15:09.01,0:15:11.60,Default,,0,0,0,,I can't help but feel a little lonely.
+Dialogue: 0,0:15:13.10,0:15:15.85,Default,,0,0,0,,I used to like lightning,
+Dialogue: 0,0:15:15.85,0:15:18.36,Default,,0,0,0,,but when it's this close,\Nit's kind of scary.
+Dialogue: 0,0:15:18.36,0:15:22.58,Default,,0,0,0,,Still, even at a time like this,\Nno one comes to my room.
+Dialogue: 0,0:15:23.40,0:15:25.09,Default Above,,0,0,0,,It's also isolated in terms of location,
+Dialogue: 0,0:15:25.09,0:15:27.11,Default Above,,0,0,0,,which makes it feel even lonelier.
+Dialogue: 0,0:15:27.11,0:15:31.58,Default,,0,0,0,,Maybe the old Iana was the same as me?\NShe never cared when she was sick?
+Dialogue: 0,0:15:31.58,0:15:34.62,Default,,0,0,0,,Always alone, without anyone knowing?
+Dialogue: 0,0:15:35.95,0:15:39.79,Default,,0,0,0,,I shouldn't think like that! If it gets worse,\NI'll just cause trouble. I should rest.
+Dialogue: 0,0:15:39.79,0:15:40.88,Default,,0,0,0,,Lady Iana.
+Dialogue: 0,0:15:40.88,0:15:41.71,Default,,0,0,0,,Sol!
+Dialogue: 0,0:15:42.64,0:15:46.70,Default,,0,0,0,,Um... it's not like I was\Nmoving around or anything...
+Dialogue: 0,0:15:46.70,0:15:47.89,Default,,0,0,0,,Honestly.
+Dialogue: 0,0:15:48.20,0:15:50.64,Default,,0,0,0,,If you were scared, you should\Nhave called me right away.
+Dialogue: 0,0:15:51.76,0:15:53.75,Default,,0,0,0,,You're not mad?
+Dialogue: 0,0:15:53.75,0:15:56.46,Default,,0,0,0,,At times like this,\Nplease act like a proper patient!
+Dialogue: 0,0:15:56.46,0:15:57.52,Default,,0,0,0,,Heh.
+Dialogue: 0,0:15:57.52,0:16:00.15,Default,,0,0,0,,The lightning really struck very close.
+Dialogue: 0,0:16:00.61,0:16:04.53,Default,,0,0,0,,I'm sorry for leaving you alone\Nat a time like this.
+Dialogue: 0,0:16:04.99,0:16:06.11,Default,,0,0,0,,Somehow...
+Dialogue: 0,0:16:06.61,0:16:08.13,Default,,0,0,0,,Sol is being kind.
+Dialogue: 0,0:16:08.13,0:16:12.20,Default,,0,0,0,,No, not at all...\NThank you very much.
+Dialogue: 0,0:16:12.20,0:16:14.54,Default,,0,0,0,,Maybe it's because I'm sick.
+Dialogue: 0,0:16:14.54,0:16:18.35,Default,,0,0,0,,Iana Magnolia... that girl has\Ncaused us nothing but suffering.
+Dialogue: 0,0:16:18.35,0:16:22.50,Default,,0,0,0,,Even if she's become quiet now,\Nshe doesn't deserve to be taken care of.
+Dialogue: 0,0:16:22.50,0:16:25.34,Default,,0,0,0,,Good, she's finally asleep.
+Dialogue: 0,0:16:25.95,0:16:27.13,Default,,0,0,0,,Sir Sol!
+Dialogue: 0,0:16:27.13,0:16:27.80,Default,,0,0,0,,Shh.
+Dialogue: 0,0:16:27.80,0:16:31.26,Default,,0,0,0,,Um... Lady Konoha has\Na fever and has collapsed!
+Dialogue: 0,0:16:31.89,0:16:32.95,Default,,0,0,0,,Where is she?
+Dialogue: 0,0:16:32.95,0:16:34.14,Default,,0,0,0,,This way!
+Dialogue: 0,0:16:40.36,0:16:41.90,Default,,0,0,0,,Sol?
+Dialogue: 0,0:16:42.38,0:16:45.16,Default,,0,0,0,,Lady Iana, I'll ventilate\Nthe room for a bit.
+Dialogue: 0,0:16:45.16,0:16:46.24,Default,,0,0,0,,Okay...
+Dialogue: 0,0:16:50.65,0:16:51.78,Default,,0,0,0,,How long...
+Dialogue: 0,0:16:52.27,0:16:56.24,Default,,0,0,0,,How long is she going to keep ventilating?\NIt's kind of cold!
+Dialogue: 0,0:16:57.13,0:16:59.71,Default,,0,0,0,,H-Hey, Sol...
+Dialogue: 0,0:16:59.71,0:17:02.31,Default,,0,0,0,,He's not here?
+Dialogue: 0,0:17:03.46,0:17:05.88,Default,,0,0,0,,Guess I'll just have to go lock it myself.
+Dialogue: 0,0:17:06.77,0:17:08.01,Default,,0,0,0,,Step...
+Dialogue: 0,0:17:10.55,0:17:11.91,Default,,0,0,0,,Huh?
+Dialogue: 0,0:17:12.47,0:17:16.39,Default,,0,0,0,,The floor is shaking...\NI can't put any strength into my body.
+Dialogue: 0,0:17:16.88,0:17:18.18,Default,,0,0,0,,It's cold...
+Dialogue: 0,0:17:18.69,0:17:20.56,Default,,0,0,0,,but no one's here.
+Dialogue: 0,0:17:21.19,0:17:24.77,Default,,0,0,0,,Maybe it was the same for Iana... for Sato...
+Dialogue: 0,0:17:24.77,0:17:26.12,Default,,0,0,0,,and even now...
+Dialogue: 0,0:17:26.12,0:17:29.03,Default,,0,0,0,,I'm glad there was nothing\Nwrong with Lady Konoha.
+Dialogue: 0,0:17:29.53,0:17:31.47,Default,,0,0,0,,So it was just a misunderstanding.
+Dialogue: 0,0:17:32.32,0:17:34.32,Default,,0,0,0,,Excuse me, Lady Iana.
+Dialogue: 0,0:17:35.16,0:17:36.46,Default,,0,0,0,,Lady Iana?
+Dialogue: 0,0:17:38.37,0:17:39.41,Default,,0,0,0,,Lady Iana!
+Dialogue: 0,0:17:43.57,0:17:47.16,Default,,0,0,0,,That's why... I was happy earlier.
+Dialogue: 0,0:17:47.67,0:17:49.61,Default,,0,0,0,,Having someone there...
+Dialogue: 0,0:17:49.61,0:17:53.24,Default,,0,0,0,,Please stay with me!\NI'll take you to Sir Yatori like this!
+Dialogue: 0,0:17:54.64,0:17:57.65,Default,,0,0,0,,So gentle... so warm...
+Dialogue: 0,0:17:57.65,0:17:59.98,Default,,0,0,0,,I was really happy...
+Dialogue: 0,0:18:00.46,0:18:02.34,Default,,0,0,0,,I see. So it was such a lie.
+Dialogue: 0,0:18:02.34,0:18:03.21,Default,,0,0,0,,Yes.
+Dialogue: 0,0:18:03.21,0:18:06.46,Default,,0,0,0,,There was no truth\Nto Lady Konoha collapsing,
+Dialogue: 0,0:18:06.46,0:18:08.78,Default,,0,0,0,,so I returned to Lady Iana, but...
+Dialogue: 0,0:18:08.78,0:18:12.95,Default Above,,0,0,0,,To think a maid of the Magnolia household\Nwould target Lady Iana.
+Dialogue: 0,0:18:12.95,0:18:14.78,Default Above,,0,0,0,,Her training will be redone.
+Dialogue: 0,0:18:14.78,0:18:16.74,Default,,0,0,0,,I have no excuse.
+Dialogue: 0,0:18:16.74,0:18:18.60,Default,,0,0,0,,Lady Iana is strong.
+Dialogue: 0,0:18:18.60,0:18:20.95,Default,,0,0,0,,But even a hard, strong gemstone
+Dialogue: 0,0:18:20.95,0:18:23.08,Default,,0,0,0,,will eventually shatter\Nif it keeps being struck.
+Dialogue: 0,0:18:24.42,0:18:26.21,Default,,0,0,0,,Do not let her overexert herself.
+Dialogue: 0,0:18:26.21,0:18:27.06,Default,,0,0,0,,Yes.
+Dialogue: 0,0:18:28.42,0:18:31.15,Default,,0,0,0,,I hear... a voice...
+Dialogue: 0,0:18:32.40,0:18:34.89,Default,,0,0,0,,Lady Iana, I'm glad you're safe.
+Dialogue: 0,0:18:34.89,0:18:36.02,Default,,0,0,0,,Sol?
+Dialogue: 0,0:18:36.02,0:18:39.13,Default,,0,0,0,,I will never let you go through that again.
+Dialogue: 0,0:18:40.23,0:18:43.54,Default,,0,0,0,,I'm truly sorry, Lady Iana.
+Dialogue: 0,0:18:45.69,0:18:47.91,Default,,0,0,0,,Thank you for coming.
+Dialogue: 0,0:18:49.11,0:18:50.40,Default Above,,0,0,0,,What?
+Dialogue: 0,0:18:50.40,0:18:52.89,Default,,0,0,0,,Sol catch my cold?!
+Dialogue: 0,0:18:52.89,0:18:54.42,Default,,0,0,0,,It seems so.
+Dialogue: 0,0:18:54.42,0:18:57.12,Default,,0,0,0,,Sir Yatori says it should be fine, though...
+Dialogue: 0,0:18:57.12,0:18:58.79,Default,,0,0,0,,I'll go check on him!
+Dialogue: 0,0:18:58.79,0:18:59.62,Default,,0,0,0,,Ah, Iana!
+Dialogue: 0,0:19:00.23,0:19:01.79,Default,,0,0,0,,I messed up.
+Dialogue: 0,0:19:02.17,0:19:03.08,Default,,0,0,0,,If I catch it,
+Dialogue: 0,0:19:03.08,0:19:07.48,Default,,0,0,0,,not only will it make Lady Iana worry,\Nbut it will also interfere with my duties.
+Dialogue: 0,0:19:07.48,0:19:11.38,Default,,0,0,0,,Being susceptible to catching things from\Nothers hasn't changed since back then.
+Dialogue: 0,0:19:12.30,0:19:14.13,Default,,0,0,0,,I used to get sick often as a child.
+Dialogue: 0,0:19:14.13,0:19:16.32,Default,,0,0,0,,But with so many children in the orphanage
+Dialogue: 0,0:19:16.32,0:19:18.29,Default,,0,0,0,,- Sister!\N- and only one sister to take care of us,
+Dialogue: 0,0:19:18.29,0:19:19.81,Default,,0,0,0,,- Geez!\N- there was no such thing as being nursed.
+Dialogue: 0,0:19:20.39,0:19:24.28,Default,,0,0,0,,The only special treatment\Nwas getting grated apple with meals,
+Dialogue: 0,0:19:24.28,0:19:27.43,Default,,0,0,0,,- Get better quickly!\N- and that idiot Ognis being beside me.
+Dialogue: 0,0:19:27.81,0:19:31.02,Default,,0,0,0,,So I didn't know what I should do.
+Dialogue: 0,0:19:31.02,0:19:34.65,Default,,0,0,0,,When it came to Lady Iana,\NI just brought everything I could think of.
+Dialogue: 0,0:19:34.65,0:19:36.86,Default,,0,0,0,,I thought she might be exasperated...
+Dialogue: 0,0:19:36.86,0:19:37.96,Default,,0,0,0,,Ehe.
+Dialogue: 0,0:19:37.96,0:19:41.08,Default,,0,0,0,,Even though I'm sick,\Nthis kind of feels like a birthday.
+Dialogue: 0,0:19:41.08,0:19:44.66,Default,,0,0,0,,When the maid told me\NLady Konoha had collapsed,
+Dialogue: 0,0:19:44.66,0:19:47.53,Default,,0,0,0,,there was a part of me that thought\Nrushing over was only natural
+Dialogue: 0,0:19:47.53,0:19:49.29,Default,,0,0,0,,and another part that regretted it.
+Dialogue: 0,0:19:49.67,0:19:53.03,Default,,0,0,0,,Why would you mistake\Nthat Lady Konoha had collapsed?
+Dialogue: 0,0:19:53.03,0:19:53.96,Default,,0,0,0,,Right now, it's Lady Iana...
+Dialogue: 0,0:19:53.96,0:19:56.22,Default,,0,0,0,,It should be Lady Konoha over Lady Iana!
+Dialogue: 0,0:19:56.22,0:19:57.59,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:19:58.37,0:20:00.35,Default,,0,0,0,,The maid confessed easily.
+Dialogue: 0,0:20:00.35,0:20:03.85,Default,,0,0,0,,They said that in the past,\Nthey had been harassed by Lady Iana,
+Dialogue: 0,0:20:03.85,0:20:06.85,Default,,0,0,0,,and had been waiting for\Na chance to get back at her.
+Dialogue: 0,0:20:07.24,0:20:09.48,Default,,0,0,0,,The past Lady Iana, huh...
+Dialogue: 0,0:20:09.89,0:20:11.70,Default,,0,0,0,,I was always at the Dahlia estate,
+Dialogue: 0,0:20:11.70,0:20:14.94,Default,,0,0,0,,and as a child, I shouldn't have\Never spoken to her face-to-face.
+Dialogue: 0,0:20:16.30,0:20:18.09,Default,,0,0,0,,- What is this?!\N- There was only one time
+Dialogue: 0,0:20:18.09,0:20:19.79,Default,,0,0,0,,- You useless maid!\N- I heard her voice from afar,
+Dialogue: 0,0:20:19.79,0:20:21.16,Default,,0,0,0,,- You useless maid!\N- shouting at someone.
+Dialogue: 0,0:20:21.16,0:20:22.98,Default,,0,0,0,,It sounded like distant thunder.
+Dialogue: 0,0:20:22.98,0:20:25.12,Default,,0,0,0,,Sol, are you okay?
+Dialogue: 0,0:20:25.51,0:20:26.62,Default,,0,0,0,,Lady Iana?
+Dialogue: 0,0:20:28.18,0:20:30.38,Default,,0,0,0,,I can hear her voice.
+Dialogue: 0,0:20:30.38,0:20:32.38,Default,,0,0,0,,It's Lady Iana's voice.
+Dialogue: 0,0:20:32.38,0:20:35.63,Default,,0,0,0,,Okay, lift your head.\NI'm going to put the pillow under it.
+Dialogue: 0,0:20:35.63,0:20:37.81,Default,,0,0,0,,I'll put a damp towel on your forehead, too.
+Dialogue: 0,0:20:37.81,0:20:39.34,Default,,0,0,0,,I'll touch your bangs.
+Dialogue: 0,0:20:40.39,0:20:41.35,Default,,0,0,0,,It feels good...
+Dialogue: 0,0:20:41.35,0:20:44.64,Default,,0,0,0,,Oh, right. Is there anything else\Nyou'd like me to do?
+Dialogue: 0,0:20:44.64,0:20:47.12,Default,,0,0,0,,What I'd like to do?
+Dialogue: 0,0:20:47.12,0:20:49.53,Default,,0,0,0,,A dream... This is must be a dream.
+Dialogue: 0,0:20:49.53,0:20:51.65,Default,,0,0,0,,Then, if this is a dream...
+Dialogue: 0,0:20:52.07,0:20:54.80,Default,,0,0,0,,Hold my hand.
+Dialogue: 0,0:20:56.56,0:20:59.66,Default,,0,0,0,,Okay. Sleep well, Sol.
+Dialogue: 0,0:20:59.66,0:21:02.81,Default,,0,0,0,,The you I saw in the past\Nwas like a bolt of lightning
+Dialogue: 0,0:21:03.48,0:21:08.12,Default,,0,0,0,,But now, the you sitting next to me\Nis as warm as the sun after the rain.
+Dialogue: 0,0:21:08.91,0:21:12.17,Default,,0,0,0,,It's cool and refreshing.
+Dialogue: 0,0:21:13.86,0:21:15.92,Default,,0,0,0,,I'm sorry, Sol.
+Dialogue: 0,0:21:21.90,0:21:22.89,Default,,0,0,0,,Nis!
+Dialogue: 0,0:21:22.89,0:21:24.76,Default,,0,0,0,,You're awake.
+Dialogue: 0,0:21:25.64,0:21:27.03,Default,,0,0,0,,How are you now?
+Dialogue: 0,0:21:30.19,0:21:31.19,Default,,0,0,0,,Ouch!
+Dialogue: 0,0:21:31.19,0:21:34.14,Default,,0,0,0,,I slipped you some medicine\Nwhile you were sleeping.
+Dialogue: 0,0:21:34.14,0:21:36.44,Default,,0,0,0,,You feel lighter now, don't you?\NIt's a secret potion.
+Dialogue: 0,0:21:36.44,0:21:37.62,Default,,0,0,0,,How long have you been here?
+Dialogue: 0,0:21:37.62,0:21:38.90,Default,,0,0,0,,Since the start.
+Dialogue: 0,0:21:38.90,0:21:40.70,Default,,0,0,0,,It's cool and refreshing.
+Dialogue: 0,0:21:40.70,0:21:41.39,Default,,0,0,0,,Forget that!
+Dialogue: 0,0:21:41.39,0:21:42.08,Default,,0,0,0,,Hell no!
+Dialogue: 0,0:21:42.08,0:21:43.84,Default,,0,0,0,,Just forget it!
+Dialogue: 0,0:21:43.84,0:21:46.11,Default,,0,0,0,,Is Ognis watching him now?
+Dialogue: 0,0:21:46.11,0:21:48.16,Default,,0,0,0,,I'm so glad I was able to go shopping.
+Dialogue: 0,0:21:49.66,0:21:51.62,Default,,0,0,0,,I'm back...
+Dialogue: 0,0:21:56.09,0:21:58.31,Default,,0,0,0,,Sorry for disturbing both of you.\NHave a good time.
+Dialogue: 0,0:21:58.31,0:22:00.54,Default,,0,0,0,,Lady Iana! This is not like this!
+Dialogue: 0,0:22:00.54,0:22:01.45,Default,,0,0,0,,Lady Iana!
+Dialogue: 0,0:22:01.45,0:22:03.18,Default,,0,0,0,,Oh, you're so healthy now.
+Dialogue: 0,0:22:03.18,0:22:06.22,Default,,0,0,0,,SolxNis! It was SolxNis!
+Dialogue: 0,0:22:06.22,0:22:09.15,Default,,0,0,0,,It gave me a headache in a different way.

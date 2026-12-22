@@ -1,0 +1,412 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:26.21,0:00:33.47,5-normal,,0,0,0,,{\move(960,84,960,31,25,3987)\fs80\b1\bord3\c&H020001&\fad(4000,240)\3c&HFEFDFF&}Please Put Them On, Takamine-san
+Dialogue: 0,0:01:35.07,0:01:40.07,5-normal,,0,0,0,,{\pos(960,448)\fs75\b1\bord3\c&HFEFDFE&\3c&HC57FFD&}I Want You to Enjoy the Very Best
+Dialogue: 0,0:04:24.16,0:04:25.87,5-normal,,0,0,0,,{\frz340.8\fax0.3\fs85\b1\bord3\c&H262118&\3c&HE1DCD4&\pos(994.857,359.857)}\h\h\h\hScience Preparation Room\h\h\h\h
+Dialogue: 0,0:04:58.52,0:05:00.61,5-normal,,0,0,0,,{\move(1099,-302,1099,238,28,2072)\frz354.2\fs85\b1\c&H3E3D3E&\3c&HFFFFFF&\bord3}Takane Takamine\N{\c&HA671E4&\3c&HFFFFFF&}An Intense {\c&HFFFFFF&\3c&HFFB5FF&}3 Hours
+Comment: 0,0:10:01.04,0:10:06.04,4-normal,,0,0,0,,{\pos(101,50)\fs100\b1\bord0\c&H000000&}Please Put Them On, Takamine-san
+Comment: 0,0:10:06.04,0:10:11.05,6-normal,,0,0,0,,{\pos(1727,43)\fs100\b1\bord0\c&H000000&}Please Put Them On, Takamine-san
+Dialogue: 0,0:10:33.73,0:10:37.99,5-normal,,0,0,0,,{\pos(963,755)\fad(180,0)\fscy110\fs65\b1\bord3\c&H3FF8F6&\3c&HB06403&}Used Her Ability to Undo This
+Dialogue: 0,0:10:41.95,0:10:45.74,5-normal,,0,0,0,,{\frz344.5\fax0.27\fs85\b1\bord3\c&H31536C&\3c&HAFC5DE&\pos(1123.429,191.571)}\h\h\h\hNurse's Office\h\h\h\h
+Dialogue: 0,0:17:53.01,0:17:54.59,4-normal,,0,0,0,,{\fs60\b1\bord3\c&H2D2523&\fad(450,0)\pos(665,661.667)\3c&HE8D0C3&}President Has Sent an Image
+Dialogue: 0,0:18:22.53,0:18:24.12,5-normal,,0,0,0,,{\fs80\b1\bord0\c&H1F1C1F&\frz350.3\pos(836.6,773.8)}Save Image
+Dialogue: 0,0:18:22.53,0:18:24.12,5-normal,,0,0,0,,{\frz350.3\fs80\b1\bord0\c&H1F1C1F&\pos(1612,877)}Share Image
+Dialogue: 0,0:19:24.51,0:19:25.89,4-normal,,0,0,0,,{\move(472,545,433,-63,28,1363)\fax0.05\fs70\b1\bord3\c&H000000&\3c&HB9B4BE&\frz0.765}\h\hI Was Just Messing With You\h\h\N\h\hYou Can Give My Underwear Back Tomorrow\h\h
+Dialogue: 0,0:19:27.27,0:19:30.23,6-normal,,0,0,0,,{\fad(400,0)\fax0.07\fs70\b1\bord3\c&H0D0911&\3c&HEEE7F3&\frz1.434\pos(788.133,266.133)}\h\h\hSend\h\h\h
+Dialogue: 0,0:19:27.27,0:19:30.23,6-normal,,0,0,0,,{\fad(400,0)\fax0.07\fs70\b1\bord3\c&H0D0911&\3c&HEEE7F3&\frz1.434\pos(927.6,512.8)}\h\h\hCancel\h\h\h
+Dialogue: 0,0:01:35.07,0:01:38.49,Default,,0,0,0,,I want you to enjoy the very best.
+Dialogue: 0,0:01:42.97,0:01:45.00,Default,,0,0,0,,That's it for today.
+Dialogue: 0,0:01:45.00,0:01:46.84,Default,,0,0,0,,Oh, Takamine.
+Dialogue: 0,0:01:46.84,0:01:50.80,Default,,0,0,0,,Please collect the assignments and bring them\Nto the prep room in Building B.
+Dialogue: 0,0:01:50.80,0:01:51.61,Default,,0,0,0,,Yes, sir.
+Dialogue: 0,0:01:54.51,0:01:55.77,Default,,0,0,0,,Of course.
+Dialogue: 0,0:01:58.15,0:01:59.60,Default,,0,0,0,,Got them.
+Dialogue: 0,0:01:59.60,0:02:00.94,Default,,0,0,0,,President!
+Dialogue: 0,0:02:00.94,0:02:03.64,Default,,0,0,0,,It'll be too heavy for you alone.\NI'll help you.
+Dialogue: 0,0:02:03.64,0:02:05.31,Default,,0,0,0,,Me too! I'm free!
+Dialogue: 0,0:02:05.31,0:02:06.98,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:02:06.98,0:02:10.68,Default,,0,0,0,,As always, she's super popular.
+Dialogue: 0,0:02:10.68,0:02:13.19,Default,,0,0,0,,I guess I can't say no to your offer...
+Dialogue: 0,0:02:13.19,0:02:15.72,Default,,0,0,0,,Is what I'd like to say, but...
+Dialogue: 0,0:02:15.72,0:02:16.81,Default,,0,0,0,,Kurota-kun...
+Dialogue: 0,0:02:20.20,0:02:21.37,Default,,0,0,0,,Have you...
+Dialogue: 0,0:02:23.71,0:02:26.79,Default,,0,0,0,,...still failed to grasp what you are?
+Dialogue: 0,0:02:28.63,0:02:30.71,Default,,0,0,0,,Wh-What does she mean?!
+Dialogue: 0,0:02:33.17,0:02:34.18,Default,,0,0,0,,President!
+Dialogue: 0,0:02:34.53,0:02:36.97,Default,,0,0,0,,It'll be too heavy for you alone.\NI'll help you.
+Dialogue: 0,0:02:36.97,0:02:38.72,Default,,0,0,0,,Me too, I'm free!
+Dialogue: 0,0:02:38.72,0:02:40.68,Default,,0,0,0,,-Thank you.\N- She undid that?!
+Dialogue: 0,0:02:40.68,0:02:42.30,Default,,0,0,0,,More importantly...
+Dialogue: 0,0:02:42.77,0:02:44.73,Default,,0,0,0,,What does she mean, "what I am"?
+Dialogue: 0,0:02:45.90,0:02:48.79,Default,,0,0,0,,Become my closet.
+Dialogue: 0,0:02:48.79,0:02:51.89,Default,,0,0,0,,You are to always carry underwear for me,\Nfollow me wherever I go...
+Dialogue: 0,0:02:51.89,0:02:53.32,Default,,0,0,0,,That's what she meant!
+Dialogue: 0,0:02:54.40,0:02:57.37,Default,,0,0,0,,Um... I will help you!
+Dialogue: 0,0:02:58.54,0:02:59.83,Default,,0,0,0,,Sheesh.
+Dialogue: 0,0:03:00.23,0:03:04.15,Default,,0,0,0,,I took a pair off for your education.
+Dialogue: 0,0:03:04.15,0:03:06.17,Default,,0,0,0,,Shouldn't you be grateful?
+Dialogue: 0,0:03:06.17,0:03:09.13,Default,,0,0,0,,Y-Yes. I'm sorry.
+Dialogue: 0,0:03:09.75,0:03:13.05,Default,,0,0,0,,Basically, since I'm her closet,
+Dialogue: 0,0:03:13.05,0:03:19.68,Default,,0,0,0,,I have to always stand by\Nin her vicinity to help her change.
+Dialogue: 0,0:03:20.05,0:03:22.39,Default,,0,0,0,,And, to make me acknowledge that fact,
+Dialogue: 0,0:03:22.39,0:03:28.24,Default,,0,0,0,,she undid accepting the other students' help.
+Dialogue: 0,0:03:29.44,0:03:32.08,Default,,0,0,0,,Don't give me so much trouble\Nnext time.
+Dialogue: 0,0:03:34.61,0:03:36.31,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:03:39.72,0:03:41.53,Default,,0,0,0,,Um, President...
+Dialogue: 0,0:03:42.19,0:03:44.50,Default,,0,0,0,,I could carry that for you.
+Dialogue: 0,0:03:45.00,0:03:48.96,Default,,0,0,0,,- Wow... Even more volunteers.\N- I'll help too!
+Dialogue: 0,0:03:49.96,0:03:54.19,Default,,0,0,0,,She's respected, loved,\Nand praised by everyone...
+Dialogue: 0,0:03:54.19,0:03:56.05,Default,,0,0,0,,If I could be reborn as her,
+Dialogue: 0,0:03:56.05,0:03:58.65,Default,,0,0,0,,I bet every single day\Nwould be a walk in the park...
+Dialogue: 0,0:03:59.43,0:04:02.68,Default,,0,0,0,,Thank you, but I'm fine.
+Dialogue: 0,0:04:02.68,0:04:04.73,Default,,0,0,0,,Anyway, Tanaka-kun,
+Dialogue: 0,0:04:04.73,0:04:07.77,Default,,0,0,0,,I heard that you beat a strong\Nschool in a practice match?
+Dialogue: 0,0:04:07.77,0:04:09.44,Default,,0,0,0,,Oh, yes!
+Dialogue: 0,0:04:09.44,0:04:12.23,Default,,0,0,0,,I think this year's baseball\Nclub is going places!
+Dialogue: 0,0:04:12.23,0:04:15.19,Default,,0,0,0,,That's amazing.\NI look forward to it.
+Dialogue: 0,0:04:15.19,0:04:19.82,Default,,0,0,0,,And Ota-san, you got picked\Nfor the kendo group battle?
+Dialogue: 0,0:04:19.82,0:04:21.95,Default,,0,0,0,,Oh, you knew about that?!
+Dialogue: 0,0:04:21.95,0:04:23.21,Default,,0,0,0,,I'm so touched!
+Dialogue: 0,0:04:24.97,0:04:25.87,Default,,0,0,0,,All right,
+Dialogue: 0,0:04:25.87,0:04:28.08,Default,,0,0,0,,let's review, "Birdo-kun."
+Dialogue: 0,0:04:28.08,0:04:32.79,Default,,0,0,0,,What is it you're supposed to do\Nwhen I undertake anything on my own?
+Dialogue: 0,0:04:32.79,0:04:36.55,Default,,0,0,0,,T-Take the initiative and come with you.
+Dialogue: 0,0:04:36.55,0:04:38.42,Default,,0,0,0,,Very good.
+Dialogue: 0,0:04:38.42,0:04:41.39,Default,,0,0,0,,I'm glad you possess more than a bird brain.
+Dialogue: 0,0:04:41.80,0:04:46.68,Default,,0,0,0,,Wish she'd keep up her public persona\Nwhen we're alone too...
+Dialogue: 0,0:04:49.31,0:04:51.58,Default,,0,0,0,,That was pretty intense before,
+Dialogue: 0,0:04:51.58,0:04:53.40,Default,,0,0,0,,handling all those people...
+Dialogue: 0,0:04:53.86,0:04:56.11,Default,,0,0,0,,Could you not make it sound like
+Dialogue: 0,0:04:56.11,0:04:58.36,Default,,0,0,0,,I was in some orgy porn?
+Dialogue: 0,0:04:58.36,0:05:00.61,Default,,0,0,0,,If I were to star in porn, it'd be one on one!
+Dialogue: 0,0:05:01.70,0:05:05.08,Default,,0,0,0,,And then of course I'd aim to become\Nnumber one in the porn industry.
+Dialogue: 0,0:05:06.79,0:05:08.16,Default,,0,0,0,,What are you talking about?!
+Dialogue: 0,0:05:08.16,0:05:10.97,Default,,0,0,0,,I was just thinking that it must be tiring,
+Dialogue: 0,0:05:10.97,0:05:13.38,Default,,0,0,0,,how everybody comes to talk\Nto you everywhere you go...
+Dialogue: 0,0:05:13.38,0:05:18.92,Default,,0,0,0,,That's a sign that I'm a good\Nstudent council president.
+Dialogue: 0,0:05:18.92,0:05:20.72,Default,,0,0,0,,It's something to be proud of.
+Dialogue: 0,0:05:20.72,0:05:23.34,Default,,0,0,0,,Of course I'm not annoyed by that.
+Dialogue: 0,0:05:24.97,0:05:27.35,Default,,0,0,0,,Oh... Right.
+Dialogue: 0,0:05:27.35,0:05:31.02,Default,,0,0,0,,You knew all the names of the people\Nwho came to talk to you.
+Dialogue: 0,0:05:31.02,0:05:35.06,Default,,0,0,0,,Are you telling me you know the names\Nand faces of every single student here?
+Dialogue: 0,0:05:35.06,0:05:36.02,Default,,0,0,0,,Yes.
+Dialogue: 0,0:05:36.02,0:05:39.61,Default,,0,0,0,,I memorized them all on the day I was\Nsworn in as the student council president.
+Dialogue: 0,0:05:39.61,0:05:41.03,Default,,0,0,0,,In one day?!
+Dialogue: 0,0:05:41.03,0:05:41.88,Default,,0,0,0,,I mean...
+Dialogue: 0,0:05:42.82,0:05:44.87,Default,,0,0,0,,As the student council president,
+Dialogue: 0,0:05:44.87,0:05:48.53,Default,,0,0,0,,everybody here knows my name and face.
+Dialogue: 0,0:05:49.62,0:05:51.71,Default,,0,0,0,,She's so beautiful.
+Dialogue: 0,0:05:51.71,0:05:59.30,Default,,0,0,0,,Well, not that anybody could ever forget\Nsomeone as beautiful and perfect as me.
+Dialogue: 0,0:05:59.30,0:06:01.17,Default,,0,0,0,,R-Right...
+Dialogue: 0,0:06:03.05,0:06:07.01,Default,,0,0,0,,So, given that everybody here knows me...
+Dialogue: 0,0:06:07.01,0:06:08.60,Default,,0,0,0,,I see...
+Dialogue: 0,0:06:08.60,0:06:12.64,Default,,0,0,0,,if I, as the president,\Ndidn't know who they were...
+Dialogue: 0,0:06:12.64,0:06:14.04,Default,,0,0,0,,It's so she won't let anyone dow—
+Dialogue: 0,0:06:14.04,0:06:15.35,Default,,0,0,0,,...it would feel like I'd lost.
+Dialogue: 0,0:06:15.35,0:06:16.61,Default,,0,0,0,,Wait, that's the reason?!
+Dialogue: 0,0:06:16.61,0:06:18.27,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:06:18.27,0:06:20.32,Default,,0,0,0,,What other reason could there be?
+Dialogue: 0,0:06:20.63,0:06:21.48,Default,,0,0,0,,Well...
+Dialogue: 0,0:06:23.95,0:06:29.29,Default,,0,0,0,,I envied her because I thought\Nshe was liked and respected by all...
+Dialogue: 0,0:06:31.91,0:06:34.46,Default,,0,0,0,,But she's probably\Nthe president we all know today,
+Dialogue: 0,0:06:34.46,0:06:39.77,Default,,0,0,0,,because she's been putting in\Nunimaginably hard work in secret...
+Dialogue: 0,0:06:41.32,0:06:43.42,Default,,0,0,0,,So much passion...
+Dialogue: 0,0:06:43.42,0:06:46.59,Default,,0,0,0,,I wonder what made her the person she is...
+Dialogue: 0,0:06:47.04,0:06:52.39,Default,,0,0,0,,Incidentally, I have also memorized a simple\Nprofile of every single student as well.
+Dialogue: 0,0:06:52.39,0:06:53.77,Default,,0,0,0,,W-Wow!
+Dialogue: 0,0:06:53.77,0:06:56.48,Default,,0,0,0,,That includes you, of course.
+Dialogue: 0,0:06:56.48,0:06:57.41,Default,,0,0,0,,Huh?
+Dialogue: 0,0:06:57.98,0:07:00.19,Default,,0,0,0,,Koshi Shirota, age 17.
+Dialogue: 0,0:07:01.20,0:07:03.90,Default,,0,0,0,,Born in Saitama Prefecture, Sakado City.
+Dialogue: 0,0:07:03.90,0:07:06.78,Default,,0,0,0,,Personality: weak-willed,
+Dialogue: 0,0:07:06.78,0:07:08.95,Default,,0,0,0,,low self-esteem,
+Dialogue: 0,0:07:08.95,0:07:11.87,Default,,0,0,0,,very little ambition,
+Dialogue: 0,0:07:11.87,0:07:13.61,Default,,0,0,0,,not particularly good at any subject.
+Dialogue: 0,0:07:13.61,0:07:16.04,Default,,0,0,0,,If I had to pick one,\Nit'd be contemporary literature.
+Dialogue: 0,0:07:16.04,0:07:18.42,Default,,0,0,0,,But even there, you're just average.
+Dialogue: 0,0:07:18.42,0:07:20.13,Default,,0,0,0,,Your social circle is also minuscule...
+Dialogue: 0,0:07:20.13,0:07:22.00,Default,,0,0,0,,Ho-Ho-Hold up!
+Dialogue: 0,0:07:22.00,0:07:23.88,Default,,0,0,0,,I get it, I get it already!
+Dialogue: 0,0:07:24.35,0:07:26.22,Default,,0,0,0,,That's not so easy...
+Dialogue: 0,0:07:26.22,0:07:30.56,Default,,0,0,0,,Did you really memorize every\Nstudent's profile in that much detail?!
+Dialogue: 0,0:07:32.01,0:07:33.62,Default,,0,0,0,,What are you implying?
+Dialogue: 0,0:07:34.60,0:07:40.86,Default,,0,0,0,,Are you suggesting that I've only\Ndone in-depth research on you?
+Dialogue: 0,0:07:40.86,0:07:42.84,Default,,0,0,0,,That's not what I...
+Dialogue: 0,0:07:42.84,0:07:45.65,Default,,0,0,0,,You need to keep your ego in check.
+Dialogue: 0,0:07:45.65,0:07:47.78,Default,,0,0,0,,Personality: excessively focused on yourself.
+Dialogue: 0,0:07:47.78,0:07:49.24,Default,,0,0,0,,She added more?!
+Dialogue: 0,0:07:49.24,0:07:51.03,Default,,0,0,0,,And one more thing.
+Dialogue: 0,0:07:51.95,0:07:53.66,Default,,0,0,0,,A closet perv.
+Dialogue: 0,0:07:53.66,0:07:56.12,Default,,0,0,0,,W-Wait, what?
+Dialogue: 0,0:07:56.51,0:07:59.08,Default,,0,0,0,,Oh, you're denying it?
+Dialogue: 0,0:07:59.08,0:08:04.76,Default,,0,0,0,,When, in reality you're so obsessed with my body\Nthat you peeped on me while I changed?
+Dialogue: 0,0:08:05.84,0:08:10.47,Default,,0,0,0,,But now that you're officially\Nin a position to look, you never do.
+Dialogue: 0,0:08:10.47,0:08:12.93,Default,,0,0,0,,Well, that's just...
+Dialogue: 0,0:08:12.93,0:08:16.37,Default,,0,0,0,,I figured you probably\Nwouldn't want me to...
+Dialogue: 0,0:08:19.19,0:08:20.48,Default,,0,0,0,,I see.
+Dialogue: 0,0:08:21.36,0:08:22.15,Default,,0,0,0,,Ow!
+Dialogue: 0,0:08:27.61,0:08:34.20,Default,,0,0,0,,Then what would you do\Nif I said I wouldn't mind?
+Dialogue: 0,0:08:34.20,0:08:35.41,Default,,0,0,0,,Huh?
+Dialogue: 0,0:08:35.41,0:08:37.91,Default,,0,0,0,,No, that won't do.
+Dialogue: 0,0:08:37.91,0:08:40.88,Default,,0,0,0,,You'd just make another excuse.
+Dialogue: 0,0:08:41.71,0:08:45.34,Default,,0,0,0,,I want you to look at me, Shirota-kun...
+Dialogue: 0,0:08:45.34,0:08:48.01,Default,,0,0,0,,What if I said that to you?
+Dialogue: 0,0:08:48.67,0:08:50.55,Default,,0,0,0,,P-President, please don't mess with me.
+Dialogue: 0,0:08:50.55,0:08:52.47,Default,,0,0,0,,I'm not messing with you.
+Dialogue: 0,0:08:53.47,0:08:55.99,Default,,0,0,0,,I honestly want to know.
+Dialogue: 0,0:08:56.97,0:09:00.94,Default,,0,0,0,,Please tell me how you really feel.
+Dialogue: 0,0:09:00.94,0:09:03.72,Default,,0,0,0,,I-Is she being serious?!
+Dialogue: 0,0:09:03.72,0:09:05.02,Default,,0,0,0,,If she is...
+Dialogue: 0,0:09:05.65,0:09:07.61,Default,,0,0,0,,If I say I want to look...
+Dialogue: 0,0:09:09.99,0:09:13.62,Default,,0,0,0,,T-Things like that should\Nonly happen if we're going out!
+Dialogue: 0,0:09:22.25,0:09:23.88,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:09:24.20,0:09:26.84,Default,,0,0,0,,I just didn't expect such an answer.
+Dialogue: 0,0:09:26.84,0:09:30.59,Default,,0,0,0,,Well, enough joking around.\NShall we go back?
+Dialogue: 0,0:09:30.59,0:09:32.05,Default,,0,0,0,,You were joking?!
+Dialogue: 0,0:09:32.05,0:09:33.89,Default,,0,0,0,,But, you know, Shirota-kun...
+Dialogue: 0,0:09:34.51,0:09:38.02,Default,,0,0,0,,Would it be correct of me to assume...
+Dialogue: 0,0:09:38.77,0:09:41.73,Default,,0,0,0,,that you think you and I\Ncould possibly go out?
+Dialogue: 0,0:09:42.69,0:09:45.42,Default,,0,0,0,,No, that would be completely unthinkable!
+Dialogue: 0,0:09:46.24,0:09:48.40,Default,,0,0,0,,Don't be so quick to shoot it down.
+Dialogue: 0,0:09:48.40,0:09:50.69,Default,,0,0,0,,That wasn't such a bad answer...
+Dialogue: 0,0:09:51.27,0:09:53.49,Default,,0,0,0,,For me, at least.
+Dialogue: 0,0:09:53.49,0:09:55.22,Default,,0,0,0,,Huh?
+Dialogue: 0,0:09:55.22,0:09:56.66,Default,,0,0,0,,What do you mean by tha—?!
+Dialogue: 0,0:10:17.22,0:10:18.28,Default,,0,0,0,,Shirota-kun?
+Dialogue: 0,0:10:19.86,0:10:21.18,Default,,0,0,0,,Oh, I'm glad.
+Dialogue: 0,0:10:21.18,0:10:22.31,Default,,0,0,0,,You came to.
+Dialogue: 0,0:10:22.31,0:10:23.81,Default,,0,0,0,,Huh?
+Dialogue: 0,0:10:23.81,0:10:26.77,Default,,0,0,0,,Calm down.\NThis is the nurse's office.
+Dialogue: 0,0:10:26.77,0:10:30.28,Default,,0,0,0,,You fell down the stairs and hit your head.
+Dialogue: 0,0:10:30.28,0:10:32.36,Default,,0,0,0,,How should I put it...
+Dialogue: 0,0:10:37.99,0:10:41.95,Default,,0,0,0,,So that undid the fact that you fell,
+Dialogue: 0,0:10:41.95,0:10:45.75,Default,,0,0,0,,but you stayed unconscious after.
+Dialogue: 0,0:10:45.75,0:10:47.61,Default,,0,0,0,,That's why I brought you here.
+Dialogue: 0,0:10:47.61,0:10:49.50,Default,,0,0,0,,Oh, that's what happened.
+Dialogue: 0,0:10:49.50,0:10:51.09,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:10:51.42,0:10:52.97,Default,,0,0,0,,That's right.
+Dialogue: 0,0:10:54.97,0:10:57.12,Default,,0,0,0,,So you should rest a little longer.
+Dialogue: 0,0:10:58.08,0:11:02.39,Default,,0,0,0,,Oh, I need to correct your profile a bit.
+Dialogue: 0,0:11:03.39,0:11:07.65,Default,,0,0,0,,Considering you rejected my offer,\Nthe updated evaluation is:
+Dialogue: 0,0:11:07.65,0:11:10.23,Default,,0,0,0,,low esteem, cowardly,\Nfake-gentleman virgin.
+Dialogue: 0,0:11:10.23,0:11:11.61,Default,,0,0,0,,Meanness on full blast!
+Dialogue: 0,0:11:13.57,0:11:14.61,Default,,0,0,0,,Alternatively...
+Dialogue: 0,0:11:18.62,0:11:21.13,Default,,0,0,0,,An absurdly upstanding person.
+Dialogue: 0,0:11:23.70,0:11:25.27,Default,,0,0,0,,By the way,
+Dialogue: 0,0:11:25.27,0:11:27.79,Default,,0,0,0,,I didn't change after using my ability,
+Dialogue: 0,0:11:27.79,0:11:29.67,Default,,0,0,0,,so don't bury your face too deep, okay?
+Dialogue: 0,0:11:29.67,0:11:32.26,Default,,0,0,0,,I'll get up! I'm up!
+Dialogue: 0,0:11:33.38,0:11:35.13,Default,,0,0,0,,Classes are already over?!
+Dialogue: 0,0:11:35.13,0:11:37.15,Default,,0,0,0,,I have an extra lesson in PE...
+Dialogue: 0,0:11:37.84,0:11:42.01,Default,,0,0,0,,I wasn't able to get my long distance time\Nunder 30 minutes.
+Dialogue: 0,0:11:42.01,0:11:43.06,Default,,0,0,0,,Huh?
+Dialogue: 0,0:11:43.06,0:11:48.06,Default,,0,0,0,,Well, the teacher just goes to his club\Nwithout staying until the end,
+Dialogue: 0,0:11:48.06,0:11:49.52,Default,,0,0,0,,so I guess I'll just take it easy.
+Dialogue: 0,0:11:49.52,0:11:52.65,Default,,0,0,0,,Your lack of ambition is almost refreshing.
+Dialogue: 0,0:11:52.65,0:11:57.80,Default,,0,0,0,,I mean, even I would like to be number\None in at least one thing, but...
+Dialogue: 0,0:12:04.91,0:12:08.62,Default,,0,0,0,,So it's been decided that I'll be\Nadministering the extra lesson today.
+Dialogue: 0,0:12:08.62,0:12:10.00,Default,,0,0,0,,P-President?!
+Dialogue: 0,0:12:10.00,0:12:13.25,Default,,0,0,0,,Even though I was basically forced\Nto do this by that teacher,
+Dialogue: 0,0:12:13.25,0:12:15.60,Default,,0,0,0,,I'm not going to phone it in.
+Dialogue: 0,0:12:15.60,0:12:17.26,Default,,0,0,0,,So please take it seriously too.
+Dialogue: 0,0:12:17.63,0:12:19.59,Default,,0,0,0,,I see what she's doing.
+Dialogue: 0,0:12:26.18,0:12:27.99,Default,,0,0,0,,Come on, you got this!
+Dialogue: 0,0:12:27.99,0:12:30.00,Default,,0,0,0,,Let's pick up the pace a bit!
+Dialogue: 0,0:12:34.07,0:12:35.96,Default,,0,0,0,,It's no good...
+Dialogue: 0,0:12:35.96,0:12:38.99,Default,,0,0,0,,I'm dead last... so pathetic.
+Dialogue: 0,0:12:38.99,0:12:41.03,Default,,0,0,0,,Shirota-kun, stop for a second.
+Dialogue: 0,0:12:41.66,0:12:42.74,Default,,0,0,0,,S-Sure.
+Dialogue: 0,0:12:42.74,0:12:45.08,Default,,0,0,0,,Your form is way too inefficient.
+Dialogue: 0,0:12:45.08,0:12:46.75,Default,,0,0,0,,I'll correct it for you.
+Dialogue: 0,0:12:46.75,0:12:48.92,Default,,0,0,0,,Your shoulders are way too stiff.
+Dialogue: 0,0:12:48.92,0:12:50.22,Default,,0,0,0,,Relax.
+Dialogue: 0,0:12:51.00,0:12:52.92,Default,,0,0,0,,And straighten your back.
+Dialogue: 0,0:12:52.92,0:12:54.84,Default,,0,0,0,,Her breasts!
+Dialogue: 0,0:12:54.84,0:12:56.38,Default,,0,0,0,,And my sweat is...!
+Dialogue: 0,0:12:57.76,0:12:59.22,Default,,0,0,0,,Are you listening?
+Dialogue: 0,0:12:59.22,0:13:01.97,Default,,0,0,0,,Since I coached you so nicely,
+Dialogue: 0,0:13:01.97,0:13:04.65,Default,,0,0,0,,surely you can finish\Nwithin 30 minutes, right?
+Dialogue: 0,0:13:04.65,0:13:05.93,Default,,0,0,0,,Y-Yes!
+Dialogue: 0,0:13:06.06,0:13:08.02,Default,,0,0,0,,I couldn't...
+Dialogue: 0,0:13:08.02,0:13:11.19,Default,,0,0,0,,You're the only one\Nwho couldn't make it on time, Shirai.
+Dialogue: 0,0:13:11.94,0:13:13.81,Default,,0,0,0,,My name's Shirota.
+Dialogue: 0,0:13:13.81,0:13:14.72,Default,,0,0,0,,Come on, man.
+Dialogue: 0,0:13:14.72,0:13:17.41,Default,,0,0,0,,You even got coached by the president.
+Dialogue: 0,0:13:17.41,0:13:18.61,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:13:19.48,0:13:21.57,Default,,0,0,0,,No need to apologize.
+Dialogue: 0,0:13:24.74,0:13:27.83,Default,,0,0,0,,Until you manage to do it perfectly,
+Dialogue: 0,0:13:31.54,0:13:33.29,Default,,0,0,0,,we're going to keep redoing it.
+Dialogue: 0,0:14:05.37,0:14:06.87,Default,,0,0,0,,Ready, go!
+Dialogue: 0,0:14:09.83,0:14:11.37,Default,,0,0,0,,From the start?
+Dialogue: 0,0:14:11.37,0:14:13.00,Default,,0,0,0,,Start already.
+Dialogue: 0,0:14:13.00,0:14:14.92,Default,,0,0,0,,B-But what about your underwear?
+Dialogue: 0,0:14:14.92,0:14:17.55,Default,,0,0,0,,You can do that after you finish.
+Dialogue: 0,0:14:17.55,0:14:21.88,Default,,0,0,0,,But you'd better complete\Nthe run in 30 minutes.
+Dialogue: 0,0:14:21.88,0:14:23.68,Default,,0,0,0,,Y-Yes!
+Dialogue: 0,0:14:27.39,0:14:29.10,Default,,0,0,0,,Crap!
+Dialogue: 0,0:14:29.10,0:14:30.25,Default,,0,0,0,,I can't...
+Dialogue: 0,0:14:31.10,0:14:32.43,Default,,0,0,0,,Come on, everyone.
+Dialogue: 0,0:14:32.43,0:14:33.89,Default,,0,0,0,,You got this!
+Dialogue: 0,0:14:33.89,0:14:35.59,Default,,0,0,0,,Keep it up!
+Dialogue: 0,0:14:36.02,0:14:38.69,Default,,0,0,0,,I'm so pathetic that even though\Nshe's cheering us on,
+Dialogue: 0,0:14:38.69,0:14:42.07,Default,,0,0,0,,I'm already thinking about\Nhow I should apologize.
+Dialogue: 0,0:14:42.44,0:14:44.47,Default,,0,0,0,,Put on a spurt here!
+Dialogue: 0,0:14:44.97,0:14:46.16,Default,,0,0,0,,She's standing up?
+Dialogue: 0,0:14:47.12,0:14:48.91,Default,,0,0,0,,If someone saw her from behind...!
+Dialogue: 0,0:14:48.91,0:14:52.20,Default,,0,0,0,,Her... uh... It's going to be in full view!
+Dialogue: 0,0:14:52.75,0:14:53.58,Default,,0,0,0,,Huh?
+Dialogue: 0,0:14:54.29,0:14:55.43,Default,,0,0,0,,Are they noticing?!
+Dialogue: 0,0:14:56.85,0:15:00.38,Default,,0,0,0,,I can't allow them\Nto see her in such a state!
+Dialogue: 0,0:15:00.38,0:15:02.34,Default,,0,0,0,,I don't want to show them!
+Dialogue: 0,0:15:03.01,0:15:04.92,Default,,0,0,0,,What the... Runner's high?
+Dialogue: 0,0:15:04.92,0:15:07.68,Default,,0,0,0,,- He's in the way!\N- I can't see the divine panties!
+Dialogue: 0,0:15:10.85,0:15:12.39,Default,,0,0,0,,S-So tired...
+Dialogue: 0,0:15:14.85,0:15:17.27,Default,,0,0,0,,How long are you going to lie there?
+Dialogue: 0,0:15:18.11,0:15:20.20,Default,,0,0,0,,Hurry up and put them on me.
+Dialogue: 0,0:15:22.32,0:15:26.91,Default,,0,0,0,,I never expected you to\Nshow up to coach us.
+Dialogue: 0,0:15:27.45,0:15:32.01,Default,,0,0,0,,I was watching to make sure a certain someone\Ndidn't collapse and hit his head again.
+Dialogue: 0,0:15:32.93,0:15:34.75,Default,,0,0,0,,So, what do you think?
+Dialogue: 0,0:15:34.75,0:15:36.54,Default,,0,0,0,,Oh, right.
+Dialogue: 0,0:15:36.54,0:15:38.27,Default,,0,0,0,,I'm super exhausted,
+Dialogue: 0,0:15:38.27,0:15:40.04,Default,,0,0,0,,but I'm glad I was able to finish on time.
+Dialogue: 0,0:15:40.04,0:15:42.13,Default,,0,0,0,,I mean, I thought it would be impossible.
+Dialogue: 0,0:15:42.13,0:15:44.09,Default,,0,0,0,,That's not what I meant.
+Dialogue: 0,0:15:44.67,0:15:46.97,Default,,0,0,0,,How did it feel to be first?
+Dialogue: 0,0:15:47.31,0:15:50.10,Default,,0,0,0,,You didn't just finish within 30 minutes,
+Dialogue: 0,0:15:50.10,0:15:51.78,Default,,0,0,0,,you finished in first place.
+Dialogue: 0,0:15:52.26,0:15:53.31,Default,,0,0,0,,I did?
+Dialogue: 0,0:15:53.31,0:15:58.02,Default,,0,0,0,,Were you too mesmerized\Nby my butt to notice?
+Dialogue: 0,0:15:58.02,0:16:00.73,Default,,0,0,0,,So, how does it feel?
+Dialogue: 0,0:16:02.15,0:16:03.19,Default,,0,0,0,,To be honest,
+Dialogue: 0,0:16:03.51,0:16:04.86,Default,,0,0,0,,it doesn't feel real,
+Dialogue: 0,0:16:04.86,0:16:07.74,Default,,0,0,0,,and I never really paid\Nattention to rankings...
+Dialogue: 0,0:16:08.14,0:16:10.50,Default,,0,0,0,,And being first in the group that needed
+Dialogue: 0,0:16:10.50,0:16:13.06,Default,,0,0,0,,supplementary lessons brings me\Nnowhere near her level...
+Dialogue: 0,0:16:13.58,0:16:14.65,Default,,0,0,0,,But...
+Dialogue: 0,0:16:16.71,0:16:18.92,Default,,0,0,0,,I'm quite happy!
+Dialogue: 0,0:16:27.17,0:16:28.12,Default,,0,0,0,,I see.
+Dialogue: 0,0:16:32.22,0:16:34.39,Default,,0,0,0,,Well, let's go home, then.
+Dialogue: 0,0:16:34.39,0:16:36.38,Default,,0,0,0,,Hurry up and get changed.
+Dialogue: 0,0:16:36.38,0:16:37.68,Default,,0,0,0,,Ah, sure.
+Dialogue: 0,0:16:39.65,0:16:42.61,Default,,0,0,0,,I missed my chance\Nto give her back her underwear.
+Dialogue: 0,0:16:42.61,0:16:45.57,Default,,0,0,0,,I guess returning it tomorrow might be fine.
+Dialogue: 0,0:16:45.57,0:16:47.78,Default,,0,0,0,,I-Inside here...
+Dialogue: 0,0:16:48.36,0:16:52.35,Default,,0,0,0,,There's underwear\Nthat she was supposed to put on...
+Dialogue: 0,0:16:56.79,0:16:58.75,Default,,0,0,0,,Good evening, Shirota-kun.
+Dialogue: 0,0:16:59.12,0:17:01.08,Default,,0,0,0,,Did you take my underwear home?
+Dialogue: 0,0:17:01.08,0:17:04.04,Default,,0,0,0,,I'm so sorry! I'll return it\Ntomorrow at school!
+Dialogue: 0,0:17:04.04,0:17:07.67,Default,,0,0,0,,I was thinking about going for a run just now,
+Dialogue: 0,0:17:07.67,0:17:11.51,Default,,0,0,0,,but it seems that pouch\Nhas my sports underwear.
+Dialogue: 0,0:17:11.51,0:17:12.39,Default,,0,0,0,,What?
+Dialogue: 0,0:17:12.39,0:17:17.85,Default,,0,0,0,,Unfortunately, that's the only\Nsports underwear I own.
+Dialogue: 0,0:17:19.31,0:17:21.53,Default,,0,0,0,,So you're telling me to bring it?
+Dialogue: 0,0:17:22.60,0:17:26.87,Default,,0,0,0,,Oh well, her place isn't that far.
+Dialogue: 0,0:17:28.59,0:17:29.78,Default,,0,0,0,,No, wait!
+Dialogue: 0,0:17:29.78,0:17:35.49,Default,,0,0,0,,Isn't this a test to see if I follow\Nmy owner's wishes as a closet?!
+Dialogue: 0,0:17:35.95,0:17:38.75,Default,,0,0,0,,A closet's duty is to help her change.
+Dialogue: 0,0:17:38.75,0:17:42.62,Default,,0,0,0,,But she doesn't need any help at home.
+Dialogue: 0,0:17:42.62,0:17:44.59,Default,,0,0,0,,She can put on another pair as well.
+Dialogue: 0,0:17:45.59,0:17:46.86,Default,,0,0,0,,This is just...
+Dialogue: 0,0:17:48.92,0:17:52.63,Default,,0,0,0,,I might be a closet,\Nbut I'm no gofer!
+Dialogue: 0,0:17:56.85,0:17:59.39,Default,,0,0,0,,This is... She's braless!
+Dialogue: 0,0:17:59.39,0:18:01.64,Default,,0,0,0,,You didn't say anything...
+Dialogue: 0,0:18:01.64,0:18:03.69,Default,,0,0,0,,Well I have no choice,
+Dialogue: 0,0:18:03.69,0:18:06.36,Default,,0,0,0,,so I've given up putting on\Nunderwear before going running.
+Dialogue: 0,0:18:06.65,0:18:07.65,Default,,0,0,0,,Why?!
+Dialogue: 0,0:18:07.65,0:18:09.61,Default,,0,0,0,,Just give up on going for a run!
+Dialogue: 0,0:18:09.61,0:18:11.32,Default,,0,0,0,,Or put on normal underwear!
+Dialogue: 0,0:18:11.32,0:18:17.41,Default,,0,0,0,,I can run better half-naked than\NI can wearing regular underwear.
+Dialogue: 0,0:18:17.41,0:18:18.33,Default,,0,0,0,,Really?!
+Dialogue: 0,0:18:18.33,0:18:20.82,Default,,0,0,0,,I'm not wearing any panties either, of course.
+Dialogue: 0,0:18:24.12,0:18:26.00,Default,,0,0,0,,Wait, what am I doing?!
+Dialogue: 0,0:18:26.00,0:18:28.00,Default,,0,0,0,,I need to go stop her!
+Dialogue: 0,0:18:29.21,0:18:31.21,Default,,0,0,0,,She's outside?!
+Dialogue: 0,0:18:31.63,0:18:34.18,Default,,0,0,0,,W-What is she doing?!
+Dialogue: 0,0:18:34.18,0:18:36.35,Default,,0,0,0,,She could get taken into protective custody!
+Dialogue: 0,0:18:36.35,0:18:39.01,Default,,0,0,0,,Don't worry, I'm not texting while running.
+Dialogue: 0,0:18:39.01,0:18:41.06,Default,,0,0,0,,I'm not worried about that!
+Dialogue: 0,0:18:41.06,0:18:42.48,Default,,0,0,0,,No, calm down...
+Dialogue: 0,0:18:42.48,0:18:45.16,Default,,0,0,0,,She might just be trying to control me\Nby getting me flustered!
+Dialogue: 0,0:18:45.16,0:18:46.55,Default,,0,0,0,,I need to respon—
+Dialogue: 0,0:18:47.02,0:18:49.83,Default,,0,0,0,,She's totally getting ready to run!
+Dialogue: 0,0:18:50.92,0:18:52.49,Default,,0,0,0,,There's someone in the picture?!
+Dialogue: 0,0:18:52.49,0:18:53.74,Default,,0,0,0,,This place...
+Dialogue: 0,0:18:53.74,0:18:55.45,Default,,0,0,0,,Is that the park in our neighborhood?!
+Dialogue: 0,0:18:55.91,0:18:58.53,Default,,0,0,0,,If she works out at night wearing that...
+Dialogue: 0,0:18:59.41,0:19:02.04,Default,,0,0,0,,- Oh no!\N- she could get in trouble!
+Dialogue: 0,0:19:02.04,0:19:05.28,Default,,0,0,0,,Wait, there's no need to worry.
+Dialogue: 0,0:19:05.28,0:19:08.46,Default,,0,0,0,,She can probably send\Njust about anybody packing,
+Dialogue: 0,0:19:08.46,0:19:12.01,Default,,0,0,0,,and even if she were to get into danger,\Nshe could just undo...
+Dialogue: 0,0:19:29.56,0:19:30.23,Default,,0,0,0,,President!
+Dialogue: 0,0:19:32.65,0:19:35.28,Default,,0,0,0,,I'm sorry. Here.
+Dialogue: 0,0:19:39.32,0:19:41.41,Default,,0,0,0,,You're late, Slowta-kun.
+Dialogue: 0,0:19:41.41,0:19:42.54,Default,,0,0,0,,Slowta?!
+Dialogue: 0,0:19:42.95,0:19:47.75,Default,,0,0,0,,Though, I will give you credit for bringing me\Nmy underwear without being ordered to.
+Dialogue: 0,0:19:48.38,0:19:53.38,Default,,0,0,0,,It seems you learned how to take action\Nas a closet based on your owner's wishes.
+Dialogue: 0,0:19:53.38,0:19:57.26,Default,,0,0,0,,No... If something were to happen\Nwhile you were out without underwear,
+Dialogue: 0,0:19:57.26,0:19:59.34,Default,,0,0,0,,you wouldn't be able to undo it.
+Dialogue: 0,0:19:59.76,0:20:01.01,Default,,0,0,0,,That's true.
+Dialogue: 0,0:20:01.60,0:20:06.02,Default,,0,0,0,,In other words, you got afraid because\Nyour cuckold fetish was about to awaken
+Dialogue: 0,0:20:06.02,0:20:08.77,Default,,0,0,0,,when you imagined me being assaulted—
+Dialogue: 0,0:20:08.77,0:20:10.27,Default,,0,0,0,,That's not it!
+Dialogue: 0,0:20:10.86,0:20:13.73,Default,,0,0,0,,I-I just came because I was worried.
+Dialogue: 0,0:20:17.40,0:20:18.57,Default,,0,0,0,,Oh, really?
+Dialogue: 0,0:20:18.57,0:20:20.53,Default,,0,0,0,,Worried about me?
+Dialogue: 0,0:20:20.53,0:20:21.66,Default,,0,0,0,,Well, I...
+Dialogue: 0,0:20:22.12,0:20:24.99,Default,,0,0,0,,So you were worried about me.
+Dialogue: 0,0:20:25.70,0:20:26.62,Default,,0,0,0,,Hmmm.
+Dialogue: 0,0:20:27.12,0:20:29.33,Default,,0,0,0,,Did I make her angry?
+Dialogue: 0,0:20:30.21,0:20:31.50,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:20:31.50,0:20:32.29,Default,,0,0,0,,Huh?
+Dialogue: 0,0:20:32.79,0:20:35.16,Default,,0,0,0,,Did you not hear me?
+Dialogue: 0,0:20:35.16,0:20:39.01,Default,,0,0,0,,Well, I'm feeling good right now,\Nso I'll say it again.
+Dialogue: 0,0:20:42.76,0:20:45.10,Default,,0,0,0,,Thank you for worrying for me.
+Dialogue: 0,0:20:45.10,0:20:47.31,Default,,0,0,0,,I appreciate it, Shirota-kun.
+Dialogue: 0,0:20:50.27,0:20:52.31,Default,,0,0,0,,But color me surprised.
+Dialogue: 0,0:20:52.31,0:20:55.28,Default,,0,0,0,,I mean, that Shirota-kun said something cool.
+Dialogue: 0,0:20:56.07,0:20:57.90,Default,,0,0,0,,Well, I suppose...
+Dialogue: 0,0:20:57.90,0:21:01.17,Default,,0,0,0,,as the only person who knows my secret,
+Dialogue: 0,0:21:01.17,0:21:04.70,Default,,0,0,0,,you might truly be\Nthe only person in the entire world
+Dialogue: 0,0:21:04.70,0:21:07.33,Default,,0,0,0,,who would worry about\Na perfect person like myself.
+Dialogue: 0,0:21:07.70,0:21:10.25,Default,,0,0,0,,For someone as forgettable as yourself,
+Dialogue: 0,0:21:10.25,0:21:12.00,Default,,0,0,0,,that must be an overwhelming honor, no?
+Dialogue: 0,0:21:12.00,0:21:13.79,Default,,0,0,0,,She's suddenly dissing me again?!
+Dialogue: 0,0:21:14.79,0:21:16.40,Default,,0,0,0,,Oh right...
+Dialogue: 0,0:21:16.40,0:21:19.35,Default,,0,0,0,,There are things that only I can do for her
+Dialogue: 0,0:21:19.35,0:21:22.18,Default,,0,0,0,,because I'm the only one who knows her secret.
+Dialogue: 0,0:21:24.01,0:21:26.64,Default,,0,0,0,,Wait, why am I thinking\NI want to go that far for her?
+Dialogue: 0,0:21:27.69,0:21:29.06,Default,,0,0,0,,Oh, so...
+Dialogue: 0,0:21:29.43,0:21:30.64,Default,,0,0,0,,To sum it up,
+Dialogue: 0,0:21:30.94,0:21:35.02,Default,,0,0,0,,Shirota-kun, as you are the only person\Nin the world who knows my secret...
+Dialogue: 0,0:21:35.02,0:21:39.03,Default,,0,0,0,,may I assume I can make you\Nworry about me a lot?
+Dialogue: 0,0:21:39.03,0:21:41.82,Default,,0,0,0,,Please go easy on me if you can...
+Dialogue: 0,0:21:41.82,0:21:44.71,Default,,0,0,0,,I'll take that back then.
+Dialogue: 0,0:21:47.33,0:21:48.93,Default,,0,0,0,,It's kind of warm.
+Dialogue: 0,0:21:48.93,0:21:50.11,Default,,0,0,0,,Sorry!
+Dialogue: 0,0:21:50.11,0:21:51.84,Default,,0,0,0,,I had it clutched to me as I ran here!
+Dialogue: 0,0:21:54.25,0:21:55.46,Default,,0,0,0,,I see.
+Dialogue: 0,0:21:58.30,0:22:02.15,Default,,0,0,0,,Or did you use them for something uncouth?
+Dialogue: 0,0:22:02.15,0:22:03.18,Default,,0,0,0,,What?!
+Dialogue: 0,0:22:03.18,0:22:04.68,Default,,0,0,0,,No, I didn't use any of them!
+Dialogue: 0,0:22:06.26,0:22:08.10,Default,,0,0,0,,Come to think of it, by this point,
+Dialogue: 0,0:22:08.93,0:22:11.99,Default,,0,0,0,,I was already unable to take my eyes off of her.
+Dialogue: 0,0:10:32.36,0:10:34.57,Default Above,,0,0,0,,It looked quite bad,
+Dialogue: 0,0:10:34.57,0:10:35.99,Default Above,,0,0,0,,so I used my ability.
+Dialogue: 0,0:10:35.99,0:10:37.99,Default Above,,0,0,0,,How bad is "bad"?

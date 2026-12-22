@@ -1,0 +1,468 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:23.37,0:00:26.88,5-normal,,0,0,0,,{\pos(260,750)\bord3\fs80\b1\c&H030008&\3c&HE1E1E1&\fad(210,480)}Otoya
+Dialogue: 0,0:00:23.37,0:00:26.88,5-normal,,0,0,0,,{\pos(1608,784)\bord3\fs80\b1\c&H030008&\3c&HE1E1E1&\fad(210,480)}Nanoka Kiba
+Dialogue: 0,0:00:40.22,0:00:42.68,5-normal,,0,0,0,,{\bord3\fs80\b1\c&H030008&\3c&HE1E1E1&\fad(210,0)\pos(613.333,785)}Hyakka
+Comment: 0,0:00:55.88,0:00:57.55,tanda-5,signs,0,0,0,,{\fad(0,200)\blur0.5\bord2\fs70\shad0\pos(971,19)\c&HE6F4F4&\3c&H07040D&}Kayu
+Comment: 0,0:00:55.88,0:00:57.55,tanda-5,signs,0,0,0,,{\fad(0,200)\blur0.5\bord2\fs70\shad0\c&HE6F4F4&\3c&H07040D&\pos(974,248)}Api
+Comment: 0,0:00:55.88,0:00:57.55,tanda-5,signs,0,0,0,,{\fad(0,200)\blur0.5\bord2\fs70\shad0\c&HE6F4F4&\3c&H07040D&\pos(982,466)}Tanah
+Comment: 0,0:00:55.88,0:00:57.55,tanda-5,signs,0,0,0,,{\fad(0,200)\blur0.5\bord2\fs70\shad0\c&HE6F4F4&\3c&H07040D&\pos(974,666)}Logam
+Comment: 0,0:00:55.88,0:00:57.55,tanda-5,signs,0,0,0,,{\fad(0,200)\blur0.5\bord2\fs70\shad0\c&HE6F4F4&\3c&H07040D&\pos(974,880)}Air
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(296,27)\fs80\b1\bord4\c&HECFBFC&\3c&H1F2426&\fad(900,1020)}Kayu
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(296,240)\fs80\b1\bord4\c&HECFBFC&\3c&H1A2122&\fad(900,1020)}Api
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(296,457)\fs80\b1\bord4\c&HECFBFC&\3c&H1E2424&\fad(900,1020)}Tanah
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(296,666)\fs80\b1\bord4\c&HECFBFC&\3c&H0F1112&\fad(900,1020)}Logam
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(296,888)\fs80\b1\bord4\c&HECFBFC&\3c&H0F1112&\fad(900,1020)}Air
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(659,27)\fs80\b1\bord4\c&H2E3438&\3c&HDBE8EB&\fad(510,1020)}Sisik
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(659,252)\fs80\b1\bord4\c&H171D24&\3c&HCEE5EA&\fad(510,1020)}Bulu
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(659,458)\fs80\b1\bord4\c&H0A1217&\3c&HC8E7EA&\fad(510,1020)}Telanjang
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(659,673)\fs80\b1\bord4\c&H1A272A&\3c&HCBE9EC&\fad(510,1020)}Rambut
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(659,884)\fs80\b1\bord4\c&H172D32&\3c&HCFE9ED&\fad(510,1020)}Cangkang
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(1058,43)\fs80\b1\bord0\c&H1A2123&\fad(510,1020)}(Ikan, Reptil)
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(1093,264)\fs80\b1\bord0\c&H1A2123&\fad(510,1020)}(Burung, Serangga Terbang)
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(940,481)\fs80\b1\bord0\c&H1A2123&\fad(510,1020)}(Manusia)
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(968,688)\fs80\b1\bord0\c&H1A2123&\fad(510,1020)}(Binatang Buas)
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(1204,905)\fs80\b1\bord0\c&H1A2123&\fad(510,1020)}(Kura-kura, Krustea, Kerang)
+Dialogue: 0,0:01:00.58,0:01:04.54,5-normal,,0,0,0,,{\pos(792,40)\fs80\b1\bord4\c&H24282F&\3c&HF0F9F8&\fad(1023,977)}Kayu
+Dialogue: 0,0:01:00.58,0:01:04.54,5-normal,,0,0,0,,{\pos(1176,322)\fs80\b1\bord4\c&H24282F&\3c&HF0F9F8&\fad(1023,977)}Api
+Dialogue: 0,0:01:00.58,0:01:04.54,5-normal,,0,0,0,,{\pos(1050,788)\fs80\b1\bord4\c&H24282F&\3c&HF0F9F8&\fad(1023,977)}Tanah
+Dialogue: 0,0:01:00.58,0:01:04.54,5-normal,,0,0,0,,{\pos(550,770)\fs80\b1\bord4\c&H2E2C2B&\3c&HF0F9F8&\fad(1023,977)}Logam
+Dialogue: 0,0:01:00.58,0:01:04.54,5-normal,,0,0,0,,{\pos(398,318)\fs80\b1\bord4\c&H2F2F2D&\3c&HF0F9F8&\fad(1023,977)}Air
+Dialogue: 0,0:01:00.58,0:01:04.54,5-normal,,0,0,0,,{\pos(729,562)\fs70\b1\bord4\c&H24282F&\3c&HF0F9F8&\fad(1023,977)}Mengalahkan
+Dialogue: 0,0:02:43.01,0:02:47.02,5-normal,,0,0,0,,{\pos(990,105)\fad(1235,0)\fs100\blur0\bord0\shad0\c&HF1EEEE&\3c&HFFFFFF&\b1}Maogui
+Dialogue: 0,0:02:47.27,0:02:50.77,5-normal,,0,0,0,,{\pos(985,725)\bord3\fs80\b1\c&H030008&\3c&HDFDFDF&\fad(210,480)}Mao
+Dialogue: 0,0:03:45.07,0:03:48.33,5-normal,,0,0,0,,{\fs80\bord2.5\b1\c&H3D43F2&\3c&H1C2581&\pos(435,65)\frz26.71}Efisien
+Dialogue: 0,0:03:51.83,0:03:52.96,5-normal,,0,0,0,,{\frz0\fs80\bord2.5\b1\c&H4B14DF&\3c&H381D70&\pos(1463.4,114.2)}Efisien
+Dialogue: 0,0:04:01.80,0:04:03.80,5-normal,,0,0,0,,{\frz0\fs80\bord2.5\b1\c&H5026E8&\3c&H381D70&\pos(1457,467.8)}Efisien
+Dialogue: 0,0:06:54.01,0:06:56.10,5-normal,,0,0,0,,{\pos(391,784)\bord3\fs80\b1\c&H030008&\3c&HFCFCFC&\fad(210,0)}Shiraha
+Dialogue: 0,0:07:04.90,0:07:08.40,5-normal,,0,0,0,,{\pos(960,760)\bord3\fs80\b1\c&H030008&\3c&HDFDFDF&\fad(210,480)}Nakagawa Yui
+Dialogue: 0,0:07:08.74,0:07:09.87,5-normal,,0,0,0,,{\pos(1469,358)\fs100\b1\bord4\c&HFAFC6F&\3c&H392F3D&\fad(400,0)}Menatap
+Dialogue: 0,0:07:10.40,0:07:13.37,5-normal,,0,0,0,,{\pos(341,122)\fs85\b1\bord3\c&H3B3C4E&\3c&HF3F9FD&\fad(1572,1)}Kau bisa\Nmengandalkanku
+Dialogue: 0,0:07:13.91,0:07:16.29,5-normal,,0,0,0,,{\pos(1435,70)\fs95\b1\bord0\c&H282A3F&\fad(800,0)}Baiklah
+Dialogue: 0,0:07:25.29,0:07:26.43,5-normal,,0,0,0,,{\frz18.67\fs70\b1\bord0\c&H847874&\pos(575.714,337.143)}Akar Onmyodo
+Dialogue: 0,0:07:25.29,0:07:26.42,5-normal,,0,0,0,,{\fs85\b1\bord0\c&H847874&\pos(194.143,509.571)\frz20.13}Onmyodo
+Dialogue: 0,0:07:29.80,0:07:36.43,5-normal,,0,0,0,,{\pos(307,80)\fs70\b1\bord0\c&HDBE1E5&}Saling\NMenghasilkan
+Dialogue: 0,0:07:29.80,0:07:36.43,5-normal,,0,0,0,,{\pos(307,505)\fs70\b1\bord0\c&HDBE1E5&}Saling\NMenghancurkan
+Dialogue: 0,0:07:29.80,0:07:36.43,5-normal,,0,0,0,,{\pos(1477,125)\fs80\b1\bord0\c&HDBE1E5&}Bagan Siklus Penghancuran Elemen
+Dialogue: 0,0:07:29.80,0:07:36.43,5-normal,,0,0,0,,{\pos(948,93)\fs80\b1\bord0\c&HEDF3F5&}Kayu
+Dialogue: 0,0:07:29.80,0:07:36.43,5-normal,,0,0,0,,{\pos(1453,465)\fs80\b1\bord0\c&HEDF3F5&}Api
+Dialogue: 0,0:07:29.80,0:07:36.43,5-normal,,0,0,0,,{\pos(1375,802)\fs80\b1\bord0\c&HEDF3F5&}Tanah
+Dialogue: 0,0:07:29.80,0:07:36.43,5-normal,,0,0,0,,{\pos(520,783)\fs80\b1\bord0\c&HEDF3F5&}Logam
+Dialogue: 0,0:07:29.80,0:07:36.43,5-normal,,0,0,0,,{\pos(553,323)\fs80\b1\bord0\c&HEDF3F5&}Air
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(994,70)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Tikus
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(1140,108)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Kerbau
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(1240,209)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Macan
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(1275,359)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Kelinci
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(1242,488)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Naga
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(1129,601)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Ular
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&\pos(997,636)}Kuda
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&\pos(843.333,596)}Kambing
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(740,488)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Monyet
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(702,355)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Ayam jantan
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(740,214)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Anjing
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(846,95)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Babi
+Dialogue: 0,0:10:24.27,0:10:27.02,5-normal,,0,0,0,,{\pos(892,725)\bord3\fs80\b1\c&H030008&\3c&HECECEC&\fad(210,480)}Haimaru
+Dialogue: 0,0:10:29.14,0:10:32.61,5-normal,,0,0,0,,{\pos(401,800)\bord3\fs80\b1\c&H030008&\3c&HECECEC&\fad(210,480)}Guru Klan Goko
+Dialogue: 0,0:10:29.14,0:10:32.61,5-normal,,0,0,0,,{\pos(932,800)\bord3\fs80\b1\c&H030008&\3c&HECECEC&\fad(210,480)}Sana
+Dialogue: 0,0:10:36.94,0:10:40.45,5-normal,,0,0,0,,{\pos(1512,669)\bord3\fs80\b1\c&H030008&\3c&HD4D4D4&\fad(210,480)}Hakubi
+Dialogue: 0,0:11:46.01,0:11:49.14,5-normal,,0,0,0,,{\pos(535,741)\frz355.9\fs100\b1\bord0\c&HEDEBF0&}Milk Hall
+Dialogue: 0,0:11:49.18,0:11:52.69,5-normal,,0,0,0,,{\pos(955,771)\bord3\fs80\b1\c&H030008&\3c&HECECEC&\fad(210,480)}Tenko
+Dialogue: 0,0:13:53.72,0:13:57.23,5-normal,,0,0,0,,{\bord3\fs80\b1\c&H030008&\3c&HCECECE&\fad(210,480)\pos(1503.2,759)}Sengoku-Dayu
+Dialogue: 0,0:14:01.23,0:14:04.57,5-normal,,0,0,0,,{\pos(965,762)\bord3\fs80\b1\c&H030008&\3c&HD4D4D4&\fad(210,0)}Daigo
+Dialogue: 0,0:20:43.63,0:20:47.14,5-normal,,0,0,0,,{\pos(963,750)\bord3\fs80\b1\c&H030008&\3c&HD4D4D4&\fad(210,480)}Dokter Domon
+Dialogue: 0,0:25:14.03,0:25:15.53,tanda-5,signs,0,0,0,,{\pos(1000,126)\fs100\b1\bord0}Selanjutnya
+Dialogue: 10,0:00:22.18,0:00:23.48,dialog - atas,,0,0,0,,Oh…
+Dialogue: 10,0:00:23.56,0:00:27.40,dialog - atas,,0,0,0,,Sepertinya banyak yang terjadi\Nsaat aku pergi.
+Dialogue: 10,0:00:27.81,0:00:30.73,dialog,,0,0,0,,Tuan Hakubi membalikkan\Ntransformasi Tuan Mao,
+Dialogue: 10,0:00:30.82,0:00:32.19,dialog,,0,0,0,,dan kami dalam bahaya besar.
+Dialogue: 10,0:00:33.03,0:00:35.91,dialog,,0,0,0,,Kami berhasil membuka segel Air\Nyang mengikat Tuan Hyakka
+Dialogue: 10,0:00:36.41,0:00:38.83,dialog,,0,0,0,,dan dia bisa mengusir Tuan Hakubi.
+Dialogue: 10,0:00:39.24,0:00:41.16,dialog - atas,,0,0,0,,Bagus, Hyakka.
+Dialogue: 10,0:00:41.58,0:00:42.66,dialog - atas,,0,0,0,,Tunjukkan rasa hormat!
+Dialogue: 10,0:00:43.87,0:00:48.96,dialog,,0,0,0,,Jadi, apa itu berarti\Nkau mematahkan segel Air, Otoya?
+Dialogue: 10,0:00:49.46,0:00:51.34,dialog,,0,0,0,,Ya. Aku…
+Dialogue: 10,0:00:51.92,0:00:54.05,dialog,,0,0,0,,shikigami yang diciptakan\Ndari boneka manusia.
+Dialogue: 10,0:00:55.55,0:00:57.76,dialog,,0,0,0,,Manusia adalah milik elemen Tanah.
+Dialogue: 10,0:00:58.35,0:01:00.39,dialog,,0,0,0,,Tanah mengalahkan Air, jadi…
+Dialogue: 10,0:01:00.89,0:01:03.52,dialog,,0,0,0,,meski aku hanya shikigami,
+Dialogue: 10,0:01:04.52,0:01:05.85,dialog,,0,0,0,,kukira aku bisa melakukannya.
+Dialogue: 10,0:01:06.06,0:01:08.56,dialog,,0,0,0,,Luar biasa, Otoya!
+Dialogue: 10,0:01:08.65,0:01:11.57,dialog,,0,0,0,,Hei! Kenapa kau tak memuji keahlianku?
+Dialogue: 10,0:02:52.79,0:02:54.00,dialog,,0,0,0,,Apa yang harus kulakukan?
+Dialogue: 10,0:02:54.84,0:02:59.72,dialog,,0,0,0,,Aku datang untuk memberitahunya\Nbahwa Byoki datang dan bicara denganku.
+Dialogue: 10,0:03:00.47,0:03:01.51,dialog,,0,0,0,,Selain itu,
+Dialogue: 10,0:03:02.01,0:03:05.89,dialog,,0,0,0,,untuk memberitahunya bagaimana Nona Sana\Nmemuntahkan kutukan hitam dari mulutnya.
+Dialogue: 10,0:03:07.56,0:03:09.64,dialog,,0,0,0,,Agak sulit untuk membahasnya.
+Dialogue: 10,0:03:10.81,0:03:12.60,dialog,,0,0,0,,Aku merasa akan menjelek-jelekkan dia.
+Dialogue: 10,0:03:15.44,0:03:17.61,dialog,,0,0,0,,Dokter Mao! Tolong rawat dia!
+Dialogue: 10,0:03:18.24,0:03:19.28,dialog,,0,0,0,,Ada apa?
+Dialogue: 10,0:03:20.86,0:03:23.24,dialog,,0,0,0,,Hei, Mao! Ada pasien darurat!
+Dialogue: 10,0:03:23.32,0:03:25.70,dialog,,0,0,0,,Tuan Hyakka! Jangan bangunkan dia.
+Dialogue: 10,0:03:28.62,0:03:30.66,dialog,,0,0,0,,Kau mengalami fraktur halus.
+Dialogue: 10,0:03:31.12,0:03:32.75,dialog,,0,0,0,,Ini sesuatu yang bisa kuobati sendiri.
+Dialogue: 10,0:03:33.04,0:03:33.92,dialog,,0,0,0,,Sudah.
+Dialogue: 10,0:03:35.09,0:03:35.96,dialog,,0,0,0,,Jaga dirimu.
+Dialogue: 10,0:03:37.92,0:03:39.30,dialog,,0,0,0,,Kau buka?
+Dialogue: 10,0:03:39.38,0:03:41.88,dialog,,0,0,0,,Syukurlah! Kau tutup kemarin.
+Dialogue: 10,0:03:42.13,0:03:43.97,dialog,,0,0,0,,Seluruh wajahku berjerawat.
+Dialogue: 10,0:03:45.30,0:03:47.22,dialog,,0,0,0,,Aku tidak berselera makan.
+Dialogue: 10,0:03:47.31,0:03:48.52,dialog,,0,0,0,,Aku akan memberimu obat.
+Dialogue: 10,0:03:48.60,0:03:49.43,dialog,,0,0,0,,Ini.
+Dialogue: 10,0:03:49.81,0:03:51.69,dialog,,0,0,0,,- Leherku terasa kaku…\N- Oh…
+Dialogue: 10,0:03:52.10,0:03:54.15,dialog,,0,0,0,,Satu di sini, di sini, dan di sini…\NDan di sini.
+Dialogue: 10,0:04:01.95,0:04:03.41,dialog,,0,0,0,,Ini bintil.
+Dialogue: 10,0:04:04.49,0:04:05.45,dialog,,0,0,0,,Kau boleh pergi.
+Dialogue: 10,0:04:07.45,0:04:08.66,dialog,,0,0,0,,Bisnis berkembang.
+Dialogue: 10,0:04:08.74,0:04:10.00,dialog,,0,0,0,,Biar kubantu, Otoya.
+Dialogue: 10,0:04:10.25,0:04:11.58,dialog,,0,0,0,,Aku menghargainya, Nona Nanoka.
+Dialogue: 10,0:04:11.96,0:04:14.04,dialog,,0,0,0,,Bisakah kau membantu pasien\Nyang menunggu di sana?
+Dialogue: 10,0:04:14.75,0:04:17.42,dialog,,0,0,0,,Kepalaku sakit sekali.
+Dialogue: 10,0:04:17.71,0:04:19.34,dialog,,0,0,0,,Ini cara yang buruk untuk memulai!
+Dialogue: 10,0:04:19.80,0:04:21.38,dialog,,0,0,0,,Aku hanya perlu menariknya, bukan?
+Dialogue: 10,0:04:21.80,0:04:23.22,dialog,,0,0,0,,Permisi.
+Dialogue: 10,0:04:24.26,0:04:25.18,dialog,,0,0,0,,Benar-benar tersangkut.
+Dialogue: 10,0:04:25.26,0:04:27.39,dialog,,0,0,0,,- Kau menyakitiku!\N- Kau payah.
+Dialogue: 10,0:04:27.47,0:04:28.89,dialog,,0,0,0,,- Minggir.\N- Hei.
+Dialogue: 10,0:04:29.56,0:04:30.52,dialog,,0,0,0,,Aduh!
+Dialogue: 10,0:04:30.93,0:04:32.18,dialog,,0,0,0,,Satu… dua…
+Dialogue: 10,0:04:33.73,0:04:34.69,dialog,,0,0,0,,Lepas!
+Dialogue: 10,0:04:38.11,0:04:39.36,dialog,,0,0,0,,- Dia menghindarinya!\N- Dia menghindarinya!
+Dialogue: 10,0:04:39.82,0:04:41.03,dialog,,0,0,0,,Mao! Kau baik-baik saja?
+Dialogue: 10,0:04:41.11,0:04:42.74,dialog,,0,0,0,,Bukankah dia sudah bangun?
+Dialogue: 10,0:04:43.20,0:04:44.49,dialog,,0,0,0,,Dia tertidur lelap.
+Dialogue: 10,0:04:44.61,0:04:45.45,dialog,,0,0,0,,Tidak mungkin.
+Dialogue: 10,0:04:45.91,0:04:48.28,dialog,,0,0,0,,Berapa lama kau akan terus tidur, berengsek?
+Dialogue: 10,0:04:49.54,0:04:50.58,dialog,,0,0,0,,Diam.
+Dialogue: 10,0:04:55.96,0:04:56.96,dialog,,0,0,0,,Mantra apa itu?
+Dialogue: 10,0:04:57.38,0:04:58.75,dialog,,0,0,0,,Itu mungkin penghalang.
+Dialogue: 10,0:05:02.92,0:05:04.22,dialog,,0,0,0,,Dia tertidur lelap.
+Dialogue: 10,0:05:04.30,0:05:05.26,dialog,,0,0,0,,Kau pasti bercanda.
+Dialogue: 10,0:05:06.18,0:05:07.47,dialog,,0,0,0,,Apa dia selalu seperti ini?
+Dialogue: 10,0:05:07.72,0:05:11.18,dialog,,0,0,0,,Begini…\NAku tidak pernah memaksanya bangun.
+Dialogue: 10,0:05:12.02,0:05:13.77,dialog,,0,0,0,,Dia pasti kelelahan.
+Dialogue: 10,0:05:14.85,0:05:18.90,dialog,,0,0,0,,Mungkin tidur adalah\Nsatu-satunya saat dia merasa damai.
+Dialogue: 10,0:05:19.86,0:05:22.48,dialog,,0,0,0,,Aku kasihan kepadanya.
+Dialogue: 10,0:05:24.82,0:05:25.78,dialog,,0,0,0,,Baiklah!
+Dialogue: 10,0:05:26.03,0:05:27.70,dialog,,0,0,0,,Mari terus bekerja!
+Dialogue: 10,0:05:27.99,0:05:29.70,dialog,,0,0,0,,Kita hanya punya beberapa pasien lagi!
+Dialogue: 10,0:05:30.08,0:05:31.74,dialog,,0,0,0,,Nona Nanoka, kau baik sekali.
+Dialogue: 10,0:05:31.99,0:05:33.00,dialog,,0,0,0,,Sial.
+Dialogue: 10,0:05:34.08,0:05:35.75,dialog,,0,0,0,,Dokter Mao!
+Dialogue: 10,0:05:36.75,0:05:39.71,dialog,,0,0,0,,- Kami berbagi hotpot.\N- Lalu mulai sakit perut!
+Dialogue: 10,0:05:40.84,0:05:41.88,dialog,,0,0,0,,Sekelompok besar.
+Dialogue: 10,0:05:42.71,0:05:44.72,dialog,,0,0,0,,Hei! Jangan muntah di lantai!
+Dialogue: 10,0:05:44.80,0:05:46.38,dialog,,0,0,0,,Di mana embernya?
+Dialogue: 10,0:05:58.60,0:05:59.65,dialog,,0,0,0,,Tidurku nyenyak.
+Dialogue: 10,0:05:59.77,0:06:01.27,dialog,,0,0,0,,Selamat pagi.
+Dialogue: 10,0:06:01.98,0:06:02.94,dialog,,0,0,0,,Selamat pagi.
+Dialogue: 10,0:06:10.07,0:06:11.33,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:06:15.83,0:06:18.04,dialog,,0,0,0,,Aku tidak sempat memberi tahu Mao
+Dialogue: 10,0:06:18.50,0:06:19.88,dialog,,0,0,0,,tentang Nona Sana.
+Dialogue: 10,0:06:20.54,0:06:21.46,dialog,,0,0,0,,Dan…
+Dialogue: 10,0:06:22.21,0:06:27.22,dialog,,0,0,0,,Benarkah kucing ada di luar alam Onmyodo?
+Dialogue: 10,0:06:27.47,0:06:28.88,dialog,,0,0,0,,Tunggu, apa maksudmu?
+Dialogue: 10,0:06:28.97,0:06:31.60,dialog,,0,0,0,,Ya. Hakubi berengsek itu mengatakannya.
+Dialogue: 10,0:06:31.80,0:06:35.27,dialog,,0,0,0,,Dia bilang kucing bukan anggota Lima Elemen.
+Dialogue: 10,0:06:35.85,0:06:36.81,dialog,,0,0,0,,Sebenarnya,
+Dialogue: 10,0:06:37.10,0:06:38.44,dialog,,0,0,0,,saat Tuan Mao berubah,
+Dialogue: 10,0:06:38.52,0:06:41.44,dialog,,0,0,0,,mantra Onmyodo Tuan Hakubi\Ntidak memengaruhinya.
+Dialogue: 10,0:06:42.11,0:06:43.86,dialog,,0,0,0,,Di luar dunia Onmyodo…
+Dialogue: 10,0:06:44.65,0:06:47.49,dialog,,0,0,0,,Jadi, kucing adalah makhluk istimewa?
+Dialogue: 10,0:06:47.90,0:06:48.95,dialog,,0,0,0,,Aku akan menyelidikinya.
+Dialogue: 10,0:06:49.91,0:06:53.33,dialog,,0,0,0,,Hubungan antara Onmyodo dan kucing.
+Dialogue: 10,0:06:57.79,0:07:00.62,dialog,,0,0,0,,Tidak ada kemajuan.
+Dialogue: 10,0:07:01.42,0:07:04.04,dialog,,0,0,0,,Nanoka, apa yang kau lihat sepanjang pagi?
+Dialogue: 10,0:07:04.13,0:07:04.96,dialog - atas,,0,0,0,,Apa?
+Dialogue: 10,0:07:05.50,0:07:08.42,dialog - atas,,0,0,0,,Shiraha mengamatimu sepanjang pagi.
+Dialogue: 10,0:07:09.01,0:07:09.84,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:07:10.43,0:07:12.97,dialog,,0,0,0,,Kau bisa mengandalkanku.
+Dialogue: 10,0:07:14.14,0:07:15.10,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:07:17.64,0:07:18.60,dialog,,0,0,0,,Pertama-tama,
+Dialogue: 10,0:07:18.68,0:07:22.52,dialog,,0,0,0,,Onmyodo berakar\Ndalam filosofi alam Tiongkok kuno.
+Dialogue: 10,0:07:22.60,0:07:24.82,dialog,,0,0,0,,Itu berdasarkan gagasan bahwa semuanya ada
+Dialogue: 10,0:07:24.90,0:07:26.40,dialog,,0,0,0,,melalui harmoni dua kekuatan berlawanan.
+Dialogue: 10,0:07:26.48,0:07:27.73,dialog,,0,0,0,,melalui harmoni dua kekuatan berlawanan.
+Dialogue: 10,0:07:27.82,0:07:29.95,dialog,,0,0,0,,Itulah Filosofi Yin-Yang.
+Dialogue: 10,0:07:30.53,0:07:32.87,dialog,,0,0,0,,Ada juga gagasan bahwa semuanya terdiri
+Dialogue: 10,0:07:33.03,0:07:35.20,dialog,,0,0,0,,dari lima unsur dasar\Nyang saling memengaruhi.
+Dialogue: 10,0:07:35.28,0:07:36.54,dialog,,0,0,0,,Filosofi Lima Elemen.
+Dialogue: 10,0:07:36.87,0:07:39.00,dialog,,0,0,0,,Onmyodo adalah perpaduan kedua filosofi itu.
+Dialogue: 10,0:07:39.71,0:07:42.83,dialog,,0,0,0,,Kucing berasal dari Mesir.
+Dialogue: 10,0:07:43.79,0:07:47.46,dialog,,0,0,0,,Saat Teori Lima Elemen Yin-Yang\Npertama dikembangkan,
+Dialogue: 10,0:07:47.55,0:07:49.13,dialog,,0,0,0,,kucing tampaknya belum mencapai Tiongkok.
+Dialogue: 10,0:07:49.26,0:07:50.09,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:07:50.42,0:07:51.47,dialog,,0,0,0,,Tapi
+Dialogue: 10,0:07:51.55,0:07:54.97,dialog,,0,0,0,,shio Tiongkok adalah bagian\Ndari Teori Lima Elemen, bukan?
+Dialogue: 10,0:07:55.18,0:07:56.05,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:07:56.35,0:07:58.35,dialog,,0,0,0,,Aku selalu penasaran kenapa
+Dialogue: 10,0:07:58.43,0:08:00.64,dialog,,0,0,0,,tidak ada kucing di shio Tiongkok.
+Dialogue: 10,0:08:00.73,0:08:01.81,dialog,,0,0,0,,Jadi, aku menyelidikinya.
+Dialogue: 10,0:08:02.19,0:08:04.19,dialog,,0,0,0,,Tampaknya, kucing ditipu oleh tikus
+Dialogue: 10,0:08:04.27,0:08:07.65,dialog,,0,0,0,,dan melewatkan hari\Nsaat hewan dipilih untuk shio.
+Dialogue: 10,0:08:08.11,0:08:10.11,dialog,,0,0,0,,Itu yang kubaca.
+Dialogue: 10,0:08:10.57,0:08:12.91,dialog,,0,0,0,,Jadi, karena itu tidak ada kucing di shio?
+Dialogue: 10,0:08:14.57,0:08:17.87,dialog,,0,0,0,,Cerita itu hanya ada di Jepang.
+Dialogue: 10,0:08:18.37,0:08:19.62,dialog,,0,0,0,,Mungkin itu ditambahkan kemudian.
+Dialogue: 10,0:08:20.00,0:08:21.46,dialog,,0,0,0,,Dia punya jawaban untuk semuanya!
+Dialogue: 10,0:08:22.79,0:08:26.92,dialog,,0,0,0,,Apa? Apa itu artinya\Nkucing tidak pernah dimasukkan
+Dialogue: 10,0:08:27.04,0:08:29.25,dialog,,0,0,0,,ke sistem Onmyodo?
+Dialogue: 10,0:08:30.17,0:08:33.97,dialog,,0,0,0,,Kucing baru tiba di Jepang\Nsetelah era Asuka.
+Dialogue: 10,0:08:34.55,0:08:36.39,dialog,,0,0,0,,Mereka datang bersama masuknya ajaran Buddha
+Dialogue: 10,0:08:36.47,0:08:39.52,dialog,,0,0,0,,untuk melindungi kitab berharga dari tikus.
+Dialogue: 10,0:08:41.02,0:08:42.43,dialog,,0,0,0,,Pada era Heian,
+Dialogue: 10,0:08:42.52,0:08:44.39,dialog,,0,0,0,,catatan menunjukkan bahwa kucing dipelihara
+Dialogue: 10,0:08:44.48,0:08:46.77,dialog,,0,0,0,,di Istana Kekaisaran\Nsebagai peliharaan berharga.
+Dialogue: 10,0:08:47.31,0:08:48.57,dialog,,0,0,0,,Hmm.
+Dialogue: 10,0:08:48.94,0:08:50.48,dialog,,0,0,0,,Jadi, itu artinya Klan Goko
+Dialogue: 10,0:08:50.86,0:08:53.53,dialog,,0,0,0,,pasti keluarga yang cukup bergengsi.
+Dialogue: 10,0:08:54.95,0:08:56.16,dialog,,0,0,0,,Dan aku menemukan ini.
+Dialogue: 10,0:08:56.37,0:08:58.99,dialog,,0,0,0,,Entah apa ini berkaitan\Ndengan Onmyodo, tapi…
+Dialogue: 10,0:08:59.49,0:09:01.12,dialog,,0,0,0,,Selama dinasti Sui,
+Dialogue: 10,0:09:01.50,0:09:04.79,dialog,,0,0,0,,saat Jepang mengirim utusan ke Tiongkok,
+Dialogue: 10,0:09:05.08,0:09:07.04,dialog,,0,0,0,,Maogui sangat populer di sana.
+Dialogue: 10,0:09:07.29,0:09:10.92,dialog,,0,0,0,,Itu kutukan yang digunakan\Nuntuk mengendalikan kodoku kucing.
+Dialogue: 10,0:09:13.30,0:09:16.47,dialog,,0,0,0,,Maogui diterjemahkan menjadi apa\Ndalam bahasa Jepang?
+Dialogue: 10,0:09:17.09,0:09:18.14,dialog,,0,0,0,,Iblis kucing
+Dialogue: 10,0:09:18.64,0:09:19.68,dialog,,0,0,0,,atau Byoki.
+Dialogue: 10,0:09:19.85,0:09:21.89,dialog,,0,0,0,,Ada di internet?
+Dialogue: 10,0:09:22.56,0:09:26.02,dialog,,0,0,0,,"Byoki merasuki orang,\Nmelahap organ dalam mereka,
+Dialogue: 10,0:09:26.31,0:09:28.98,dialog,,0,0,0,,dan mencuri kekayaan orang\Nyang dibunuhnya."
+Dialogue: 10,0:09:29.15,0:09:31.53,dialog,,0,0,0,,"Akibatnya,\Ntuannya perlahan menjadi kaya."
+Dialogue: 10,0:09:32.03,0:09:33.90,dialog,,0,0,0,,Ini sejenis kodoku, mirip dengan Enmi.
+Dialogue: 10,0:09:34.78,0:09:38.32,dialog,,0,0,0,,Kaisar Sui melarang penggunaan Maogui.
+Dialogue: 10,0:09:38.45,0:09:40.12,dialog,,0,0,0,,Klan yang diketahui menggunakan Maogui
+Dialogue: 10,0:09:40.20,0:09:42.91,dialog,,0,0,0,,dipenjara selama empat generasi.
+Dialogue: 10,0:09:43.58,0:09:46.33,dialog,,0,0,0,,Meski begitu, orang-orang\Ntidak pernah berhenti menggunakannya.
+Dialogue: 10,0:09:47.17,0:09:49.84,dialog,,0,0,0,,Hmm. Kalau begitu,
+Dialogue: 10,0:09:50.09,0:09:52.92,dialog,,0,0,0,,Byoki sangat cocok untuk Klan Goko,
+Dialogue: 10,0:09:53.01,0:09:55.51,dialog,,0,0,0,,karena mereka penjaga seni rahasia Jugondo.
+Dialogue: 10,0:09:56.09,0:09:58.84,dialog,,0,0,0,,Tapi Klan Goko runtuh
+Dialogue: 10,0:09:58.93,0:10:01.68,dialog,,0,0,0,,karena tidak bisa mengendalikan Byoki?
+Dialogue: 10,0:10:04.73,0:10:06.81,dialog,,0,0,0,,Ada onmyoji yang tidak suka kucing.
+Dialogue: 10,0:10:07.44,0:10:10.98,dialog,,0,0,0,,Klan yang lebih tradisional\Ncenderung menghindari mereka.
+Dialogue: 10,0:10:11.61,0:10:14.61,dialog,,0,0,0,,Tapi pria itu, Hakubi…
+Dialogue: 10,0:10:15.03,0:10:17.86,dialog,,0,0,0,,Dari penampilannya,\Ndia sebenarnya cukup idealis.
+Dialogue: 10,0:10:18.32,0:10:24.12,dialog,,0,0,0,,Guru memberitahuku bahwa Maogui\Nsudah ada sejak zaman kuno.
+Dialogue: 10,0:10:25.20,0:10:26.79,dialog - atas,,0,0,0,,Dia tidak pernah memberitahuku alasan
+Dialogue: 10,0:10:27.12,0:10:31.54,dialog - atas,,0,0,0,,kucing itu, Haimaru, dibawa ke kediaman,
+Dialogue: 10,0:10:31.63,0:10:36.26,dialog - atas,,0,0,0,,tapi aku curiga pada akhirnya dia berniat\Nmengendalikan Haimaru sebagai Byoki.
+Dialogue: 10,0:10:37.22,0:10:40.30,dialog - atas,,0,0,0,,Tampaknya, Tuan Hakubi memiliki
+Dialogue: 10,0:10:40.39,0:10:41.22,dialog - atas,,0,0,0,,kesimpulan yang sama.
+Dialogue: 10,0:10:41.68,0:10:42.60,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:10:42.72,0:10:45.47,dialog,,0,0,0,,Tapi yang selalu menggangguku adalah
+Dialogue: 10,0:10:46.35,0:10:49.85,dialog,,0,0,0,,kapan Haimaru menjadi Byoki?
+Dialogue: 10,0:10:51.31,0:10:54.98,dialog,,0,0,0,,Tapi bukankah kau sudah memberitahuku?
+Dialogue: 10,0:10:55.61,0:10:58.40,dialog,,0,0,0,,Mokuzu, salah satu pelayan di kediaman,
+Dialogue: 10,0:10:58.82,0:11:01.87,dialog,,0,0,0,,melempar Haimaru ke dalam lubang kodoku.
+Dialogue: 10,0:11:02.74,0:11:04.49,dialog,,0,0,0,,Itu yang dikatakan Mokuzu,
+Dialogue: 10,0:11:05.04,0:11:06.83,dialog,,0,0,0,,dan mungkin itu yang dia yakini,
+Dialogue: 10,0:11:07.62,0:11:09.75,dialog,,0,0,0,,tapi bagaimanapun aku memikirkannya,\Nitu tidak masuk akal.
+Dialogue: 10,0:11:11.54,0:11:13.71,dialog,,0,0,0,,Haimaru tidak akan membiarkan siapa pun\Nkecuali Nona Sana dan aku
+Dialogue: 10,0:11:13.79,0:11:14.84,dialog,,0,0,0,,mendekatinya,
+Dialogue: 10,0:11:15.25,0:11:18.80,dialog,,0,0,0,,tapi dia tidak pernah mencoba kabur\Nsaat Mokuzu membawanya pergi.
+Dialogue: 10,0:11:19.38,0:11:20.26,dialog,,0,0,0,,Lalu
+Dialogue: 10,0:11:20.43,0:11:23.89,dialog,,0,0,0,,dia membunuh dan melahap anjing liar\Ndan babi hutan di dalam lubang kodoku.
+Dialogue: 10,0:11:25.01,0:11:27.77,dialog,,0,0,0,,Apa kucing biasa mampu\Nmelakukan hal seperti itu?
+Dialogue: 10,0:11:29.60,0:11:31.31,dialog,,0,0,0,,Jadi, Haimaru
+Dialogue: 10,0:11:32.48,0:11:36.36,dialog,,0,0,0,,mungkin sudah menjadi Byoki\Njauh sebelum itu.
+Dialogue: 10,0:11:37.28,0:11:38.69,dialog,,0,0,0,,Itulah yang kuyakini.
+Dialogue: 10,0:11:46.12,0:11:48.87,dialog,,0,0,0,,Dokter yang dihormati?
+Dialogue: 10,0:11:49.37,0:11:52.71,dialog - atas,,0,0,0,,Ya. Awalnya semua orang senang.
+Dialogue: 10,0:11:53.75,0:11:56.84,dialog,,0,0,0,,Mereka bilang dia akan mengobati\Nluka paling serius secara gratis.
+Dialogue: 10,0:11:57.38,0:11:58.46,dialog,,0,0,0,,Seperti Mao?
+Dialogue: 10,0:11:58.88,0:12:00.51,dialog,,0,0,0,,Silakan lanjutkan, Tenko.
+Dialogue: 10,0:12:02.13,0:12:03.80,dialog,,0,0,0,,Orang-orang yang lukanya sudah sembuh
+Dialogue: 10,0:12:03.97,0:12:06.47,dialog,,0,0,0,,menghilang beberapa bulan kemudian.
+Dialogue: 10,0:12:07.22,0:12:10.52,dialog,,0,0,0,,Sebagian besar dari mereka\Nadalah pria dalam kondisi prima,
+Dialogue: 10,0:12:10.68,0:12:13.23,dialog,,0,0,0,,jadi beberapa orang berpikir\Nmereka memilih untuk menghilang.
+Dialogue: 10,0:12:14.52,0:12:15.77,dialog,,0,0,0,,Tapi tempo hari,
+Dialogue: 10,0:12:15.90,0:12:18.73,dialog,,0,0,0,,orang yang dirawat oleh dokter itu…
+Dialogue: 10,0:12:22.36,0:12:24.91,dialog,,0,0,0,,Itu pria yang terjepit di bawah kayu
+Dialogue: 10,0:12:24.99,0:12:27.49,dialog,,0,0,0,,dan hampir kehilangan lengannya.
+Dialogue: 10,0:12:27.99,0:12:30.29,dialog,,0,0,0,,Ini bahkan belum sepuluh hari,
+Dialogue: 10,0:12:30.66,0:12:32.41,dialog,,0,0,0,,tapi dia sudah bangun.
+Dialogue: 10,0:12:36.92,0:12:38.34,dialog,,0,0,0,,Dia tiba-tiba pingsan.
+Dialogue: 10,0:12:39.00,0:12:41.76,dialog,,0,0,0,,Dan yang tersisa hanya pakaian\Ndan peralatannya, dan…
+Dialogue: 10,0:12:41.92,0:12:44.01,dialog,,0,0,0,,setumpuk tanah.
+Dialogue: 10,0:12:44.34,0:12:48.10,dialog,,0,0,0,,Apa? Maksudmu tubuhnya\Nberubah menjadi tanah?
+Dialogue: 10,0:12:52.35,0:12:54.35,dialog,,0,0,0,,Jika kau mencari Dokter Domon, dia pindah.
+Dialogue: 10,0:12:54.73,0:12:55.98,dialog,,0,0,0,,Pagi ini, tanpa pemberitahuan.
+Dialogue: 10,0:12:56.69,0:12:59.78,dialog,,0,0,0,,Kau tahu perawatan apa\Nyang dia gunakan pada pasiennya?
+Dialogue: 10,0:13:00.15,0:13:03.40,dialog,,0,0,0,,Ya. Itu semacam tapal.
+Dialogue: 10,0:13:03.99,0:13:06.07,dialog,,0,0,0,,Dia selalu menggiling sesuatu.
+Dialogue: 10,0:13:06.57,0:13:08.74,dialog,,0,0,0,,Setiap kali seseorang yang terluka\Ndibawa ke sini,
+Dialogue: 10,0:13:08.99,0:13:10.99,dialog,,0,0,0,,dia akan menutup lukanya dengan obat.
+Dialogue: 10,0:13:11.70,0:13:12.91,dialog,,0,0,0,,Beberapa hari kemudian,
+Dialogue: 10,0:13:13.00,0:13:14.83,dialog,,0,0,0,,lukanya akan sembuh total.
+Dialogue: 10,0:13:15.37,0:13:17.71,dialog,,0,0,0,,Itu seperti sihir.
+Dialogue: 10,0:13:18.34,0:13:22.30,dialog,,0,0,0,,Apa obat itu terbuat dari tanah?
+Dialogue: 10,0:13:23.88,0:13:24.84,dialog,,0,0,0,,Tanah?
+Dialogue: 10,0:13:32.72,0:13:34.85,dialog,,0,0,0,,Pria ini sangat membenci Sengoku-Dayu
+Dialogue: 10,0:13:34.94,0:13:36.52,dialog,,0,0,0,,hingga berusaha mengutuknya sampai mati.
+Dialogue: 10,0:13:36.85,0:13:38.11,dialog,,0,0,0,,Di sana!
+Dialogue: 10,0:13:38.73,0:13:40.61,dialog,,0,0,0,,Jadi, dia memanggil dewa iblis.
+Dialogue: 10,0:13:41.86,0:13:45.40,dialog,,0,0,0,,Tapi pria malang itu malah tercabik-cabik.
+Dialogue: 10,0:13:54.12,0:13:55.37,dialog - atas,,0,0,0,,Kau sudah pulang.
+Dialogue: 10,0:13:55.66,0:13:59.13,dialog - atas,,0,0,0,,Kau membuang jasadnya sesuai perintahku?
+Dialogue: 10,0:13:59.46,0:14:01.55,dialog - atas,,0,0,0,,Ya, Tuan Sengoku-Dayu.
+Dialogue: 10,0:14:02.55,0:14:04.59,dialog - atas,,0,0,0,,Mao! Kau sudah besar sekarang!
+Dialogue: 10,0:14:05.34,0:14:07.68,dialog,,0,0,0,,Daigo…
+Dialogue: 10,0:14:09.22,0:14:12.43,dialog,,0,0,0,,Aku tinggal di rumah untuk anak telantar.
+Dialogue: 10,0:14:13.31,0:14:14.43,dialog,,0,0,0,,Seperti namanya,
+Dialogue: 10,0:14:14.85,0:14:16.39,dialog,,0,0,0,,itu rumah untuk anak telantar.
+Dialogue: 10,0:14:17.35,0:14:19.31,dialog,,0,0,0,,Anak-anak yang diculik,
+Dialogue: 10,0:14:19.61,0:14:24.03,dialog,,0,0,0,,dijual ke pedagang,\Natau yatim piatu juga tinggal di sana.
+Dialogue: 10,0:14:24.94,0:14:26.65,dialog,,0,0,0,,Rumah untuk anak telantar?
+Dialogue: 10,0:14:29.74,0:14:33.87,dialog,,0,0,0,,Aku tinggal di sana sejak kecil.
+Dialogue: 10,0:14:34.20,0:14:35.20,dialog,,0,0,0,,Jadi, sejujurnya,
+Dialogue: 10,0:14:35.45,0:14:37.87,dialog,,0,0,0,,aku bahkan tidak tahu\Nsiapa aku atau dari mana asalku.
+Dialogue: 10,0:14:38.50,0:14:42.25,dialog,,0,0,0,,Uh… Aku bahkan tidak tahu\Nharus berkata apa.
+Dialogue: 10,0:14:44.30,0:14:47.47,dialog,,0,0,0,,Saat berusia enam atau tujuh tahun,\Nkami dibawa
+Dialogue: 10,0:14:47.84,0:14:50.14,dialog,,0,0,0,,ke lapangan terbuka di tengah malam.
+Dialogue: 10,0:14:53.01,0:14:55.10,dialog,,0,0,0,,Kami ditanya,\N"Kau bisa melihat mereka atau tidak?"
+Dialogue: 10,0:15:13.99,0:15:14.99,dialog,,0,0,0,,Aku bisa melihat mereka.
+Dialogue: 10,0:15:19.62,0:15:20.62,dialog,,0,0,0,,Mulai keesokan harinya,
+Dialogue: 10,0:15:21.12,0:15:23.09,dialog,,0,0,0,,aku diberi pakaian yang lebih bagus
+Dialogue: 10,0:15:23.59,0:15:25.25,dialog,,0,0,0,,dan lebih banyak makanan.
+Dialogue: 10,0:15:26.34,0:15:28.38,dialog,,0,0,0,,Mereka yang menjawab\Ntidak bisa melihat apa pun,
+Dialogue: 10,0:15:28.55,0:15:29.93,dialog,,0,0,0,,dijual di suatu tempat.
+Dialogue: 10,0:15:31.72,0:15:34.14,dialog,,0,0,0,,Tuan rumahnya, Sengoku-Dayu,
+Dialogue: 10,0:15:34.47,0:15:36.60,dialog,,0,0,0,,tahu berbagai mantra misterius.
+Dialogue: 10,0:15:37.14,0:15:39.48,dialog,,0,0,0,,Setiap hari, dia mengajariku\Ncara menulis jimat kutukan
+Dialogue: 10,0:15:39.64,0:15:41.52,dialog,,0,0,0,,dan membuat segel tangan.
+Dialogue: 10,0:15:42.73,0:15:46.36,dialog,,0,0,0,,Daigo sudah berlatih\Nbeberapa tahun sebelum aku.
+Dialogue: 10,0:15:50.36,0:15:51.32,dialog,,0,0,0,,Lihat aku.
+Dialogue: 10,0:16:00.37,0:16:01.37,dialog,,0,0,0,,Hei, Mao.
+Dialogue: 10,0:16:02.75,0:16:04.33,dialog,,0,0,0,,Pernah dengar Klan Goko?
+Dialogue: 10,0:16:05.38,0:16:06.25,dialog,,0,0,0,,Tidak.
+Dialogue: 10,0:16:07.00,0:16:09.59,dialog,,0,0,0,,Mereka bilang jika kau terpilih\Nuntuk bergabung dengan Klan Goko,
+Dialogue: 10,0:16:09.67,0:16:12.43,dialog,,0,0,0,,mereka akan mengajarimu mantra\Nyang lebih menakjubkan.
+Dialogue: 10,0:16:13.01,0:16:15.55,dialog,,0,0,0,,Lalu aku bisa membantu\Nmembentuk dunia dari balik layar.
+Dialogue: 10,0:16:16.05,0:16:17.47,dialog,,0,0,0,,Itu kediaman yang luar biasa
+Dialogue: 10,0:16:17.76,0:16:20.89,dialog,,0,0,0,,dan aku akan menjalani hidup\Nyang jauh lebih baik daripada di sini.
+Dialogue: 10,0:16:22.23,0:16:23.90,dialog,,0,0,0,,Itu akan seperti surga.
+Dialogue: 10,0:16:26.82,0:16:28.44,dialog,,0,0,0,,Aku akan berlatih sekeras mungkin.
+Dialogue: 10,0:16:28.86,0:16:30.90,dialog,,0,0,0,,Suatu hari, aku akan masuk Klan Goko.\NAku bersumpah!
+Dialogue: 10,0:16:32.49,0:16:33.78,dialog,,0,0,0,,Menepati janjinya,
+Dialogue: 10,0:16:34.32,0:16:38.08,dialog,,0,0,0,,beberapa tahun kemudian, Daigo terpilih\Nuntuk bergabung dengan Klan Goko.
+Dialogue: 10,0:16:41.62,0:16:44.25,dialog,,0,0,0,,Jadi, rumah untuk anak telantar\Ntempatmu dibesarkan
+Dialogue: 10,0:16:44.71,0:16:46.54,dialog,,0,0,0,,pada dasarnya adalah\Ntim peternakan untuk Klan Goko?
+Dialogue: 10,0:16:47.59,0:16:49.09,dialog,,0,0,0,,Peter… Apa?
+Dialogue: 10,0:16:49.30,0:16:51.55,dialog,,0,0,0,,Maaf. Maksudku seperti anak di bawah umur.
+Dialogue: 10,0:16:52.55,0:16:53.38,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:16:53.88,0:16:56.14,dialog,,0,0,0,,Dia tidak mengerti, tapi dia setuju saja.
+Dialogue: 10,0:16:57.35,0:17:00.60,dialog,,0,0,0,,Lalu, beberapa tahun kemudian,\Nsetelah dia menjalani pelatihan,
+Dialogue: 10,0:17:00.93,0:17:02.43,dialog,,0,0,0,,Daigo kembali untukku.
+Dialogue: 10,0:17:03.69,0:17:06.52,dialog,,0,0,0,,Aku memberi tahu Guru tentangmu.
+Dialogue: 10,0:17:07.27,0:17:08.27,dialog,,0,0,0,,Dia bilang…
+Dialogue: 10,0:17:08.73,0:17:12.28,dialog,,0,0,0,,Ah… ya, aku ingat anak itu.
+Dialogue: 10,0:17:12.90,0:17:16.03,dialog,,0,0,0,,Beberapa tahun lalu,\Nsaat ritual Gua Tulang Putih.
+Dialogue: 10,0:17:16.37,0:17:17.78,dialog,,0,0,0,,Dia anak
+Dialogue: 10,0:17:17.91,0:17:20.41,dialog,,0,0,0,,yang berhasil keluar dari labirin alami\Ndengan mudah.
+Dialogue: 10,0:17:21.62,0:17:22.79,dialog,,0,0,0,,Ah, itu kau.
+Dialogue: 10,0:17:23.25,0:17:25.50,dialog,,0,0,0,,Anak dari rumah anak telantar.
+Dialogue: 10,0:17:28.59,0:17:29.50,dialog,,0,0,0,,Daigo.
+Dialogue: 10,0:17:30.59,0:17:33.55,dialog,,0,0,0,,Siapa itu? Apa dia baru?
+Dialogue: 10,0:17:34.42,0:17:35.76,dialog,,0,0,0,,Ya, Nona Sana.
+Dialogue: 10,0:17:36.26,0:17:37.97,dialog,,0,0,0,,Dia seperti adik bagiku.
+Dialogue: 10,0:17:48.98,0:17:49.98,dialog,,0,0,0,,Astaga.
+Dialogue: 10,0:17:50.57,0:17:55.40,dialog,,0,0,0,,Apa? Haimaru tidak pernah\Nseramah itu denganku.
+Dialogue: 10,0:17:58.16,0:17:59.32,dialog,,0,0,0,,Terkejut?
+Dialogue: 10,0:18:00.62,0:18:02.70,dialog,,0,0,0,,Makhluk ini bernama kucing.
+Dialogue: 10,0:18:03.20,0:18:05.71,dialog,,0,0,0,,Oh… Aku belum pernah melihatnya.
+Dialogue: 10,0:18:06.46,0:18:09.84,dialog,,0,0,0,,Aku ditugaskan menjadi pelayan Guru.
+Dialogue: 10,0:18:10.75,0:18:13.88,dialog,,0,0,0,,Aku menemani Guru saat dia bepergian\Ndi antara tempat latihan
+Dialogue: 10,0:18:14.34,0:18:16.68,dialog,,0,0,0,,untuk masing-masing Lima Elemen.
+Dialogue: 10,0:18:18.39,0:18:21.51,dialog,,0,0,0,,Aku melihat para penyihir berlatih,\Ntermasuk Daigo dan penyihir Tanah.
+Dialogue: 10,0:18:21.76,0:18:24.85,dialog,,0,0,0,,Siapa yang akan menguji kemampuan mereka\Nmelawan shikigami-ku?
+Dialogue: 10,0:18:26.10,0:18:27.02,dialog,,0,0,0,,Aku.
+Dialogue: 10,0:18:27.85,0:18:29.94,dialog,,0,0,0,,Daigo. Ini di luar kemampuanmu.
+Dialogue: 10,0:18:30.02,0:18:32.19,dialog,,0,0,0,,Kau bukan siapa-siapa\Ndari rumah anak telantar!
+Dialogue: 10,0:19:00.09,0:19:01.64,dialog,,0,0,0,,Sialan kau!
+Dialogue: 10,0:19:04.43,0:19:06.60,dialog,,0,0,0,,Ini bukan hanya kekuatan energi elemennya.
+Dialogue: 10,0:19:06.73,0:19:09.85,dialog,,0,0,0,,Daigo telah mengkultivasi\Nenergi Tanah yang luar biasa.
+Dialogue: 10,0:19:10.60,0:19:12.19,dialog,,0,0,0,,Kalian semua harus mengikuti contohnya.
+Dialogue: 10,0:19:12.36,0:19:13.52,dialog,,0,0,0,,- Ya, Guru!\N- Ya, Guru!
+Dialogue: 10,0:19:19.11,0:19:20.16,dialog,,0,0,0,,Daigo, kau…
+Dialogue: 10,0:19:21.70,0:19:24.74,dialog,,0,0,0,,Daigo seharusnya menjalani mimpinya.
+Dialogue: 10,0:19:25.66,0:19:28.62,dialog,,0,0,0,,Bakatnya diakui oleh Klan Goko\Nyang sudah lama dia kagumi.
+Dialogue: 10,0:19:29.46,0:19:30.37,dialog,,0,0,0,,Tapi…
+Dialogue: 10,0:19:37.01,0:19:41.84,dialog,,0,0,0,,Maksudmu Daigo mungkin Dokter Domon?
+Dialogue: 10,0:19:42.05,0:19:45.35,dialog,,0,0,0,,Tidak. Banyak penyihir Tanah tahu
+Dialogue: 10,0:19:45.56,0:19:47.77,dialog,,0,0,0,,cara merawat orang dengan obat Tanah.
+Dialogue: 10,0:19:49.39,0:19:50.27,dialog,,0,0,0,,Otoya.
+Dialogue: 10,0:19:51.52,0:19:52.40,dialog,,0,0,0,,Ini, Tuan.
+Dialogue: 10,0:19:52.81,0:19:54.06,dialog,,0,0,0,,Apa itu, Otoya?
+Dialogue: 10,0:19:54.40,0:19:55.27,dialog,,0,0,0,,Ini tanah.
+Dialogue: 10,0:19:56.15,0:19:57.53,dialog,,0,0,0,,Aku mengumpulkan ini dari tempat
+Dialogue: 10,0:19:57.61,0:19:59.57,dialog,,0,0,0,,di mana pria\Nyang berubah menjadi tanah jatuh.
+Dialogue: 10,0:20:09.75,0:20:11.12,dialog,,0,0,0,,Jika pria bernama Domon itu
+Dialogue: 10,0:20:11.50,0:20:13.75,dialog,,0,0,0,,masih memiliki obat Tanah yang sama,
+Dialogue: 10,0:20:14.38,0:20:16.88,dialog,,0,0,0,,jimat kupu-kupu akan memberi tahu kita.
+Dialogue: 10,0:20:19.17,0:20:20.13,dialog,,0,0,0,,Itu sangat berguna.
+Dialogue: 10,0:20:22.89,0:20:25.72,dialog,,0,0,0,,Apa aku memilih tanah yang salah?
+Dialogue: 10,0:20:26.39,0:20:29.68,dialog,,0,0,0,,Aku menyiapkannya persis\Nseperti perintah orang itu, tapi…
+Dialogue: 10,0:20:34.81,0:20:37.57,dialog,,0,0,0,,Dokter Domon! Putraku jatuh dari pohon!
+Dialogue: 10,0:20:40.15,0:20:42.36,dialog,,0,0,0,,Aku berjanji akan membayarmu nanti.
+Dialogue: 10,0:20:42.45,0:20:43.41,dialog,,0,0,0,,Oh…
+Dialogue: 10,0:20:43.53,0:20:45.37,dialog - atas,,0,0,0,,Kau tidak perlu membayarku.
+Dialogue: 10,0:20:45.66,0:20:46.78,dialog - atas,,0,0,0,,Mari kita lihat.
+Dialogue: 10,0:20:48.62,0:20:50.37,dialog,,0,0,0,,Tulangnya tampaknya tidak patah.
+Dialogue: 10,0:20:50.87,0:20:53.54,dialog,,0,0,0,,Tapi lecetnya parah dan dia berdarah.
+Dialogue: 10,0:20:55.21,0:20:56.88,dialog,,0,0,0,,Aku akan mengoleskan obat.
+Dialogue: 10,0:21:00.17,0:21:01.92,dialog,,0,0,0,,Dia akan baik-baik saja besok.
+Dialogue: 10,0:21:04.93,0:21:06.18,dialog,,0,0,0,,Shobo!
+Dialogue: 10,0:21:06.30,0:21:07.72,dialog,,0,0,0,,Kau sudah bisa berlari?
+Dialogue: 10,0:21:08.72,0:21:10.97,dialog,,0,0,0,,Dokter Domon mengobatiku.
+Dialogue: 10,0:21:20.36,0:21:21.28,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:21:22.15,0:21:23.40,dialog,,0,0,0,,Aku tak bisa menggerakkan kakiku.
+Dialogue: 10,0:21:24.49,0:21:25.86,dialog,,0,0,0,,Cepat, Shobo!
+Dialogue: 10,0:21:25.95,0:21:26.95,dialog,,0,0,0,,Tunggu!
+Dialogue: 10,0:21:30.49,0:21:31.45,dialog,,0,0,0,,Biar kulihat.
+Dialogue: 10,0:21:40.21,0:21:41.09,dialog,,0,0,0,,Astaga…
+Dialogue: 10,0:21:41.46,0:21:43.26,dialog,,0,0,0,,Tanahnya memakan dagingnya.
+Dialogue: 10,0:21:46.30,0:21:47.30,dialog,,0,0,0,,Jimat terkutuknya…
+Dialogue: 10,0:21:48.97,0:21:49.85,dialog,,0,0,0,,Otoya.
+Dialogue: 10,0:21:49.93,0:21:51.31,dialog,,0,0,0,,Ya, Tuan Mao.
+Dialogue: 10,0:22:01.15,0:22:02.69,dialog,,0,0,0,,Ini bernanah dengan racun miasma!
+Dialogue: 10,0:22:08.03,0:22:09.12,dialog,,0,0,0,,Semua akan baik-baik saja.
+Dialogue: 10,0:22:15.62,0:22:17.79,dialog,,0,0,0,,Dia akan baik-baik saja.
+Dialogue: 10,0:22:29.05,0:22:31.18,dialog,,0,0,0,,Aku berhasil membuang\Nracun miasmanya, tapi…
+Dialogue: 10,0:22:31.97,0:22:33.14,dialog,,0,0,0,,Obat Tanah ini
+Dialogue: 10,0:22:33.77,0:22:35.60,dialog,,0,0,0,,dibuat oleh seorang amatir.
+Dialogue: 10,0:22:37.14,0:22:39.31,dialog,,0,0,0,,Ini bukan ulah onmyoji.
+Dialogue: 10,0:22:42.77,0:22:44.23,dialog,,0,0,0,,Ada apa, Yae?
+Dialogue: 10,0:22:44.57,0:22:45.86,dialog,,0,0,0,,Kau sakit?
+Dialogue: 10,0:22:46.61,0:22:48.11,dialog,,0,0,0,,Oh… Aku harus bergegas.
+Dialogue: 10,0:22:51.16,0:22:52.49,dialog,,0,0,0,,Dokter Domon, bukan?
+Dialogue: 10,0:22:57.87,0:22:59.12,dialog,,0,0,0,,Dia pria tua.
+Dialogue: 10,0:23:00.13,0:23:03.46,dialog,,0,0,0,,Tidak pernah ada orang seperti dia\Ndi antara penyihir Tanah.
+Dialogue: 10,0:23:04.59,0:23:06.01,dialog,,0,0,0,,Siapa kau?
+Dialogue: 10,0:24:37.72,0:24:40.43,dialog,,0,0,0,,Pengobatanmu menggunakan tanah.
+Dialogue: 10,0:24:41.31,0:24:44.48,dialog,,0,0,0,,Bukankah itu awalnya diajarkan kepadamu\Noleh orang lain?
+Dialogue: 10,0:24:45.40,0:24:47.77,dialog,,0,0,0,,Kau tahu sesuatu tentang ini?
+Dialogue: 10,0:24:49.03,0:24:50.03,dialog,,0,0,0,,Tentang orang itu?
+Dialogue: 10,0:24:51.24,0:24:52.11,dialog,,0,0,0,,Orang itu?
+Dialogue: 10,0:24:53.78,0:24:55.24,dialog,,0,0,0,,Apa yang kau tahu?
+Dialogue: 10,0:25:14.64,0:25:16.64,dialog,,0,0,0,,Selanjutnya, "Natsuno".

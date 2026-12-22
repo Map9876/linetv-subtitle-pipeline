@@ -1,0 +1,353 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+YCbCr Matrix: TV.601
+PlayResX: 3840
+PlayResY: 2160
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,200,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,10,3,2,192,192,130,1
+Style: dialog - atas,Noto Sans,200,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,10,3,8,192,192,130,1
+Style: tanda,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0,0,0,1
+Style: judul,Noto Sans,120,&H00D9D9D9,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.81,0:00:12.01,judul,,0,0,0,,{\fad(1650,0)\an5\fs130\pos(1870,480)\b1\c&HECECEC&}Jangan ubah dunia demi hasratmu, tapi ubahlah dirimu dahulu
+Dialogue: 0,0:00:05.73,0:00:12.00,judul,,0,0,0,,{\fad(1050,0)\an6\fs130\pos(3456,1040)\b1\c&HECECEC&}René Descartes dalam Diskursus & Metode
+Dialogue: 0,0:00:15.49,0:00:18.37,tanda,,0,0,0,,{\an4\fs130\fax0.04\bord5\c&H5C5751&\frz1.88\3c&HF3F0F3&\move(1706.475,348.858,1708.209,180.991,25,2862)}\h\hUpacara Kelulusan\h\h
+Dialogue: 0,0:05:19.89,0:05:21.64,tanda,,0,0,0,,{\an5\fax0.2\blur\bord0\fs150\pos(2160.333,614.4)\frz349.5}\h\h\hSedang Diundi\h\h\h
+Dialogue: 0,0:05:21.64,0:05:22.88,tanda,,0,0,0,,{\an5\fax0.2\blur\bord0\fs150\pos(2160.333,614.4)\frz349.5}\h\h\hPertandingan Keenam\h\h\h
+Dialogue: 0,0:05:21.64,0:05:22.88,tanda,,0,0,0,,{\an5\fax0.18\fs180\blur\bord10\3c&HFFFFFF&\c&H735F55&\frz348.4\pos(2122.667,1324.8)}\h\h\hJudo\h\h\h
+Dialogue: 0,0:05:27.64,0:05:29.89,tanda,,0,0,0,,{\an8\bord6\blur\fs200\pos(1852.8,6)\c&H503729&\3c&HFFFFFF&}Kontestan Judo Kelas {\c&H65DC4A&}D
+Dialogue: 0,0:05:27.64,0:05:28.36,tanda,,0,0,0,,{\an5\blur0\fad(0,100)\fs140\c&HFFFFFB&\3c&HFFFFFF&\pos(1939.2,707.2)}Sedang Memilih
+Dialogue: 0,0:05:28.94,0:05:29.89,tanda,,0,0,0,,{\fad(200,0)\an5\blur\bord4\fs140\c&H624F39&\3c&HFFFFFF&\pos(2476.8,800)}Yamada Albert
+Dialogue: 0,0:05:29.89,0:05:31.90,tanda,,0,0,0,,{\an5\fs120\fax-0.2\frz159\pos(2443.733,1980.8)}\h\h\hSilakan Pilih Kandidat\h\h\h
+Dialogue: 0,0:05:34.90,0:05:36.89,tanda,,0,0,0,,{\an8\bord6\fax0.2\blur\fs150\c&H503729&\3c&HFFFFFF&\frz348.3\pos(2796.8,112)}\hKontestan Judo Kelas\h{\c&HE8724A&}\hB\h
+Dialogue: 0,0:05:34.90,0:05:35.54,tanda,,0,0,0,,{\an5\fax0.2\blur\fs140\c&HFFFFFB&\3c&HFFFFFF&\frz348\pos(2158.934,594.667)}\h\h\hSedang Memilih\h\h\h
+Dialogue: 0,0:05:35.65,0:05:36.90,tanda,,0,0,0,,{\an5\fax0.16\fs200\blur\c&H7C4EE4&\3c&HFFFFFF&\frz348.4\pos(2144,364.8)}\h\h\hMenyerah\h\h\h
+Dialogue: 0,0:13:10.58,0:13:14.94,judul,,0,0,0,,{\fad(2000,0)\an1\fs160\c&H000002&\b1\pos(330,502)}Classroom of the Elite
+Dialogue: 10,0:00:16.61,0:00:18.37,dialog,,0,0,0,,Perwakilan lulusan,
+Dialogue: 10,0:00:18.37,0:00:21.88,dialog,,0,0,0,,Horikita Manabu dari Kelas A.
+Dialogue: 10,0:00:26.38,0:00:28.05,dialog,,0,0,0,,Sambutan.
+Dialogue: 10,0:00:28.05,0:00:32.39,dialog,,0,0,0,,Di hari musim semi berembus\Nbersama semerbak buah plum ini,
+Dialogue: 10,0:00:32.39,0:00:35.88,dialog,,0,0,0,,kami menyongsong\Nupacara kelulusan bersama-sama.
+Dialogue: 10,0:00:38.07,0:00:41.00,dialog,,0,0,0,,Meski ada kekacauan yang dilakukan Nagumo,
+Dialogue: 10,0:00:41.00,0:00:43.45,dialog,,0,0,0,,dia bisa mempertahankan posisi Kelas A, ya.
+Dialogue: 10,0:00:44.27,0:00:49.78,dialog,,0,0,0,,tiga tahun ini menjadi berharga serta memikul\Ntanggung jawab yang besar demi masa depan.
+Dialogue: 10,0:00:50.27,0:00:53.53,dialog,,0,0,0,,Sembari bersaing dan\Nmengasah diri satu sama lain,
+Dialogue: 10,0:00:53.53,0:00:56.79,dialog,,0,0,0,,kami melalui berbagai Ujian Istimewa,
+Dialogue: 10,0:00:56.79,0:01:02.79,dialog,,0,0,0,,saya sungguh bersyukur dapat\Nlulus bersama teman-teman hari ini.
+Dialogue: 10,0:01:03.54,0:01:06.88,dialog,,0,0,0,,Serta tantangan berani dari\Nteman-teman kami terdahulu
+Dialogue: 10,0:01:06.88,0:01:09.92,dialog,,0,0,0,,yang sayangnya hari ini\Ntidak bisa berada di sini,
+Dialogue: 10,0:01:09.92,0:01:12.21,dialog,,0,0,0,,bukanlah sesuatu yang tidak berarti,
+Dialogue: 10,0:01:12.21,0:01:17.63,dialog,,0,0,0,,dan keberanian mereka\Ntelah terukir di dalam hati kami.
+Dialogue: 10,0:01:18.56,0:01:23.06,dialog,,0,0,0,,Apa yang telah dipelajari di sekolah ini\Nakan jadi harta bagi kami,
+Dialogue: 10,0:01:23.06,0:01:27.57,dialog,,0,0,0,,dan saya berjanji akan berguna\Ndi hari yang akan datang nanti.
+Dialogue: 10,0:01:28.06,0:01:31.24,dialog,,0,0,0,,Bagi kalian yang saat ini\Nsedang kehilangan arah,
+Dialogue: 10,0:01:31.24,0:01:34.33,dialog,,0,0,0,,dengan memberanikan diri\Nmelangkah ke depan,
+Dialogue: 10,0:01:34.33,0:01:37.08,dialog,,0,0,0,,saya percaya dunia\Nyang dingin dan tertutup ini
+Dialogue: 10,0:01:37.08,0:01:41.58,dialog,,0,0,0,,akan menyambut kalian dengan lembut.
+Dialogue: 10,0:01:42.46,0:01:46.21,dialog,,0,0,0,,Tahun depan, serta dua tahun lagi.
+Dialogue: 10,0:01:46.21,0:01:49.76,dialog,,0,0,0,,Akan tiba saatnya bagi mereka\Nyang akan memberi sambutan di sini
+Dialogue: 10,0:01:49.76,0:01:52.72,dialog,,0,0,0,,untuk memahami maksud saya.
+Dialogue: 10,0:01:52.72,0:01:56.48,dialog,,0,0,0,,Terima kasih banyak atas\Ntiga tahun yang berharga ini.
+Dialogue: 10,0:01:57.71,0:02:01.36,dialog,,0,0,0,,Perwakilan lulusan, Horikita Manabu.
+Dialogue: 10,0:02:02.76,0:02:05.77,dialog,,0,0,0,,Kupu-kupu tak bisa menjadi burung♪
+Dialogue: 10,0:02:05.77,0:02:09.42,dialog,,0,0,0,,Ia kepakkan sayapnya yang hampir putus♪
+Dialogue: 10,0:02:09.42,0:02:12.63,dialog,,0,0,0,,Lidah terjulur menunggu saat yang tepat♪
+Dialogue: 10,0:02:12.63,0:02:19.40,dialog,,0,0,0,,Selamat datang di dunia yang penuh siasat♪
+Dialogue: 10,0:02:27.88,0:02:31.13,dialog,,0,0,0,,Awan berarak berselimutkan semangat juang♪
+Dialogue: 10,0:02:31.13,0:02:34.39,dialog,,0,0,0,,Simbol yang tercecer adalah sebuah anagram♪
+Dialogue: 10,0:02:34.39,0:02:39.56,dialog,,0,0,0,,Di antara rasa curiga dan cinta yang dalam♪
+Dialogue: 10,0:02:39.56,0:02:41.41,dialog,,0,0,0,,Siapakah penguasanya?♪
+Dialogue: 10,0:02:41.41,0:02:44.43,dialog,,0,0,0,,Deklarasi perang, maju ke depan\NStrategi yang cerdik♪
+Dialogue: 10,0:02:44.43,0:02:47.65,dialog,,0,0,0,,Permainan ketenangan dan pengecut\NAwal mula dari kehancuran♪
+Dialogue: 10,0:02:48.30,0:02:50.99,dialog,,0,0,0,,Pertunjukan boneka putih♪
+Dialogue: 10,0:02:50.99,0:02:53.92,dialog,,0,0,0,,Kehampaan tak terhenti,\Nbakat serbaguna yang menjengahkan♪
+Dialogue: 10,0:02:53.92,0:03:00.33,dialog,,0,0,0,,Apa kau pikir\Nitu akan jadi senjata yang berguna?♪
+Dialogue: 10,0:03:00.33,0:03:04.05,dialog,,0,0,0,,Langkah yang cemerlang,\Nselalu dalam kesepian♪
+Dialogue: 10,0:03:04.05,0:03:07.38,dialog,,0,0,0,,Menang atau kalah ditentukan prestasi♪
+Dialogue: 10,0:03:07.38,0:03:11.97,dialog,,0,0,0,,Saat manusia yang tak berkompeten melawan♪
+Dialogue: 10,0:03:11.97,0:03:13.80,dialog,,0,0,0,,Takdir akan berubah♪
+Dialogue: 10,0:03:13.80,0:03:17.38,dialog,,0,0,0,,Dengan membantah nilai dan logika♪
+Dialogue: 10,0:03:17.38,0:03:20.73,dialog,,0,0,0,,Melesat melampaui cahaya♪\N(Zugzwang Du-Ra-ta-ta)
+Dialogue: 10,0:03:20.73,0:03:22.06,dialog,,0,0,0,,Menarilah minor piece♪
+Dialogue: 10,0:03:22.06,0:03:23.94,dialog,,0,0,0,,(Zugzwang Ra-ta-ta-ta)
+Dialogue: 10,0:03:23.94,0:03:27.90,dialog,,0,0,0,,Di atas telapak tangan ini♪\N(Zugzwang Ra-ta-ta-ta)
+Dialogue: 10,0:03:27.90,0:03:31.63,dialog,,0,0,0,,Visi hitam putih merangkaklah ke depan♪
+Dialogue: 10,0:03:32.74,0:03:36.48,dialog,,0,0,0,,Sebelum upacara kelulusan besok,
+Dialogue: 10,0:03:36.48,0:03:40.36,dialog,,0,0,0,,aku akan memberi\Nrangkuman singkat caturwulan kali ini.
+Dialogue: 10,0:03:40.36,0:03:42.96,dialog,,0,0,0,,Pertama biar kupuji keberhasilan kalian
+Dialogue: 10,0:03:42.96,0:03:46.89,dialog,,0,0,0,,bertanding sengit dengan Kelas A\Ndi Ujian Istimewa terakhir.
+Dialogue: 10,0:03:47.37,0:03:53.38,dialog,,0,0,0,,Kalian sangat jauh berbeda dibandingkan\Nsetahun lalu saat baru masuk sekolah.
+Dialogue: 10,0:03:53.38,0:03:57.88,dialog,,0,0,0,,Namun, Bu, kami turun ke Kelas D lagi, lo.
+Dialogue: 10,0:03:57.88,0:04:01.39,dialog,,0,0,0,,Ujung-ujungnya balik dari awal lagi.
+Dialogue: 10,0:04:01.39,0:04:04.94,dialog,,0,0,0,,Padahal sudah susah payah naik ke Kelas C.
+Dialogue: 10,0:04:04.94,0:04:06.39,dialog,,0,0,0,,Benar sekali.
+Dialogue: 10,0:04:06.90,0:04:09.89,dialog,,0,0,0,,Memang benar kalian turun ke Kelas D,
+Dialogue: 10,0:04:09.89,0:04:13.90,dialog,,0,0,0,,tapi kalian sudah sangat jauh berkembang\Ndalam satu tahun ini.
+Dialogue: 10,0:04:13.90,0:04:19.91,dialog,,0,0,0,,Kalian berhasil mendapat perolehan\Njumlah poin kelas terbanyak dalam setahun.
+Dialogue: 10,0:04:19.91,0:04:23.55,dialog,,0,0,0,,Kalau dipuji sampai sebegitunya,\Nmalah bikin takut yang ada.
+Dialogue: 10,0:04:23.55,0:04:25.58,dialog,,0,0,0,,Ibu tidak menyembunyikan sesuatu, kan?!
+Dialogue: 10,0:04:25.58,0:04:27.17,dialog,,0,0,0,,Tidak ada.
+Dialogue: 10,0:04:27.17,0:04:31.17,dialog,,0,0,0,,Tetapi kelas lainnya juga berkembang.
+Dialogue: 10,0:04:33.17,0:04:37.11,dialog,,0,0,0,,Bisa tidaknya kalian sekali lagi\Nnaik ke kelas yang lebih tinggi,
+Dialogue: 10,0:04:37.11,0:04:42.18,dialog,,0,0,0,,tergantung apa kalian bisa terus\Nberusaha keras tanpa henti setiap hari.
+Dialogue: 10,0:04:42.18,0:04:46.69,dialog,,0,0,0,,Walau hari ini kegiatan belajar ditiadakan\Nkarena akan ada pesta perpisahan,
+Dialogue: 10,0:04:46.69,0:04:51.47,dialog,,0,0,0,,tapi jangan lupa kalau hari ini\Nsekolah tetap berjalan seperti biasanya.
+Dialogue: 10,0:04:54.07,0:04:56.86,dialog,,0,0,0,,Sepertinya kalian kesulitan\Nsaat ujian terakhir.
+Dialogue: 10,0:04:56.86,0:05:01.62,dialog,,0,0,0,,Kesannya seperti mentah-mentah\Ntermakan rencana Ryuen.
+Dialogue: 10,0:05:01.62,0:05:04.74,dialog,,0,0,0,,Hasilnya Kelas B kalah telak.
+Dialogue: 10,0:05:04.74,0:05:08.88,dialog,,0,0,0,,Aku dengar banyak siswa yang\Nmendadak tidak enak badan.
+Dialogue: 10,0:05:08.88,0:05:10.12,dialog,,0,0,0,,Iya.
+Dialogue: 10,0:05:10.99,0:05:14.63,dialog,,0,0,0,,Tidak salah lagi itu jebakan Ryuen.
+Dialogue: 10,0:05:14.63,0:05:19.89,dialog,,0,0,0,,Tapi penyebab terbesarnya adalah\Naku yang sampai akhir tidak bisa
+Dialogue: 10,0:05:19.89,0:05:22.02,dialog,,0,0,0,,berpikir jernih sebagai komandan.
+Dialogue: 10,0:05:36.90,0:05:38.08,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:05:54.02,0:05:57.84,dialog,,0,0,0,,Kenapa tidak meminta banding ke sekolah?
+Dialogue: 10,0:05:58.50,0:06:01.84,dialog,,0,0,0,,Aku ingin menjadikan ini sebagai peringatan.
+Dialogue: 10,0:06:02.32,0:06:04.09,dialog,,0,0,0,,Apa maksudmu?
+Dialogue: 10,0:06:04.09,0:06:08.72,dialog,,0,0,0,,Kalau misalnya ini terjadi di saat genting\Ndua atau tiga tahun lagi,
+Dialogue: 10,0:06:08.72,0:06:11.85,dialog,,0,0,0,,aku tidak tahu akan terpojok\Nsampai mana nantinya.
+Dialogue: 10,0:06:11.85,0:06:15.10,dialog,,0,0,0,,Tetapi tidak masalah kalau sekarang.
+Dialogue: 10,0:06:17.36,0:06:18.61,dialog,,0,0,0,,Oh, begitu.
+Dialogue: 10,0:06:18.61,0:06:24.26,dialog,,0,0,0,,Berarti sebagai orang luar Kelas B,\Naku tidak perlu mengatakan apa-apa lagi.
+Dialogue: 10,0:06:24.26,0:06:27.87,dialog,,0,0,0,,Horikita dan teman-teman\Nkatanya bertanding sengit, ya?
+Dialogue: 10,0:06:27.87,0:06:30.59,dialog,,0,0,0,,Perlahan tapi pasti kalian makin kuat.
+Dialogue: 10,0:06:30.59,0:06:32.90,dialog,,0,0,0,,Kami jadi tidak bisa lengah lagi, deh.
+Dialogue: 10,0:06:32.90,0:06:35.00,dialog,,0,0,0,,Mengenai itu...
+Dialogue: 10,0:06:35.51,0:06:37.37,dialog,,0,0,0,,Langsung ke intinya saja,
+Dialogue: 10,0:06:37.37,0:06:41.51,dialog,,0,0,0,,aku ingin memutus hubungan\Nkerja sama kita mulai tahun ajaran depan.
+Dialogue: 10,0:06:41.98,0:06:46.26,dialog,,0,0,0,,Aku sudah mengira kamu\Nakan mengusulkan hal seperti itu.
+Dialogue: 10,0:06:46.26,0:06:51.93,dialog,,0,0,0,,Tapi mungkin kita masih bisa\Nmenjalin hubungan baik.
+Dialogue: 10,0:06:51.93,0:06:55.52,dialog,,0,0,0,,Misalnya saat perbedaan poin kelas kita
+Dialogue: 10,0:06:55.52,0:06:56.39,dialog,,0,0,0,,- Tidak perlu.\N- semakin dekat...
+Dialogue: 10,0:06:56.39,0:06:57.54,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:06:57.54,0:06:59.44,dialog,,0,0,0,,Mulai tahun ajaran depan,
+Dialogue: 10,0:06:59.44,0:07:03.78,dialog,,0,0,0,,aku akan menargetkan untuk\Njadi lebih baik dari Kelas B.
+Dialogue: 10,0:07:05.77,0:07:12.29,dialog,,0,0,0,,Lalu aku juga bermaksud untuk mengumpulkan\Npoin yang cukup untuk menyalip Kelas A.
+Dialogue: 10,0:07:14.11,0:07:16.04,dialog,,0,0,0,,Kamu sudah serius, ya?
+Dialogue: 10,0:07:16.04,0:07:18.76,dialog,,0,0,0,,Aku berterima kasih pada Ichinose
+Dialogue: 10,0:07:18.76,0:07:22.79,dialog,,0,0,0,,karena sudah mau mengajak kami\Nyang terpuruk ini untuk bekerja sama.
+Dialogue: 10,0:07:24.65,0:07:28.57,dialog,,0,0,0,,Mulai kelas dua nanti,\Nkita akan serius jadi musuh, ya.
+Dialogue: 10,0:07:28.57,0:07:31.06,dialog,,0,0,0,,Kelas B juga akan maju dengan sekuat tenaga.
+Dialogue: 10,0:07:31.06,0:07:32.45,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:07:44.06,0:07:46.42,dialog,,0,0,0,,Kamu akan datang ke pesta perpisahan?
+Dialogue: 10,0:07:46.42,0:07:50.16,dialog,,0,0,0,,Kalau kamu bertanya apakah\Naku akan menemui kakakku atau tidak,
+Dialogue: 10,0:07:50.16,0:07:51.83,dialog,,0,0,0,,maka jawabanku tidak.
+Dialogue: 10,0:07:51.83,0:07:54.84,dialog,,0,0,0,,Kukira kamu sudah bisa bicara dengannya.
+Dialogue: 10,0:07:54.84,0:07:57.46,dialog,,0,0,0,,Tidak ada hubungannya denganmu, kan?
+Dialogue: 10,0:08:00.24,0:08:02.59,dialog,,0,0,0,,Aku akan pergi menemuinya.
+Dialogue: 10,0:08:02.59,0:08:03.72,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:08:03.72,0:08:06.31,dialog,,0,0,0,,Apa ada masalah?
+Dialogue: 10,0:08:06.31,0:08:07.93,dialog,,0,0,0,,Tidak.
+Dialogue: 10,0:08:07.93,0:08:10.61,dialog,,0,0,0,,Kamu bebas kalau mau bertemu dengan kakak.
+Dialogue: 10,0:08:15.60,0:08:20.67,dialog,,0,0,0,,Sebelum itu aku harus melakukan sesuatu\Nyang harus kulakukan dulu.
+Dialogue: 10,0:08:23.15,0:08:27.21,dialog,,0,0,0,,Sekarang aku sedang diberhentikan\Nkarena menerima tuduhan penipuan.
+Dialogue: 10,0:08:27.21,0:08:30.86,dialog,,0,0,0,,Sepertinya aku tidak bisa menghentikan\NKepala Yayasan Sementara Tsukishiro.
+Dialogue: 10,0:08:30.86,0:08:33.95,dialog,,0,0,0,,Jika bergerak sesuai strategi lawan,
+Dialogue: 10,0:08:33.95,0:08:39.13,dialog,,0,0,0,,bisa jadi keributan yang ada\Nmalah menyebar ke seluruh sekolah.
+Dialogue: 10,0:08:39.92,0:08:44.34,dialog,,0,0,0,,Apa maksudmu kamu butuh pendukung\Nyang bisa melawannya?
+Dialogue: 10,0:08:44.34,0:08:49.13,dialog,,0,0,0,,Kalau untuk itu menurutku\NPak Mashima adalah orang yang cocok.
+Dialogue: 10,0:08:49.13,0:08:52.69,dialog,,0,0,0,,Ada banyak kamera pengawas di dalam sekolah.
+Dialogue: 10,0:08:52.69,0:08:56.07,dialog,,0,0,0,,Biar aku yang mengatur pertemuan kalian.
+Dialogue: 10,0:08:56.64,0:08:58.79,dialog,,0,0,0,,Terima kasih banyak.
+Dialogue: 10,0:08:58.79,0:08:59.84,dialog,,0,0,0,,Saya mohon pamit.
+Dialogue: 10,0:08:59.84,0:09:03.21,dialog,,0,0,0,,Terakhir apa boleh aku tanya sesuatu?
+Dialogue: 10,0:09:03.21,0:09:04.66,dialog,,0,0,0,,Iya?
+Dialogue: 10,0:09:05.56,0:09:10.17,dialog,,0,0,0,,Kamu masuk ke sekolah ini\Ndengan memimpikan kehidupan normal.
+Dialogue: 10,0:09:10.17,0:09:14.36,dialog,,0,0,0,,Apa kamu sudah memikirkan apa\Nyang mau kau lakukan setelah lulus?
+Dialogue: 10,0:09:14.36,0:09:17.16,dialog,,0,0,0,,Takdir saya sudah ditentukan.
+Dialogue: 10,0:09:17.77,0:09:20.70,dialog,,0,0,0,,Setelah lulus saya akan kembali\Nke tempat asal saya
+Dialogue: 10,0:09:20.70,0:09:26.17,dialog,,0,0,0,,dan di sana saya pasti akan\Nmenempuh jalan sebagai instruktur.
+Dialogue: 10,0:09:26.17,0:09:31.93,dialog,,0,0,0,,Kamu sekarang ada di sini setelah\Nsepenuh hati menerima takdirmu, ya.
+Dialogue: 10,0:09:31.93,0:09:37.18,dialog,,0,0,0,,Oleh karena itu saya berniat untuk\Nmelindungi tiga tahun waktu saya di sini.
+Dialogue: 10,0:09:38.66,0:09:41.56,dialog,,0,0,0,,Kudoakan semoga sekolah ini
+Dialogue: 10,0:09:41.56,0:09:46.85,dialog,,0,0,0,,bisa menjadi kenangan indah yang\Ntidak akan terlupakan seumur hidupmu.
+Dialogue: 10,0:09:55.90,0:09:57.62,dialog,,0,0,0,,Permisi.
+Dialogue: 10,0:10:07.12,0:10:10.42,dialog,,0,0,0,,Setelah ada pemberitahuan\Ndari Kepala Yayasan Sakayanagi,
+Dialogue: 10,0:10:10.42,0:10:12.63,dialog,,0,0,0,,sekarang pertemuan rahasia\Nsebelum pesta perpisahan.
+Dialogue: 10,0:10:12.63,0:10:15.39,dialog,,0,0,0,,Ini pasti masalah yang sangat besar.
+Dialogue: 10,0:10:15.39,0:10:18.65,dialog,,0,0,0,,Berani juga kamu melakukan\Nhal berisiko seperti ini.
+Dialogue: 10,0:10:18.65,0:10:22.27,dialog,,0,0,0,,Bukankah kamu ingin\Nmenjalani hidup yang damai?
+Dialogue: 10,0:10:22.27,0:10:27.05,dialog,,0,0,0,,Saya punya pembicaraan penting mengenai\NKepala Yayasan Sementara Tsukishiro.
+Dialogue: 10,0:10:27.05,0:10:29.40,dialog,,0,0,0,,Apa yang ingin kamu katakan?
+Dialogue: 10,0:10:29.40,0:10:35.40,dialog,,0,0,0,,Pemberhentian Kepala Yayasan Sakayanagi\Ndan hasil Ujian Istimewa terakhir,
+Dialogue: 10,0:10:35.40,0:10:41.29,dialog,,0,0,0,,apa jadinya kalau semua itu sudah diatur\Noleh Kepala Yayasan Sementara Tsukishiro?
+Dialogue: 10,0:10:52.05,0:10:55.55,dialog,,0,0,0,,Aku masih belum sepenuhnya percaya.
+Dialogue: 10,0:10:55.55,0:10:59.55,dialog,,0,0,0,,Tapi jika memang begitu adanya,\Nmaka tidak bisa dibiarkan.
+Dialogue: 10,0:10:59.55,0:11:04.42,dialog,,0,0,0,,Tapi bukankah tadi pagi Pak Mashima\Nbaru saja mendapat pemotongan gaji
+Dialogue: 10,0:11:04.42,0:11:07.34,dialog,,0,0,0,,karena melanggar\Naturan Ujian Istimewa terakhir?
+Dialogue: 10,0:11:07.34,0:11:09.38,dialog,,0,0,0,,Potong gaji karena melanggar aturan?
+Dialogue: 10,0:11:09.38,0:11:12.45,dialog,,0,0,0,,Saat pertandingan Judo\Nantara Kelas B dan Kelas D.
+Dialogue: 10,0:11:12.45,0:11:16.95,dialog,,0,0,0,,Siswa yang dipilih oleh Kelas D\Nadalah Yamada Albert.
+Dialogue: 10,0:11:16.95,0:11:18.51,dialog,,0,0,0,,Begitu, ya.
+Dialogue: 10,0:11:18.51,0:11:23.21,dialog,,0,0,0,,Kalau dilanjutkan seperti itu,\Ntentu akan jadi kecelakaan yang parah.
+Dialogue: 10,0:11:23.21,0:11:27.97,dialog,,0,0,0,,Oleh karena itu Pak Mashima memutuskan\Nkalau mereka kalah tanpa bertanding.
+Dialogue: 10,0:11:27.97,0:11:31.50,dialog,,0,0,0,,Dan Kepala Yayasan Sementara\Nsepertinya tidak menyukai itu.
+Dialogue: 10,0:11:31.50,0:11:35.59,dialog,,0,0,0,,Guru tidak diizinkan\Nmengambil keputusan, ya.
+Dialogue: 10,0:11:35.59,0:11:39.32,dialog,,0,0,0,,Jika menurutku akan membahayakan siswa,\Ntentu akan kuhentikan.
+Dialogue: 10,0:11:39.32,0:11:41.52,dialog,,0,0,0,,Jika ada yang melenceng harus diluruskan.
+Dialogue: 10,0:11:41.52,0:11:45.60,dialog,,0,0,0,,Apa jadinya kalau guru tidak mengikuti\Napa yang mereka ajarkan pada murid?!
+Dialogue: 10,0:11:46.26,0:11:48.61,dialog,,0,0,0,,Tidak bisa kuhentikan, ya.
+Dialogue: 10,0:11:49.15,0:11:54.74,dialog,,0,0,0,,Jika Pak Mashima sudah setuju,\Naku juga akan ikut membantu.
+Dialogue: 10,0:11:54.74,0:11:58.11,dialog,,0,0,0,,Jadi negosiasi ini sudah disepakati, ya.
+Dialogue: 10,0:11:58.11,0:12:03.37,dialog,,0,0,0,,Untuk saat ini aku bermaksud untuk\Nberpihak pada Ayanokoji.
+Dialogue: 10,0:12:05.37,0:12:10.38,dialog,,0,0,0,,Tentu hanya sampai\NKepala Yayasan Sementara bisa disingkirkan.
+Dialogue: 10,0:12:10.38,0:12:14.00,dialog,,0,0,0,,Kalau malah menjadi halangan bagi Kelas A,
+Dialogue: 10,0:12:14.00,0:12:17.21,dialog,,0,0,0,,aku tidak akan segan\Nmenghancurkanmu kapan saja.
+Dialogue: 10,0:12:17.21,0:12:18.62,dialog,,0,0,0,,Begitu, ya.
+Dialogue: 10,0:12:18.62,0:12:21.26,dialog,,0,0,0,,Pesta perpisahannya akan segera dimulai.
+Dialogue: 10,0:12:21.26,0:12:24.09,dialog,,0,0,0,,Kalian berdua yang keluar lebih dulu.
+Dialogue: 10,0:12:24.09,0:12:27.35,dialog,,0,0,0,,Nanti kami akan bergantian\Nmeninggalkan ruangan ini.
+Dialogue: 10,0:12:31.27,0:12:33.00,dialog,,0,0,0,,Dasar.
+Dialogue: 10,0:12:33.00,0:12:36.03,dialog,,0,0,0,,Sepertinya kita terlibat masalah yang rumit.
+Dialogue: 10,0:12:36.54,0:12:39.53,dialog,,0,0,0,,Apa dengan menyingkirkan\NKepala Yayasan Sementara Tsukishiro,
+Dialogue: 10,0:12:39.53,0:12:41.66,dialog,,0,0,0,,semuanya akan berakhir?
+Dialogue: 10,0:12:41.66,0:12:43.66,dialog,,0,0,0,,Apa maksudmu?
+Dialogue: 10,0:12:43.66,0:12:48.48,dialog,,0,0,0,,Tidak ada jaminan kalau setelahnya\Nakan dikirim suruhan yang lain, kan?
+Dialogue: 10,0:12:48.48,0:12:54.67,dialog,,0,0,0,,Kalau begitu jadinya, seluruh angkatan akan\Nkena cipratan dari masalah pribadi Ayanokoji.
+Dialogue: 10,0:12:54.67,0:12:59.67,dialog,,0,0,0,,Atau bisa saja malah membawa\Ndampak buruk bagi seluruh sekolah.
+Dialogue: 10,0:12:59.67,0:13:02.43,dialog,,0,0,0,,Tidak ada habisnya, ya.
+Dialogue: 10,0:13:02.43,0:13:07.37,dialog,,0,0,0,,Semoga saja firasatku tidak jadi kenyataan.
+Dialogue: 10,0:13:07.96,0:13:09.94,dialog,,0,0,0,,Benar juga.
+Dialogue: 10,0:13:24.99,0:13:27.16,dialog,,0,0,0,,Sudah kuduga kamu tetap datang.
+Dialogue: 10,0:13:27.70,0:13:29.71,dialog,,0,0,0,,Kenapa memangnya? Tidak boleh?
+Dialogue: 10,0:13:29.71,0:13:35.32,dialog,,0,0,0,,Aku hanya kepikiran kalau dirimu yang dulu\Ntidak akan mau datang.
+Dialogue: 10,0:13:35.32,0:13:36.94,dialog,,0,0,0,,Memangnya iya?
+Dialogue: 10,0:13:36.94,0:13:40.84,dialog,,0,0,0,,Diriku tetaplah diriku,\Ntidak ada yang berubah.
+Dialogue: 10,0:13:43.34,0:13:49.85,dialog,,0,0,0,,Meski tidak bisa lulus di Kelas A,\Nbisa lulus saja itu menyenangkan, ya.
+Dialogue: 10,0:13:49.85,0:13:52.93,dialog,,0,0,0,,Mungkin meski jalan pintas\Nmenuju mimpi mereka tidak terwujud,
+Dialogue: 10,0:13:52.93,0:13:56.48,dialog,,0,0,0,,mereka masih bisa membuka jalannya sendiri.
+Dialogue: 10,0:14:00.61,0:14:02.98,dialog,,0,0,0,,Temui saja dia.
+Dialogue: 10,0:14:02.98,0:14:05.88,dialog,,0,0,0,,Pakailah hak istimewamu sebagai adiknya.
+Dialogue: 10,0:14:05.88,0:14:07.92,dialog,,0,0,0,,Hei, tunggu...
+Dialogue: 10,0:14:10.81,0:14:15.45,dialog,,0,0,0,,Akan sangat aneh jika aku\Nmenghampiri kakak sekarang.
+Dialogue: 10,0:14:15.45,0:14:18.17,dialog,,0,0,0,,Tidak, justru malah akan mengganggu.
+Dialogue: 10,0:14:19.66,0:14:22.25,dialog,,0,0,0,,Bukan berarti aku takut.
+Dialogue: 10,0:14:22.25,0:14:27.58,dialog,,0,0,0,,Aku datang ke sini untuk melihat\Ntiga tahun yang telah dilewati kakak.
+Dialogue: 10,0:14:30.00,0:14:31.36,dialog,,0,0,0,,Aku mau pulang.
+Dialogue: 10,0:14:31.36,0:14:33.89,dialog,,0,0,0,,Apa yang perlu kulakukan sudah selesai.
+Dialogue: 10,0:14:33.89,0:14:35.77,dialog,,0,0,0,,Kamu bagaimana?
+Dialogue: 10,0:14:35.77,0:14:38.52,dialog,,0,0,0,,Aku akan tetap di sini sebentar lagi.
+Dialogue: 10,0:14:38.52,0:14:40.84,dialog,,0,0,0,,Oh, sampai jumpa kalau begitu.
+Dialogue: 10,0:14:54.28,0:14:56.79,dialog,,0,0,0,,Kau menungguku, ya?
+Dialogue: 10,0:14:56.79,0:15:02.54,dialog,,0,0,0,,Aku hanya kepikiran kalau ini akan jadi\Nkesempatan terakhir untuk bicara denganmu.
+Dialogue: 10,0:15:03.57,0:15:06.30,dialog,,0,0,0,,Suzune sudah pulang duluan, ya.
+Dialogue: 10,0:15:06.30,0:15:11.28,dialog,,0,0,0,,Saat ini dia ingin melihat apa yang telah\Nkau lalui selama tiga tahun.
+Dialogue: 10,0:15:12.13,0:15:13.87,dialog,,0,0,0,,Maaf, ya.
+Dialogue: 10,0:15:13.87,0:15:19.44,dialog,,0,0,0,,Mungkin sebaiknya aku lebih banyak\Nbertindak dalam kasus OSIS.
+Dialogue: 10,0:15:19.44,0:15:21.40,dialog,,0,0,0,,Aku punya permintaan untukmu.
+Dialogue: 10,0:15:21.40,0:15:22.27,dialog,,0,0,0,,Hm?
+Dialogue: 10,0:15:22.27,0:15:25.32,dialog,,0,0,0,,Aku akan meninggalkan sekolah di tanggal 31.
+Dialogue: 10,0:15:25.32,0:15:29.70,dialog,,0,0,0,,Tolong sampaikan pada Suzune untuk\Nmenungguku di siang harinya di depan gerbang.
+Dialogue: 10,0:15:29.70,0:15:32.88,dialog,,0,0,0,,Bukankah kau sebaiknya\Nmenyampaikannya sendiri?
+Dialogue: 10,0:15:32.88,0:15:35.71,dialog,,0,0,0,,Aku ingin kamu yang\Nmenyampaikannya dengan benar.
+Dialogue: 10,0:15:35.71,0:15:39.46,dialog,,0,0,0,,Karena ada kemungkinan\Ndirinya tidak mau jujur.
+Dialogue: 10,0:16:11.82,0:16:16.24,dialog,,0,0,0,,Ini adalah hari terakhir\Nkakak ada di sekolah.
+Dialogue: 10,0:16:17.26,0:16:23.00,dialog,,0,0,0,,Dalam satu tahun ini aku gagal menunjukkan\Nperkembangan diriku padanya.
+Dialogue: 10,0:16:24.49,0:16:27.18,dialog,,0,0,0,,Apa yakin mau berpisah seperti ini?
+Dialogue: 10,0:16:28.54,0:16:34.92,dialog,,0,0,0,,Diriku yang sekarang hanyalah seorang\Nadik bodoh yang hanya mengejar kakaknya.
+Dialogue: 10,0:16:36.01,0:16:37.72,dialog,,0,0,0,,Hanyalah tiruan.
+Dialogue: 10,0:16:38.16,0:16:40.16,dialog,,0,0,0,,Aku hanyalah seorang tiruan.
+Dialogue: 10,0:16:41.06,0:16:46.02,dialog,,0,0,0,,Yang sebenarnya ingin kuperlihatkan\Npada kakak adalah...
+Dialogue: 10,0:16:56.15,0:16:58.97,dialog,,0,0,0,,Terima kasih, tiruan.
+Dialogue: 10,0:16:58.97,0:17:00.16,dialog,,0,0,0,,Lalu...
+Dialogue: 10,0:17:01.12,0:17:05.00,dialog,,0,0,0,,diriku yang sebenarnya.
+Dialogue: 10,0:17:36.44,0:17:39.19,dialog,,0,0,0,,Sayangnya adikmu belum datang.
+Dialogue: 10,0:17:39.19,0:17:41.20,dialog,,0,0,0,,Begitu, ya.
+Dialogue: 10,0:17:43.21,0:17:49.33,dialog,,0,0,0,,Ayanokoji, kenapa kau hidup dengan\Nmenyembunyikan bakatmu?
+Dialogue: 10,0:17:49.33,0:17:53.59,dialog,,0,0,0,,Mungkin karena aku\Nhanya tidak ingin mencolok.
+Dialogue: 10,0:17:54.10,0:17:57.89,dialog,,0,0,0,,Apa benar ada gunanya bagi dirimu untuk\Nmeneruskan kehidupan sekolahmu
+Dialogue: 10,0:17:57.89,0:18:00.23,dialog,,0,0,0,,di balik layar seperti ini?
+Dialogue: 10,0:18:02.23,0:18:06.79,dialog,,0,0,0,,Bukankah dirimu datang ke sekolah ini\Nuntuk meninggalkan sesuatu?
+Dialogue: 10,0:18:06.79,0:18:08.97,dialog,,0,0,0,,Meninggalkan sesuatu...
+Dialogue: 10,0:18:09.41,0:18:13.70,dialog,,0,0,0,,Itu adalah sesuatu yang hanya bisa dilakukan\Noleh orang yang bersinar sepertimu.
+Dialogue: 10,0:18:13.70,0:18:17.99,dialog,,0,0,0,,Jika kau tidak bisa meninggalkan\Nsesuatu untuk sekolah,
+Dialogue: 10,0:18:17.99,0:18:20.49,dialog,,0,0,0,,tinggalkan saja pada para siswa.
+Dialogue: 10,0:18:22.24,0:18:27.50,dialog,,0,0,0,,Para siswa yang terngiang akan memori\Ntentang siswa bernama Ayanokoji Kiyotaka,
+Dialogue: 10,0:18:27.50,0:18:30.10,dialog,,0,0,0,,tentu tidak akan melupakannya seumur hidup.
+Dialogue: 10,0:18:30.75,0:18:34.49,dialog,,0,0,0,,Aku berterima kasih padamu perkara adikku.
+Dialogue: 10,0:18:34.49,0:18:39.45,dialog,,0,0,0,,Tetapi aku paham kalau kau bukanlah pria\Nyang akan berhenti di situ saja.
+Dialogue: 10,0:18:39.45,0:18:44.52,dialog,,0,0,0,,Oleh karena itu jangan buat aku kecewa.
+Dialogue: 10,0:18:46.45,0:18:48.77,dialog,,0,0,0,,Akan kupikirkan baik-baik.
+Dialogue: 10,0:18:48.77,0:18:50.26,dialog,,0,0,0,,Begitu saja cukup.
+Dialogue: 10,0:18:50.26,0:18:53.21,dialog,,0,0,0,,Dirimu sendiri yang akan menemukan jawabannya.
+Dialogue: 10,0:18:54.26,0:18:56.53,dialog,,0,0,0,,Sepertinya sudah saatnya aku pergi.
+Dialogue: 10,0:18:56.53,0:19:00.28,dialog,,0,0,0,,Maaf, ya.\NAku sudah merepotkanmu sampai akhir.
+Dialogue: 10,0:19:00.28,0:19:04.29,dialog,,0,0,0,,Bukankah sebaiknya kamu\Nmenghubungi adikmu sekali saja?
+Dialogue: 10,0:19:04.29,0:19:10.30,dialog,,0,0,0,,Tidak usah, perasaan sesaatku mungkin saja\Nbisa mengganggu perkembangan adikku nanti.
+Dialogue: 10,0:19:10.30,0:19:15.66,dialog,,0,0,0,,Mungkin ini permintaan sepihakku,\Ntapi kuserahkan Suzune padamu.
+Dialogue: 10,0:19:22.02,0:19:24.87,dialog,,0,0,0,,Sampai jumpa lagi, Ayanokoji.
+Dialogue: 10,0:19:35.86,0:19:38.16,dialog,,0,0,0,,Kakak!
+Dialogue: 10,0:19:45.30,0:19:48.49,dialog,,0,0,0,,Maaf sudah terlambat.
+Dialogue: 10,0:19:50.56,0:19:52.53,dialog,,0,0,0,,Sepertinya kamu sudah berubah.
+Dialogue: 10,0:19:58.72,0:20:03.47,dialog,,0,0,0,,Ah, tidak, kamu kembali\Nke dirimu yang dulu, ya, Suzune.
+Dialogue: 10,0:20:03.47,0:20:04.88,dialog,,0,0,0,,Satu tahun...
+Dialogue: 10,0:20:04.88,0:20:08.74,dialog,,0,0,0,,Tidak, maaf sudah memakan\Nwaktu bertahun-tahun.
+Dialogue: 10,0:20:13.86,0:20:20.58,dialog,,0,0,0,,Mulai sekarang aku mencoba berjalan\Nmaju sendiri demi teman sekelasku.
+Dialogue: 10,0:20:20.58,0:20:22.12,dialog,,0,0,0,,Hm?
+Dialogue: 10,0:20:22.12,0:20:25.59,dialog,,0,0,0,,Lalu demi menemukan jalanku sendiri,
+Dialogue: 10,0:20:25.59,0:20:28.75,dialog,,0,0,0,,aku akan belajar bersama\Nteman-temanku di sekolah ini.
+Dialogue: 10,0:20:28.75,0:20:33.50,dialog,,0,0,0,,Akhirnya kamu bisa sepenuhnya kembali\Nke dirimu yang dulu, ya.
+Dialogue: 10,0:20:36.32,0:20:40.79,dialog,,0,0,0,,Apa kamu tahu alasan terbesarku\Nmenjauh dari dirimu?
+Dialogue: 10,0:20:40.79,0:20:41.98,dialog,,0,0,0,,Tidak.
+Dialogue: 10,0:20:41.98,0:20:45.18,dialog,,0,0,0,,Dirimu terpaku dengan bayang-bayangku.
+Dialogue: 10,0:20:45.18,0:20:48.48,dialog,,0,0,0,,Dan aku sangat tidak bisa memaafkan itu.
+Dialogue: 10,0:20:49.80,0:20:53.10,dialog,,0,0,0,,Tetapi sekarang kamu\Nsudah lepas dari masalah itu.
+Dialogue: 10,0:20:53.10,0:20:55.36,dialog,,0,0,0,,Sekarang aku sudah yakin akan hal itu.
+Dialogue: 10,0:20:56.98,0:21:01.12,dialog,,0,0,0,,Jadilah kuat ke orang lain\Ndan bersikaplah lembut pada mereka.
+Dialogue: 10,0:21:01.12,0:21:02.11,dialog,,0,0,0,,Baik.
+Dialogue: 10,0:21:02.11,0:21:05.75,dialog,,0,0,0,,Aku juga harus minta maaf akan sesuatu.
+Dialogue: 10,0:21:07.33,0:21:11.63,dialog,,0,0,0,,Aku berbohong saat dulu bilang\Nkalau aku suka rambut panjang.
+Dialogue: 10,0:21:11.63,0:21:12.75,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:21:12.75,0:21:16.75,dialog,,0,0,0,,Aku ingin tahu apakah kamu\Nyang menyukai rambut pendek
+Dialogue: 10,0:21:16.75,0:21:20.13,dialog,,0,0,0,,akan menerimanya atau tidak,\Njadinya aku berbohong.
+Dialogue: 10,0:21:21.56,0:21:22.83,dialog,,0,0,0,,Maafkan aku.
+Dialogue: 10,0:21:28.62,0:21:30.38,dialog,,0,0,0,,Aku maafkan.
+Dialogue: 10,0:21:30.38,0:21:36.03,dialog,,0,0,0,,Aku yakin saat ini ada berkat kebohongan itu.
+Dialogue: 10,0:21:36.03,0:21:37.30,dialog,,0,0,0,,Suzune.
+Dialogue: 10,0:21:37.82,0:21:41.03,dialog,,0,0,0,,Aku sangat menyayangimu.
+Dialogue: 10,0:21:42.07,0:21:43.53,dialog,,0,0,0,,Kakak.
+Dialogue: 10,0:21:44.28,0:21:48.77,dialog,,0,0,0,,Dua tahun lagi,\Naku akan menunggumu di gerbang depan.
+Dialogue: 10,0:21:49.66,0:21:52.29,dialog,,0,0,0,,Perlihatkan dirimu\Nyang sudah berkembang padaku.
+Dialogue: 10,0:21:52.29,0:21:53.58,dialog,,0,0,0,,Baik.
+Dialogue: 10,0:21:53.58,0:21:58.42,dialog,,0,0,0,,Aku akan berjuang sampai akhir\Ndengan sekuat tenaga.
+Dialogue: 10,0:21:58.93,0:22:00.30,dialog,,0,0,0,,Sampai jumpa lagi.
+Dialogue: 10,0:22:00.30,0:22:01.65,dialog,,0,0,0,,Iya.
+Dialogue: 10,0:22:10.44,0:22:13.03,dialog,,0,0,0,,Dalam sekejap, kupu-kupu itu terbang♪
+Dialogue: 10,0:22:13.03,0:22:16.15,dialog,,0,0,0,,Awan debu melayang ke angkasa♪
+Dialogue: 10,0:22:16.15,0:22:22.53,dialog,,0,0,0,,Meski cakrawala ada nan jauh di sana,\Nkumasih mengaguminya♪
+Dialogue: 10,0:22:22.53,0:22:25.62,dialog,,0,0,0,,Bintang takkan jatuh meski kutatap♪
+Dialogue: 10,0:22:25.62,0:22:33.00,dialog,,0,0,0,,Lantas bagaimana cara meraihnya\Ndari tempatku berada♪
+Dialogue: 10,0:22:44.22,0:22:47.35,dialog,,0,0,0,,Seraya kedalaman laut memudar♪
+Dialogue: 10,0:22:47.35,0:22:49.94,dialog,,0,0,0,,Kesetaraan menjelma menjadi jebakan♪
+Dialogue: 10,0:22:49.94,0:22:56.03,dialog,,0,0,0,,Layaknya jarum jatuh ke dalam kamar♪
+Dialogue: 10,0:22:56.03,0:22:59.49,dialog,,0,0,0,,Seakan tak sabar menunggu\Nfajar menyingsing♪
+Dialogue: 10,0:22:59.49,0:23:02.57,dialog,,0,0,0,,Menghasilkan sebuah entropi♪
+Dialogue: 10,0:23:02.57,0:23:05.66,dialog,,0,0,0,,Di dalam sangkar yang\Nmembatasi kebebasan♪
+Dialogue: 10,0:23:05.66,0:23:11.79,dialog,,0,0,0,,Akankah dirimu tetap\Nmemilih hidup terkekang♪
+Dialogue: 10,0:23:11.79,0:23:17.84,dialog,,0,0,0,,Coba raih cahaya itu\Nselangkah demi selangkah♪
+Dialogue: 10,0:23:17.84,0:23:23.85,dialog,,0,0,0,,Jangan takut perubahan,\Nmari berevolusi♪
+Dialogue: 10,0:23:23.93,0:23:30.02,dialog,,0,0,0,,Teruslah bangkit karena\Nlangit cerah terus menantimu♪
+Dialogue: 10,0:23:30.02,0:23:40.02,dialog,,0,0,0,,Kita sedang mengitari\Nruangan bernama bumi♪
+Dialogue: 10,0:00:36.52,0:00:40.80,dialog - atas,,0,0,0,,Tiga tahun lalu kami masuk\Nke SMA Pendidikan Metropolitan Termujur,
+Dialogue: 10,0:00:40.80,0:00:44.28,dialog - atas,,0,0,0,,masih teringat dengan jelas janji\Nuntuk membuat
+Comment: 0,0:00:02.00,0:00:12.01,judul,,0,0,0,,{\fad(1250,0)\an1\pos(640,552)}Jangan ubah dunia demi hasratmu, tapi ubahlah dirimu dahulu
+Comment: 0,0:00:05.73,0:00:12.00,judul,,0,0,0,,{\fad(1250,0)\an3\pos(3450.666,1104)}René Descartes dalam Diskursus & Metode
+Comment: 0,0:13:10.58,0:13:14.94,judul,,0,0,0,,{\fad(2000,0)\an1\c&H000002&\b1\pos(330,532)}Classroom of the Elite
+Comment: 0,0:00:15.49,0:00:18.37,tanda,,0,0,0,,{\an5\c&H736A65&\frz2.88\move(1569.142,790.858,1559.542,611.658,25,2862)}Upacara\NKelulusan
+Comment: 0,0:05:19.89,0:05:21.64,tanda,,0,0,0,,{\an5\fax0.25\blur1\bord0\frz348.1\pos(2208,110.4)}Sedang Diundi
+Comment: 0,0:05:21.64,0:05:22.88,tanda,,0,0,0,,{\an5\fax0.25\blur1\bord0\frz348.1\pos(2182.4,104)}Pertandingan Keenam
+Comment: 0,0:05:21.64,0:05:22.88,tanda,,0,0,0,,{\an5\fax0.15\fs160\blur1\bord10\3c&HFFFFFF&\c&HFFFFFF&\1a&HFF&\pos(2120,640.8)\frz351.6}Judo
+Comment: 0,0:05:27.64,0:05:29.89,tanda,,0,0,0,,{\an8\bord8\blur2\fs200\pos(1852.8,6)\c&H503729&\3c&HFFFFFF&}Kontestan Judo Kelas {\c&H96E778&}D
+Comment: 0,0:05:27.64,0:05:28.36,tanda,,0,0,0,,{\an5\blur1\fs140\c&HFFFFFB&\3c&HFFFFFF&\pos(1939.2,707.2)}Sedang Memilih
+Comment: 0,0:05:28.94,0:05:29.89,tanda,,0,0,0,,{\fad(200,0)\an5\blur1\bord4\fs140\c&H72634E&\3c&HFFFFFF&\pos(2396.8,800)}Yamada Albert
+Comment: 0,0:05:29.89,0:05:31.90,tanda,,0,0,0,,{\an5\fax-0.2\pos(2438.4,1980.8)\frz157.7}Silakan Pilih Kandidat
+Comment: 0,0:05:34.90,0:05:36.89,tanda,,0,0,0,,{\an8\bord8\fax0.2\blur2\fs140\c&H503729&\3c&HFFFFFF&\frz349.3\pos(2796.8,112)}Kontestan Judo Kelas {\c&HEA8C60&}B
+Comment: 0,0:05:34.90,0:05:35.54,tanda,,0,0,0,,{\an5\fax0.2\blur1\fs140\c&HFFFFFB&\3c&HFFFFFF&\frz348.7\pos(2201.6,608)}Sedang Memilih
+Comment: 0,0:05:35.65,0:05:36.90,tanda,,0,0,0,,{\an5\fax0.2\fs200\blur1\c&H7C4EE4&\3c&HFFFFFF&\frz348.4\pos(2144,364.8)}Menyerah

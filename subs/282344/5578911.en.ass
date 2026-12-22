@@ -1,0 +1,455 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:26.38,0:00:30.42,6-normal,,0,0,0,,{\frz0\fs65\b1\bord3\c&H26457E&\3c&HDFEDF3&\move(1090.222,260.444,1108.111,226.667,21,4025)}Results of Expedition
+Dialogue: 0,0:01:05.42,0:01:16.09,5-normal,,0,0,0,,{\move(960,118.86,957.71,240,30,5369)\fs100\b1\bord4\c&HFFFFFF&\3c&HF7EF34&\fad(1108,0)}The World's Strongest {\3c&HE200EE&}Rearguard:
+Dialogue: 0,0:01:05.42,0:01:16.09,5-normal,,0,0,0,,{\move(955.43,799.86,956.57,735.86,23,5362)\fs70\bord4\b1\3c&HE200EE&\fad(1108,0)\c&HFFFFFF&}Labyrinth Country's Novice {\3c&HF7EF34&}Seeker
+Dialogue: 0,0:02:23.99,0:02:29.00,5-normal,,0,0,0,,{\pos(960,665)\fs90\b1\bord3\c&H4C4440&\3c&HFFFFFF&}The Hope of Demi-Humans
+Dialogue: 0,0:03:45.83,0:03:47.71,4-normal,,0,0,0,,{\frz0\fs70\b1\bord3\c&H2D4887&\3c&HE7F1F5&\pos(1077.762,329.365)}Current Situation\NShion has been added to Alihito's party.
+Dialogue: 0,0:04:14.23,0:04:15.10,5-normal,,0,0,0,,{\pos(903,543)\fs100\b1\shad5\c&HF9D393&\3c&H878A63&\4c&H969F70&}Tail Counter
+Dialogue: 0,0:10:38.03,0:10:40.03,5-normal,,0,0,0,,{\pos(1435,200)\fad(0,360)\fs80\b1\bord4\c&HFDFAFC&\3c&HD7A715&}The World's Strongest {\3c&H7F00D1&}Rearguard:
+Dialogue: 0,0:10:38.03,0:10:40.03,5-normal,,0,0,0,,{\pos(1435,515)\fad(0,360)\bord4\fs65\b1\3c&H7F00D1&}Labyrinth Country's Novice {\3c&HD7A715&}Seeker
+Dialogue: 0,0:10:43.03,0:10:48.04,5-normal,,0,0,0,,{\pos(472,200)\fad(0,0)\fs80\b1\bord4\c&HFDFAFC&\3c&HD7A715&}The World's Strongest {\3c&H7F00D1&}Rearguard:
+Dialogue: 0,0:10:43.03,0:10:48.04,5-normal,,0,0,0,,{\pos(472,515)\fad(0,0)\fs65\b1\3c&H7F00D1&\bord4}Labyrinth Country's Novice {\3c&HD7A715&}Seeker
+Dialogue: 0,0:12:12.06,0:12:16.09,5-normal,,0,0,0,,{\an8\fs90\b1}Level 9, huh... That's pretty rare around here.
+Dialogue: 0,0:16:14.11,0:16:17.16,4-normal,,0,0,0,,{\fs75\an7\bord4\b1\c&H29427F&\3c&HDEEDF1&\pos(42,66)}Increased Drop Rate - Slightly increases\Nrare drop rate from enemies.
+Dialogue: 0,0:16:17.16,0:16:22.75,4-normal,,0,0,0,,{\fs75\an7\bord4\b1\c&H29427F&\3c&HDEEDF1&\pos(42,66)}Child of Luck - Slightly increases the\Nchance of finding a chest after battle.
+Dialogue: 0,0:16:22.75,0:16:28.42,4-normal,,0,0,0,,{\fs75\an7\bord4\b1\c&H29427F&\3c&HDEEDF1&\pos(42,66)}Available Skills: Dice Trick - Allows you\Nto roll a specific number on the dice.
+Dialogue: 0,0:16:28.42,0:16:34.05,4-normal,,0,0,0,,{\fs75\an7\bord4\b1\c&H29427F&\3c&HDEEDF1&\pos(42,66)}Russian Roulette Lv. 1 - Halves the HP\Nof any target hit, whether enemy or ally.
+Dialogue: 0,0:16:34.05,0:16:39.01,4-normal,,0,0,0,,{\fs75\an7\bord4\b1\c&H29427F&\3c&HDEEDF1&\pos(42,66)}Poker Face - Prevents others\Nfrom reading your emotions.
+Dialogue: 0,0:16:39.01,0:16:44.60,4-normal,,0,0,0,,{\fs75\an7\bord4\b1\c&H29427F&\3c&HDEEDF1&\pos(42,66)}Lucky Guess Lv.1 - Faintly senses\Nthe direction of good fortune.
+Dialogue: 0,0:16:44.60,0:16:50.32,4-normal,,0,0,0,,{\fs75\an7\bord4\b1\c&H29427F&\3c&HDEEDF1&\pos(42,66)}Coin Toss - Have an ally guess\Nwhether the coin will land heads or tails;\Nif they guess correctly, your luck increases.
+Dialogue: 0,0:16:50.32,0:16:54.11,4-normal,,0,0,0,,{\fs75\an7\bord4\b1\c&H29427F&\3c&HDEEDF1&\pos(42,66)}Remaining Skill Points: 2
+Dialogue: 0,0:17:00.08,0:17:09.54,4-normal,,0,0,0,,{\fs75\an7\bord4\b1\c&H29427F&\3c&HDEEDF1&\pos(42,66)}Auto-Hit, Purification, Exorcism Lv.1\NSpirit Detection Lv.1
+Dialogue: 0,0:17:09.54,0:17:17.14,4-normal,,0,0,0,,{\fs75\an7\bord4\b1\c&H29427F&\3c&HDEEDF1&\pos(42,66)}Available Skills: Archery Master - By shooting the bow according\Nto the principles of archery, damage is doubled.
+Dialogue: 0,0:17:17.14,0:17:23.06,4-normal,,0,0,0,,{\fs75\an7\bord4\b1\c&H29427F&\3c&HDEEDF1&\pos(42,66)}Exorcism Arrow - When using a bow,\Nimbues the arrow with Holy attributes.
+Dialogue: 0,0:17:23.06,0:17:27.48,4-normal,,0,0,0,,{\fs75\an7\bord4\b1\c&H29427F&\3c&HDEEDF1&\pos(42,66)}Cleansing - Imbues those who immerse themselves\Nin water alongside the user with Holy attributes.
+Dialogue: 0,0:17:27.48,0:17:32.23,4-normal,,0,0,0,,{\fs75\an7\bord4\b1\c&H29427F&\3c&HDEEDF1&\pos(42,66)}Medium - Allows the user to channel nearby spirits\Ninto themselves, enabling communication.
+Dialogue: 0,0:17:32.23,0:17:37.70,4-normal,,0,0,0,,{\fs75\an7\bord4\b1\c&H29427F&\3c&HDEEDF1&\pos(42,66)}Prayer - Slightly increases the entire party's action success rate.
+Dialogue: 0,0:17:37.70,0:17:41.62,4-normal,,0,0,0,,{\fs75\an7\bord4\b1\c&H29427F&\3c&HDEEDF1&\pos(42,66)}Salt Laying - Scatters salt within a designated area\Nto prevent monsters from approaching.
+Dialogue: 0,0:17:41.62,0:17:46.37,4-normal,,0,0,0,,{\fs75\an7\bord4\b1\c&H29427F&\3c&HDEEDF1&\pos(42,66)}Remaining Skill Points: 2
+Dialogue: 0,0:00:03.51,0:00:04.89,dialogue,,0,0,0,,Miss Louisa?
+Dialogue: 0,0:00:06.66,0:00:08.99,dialogue,,0,0,0,,Um, what do you think?
+Dialogue: 0,0:00:08.99,0:00:11.48,dialogue,,0,0,0,,M-My apologies.
+Dialogue: 0,0:00:11.48,0:00:12.95,dialogue,,0,0,0,,I can't believe I just…
+Dialogue: 0,0:00:13.27,0:00:19.42,dialogue,,0,0,0,,Your achievement was so incredible\Nthat I lost myself for a moment.
+Dialogue: 0,0:00:19.42,0:00:21.38,dialogue,,0,0,0,,Is that so?
+Dialogue: 0,0:00:21.38,0:00:24.57,dialogue,,0,0,0,,The results of your expedition are,\Nas expected.
+Dialogue: 0,0:00:24.58,0:00:26.38,dialogue,,0,0,0,,However, what's noteworthy this time
+Dialogue: 0,0:00:26.38,0:00:29.46,dialogue,,0,0,0,,is the discovery of and venture\Ninto the unexplored territory.
+Dialogue: 0,0:00:29.46,0:00:30.43,dialogue,,0,0,0,,Oh.
+Dialogue: 0,0:00:30.74,0:00:36.29,dialogue,,0,0,0,,Uncharted Territories are areas no one\Nfrom the guild has ever returned from.
+Dialogue: 0,0:00:36.38,0:00:40.30,dialogue,,0,0,0,,And there's your party, which returned safely.
+Dialogue: 0,0:00:41.55,0:00:44.19,dialogue,,0,0,0,,Therefore, based on this contribution,
+Dialogue: 0,0:00:44.19,0:00:48.07,dialogue,,0,0,0,,your party has now surpassed\Nthe others, Mr. Atobe.
+Dialogue: 0,0:00:48.07,0:00:51.24,dialogue,,0,0,0,,And taken first place\Nin the 8th District rankings.
+Dialogue: 0,0:00:51.24,0:00:53.00,dialogue,,0,0,0,,F-First place?!
+Dialogue: 0,0:00:54.34,0:00:59.99,dialogue,,0,0,0,,♪Slumbering in the labyrinth,\Na treasure that no one knows♪
+Dialogue: 0,0:00:59.99,0:01:05.32,dialogue,,0,0,0,,♪I want to find it with you,\NI have no hesitation at all♪
+Dialogue: 0,0:01:05.32,0:01:11.35,dialogue,,0,0,0,,♪Even down in the deep levels\Nyour voice reached me♪
+Dialogue: 0,0:01:11.35,0:01:16.07,dialogue,,0,0,0,,♪I've got your back now♪
+Dialogue: 0,0:01:19.90,0:01:23.37,dialogue,,0,0,0,,♪We are in this together♪
+Dialogue: 0,0:01:23.37,0:01:27.12,dialogue,,0,0,0,,♪Because we already have\None license in our hands♪
+Dialogue: 0,0:01:30.46,0:01:33.24,dialogue,,0,0,0,,♪If I rank up with you♪
+Dialogue: 0,0:01:33.24,0:01:35.83,dialogue,,0,0,0,,♪There is nothing to fear♪
+Dialogue: 0,0:01:35.83,0:01:38.50,dialogue,,0,0,0,,♪Matching our strides♪
+Dialogue: 0,0:01:38.50,0:01:41.48,dialogue,,0,0,0,,♪With our breathing in sync♪
+Dialogue: 0,0:01:41.48,0:01:46.72,dialogue,,0,0,0,,♪I've got your back now♪
+Dialogue: 0,0:01:46.72,0:01:49.26,dialogue,,0,0,0,,♪Entrusting my back to you♪
+Dialogue: 0,0:01:49.26,0:01:53.39,dialogue,,0,0,0,,♪A magic that no one knows♪
+Dialogue: 0,0:01:53.39,0:01:59.06,dialogue,,0,0,0,,♪Is now illuminating the one and only path♪
+Dialogue: 0,0:01:59.06,0:02:01.94,dialogue,,0,0,0,,♪Shall we go together?♪
+Dialogue: 0,0:02:01.94,0:02:07.02,dialogue,,0,0,0,,♪Slumbering in the labyrinth,\Na treasure that no one knows♪
+Dialogue: 0,0:02:07.02,0:02:12.49,dialogue,,0,0,0,,♪I want to find it with you,\NI have no hesitation at all♪
+Dialogue: 0,0:02:12.49,0:02:18.95,dialogue,,0,0,0,,♪Even down in the deep levels\Nyour voice reached me♪
+Dialogue: 0,0:02:18.95,0:02:23.98,dialogue,,0,0,0,,♪I've got your back now♪
+Dialogue: 0,0:02:30.98,0:02:32.84,dialogue,,0,0,0,,We're ranked first, huh?
+Dialogue: 0,0:02:33.11,0:02:35.42,dialogue,,0,0,0,,I'd like to stay out of trouble\Nas much as possible,
+Dialogue: 0,0:02:35.42,0:02:38.31,dialogue,,0,0,0,,and I don't want other seekers\Nfinding out about this.
+Dialogue: 0,0:02:41.39,0:02:42.70,dialogue,,0,0,0,,Ah, sorry.
+Dialogue: 0,0:02:42.70,0:02:45.28,dialogue,,0,0,0,,We've got to meet up with\NIgarashi and the others.
+Dialogue: 0,0:02:47.26,0:02:49.87,dialogue,,0,0,0,,Hey, hey, hey, you're the one\Nwho ran into me!
+Dialogue: 0,0:02:49.87,0:02:53.50,dialogue,,0,0,0,,The kids at Falma's place\Nand the Silver Hound…
+Dialogue: 0,0:02:53.94,0:02:56.57,dialogue,,0,0,0,,Did they get caught up\Nin some kind of trouble?
+Dialogue: 0,0:02:56.57,0:02:59.78,dialogue,,0,0,0,,Don't just stand there!\NSay something!
+Dialogue: 0,0:03:00.09,0:03:03.17,dialogue,,0,0,0,,How do you plan on making this up to me?
+Dialogue: 0,0:03:03.96,0:03:05.38,dialogue,,0,0,0,,What's wrong?
+Dialogue: 0,0:03:05.38,0:03:06.13,dialogue,,0,0,0,,Ah!
+Dialogue: 0,0:03:06.52,0:03:09.27,dialogue,,0,0,0,,These kids are actually\Nacquaintances of mine.
+Dialogue: 0,0:03:09.27,0:03:11.07,dialogue,,0,0,0,,Well, that's just perfect.
+Dialogue: 0,0:03:11.07,0:03:16.18,dialogue,,0,0,0,,That mutt bumped into me on purpose\Nand dirtied my precious leather shoes.
+Dialogue: 0,0:03:16.61,0:03:18.92,dialogue,,0,0,0,,You're gonna have\Nto compensate me for this.
+Dialogue: 0,0:03:18.92,0:03:22.14,dialogue,,0,0,0,,Ten gold coins,\Nand I'll let you off the hook.
+Dialogue: 0,0:03:22.37,0:03:26.10,dialogue,,0,0,0,,They were extorting people?\NThey're beyond redemption.
+Dialogue: 0,0:03:26.10,0:03:28.58,dialogue,,0,0,0,,S-Shion didn't bump into anyone.
+Dialogue: 0,0:03:28.58,0:03:32.23,dialogue,,0,0,0,,She just protected big brother because\Nthat person was about to bump into him.
+Dialogue: 0,0:03:32.23,0:03:34.44,dialogue,,0,0,0,,Shut up, you brat!
+Dialogue: 0,0:03:34.44,0:03:37.07,dialogue,,0,0,0,,Stop whining and just pay up!
+Dialogue: 0,0:03:38.64,0:03:40.26,dialogue,,0,0,0,,Eyck, Plum.
+Dialogue: 0,0:03:40.26,0:03:42.90,dialogue,,0,0,0,,Could you lend me Shion for a bit?
+Dialogue: 0,0:03:42.90,0:03:44.77,dialogue,,0,0,0,,- Huh?\N- Y-Yeah!
+Dialogue: 0,0:03:46.88,0:03:47.71,dialogue,,0,0,0,,All right.
+Dialogue: 0,0:03:47.97,0:03:50.68,dialogue,,0,0,0,,Shion has joined my party.
+Dialogue: 0,0:03:50.68,0:03:52.70,dialogue,,0,0,0,,What the heck are you mumbling about?!
+Dialogue: 0,0:03:52.70,0:03:55.21,dialogue,,0,0,0,,Shion hasn't done anything wrong.
+Dialogue: 0,0:03:55.60,0:03:58.00,dialogue,,0,0,0,,Apologize, and I'll let it slide.
+Dialogue: 0,0:03:58.34,0:04:00.29,dialogue,,0,0,0,,Hah! Think you're some hero, punk?
+Dialogue: 0,0:04:00.59,0:04:03.18,dialogue,,0,0,0,,Guess you won't learn\Ntill you're lying on the dirt!
+Dialogue: 0,0:04:04.16,0:04:05.10,dialogue,,0,0,0,,Defense Support!
+Dialogue: 0,0:04:08.57,0:04:09.19,dialogue,,0,0,0,,Tch!
+Dialogue: 0,0:04:09.19,0:04:10.56,dialogue,,0,0,0,,Go, Shion!
+Dialogue: 0,0:04:13.07,0:04:14.23,dialogue,,0,0,0,,Attack Support!
+Dialogue: 0,0:04:21.99,0:04:23.41,dialogue,,0,0,0,,Eyck, Plum!
+Dialogue: 0,0:04:24.09,0:04:25.24,dialogue,,0,0,0,,Are you two okay?
+Dialogue: 0,0:04:25.25,0:04:26.88,dialogue,,0,0,0,,M-Mom!
+Dialogue: 0,0:04:30.32,0:04:32.20,dialogue,,0,0,0,,Both of them are unharmed.
+Dialogue: 0,0:04:32.20,0:04:35.08,dialogue,,0,0,0,,It's all thanks to you, Mr. Atobe.
+Dialogue: 0,0:04:35.08,0:04:36.84,dialogue,,0,0,0,,Thank you very much.
+Dialogue: 0,0:04:36.84,0:04:38.94,dialogue,,0,0,0,,Shion was the one who protected them.
+Dialogue: 0,0:04:38.95,0:04:41.82,dialogue,,0,0,0,,I was just inspired by Shion's courage.
+Dialogue: 0,0:04:42.58,0:04:46.87,dialogue,,0,0,0,,Still… I didn't know Shion had that skill.
+Dialogue: 0,0:04:48.44,0:04:49.69,dialogue,,0,0,0,,Hm? What's wrong?
+Dialogue: 0,0:04:49.69,0:04:52.24,dialogue,,0,0,0,,Shion wants to be petted.
+Dialogue: 0,0:04:52.24,0:04:53.15,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:04:55.98,0:04:57.94,dialogue,,0,0,0,,You want to touch her too, Theresia?
+Dialogue: 0,0:04:59.52,0:05:04.16,dialogue,,0,0,0,,Don't worry, she's fine with demi-humans.
+Dialogue: 0,0:05:11.04,0:05:12.79,dialogue,,0,0,0,,Um, Mrs. Falma,
+Dialogue: 0,0:05:13.18,0:05:17.40,dialogue,,0,0,0,,do you know a place\Nwhere I can get a guard dog like Shion?
+Dialogue: 0,0:05:17.40,0:05:20.01,dialogue,,0,0,0,,Did you take a liking to Shion?
+Dialogue: 0,0:05:20.01,0:05:21.20,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:05:22.80,0:05:29.25,dialogue,,0,0,0,,Mr. Atobe, would you mind taking Shion\Nwith you on your next exploration?
+Dialogue: 0,0:05:29.25,0:05:29.98,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:05:30.23,0:05:34.44,dialogue,,0,0,0,,I've been wanting to give her\Nthe chance to go on an expedition.
+Dialogue: 0,0:05:34.70,0:05:37.69,dialogue,,0,0,0,,Since Shion seems to look up\Nto you as well, Mr. Atobe,
+Dialogue: 0,0:05:37.69,0:05:39.53,dialogue,,0,0,0,,I was hoping you might consider it.
+Dialogue: 0,0:05:39.85,0:05:44.22,dialogue,,0,0,0,,If Shion joins us, having her use Covering
+Dialogue: 0,0:05:44.22,0:05:47.74,dialogue,,0,0,0,,should make my party's defense\Neven more impenetrable.
+Dialogue: 0,0:05:47.94,0:05:49.07,dialogue,,0,0,0,,All right.
+Dialogue: 0,0:05:49.92,0:05:53.17,dialogue,,0,0,0,,Would you join me on an expedition?
+Dialogue: 0,0:05:54.62,0:05:57.09,dialogue,,0,0,0,,Shion said it's okay!
+Dialogue: 0,0:06:00.48,0:06:03.30,dialogue,,0,0,0,,She seems to really like big sis, too!
+Dialogue: 0,0:06:07.98,0:06:11.40,dialogue,,0,0,0,,Geez, you kept us waiting forever, Mister!
+Dialogue: 0,0:06:11.40,0:06:15.60,dialogue,,0,0,0,,I'm sorry, I just happened to run\Ninto Mrs. Falma and the others…
+Dialogue: 0,0:06:15.86,0:06:17.86,dialogue,,0,0,0,,Oh, Arihito.
+Dialogue: 0,0:06:18.78,0:06:21.65,dialogue,,0,0,0,,Your group has really grown, hasn't it?
+Dialogue: 0,0:06:21.65,0:06:26.75,dialogue,,0,0,0,,Yes, there's more of us now,\Nand our exploration is going smoothly.
+Dialogue: 0,0:06:26.75,0:06:28.62,dialogue,,0,0,0,,That's good, then.
+Dialogue: 0,0:06:28.94,0:06:32.03,dialogue,,0,0,0,,Just now, a courier brought in\Nsome monsters.
+Dialogue: 0,0:06:32.41,0:06:34.81,dialogue,,0,0,0,,A Gaze Hound and a Plane Eater.
+Dialogue: 0,0:06:35.04,0:06:36.58,dialogue,,0,0,0,,Can I dissect them?
+Dialogue: 0,0:06:36.86,0:06:39.29,dialogue,,0,0,0,,Of course. Yes, please.
+Dialogue: 0,0:06:47.60,0:06:49.51,dialogue,,0,0,0,,That reminds me, Rikerton,
+Dialogue: 0,0:06:49.51,0:06:52.18,dialogue,,0,0,0,,is dissection\Nthe only service you offer here?
+Dialogue: 0,0:06:52.18,0:06:54.22,dialogue,,0,0,0,,If possible, I'd also like an appraisal.
+Dialogue: 0,0:06:54.23,0:06:57.90,dialogue,,0,0,0,,I'm sorry,\Nbut we don't do appraisals here.
+Dialogue: 0,0:06:58.62,0:07:01.90,dialogue,,0,0,0,,You don't have anyone\Nwith appraisal skills?
+Dialogue: 0,0:07:02.12,0:07:05.05,dialogue,,0,0,0,,It's handy having\Nat least one in the party.
+Dialogue: 0,0:07:05.05,0:07:06.39,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:07:06.39,0:07:08.28,dialogue,,0,0,0,,Appraisal skills, huh?
+Dialogue: 0,0:07:08.28,0:07:09.74,dialogue,,0,0,0,,It's really fresh…
+Dialogue: 0,0:07:10.39,0:07:11.83,dialogue,,0,0,0,,Woah…
+Dialogue: 0,0:07:11.83,0:07:17.22,dialogue,,0,0,0,,Still, to defeat both the Gaze Hound\Nand the Plane Eater at once…
+Dialogue: 0,0:07:17.22,0:07:18.83,dialogue,,0,0,0,,I'm glad you made it out unscathed.
+Dialogue: 0,0:07:19.24,0:07:20.78,dialogue,,0,0,0,,It's unfortunate, but…
+Dialogue: 0,0:07:20.78,0:07:24.01,dialogue,,0,0,0,,In the Labyrinth Country, it's not\Nuncommon for promising seekers to die
+Dialogue: 0,0:07:24.01,0:07:28.24,dialogue,,0,0,0,,or be transformed into demi-humans…
+Dialogue: 0,0:07:28.24,0:07:29.26,dialogue,,0,0,0,,However,
+Dialogue: 0,0:07:29.26,0:07:32.97,dialogue,,0,0,0,,I've heard there's a way for demi-humans\Nto return to their original forms.
+Dialogue: 0,0:07:32.97,0:07:38.67,dialogue,,0,0,0,,I prefer to see it as a form of hope,\Nleft by the labyrinth for all seekers.
+Dialogue: 0,0:07:38.92,0:07:40.44,dialogue,,0,0,0,,I feel the same way.
+Dialogue: 0,0:07:40.67,0:07:44.90,dialogue,,0,0,0,,When I recruited her,\NI swore to bring her back to normal.
+Dialogue: 0,0:07:45.86,0:07:47.82,dialogue,,0,0,0,,You want to bring her back to normal?
+Dialogue: 0,0:07:48.07,0:07:48.74,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:07:49.97,0:07:53.66,dialogue,,0,0,0,,I know I just made that sound like\Nsomeone else's problem, but…
+Dialogue: 0,0:07:53.66,0:07:57.87,dialogue,,0,0,0,,my wife, Melissa's mother,\Nis a demi-human.
+Dialogue: 0,0:07:58.15,0:08:01.08,dialogue,,0,0,0,,Your wife's also a demi-human, Rikerton?
+Dialogue: 0,0:08:01.36,0:08:03.69,dialogue,,0,0,0,,My wife lost her life in the labyrinth
+Dialogue: 0,0:08:03.69,0:08:07.30,dialogue,,0,0,0,,and was found by a search party\Nafter becoming a demi-human.
+Dialogue: 0,0:08:07.65,0:08:12.02,dialogue,,0,0,0,,But by that time,\Nshe was already carrying Melissa.
+Dialogue: 0,0:08:12.02,0:08:13.76,dialogue,,0,0,0,,Is that so?
+Dialogue: 0,0:08:13.76,0:08:15.54,dialogue,,0,0,0,,After giving birth to Melissa,
+Dialogue: 0,0:08:15.54,0:08:19.48,dialogue,,0,0,0,,my wife joined a friend's group\Nto continue exploring,
+Dialogue: 0,0:08:20.02,0:08:22.58,dialogue,,0,0,0,,since you need to raise your rank
+Dialogue: 0,0:08:22.58,0:08:25.32,dialogue,,0,0,0,,to find a way to reverse\Nthe demi-human transformation process.
+Dialogue: 0,0:08:25.32,0:08:31.28,dialogue,,0,0,0,,So, that's why you're raising Melissa\Nby yourself, away from your wife.
+Dialogue: 0,0:08:32.51,0:08:36.95,dialogue,,0,0,0,,What are your thoughts on youth, Arihito?
+Dialogue: 0,0:08:37.16,0:08:37.79,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:08:37.79,0:08:41.16,dialogue,,0,0,0,,Melissa had little\Ninterest in childish things,
+Dialogue: 0,0:08:41.16,0:08:44.93,dialogue,,0,0,0,,the only thing that piqued her curiosity\Nwas dissecting monsters.
+Dialogue: 0,0:08:45.24,0:08:48.70,dialogue,,0,0,0,,Because of that, she has spent\Nall her time helping out at the shop,
+Dialogue: 0,0:08:48.70,0:08:52.51,dialogue,,0,0,0,,never knowing what it's like\Nto interact with kids her own age.
+Dialogue: 0,0:08:52.71,0:08:57.38,dialogue,,0,0,0,,Is it really okay for her\Nto waste her youth like this,
+Dialogue: 0,0:08:57.39,0:08:59.27,dialogue,,0,0,0,,a precious time that comes only once,
+Dialogue: 0,0:08:59.27,0:09:02.73,dialogue,,0,0,0,,just waiting around for rare materials\Nthat hardly ever come by?
+Dialogue: 0,0:09:02.73,0:09:07.24,dialogue,,0,0,0,,So you want Melissa\Nto experience youth,
+Dialogue: 0,0:09:07.24,0:09:10.70,dialogue,,0,0,0,,or rather, those precious moments?
+Dialogue: 0,0:09:10.70,0:09:11.74,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:09:11.74,0:09:15.43,dialogue,,0,0,0,,I want Melissa to go out\Nand discover more of the world.
+Dialogue: 0,0:09:15.43,0:09:18.64,dialogue,,0,0,0,,People might say I'm just being\Na meddlesome father, though.
+Dialogue: 0,0:09:18.64,0:09:19.91,dialogue,,0,0,0,,That's not true.
+Dialogue: 0,0:09:19.91,0:09:22.68,dialogue,,0,0,0,,Sorry. Did I distract you?
+Dialogue: 0,0:09:24.37,0:09:27.40,dialogue,,0,0,0,,The Plane Eater had a camouflage stone.
+Dialogue: 0,0:09:27.70,0:09:31.55,dialogue,,0,0,0,,Equipping this grants\Nthe Active Stealth skill,
+Dialogue: 0,0:09:31.55,0:09:34.34,dialogue,,0,0,0,,allowing you to blend\Ninto the surrounding scenery.
+Dialogue: 0,0:09:34.34,0:09:35.73,dialogue,,0,0,0,,What a jackpot!
+Dialogue: 0,0:09:35.73,0:09:39.01,dialogue,,0,0,0,,That's great. Well then,\Nmaybe one of the vanguards can…
+Dialogue: 0,0:09:39.01,0:09:41.98,dialogue,,0,0,0,,What are you saying? You're the one\Nwho's going to use it, Atobe.
+Dialogue: 0,0:09:41.98,0:09:42.69,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:09:42.69,0:09:46.29,dialogue,,0,0,0,,I don't want you\Nto get hurt like that again.
+Dialogue: 0,0:09:47.02,0:09:52.54,dialogue,,0,0,0,,Active Stealth drains magic power rapidly,\Nso be careful not to use it recklessly.
+Dialogue: 0,0:09:52.54,0:09:53.66,dialogue,,0,0,0,,I see…
+Dialogue: 0,0:09:54.05,0:09:55.37,dialogue,,0,0,0,,In other words,
+Dialogue: 0,0:09:55.37,0:09:58.85,dialogue,,0,0,0,,if I can minimize its magic power\Nconsumption, I can become invisible.
+Dialogue: 0,0:09:59.32,0:10:01.43,dialogue,,0,0,0,,And by combining it with Rear Stance,
+Dialogue: 0,0:10:01.43,0:10:04.63,dialogue,,0,0,0,,it's possible to attack\Nwithout the enemy noticing.
+Dialogue: 0,0:10:04.88,0:10:07.67,dialogue,,0,0,0,,Okay, I'll use it on my gear.
+Dialogue: 0,0:10:08.81,0:10:10.03,dialogue,,0,0,0,,By the way…
+Dialogue: 0,0:10:10.03,0:10:15.10,dialogue,,0,0,0,,Melissa, do you actually\Nwant to go out and explore with us?
+Dialogue: 0,0:10:15.10,0:10:15.93,dialogue,,0,0,0,,I do.
+Dialogue: 0,0:10:15.93,0:10:17.05,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:10:17.47,0:10:19.39,dialogue,,0,0,0,,Then I'd like you to join us.
+Dialogue: 0,0:10:19.39,0:10:21.68,dialogue,,0,0,0,,I'll come pick you up when we explore.
+Dialogue: 0,0:10:22.12,0:10:23.63,dialogue,,0,0,0,,Please get ready.
+Dialogue: 0,0:10:23.63,0:10:25.81,dialogue,,0,0,0,,Understood. Please take care of me.
+Dialogue: 0,0:10:26.39,0:10:28.13,dialogue,,0,0,0,,My name is Melissa.
+Dialogue: 0,0:10:28.13,0:10:29.81,dialogue,,0,0,0,,I can do dissection and analysis.
+Dialogue: 0,0:10:29.81,0:10:31.44,dialogue,,0,0,0,,Nice to meet you!
+Dialogue: 0,0:10:44.19,0:10:46.91,dialogue,,0,0,0,,I'm a Chest Cracker.
+Dialogue: 0,0:10:48.98,0:10:52.59,dialogue,,0,0,0,,Welcome to Lady Ollerus Mansion, Master.
+Dialogue: 0,0:10:52.90,0:10:56.18,dialogue,,0,0,0,,I'm Millais.\NAllow me to show you to your room.
+Dialogue: 0,0:10:58.02,0:11:00.39,dialogue,,0,0,0,,Your room today\Nis on the second floor.
+Dialogue: 0,0:11:00.92,0:11:03.31,dialogue,,0,0,0,,You should all go ahead to your rooms.
+Dialogue: 0,0:11:03.76,0:11:05.81,dialogue,,0,0,0,,I'll take care of the check-in.
+Dialogue: 0,0:11:06.27,0:11:08.02,dialogue,,0,0,0,,Let's have dinner once we've settled in.
+Dialogue: 0,0:11:14.36,0:11:16.56,dialogue,,0,0,0,,Please complete the procedure here.
+Dialogue: 0,0:11:16.56,0:11:17.95,dialogue,,0,0,0,,Ah, okay.
+Dialogue: 0,0:11:22.41,0:11:25.66,dialogue,,0,0,0,,Are you the leader of that new party?
+Dialogue: 0,0:11:25.97,0:11:26.98,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:11:26.98,0:11:28.94,dialogue,,0,0,0,,My name is Arihito Atobe.
+Dialogue: 0,0:11:28.94,0:11:33.00,dialogue,,0,0,0,,We'll be staying here for a while.\NIt's nice to meet you.
+Dialogue: 0,0:11:33.35,0:11:34.54,dialogue,,0,0,0,,Atobe, huh?
+Dialogue: 0,0:11:35.10,0:11:40.47,dialogue,,0,0,0,,We were the top party in District 8,\Nbut we dropped to second place recently.
+Dialogue: 0,0:11:40.79,0:11:44.69,dialogue,,0,0,0,,Got me curious about\Nwhat kind of rising star had appeared.
+Dialogue: 0,0:11:45.73,0:11:48.37,dialogue,,0,0,0,,It seems we've become the top contender\Nbecause our contribution
+Dialogue: 0,0:11:48.37,0:11:50.23,dialogue,,0,0,0,,was greater than expected.
+Dialogue: 0,0:11:50.81,0:11:53.23,dialogue,,0,0,0,,But luck played a big part in that.
+Dialogue: 0,0:11:53.61,0:11:56.70,dialogue,,0,0,0,,You're pretty humble for someone\Nclimbing the ranks.
+Dialogue: 0,0:11:57.17,0:11:59.93,dialogue,,0,0,0,,But you must be quite skilled.
+Dialogue: 0,0:12:00.36,0:12:03.08,dialogue,,0,0,0,,Are your other party members strong, too?
+Dialogue: 0,0:12:03.44,0:12:08.37,dialogue,,0,0,0,,By some stroke of luck, we have one\NLevel 9 member who's leading our party.
+Dialogue: 0,0:12:08.73,0:12:10.50,dialogue,,0,0,0,,Wow! A Level 9?
+Dialogue: 0,0:12:10.86,0:12:12.06,dialogue,,0,0,0,,That's pretty amazing.
+Dialogue: 0,0:12:12.06,0:12:16.09,dialogue,,0,0,0,,I figured he'd be upset about us\Novertaking them in the rankings,
+Dialogue: 0,0:12:16.43,0:12:18.35,dialogue,,0,0,0,,but he doesn't seem bothered at all.
+Dialogue: 0,0:12:18.70,0:12:22.76,dialogue,,0,0,0,,Speaking of that level, are you\Ntalking about Elitia Centrale,
+Dialogue: 0,0:12:22.76,0:12:24.60,dialogue,,0,0,0,,who recently came down to the District 8?
+Dialogue: 0,0:12:24.93,0:12:27.28,dialogue,,0,0,0,,I can't believe they actually\Nlet you join the party.
+Dialogue: 0,0:12:27.28,0:12:30.47,dialogue,,0,0,0,,I ended up together with them\Nin the labyrinth. And then…
+Dialogue: 0,0:12:30.47,0:12:30.85,dialogue,,0,0,0,,Oh.
+Dialogue: 0,0:12:31.29,0:12:33.82,dialogue,,0,0,0,,You don't have to speak formally to me.
+Dialogue: 0,0:12:34.26,0:12:37.69,dialogue,,0,0,0,,I'm Georg, the leader of Polaris.
+Dialogue: 0,0:12:37.93,0:12:39.25,dialogue,,0,0,0,,Polaris?
+Dialogue: 0,0:12:39.25,0:12:43.03,dialogue,,0,0,0,,That's my party's name.\NDoesn't yours have one?
+Dialogue: 0,0:12:43.30,0:12:45.27,dialogue,,0,0,0,,Yeah, I mean…
+Dialogue: 0,0:12:45.27,0:12:49.10,dialogue,,0,0,0,,Actually, I had no idea\Nparty names were a thing.
+Dialogue: 0,0:12:49.10,0:12:51.79,dialogue,,0,0,0,,I'll ask my party about it later.
+Dialogue: 0,0:12:52.20,0:12:53.98,dialogue,,0,0,0,,You're the leader, right?
+Dialogue: 0,0:12:54.30,0:12:56.20,dialogue,,0,0,0,,Why don't you just decide it on your own?
+Dialogue: 0,0:12:56.20,0:12:57.05,dialogue,,0,0,0,,No.
+Dialogue: 0,0:12:57.42,0:12:59.29,dialogue,,0,0,0,,I'm only the leader in name, after all.
+Dialogue: 0,0:12:59.29,0:13:03.16,dialogue,,0,0,0,,It's thanks to the other members\Nthat our party even exists.
+Dialogue: 0,0:13:03.79,0:13:04.56,dialogue,,0,0,0,,That's why…
+Dialogue: 0,0:13:04.56,0:13:05.76,dialogue,,0,0,0,,I get it now.
+Dialogue: 0,0:13:07.12,0:13:09.48,dialogue,,0,0,0,,You're quite interesting.
+Dialogue: 0,0:13:09.77,0:13:13.86,dialogue,,0,0,0,,I don't have time today,\Nbut let's get some drinks sometime, Atobe…
+Dialogue: 0,0:13:13.86,0:13:15.57,dialogue,,0,0,0,,No, Arihito!
+Dialogue: 0,0:13:16.82,0:13:17.57,dialogue,,0,0,0,,See ya!
+Dialogue: 0,0:13:21.15,0:13:24.84,dialogue,,0,0,0,,He really does seem like a nice guy.
+Dialogue: 0,0:13:31.25,0:13:35.10,dialogue,,0,0,0,,Since they're called swamp crabs,\NI thought they might have a muddy taste,
+Dialogue: 0,0:13:35.10,0:13:37.25,dialogue,,0,0,0,,but they were processed properly.
+Dialogue: 0,0:13:37.25,0:13:38.83,dialogue,,0,0,0,,Yeah, you're right.
+Dialogue: 0,0:13:38.83,0:13:41.22,dialogue,,0,0,0,,It uses seasonings\NI've never seen before,
+Dialogue: 0,0:13:41.64,0:13:43.43,dialogue,,0,0,0,,but I like this kind of flavor, too.
+Dialogue: 0,0:13:48.90,0:13:51.18,dialogue,,0,0,0,,Mmm, it's so tender and delicious…
+Dialogue: 0,0:13:51.54,0:13:52.93,dialogue,,0,0,0,,This is…
+Dialogue: 0,0:13:52.93,0:13:56.86,dialogue,,0,0,0,,I know this is shrimp,\Nbut it's still a monster, isn't it?
+Dialogue: 0,0:13:56.86,0:13:59.65,dialogue,,0,0,0,,Ugh… It looks delicious, though…
+Dialogue: 0,0:14:00.05,0:14:03.07,dialogue,,0,0,0,,Theresia, I'll give you mine.
+Dialogue: 0,0:14:05.08,0:14:09.01,dialogue,,0,0,0,,Misaki, you won't grow\Nif you're picky about food.
+Dialogue: 0,0:14:09.01,0:14:12.19,dialogue,,0,0,0,,Well, I'm actually taller than you, Ellie.
+Dialogue: 0,0:14:12.19,0:14:16.94,dialogue,,0,0,0,,My height changes depending on the day.\NI'm just not feeling well today.
+Dialogue: 0,0:14:16.94,0:14:20.84,dialogue,,0,0,0,,Are you not a fan of vegetables, Ellie?
+Dialogue: 0,0:14:20.84,0:14:22.62,dialogue,,0,0,0,,Would you like me to eat them for you?
+Dialogue: 0,0:14:23.01,0:14:24.84,dialogue,,0,0,0,,I-I'll give you half.
+Dialogue: 0,0:14:26.11,0:14:30.09,dialogue,,0,0,0,,This might be a little too much…\NTheresia, can you eat all this?
+Dialogue: 0,0:14:36.46,0:14:38.24,dialogue,,0,0,0,,You sure have a good appetite.
+Dialogue: 0,0:14:38.70,0:14:41.90,dialogue,,0,0,0,,Can't you communicate\Nwith Theresia using notes, Arihito?
+Dialogue: 0,0:14:42.32,0:14:44.85,dialogue,,0,0,0,,It seems she can't write\Nor anything like that.
+Dialogue: 0,0:14:45.16,0:14:47.53,dialogue,,0,0,0,,Even though she understands\Nwhat she sees and hears,
+Dialogue: 0,0:14:47.91,0:14:51.95,dialogue,,0,0,0,,she must be unable to express\Nher thoughts in her own words.
+Dialogue: 0,0:14:52.89,0:14:55.33,dialogue,,0,0,0,,I want to hear Theresia's voice.
+Dialogue: 0,0:14:55.58,0:14:56.98,dialogue,,0,0,0,,Even with my skills,
+Dialogue: 0,0:14:56.98,0:14:59.71,dialogue,,0,0,0,,I can't discern her voice.
+Dialogue: 0,0:15:01.68,0:15:02.74,dialogue,,0,0,0,,For me?
+Dialogue: 0,0:15:03.98,0:15:07.05,dialogue,,0,0,0,,Thanks, but I'm not quite sure,
+Dialogue: 0,0:15:07.05,0:15:09.25,dialogue,,0,0,0,,I'm actually pretty full…
+Dialogue: 0,0:15:09.25,0:15:10.47,dialogue,,0,0,0,,Don't push yourself.
+Dialogue: 0,0:15:10.87,0:15:13.01,dialogue,,0,0,0,,We've got tomorrow's exploration ahead,
+Dialogue: 0,0:15:13.01,0:15:14.81,dialogue,,0,0,0,,so you've got to\Nbe careful not to overeat.
+Dialogue: 0,0:15:15.10,0:15:16.48,dialogue,,0,0,0,,You're right.
+Dialogue: 0,0:15:17.01,0:15:19.08,dialogue,,0,0,0,,Well then, I'll pass.
+Dialogue: 0,0:15:19.47,0:15:21.49,dialogue,,0,0,0,,Feel free to help yourself, Theresia.
+Dialogue: 0,0:15:24.64,0:15:26.82,dialogue,,0,0,0,,I'm sure that tomorrow…
+Dialogue: 0,0:15:27.08,0:15:30.28,dialogue,,0,0,0,,I'll probably be staying behind, right?
+Dialogue: 0,0:15:30.68,0:15:33.68,dialogue,,0,0,0,,Even if we bring Melissa and Shion,\Nthat still makes eight of us,
+Dialogue: 0,0:15:33.68,0:15:35.17,dialogue,,0,0,0,,so you're welcome to come.
+Dialogue: 0,0:15:35.41,0:15:36.41,dialogue,,0,0,0,,My only concern is that
+Dialogue: 0,0:15:36.65,0:15:38.60,dialogue,,0,0,0,,you're the only one at Level 2,
+Dialogue: 0,0:15:38.60,0:15:40.72,dialogue,,0,0,0,,so your health points are low.
+Dialogue: 0,0:15:40.72,0:15:45.04,dialogue,,0,0,0,,Then Melissa and I will\Nfollow along from the back.
+Dialogue: 0,0:15:45.04,0:15:46.68,dialogue,,0,0,0,,We won't join the battles.
+Dialogue: 0,0:15:46.92,0:15:48.56,dialogue,,0,0,0,,We'll be like a separate unit.
+Dialogue: 0,0:15:48.93,0:15:49.96,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:15:50.28,0:15:52.56,dialogue,,0,0,0,,That's one approach, I guess.
+Dialogue: 0,0:15:52.87,0:15:56.33,dialogue,,0,0,0,,My support works\Nwhen I stand behind my teammates.
+Dialogue: 0,0:15:56.76,0:15:59.01,dialogue,,0,0,0,,Even if the other unit\Ngets into a fight,
+Dialogue: 0,0:15:59.01,0:16:01.52,dialogue,,0,0,0,,I can still support them\Nif I position myself strategically.
+Dialogue: 0,0:16:01.86,0:16:05.65,dialogue,,0,0,0,,Even if I go along, all I can do\Nis bring some good luck,
+Dialogue: 0,0:16:05.95,0:16:08.86,dialogue,,0,0,0,,but I hope it'll help.
+Dialogue: 0,0:16:08.86,0:16:09.91,dialogue,,0,0,0,,Got it.
+Dialogue: 0,0:16:10.20,0:16:13.18,dialogue,,0,0,0,,Can I check your current skills, Misaki?
+Dialogue: 0,0:16:14.84,0:16:17.16,dialogue,,0,0,0,,With the skills available right now,
+Dialogue: 0,0:16:17.16,0:16:19.50,dialogue,,0,0,0,,it already looks like you could\Nclean out a casino.
+Dialogue: 0,0:16:20.10,0:16:23.26,dialogue,,0,0,0,,How about this one?!\NRussian Roulette Lv.1!
+Dialogue: 0,0:16:23.26,0:16:28.06,dialogue,,0,0,0,,For a lucky Gambler, they might\Nrarely hit their own teammates…
+Dialogue: 0,0:16:28.42,0:16:31.23,dialogue,,0,0,0,,It's too risky to use in real situations.
+Dialogue: 0,0:16:31.23,0:16:34.04,dialogue,,0,0,0,,I think Lucky Guess Lv.1\Nis the safest bet.
+Dialogue: 0,0:16:34.04,0:16:38.02,dialogue,,0,0,0,,Yeah, but I don't think\Nshe needs that right away.
+Dialogue: 0,0:16:38.02,0:16:40.51,dialogue,,0,0,0,,Could you hold off for one more level?
+Dialogue: 0,0:16:40.51,0:16:43.73,dialogue,,0,0,0,,You really wanna level up the skill\Nthat brings good luck, right?
+Dialogue: 0,0:16:43.73,0:16:46.97,dialogue,,0,0,0,,Like, to the point where you can\Nfind a fortune just by walking around.
+Dialogue: 0,0:16:46.97,0:16:50.31,dialogue,,0,0,0,,Don't go picking up a chest that's\Nfallen on the ground again, okay?
+Dialogue: 0,0:16:50.31,0:16:54.12,dialogue,,0,0,0,,Honestly, I've learned my lesson already!
+Dialogue: 0,0:16:54.46,0:16:55.41,dialogue,,0,0,0,,U-Um…
+Dialogue: 0,0:16:55.81,0:16:58.37,dialogue,,0,0,0,,Would you mind taking a look at mine, too?
+Dialogue: 0,0:16:58.60,0:16:59.40,dialogue,,0,0,0,,Of course.
+Dialogue: 0,0:17:00.39,0:17:01.56,dialogue,,0,0,0,,I see…
+Dialogue: 0,0:17:01.88,0:17:03.95,dialogue,,0,0,0,,So you're learning\Nboth Shrine Maiden skills
+Dialogue: 0,0:17:03.95,0:17:06.74,dialogue,,0,0,0,,and archery-related skills\Nat the same time, Suzuna.
+Dialogue: 0,0:17:06.74,0:17:09.17,dialogue,,0,0,0,,Just like the Archery Master,
+Dialogue: 0,0:17:09.17,0:17:13.38,dialogue,,0,0,0,,Medium is something I couldn't have\Ndone in my past life, even if I tried…
+Dialogue: 0,0:17:13.38,0:17:16.46,dialogue,,0,0,0,,so I do want to know what it's like.
+Dialogue: 0,0:17:16.46,0:17:20.11,dialogue,,0,0,0,,You might get possessed\Nby an evil spirit, but…
+Dialogue: 0,0:17:20.11,0:17:23.13,dialogue,,0,0,0,,Since you want it, let's take Medium.
+Dialogue: 0,0:17:23.47,0:17:26.29,dialogue,,0,0,0,,Purification could be useful when entering
+Dialogue: 0,0:17:26.29,0:17:28.22,dialogue,,0,0,0,,a labyrinth where the\NHoly attribute is effective,
+Dialogue: 0,0:17:28.22,0:17:29.75,dialogue,,0,0,0,,but I don't think you need it just yet.
+Dialogue: 0,0:17:30.03,0:17:32.20,dialogue,,0,0,0,,Yes, I understand.
+Dialogue: 0,0:17:32.20,0:17:35.12,dialogue,,0,0,0,,I think Archery Master\Nis a powerful skill too,
+Dialogue: 0,0:17:35.12,0:17:37.20,dialogue,,0,0,0,,but if you're with me,\Nyou don't need it right now.
+Dialogue: 0,0:17:37.72,0:17:39.73,dialogue,,0,0,0,,What matters is\Nthe sheer number of attacks.
+Dialogue: 0,0:17:39.73,0:17:41.58,dialogue,,0,0,0,,I'm with you on that.
+Dialogue: 0,0:17:41.58,0:17:45.56,dialogue,,0,0,0,,It'd be great if we had a set of support\Nskills as well as offensive ones, right?
+Dialogue: 0,0:17:45.56,0:17:46.38,dialogue,,0,0,0,,Mm-hmm!
+Dialogue: 0,0:17:46.75,0:17:49.05,dialogue,,0,0,0,,Oh, that's right. Mister Arihito!
+Dialogue: 0,0:17:49.05,0:17:52.46,dialogue,,0,0,0,,Our room has a bath.\NDo you want to go first?
+Dialogue: 0,0:17:52.93,0:17:54.62,dialogue,,0,0,0,,I'll go later.
+Dialogue: 0,0:17:54.62,0:17:57.78,dialogue,,0,0,0,,Well… maybe we should go\Nin groups of two or so.
+Dialogue: 0,0:17:57.78,0:18:01.06,dialogue,,0,0,0,,If the six of us go in separately,\Nit'll take too long.
+Dialogue: 0,0:18:01.06,0:18:02.28,dialogue,,0,0,0,,Theresia,
+Dialogue: 0,0:18:03.23,0:18:05.98,dialogue,,0,0,0,,since we're in the same room,\Nlet's go in together.
+Dialogue: 0,0:18:07.42,0:18:08.73,dialogue,,0,0,0,,Theresia?
+Dialogue: 0,0:18:10.68,0:18:11.78,dialogue,,0,0,0,,Huh?!
+Dialogue: 0,0:18:15.28,0:18:20.70,dialogue,,0,0,0,,T-Theresia, since Igarashi offered,\Nyou should join her.
+Dialogue: 0,0:18:23.00,0:18:25.92,dialogue,,0,0,0,,Do you want to go in\Nby yourself, Theresia?
+Dialogue: 0,0:18:26.31,0:18:30.59,dialogue,,0,0,0,,Did you maybe… want to go in\Nwith someone other than me?
+Dialogue: 0,0:18:33.88,0:18:38.62,dialogue,,0,0,0,,Yeah, yeah, it's about being grateful for\Nall the help you've given lately… right?
+Dialogue: 0,0:18:38.62,0:18:41.45,dialogue,,0,0,0,,Though I do feel like\Nwashing a guy's back
+Dialogue: 0,0:18:41.45,0:18:44.86,dialogue,,0,0,0,,might be a little too bold,\Ndon't you think?
+Dialogue: 0,0:18:44.86,0:18:48.59,dialogue,,0,0,0,,If Arihito insists that much,\NI won't stop you, though.
+Dialogue: 0,0:18:48.59,0:18:53.61,dialogue,,0,0,0,,W-Well… If anything, isn't it\NTheresia who wants this?
+Dialogue: 0,0:18:57.78,0:19:02.41,dialogue,,0,0,0,,If Atobe is with Theresia,\Nthat means I'll be by myself…
+Dialogue: 0,0:19:02.41,0:19:05.02,dialogue,,0,0,0,,Huh? That's what you're worrying about?
+Dialogue: 0,0:19:05.02,0:19:09.25,dialogue,,0,0,0,,O-Of course, I wouldn't normally let a man\Nand a woman take a bath together easily,
+Dialogue: 0,0:19:09.69,0:19:12.71,dialogue,,0,0,0,,but Theresia looks so lonely.
+Dialogue: 0,0:19:12.98,0:19:16.80,dialogue,,0,0,0,,Since she's so fond of you,\NI figured I'd make an exception.
+Dialogue: 0,0:19:17.79,0:19:21.19,dialogue,,0,0,0,,Oh, that's right, if we can\Nwear swimsuits and other stuff,
+Dialogue: 0,0:19:21.19,0:19:24.16,dialogue,,0,0,0,,it won't be indecent to go in together.
+Dialogue: 0,0:19:25.24,0:19:29.30,dialogue,,0,0,0,,N-No, you don't have\Nto go that far just to join me.
+Dialogue: 0,0:19:29.30,0:19:34.56,dialogue,,0,0,0,,The problem here is Theresia's loneliness.\NYou have no right to object, Atobe.
+Dialogue: 0,0:19:34.56,0:19:36.11,dialogue,,0,0,0,,Um…
+Dialogue: 0,0:19:36.11,0:19:39.03,dialogue,,0,0,0,,Well, let's leave that for another time.
+Dialogue: 0,0:19:39.56,0:19:44.06,dialogue,,0,0,0,,Can we just split\Ninto three groups for today?
+Dialogue: 0,0:19:55.77,0:19:56.47,dialogue,,0,0,0,,Phew…
+Dialogue: 0,0:19:56.76,0:19:59.21,dialogue,,0,0,0,,Maybe I stayed in the bath\Na little too long.
+Dialogue: 0,0:20:01.59,0:20:02.81,dialogue,,0,0,0,,Theresia?
+Dialogue: 0,0:20:03.13,0:20:05.31,dialogue,,0,0,0,,What's wrong? Can't sleep?
+Dialogue: 0,0:20:06.68,0:20:07.48,dialogue,,0,0,0,,Ah.
+Dialogue: 0,0:20:07.85,0:20:10.44,dialogue,,0,0,0,,Could it be that your body's still hot?
+Dialogue: 0,0:20:10.93,0:20:13.91,dialogue,,0,0,0,,You're sensitive to hot water, after all.
+Dialogue: 0,0:20:14.46,0:20:16.86,dialogue,,0,0,0,,Are you okay? All right, come here.
+Dialogue: 0,0:20:17.33,0:20:19.70,dialogue,,0,0,0,,Your HP is dropping from the heat, right?
+Dialogue: 0,0:20:20.11,0:20:22.85,dialogue,,0,0,0,,Temperature changes\Ncan be fatal for lizardmen.
+Dialogue: 0,0:20:22.85,0:20:24.05,dialogue,,0,0,0,,I'll help you recover.
+Dialogue: 0,0:20:29.81,0:20:32.23,dialogue,,0,0,0,,We ended up in a pretty awkward position.
+Dialogue: 0,0:20:38.97,0:20:42.64,dialogue,,0,0,0,,This is the first time we've been\Nalone together like this.
+Dialogue: 0,0:20:43.32,0:20:44.39,dialogue,,0,0,0,,Ever since I got here,
+Dialogue: 0,0:20:44.66,0:20:47.56,dialogue,,0,0,0,,you've been helping me\Nout all the time, Theresia.
+Dialogue: 0,0:20:47.56,0:20:50.02,dialogue,,0,0,0,,But I feel like I haven't\Nthanked you even once.
+Dialogue: 0,0:20:51.06,0:20:54.69,dialogue,,0,0,0,,Thanks for joining my party, Theresia.
+Dialogue: 0,0:20:56.79,0:20:57.96,dialogue,,0,0,0,,Just a bit more.
+Dialogue: 0,0:20:58.55,0:21:00.96,dialogue,,0,0,0,,You haven't fully recovered yet,\Nafter all.
+Dialogue: 0,0:21:08.62,0:21:10.06,dialogue,,0,0,0,,Are you upset?
+Dialogue: 0,0:21:11.68,0:21:13.56,dialogue,,0,0,0,,Sorry if I'm a little slow on the uptake.
+Dialogue: 0,0:21:13.97,0:21:14.54,dialogue,,0,0,0,,But…
+Dialogue: 0,0:21:15.08,0:21:17.26,dialogue,,0,0,0,,…if there's something\Nyou want to tell me,
+Dialogue: 0,0:21:17.86,0:21:19.22,dialogue,,0,0,0,,just keep it in mind for now.
+Dialogue: 0,0:21:20.01,0:21:22.19,dialogue,,0,0,0,,Someday, I'll definitely\Nmake you human again.
+Dialogue: 0,0:21:22.75,0:21:24.78,dialogue,,0,0,0,,So, when that time comes,\NI want you to tell me…
+Dialogue: 0,0:21:25.31,0:21:28.22,dialogue,,0,0,0,,In your voice,\Nusing your words…
+Dialogue: 0,0:21:37.50,0:21:39.99,dialogue,,0,0,0,,Alright, your temperature's gone down.
+Dialogue: 0,0:21:42.58,0:21:44.86,dialogue,,0,0,0,,It's cool and feels nice.
+Dialogue: 0,0:21:53.30,0:21:54.75,dialogue,,0,0,0,,What's going on?
+Dialogue: 0,0:21:55.16,0:21:57.77,dialogue,,0,0,0,,It's monsters! The monsters\Nhave come out into town!
+Dialogue: 0,0:22:00.09,0:22:00.91,dialogue,,0,0,0,,Monsters?!
+Dialogue: 0,0:22:01.67,0:22:02.88,dialogue,,0,0,0,,This is…
+Dialogue: 0,0:22:06.65,0:22:07.98,dialogue,,0,0,0,,…a Stampede?!
+Dialogue: 0,0:22:24.57,0:22:29.45,dialogue,,0,0,0,,♪Hey, what is this place?♪
+Dialogue: 0,0:22:29.45,0:22:39.00,dialogue,,0,0,0,,♪I've searched for a long time\Nfor a piece of you♪
+Dialogue: 0,0:22:39.00,0:22:41.42,dialogue,,0,0,0,,♪Finally found it♪
+Dialogue: 0,0:22:41.42,0:22:44.80,dialogue,,0,0,0,,♪Tracing the map of memory♪
+Dialogue: 0,0:22:44.80,0:22:48.98,dialogue,,0,0,0,,♪Even if reborn♪
+Dialogue: 0,0:22:48.98,0:22:52.52,dialogue,,0,0,0,,♪I knew we'd meet someday♪
+Dialogue: 0,0:22:52.52,0:22:56.25,dialogue,,0,0,0,,♪I'll take your sorrow with me, too♪
+Dialogue: 0,0:22:56.25,0:22:59.52,dialogue,,0,0,0,,♪I'll take your joy with me, too♪
+Dialogue: 0,0:22:59.52,0:23:03.19,dialogue,,0,0,0,,♪I won't leave a single person behind♪
+Dialogue: 0,0:23:03.19,0:23:06.36,dialogue,,0,0,0,,♪Don't you forget♪
+Dialogue: 0,0:23:07.03,0:23:12.91,dialogue,,0,0,0,,♪Beyond the endless nights♪
+Dialogue: 0,0:23:12.91,0:23:21.17,dialogue,,0,0,0,,♪We're still alive, breathing right now♪
+Dialogue: 0,0:23:21.17,0:23:26.97,dialogue,,0,0,0,,♪The way to guard the endless nights♪
+Dialogue: 0,0:23:26.97,0:23:37.51,dialogue,,0,0,0,,♪The feelings I've poured into\Nyour back float through the air♪

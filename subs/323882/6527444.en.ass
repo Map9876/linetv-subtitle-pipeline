@@ -1,0 +1,470 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.48,4-normal,,0,0,0,,{\bord4\fs99\shad0\c&H114BEF&\3c&H25BBFC&\move(1050.667,149.666,1050.667,25.666,0,2461)\b1}Pachinko
+Dialogue: 0,0:00:03.19,0:00:06.23,5-normal,,0,0,0,,{\fs75\fad(1200,0)\bord3\c&H22143D&\b1\3c&H5A8C2D&\pos(1600,362)\frz2.38}New Machines Installed
+Dialogue: 0,0:00:25.67,0:00:28.17,5-normal,,0,0,0,,{\bord3\fs80\shad0\pos(384,808)\c&H4E7773&\3c&HC3D1D1&\b1}Assassin's Village
+Dialogue: 0,0:00:25.67,0:00:28.17,4-normal,,0,0,0,,{\fs80\bord3\c&H577573&\b1\3c&HC7D0D1&\c&H436D6B&\3c&HECEDEB&\pos(714.667,135.999)}Professional Assassination Services
+Dialogue: 0,0:00:25.67,0:00:28.17,5-normal,,0,0,0,,{\fs75\bord3\c&H4C69C4&\b1\3c&HBCE8EC&\frz353.8\pos(1220.286,278.857)}I'll Kill
+Dialogue: 0,0:00:57.95,0:01:00.58,5-normal,,0,0,0,,{\fs100\fad(0,0)\bord3\b1\pos(960,107.333)\c&HD70081&\3c&HFFFFFF&}The Laid-Off Cheat-Granting Mage\N{\c&H5C00EC&}Enjoys a Second Lease on Life
+Dialogue: 0,0:02:41.51,0:02:43.89,5-normal,,0,0,0,,{\bord3\fs85\shad0\c&H179FEB&\3c&HFFFFFF&\pos(160,145.6)\b1}Running
+Dialogue: 0,0:02:46.77,0:02:48.77,5-normal,,0,0,0,,{\bord3\fs85\shad0\c&H179FEB&\3c&HFFFFFF&\pos(160,145.6)\b1}Running
+Dialogue: 0,0:02:59.65,0:03:04.66,4-normal,,0,0,0,,{\fs85\bord4\an2\b1\c&H000000&\3c&HFFFFFF&\pos(960,1040)}Episode 7: {\c&HFFFFFF&\3c&H000000&}I've Never Been to That Bakery\N{\c&H47ABF5&}I Should Take This Chance to Stuff Myself with Melon Bun\N{\c&HFFFFFF&\3c&H4FFF43&}And Walk the Dog {\c&H4FFF43&\3c&H000000&}While I'm at It, Woof!
+Dialogue: 0,0:03:04.66,0:03:06.70,5-normal,,0,0,0,,{\fs90\fad(0,600)\bord3\c&H8391DA&\b1\3c&HBCE8EC&\pos(980,608)}Puyo {\c&H86EEE2&\3c&HC9D994&}Pet {\c&H9170CC&}Life
+Dialogue: 0,0:03:41.15,0:03:43.66,5-normal,,0,0,0,,{\fad(700,0)\bord3\fs99\shad0\pos(960,690)\c&H774E0B&\3c&HDEE2E3&\b1}Beast's Fangs
+Dialogue: 0,0:04:33.37,0:04:37.71,5-normal,,0,0,0,,{\fad(700,0)\bord3\fs99\shad0\pos(960,690)\c&H774E0B&\3c&HDEE2E3&\b1}Emperor's Shields
+Dialogue: 0,0:05:02.82,0:05:05.99,5-normal,,0,0,0,,{\fs85\bord3.5\c&HB2DF38&\b1\3c&HFFFFFF&\pos(692.667,133.333)}Mouths Words
+Dialogue: 0,0:05:05.99,0:05:10.49,5-normal,,0,0,0,,{\bord3\fs75\shad0\c&H3D3733&\3c&HFFFFFF&\move(1069.333,536,1127,776.333,24,4487)\frz22.05\b1}Honda, Sakai, Yamada (Newcomer), Margaret Ells, Kimura, Suzuki, Katayama
+Dialogue: 0,0:05:10.87,0:05:12.25,5-normal,,0,0,0,,{\bord3.5\fs90\shad0\c&H94BD29&\3c&HFFFFFF&\pos(1672,93.333)\b1}Mouths Words
+Dialogue: 0,0:05:13.50,0:05:15.21,6-normal,,0,0,0,,{\fs80\bord3.5\fad(0,180)\c&H8CA720&\b1\3c&HFFFDF9&\pos(1442.286,92)}Mouths Words
+Dialogue: 0,0:05:25.26,0:05:27.26,6-normal,,0,0,0,,{\bord3\fs70\shad0\c&H323D2E&\3c&H7D8778&\pos(1573.667,479.333)\b1}Guild Master's\NOffice
+Dialogue: 0,0:08:30.19,0:08:32.70,5-normal,,0,0,0,,{\fs85\bord4\c&HB46242&\b1\3c&H141414&\pos(306,382)}Grab
+Dialogue: 0,0:08:30.44,0:08:30.78,5-normal,,0,0,0,,{\fs85\fad(0,125)\bord4\c&H4E00E2&\b1\3c&HF7F7F6&\pos(670,201.333)}Wham!
+Dialogue: 0,0:08:30.74,0:08:31.49,5-normal,,0,0,0,,{\bord4\fs90\fad(0,125)\shad0\c&H1297E7&\3c&HFFFFFF&\b1\pos(1178.133,101.867)}Punch
+Dialogue: 0,0:08:31.53,0:08:31.86,5-normal,,0,0,0,,{\fs85\fad(0,125)\bord4\c&H4E00E2&\b1\3c&HF7F7F6&\pos(679.6,503.733)}Wham!
+Dialogue: 0,0:08:31.99,0:08:32.70,5-normal,,0,0,0,,{\bord4\fs90\shad0\c&H1297E7&\3c&HFFFFFF&\pos(1621.333,162.667)\b1}Punch
+Dialogue: 0,0:08:42.83,0:08:46.17,tanda-6,signs,0,0,0,,{\fad(0,960)\fs80\bord0\shad0\c&H412DE5&\pos(790.223,72.889)}Panting
+Dialogue: 0,0:08:44.83,0:08:47.17,tanda-4,signs,0,0,0,,{\fad(0,960)\fs80\bord0\shad0\c&HBE7636&\pos(1148.096,126.096)}Barri
+Comment: 0,0:09:13.73,0:09:28.54,5-normal,,0,0,0,,{\fs70\bord3\fad(170,0)\b1\c&HD70081&\3c&HFFFFFF&\pos(1257.334,437.333)}The Laid-Off Cheat-Granting Mage\N{\c&H5C00EC&}Enjoys a Second Lease on Life
+Dialogue: 0,0:14:56.20,0:14:59.46,5-normal,,0,0,0,,{\fs80\bord3\c&H5639AC&\b1\3c&HADA566&\move(1570.8,646,1552,641.6,29,3240)}Singing Café
+Dialogue: 0,0:15:32.99,0:15:34.24,5-normal,,0,0,0,,{\fad(0,480)\bord3.5\fs90\shad0\pos(1613.333,281.333)\c&HCF9E42&\3c&HFDFDFD&\b1}Sobbing
+Dialogue: 0,0:16:05.44,0:16:09.15,tanda-5,signs,0,0,0,,{\fad(700,0)\bord3\fs99\shad0\pos(960,620)\c&H774E0B&\3c&HDEE2E3&}Elf's Bow
+Dialogue: 0,0:16:09.15,0:16:11.40,tanda-5,signs,0,0,0,,{\bord3\fs80\shad0\c&H7186C3&\3c&HA0EABD&\frz1.62\move(782.096,1059.333,782.096,801.523,5,2237)}Elf's Bow Bar
+Dialogue: 0,0:16:13.41,0:16:15.03,tanda-6,signs,0,0,0,,{\bord3\fs65\shad0\c&H69E5E8&\4c&H3C495E&\3c&H394A5E&\move(766,134,888,134)}Endless Variety,\NEndless Fun
+Dialogue: 0,0:16:15.03,0:16:19.79,5-normal,,0,0,0,,{\fs80\bord3\c&H849DDA&\b1\3c&HB1FDCA&\frz356.2\move(433.333,572,433.333,400.888)}Elf's Bow Bar
+Dialogue: 0,0:16:15.03,0:16:19.79,5-normal,,0,0,0,,{\fs75\bord3\c&H85D8E5&\b1\3c&H4D6067&\frz0\move(879,613,879,440)}Self-Service Drink Bar
+Dialogue: 0,0:16:30.05,0:16:32.05,5-normal,,0,0,0,,{\bord3\fs85\shad0\c&HE88E17&\3c&HFAF8F6&\pos(203,88)\b1}Panting
+Dialogue: 0,0:16:30.30,0:16:32.05,5-normal,,0,0,0,,{\bord3\fs90\shad0\c&H0D40D0&\3c&H000000&\pos(1762.8,492)\b1}Running
+Dialogue: 0,0:16:34.05,0:16:39.81,tanda-5,signs,0,0,0,,{\fs99\bord8\shad0\c&H9661F0&\3c&HF7F6F7&\pos(1740.4,517.6)}Ahhh...
+Dialogue: 0,0:16:34.05,0:16:39.81,tanda-5,signs,0,0,0,,{\fs99\bord4\shad0\c&H9661F0&\3c&H281E3A&\pos(1740.4,517.6)}Ahhh...
+Dialogue: 0,0:19:09.66,0:19:13.21,tanda-5,signs,0,0,0,,{\bord3\fs75\shad0\c&H292B33&\3c&HB3B7B4&\fad(1000,0)\pos(680,448)}Oden Izakaya, Delicious!
+Dialogue: 0,0:00:02.79,0:00:04.63,dialogue,,0,0,0,,Can we not meet here?
+Dialogue: 0,0:00:04.71,0:00:05.92,dialogue,,0,0,0,,It's incredibly noisy.
+Dialogue: 0,0:00:06.50,0:00:08.96,dialogue,,0,0,0,,And I hate pachinko.
+Dialogue: 0,0:00:09.05,0:00:11.72,dialogue,,0,0,0,,It's because you forbade me\Nfrom going to Blue Crystals.
+Dialogue: 0,0:00:11.80,0:00:13.47,dialogue,,0,0,0,,That's why we're meeting here.
+Dialogue: 0,0:00:13.55,0:00:15.26,dialogue,,0,0,0,,That's true. My apologies.
+Dialogue: 0,0:00:16.80,0:00:19.81,dialogue,,0,0,0,,You haven't forgotten\Nour promise, have you?
+Dialogue: 0,0:00:32.44,0:00:35.57,dialogue,,0,0,0,,You're back! I've been waiting!
+Dialogue: 0,0:00:35.66,0:00:38.28,dialogue,,0,0,0,,- Mirabelle...\N- Welcome back...
+Dialogue: 0,0:02:15.71,0:02:19.05,dialogue,,0,0,0,,I'm glad we all made it back to town safely.
+Dialogue: 0,0:02:19.59,0:02:21.60,dialogue,,0,0,0,,Margaret, what are your plans now?
+Dialogue: 0,0:02:21.68,0:02:25.43,dialogue,,0,0,0,,I'll pick up my dog from the pet hotel\Nand then head home.
+Dialogue: 0,0:02:25.52,0:02:28.60,dialogue,,0,0,0,,You should drop by Blue Crystals sometime.
+Dialogue: 0,0:02:28.69,0:02:30.10,dialogue,,0,0,0,,Why don't you just join us?
+Dialogue: 0,0:02:30.60,0:02:33.77,dialogue,,0,0,0,,Okay... I'll consider it.
+Dialogue: 0,0:02:33.86,0:02:35.40,dialogue,,0,0,0,,Actually, let's go there now...
+Dialogue: 0,0:02:35.48,0:02:38.78,dialogue,,0,0,0,,But I have to go to the pet hotel first.
+Dialogue: 0,0:02:38.86,0:02:39.70,dialogue,,0,0,0,,Excuse me!
+Dialogue: 0,0:02:39.78,0:02:41.57,dialogue,,0,0,0,,You could just visit for a bit!
+Dialogue: 0,0:02:41.66,0:02:43.83,dialogue,,0,0,0,,My dog... My dog is waiting for me!
+Dialogue: 0,0:02:43.91,0:02:45.83,dialogue,,0,0,0,,Come over as soon as you get him!
+Dialogue: 0,0:02:45.91,0:02:46.75,dialogue,,0,0,0,,Are you some kind of stalker?
+Dialogue: 0,0:02:46.83,0:02:48.71,dialogue,,0,0,0,,The guild will get dirtied by my dog!
+Dialogue: 0,0:02:48.79,0:02:51.12,dialogue,,0,0,0,,No one will mind if it gets dirty!
+Dialogue: 0,0:02:51.21,0:02:52.25,dialogue,,0,0,0,,The place is super messy anyway!
+Dialogue: 0,0:02:52.33,0:02:53.17,dialogue,,0,0,0,,Hey, you jerk!
+Dialogue: 0,0:02:53.25,0:02:55.17,dialogue,,0,0,0,,I need to get my dog!
+Dialogue: 0,0:02:55.25,0:02:56.96,dialogue,,0,0,0,,My doggy!
+Dialogue: 0,0:02:57.05,0:02:59.55,dialogue,,0,0,0,,Margaret!
+Dialogue: 0,0:03:08.81,0:03:12.27,dialogue,,0,0,0,,I didn't want to get too close to anyone,
+Dialogue: 0,0:03:12.35,0:03:14.36,dialogue,,0,0,0,,but they invited me.
+Dialogue: 0,0:03:15.94,0:03:17.23,dialogue,,0,0,0,,Come to think of it,
+Dialogue: 0,0:03:17.65,0:03:21.45,dialogue,,0,0,0,,I don't think I've ever called you\Nby your name.
+Dialogue: 0,0:03:22.32,0:03:25.53,dialogue,,0,0,0,,Let's go home, Acorn.
+Dialogue: 0,0:03:27.70,0:03:29.62,dialogue,,0,0,0,,Stop it, Acorn.
+Dialogue: 0,0:03:29.71,0:03:31.67,dialogue,,0,0,0,,I'm not your big sister!
+Dialogue: 0,0:03:32.92,0:03:35.88,dialogue,,0,0,0,,Using honorifics makes us feel distant.
+Dialogue: 0,0:03:38.26,0:03:39.80,dialogue,,0,0,0,,Let's run, Acorn!
+Dialogue: 0,0:03:41.55,0:03:43.64,dialogue,,0,0,0,,{\pos(968,1043)}I have an important announcement.
+Dialogue: 0,0:03:44.30,0:03:47.06,dialogue,,0,0,0,,The plan led by Glenda is canceled.
+Dialogue: 0,0:03:47.14,0:03:49.60,dialogue,,0,0,0,,Apologize to Rein\Nand ask him to come back...
+Dialogue: 0,0:03:50.52,0:03:51.85,dialogue,,0,0,0,,Barrius, you bastard!
+Dialogue: 0,0:03:51.94,0:03:55.23,dialogue,,0,0,0,,You're the one who forced my partner\Nto push that plan forward!
+Dialogue: 0,0:03:55.31,0:03:58.82,dialogue,,0,0,0,,How dare you look down on us,\Nyou bald bastard!
+Dialogue: 0,0:03:58.90,0:03:59.74,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:03:59.82,0:04:01.45,dialogue,,0,0,0,,- Don't "huh" me, you idiot!\N- Ouch!
+Dialogue: 0,0:04:01.53,0:04:04.28,dialogue,,0,0,0,,Is your head completely empty,\Nyou bald bastard?
+Dialogue: 0,0:04:04.95,0:04:08.24,dialogue,,0,0,0,,Do you think no one will kill you\Njust because you're a guild master?
+Dialogue: 0,0:04:08.74,0:04:10.66,dialogue,,0,0,0,,Want to find out?
+Dialogue: 0,0:04:12.25,0:04:16.46,dialogue,,0,0,0,,You coward! You can't even talk back?
+Dialogue: 0,0:04:16.54,0:04:18.42,dialogue,,0,0,0,,Goodbye, Barrius.
+Dialogue: 0,0:04:18.50,0:04:21.30,dialogue,,0,0,0,,Don't leave your hair all over the floor.
+Dialogue: 0,0:04:21.38,0:04:23.30,dialogue,,0,0,0,,This isn't a hair salon!
+Dialogue: 0,0:04:26.51,0:04:28.06,dialogue,,0,0,0,,Damn it... I never thought...
+Dialogue: 0,0:04:28.14,0:04:30.72,dialogue,,0,0,0,,I never thought that\Njust by firing that idiot...
+Dialogue: 0,0:04:30.81,0:04:32.48,dialogue,,0,0,0,,things would turn out like this.
+Dialogue: 0,0:04:32.56,0:04:33.39,dialogue,,0,0,0,,Yeah!
+Dialogue: 0,0:04:34.14,0:04:36.65,dialogue,,0,0,0,,{\pos(966,1063)}"Emperor's Shields" Guild Rules!
+Dialogue: 0,0:04:36.73,0:04:38.07,dialogue,,0,0,0,,{\pos(966,1063)}We...
+Dialogue: 0,0:04:38.15,0:04:41.19,dialogue,,0,0,0,,live every day for adventure!
+Dialogue: 0,0:04:41.28,0:04:43.95,dialogue,,0,0,0,,To be able to adventure daily\Nis a blessing!
+Dialogue: 0,0:04:44.24,0:04:45.99,dialogue,,0,0,0,,Be grateful for adventure!
+Dialogue: 0,0:04:46.07,0:04:49.91,dialogue,,0,0,0,,Paving the way for adventure\Nis an adventure in itself!
+Dialogue: 0,0:04:49.99,0:04:52.20,dialogue,,0,0,0,,Margaret, shout louder!
+Dialogue: 0,0:04:52.29,0:04:54.16,dialogue,,0,0,0,,I can't hear a single sound!
+Dialogue: 0,0:04:54.25,0:04:55.08,dialogue,,0,0,0,,Director!
+Dialogue: 0,0:04:55.17,0:04:57.92,dialogue,,0,0,0,,I'm reciting the guild rules\Nmore seriously than anyone.
+Dialogue: 0,0:04:58.00,0:04:59.88,dialogue,,0,0,0,,Call me Guild Master.
+Dialogue: 0,0:04:59.96,0:05:02.71,dialogue,,0,0,0,,Then read the next part by yourself.
+Dialogue: 0,0:05:04.05,0:05:06.18,dialogue,,0,0,0,,I knew you were just lip-syncing.
+Dialogue: 0,0:05:06.26,0:05:07.43,dialogue,,0,0,0,,Margaret.
+Dialogue: 0,0:05:07.51,0:05:10.76,dialogue,,0,0,0,,{\an8}It's people like you who corrupt the organization.
+Dialogue: 0,0:05:10.85,0:05:12.14,dialogue,,0,0,0,,I'm sorry.
+Dialogue: 0,0:05:12.22,0:05:13.43,dialogue,,0,0,0,,Are you looking down on me?
+Dialogue: 0,0:05:13.52,0:05:15.10,dialogue,,0,0,0,,No, I'm not.
+Dialogue: 0,0:05:15.19,0:05:16.52,dialogue,,0,0,0,,Yes, I am looking down on you.
+Dialogue: 0,0:05:16.60,0:05:18.15,dialogue,,0,0,0,,I knew you were looking down on me.
+Dialogue: 0,0:05:18.23,0:05:19.11,dialogue,,0,0,0,,If you're going to do that,
+Dialogue: 0,0:05:19.19,0:05:21.36,dialogue,,0,0,0,,you should say "I'm looking down on you"\Nin person!
+Dialogue: 0,0:05:21.44,0:05:23.36,dialogue,,0,0,0,,That makes sense. I've learned something.
+Dialogue: 0,0:05:23.44,0:05:25.15,dialogue,,0,0,0,,You don't need to learn that!
+Dialogue: 0,0:05:26.36,0:05:27.53,dialogue,,0,0,0,,I heard you took a day off.
+Dialogue: 0,0:05:27.61,0:05:30.37,dialogue,,0,0,0,,Where did you go\Nwith those Blue Crystals people?
+Dialogue: 0,0:05:30.45,0:05:32.87,dialogue,,0,0,0,,Guam is nice. It's close by.
+Dialogue: 0,0:05:33.20,0:05:36.58,dialogue,,0,0,0,,Don't tell me you want\Nto join Blue Crystals?
+Dialogue: 0,0:05:37.00,0:05:40.21,dialogue,,0,0,0,,But unfortunately, Margaret Ells...
+Dialogue: 0,0:05:40.79,0:05:42.59,dialogue,,0,0,0,,What's unfortunate?
+Dialogue: 0,0:05:43.01,0:05:44.38,dialogue,,0,0,0,,That guild...
+Dialogue: 0,0:05:45.17,0:05:47.01,dialogue,,0,0,0,,is finished.
+Dialogue: 0,0:05:49.89,0:05:52.97,dialogue,,0,0,0,,No one's here. What happened?
+Dialogue: 0,0:05:53.06,0:05:56.27,dialogue,,0,0,0,,Elsie! Nina!
+Dialogue: 0,0:05:57.23,0:05:58.35,dialogue,,0,0,0,,Margaret!
+Dialogue: 0,0:05:58.44,0:06:00.11,dialogue,,0,0,0,,Did you come to see us?
+Dialogue: 0,0:06:00.48,0:06:02.94,dialogue,,0,0,0,,I was just walking my dog nearby.
+Dialogue: 0,0:06:03.03,0:06:04.28,dialogue,,0,0,0,,He's so cute!
+Dialogue: 0,0:06:04.36,0:06:07.15,dialogue,,0,0,0,,Don't you think he's gotten cuter\Nsince the last time you saw him?
+Dialogue: 0,0:06:07.24,0:06:09.66,dialogue,,0,0,0,,He was my sister's favorite dog.
+Dialogue: 0,0:06:09.74,0:06:11.91,dialogue,,0,0,0,,I've stopped using formal language\Nwith him now.
+Dialogue: 0,0:06:12.70,0:06:14.29,dialogue,,0,0,0,,So you two are finally on the same page.
+Dialogue: 0,0:06:14.37,0:06:15.50,dialogue,,0,0,0,,That's wonderful.
+Dialogue: 0,0:06:20.75,0:06:22.38,dialogue,,0,0,0,,You... You're...
+Dialogue: 0,0:06:22.46,0:06:23.55,dialogue,,0,0,0,,Barrius.
+Dialogue: 0,0:06:24.05,0:06:24.88,dialogue,,0,0,0,,Rein.
+Dialogue: 0,0:06:25.21,0:06:27.26,dialogue,,0,0,0,,I'm here today\Nbecause I have business with you.
+Dialogue: 0,0:06:27.34,0:06:29.26,dialogue,,0,0,0,,What business could you possibly have now?
+Dialogue: 0,0:06:29.34,0:06:30.93,dialogue,,0,0,0,,It seems like I'd be in the way\Nif I stayed.
+Dialogue: 0,0:06:31.01,0:06:32.60,dialogue,,0,0,0,,I'll take my leave.
+Dialogue: 0,0:06:32.68,0:06:33.76,dialogue,,0,0,0,,Why?
+Dialogue: 0,0:06:33.85,0:06:35.81,dialogue,,0,0,0,,There's no need for you\Nto leave, Margaret.
+Dialogue: 0,0:06:37.48,0:06:38.44,dialogue,,0,0,0,,Fine.
+Dialogue: 0,0:06:39.85,0:06:40.90,dialogue,,0,0,0,,I'm begging you.
+Dialogue: 0,0:06:40.98,0:06:42.98,dialogue,,0,0,0,,Come back to the Beast's Fangs!
+Dialogue: 0,0:06:44.44,0:06:45.40,dialogue,,0,0,0,,At this rate,
+Dialogue: 0,0:06:45.48,0:06:48.15,dialogue,,0,0,0,,the Beast's Fangs will surely collapse.
+Dialogue: 0,0:06:48.24,0:06:49.70,dialogue,,0,0,0,,To rebuild the guild,
+Dialogue: 0,0:06:49.78,0:06:51.66,dialogue,,0,0,0,,an excellent Enchanter is essential.
+Dialogue: 0,0:06:51.74,0:06:54.16,dialogue,,0,0,0,,We need your power!
+Dialogue: 0,0:06:54.70,0:06:57.58,dialogue,,0,0,0,,That guild is my everything.
+Dialogue: 0,0:06:58.00,0:06:59.62,dialogue,,0,0,0,,For the Beast's Fangs,
+Dialogue: 0,0:06:59.71,0:07:01.96,dialogue,,0,0,0,,I'm willing to sacrifice my life.
+Dialogue: 0,0:07:02.04,0:07:03.38,dialogue,,0,0,0,,So I'm begging you!
+Dialogue: 0,0:07:03.46,0:07:04.88,dialogue,,0,0,0,,Please come back!
+Dialogue: 0,0:07:04.96,0:07:06.76,dialogue,,0,0,0,,Then why did you lay me off\Nin the first place?
+Dialogue: 0,0:07:09.72,0:07:13.22,dialogue,,0,0,0,,I was complaining to a friend\Nat the tavern,
+Dialogue: 0,0:07:14.14,0:07:15.72,dialogue,,0,0,0,,and I just went with the flow...
+Dialogue: 0,0:07:16.85,0:07:19.35,dialogue,,0,0,0,,You laid me off just like that?
+Dialogue: 0,0:07:19.98,0:07:21.98,dialogue,,0,0,0,,What do you mean, "with the flow"?
+Dialogue: 0,0:07:22.06,0:07:24.06,dialogue,,0,0,0,,That's a ridiculous reason!
+Dialogue: 0,0:07:24.15,0:07:26.61,dialogue,,0,0,0,,Well, it's not entirely my fault.
+Dialogue: 0,0:07:27.11,0:07:28.57,dialogue,,0,0,0,,Lily, Margaret.
+Dialogue: 0,0:07:28.65,0:07:31.78,dialogue,,0,0,0,,You've had times when you wanted\Nto kick him out too, right?
+Dialogue: 0,0:07:31.86,0:07:34.66,dialogue,,0,0,0,,You must have realized by now\Nhow annoying this guy is.
+Dialogue: 0,0:07:34.74,0:07:38.58,dialogue,,0,0,0,,What are you talking about? No way!
+Dialogue: 0,0:07:45.38,0:07:49.51,dialogue,,0,0,0,,I... I don't understand\Nwhat Barrius is trying to say.
+Dialogue: 0,0:07:49.59,0:07:52.34,dialogue,,0,0,0,,I don't get it either. Sorry.
+Dialogue: 0,0:07:54.47,0:07:55.68,dialogue,,0,0,0,,Are you serious?
+Dialogue: 0,0:07:55.76,0:07:57.43,dialogue,,0,0,0,,Doesn't looking at this face\Nmake you angry?
+Dialogue: 0,0:07:57.51,0:07:59.18,dialogue,,0,0,0,,Don't you want to punch him?
+Dialogue: 0,0:07:59.27,0:08:02.52,dialogue,,0,0,0,,I haven't been angry once in my life.
+Dialogue: 0,0:08:02.60,0:08:06.90,dialogue,,0,0,0,,I want to punch every human I see,\Nbut Rein is the exception.
+Dialogue: 0,0:08:06.98,0:08:11.03,dialogue,,0,0,0,,At first, Rein was so serious\Nthat he wasn't annoying.
+Dialogue: 0,0:08:11.11,0:08:13.07,dialogue,,0,0,0,,But as time went by,
+Dialogue: 0,0:08:13.16,0:08:15.03,dialogue,,0,0,0,,you've all had enough of him, right?
+Dialogue: 0,0:08:17.70,0:08:20.70,dialogue,,0,0,0,,I... I didn't quite catch\Nwhat you just asked.
+Dialogue: 0,0:08:20.79,0:08:24.08,dialogue,,0,0,0,,I was thinking about something else.\NMy apologies.
+Dialogue: 0,0:08:24.17,0:08:25.92,dialogue,,0,0,0,,Come on, you two.
+Dialogue: 0,0:08:26.00,0:08:27.59,dialogue,,0,0,0,,We're talking about something important!
+Dialogue: 0,0:08:27.67,0:08:30.13,dialogue,,0,0,0,,Pay attention, will you?
+Dialogue: 0,0:08:32.84,0:08:34.51,dialogue,,0,0,0,,I'm reacting like this\Nbecause I heard you!
+Dialogue: 0,0:08:34.59,0:08:35.80,dialogue,,0,0,0,,Loud and clear!
+Dialogue: 0,0:08:35.89,0:08:38.93,dialogue,,0,0,0,,Even without listening closely,\Nthere's plenty to be aware of!
+Dialogue: 0,0:08:44.81,0:08:47.06,dialogue,,0,0,0,,Barri... Barrius...
+Dialogue: 0,0:08:47.15,0:08:48.23,dialogue,,0,0,0,,Barri... Barrius...
+Dialogue: 0,0:08:48.69,0:08:51.11,dialogue,,0,0,0,,I'm not going back to "Beast's Fangs."
+Dialogue: 0,0:08:51.19,0:08:54.20,dialogue,,0,0,0,,I'm staying with "Blue Crystals" forever.
+Dialogue: 0,0:08:54.78,0:08:56.62,dialogue,,0,0,0,,It's fun being with everyone.
+Dialogue: 0,0:08:56.70,0:08:58.20,dialogue,,0,0,0,,And they're all wonderful companions.
+Dialogue: 0,0:08:58.70,0:09:01.58,dialogue,,0,0,0,,We support each other\Nwhen someone's in trouble.
+Dialogue: 0,0:09:01.66,0:09:04.79,dialogue,,0,0,0,,I want to be that kind of adventurer here.
+Dialogue: 0,0:09:04.87,0:09:06.08,dialogue,,0,0,0,,Wait, Rein.
+Dialogue: 0,0:09:06.17,0:09:07.00,dialogue,,0,0,0,,What about the "Beast's Fangs"?
+Dialogue: 0,0:09:07.08,0:09:09.34,dialogue,,0,0,0,,Give it up already, Barrius.
+Dialogue: 0,0:09:14.84,0:09:16.18,dialogue,,0,0,0,,That's all there is to it.
+Dialogue: 0,0:09:17.05,0:09:18.51,dialogue,,0,0,0,,"Not just weapons,
+Dialogue: 0,0:09:18.60,0:09:21.22,dialogue,,0,0,0,,I can also grant all things with bonus points
+Dialogue: 0,0:09:21.31,0:09:23.73,dialogue,,0,0,0,,and then undo the effects at will.
+Dialogue: 0,0:09:23.81,0:09:25.73,dialogue,,0,0,0,,Is everyone else doing okay?"
+Dialogue: 0,0:09:25.81,0:09:27.81,dialogue,,0,0,0,,That's what Rein said.
+Dialogue: 0,0:09:28.90,0:09:30.82,dialogue,,0,0,0,,What the hell? I never said that!
+Dialogue: 0,0:09:36.95,0:09:37.99,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:09:39.20,0:09:41.20,dialogue,,0,0,0,,It seems Rein hasn't just found\Na place where he belongs,
+Dialogue: 0,0:09:41.29,0:09:43.70,dialogue,,0,0,0,,but has also found like-minded companions.
+Dialogue: 0,0:09:44.79,0:09:46.58,dialogue,,0,0,0,,I've made up my mind.
+Dialogue: 0,0:09:46.67,0:09:48.92,dialogue,,0,0,0,,I'm disbanding "Beast's Fangs."
+Dialogue: 0,0:09:49.00,0:09:51.55,dialogue,,0,0,0,,Rein, I'm sorry\Nfor kicking you out back then.
+Dialogue: 0,0:09:52.80,0:09:55.51,dialogue,,0,0,0,,I understand. I won't hold it against you.
+Dialogue: 0,0:09:57.38,0:09:58.72,dialogue,,0,0,0,,I'm off then, Rein.
+Dialogue: 0,0:09:59.60,0:10:01.68,dialogue,,0,0,0,,Cherish your comrades.
+Dialogue: 0,0:10:04.10,0:10:07.31,dialogue,,0,0,0,,That guild is finished.
+Dialogue: 0,0:10:07.77,0:10:10.77,dialogue,,0,0,0,,It's drowning in debt\Nand is about to collapse.
+Dialogue: 0,0:10:11.90,0:10:13.65,dialogue,,0,0,0,,Are you happy too?
+Dialogue: 0,0:10:13.73,0:10:15.82,dialogue,,0,0,0,,Why would Acorn be happy for you?
+Dialogue: 0,0:10:15.90,0:10:18.57,dialogue,,0,0,0,,Um... I'd like to ask you something.
+Dialogue: 0,0:10:19.03,0:10:23.95,dialogue,,0,0,0,,I heard "Blue Crystals" has huge debts\Nand is about to go under.
+Dialogue: 0,0:10:25.04,0:10:26.08,dialogue,,0,0,0,,Do you know anything about that?
+Dialogue: 0,0:10:26.16,0:10:27.66,dialogue,,0,0,0,,How should I know?
+Dialogue: 0,0:10:28.21,0:10:29.67,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:10:29.75,0:10:31.29,dialogue,,0,0,0,,- What kind of debt is it?\N- Won't you tell me?
+Dialogue: 0,0:10:31.38,0:10:32.21,dialogue,,0,0,0,,I don't know.
+Dialogue: 0,0:10:32.29,0:10:33.88,dialogue,,0,0,0,,- How much is it?\N- Well, I guess so.
+Dialogue: 0,0:10:33.96,0:10:34.80,dialogue,,0,0,0,,- I don't know.\N- Well, I guess so.
+Dialogue: 0,0:10:34.88,0:10:36.01,dialogue,,0,0,0,,Why do they owe money?
+Dialogue: 0,0:10:36.09,0:10:37.42,dialogue,,0,0,0,,- I don't know.\N- After all...
+Dialogue: 0,0:10:37.51,0:10:38.93,dialogue,,0,0,0,,- What kind of debt?\N- I'm not one of your members.
+Dialogue: 0,0:10:39.01,0:10:39.84,dialogue,,0,0,0,,- I don't know.\N- I'm not one of your members.
+Dialogue: 0,0:10:39.93,0:10:40.93,dialogue,,0,0,0,,How much do they owe?
+Dialogue: 0,0:10:41.01,0:10:42.01,dialogue,,0,0,0,,- I don't know.\N- Acorn.
+Dialogue: 0,0:10:42.39,0:10:43.26,dialogue,,0,0,0,,Let's go home.
+Dialogue: 0,0:10:43.35,0:10:44.68,dialogue,,0,0,0,,Are you leaving already?
+Dialogue: 0,0:10:45.35,0:10:46.81,dialogue,,0,0,0,,If you don't behave,
+Dialogue: 0,0:10:46.89,0:10:48.56,dialogue,,0,0,0,,I'll go back to using honorifics with you.
+Dialogue: 0,0:10:53.94,0:10:54.90,dialogue,,0,0,0,,Come again soon.
+Dialogue: 0,0:10:54.98,0:10:56.69,dialogue,,0,0,0,,You're always welcome.
+Dialogue: 0,0:10:57.28,0:10:58.99,dialogue,,0,0,0,,Okay, see you later.
+Dialogue: 0,0:11:09.79,0:11:11.00,dialogue,,0,0,0,,Debt?
+Dialogue: 0,0:11:11.29,0:11:12.63,dialogue,,0,0,0,,What debt?
+Dialogue: 0,0:11:12.71,0:11:14.63,dialogue,,0,0,0,,What are you talking about?
+Dialogue: 0,0:11:14.71,0:11:16.76,dialogue,,0,0,0,,I knew there was no such thing.
+Dialogue: 0,0:11:16.84,0:11:20.18,dialogue,,0,0,0,,Geez, so that's what\Nyou were worried about.
+Dialogue: 0,0:11:20.26,0:11:21.09,dialogue,,0,0,0,,Anyway,
+Dialogue: 0,0:11:21.18,0:11:23.05,dialogue,,0,0,0,,you defeated the Radiant Dragon,\Ndidn't you?
+Dialogue: 0,0:11:23.14,0:11:26.60,dialogue,,0,0,0,,Your adventurer rank is sure to go up.
+Dialogue: 0,0:11:26.68,0:11:29.64,dialogue,,0,0,0,,Ouch! That hurts!
+Dialogue: 0,0:11:30.60,0:11:31.69,dialogue,,0,0,0,,It's the Radiant Dragon.
+Dialogue: 0,0:11:32.10,0:11:33.15,dialogue,,0,0,0,,Is he imitating it?
+Dialogue: 0,0:11:35.77,0:11:37.78,dialogue,,0,0,0,,Everyone... thank you.
+Dialogue: 0,0:11:38.36,0:11:39.95,dialogue,,0,0,0,,What are you thanking us for?
+Dialogue: 0,0:11:40.36,0:11:45.24,dialogue,,0,0,0,,Before I came here,\Nmy hourly wage was 980 yen.
+Dialogue: 0,0:11:45.33,0:11:47.87,dialogue,,0,0,0,,Even though the work was rewarding,\NI was kicked out.
+Dialogue: 0,0:11:49.75,0:11:51.71,dialogue,,0,0,0,,But I've made it all the way here.
+Dialogue: 0,0:11:52.08,0:11:53.71,dialogue,,0,0,0,,If I hadn't joined this guild,
+Dialogue: 0,0:11:53.79,0:11:56.25,dialogue,,0,0,0,,I wouldn't have met all of you.
+Dialogue: 0,0:11:56.34,0:11:59.51,dialogue,,0,0,0,,And I never would've gone on an adventure\Nto fight the Radiant Dragon.
+Dialogue: 0,0:11:59.88,0:12:02.22,dialogue,,0,0,0,,I'm so happy to hear that.
+Dialogue: 0,0:12:02.30,0:12:04.26,dialogue,,0,0,0,,Do you want me to say more?
+Dialogue: 0,0:12:04.34,0:12:06.10,dialogue,,0,0,0,,Yes, go ahead!
+Dialogue: 0,0:12:06.18,0:12:10.81,dialogue,,0,0,0,,Uh, first of all... uh...
+Dialogue: 0,0:12:10.89,0:12:12.69,dialogue,,0,0,0,,I can't think of anything else!
+Dialogue: 0,0:12:17.36,0:12:19.53,dialogue,,0,0,0,,Elsie, Nina.
+Dialogue: 0,0:12:21.61,0:12:23.99,dialogue,,0,0,0,,I want to thank you too.
+Dialogue: 0,0:12:24.70,0:12:29.79,dialogue,,0,0,0,,If it weren't for you, I probably would\Nhave given up on being an adventurer.
+Dialogue: 0,0:12:30.75,0:12:34.67,dialogue,,0,0,0,,Thank you for supporting me\Nuntil I could stand on my own again.
+Dialogue: 0,0:12:35.29,0:12:37.25,dialogue,,0,0,0,,I'm glad you stuck with it.
+Dialogue: 0,0:12:37.34,0:12:40.51,dialogue,,0,0,0,,We're happy to see you\Nmaking a fresh start.
+Dialogue: 0,0:12:40.88,0:12:42.01,dialogue,,0,0,0,,Lily...
+Dialogue: 0,0:12:42.67,0:12:44.05,dialogue,,0,0,0,,What about me?
+Dialogue: 0,0:12:44.13,0:12:45.26,dialogue,,0,0,0,,There it is!
+Dialogue: 0,0:12:45.34,0:12:47.10,dialogue,,0,0,0,,That's exactly what's wrong with you!
+Dialogue: 0,0:12:47.51,0:12:48.64,dialogue,,0,0,0,,But...
+Dialogue: 0,0:12:49.14,0:12:51.06,dialogue,,0,0,0,,I think I'm getting tired of this.
+Dialogue: 0,0:12:51.14,0:12:53.31,dialogue,,0,0,0,,Tired? Tired of what?
+Dialogue: 0,0:12:53.69,0:12:55.23,dialogue,,0,0,0,,It's just such a hassle.
+Dialogue: 0,0:12:55.65,0:12:59.48,dialogue,,0,0,0,,And to be honest, I don't really care\Nabout other people's adventures.
+Dialogue: 0,0:13:00.15,0:13:01.57,dialogue,,0,0,0,,I'm sorry, everyone.
+Dialogue: 0,0:13:02.03,0:13:06.20,dialogue,,0,0,0,,I know saying this makes me unfit\Nto be a guild master.
+Dialogue: 0,0:13:08.20,0:13:11.04,dialogue,,0,0,0,,This guild is finished. It's disbanded.
+Dialogue: 0,0:13:11.70,0:13:12.54,dialogue,,0,0,0,,Dis...
+Dialogue: 0,0:13:12.62,0:13:15.08,dialogue,,0,0,0,,Disbanded? What do you mean?
+Dialogue: 0,0:13:15.17,0:13:18.75,dialogue,,0,0,0,,It means the Adventurers' Guild "Blue Crystals" will cease to exist.
+Dialogue: 0,0:13:19.13,0:13:22.21,dialogue,,0,0,0,,But Guild Master, what about us?
+Dialogue: 0,0:13:22.30,0:13:24.47,dialogue,,0,0,0,,Just join another guild.
+Dialogue: 0,0:13:24.84,0:13:28.18,dialogue,,0,0,0,,There are plenty of guilds\Nbetter than this dump.
+Dialogue: 0,0:13:28.26,0:13:30.39,dialogue,,0,0,0,,Just go to one of those.
+Dialogue: 0,0:13:30.47,0:13:32.22,dialogue,,0,0,0,,Wh... What?
+Dialogue: 0,0:13:32.31,0:13:34.39,dialogue,,0,0,0,,What's with this "tired" and "dump" talk?
+Dialogue: 0,0:13:34.48,0:13:35.73,dialogue,,0,0,0,,What are you even saying?
+Dialogue: 0,0:13:35.81,0:13:38.23,dialogue,,0,0,0,,That's why I apologized first.
+Dialogue: 0,0:13:40.69,0:13:41.57,dialogue,,0,0,0,,Lily!
+Dialogue: 0,0:13:41.65,0:13:43.28,dialogue,,0,0,0,,Where are you going?
+Dialogue: 0,0:13:50.03,0:13:53.08,dialogue,,0,0,0,,What are you doing in a place like this?
+Dialogue: 0,0:13:53.16,0:13:54.45,dialogue,,0,0,0,,Margaret.
+Dialogue: 0,0:13:55.58,0:13:57.75,dialogue,,0,0,0,,Are you going to join Blue Crystals?
+Dialogue: 0,0:13:57.83,0:13:59.21,dialogue,,0,0,0,,No way.
+Dialogue: 0,0:13:59.59,0:14:02.55,dialogue,,0,0,0,,They don't even see me as one of them.
+Dialogue: 0,0:14:02.63,0:14:05.05,dialogue,,0,0,0,,They won't answer any of my questions.
+Dialogue: 0,0:14:05.13,0:14:09.55,dialogue,,0,0,0,,Just because people get along\Ndoesn't mean they can be companions.
+Dialogue: 0,0:14:09.64,0:14:11.39,dialogue,,0,0,0,,I don't know what happened,
+Dialogue: 0,0:14:11.47,0:14:13.39,dialogue,,0,0,0,,but it's probably not what you think.
+Dialogue: 0,0:14:15.27,0:14:19.06,dialogue,,0,0,0,,Barriers between people
+Dialogue: 0,0:14:19.15,0:14:21.86,dialogue,,0,0,0,,are often due to small misunderstandings\Nor poor communication.
+Dialogue: 0,0:14:23.61,0:14:26.40,dialogue,,0,0,0,,Actually, you're just afraid, aren't you?
+Dialogue: 0,0:14:26.99,0:14:30.20,dialogue,,0,0,0,,Afraid you'll be rejected\Nif you ask to join.
+Dialogue: 0,0:14:30.28,0:14:32.41,dialogue,,0,0,0,,Afraid they won't accept you.
+Dialogue: 0,0:14:33.12,0:14:37.37,dialogue,,0,0,0,,Choosing to run away and live\Na stagnant life is always the easier path.
+Dialogue: 0,0:14:37.46,0:14:40.71,dialogue,,0,0,0,,But you still have to be brave and try.
+Dialogue: 0,0:14:41.75,0:14:42.79,dialogue,,0,0,0,,Though I'm the same way.
+Dialogue: 0,0:14:42.88,0:14:45.42,dialogue,,0,0,0,,I'm just clinging to "Beast's Fangs."
+Dialogue: 0,0:14:47.30,0:14:51.01,dialogue,,0,0,0,,You have to join Blue Crystals.
+Dialogue: 0,0:14:53.10,0:14:56.02,dialogue,,0,0,0,,Good luck. I'll be rooting for you.
+Dialogue: 0,0:15:06.61,0:15:08.20,dialogue,,0,0,0,,Found you, Lily.
+Dialogue: 0,0:15:10.24,0:15:11.37,dialogue,,0,0,0,,Lily...
+Dialogue: 0,0:15:19.04,0:15:19.96,dialogue,,0,0,0,,I... I say,
+Dialogue: 0,0:15:20.04,0:15:21.71,dialogue,,0,0,0,,how long are we going to stay like this?
+Dialogue: 0,0:15:21.79,0:15:24.09,dialogue,,0,0,0,,If you're bored, why don't you go home?
+Dialogue: 0,0:15:38.39,0:15:41.48,dialogue,,0,0,0,,Lily, I bought some bread.
+Dialogue: 0,0:15:49.49,0:15:50.32,dialogue,,0,0,0,,She actually ate it.
+Dialogue: 0,0:15:50.40,0:15:51.24,dialogue,,0,0,0,,What do you want?
+Dialogue: 0,0:15:51.32,0:15:54.41,dialogue,,0,0,0,,Excuse me, are you adventurers?
+Dialogue: 0,0:15:54.95,0:15:59.20,dialogue,,0,0,0,,I'm the guild master\Nof the guild "Elf's Bow".
+Dialogue: 0,0:15:59.29,0:16:00.87,dialogue,,0,0,0,,My name is Mia.
+Dialogue: 0,0:16:01.21,0:16:04.79,dialogue,,0,0,0,,Would you like to join "Elf's Bow"?
+Dialogue: 0,0:16:06.71,0:16:09.13,dialogue,,0,0,0,,This is "Elf's Bow."
+Dialogue: 0,0:16:11.80,0:16:13.68,dialogue,,0,0,0,,It's so nice. Not bad at all.
+Dialogue: 0,0:16:13.76,0:16:14.97,dialogue,,0,0,0,,Lily?
+Dialogue: 0,0:16:15.05,0:16:15.93,dialogue,,0,0,0,,We're confident
+Dialogue: 0,0:16:16.01,0:16:18.93,dialogue,,0,0,0,,that our service is second to none.
+Dialogue: 0,0:16:19.02,0:16:19.85,dialogue,,0,0,0,,Lily!
+Dialogue: 0,0:16:22.02,0:16:25.52,dialogue,,0,0,0,,Besides the member-only lounge and bar,
+Dialogue: 0,0:16:25.61,0:16:26.52,dialogue,,0,0,0,,Lily!
+Dialogue: 0,0:16:26.61,0:16:29.11,dialogue,,0,0,0,,we also have a fully equipped gym.
+Dialogue: 0,0:16:29.19,0:16:30.03,dialogue,,0,0,0,,Lily!
+Dialogue: 0,0:16:31.03,0:16:32.07,dialogue,,0,0,0,,Lily!
+Dialogue: 0,0:16:32.49,0:16:33.32,dialogue,,0,0,0,,Lily!
+Dialogue: 0,0:16:33.41,0:16:34.57,dialogue,,0,0,0,,We even have shower rooms and more.
+Dialogue: 0,0:16:34.66,0:16:38.20,dialogue,,0,0,0,,- We provide full support for adventurers.\N- Lily!
+Dialogue: 0,0:16:38.29,0:16:39.79,dialogue,,0,0,0,,Lily!
+Dialogue: 0,0:16:42.46,0:16:43.29,dialogue,,0,0,0,,Lily.
+Dialogue: 0,0:16:44.50,0:16:48.30,dialogue,,0,0,0,,Rein, I wanted to clear my head,
+Dialogue: 0,0:16:49.00,0:16:50.71,dialogue,,0,0,0,,but I guess I can't.
+Dialogue: 0,0:16:53.30,0:16:57.47,dialogue,,0,0,0,,Am I just a burden to Elsie?
+Dialogue: 0,0:16:57.85,0:17:01.18,dialogue,,0,0,0,,What does she really think of me?
+Dialogue: 0,0:17:01.68,0:17:03.89,dialogue,,0,0,0,,Is it all my fault?
+Dialogue: 0,0:17:06.90,0:17:12.82,dialogue,,0,0,0,,I just can't stop thinking about it.
+Dialogue: 0,0:17:16.91,0:17:19.79,dialogue,,0,0,0,,I should really talk to Elsie.
+Dialogue: 0,0:17:22.58,0:17:26.46,dialogue,,0,0,0,,What do you think of the facilities\Nand services at "Elf's Bow"?
+Dialogue: 0,0:17:26.79,0:17:29.25,dialogue,,0,0,0,,Well, they're certainly impeccable.
+Dialogue: 0,0:17:29.34,0:17:30.71,dialogue,,0,0,0,,I'm glad to hear that.
+Dialogue: 0,0:17:30.80,0:17:33.59,dialogue,,0,0,0,,To satisfy an adventurer like you,\NMiss Lily...
+Dialogue: 0,0:17:33.67,0:17:37.76,dialogue,,0,0,0,,- is our greatest--\N- Elsie asked you to bring us here, right?
+Dialogue: 0,0:17:37.85,0:17:38.76,dialogue,,0,0,0,,Elsie?
+Dialogue: 0,0:17:38.85,0:17:41.56,dialogue,,0,0,0,,Why bring up Elsie now?
+Dialogue: 0,0:17:41.64,0:17:44.18,dialogue,,0,0,0,,I suspected as much from the start.
+Dialogue: 0,0:17:44.27,0:17:46.52,dialogue,,0,0,0,,Please don't blame Miss Elsie.
+Dialogue: 0,0:17:46.60,0:17:50.73,dialogue,,0,0,0,,She helped me out in the past.
+Dialogue: 0,0:17:51.19,0:17:55.28,dialogue,,0,0,0,,She practically begged me\Nto take care of you two.
+Dialogue: 0,0:18:00.41,0:18:01.99,dialogue,,0,0,0,,So she told you.
+Dialogue: 0,0:18:02.49,0:18:03.87,dialogue,,0,0,0,,Elsie.
+Dialogue: 0,0:18:06.08,0:18:09.17,dialogue,,0,0,0,,If you knew the guild was going under\Nbecause of debt,
+Dialogue: 0,0:18:09.54,0:18:11.84,dialogue,,0,0,0,,you'd blame yourself, wouldn't you?
+Dialogue: 0,0:18:12.80,0:18:15.84,dialogue,,0,0,0,,I was willing to look like a jerk
+Dialogue: 0,0:18:15.92,0:18:18.59,dialogue,,0,0,0,,just to keep you\Nfrom carrying that burden.
+Dialogue: 0,0:18:18.68,0:18:21.76,dialogue,,0,0,0,,That only makes me worry more.
+Dialogue: 0,0:18:21.85,0:18:23.22,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:18:23.31,0:18:25.52,dialogue,,0,0,0,,I'm sorry. I was wrong.
+Dialogue: 0,0:18:28.69,0:18:30.19,dialogue,,0,0,0,,I'll tell you everything.
+Dialogue: 0,0:18:33.44,0:18:38.66,dialogue,,0,0,0,,I trained under a veteran adventurer\Nfor three years.
+Dialogue: 0,0:18:38.74,0:18:40.41,dialogue,,0,0,0,,Six years after going independent,
+Dialogue: 0,0:18:40.49,0:18:41.70,dialogue,,0,0,0,,I had made a name for myself.
+Dialogue: 0,0:18:41.78,0:18:44.75,dialogue,,0,0,0,,I was enjoying life\Nas an S-Rank adventurer.
+Dialogue: 0,0:18:45.16,0:18:46.75,dialogue,,0,0,0,,That was when...
+Dialogue: 0,0:18:47.87,0:18:52.04,dialogue,,0,0,0,,I heard my master had been\Nseverely injured by a dragon.
+Dialogue: 0,0:18:53.21,0:18:56.42,dialogue,,0,0,0,,I took a leave\Nand rushed to see him, but...
+Dialogue: 0,0:18:58.01,0:18:59.89,dialogue,,0,0,0,,Well, if it isn't Elsie.
+Dialogue: 0,0:19:01.89,0:19:04.18,dialogue,,0,0,0,,This brings back memories.
+Dialogue: 0,0:19:06.14,0:19:08.48,dialogue,,0,0,0,,Ma... Master!
+Dialogue: 0,0:19:16.40,0:19:20.78,dialogue,,0,0,0,,When the dragon bit me,\NI caught some kind of disease.
+Dialogue: 0,0:19:21.20,0:19:22.91,dialogue,,0,0,0,,Master!
+Dialogue: 0,0:19:22.99,0:19:26.41,dialogue,,0,0,0,,Some are physically broken,\Nothers are mentally scarred.
+Dialogue: 0,0:19:26.50,0:19:31.58,dialogue,,0,0,0,,To society, adventurers like us\Nare just disposable trash.
+Dialogue: 0,0:19:34.00,0:19:36.92,dialogue,,0,0,0,,I'm not the only unlucky one.
+Dialogue: 0,0:19:37.01,0:19:38.72,dialogue,,0,0,0,,This is just how things are.
+Dialogue: 0,0:19:39.34,0:19:40.80,dialogue,,0,0,0,,That's not right!
+Dialogue: 0,0:19:40.88,0:19:43.80,dialogue,,0,0,0,,This isn't right at all!
+Dialogue: 0,0:19:45.60,0:19:48.18,dialogue,,0,0,0,,Adventurers are treated\Nlike disposable tools.
+Dialogue: 0,0:19:48.27,0:19:50.81,dialogue,,0,0,0,,I wanted to change that.
+Dialogue: 0,0:19:51.52,0:19:55.11,dialogue,,0,0,0,,That's why I founded Blue Crystals.
+Dialogue: 0,0:19:55.77,0:19:58.32,dialogue,,0,0,0,,Broken adventurers would come here,
+Dialogue: 0,0:19:58.40,0:20:01.91,dialogue,,0,0,0,,and I would help them\Nget back on their feet.
+Dialogue: 0,0:20:02.61,0:20:06.49,dialogue,,0,0,0,,Blue Crystals was the place\Nwhere I'd realize my dream.
+Dialogue: 0,0:20:07.04,0:20:08.75,dialogue,,0,0,0,,At least, that was the plan.
+Dialogue: 0,0:20:11.67,0:20:14.71,dialogue,,0,0,0,,I've been in the red\Nfor the last two years.
+Dialogue: 0,0:20:14.79,0:20:17.21,dialogue,,0,0,0,,All my savings are gone.
+Dialogue: 0,0:20:19.09,0:20:21.43,dialogue,,0,0,0,,Blue Crystals is finished.
+Dialogue: 0,0:20:21.51,0:20:24.51,dialogue,,0,0,0,,But over 20 people\Nfound their footing here.
+Dialogue: 0,0:20:25.10,0:20:26.39,dialogue,,0,0,0,,My efforts weren't in vain.
+Dialogue: 0,0:20:26.81,0:20:28.85,dialogue,,0,0,0,,Just... hang in there a bit longer.
+Dialogue: 0,0:20:28.93,0:20:31.23,dialogue,,0,0,0,,I can't. There's no money left.
+Dialogue: 0,0:20:31.31,0:20:32.39,dialogue,,0,0,0,,I'll lend you 500 million.
+Dialogue: 0,0:20:32.94,0:20:35.61,dialogue,,0,0,0,,You can pay me back in four years or so.
+Dialogue: 0,0:20:36.32,0:20:37.82,dialogue,,0,0,0,,And if I can't?
+Dialogue: 0,0:20:37.90,0:20:39.61,dialogue,,0,0,0,,If you can't pay it back by then,
+Dialogue: 0,0:20:39.69,0:20:41.99,dialogue,,0,0,0,,you'll join my guild as an adventurer.
+Dialogue: 0,0:20:42.07,0:20:43.61,dialogue,,0,0,0,,We'll consider the money a signing bonus.
+Dialogue: 0,0:20:43.70,0:20:46.49,dialogue,,0,0,0,,Are you sure? 500 million for that?
+Dialogue: 0,0:20:46.58,0:20:47.66,dialogue,,0,0,0,,Of course.
+Dialogue: 0,0:20:47.74,0:20:50.45,dialogue,,0,0,0,,Getting the adventurer Elsie\Nfor 500 million...
+Dialogue: 0,0:20:50.54,0:20:52.16,dialogue,,0,0,0,,is a bargain.
+Dialogue: 0,0:20:53.21,0:20:57.17,dialogue,,0,0,0,,In three months,\NI have to join Emperor's Shields.
+Dialogue: 0,0:20:57.54,0:21:00.01,dialogue,,0,0,0,,So Blue Crystals ends here.
+Dialogue: 0,0:21:00.38,0:21:03.13,dialogue,,0,0,0,,I wanted to change\Nthe world of adventurers,
+Dialogue: 0,0:21:03.22,0:21:05.01,dialogue,,0,0,0,,but in the end, I changed nothing.
+Dialogue: 0,0:21:05.09,0:21:08.31,dialogue,,0,0,0,,It's all my fault.\NThe others did nothing wrong.
+Dialogue: 0,0:21:08.72,0:21:10.52,dialogue,,0,0,0,,Don't decide things on your own!
+Dialogue: 0,0:21:10.89,0:21:14.10,dialogue,,0,0,0,,You helped me get back on my feet\Nwhen I was at my lowest.
+Dialogue: 0,0:21:14.19,0:21:15.40,dialogue,,0,0,0,,And it's not just me.
+Dialogue: 0,0:21:15.48,0:21:18.40,dialogue,,0,0,0,,You've saved so many other adventurers!
+Dialogue: 0,0:21:18.98,0:21:22.90,dialogue,,0,0,0,,You aren't the only one who can help those\Nwho have suffered setbacks.
+Dialogue: 0,0:21:23.78,0:21:27.78,dialogue,,0,0,0,,I can help you too.
+Dialogue: 0,0:21:29.87,0:21:30.95,dialogue,,0,0,0,,Lily...
+Dialogue: 0,0:21:32.25,0:21:34.62,dialogue,,0,0,0,,To think I'm the one being helped\Nby an adventurer...
+Dialogue: 0,0:21:34.71,0:21:36.83,dialogue,,0,0,0,,I'm such a failure as a guild master.
+Dialogue: 0,0:21:36.92,0:21:37.88,dialogue,,0,0,0,,That's not true.
+Dialogue: 0,0:21:38.79,0:21:41.63,dialogue,,0,0,0,,Whether it was finding a new guild\Nfor everyone
+Dialogue: 0,0:21:41.71,0:21:43.88,dialogue,,0,0,0,,or lying for Lily's sake,
+Dialogue: 0,0:21:44.30,0:21:46.68,dialogue,,0,0,0,,you're always thinking\Nof your adventurers.
+Dialogue: 0,0:21:46.76,0:21:49.60,dialogue,,0,0,0,,You're a wonderful guild master.
+Dialogue: 0,0:21:49.97,0:21:53.27,dialogue,,0,0,0,,I love Blue Crystals.
+Dialogue: 0,0:21:53.35,0:21:56.23,dialogue,,0,0,0,,I'm staying here until the very end too.
+Dialogue: 0,0:21:57.27,0:21:58.48,dialogue,,0,0,0,,I'm going to...
+Dialogue: 0,0:21:58.56,0:22:00.86,dialogue,,0,0,0,,The adventurers of Blue Crystals will...
+Dialogue: 0,0:22:01.73,0:22:04.28,dialogue,,0,0,0,,earn 500 million in the next three months!
+Dialogue: 0,0:22:09.12,0:22:09.99,dialogue,,0,0,0,,TEE-HEE!

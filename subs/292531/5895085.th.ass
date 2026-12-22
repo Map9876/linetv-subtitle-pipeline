@@ -1,0 +1,68 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: 对话字,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: 1-屏幕字,Noto Sans,50,&H00000000,&H000000FF,&H00FEFEFE,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 2-对话字【上】,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: Default,TF Lanna,151,&H00FFFFFF,&H000000FF,&H00010119,&H000000FF,-1,0,0,0,100,100,0,0,1,13,3,2,10,10,6,1
+Style: 3-屏幕字【备注】,Noto Sans,70,&H00FFE790,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,3,7,96,96,65,1
+Style: 4-主题曲【OP-ED】,Noto Sans,99,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: 1-屏幕字 คำพูดอีกภาษา,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,3,2,10,10,160,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:41.35,0:00:43.10,5-normal,,0,0,0,,{\fs100\fad(150,0)\bord4\b1\c&H60FCFC&\3c&H3348DC&\pos(637.333,276.666)}ฟันสกัด
+Dialogue: 0,0:00:43.85,0:00:44.85,5-normal,,0,0,0,,{\fs100\b1\bord3\c&H1375F0&\3c&HC5FDFF&\fad(309,0)\pos(380.556,65.444)}ย่ำเงา
+Dialogue: 0,0:02:31.88,0:02:34.80,1-屏幕字,,0,0,0,,{\an5\fs115\fad(00,00)\fax\b1\shad0\bord20\fscx100\fscy100\3c&H000000&\c&HFFFFFF&\frz0\pos(381.067,242)}เกิดใหม่เป็น
+Dialogue: 0,0:02:31.88,0:02:34.80,1-屏幕字,,0,0,0,,{\an5\fs205\fad(00,00)\fax\b1\shad0\bord20\fscx100\fscy100\3c&HFFFFFF&\c&H5F3104&\frz0\pos(1167.467,196)}อัศวินเกราะหนัก
+Dialogue: 0,0:02:31.88,0:02:34.80,1-屏幕字,,0,0,0,,{\an5\fs90\fad(00,00)\fax\b1\shad0\bord7\fscx100\fscy100\3c&HFFFFFF&\c&H000000&\frz0\pos(1718.8,306)}ผู้ถูกขับไล่
+Dialogue: 0,0:02:31.88,0:02:34.80,1-屏幕字,,0,0,0,,{\an6\fs95\fad(00,00)\fax\b1\shad0\bord7\fscx100\fscy100\3c&HFFFFFF&\c&H000000&\frz0\pos(969.6,936)}แต่ใช้ความรู้จากเกมจน
+Dialogue: 0,0:02:31.88,0:02:34.80,1-屏幕字,,0,0,0,,{\an5\fs135\fad(00,00)\fax\b1\shad0\bord10\fscx100\fscy100\3c&HFFFFFF&\c&H00008E&\frz3.682\pos(1245.6,934)}ไร้เทียมทาน
+Dialogue: 0,0:03:49.12,0:03:54.08,1-屏幕字,,0,0,0,,{\an5\fs85\fad(450,480)\fax\b1\shad0\bord5\fscx100\fscy100\3c&H000000&\c&HFFFFFF&\frz0\pos(1166,880)}ตอนที่
+Dialogue: 0,0:03:49.12,0:03:54.08,1-屏幕字,,0,0,0,,{\an5\fs85\fad(450,480)\fax\b1\shad0\bord5\fscx100\fscy100\3c&H000000&\c&HFFFFFF&\frz0\pos(1564.38,880)}ยักษ์เงินบริสุทธิ์
+Dialogue: 0,0:04:11.52,0:04:15.81,4-normal,,0,0,0,,{\fs80\fad(420,600)\bord3\b1\c&HFFFFD5&\3c&HAE2D07&\pos(1299.6,47.4)}มอนสเตอร์ : คราย
+Dialogue: 0,0:04:47.05,0:04:51.39,5-normal,,0,0,0,,{\fs80\bord2\b1\c&H39FFFF&\3c&H2F77B4&\pos(285.111,159.556)}แรร์นี่!!
+Dialogue: 0,0:04:47.05,0:04:47.26,5-normal,,0,0,0,,{\pos(830,526)\fs70\b1\c&H8AE49C&\3c&H184221&}เก๊ง
+Dialogue: 0,0:04:47.26,0:04:47.64,5-normal,,0,0,0,,{\pos(1754,432)\fs70\b1\c&H84D1EE&\3c&H223B49&}เก๊ง
+Dialogue: 0,0:04:47.64,0:04:48.01,5-normal,,0,0,0,,{\pos(830,526)\fs70\b1\c&H8AE49C&\3c&H184221&}เก๊ง
+Dialogue: 0,0:04:48.01,0:04:48.39,5-normal,,0,0,0,,{\pos(1754,432)\fs70\b1\c&H84D1EE&\3c&H223B49&}เก๊ง
+Dialogue: 0,0:04:48.39,0:04:48.76,5-normal,,0,0,0,,{\pos(830,526)\fs70\b1\c&H8AE49C&\3c&H184221&}เก๊ง
+Dialogue: 0,0:04:48.76,0:04:49.14,5-normal,,0,0,0,,{\pos(1754,432)\fs70\b1\c&H84D1EE&\3c&H223B49&}เก๊ง
+Dialogue: 0,0:04:49.14,0:04:49.51,5-normal,,0,0,0,,{\pos(830,526)\fs70\b1\c&H8AE49C&\3c&H184221&}เก๊ง
+Dialogue: 0,0:04:49.51,0:04:49.89,5-normal,,0,0,0,,{\pos(1754,432)\fs70\b1\c&H84D1EE&\3c&H223B49&}เก๊ง
+Dialogue: 0,0:04:49.89,0:04:50.26,5-normal,,0,0,0,,{\pos(830,526)\fs70\b1\c&H8AE49C&\3c&H184221&}เก๊ง
+Dialogue: 0,0:04:50.26,0:04:50.64,5-normal,,0,0,0,,{\pos(1754,432)\fs70\b1\c&H84D1EE&\3c&H223B49&}เก๊ง
+Dialogue: 0,0:04:50.64,0:04:51.02,5-normal,,0,0,0,,{\pos(830,526)\fs70\b1\c&H8AE49C&\3c&H184221&}เก๊ง
+Dialogue: 0,0:04:51.02,0:04:51.39,5-normal,,0,0,0,,{\pos(1754,432)\fs70\b1\c&H84D1EE&\3c&H223B49&}เก๊ง
+Dialogue: 0,0:07:57.99,0:08:01.41,5-normal,,0,0,0,,{\move(745,414,833,414,29,3408)\fs100\b1\bord5.5\c&HFFFFEA&\3c&HFFFFEA&\fad(210,273)}อ๊บ
+Dialogue: 0,0:07:57.99,0:08:01.41,5-normal,,0,0,0,,{\move(745,414,833,414,29,3408)\fs100\b1\bord2\c&HC4C587&\3c&H715112&\fad(210,273)}อ๊บ
+Dialogue: 0,0:08:39.74,0:08:47.96,5-normal,,0,0,0,,{\fs80\fad(510,0)\bord3\b1\c&H472C04&\3c&HFFFFFF&\pos(1472.8,501.933)}พลังโจมตี
+Dialogue: 0,0:08:41.75,0:08:47.96,5-normal,,0,0,0,,{\fs80\bord3\fad(510,0)\b1\c&H472C04&\3c&HFFFFFF&\pos(1472.8,693)}พลังป้องกัน
+Dialogue: 0,0:08:44.33,0:08:47.96,5-normal,,0,0,0,,{\fs80\bord3\fad(510,0)\b1\c&H472C04&\3c&HFFFFFF&\pos(1584,885)}ฟื้นฟูตัวเองอัตโนมัติ
+Dialogue: 0,0:10:47.00,0:10:51.13,4-normal,,0,0,0,,{\bord3\fs85\b1\c&H2F2508&\3c&HF6F6F6&\pos(106.857,68.333)\fad(476,0)}มอนสเตอร์ : มิธริลโกเลม
+Dialogue: 0,0:13:44.67,0:13:46.76,5-normal,,0,0,0,,{\an5\fs90\fad(00,00)\fax\b1\shad4\bord4\fscx100\fscy100\4c&HFCFC93&\3c&HE8AD33&\c&HFFFFFF&\frz0\move(1750,164,1724,204,21,2023)}แพรี่
+Dialogue: 0,0:14:03.23,0:14:04.03,5-normal,,0,0,0,,{\fs90\fad(150,0)\bord3\b1\c&HDEFF47&\3c&H806307&\pos(542.665,83.333)}ชิลด์แบช
+Dialogue: 0,0:14:35.89,0:14:38.06,5-normal,,0,0,0,,{\fs90\bord3\b1\c&HDCF3FF&\3c&H3A42B7&\pos(555.999,309.999)}ไดซ์สทรัสต์
+Dialogue: 0,0:14:35.89,0:14:38.06,1-屏幕字,,0,0,0,,{\an4\fs90\fad(00,00)\fax\b1\shad4\bord4\fscx100\fscy100\4c&H439067&\3c&H093974&\c&H2EB1DB&\frz0\pos(779.714,641.714)}คริติคอล
+Dialogue: 0,0:15:09.30,0:15:10.84,5-normal,,0,0,0,,{\fs100\b1\bord3\c&H0D56D0&\3c&HE3FFFE&\fad(270,0)\pos(1748,440)}ย่ำเงา
+Dialogue: 0,0:16:02.39,0:16:03.31,5-normal,,0,0,0,,{\fs100\b1\bord4\c&H17182A&\3c&H408CF8&\fad(309,0)\pos(1459,222)}ย่ำเงา
+Dialogue: 0,0:16:13.53,0:16:14.87,1-屏幕字,,0,0,0,,{\an5\fs90\fad(00,00)\fax\b1\shad5\bord5\fscx100\fscy100\4c&H3A38E0&\3c&H2A21AF&\c&HB9FFFF&\frz0\pos(394,66)}ไดซ์สทรัสต์
+Dialogue: 0,0:16:50.82,0:16:51.82,5-normal,,0,0,0,,{\fs90\bord3\b1\c&HFFFEE6&\3c&HC28914&\pos(1018.932,187.467)}เอลม่า เอ็ดแวน
+Dialogue: 0,0:17:02.50,0:17:03.91,5-normal,,0,0,0,,{\fs85\fad(300,0)\bord0\b1\c&HDEFF47&\3c&HC3BC2F&\pos(191.332,124.666)}ไลฟ์ชิลด์
+Dialogue: 0,0:17:15.18,0:17:16.59,5-normal,,0,0,0,,{\fs100\b1\bord3\c&H0D56D0&\3c&HE3FFFE&\fad(309,0)\pos(351.667,80.444)}ย่ำเงา
+Dialogue: 0,0:17:20.76,0:17:21.93,5-normal,,0,0,0,,{\fs90\fad(150,0)\bord3\b1\c&HDEFF47&\3c&HAE2D07&\pos(638.665,52.666)}ชิลด์แบช
+Dialogue: 0,0:17:37.36,0:17:38.70,1-屏幕字,,0,0,0,,{\an5\fs90\fad(00,00)\fax\b1\shad5\bord5\fscx100\fscy100\4c&H3A38E0&\3c&H2A21AF&\c&HB9FFFF&\frz21.43\move(290,114,390,198,30,1323)}ไดซ์สทรัสต์
+Dialogue: 0,0:17:53.38,0:17:54.21,5-normal,,0,0,0,,{\an5\fs90\fad(00,00)\fax\b1\shad0\bord4\fscx100\fscy100\4c&HDA8F1D&\3c&HF78510&\c&HFFFFFF&\frz0\pos(908,76)}แพรี่
+Dialogue: 0,0:18:55.48,0:18:57.82,1-屏幕字,,0,0,0,,{\an5\fs90\fad(00,00)\fax\b1\shad4\bord4\fscx100\fscy100\4c&H439067&\3c&H093974&\c&H2EB1DB&\frz333.2\pos(1348,920)}คริติคอล
+Dialogue: 0,0:19:19.42,0:19:22.64,5-normal,,0,0,0,,{\shad3\fs75\fad(510,0)\bord3\b1\c&H02E1F7&\3c&H092955&\pos(1492,115.2)\4c&H201A0A&}ได้รับค่าประสบการณ์ 1342

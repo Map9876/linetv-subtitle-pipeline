@@ -73,7 +73,8 @@ const ICON_CAL='<svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1
 const ICON_LANG='<svg viewBox="0 0 24 24"><path d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg>';
 function parseDate(p){p=(p||'').trim();let m=p.match(/^(\d{4})-(\d{2})/);if(m)return{year:+m[1],month:+m[2]};m=p.match(/^([A-Z][a-z]{2})\s+\d+,\s*(\d{4})/);if(m)return{year:+m[2],month:MONTHS[m[1]]};return{year:null,month:null};}
 const LANG_ICON={"中文":"中","中文（繁體）":"繁","English":"英","日本語":"日","ภาษาไทย":"泰","Bahasa Melayu":"马","Bahasa Indonesia":"印","Tiếng Việt":"越","العربية":"阿","Português":"葡","Español":"西"};
-function langIcon(l){return LANG_ICON[l]||l.slice(0,1);}
+const LANG_CODE={"zh":"中","zh-Hant":"繁","en":"英","ja":"日","th":"泰","ms":"马","id":"印","vi":"越","ar":"阿","pt":"葡","es":"西"};
+function langIcon(l){return LANG_ICON[l]||LANG_CODE[l]||String(l||'').slice(0,2);}
 const LANGS=[["中文","中"],["中文（繁體）","繁"],["English","英"],["日本語","日"],["ภาษาไทย","泰"],["Bahasa Melayu","马"],["Bahasa Indonesia","印尼"],["Tiếng Việt","越"],["العربية","阿"],["Português","葡"],["Español","西"]];
 let DATA=[],activeLangs=new Set(),activeMonth='';
 fetch('./data.json').then(r=>r.json()).then(d=>{

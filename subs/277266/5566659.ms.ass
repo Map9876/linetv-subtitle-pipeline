@@ -1,0 +1,404 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+PlayDepth: 0
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: 对话字,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 定位用777,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,10,10,10,1
+Style: tuong dong,Noto Sans,120,&H004B8C81,&H000000FF,&H0041685B,&H00000000,-1,0,0,0,100,100,0,0,1,4,2,2,10,120,10,1
+Style: 对白字,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.77,0:00:05.73,5-normal,,0,0,0,,{\3a&H50&\bord4\fad(480,0)\fs100\b1\c&H4A565B&\3c&HFDFEFE&\pos(1589.6,629.6)}Farmasi
+Dialogue: 0,0:00:02.77,0:00:05.73,5-normal,,0,0,0,,{\3a&H50&\bord4\fad(480,0)\fs100\b1\c&H4A565B&\3c&HFDFEFE&\pos(1589.6,689.6)}Red dan Rit
+Dialogue: 0,0:00:03.39,0:00:05.73,5-normal,,0,0,0,,{\3a&H80&\bord4\fad(480,0)\fs100\b1\c&H0B0C0D&\3c&HFDFEFE&\pos(1589.6,629.6)}Farmasi
+Dialogue: 0,0:00:03.39,0:00:05.73,5-normal,,0,0,0,,{\3a&H80&\bord4\fad(480,0)\fs100\b1\c&H0B0C0D&\3c&HFDFEFE&\pos(1589.6,689.6)}Red dan Rit
+Dialogue: 1,0:00:50.32,0:00:55.36,4-normal,,0,0,0,超框,{\bord2\fad(1050,0)\fs80\b1\c&H16FFFB&\3c&H1D4947&\pos(1266,374.4)}Banished from{\bord1\fad(1050,0)\fs80\b1\pos(1278,256)\c&H1B1915&\3c&H1B1915&} the Hero's Party
+Dialogue: 0,0:00:50.32,0:00:55.36,4-normal,,0,0,0,超框,{\3a&H15&\bord6\fad(1050,0)\fs80\b1\c&H16FFFB&\3c&HFDF7EF&\pos(1266,374.4)}Banished from the Hero's Party
+Dialogue: 1,0:00:50.32,0:00:55.36,4-normal,,0,0,0,超框,{\bord1\fad(1050,0)\fs80\b1\c&H1B1915&\3c&H1B1915&\pos(1266,434.4)}I Decided to Live a Quiet Life
+Dialogue: 0,0:00:50.32,0:00:55.36,4-normal,,0,0,0,超框,{\3a&H15&\bord6\fad(1050,0)\fs80\b1\c&H16FFFB&\3c&HFDF7EF&\pos(1266,434.4)}I Decided to Live a Quiet Life
+Dialogue: 1,0:00:50.32,0:00:55.36,4-normal,,0,0,0,,{\bord2\fad(1050,0)\fs80\b1\c&H16FFFB&\3c&H1D4947&\pos(1266,494.4)}in the{\bord1\fad(1050,0)\fs80\b1\pos(1278,376)\c&H1B1915&\3c&H1B1915&} Countryside
+Dialogue: 0,0:00:50.32,0:00:55.36,4-normal,,0,0,0,,{\3a&H15&\bord6\fad(1050,0)\fs80\b1\c&H16FFFB&\3c&HFDF7EF&\pos(1266,494.4)}in the Countryside
+Dialogue: 0,0:02:06.98,0:02:12.98,5-normal,,0,0,0,超框,{\bord2\fad(900,900)\fs100\b1\3a&H45&\c&H08FCF9&\3c&H1AB69F&\pos(1632.171,840.8)}Sebab untuk{\bord2\fad(900,900)\fs100\b1\3a&H45&\c&HFBFEFC&\3c&H1AB69F&\pos(1632.171,840.8)} Wain Madu
+Dialogue: 0,0:02:56.24,0:02:57.81,对话字,,0,0,0,补,(Farmasi Red dan Rit)
+Dialogue: 0,0:00:30.24,0:00:31.78,对话字,,0,0,0,,Selamat pagi, Red!
+Dialogue: 0,0:00:31.78,0:00:32.92,对话字,,0,0,0,,Selamat pagi.
+Dialogue: 0,0:02:14.27,0:02:15.78,对话字,,0,0,0,,Saya teka awak tidak pernah tahu.
+Dialogue: 0,0:02:16.56,0:02:19.28,对话字,,0,0,0,,Jika seseorang tanya saya sebelum ini,
+Dialogue: 0,0:02:19.71,0:02:22.12,对话字,,0,0,0,,saya memang tidak pernah fikir\Nkita akan hidup sebegini pada suatu hari.
+Dialogue: 0,0:02:23.03,0:02:26.62,对话字,,0,0,0,,Saya pernah bayangkan saya melawan\NRaja Iblis bersama Hero Ruti di masa hadapan,
+Dialogue: 0,0:02:27.04,0:02:31.63,对话字,,0,0,0,,atau melindungi ibu kota sebagai\Nnaib kapten Kesateria Bahamut.
+Dialogue: 0,0:02:31.63,0:02:36.13,对话字,,0,0,0,,Saya juga bayangkan saya ada sebuah\Nestet kecil dan saya menjadi bangsawan.
+Dialogue: 0,0:02:36.13,0:02:38.52,对话字,,0,0,0,,Saya tak pernah bayangkan saya akan buka farmasi
+Dialogue: 0,0:02:38.52,0:02:40.96,对话字,,0,0,0,,bersama seorang puteri\Ndi wilayah sempadan Zoltan.
+Dialogue: 0,0:02:40.96,0:02:42.72,对话字,,0,0,0,,Red!
+Dialogue: 0,0:02:43.42,0:02:45.33,对话字,,0,0,0,,Saya sudah siap!
+Dialogue: 0,0:02:45.33,0:02:46.71,对话字,,0,0,0,,Terima kasih.
+Dialogue: 0,0:02:46.71,0:02:49.10,对话字,,0,0,0,,Kita makan salad herba\Ndan telur dadar untuk tengah hari.
+Dialogue: 0,0:02:50.02,0:02:51.35,对话字,,0,0,0,,Bagus!
+Dialogue: 0,0:02:51.79,0:02:54.33,对话字,,0,0,0,,Saya rasa kehidupan begini boleh tahan juga.
+Dialogue: 0,0:02:56.24,0:02:57.81,对话字,,0,0,0,,Selamat datang!
+Dialogue: 0,0:02:59.70,0:03:01.04,对话字,,0,0,0,,Heroin Rit!
+Dialogue: 0,0:03:01.04,0:03:02.70,对话字,,0,0,0,,Kenapa awak di kedai Red?
+Dialogue: 0,0:03:02.70,0:03:04.83,对话字,,0,0,0,,Apa yang sedang berlaku, Red?
+Dialogue: 0,0:03:04.83,0:03:07.68,对话字,,0,0,0,,Banyak kejadian yang berlaku.
+Dialogue: 0,0:03:07.68,0:03:11.54,对话字,,0,0,0,,Saya bersara sebagai pengembara\Ndan mula bekerja di farmasi.
+Dialogue: 0,0:03:11.54,0:03:13.79,对话字,,0,0,0,,Saya tinggal dengan Red sekarang.
+Dialogue: 0,0:03:15.12,0:03:17.62,对话字,,0,0,0,,Jelaskan apa yang sedang berlaku!
+Dialogue: 0,0:03:17.62,0:03:18.86,对话字,,0,0,0,,Saya dah cakap,\Nbanyak kejadian yang berlaku.
+Dialogue: 0,0:03:18.86,0:03:20.34,对话字,,0,0,0,,Apa maksud tu?
+Dialogue: 0,0:03:20.34,0:03:22.13,对话字,,0,0,0,,Maksud saya, banyak kejadian yang berlaku.
+Dialogue: 0,0:03:23.51,0:03:24.64,对话字,,0,0,0,,Tidak apa.
+Dialogue: 0,0:03:24.64,0:03:27.39,对话字,,0,0,0,,Nak beli sebotol posyen?
+Dialogue: 0,0:03:28.18,0:03:29.59,对话字,,0,0,0,,Baiklah, saya beli sebotol posyen.
+Dialogue: 0,0:03:29.59,0:03:30.64,对话字,,0,0,0,,Tak mungkin...
+Dialogue: 0,0:03:31.38,0:03:34.52,对话字,,0,0,0,,Heroin Rit tidak boleh bersama dengan Red!
+Dialogue: 0,0:03:35.28,0:03:36.39,对话字,,0,0,0,,Hei, Maya!
+Dialogue: 0,0:03:36.39,0:03:37.82,对话字,,0,0,0,,Mari kita pergi, Oliver!
+Dialogue: 0,0:03:37.82,0:03:39.53,对话字,,0,0,0,,Saya akan kembali, Cik Rit!
+Dialogue: 0,0:03:39.53,0:03:40.61,对话字,,0,0,0,,Tunggu sebentar!
+Dialogue: 0,0:03:41.05,0:03:44.88,对话字,,0,0,0,,Pengembara paling kuat di Zoltan\Nmenjadi pekerja di farmasi.
+Dialogue: 0,0:03:44.88,0:03:47.38,对话字,,0,0,0,,Tentu mereka akan terkejut.
+Dialogue: 0,0:03:47.38,0:03:51.42,对话字,,0,0,0,,Awak boleh menjadi pengembara pada\Nbila-bila masa awak mahu
+Dialogue: 0,0:03:51.42,0:03:53.60,对话字,,0,0,0,,dan bersara sesuka hati.
+Dialogue: 0,0:03:53.60,0:03:56.63,对话字,,0,0,0,,Itu jenis pekerjaan bebas.
+Dialogue: 0,0:03:56.63,0:03:57.63,对话字,,0,0,0,,Benar!
+Dialogue: 0,0:03:58.31,0:04:00.19,对话字,,0,0,0,,Saya ingin minum wain madu!
+Dialogue: 0,0:04:00.19,0:04:01.01,对话字,,0,0,0,,Wain madu?
+Dialogue: 0,0:04:01.01,0:04:02.70,对话字,,0,0,0,,Itu alkohol madu!
+Dialogue: 0,0:04:02.70,0:04:05.66,对话字,,0,0,0,,Saya tahu, tapi kenapa awak\Ntiba-tiba nak minum wain madu?
+Dialogue: 0,0:04:05.66,0:04:08.16,对话字,,0,0,0,,Tiada sebab tertentu.
+Dialogue: 0,0:04:08.16,0:04:10.14,对话字,,0,0,0,,Saya hanya teringin minum.
+Dialogue: 0,0:04:10.14,0:04:12.54,对话字,,0,0,0,,Memang keadaan ini\Nakan berlaku kadangkala.
+Dialogue: 0,0:04:12.54,0:04:13.78,对话字,,0,0,0,,Akan tetapi, kita tiada wain madu di sini.
+Dialogue: 0,0:04:13.78,0:04:15.10,对话字,,0,0,0,,Tapi, kita ada wain anggur.
+Dialogue: 0,0:04:15.10,0:04:17.35,对话字,,0,0,0,,Saya nak juga minum wain madu.
+Dialogue: 0,0:04:17.35,0:04:19.11,对话字,,0,0,0,,Boleh saya pergi membeli wain madu?
+Dialogue: 0,0:04:19.11,0:04:22.36,对话字,,0,0,0,,Boleh, pastikan awak kembali\Nsebelum kita tutup kedai nanti.
+Dialogue: 0,0:04:23.11,0:04:24.57,对话字,,0,0,0,,Saya pergi dulu ya.
+Dialogue: 0,0:04:25.97,0:04:27.28,对话字,,0,0,0,,Semoga berjaya!
+Dialogue: 0,0:04:31.48,0:04:34.20,对话字,,0,0,0,,Biar saya masak sesuatu yang sesuai dimakan\Ndengan wain madu untuk makan malam.
+Dialogue: 0,0:04:34.20,0:04:37.41,对话字,,0,0,0,,Roti dan stu keju.
+Dialogue: 0,0:04:38.56,0:04:40.09,对话字,,0,0,0,,Selamat datang!
+Dialogue: 0,0:04:41.14,0:04:43.44,对话字,,0,0,0,,Encik Albert?
+Dialogue: 0,0:04:43.44,0:04:45.22,对话字,,0,0,0,,Kedai yang kecil.
+Dialogue: 0,0:04:45.75,0:04:46.98,对话字,,0,0,0,,Terima kasih.
+Dialogue: 0,0:04:46.98,0:04:49.85,对话字,,0,0,0,,Ubat apa yang awak cari?
+Dialogue: 0,0:04:50.81,0:04:53.42,对话字,,0,0,0,,Saya datang sini bukan untuk membeli ubat.
+Dialogue: 0,0:04:54.33,0:04:56.72,对话字,,0,0,0,,Adakah awak puas hati\Ndengan tempat yang kecil ini?
+Dialogue: 0,0:04:56.72,0:04:58.11,对话字,,0,0,0,,Ya.
+Dialogue: 0,0:04:58.11,0:05:02.14,对话字,,0,0,0,,Di sinilah saya dapat menjual\Nubat yang saya buat untuk pelanggan saya.
+Dialogue: 0,0:05:02.14,0:05:05.10,对话字,,0,0,0,,Ini dah cukup baik\Nuntuk mewarnai hidup saya.
+Dialogue: 0,0:05:05.10,0:05:06.86,对话字,,0,0,0,,Selain itu, rakan sebilik yang comel...
+Dialogue: 0,0:05:07.99,0:05:09.06,对话字,,0,0,0,,Tak ada apa-apa.
+Dialogue: 0,0:05:09.06,0:05:10.92,对话字,,0,0,0,,Apa sekalipun, saya rasa gembira.
+Dialogue: 0,0:05:12.18,0:05:15.75,对话字,,0,0,0,,Seperti katak di bawah tempurung\Nyang hidup gembira ya?
+Dialogue: 0,0:05:16.27,0:05:17.67,对话字,,0,0,0,,Itu baik juga.
+Dialogue: 0,0:05:17.67,0:05:18.75,对话字,,0,0,0,,Hei, Pangkat D...
+Dialogue: 0,0:05:18.75,0:05:20.00,对话字,,0,0,0,,Ada soalan lagi?
+Dialogue: 0,0:05:20.71,0:05:22.46,对话字,,0,0,0,,Biar saya terus terang.
+Dialogue: 0,0:05:23.03,0:05:26.26,对话字,,0,0,0,,Adakah awak yang bunuh\Nberuang burung hantu itu?
+Dialogue: 0,0:05:26.58,0:05:27.88,对话字,,0,0,0,,Apa yang awak cakap ni?
+Dialogue: 0,0:05:27.88,0:05:30.26,对话字,,0,0,0,,Awak yang bunuh beruang burung hantu, kan?
+Dialogue: 0,0:05:30.26,0:05:35.27,对话字,,0,0,0,,Bukan pedang saya yang membunuh\Nberuang burung hantu itu.
+Dialogue: 0,0:05:35.61,0:05:38.55,对话字,,0,0,0,,Ia diserang oleh\Nmata pedang yang lebih tumpul.
+Dialogue: 0,0:05:38.55,0:05:43.15,对话字,,0,0,0,,Contohnya, pedang tembaga\Nseperti pedang awak.
+Dialogue: 0,0:05:43.15,0:05:45.51,对话字,,0,0,0,,Saya seorang pengembara Pangkat D.
+Dialogue: 0,0:05:45.51,0:05:47.28,对话字,,0,0,0,,Saya tidak berupaya\Nuntuk membunuh beruang burung hantu.
+Dialogue: 0,0:05:47.82,0:05:49.47,对话字,,0,0,0,,Saya tanya sekali lagi...
+Dialogue: 0,0:05:49.47,0:05:52.79,对话字,,0,0,0,,Adakah awak yang bunuh\Nberuang burung hantu itu? Red?
+Dialogue: 0,0:05:52.79,0:05:54.70,对话字,,0,0,0,,Saya dah cakap, bukan saya.
+Dialogue: 0,0:06:00.43,0:06:03.00,对话字,,0,0,0,,Asalnya, saya ingin jadikan awak\Nsebagai komrad saya,
+Dialogue: 0,0:06:03.00,0:06:04.35,对话字,,0,0,0,,tapi saya rasa saya silap.
+Dialogue: 0,0:06:11.50,0:06:12.60,对话字,,0,0,0,,Tunggu, Rit!
+Dialogue: 0,0:06:15.22,0:06:17.56,对话字,,0,0,0,,Rit! Kenapa awak di sini?
+Dialogue: 0,0:06:17.56,0:06:18.92,对话字,,0,0,0,,Albert.
+Dialogue: 0,0:06:18.92,0:06:21.87,对话字,,0,0,0,,Apa yang awak buat terhadap\Norang kesayangan saya?
+Dialogue: 0,0:06:21.87,0:06:23.77,对话字,,0,0,0,,Jawab dengan hati-hati, kalau tidak,\Nsaya akan bunuh awak.
+Dialogue: 0,0:06:25.26,0:06:27.40,对话字,,0,0,0,,Dia datang ajak saya untuk menyertainya.
+Dialogue: 0,0:06:31.53,0:06:33.78,对话字,,0,0,0,,Saya rasa dia hanya menguji saya tadi.
+Dialogue: 0,0:06:33.78,0:06:36.20,对话字,,0,0,0,,Bagaimana awak mari ke sini?
+Dialogue: 0,0:06:36.20,0:06:38.29,对话字,,0,0,0,,Kan awak berada di belakang meja tadi...
+Dialogue: 0,0:06:38.74,0:06:40.75,对话字,,0,0,0,,Saya tidak mahu kedai saya jadi rosak.
+Dialogue: 0,0:06:42.38,0:06:43.63,对话字,,0,0,0,,Keluar dari sini.
+Dialogue: 0,0:06:49.43,0:06:51.04,对话字,,0,0,0,,Red! Awak okey?
+Dialogue: 0,0:06:51.04,0:06:52.36,对话字,,0,0,0,,Awak tak apa-apa?
+Dialogue: 0,0:06:52.36,0:06:53.90,对话字,,0,0,0,,Tak ada apa-apa.
+Dialogue: 0,0:06:53.90,0:06:55.51,对话字,,0,0,0,,Baguslah kalau begitu.
+Dialogue: 0,0:06:55.51,0:06:58.21,对话字,,0,0,0,,Apa yang orang itu fikirkan?
+Dialogue: 0,0:06:58.21,0:07:00.72,对话字,,0,0,0,,Mungkin saya harus bunuh dia
+Dialogue: 0,0:07:00.72,0:07:02.52,对话字,,0,0,0,,dengan alasan nak pertahankan diri.
+Dialogue: 0,0:07:03.21,0:07:07.48,对话字,,0,0,0,,Albert adalah satu-satunya\Npengembara Pangkat B di Zoltan.
+Dialogue: 0,0:07:07.48,0:07:09.49,对话字,,0,0,0,,Awak tidak boleh bunuh dia sembarangan.
+Dialogue: 0,0:07:09.49,0:07:11.99,对话字,,0,0,0,,Walaupun keperibadiannya kurang baik,\Nbandar ini masih memerlukannya.
+Dialogue: 0,0:07:11.99,0:07:13.84,对话字,,0,0,0,,Saya juga rasa begitu...
+Dialogue: 0,0:07:13.84,0:07:15.79,对话字,,0,0,0,,Tapi awak masih awak, Red.
+Dialogue: 0,0:07:15.79,0:07:17.28,对话字,,0,0,0,,Kenapa awak tidak melawan balik?
+Dialogue: 0,0:07:17.28,0:07:20.46,对话字,,0,0,0,,Saya rasa dia takkan menyerang saya.
+Dialogue: 0,0:07:20.46,0:07:23.00,对话字,,0,0,0,,Bagaimana jika dia menyerang awak?
+Dialogue: 0,0:07:23.00,0:07:25.13,对话字,,0,0,0,,Saya akan lawan balik kalau begitu.
+Dialogue: 0,0:07:25.59,0:07:27.53,对话字,,0,0,0,,Macam mana awak boleh tahu kalau
+Dialogue: 0,0:07:27.53,0:07:30.11,对话字,,0,0,0,,dia akan melukai\Nawak dengan pedangnya atau tidak?
+Dialogue: 0,0:07:30.11,0:07:32.13,对话字,,0,0,0,,Bolehkah awak tahu?
+Dialogue: 0,0:07:32.13,0:07:33.70,对话字,,0,0,0,,Tiada orang yang tahu.
+Dialogue: 0,0:07:33.70,0:07:34.89,对话字,,0,0,0,,Walau apa-apa pun,
+Dialogue: 0,0:07:35.63,0:07:39.84,对话字,,0,0,0,,awak tak patut buang wain madu\Nyang awak beli ini di luar.
+Dialogue: 0,0:07:39.84,0:07:40.89,对话字,,0,0,0,,Maaf! Saya terlalu cuai.
+Dialogue: 0,0:07:41.34,0:07:45.40,对话字,,0,0,0,,Namun, saya agak gembira\Nkerana awak rasa marah demi saya.
+Dialogue: 0,0:07:46.74,0:07:47.75,对话字,,0,0,0,,Ya...
+Dialogue: 0,0:07:49.79,0:07:51.15,对话字,,0,0,0,,Minum!
+Dialogue: 0,0:07:51.15,0:07:54.02,对话字,,0,0,0,,Kita dah siapkan papan tanda dan perabot.
+Dialogue: 0,0:07:54.02,0:07:58.45,对话字,,0,0,0,,Saya rasa seperti\Nhidup baru kita sudah bermula!
+Dialogue: 0,0:07:59.02,0:08:01.21,对话字,,0,0,0,,Jadi, itu sebabnya awak ingin bersulang?
+Dialogue: 0,0:08:01.21,0:08:04.11,对话字,,0,0,0,,Betul...
+Dialogue: 0,0:08:07.09,0:08:08.25,对话字,,0,0,0,,Oh, ya!
+Dialogue: 0,0:08:08.25,0:08:10.21,对话字,,0,0,0,,Satu-satunya hal yang belum selesai\Nialah bilik mandi.
+Dialogue: 0,0:08:10.77,0:08:13.64,对话字,,0,0,0,,Saya boleh pergi berunding\Ndengan Gonze tentang itu.
+Dialogue: 0,0:08:13.64,0:08:17.06,对话字,,0,0,0,,Lebih bagus kalau dapat\Ntab mandi yang dapat muat untuk dua orang.
+Dialogue: 0,0:08:17.06,0:08:17.95,对话字,,0,0,0,,Dua orang?!
+Dialogue: 0,0:08:17.95,0:08:19.58,对话字,,0,0,0,,Maksud saya, saiz tab mandi!
+Dialogue: 0,0:08:19.58,0:08:20.92,对话字,,0,0,0,,Betul cakap awak!
+Dialogue: 0,0:08:20.92,0:08:22.60,对话字,,0,0,0,,Lebih baik kalau ada tab mandi yang besar.
+Dialogue: 0,0:08:22.60,0:08:23.67,对话字,,0,0,0,,Ya!
+Dialogue: 0,0:08:23.67,0:08:26.91,对话字,,0,0,0,,Saya nak berehat di tab mandi\Nselepas bekerja.
+Dialogue: 0,0:08:26.91,0:08:29.67,对话字,,0,0,0,,Oh ya, ada sebuah pusat sauna\Nyang saya suka.
+Dialogue: 0,0:08:29.67,0:08:30.91,对话字,,0,0,0,,Nak pergi bersama?
+Dialogue: 0,0:08:30.91,0:08:32.24,对话字,,0,0,0,,Nak!
+Dialogue: 0,0:08:32.67,0:08:34.74,对话字,,0,0,0,,Kita pergi pada hari cuti akan datang.
+Dialogue: 0,0:08:34.74,0:08:35.70,对话字,,0,0,0,,Okey!
+Dialogue: 0,0:08:39.28,0:08:40.95,对话字,,0,0,0,,Lazat!
+Dialogue: 0,0:08:43.43,0:08:44.73,对话字,,0,0,0,,Ayuh, Red.
+Dialogue: 0,0:08:44.73,0:08:45.87,对话字,,0,0,0,,Minum, minum!
+Dialogue: 0,0:08:45.87,0:08:46.76,对话字,,0,0,0,,Ya.
+Dialogue: 0,0:08:58.17,0:09:00.18,对话字,,0,0,0,,Bagaimana ia boleh jadi begini?
+Dialogue: 0,0:09:01.37,0:09:03.31,对话字,,0,0,0,,Apa yang terjadi?
+Dialogue: 0,0:09:03.31,0:09:06.60,对话字,,0,0,0,,Mengapa ini boleh jadi\Npertandingan kesabaran?
+Dialogue: 0,0:09:15.78,0:09:17.38,对话字,,0,0,0,,Adakah awak akan keluar, Sto-thun?
+Dialogue: 0,0:09:17.38,0:09:20.33,对话字,,0,0,0,,Saya masih nak mengeluarkan peluh lagi ni.
+Dialogue: 0,0:09:20.33,0:09:21.53,对话字,,0,0,0,,Ya!
+Dialogue: 0,0:09:21.53,0:09:23.55,对话字,,0,0,0,,Aduh, mengapa kamu begitu giat pula\Ndalam hal ini?
+Dialogue: 0,0:09:23.55,0:09:25.96,对话字,,0,0,0,,Kita datang ke sini untuk berpeluh,\Nsama seperti biasa.
+Dialogue: 0,0:09:26.35,0:09:28.04,对话字,,0,0,0,,Sementara itu,
+Dialogue: 0,0:09:28.04,0:09:32.04,对话字,,0,0,0,,saya tidak pernah berfikir Heroin Rit\Nakan bersama dengan awak, Red.
+Dialogue: 0,0:09:32.04,0:09:36.66,对话字,,0,0,0,,Bukankah lebih baik untuk\Nmembeli sebuah katil kembar?
+Dialogue: 0,0:09:36.66,0:09:38.14,对话字,,0,0,0,,Jangan peduli.
+Dialogue: 0,0:09:38.14,0:09:41.30,对话字,,0,0,0,,Jadi, hubungan kamu berdua\Nbelum sampai tahap itu ya?
+Dialogue: 0,0:09:41.30,0:09:45.27,对话字,,0,0,0,,Awak akan terlepas peluang\Njika berlengah lagi.
+Dialogue: 0,0:09:45.27,0:09:46.73,对话字,,0,0,0,,Jangan peduli!
+Dialogue: 0,0:09:46.73,0:09:49.87,对话字,,0,0,0,,Saya serius, tidakkah awak fikir\Nkatil kembar lebih baik?
+Dialogue: 0,0:09:49.87,0:09:50.98,对话字,,0,0,0,,Jangan peduli!
+Dialogue: 0,0:09:51.91,0:09:54.41,对话字,,0,0,0,,Teruk, saya cakap dengan kuat pula.
+Dialogue: 0,0:09:59.14,0:10:01.10,对话字,,0,0,0,,Ia pasti panas.
+Dialogue: 0,0:10:03.93,0:10:07.00,对话字,,0,0,0,,Saya sedang bercakap\Ntentang musim panas Zoltan.
+Dialogue: 0,0:10:07.00,0:10:11.32,对话字,,0,0,0,,Orang-orang dari Zoltan mesti\Nlebih malas pada musim panas, kan?
+Dialogue: 0,0:10:11.32,0:10:13.51,对话字,,0,0,0,,Mereka tidak bekerja dan tidak keluar.
+Dialogue: 0,0:10:13.51,0:10:15.76,对话字,,0,0,0,,Hanya tidur sepanjang hari.
+Dialogue: 0,0:10:15.76,0:10:20.51,对话字,,0,0,0,,Apa yang awak tahu tentang Zoltan\Nsedangkan awak bukan lahir di sini?
+Dialogue: 0,0:10:23.01,0:10:26.58,对话字,,0,0,0,,Orang-orang dari Zoltan\Njuga jadi malas pada musim sejuk.
+Dialogue: 0,0:10:30.28,0:10:31.77,对话字,,0,0,0,,Adakah dia akan keluar?
+Dialogue: 0,0:10:31.77,0:10:34.27,对话字,,0,0,0,,Akhirnya badan jadi panas.
+Dialogue: 0,0:10:34.99,0:10:36.15,对话字,,0,0,0,,Betul cakap awak.
+Dialogue: 0,0:10:36.15,0:10:38.78,对话字,,0,0,0,,Saya rasa alat pemanasnya\Nada masalah hari ini.
+Dialogue: 0,0:10:39.24,0:10:41.31,对话字,,0,0,0,,Mengapa awak memandang saya?
+Dialogue: 0,0:10:41.31,0:10:43.88,对话字,,0,0,0,,Apa yang kamu mahu?
+Dialogue: 0,0:10:43.88,0:10:46.41,对话字,,0,0,0,,Saya harus buat begini.
+Dialogue: 0,0:10:57.55,0:10:59.72,对话字,,0,0,0,,Adakah begini lebih panas?
+Dialogue: 0,0:11:05.10,0:11:08.98,对话字,,0,0,0,,Gonze!
+Dialogue: 0,0:11:12.69,0:11:16.19,对话字,,0,0,0,,Apa yang awak fikirkan\Nberada begitu lama awak di sana?
+Dialogue: 0,0:11:17.77,0:11:20.45,对话字,,0,0,0,,Saya lupa saya sedikit demam hari ini.
+Dialogue: 0,0:11:20.99,0:11:23.70,对话字,,0,0,0,,Awak ni memang ego.
+Dialogue: 0,0:11:23.70,0:11:24.83,对话字,,0,0,0,,Betul tu...
+Dialogue: 0,0:11:28.20,0:11:31.03,对话字,,0,0,0,,Sunyi betul di sini.
+Dialogue: 0,0:11:31.03,0:11:33.21,对话字,,0,0,0,,Tauke, adakah perniagaan di sini okey?
+Dialogue: 0,0:11:33.21,0:11:37.46,对话字,,0,0,0,,Tahu tak, ada sebuah rumah mandi\Nbaru dibuka baru-baru ini?
+Dialogue: 0,0:11:37.46,0:11:39.97,对话字,,0,0,0,,Rumah mandi besar yang\Ndibina para bangsawan, kan?
+Dialogue: 0,0:11:39.97,0:11:42.81,对话字,,0,0,0,,Ya, mereka memiliki sauna yang besar,
+Dialogue: 0,0:11:42.81,0:11:45.22,对话字,,0,0,0,,restoran dan juga pusat rawatan urut.
+Dialogue: 0,0:11:45.22,0:11:48.22,对话字,,0,0,0,,Jadi, nampaknya semua orang\Npergi ke sana sekarang.
+Dialogue: 0,0:11:48.22,0:11:51.14,对话字,,0,0,0,,Saya rasa saya bukan lawan mereka.
+Dialogue: 0,0:11:51.14,0:11:53.98,对话字,,0,0,0,,Jeff! Apakah awak nak mengalah\Ntanpa bersaing?
+Dialogue: 0,0:11:53.98,0:11:55.61,对话字,,0,0,0,,Belum cuba belum tahu.
+Dialogue: 0,0:11:56.77,0:12:00.11,对话字,,0,0,0,,Pusat sauna lama ini bukan lawan mereka.
+Dialogue: 0,0:12:00.90,0:12:02.47,对话字,,0,0,0,,Apalah sikap awak itu?
+Dialogue: 0,0:12:02.47,0:12:05.06,对话字,,0,0,0,,Saya akan terus datang ke sini\Nselagi pusat sauna ini masih berniaga.
+Dialogue: 0,0:12:05.06,0:12:06.88,对话字,,0,0,0,,Awak ada jual minuman di sini juga!
+Dialogue: 0,0:12:06.88,0:12:08.20,对话字,,0,0,0,,Beri saya bir!
+Dialogue: 0,0:12:08.20,0:12:09.83,对话字,,0,0,0,,Baiklah.
+Dialogue: 0,0:12:09.83,0:12:11.98,对话字,,0,0,0,,Saya juga! Beri saya bir, orang tua!
+Dialogue: 0,0:12:11.98,0:12:13.24,对话字,,0,0,0,,Saya akan terus datang juga!
+Dialogue: 0,0:12:13.24,0:12:13.96,对话字,,0,0,0,,Beri saya bir juga!
+Dialogue: 0,0:12:13.96,0:12:14.89,对话字,,0,0,0,,Saya juga!
+Dialogue: 0,0:12:14.89,0:12:17.06,对话字,,0,0,0,,Saya akan datang berpeluh bersama Red!
+Dialogue: 0,0:12:17.06,0:12:19.16,对话字,,0,0,0,,Saya tidak mahu bir.
+Dialogue: 0,0:12:19.16,0:12:21.34,对话字,,0,0,0,,Beri saya bir juga...
+Dialogue: 0,0:12:21.34,0:12:23.77,对话字,,0,0,0,,Kamu ni memang sekelompok orang aneh...
+Dialogue: 0,0:12:23.77,0:12:25.59,对话字,,0,0,0,,Apa sekalipun, terima kasih.
+Dialogue: 0,0:12:30.41,0:12:31.85,对话字,,0,0,0,,Satu lagi!
+Dialogue: 0,0:12:31.85,0:12:33.23,对话字,,0,0,0,,Baiklah.
+Dialogue: 0,0:12:37.21,0:12:39.67,对话字,,0,0,0,,Ini agak bagus, kan?
+Dialogue: 0,0:12:39.67,0:12:41.57,对话字,,0,0,0,,Ya.
+Dialogue: 0,0:12:45.17,0:12:47.79,对话字,,0,0,0,,Apa yang akan kita lakukan\Njika Jeff menutup tempat ini?
+Dialogue: 0,0:12:47.79,0:12:50.16,对话字,,0,0,0,,Saya suka pusat saunanya juga!
+Dialogue: 0,0:12:51.22,0:12:54.10,对话字,,0,0,0,,Takkan tidak ada sesuatu\Nyang boleh kita lakukan?
+Dialogue: 0,0:12:54.10,0:12:58.04,对话字,,0,0,0,,Kita boleh mengiklankan sesuatu\Nyang rumah mandi besar itu tiada...
+Dialogue: 0,0:12:58.50,0:13:00.80,对话字,,0,0,0,,Ia sangat murah, semua orang\Nboleh pergi sesuka hati!
+Dialogue: 0,0:13:00.80,0:13:03.05,对话字,,0,0,0,,Kita tidak boleh bersaing dengan wang...
+Dialogue: 0,0:13:03.43,0:13:04.93,对话字,,0,0,0,,Birnya juga sedap!
+Dialogue: 0,0:13:04.93,0:13:07.20,对话字,,0,0,0,,Mereka ada restoran, kan?
+Dialogue: 0,0:13:07.20,0:13:08.80,对话字,,0,0,0,,Saya pasti minuman\Ntidak dapat tewaskan mereka.
+Dialogue: 0,0:13:10.79,0:13:11.64,对话字,,0,0,0,,Saya membuat teh.
+Dialogue: 0,0:13:14.94,0:13:15.78,对话字,,0,0,0,,Ini teh awak.
+Dialogue: 0,0:13:15.78,0:13:16.90,对话字,,0,0,0,,Terima kasih!
+Dialogue: 0,0:13:16.90,0:13:19.22,对话字,,0,0,0,,Terima kasih kerana hidangkan teh!
+Dialogue: 0,0:13:20.31,0:13:24.85,对话字,,0,0,0,,Hei Red, ada tak cara yang baik untuk\Nmenarik lebih banyak pelanggan ke pusat sauna?
+Dialogue: 0,0:13:24.85,0:13:26.15,对话字,,0,0,0,,Jadi...
+Dialogue: 0,0:13:26.15,0:13:27.98,对话字,,0,0,0,,Sungguh wangi.
+Dialogue: 0,0:13:27.98,0:13:29.88,对话字,,0,0,0,,Ini adalah herba, kan?
+Dialogue: 0,0:13:29.88,0:13:30.94,对话字,,0,0,0,,Ya.
+Dialogue: 0,0:13:30.94,0:13:34.12,对话字,,0,0,0,,Saya campur beberapa herba yang\Nmembantu untuk mengurangkan keletihan.
+Dialogue: 0,0:13:34.12,0:13:37.37,对话字,,0,0,0,,Teh awak sungguh lazat, Abang Red!
+Dialogue: 0,0:13:38.01,0:13:39.33,对话字,,0,0,0,,Terima kasih.
+Dialogue: 0,0:13:42.53,0:13:43.86,对话字,,0,0,0,,Benar.
+Dialogue: 0,0:13:43.86,0:13:45.09,对话字,,0,0,0,,Mungkin cara itu dapat membantu...
+Dialogue: 0,0:13:47.26,0:13:48.52,对话字,,0,0,0,,Hei, tauke!
+Dialogue: 0,0:13:48.52,0:13:49.85,对话字,,0,0,0,,Kami datang lagi!
+Dialogue: 0,0:13:50.22,0:13:52.10,对话字,,0,0,0,,Selamat datang!
+Dialogue: 0,0:13:53.17,0:13:55.10,对话字,,0,0,0,,Ada bau wangi.
+Dialogue: 0,0:13:55.10,0:13:57.56,对话字,,0,0,0,,Saya tahu awak pasti dapat cium bau ini.
+Dialogue: 0,0:13:57.56,0:13:59.48,对话字,,0,0,0,,Kami membawa uncang wangi.
+Dialogue: 0,0:13:59.48,0:14:01.23,对话字,,0,0,0,,Uncang wangi?
+Dialogue: 0,0:14:01.23,0:14:02.37,对话字,,0,0,0,,Ya.
+Dialogue: 0,0:14:02.37,0:14:06.00,对话字,,0,0,0,,Kami sedang fikirkan cara untuk\Nmenarik lebih ramai pelanggan ke sini.
+Dialogue: 0,0:14:06.00,0:14:08.74,对话字,,0,0,0,,Kemudian, saya terfikir\Ntentang aromaterapi!
+Dialogue: 0,0:14:08.74,0:14:10.62,对话字,,0,0,0,,Apa tu?
+Dialogue: 0,0:14:11.17,0:14:15.46,对话字,,0,0,0,,Ada sekelompok orang yang tinggal\Ndi dalam pergunungan disebut bunian hutan.
+Dialogue: 0,0:14:15.46,0:14:18.12,对话字,,0,0,0,,Kehidupan mereka masih sangat primitif.
+Dialogue: 0,0:14:19.29,0:14:24.26,对话字,,0,0,0,,Setiap kali mereka jatuh sakit,\Nmereka minum sup herba
+Dialogue: 0,0:14:24.26,0:14:26.99,对话字,,0,0,0,,dan menghangatkan tubuh mereka dengan wap.
+Dialogue: 0,0:14:28.31,0:14:33.26,对话字,,0,0,0,,Saya fikir mungkin kita boleh menggunakan\Naromaterapi itu untuk sauna.
+Dialogue: 0,0:14:33.26,0:14:35.46,对话字,,0,0,0,,Ia ada herba di dalam,
+Dialogue: 0,0:14:35.46,0:14:37.62,对话字,,0,0,0,,jika kita gantungkannya\Ndi atas alat pemanas,
+Dialogue: 0,0:14:37.62,0:14:41.27,对话字,,0,0,0,,aroma akan menyebar di sekitar pusat sauna\Nbersama wap.
+Dialogue: 0,0:14:41.68,0:14:44.42,对话字,,0,0,0,,Ini sangat santai dan baik\Nuntuk kerongkong.
+Dialogue: 0,0:14:45.52,0:14:46.71,对话字,,0,0,0,,Apa fikiran awak?
+Dialogue: 0,0:14:46.71,0:14:49.03,对话字,,0,0,0,,Jika berhasil, saya boleh menjualnya\Nkepada awak buat jangka masa panjang.
+Dialogue: 0,0:14:49.39,0:14:51.48,对话字,,0,0,0,,Saya rasa idea ini amat menarik,
+Dialogue: 0,0:14:51.48,0:14:53.53,对话字,,0,0,0,,tapi, adakah ia akan berkesan?
+Dialogue: 0,0:14:54.83,0:14:56.79,对话字,,0,0,0,,Itulah yang harus kita cuba sekarang.
+Dialogue: 0,0:15:00.04,0:15:02.23,对话字,,0,0,0,,Ini bagus...
+Dialogue: 0,0:15:02.23,0:15:04.72,对话字,,0,0,0,,Ya, saya mencubanya di rumah juga,
+Dialogue: 0,0:15:04.72,0:15:07.05,对话字,,0,0,0,,tapi baunya jauh lebih baik di sauna.
+Dialogue: 0,0:15:07.05,0:15:10.05,对话字,,0,0,0,,Saya rasa awak dapat\Nbelajar ilmu yang baru setiap hari.
+Dialogue: 0,0:15:10.05,0:15:11.12,对话字,,0,0,0,,Apa fikiran awak?
+Dialogue: 0,0:15:11.12,0:15:13.96,对话字,,0,0,0,,Awak mungkin dapat teruskan\Nperniagaan dengan cara ini.
+Dialogue: 0,0:15:13.96,0:15:15.68,对话字,,0,0,0,,Betul cakap awak.
+Dialogue: 0,0:15:15.68,0:15:19.41,对话字,,0,0,0,,Mungkin itu akan menarik\Nsebahagian pelanggan.
+Dialogue: 0,0:15:19.41,0:15:22.52,对话字,,0,0,0,,Pusat sauna yang besar itu\Ntidak akan buat begini.
+Dialogue: 0,0:15:23.05,0:15:27.60,对话字,,0,0,0,,Perniagaan saya merosot kerana\Nsaya fikir saya tahu segala tentang sauna,
+Dialogue: 0,0:15:27.60,0:15:32.49,对话字,,0,0,0,,tapi saya belum terfikir\Nuntuk mengalah lagi.
+Dialogue: 0,0:15:33.84,0:15:37.03,对话字,,0,0,0,,Kamu telah banyak\Nberi pengajaran kepada saya.
+Dialogue: 0,0:15:37.03,0:15:41.03,对话字,,0,0,0,,Terima kasih Red, Nao, Cik Rit.
+Dialogue: 0,0:15:41.98,0:15:43.90,对话字,,0,0,0,,Saya akan beli beberapa uncang wangi ini
+Dialogue: 0,0:15:43.90,0:15:47.67,对话字,,0,0,0,,dan teruskan perniagaan saya untuk lebih lama.
+Dialogue: 0,0:15:47.67,0:15:49.44,对话字,,0,0,0,,Bagus!
+Dialogue: 0,0:15:49.44,0:15:50.88,对话字,,0,0,0,,Terima kasih.
+Dialogue: 0,0:15:51.43,0:15:54.53,对话字,,0,0,0,,Marilah mandi sauna dulu\Nsedangkan kamu dah datang sini.
+Dialogue: 0,0:16:00.45,0:16:02.89,对话字,,0,0,0,,Ini satu idea yang bagus!
+Dialogue: 0,0:16:03.25,0:16:05.20,对话字,,0,0,0,,Sauna seolah-olah diubahsuai!
+Dialogue: 0,0:16:06.15,0:16:07.94,对话字,,0,0,0,,Wanginya bau ini!
+Dialogue: 0,0:16:07.94,0:16:09.31,对话字,,0,0,0,,Pastilah!
+Dialogue: 0,0:16:09.31,0:16:11.15,对话字,,0,0,0,,Pasti pelanggan datang semula!
+Dialogue: 0,0:16:14.28,0:16:15.38,对话字,,0,0,0,,Ka... Kamu berdua ni!
+Dialogue: 0,0:16:15.38,0:16:17.16,对话字,,0,0,0,,Kenapa kamu masuk?!
+Dialogue: 0,0:16:17.16,0:16:19.83,对话字,,0,0,0,,Tidak adil jika hanya awak\Nyang boleh mandi sauna!
+Dialogue: 0,0:16:19.83,0:16:21.03,对话字,,0,0,0,,Benar!
+Dialogue: 0,0:16:21.03,0:16:24.42,对话字,,0,0,0,,Mengapa pula masuk dengan berbogel?!
+Dialogue: 0,0:16:24.42,0:16:25.17,对话字,,0,0,0,,Itu bukan apa-apa!
+Dialogue: 0,0:16:25.17,0:16:26.50,对话字,,0,0,0,,Lagipun, hanya awak di sini.
+Dialogue: 0,0:16:26.50,0:16:28.39,对话字,,0,0,0,,Tidak senonoh!
+Dialogue: 0,0:16:28.39,0:16:30.62,对话字,,0,0,0,,Kan awak sudah berkahwin? Nao!
+Dialogue: 0,0:16:33.10,0:16:34.68,对话字,,0,0,0,,Apa reaksi awak tu?
+Dialogue: 0,0:16:36.07,0:16:39.32,对话字,,0,0,0,,Kami memakai tuala mandi,\Njadi tidak apa-apa!
+Dialogue: 0,0:16:39.32,0:16:42.53,对话字,,0,0,0,,Baik, saya akan keluar dari sini.
+Dialogue: 0,0:16:44.26,0:16:47.31,对话字,,0,0,0,,Tak apa-apa, mari kita mandi bersama-sama.
+Dialogue: 0,0:16:48.93,0:16:52.50,对话字,,0,0,0,,Awak tak rasa segankah\Nsedangkan perempuan sudah cakap begitu?
+Dialogue: 0,0:16:54.13,0:16:57.04,对话字,,0,0,0,,Jika awak benar-benar seorang lelaki,\Nawak harus menerimanya.
+Dialogue: 0,0:16:57.04,0:16:59.58,对话字,,0,0,0,,Awak harus menerimanya.
+Dialogue: 0,0:17:04.65,0:17:07.16,对话字,,0,0,0,,Kamu bukan lagi remaja.
+Dialogue: 0,0:17:07.16,0:17:10.75,对话字,,0,0,0,,Kenapa pula muka kamu merah?
+Dialogue: 0,0:17:10.75,0:17:13.81,对话字,,0,0,0,,Namun, awak juga hebat, Cik Rit!
+Dialogue: 0,0:17:13.81,0:17:15.30,对话字,,0,0,0,,Apa maksud awak?
+Dialogue: 0,0:17:15.64,0:17:17.98,对话字,,0,0,0,,Memilih Red menunjukkan\Nawak ada pandangan yang baik.
+Dialogue: 0,0:17:17.98,0:17:22.31,对话字,,0,0,0,,Dia jauh lebih baik daripada\Norang bangsawan dari pusat.
+Dialogue: 0,0:17:23.83,0:17:26.26,对话字,,0,0,0,,Red menyelamatkan nyawa anak kami.
+Dialogue: 0,0:17:26.26,0:17:29.72,对话字,,0,0,0,,Memang ada orang mencacinya kerana\Nmasih memegang Pangkat D selamanya,
+Dialogue: 0,0:17:29.72,0:17:33.94,对话字,,0,0,0,,tapi dia seorang pakar herba ubat yang\Ndapat selesaikan tugasnya dengan sempurna!
+Dialogue: 0,0:17:33.94,0:17:35.36,对话字,,0,0,0,,Ya!
+Dialogue: 0,0:17:35.36,0:17:40.99,对话字,,0,0,0,,Red selalu dapat\Nmenyempurnakan tugasannya.
+Dialogue: 0,0:17:40.99,0:17:44.10,对话字,,0,0,0,,Tidak pernah berubah\Nsejak dia datang ke Zoltan.
+Dialogue: 0,0:17:45.40,0:17:46.92,对话字,,0,0,0,,Hei, Red.
+Dialogue: 0,0:17:48.39,0:17:50.38,对话字,,0,0,0,,Kita datang ke sini lagi\Ndengan orang lain ya.
+Dialogue: 0,0:17:56.41,0:18:00.29,对话字,,0,0,0,,Red!
+Dialogue: 0,0:18:10.07,0:18:11.69,对话字,,0,0,0,,Satu lagi!
+Dialogue: 0,0:18:11.69,0:18:13.44,对话字,,0,0,0,,Baiklah.
+Dialogue: 0,0:18:26.15,0:18:27.73,对话字,,0,0,0,,Uncang wangi?
+Dialogue: 0,0:18:27.73,0:18:29.05,对话字,,0,0,0,,Satu idea yang bagus.
+Dialogue: 0,0:18:29.05,0:18:31.03,对话字,,0,0,0,,Ya, memang bagus idea tu.
+Dialogue: 0,0:18:31.03,0:18:32.13,对话字,,0,0,0,,Kan?
+Dialogue: 0,0:18:37.45,0:18:39.95,对话字,,0,0,0,,Saya mula rasa panas.
+Dialogue: 0,0:18:40.95,0:18:42.87,对话字,,0,0,0,,Ini bukan apa-apa.
+Dialogue: 0,0:18:42.87,0:18:44.64,对话字,,0,0,0,,Ini lagi?
+Dialogue: 0,0:18:45.59,0:18:47.39,对话字,,0,0,0,,Dah tiba masanya untuk rehat!
+Dialogue: 0,0:18:52.69,0:18:55.40,对话字,,0,0,0,,Sto-thun!
+Dialogue: 0,0:19:06.34,0:19:09.60,对话字,,0,0,0,,Saya rasa gembira\Nkerana pelanggan datang lagi.
+Dialogue: 0,0:19:10.44,0:19:15.52,对话字,,0,0,0,,Tak sangka saya dapat merasai kepuasan\Nseperti ini setelah datang ke Zoltan.
+Dialogue: 0,0:19:16.29,0:19:18.59,对话字,,0,0,0,,Saya juga fikir begitu.
+Dialogue: 0,0:19:24.31,0:19:27.04,对话字,,0,0,0,,Baiklah! Kami pergi dulu ya!
+Dialogue: 0,0:19:27.04,0:19:28.60,对话字,,0,0,0,,Jumpa lagi!
+Dialogue: 0,0:19:28.99,0:19:30.35,对话字,,0,0,0,,Jumpa lagi!
+Dialogue: 0,0:19:36.60,0:19:38.57,对话字,,0,0,0,,Bahagianya keluarga mereka!
+Dialogue: 0,0:19:38.57,0:19:40.57,对话字,,0,0,0,,Betul.
+Dialogue: 0,0:19:55.65,0:19:56.71,对话字,,0,0,0,,Awak tahu...
+Dialogue: 0,0:20:00.89,0:20:05.68,对话字,,0,0,0,,Memang ada sebab yang buat saya\Ningin minum wain madu hari tu...
+Dialogue: 0,0:20:07.60,0:20:11.43,对话字,,0,0,0,,Cuba bayangkan, apabila orang\Nberkahwin di Loggervia,
+Dialogue: 0,0:20:11.43,0:20:13.58,对话字,,0,0,0,,pasangan itu mengambil cuti sebulan
+Dialogue: 0,0:20:13.58,0:20:17.11,对话字,,0,0,0,,untuk bercuti bersama-sama\Nsambil meminum wain madu.
+Dialogue: 0,0:20:17.86,0:20:19.86,对话字,,0,0,0,,Saya teringat...
+Dialogue: 0,0:20:22.14,0:20:25.62,对话字,,0,0,0,,Jadi, saya teringin minum wain madu.
+Dialogue: 0,0:20:37.80,0:20:39.38,对话字,,0,0,0,,Nak pulang?
+Dialogue: 0,0:20:41.15,0:20:42.12,对话字,,0,0,0,,Baiklah!
+Dialogue: 0,0:21:10.62,0:21:12.24,对话字,,0,0,0,,Saya tak percaya!
+Dialogue: 0,0:21:13.17,0:21:17.08,对话字,,0,0,0,,Beraninya dia meninggalkan parti\Nketika kita memerlukan bantuan?
+Dialogue: 0,0:21:17.65,0:21:22.91,对话字,,0,0,0,,Kita tidak akan menemui senjata Raja Iblis\Ndengan kadar usaha ini.
+Dialogue: 0,0:21:23.85,0:21:24.97,对话字,,0,0,0,,Um...
+Dialogue: 0,0:21:25.85,0:21:28.46,对话字,,0,0,0,,Saya sudah selesai mendirikan khemah.
+Dialogue: 0,0:21:32.26,0:21:35.02,对话字,,0,0,0,,Adakah awak kecewa pada kami?
+Dialogue: 0,0:21:35.59,0:21:39.02,对话字,,0,0,0,,Taklah.
+Dialogue: 0,0:21:39.02,0:21:41.49,对话字,,0,0,0,,Bukan begini sebelum ini.
+Dialogue: 0,0:21:42.19,0:21:46.03,对话字,,0,0,0,,Kami tidak perlu risau tentang\Napa-apa pun selain pertempuran,
+Dialogue: 0,0:21:46.48,0:21:50.03,对话字,,0,0,0,,dan kami bekerjasama dengan baik\Nsemasa bertempur.
+Dialogue: 0,0:21:50.81,0:21:53.62,对话字,,0,0,0,,Namun, ia jadi begini\Nsejak Tuan Gideon pergi.
+Dialogue: 0,0:21:53.62,0:21:55.66,对话字,,0,0,0,,Parti ini tidak bersatu padu lagi.
+Dialogue: 0,0:21:56.93,0:21:59.44,对话字,,0,0,0,,Keyakinan kita sebagai\Nsatu unit sudah lenyap.
+Dialogue: 0,0:22:00.76,0:22:03.76,对话字,,0,0,0,,Parti ini memang memerlukan Tuan Gideon.
+Dialogue: 0,0:22:05.34,0:22:06.26,对话字,,0,0,0,,Lagi...
+Dialogue: 0,0:22:06.64,0:22:08.24,对话字,,0,0,0,,Mengapa Hero...

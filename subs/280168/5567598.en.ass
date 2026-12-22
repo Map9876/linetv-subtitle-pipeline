@@ -1,0 +1,510 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.69,0:00:12.95,5-normal,,0,0,0,,{\fad(1200,1300)\fs55\bord3\shad0\c&H1B1B1B&\b0\3c&HCFF3F9&\pos(1398,712)}Ranke
+Dialogue: 0,0:00:07.94,0:00:12.95,6-normal,,0,0,0,,{\fad(800,1300)\fs55\bord3\shad0\c&H1B1B1B&\b0\3c&HCFF3F9&\pos(1080,662)}Isao Kondou
+Dialogue: 0,0:00:10.65,0:00:12.95,6-normal,,0,0,0,,{\fad(500,1300)\fs55\bord3\shad0\c&H1B1B1B&\b0\3c&HCFF3F9&\pos(736.578,662)}Shinpachi Shimura
+Dialogue: 0,0:00:14.49,0:00:19.70,4-normal,,0,0,0,,{\fad(400,450)\blur0\bord3\fs70\shad0\b1\pos(323.286,815.286)}When Watching at Mr. Ginpachi,\NMaintain Appropriate Light and Distance
+Dialogue: 0,0:00:33.34,0:00:36.22,6-normal,,0,0,0,,{\fs70\bord3\fad(400,0)\c&H191C30&\3c&HCDF6FD&\frz0\b1\pos(525.143,390)}Gintama High School\N{\fs75\c&H191C30&\3c&H5CB3EF&}School Trip Handbook
+Dialogue: 0,0:01:22.10,0:01:24.81,5-normal,,0,0,0,,{\fs85\bord3\fad(450,500)\b1\c&H1C1816&\3c&HF0EEEC&\pos(1609.333,128)}Hanako
+Comment: 0,0:02:35.70,0:02:38.00,5-normal,,0,0,0,,{\fs80\bord3\frz15.02\c&H353535&\3c&HFFFFFF&\pos(356,146)}Mr. Ginpachi
+Comment: 0,0:02:49.45,0:02:53.68,5-normal,,0,0,0,,{\fs95\bord1\fad(500,0)\c&HFFFFFF&\b1\pos(942,206)\3c&HF6C866&}GINTAMA - Mr.Ginpachi's Zany Class
+Comment: 0,0:02:53.75,0:02:55.50,5-normal,,0,0,0,,{\fs95\bord0\c&HCEAC52&\b1\3c&HF6C866&\pos(948,116)}GINTAMA - Mr.Ginpachi's Zany Class
+Dialogue: 0,0:04:07.97,0:04:17.98,5-normal,,0,0,0,,{\blur0\bord3.5\fs85\shad0\pos(960,106)\3c&HFD6629&\b1}Hanako and the others are enjoying Kyoto\Nwhen that guy suddenly appeared...
+Dialogue: 0,0:04:18.40,0:04:22.99,4-normal,,0,0,0,,{\fad(1800,0)\fs80\blur0\bord3\shad0\c&HF8F8F9&\b1\3c&H335834&\frz0\pos(463.857,121.873)}Episode 8\NNot Afraid to Be Embarrassed\NWhile Traveling, but Still Try Not To
+Dialogue: 0,0:04:25.24,0:04:27.62,6-normal,,0,0,0,,{\fs90\bord3\b1\c&HF4C7B0&\3c&H533835&\pos(725,770)}Gintama High School Vips
+Dialogue: 0,0:04:32.66,0:04:33.46,5-normal,,0,0,0,,{\fs100\bord0\b1\c&H1D1D1D&\pos(960,100)}Seppuku
+Comment: 0,0:04:33.90,0:04:34.65,5-normal,,0,0,0,,{\fs80\bord0\b1\c&H202022&\pos(664,616)}Seppuku
+Comment: 0,0:04:50.80,0:04:51.53,5-normal,,0,0,0,,{\fs85\bord0\b1\c&H202022&\pos(774,228)}Seppuku
+Comment: 0,0:04:52.66,0:04:56.00,5-normal,,0,0,0,,{\fs80\bord0\b1\c&H202022&\pos(1284,502)}Seppuku
+Dialogue: 0,0:05:18.46,0:05:20.80,5-normal,,0,0,0,,{\fs80\bord3\fad(900,900)\b1\c&H15171C&\3c&HD3D3D3&\pos(262,168)}School trip rules
+Dialogue: 0,0:05:20.88,0:05:23.30,4-normal,,0,0,0,,{\fs80\bord3\fad(900,900)\b1\c&H15171C&\3c&HD3D3D3&\pos(628,112)}1. A person who gives the teacher\Nextra work commits seppuku
+Dialogue: 0,0:05:22.42,0:05:25.05,4-normal,,0,0,0,,{\fs80\bord3\fad(900,900)\b1\c&H15171C&\3c&HD3D3D3&\pos(800,138)}2. Anyone who troubles\Nthe Disciplinary Committee\Nis to commit seppuku
+Dialogue: 0,0:05:24.42,0:05:27.80,6-normal,,0,0,0,,{\fs80\bord3\fad(900,900)\b1\c&H15171C&\3c&HD3D3D3&\pos(1050,184)}3. Anyone who enters\Nthe opposite sex's room\Ncommits seppuku
+Comment: 0,0:05:38.98,0:05:43.48,5-normal,,0,0,0,,{\fs75\bord3\b1\c&H196FB8&\3c&H50DC9B&\frz8.424\pos(1420,724)}Potato Chips
+Dialogue: 0,0:06:18.69,0:06:20.69,5-normal,,0,0,0,,{\fs70\fad(210,0)\bord3\b1\c&H1B1B1B&\3c&HE7E8E8&\frz319.1\pos(969.555,318.334)}Come on
+Dialogue: 0,0:06:38.37,0:06:42.13,5-normal,,0,0,0,,{\fs70\bord3\b1\c&H2D2F2C&\3c&H5E6C4C&\frz329.1\pos(1001.8,232.6)}Job Information, {\c&H82C9EA&\3c&H94958A&\bord0\shad3\4c&H373F58&}Dork
+Dialogue: 0,0:07:00.60,0:07:01.73,5-normal,,0,0,0,,{\fs75\bord3\b1\c&H242122&\3c&HE2E2E2&\pos(218.5,216)\frz12.02}Let's party
+Comment: 0,0:11:24.52,0:11:26.97,5-normal,,0,0,0,,{\fs95\bord0\c&HCEAC52&\b1\3c&HF6C866&\pos(948,116)}GINTAMA - Mr.Ginpachi's Zany Class
+Comment: 0,0:15:00.15,0:15:01.70,5-normal,,0,0,0,,{\fs75\bord3\c&H122037&\3c&HCDF6FD&\frz20.87\pos(584,138)}Gintama High School
+Comment: 0,0:15:00.15,0:15:01.70,5-normal,,0,0,0,,{\fs75\bord3\c&H122037&\3c&H5CB3EF&\b1\frz20.87\pos(628,186)}School Trip Handbook
+Dialogue: 0,0:15:01.75,0:15:03.25,5-normal,,0,0,0,,{\fs75\bord3\fax0.12\fad(300,0)\b1\c&H212220&\3c&HF0F2EF&\pos(711.333,212.222)\frz30.16}\h\h\hSchool Trip Rules\h\h\h
+Dialogue: 0,0:15:19.06,0:15:21.19,5-normal,,0,0,0,,{\fs85\bord3.5\b1\c&HFEFEFE&\3c&H000000&\pos(960,60)}Seppuku, Expulsion
+Dialogue: 0,0:15:27.23,0:15:31.82,4-normal,,0,0,0,,{\fs80\bord3\fad(900,900)\b1\c&H15171C&\3c&HFCFCFC&\pos(36,136)}4. Those who clash with students\Nfrom other schools\Nmust commit seppuku
+Dialogue: 0,0:19:07.87,0:19:09.46,5-normal,,0,0,0,,{\fs70\fad(150,0)\bord0\c&H696767&\3c&HFFFFFF&\b1\pos(566.222,260.889)\frz348.7}I see
+Dialogue: 0,0:19:59.30,0:20:00.42,5-normal,,0,0,0,,{\fs80\fad(150,0)\bord3\c&H8D8D8D&\3c&HF4F4F4&\b1\frz2.592\pos(982,88)}Boo
+Dialogue: 0,0:22:04.80,0:22:06.84,5-normal,,0,0,0,,{\fs85\fad(300,0)\fax-0.05\bord0\c&H181C22&\3c&HFFFFFF&\frz339.8\pos(1046.444,73.333)}\h\hBill Items\h\h
+Dialogue: 0,0:22:04.97,0:22:06.84,5-normal,,0,0,0,,{\fs65\fad(150,0)\an4\bord3\c&H2B2E32&\3c&HB1AFB4&\frz339.2\pos(294.8,858.8)}Women of Dance,\NHaori,\NOther
+Dialogue: 0,0:23:55.49,0:24:00.00,4-normal,,0,0,0,,{\fad(1800,0)\fs80\blur0\bord3\shad0\c&HF8F8F9&\b1\3c&H335834&\frz0\pos(435.857,122.762)}Episode 9\NYou Say the Cultural Festival Is Boring,\NBut You Actually Enjoy It
+Dialogue: 0,0:24:00.00,0:24:05.75,5-normal,,0,0,0,,{\blur0\bord3.5\fs85\shad0\pos(960,106)\3c&HFD6629&\b1}After the school trip, the next episode\Nis the cultural festival
+Dialogue: 0,0:24:05.75,0:24:09.92,5-normal,,0,0,0,,{\blur0\bord3.5\fs85\shad0\pos(960,106)\3c&HFD6629&\b1}I want to include a daily routine chapter.\NBut chapters are limited, so I can only cram it in
+Dialogue: 0,0:00:01.83,0:00:05.21,dialogue,,0,0,0,,"Before saving yourself,
+Dialogue: 0,0:00:05.29,0:00:06.88,dialogue,,0,0,0,,save others first."
+Dialogue: 0,0:00:06.96,0:00:09.25,dialogue,,0,0,0,,"I have no regrets in life."
+Dialogue: 0,0:00:09.34,0:00:12.34,dialogue,,0,0,0,,No, you didn't say that famous line.
+Dialogue: 0,0:00:19.10,0:00:20.52,dialogue,,0,0,0,,{\an8}All right.
+Dialogue: 0,0:00:20.60,0:00:22.64,dialogue,,0,0,0,,It's free time from now on.
+Dialogue: 0,0:00:22.73,0:00:25.60,dialogue,,0,0,0,,If you run into trouble,\Nremember to consult me.
+Dialogue: 0,0:00:25.98,0:00:27.69,dialogue,,0,0,0,,- Okay.\N- Okay.
+Dialogue: 0,0:00:27.94,0:00:31.82,dialogue,,0,0,0,,Before we dismiss, the Disciplinary\NCommittee has an important announcement.
+Dialogue: 0,0:00:33.78,0:00:36.32,dialogue,,0,0,0,,Take out your school trip handbooks.
+Dialogue: 0,0:00:38.87,0:00:42.54,dialogue,,0,0,0,,It contains important precautions\Nfor the trip.
+Dialogue: 0,0:00:42.62,0:00:45.71,dialogue,,0,0,0,,Let's recite them on the spot\Nbefore we dismiss.
+Dialogue: 0,0:00:46.58,0:00:48.38,dialogue,,0,0,0,,School Trip Rules!
+Dialogue: 0,0:00:48.46,0:00:50.84,dialogue,,0,0,0,,- No. 1: Those who cause trouble\N- Dismissed.
+Dialogue: 0,0:00:50.92,0:00:54.05,dialogue,,0,0,0,,for teachers will commit seppuku.
+Dialogue: 0,0:00:54.13,0:00:56.59,dialogue,,0,0,0,,Hold on! What do you mean?
+Dialogue: 0,0:00:56.68,0:00:57.51,dialogue,,0,0,0,,It'll take too long.
+Dialogue: 0,0:00:57.59,0:00:59.10,dialogue,,0,0,0,,What does that mean?
+Dialogue: 0,0:00:59.18,0:01:02.77,dialogue,,0,0,0,,If they cause trouble or get into a mess,
+Dialogue: 0,0:01:02.85,0:01:04.35,dialogue,,0,0,0,,how will you take responsibility?
+Dialogue: 0,0:01:04.43,0:01:05.89,dialogue,,0,0,0,,Take responsibility?
+Dialogue: 0,0:01:05.98,0:01:08.11,dialogue,,0,0,0,,Doesn't he feel ashamed\Nyelling like that here?
+Dialogue: 0,0:01:08.19,0:01:10.07,dialogue,,0,0,0,,Even elementary school kids\Ndon't do that these days.
+Dialogue: 0,0:01:10.15,0:01:11.40,dialogue,,0,0,0,,He really can't read the room.
+Dialogue: 0,0:01:11.48,0:01:13.03,dialogue,,0,0,0,,What a nuisance.
+Dialogue: 0,0:01:13.11,0:01:14.40,dialogue,,0,0,0,,Stop chattering over there!
+Dialogue: 0,0:01:14.49,0:01:18.12,dialogue,,0,0,0,,I don't know these rules.\NThey're meaningless.
+Dialogue: 0,0:01:18.45,0:01:22.08,dialogue,,0,0,0,,Who would read something\Nlike this carefully?
+Dialogue: 0,0:01:22.79,0:01:25.37,dialogue,,0,0,0,,And we have to recite it? Are you stupid?
+Dialogue: 0,0:01:26.42,0:01:27.79,dialogue,,0,0,0,,What did she say?
+Dialogue: 0,0:01:29.50,0:01:32.42,dialogue,,0,0,0,,What's wrong with her?\NShe just decides for herself.
+Dialogue: 0,0:01:32.50,0:01:33.71,dialogue,,0,0,0,,That's Hanako.
+Dialogue: 0,0:01:33.80,0:01:36.84,dialogue,,0,0,0,,She's a new transfer student in Class 3-Z.
+Dialogue: 0,0:01:37.51,0:01:39.51,dialogue,,0,0,0,,How dare she talk back to\Nthe demonic Assistant Leader?
+Dialogue: 0,0:01:39.60,0:01:41.39,dialogue,,0,0,0,,She's got some nerve.
+Dialogue: 0,0:01:41.47,0:01:44.77,dialogue,,0,0,0,,Hey, why are you wearing turquoise haori?
+Dialogue: 0,0:01:44.85,0:01:47.02,dialogue,,0,0,0,,When you think of Kyoto,\Nyou think of the Shinsengumi.
+Dialogue: 0,0:01:47.48,0:01:48.77,dialogue,,0,0,0,,Don't you know that?
+Dialogue: 0,0:01:48.85,0:01:52.32,dialogue,,0,0,0,,Shinsengumi were active in Kyoto\Nduring the Bakumatsu period.
+Dialogue: 0,0:01:52.40,0:01:53.65,dialogue,,0,0,0,,Of course I know that.
+Dialogue: 0,0:01:53.73,0:01:56.32,dialogue,,0,0,0,,Why are you guys, of all people,\Nwearing that outfit?
+Dialogue: 0,0:01:56.86,0:01:59.87,dialogue,,0,0,0,,It really suits you, Kondou.
+Dialogue: 0,0:02:01.41,0:02:02.91,dialogue,,0,0,0,,Why is that?
+Dialogue: 0,0:02:02.99,0:02:06.12,dialogue,,0,0,0,,I feel like this isn't the first time\NI've worn this.
+Dialogue: 0,0:02:06.83,0:02:09.58,dialogue,,0,0,0,,It's too complicated.\NIt'll only get more complicated.
+Dialogue: 0,0:02:09.67,0:02:12.17,dialogue,,0,0,0,,Please stop talking about the Shinsengumi.
+Dialogue: 0,0:02:12.38,0:02:16.09,dialogue,,0,0,0,,I heard the temple\Nwhere the Shinsengumi trained is nearby.
+Dialogue: 0,0:02:17.01,0:02:18.22,dialogue,,0,0,0,,That sounds interesting.
+Dialogue: 0,0:02:18.30,0:02:19.22,dialogue,,0,0,0,,Let's check it out.
+Dialogue: 0,0:02:19.30,0:02:22.76,dialogue,,0,0,0,,There also seems to be a bust sculpture\Nof the Shinsengumi chief on the grounds.
+Dialogue: 0,0:02:22.85,0:02:23.76,dialogue,,0,0,0,,Seriously?
+Dialogue: 0,0:02:23.85,0:02:26.39,dialogue,,0,0,0,,It might look like mine.
+Dialogue: 0,0:02:26.93,0:02:29.48,dialogue,,0,0,0,,The future is worrisome.
+Dialogue: 0,0:02:30.73,0:02:33.48,dialogue,,0,0,0,,Class 3-Z.
+Dialogue: 0,0:02:34.11,0:02:37.36,dialogue,,0,0,0,,- Mr. Ginpachi.\N- Mr. Ginpachi.
+Dialogue: 0,0:04:28.93,0:04:30.81,dialogue,,0,0,0,,School trip!
+Dialogue: 0,0:04:30.89,0:04:32.27,dialogue,,0,0,0,,I'm so excited!
+Dialogue: 0,0:04:35.06,0:04:37.98,dialogue,,0,0,0,,Those who make noise in the hotel\Nwill commit seppuku!
+Dialogue: 0,0:04:38.52,0:04:40.32,dialogue,,0,0,0,,That's so cute!
+Dialogue: 0,0:04:41.40,0:04:43.07,dialogue,,0,0,0,,I heard it's exclusive to Kyoto.
+Dialogue: 0,0:04:52.66,0:04:56.00,dialogue,,0,0,0,,Those who leave the hotel\Nwithout permission will commit seppuku!
+Dialogue: 0,0:04:56.88,0:04:57.71,dialogue,,0,0,0,,Take him away.
+Dialogue: 0,0:04:57.79,0:04:58.63,dialogue,,0,0,0,,It's not like that.
+Dialogue: 0,0:04:58.71,0:05:01.30,dialogue,,0,0,0,,I just wanted to patrol the city at night.
+Dialogue: 0,0:05:01.38,0:05:03.51,dialogue,,0,0,0,,- Patrol what?\N- It's a misunderstanding!
+Dialogue: 0,0:05:04.09,0:05:06.01,dialogue,,0,0,0,,It was right to guard the entrance.
+Dialogue: 0,0:05:06.09,0:05:06.93,dialogue,,0,0,0,,Seriously.
+Dialogue: 0,0:05:07.01,0:05:09.43,dialogue,,0,0,0,,At this rate, having more won't help.
+Dialogue: 0,0:05:09.51,0:05:12.18,dialogue,,0,0,0,,Excuse me, what are those stickers?
+Dialogue: 0,0:05:12.27,0:05:14.56,dialogue,,0,0,0,,Isn't it obvious?\NThey're Seppuku Stickers.
+Dialogue: 0,0:05:14.64,0:05:17.48,dialogue,,0,0,0,,Seppuku Stickers?
+Dialogue: 0,0:05:17.56,0:05:20.65,dialogue,,0,0,0,,They're for those who \Nviolate the school trip rules.
+Dialogue: 0,0:05:20.73,0:05:23.99,dialogue,,0,0,0,,It's too strict to commit seppuku\Nfor just one violation,
+Dialogue: 0,0:05:24.07,0:05:27.95,dialogue,,0,0,0,,so I decided that seppuku will be\Ncommitted after collecting ten of them.
+Dialogue: 0,0:05:28.28,0:05:31.12,dialogue,,0,0,0,,That sounds like a bread stamp\Ncollection campaign.
+Dialogue: 0,0:05:31.70,0:05:35.41,dialogue,,0,0,0,,Traveling is a kind of escape\Nfrom daily life.
+Dialogue: 0,0:05:35.50,0:05:37.33,dialogue,,0,0,0,,That's why you get excited.
+Dialogue: 0,0:05:37.42,0:05:39.21,dialogue,,0,0,0,,It's easy to let your guard down.
+Dialogue: 0,0:05:40.17,0:05:43.46,dialogue,,0,0,0,,So you're most likely to get into trouble.
+Dialogue: 0,0:05:44.26,0:05:46.84,dialogue,,0,0,0,,That's why, to prevent accidents,
+Dialogue: 0,0:05:46.93,0:05:50.47,dialogue,,0,0,0,,the Disciplinary Committee\Nhas to keep their eyes peeled.
+Dialogue: 0,0:05:50.85,0:05:52.10,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:05:52.18,0:05:54.98,dialogue,,0,0,0,,I'm sure some people won't like us.
+Dialogue: 0,0:05:55.60,0:05:58.90,dialogue,,0,0,0,,But only a top-notch\NDisciplinary Committee member
+Dialogue: 0,0:05:58.98,0:06:01.44,dialogue,,0,0,0,,can make a ruthless judgement\Nin an emergency.
+Dialogue: 0,0:06:02.27,0:06:03.11,dialogue,,0,0,0,,Die!
+Dialogue: 0,0:06:06.24,0:06:07.36,dialogue,,0,0,0,,Hijikata.
+Dialogue: 0,0:06:09.74,0:06:12.12,dialogue,,0,0,0,,It's okay, Hijikata.
+Dialogue: 0,0:06:12.20,0:06:14.41,dialogue,,0,0,0,,The rule is you're not out\Nif you get hit in the face.
+Dialogue: 0,0:06:15.12,0:06:16.83,dialogue,,0,0,0,,Is that so?
+Dialogue: 0,0:06:17.41,0:06:18.83,dialogue,,0,0,0,,What are you guys doing?
+Dialogue: 0,0:06:18.92,0:06:20.63,dialogue,,0,0,0,,It's a "Pillow Throwing Fest".
+Dialogue: 0,0:06:20.71,0:06:22.38,dialogue,,0,0,0,,Why not just say "pillow fight"?
+Dialogue: 0,0:06:22.67,0:06:24.59,dialogue,,0,0,0,,Hey, Yamazaki, what are you doing?
+Dialogue: 0,0:06:24.67,0:06:26.01,dialogue,,0,0,0,,You have three lives.
+Dialogue: 0,0:06:26.09,0:06:28.34,dialogue,,0,0,0,,The rule is, if you get hit\Nthree times, you're out.
+Dialogue: 0,0:06:28.43,0:06:30.14,dialogue,,0,0,0,,I never heard about the rules.
+Dialogue: 0,0:06:30.22,0:06:32.22,dialogue,,0,0,0,,Rules are very important.
+Dialogue: 0,0:06:32.30,0:06:35.43,dialogue,,0,0,0,,If a person breaks the rules\Nof society they must follow,
+Dialogue: 0,0:06:35.52,0:06:38.48,dialogue,,0,0,0,,they'll fall into a bottomless abyss…
+Dialogue: 0,0:06:38.56,0:06:40.48,dialogue,,0,0,0,,What rule did you break?
+Dialogue: 0,0:06:40.56,0:06:42.23,dialogue,,0,0,0,,And don't stay in the closet!
+Dialogue: 0,0:06:42.81,0:06:44.02,dialogue,,0,0,0,,I got you!
+Dialogue: 0,0:06:44.11,0:06:45.61,dialogue,,0,0,0,,Now, you only have two lives left.
+Dialogue: 0,0:06:46.24,0:06:49.53,dialogue,,0,0,0,,Why is the Disciplinary Committee Leader\Nleading the fest?
+Dialogue: 0,0:06:50.49,0:06:53.28,dialogue,,0,0,0,,All right,\NHijikata only has two lives left.
+Dialogue: 0,0:06:54.62,0:06:57.04,dialogue,,0,0,0,,Then your life
+Dialogue: 0,0:06:57.12,0:06:59.50,dialogue,,0,0,0,,will be gone in one go!
+Dialogue: 0,0:07:00.58,0:07:01.79,dialogue,,0,0,0,,Let's party!
+Dialogue: 0,0:07:05.17,0:07:07.17,dialogue,,0,0,0,,Hey, you guys are so noisy!
+Dialogue: 0,0:07:07.26,0:07:09.80,dialogue,,0,0,0,,I can't concentrate\Non watching the paid channel!
+Dialogue: 0,0:07:09.88,0:07:11.09,dialogue,,0,0,0,,Sir.
+Dialogue: 0,0:07:11.18,0:07:12.76,dialogue,,0,0,0,,No, it's because they…
+Dialogue: 0,0:07:14.35,0:07:15.35,dialogue,,0,0,0,,Hey!
+Dialogue: 0,0:07:15.60,0:07:17.93,dialogue,,0,0,0,,How dare you pretend to be asleep?
+Dialogue: 0,0:07:18.02,0:07:20.73,dialogue,,0,0,0,,What the heck?\NYou're the only one making noise.
+Dialogue: 0,0:07:20.81,0:07:23.02,dialogue,,0,0,0,,Everyone's sleeping, so be quiet.
+Dialogue: 0,0:07:23.48,0:07:24.69,dialogue,,0,0,0,,I'll get you for this.
+Dialogue: 0,0:07:24.77,0:07:25.82,dialogue,,0,0,0,,Did you say something?
+Dialogue: 0,0:07:25.90,0:07:27.28,dialogue,,0,0,0,,No, I'm sorry.
+Dialogue: 0,0:07:27.65,0:07:29.44,dialogue,,0,0,0,,You guys!
+Dialogue: 0,0:07:29.95,0:07:33.41,dialogue,,0,0,0,,Seriously, he's too energetic.
+Dialogue: 0,0:07:37.66,0:07:39.12,dialogue,,0,0,0,,This feels so good.
+Dialogue: 0,0:07:39.20,0:07:41.67,dialogue,,0,0,0,,I can even stretch out my legs.\NThis is awesome.
+Dialogue: 0,0:07:41.75,0:07:44.88,dialogue,,0,0,0,,Kyu, what's wrong?\NYou're curled up in the corner.
+Dialogue: 0,0:07:44.96,0:07:46.00,dialogue,,0,0,0,,It's nothing…
+Dialogue: 0,0:07:46.55,0:07:47.46,dialogue,,0,0,0,,Come here.
+Dialogue: 0,0:07:47.55,0:07:49.05,dialogue,,0,0,0,,Let's bathe together or something.
+Dialogue: 0,0:07:49.13,0:07:52.13,dialogue,,0,0,0,,I'm not ready yet…
+Dialogue: 0,0:07:52.22,0:07:53.76,dialogue,,0,0,0,,I can't endure it any longer,\Nbut it's no use.
+Dialogue: 0,0:07:53.84,0:07:55.85,dialogue,,0,0,0,,There's no hole to peep through.
+Dialogue: 0,0:07:55.93,0:07:56.81,dialogue,,0,0,0,,Same here.
+Dialogue: 0,0:07:56.89,0:07:59.73,dialogue,,0,0,0,,Darn it, this is\Na once-in-a-lifetime opportunity.
+Dialogue: 0,0:07:59.81,0:08:00.64,dialogue,,0,0,0,,By the way,
+Dialogue: 0,0:08:00.73,0:08:03.31,dialogue,,0,0,0,,I'm only doing this\Nbecause you said you'd pay me.
+Dialogue: 0,0:08:03.40,0:08:05.69,dialogue,,0,0,0,,Why did you make me wear\Na horn beetle costume?
+Dialogue: 0,0:08:05.77,0:08:06.98,dialogue,,0,0,0,,So that when they find us,
+Dialogue: 0,0:08:07.07,0:08:10.65,dialogue,,0,0,0,,we can just say, "I'm a horn beetle,"\Nand brush it off.
+Dialogue: 0,0:08:10.74,0:08:12.53,dialogue,,0,0,0,,Isn't that too far-fetched?
+Dialogue: 0,0:08:12.61,0:08:14.07,dialogue,,0,0,0,,In this case,
+Dialogue: 0,0:08:14.16,0:08:16.20,dialogue,,0,0,0,,- I can only climb this tree!\N- So fast!
+Dialogue: 0,0:08:16.28,0:08:17.99,dialogue,,0,0,0,,I knew you guys would come.
+Dialogue: 0,0:08:18.45,0:08:19.91,dialogue,,0,0,0,,You actually want to peep.\NI won't allow it.
+Dialogue: 0,0:08:20.00,0:08:20.87,dialogue,,0,0,0,,What?
+Dialogue: 0,0:08:20.95,0:08:22.83,dialogue,,0,0,0,,You were peeping too, weren't you?
+Dialogue: 0,0:08:22.92,0:08:23.96,dialogue,,0,0,0,,How rude.
+Dialogue: 0,0:08:24.04,0:08:26.17,dialogue,,0,0,0,,Why are you a horn beetle too?
+Dialogue: 0,0:08:26.25,0:08:28.55,dialogue,,0,0,0,,My duty is to take care of Ms. Yagyu.
+Dialogue: 0,0:08:28.63,0:08:30.96,dialogue,,0,0,0,,To get rid of perverts like you,
+Dialogue: 0,0:08:31.05,0:08:32.93,dialogue,,0,0,0,,I'm lying in ambush here.
+Dialogue: 0,0:08:33.01,0:08:33.88,dialogue,,0,0,0,,Liar!
+Dialogue: 0,0:08:33.97,0:08:35.59,dialogue,,0,0,0,,Then why do you have binoculars?
+Dialogue: 0,0:08:35.68,0:08:37.30,dialogue,,0,0,0,,You're here to peep too, right?
+Dialogue: 0,0:08:37.39,0:08:39.10,dialogue,,0,0,0,,We're horns of the same beetle!
+Dialogue: 0,0:08:39.18,0:08:40.02,dialogue,,0,0,0,,It's birds of a feather.
+Dialogue: 0,0:08:40.10,0:08:40.93,dialogue,,0,0,0,,Shut up!
+Dialogue: 0,0:08:41.02,0:08:42.68,dialogue,,0,0,0,,- That hurts! Stop it!\N- Ms. Yagyu.
+Dialogue: 0,0:08:42.77,0:08:47.23,dialogue,,0,0,0,,I, Ayumu Toujou,\Nwill protect your chastity!
+Dialogue: 0,0:08:47.31,0:08:48.65,dialogue,,0,0,0,,Darn it!
+Dialogue: 0,0:08:48.73,0:08:50.28,dialogue,,0,0,0,,Wait. Let go of me…
+Dialogue: 0,0:08:50.36,0:08:52.61,dialogue,,0,0,0,,- Moron, you two are too loud!\N- I'll drag you down!
+Dialogue: 0,0:08:52.69,0:08:54.15,dialogue,,0,0,0,,I won't lose.
+Dialogue: 0,0:08:54.24,0:08:55.91,dialogue,,0,0,0,,I want to see Ms. Tae's…
+Dialogue: 0,0:08:55.99,0:08:59.49,dialogue,,0,0,0,,curvy naked body!
+Dialogue: 0,0:08:59.58,0:09:02.50,dialogue,,0,0,0,,I'm sorry, I'm not curvy!
+Dialogue: 0,0:09:10.09,0:09:14.47,dialogue,,0,0,0,,At this rate, we'll be the ones\Nwith curves on the head.
+Dialogue: 0,0:09:35.78,0:09:37.28,dialogue,,0,0,0,,Sorry to keep you waiting.
+Dialogue: 0,0:09:37.36,0:09:38.28,dialogue,,0,0,0,,Where's Kondou?
+Dialogue: 0,0:09:38.37,0:09:39.41,dialogue,,0,0,0,,He's taking a dump.
+Dialogue: 0,0:09:39.49,0:09:40.87,dialogue,,0,0,0,,I think it's a huge dump.
+Dialogue: 0,0:09:40.95,0:09:42.04,dialogue,,0,0,0,,I heard him moaning.
+Dialogue: 0,0:09:42.12,0:09:44.33,dialogue,,0,0,0,,I don't think we need the details.
+Dialogue: 0,0:09:47.08,0:09:48.42,dialogue,,0,0,0,,I'm so exhausted.
+Dialogue: 0,0:09:48.50,0:09:50.42,dialogue,,0,0,0,,Why don't we take a break somewhere?
+Dialogue: 0,0:09:50.50,0:09:52.88,dialogue,,0,0,0,,I agree. I'm hungry!
+Dialogue: 0,0:09:54.26,0:09:56.59,dialogue,,0,0,0,,Thank you so much.
+Dialogue: 0,0:09:57.55,0:10:01.60,dialogue,,0,0,0,,I just transferred here,\Nand I still don't fit in.
+Dialogue: 0,0:10:01.68,0:10:03.60,dialogue,,0,0,0,,To be honest, I'm at a loss.
+Dialogue: 0,0:10:04.10,0:10:05.60,dialogue,,0,0,0,,Thanks for letting me join your group.
+Dialogue: 0,0:10:05.68,0:10:07.27,dialogue,,0,0,0,,It's a big help.
+Dialogue: 0,0:10:07.48,0:10:09.40,dialogue,,0,0,0,,Why are you so serious all of a sudden?
+Dialogue: 0,0:10:09.48,0:10:11.27,dialogue,,0,0,0,,It's okay, don't worry about it.
+Dialogue: 0,0:10:11.36,0:10:15.74,dialogue,,0,0,0,,Thank you for showing us around.
+Dialogue: 0,0:10:17.28,0:10:19.82,dialogue,,0,0,0,,I've been coming to Kyoto\Nsince I was a kid.
+Dialogue: 0,0:10:19.91,0:10:21.45,dialogue,,0,0,0,,It's like my backyard.
+Dialogue: 0,0:10:21.53,0:10:24.29,dialogue,,0,0,0,,By the way, there's a good\Nmochi shop nearby.
+Dialogue: 0,0:10:24.37,0:10:25.66,dialogue,,0,0,0,,They have charcoal-grilled mochi…
+Dialogue: 0,0:10:27.25,0:10:28.37,dialogue,,0,0,0,,I'm sorry.
+Dialogue: 0,0:10:30.08,0:10:33.55,dialogue,,0,0,0,,Ouch, you hit my back.
+Dialogue: 0,0:10:33.63,0:10:36.67,dialogue,,0,0,0,,I might have a bone fracture.
+Dialogue: 0,0:10:36.76,0:10:39.01,dialogue,,0,0,0,,Why are you here?
+Dialogue: 0,0:10:39.72,0:10:43.43,dialogue,,0,0,0,,Aren't you Hanako? Long time no see.
+Dialogue: 0,0:10:44.22,0:10:46.93,dialogue,,0,0,0,,Perfect timing. I need to talk to you.
+Dialogue: 0,0:10:47.02,0:10:48.35,dialogue,,0,0,0,,Can you come with me for a moment?
+Dialogue: 0,0:10:48.44,0:10:50.98,dialogue,,0,0,0,,Who are you guys?
+Dialogue: 0,0:10:51.06,0:10:51.98,dialogue,,0,0,0,,What's your relationship to Hanako…
+Dialogue: 0,0:10:52.06,0:10:53.32,dialogue,,0,0,0,,Shinpachi.
+Dialogue: 0,0:10:53.40,0:10:54.78,dialogue,,0,0,0,,It's okay.
+Dialogue: 0,0:10:54.86,0:10:56.86,dialogue,,0,0,0,,I know them.
+Dialogue: 0,0:10:56.94,0:10:58.74,dialogue,,0,0,0,,Sorry, I'll go over for a bit.
+Dialogue: 0,0:10:58.82,0:11:00.16,dialogue,,0,0,0,,Let's meet at the hotel later.
+Dialogue: 0,0:11:00.24,0:11:01.07,dialogue,,0,0,0,,But…
+Dialogue: 0,0:11:01.16,0:11:01.99,dialogue,,0,0,0,,All right, let's go.
+Dialogue: 0,0:11:02.07,0:11:03.03,dialogue,,0,0,0,,Hanako.
+Dialogue: 0,0:11:05.08,0:11:07.91,dialogue,,0,0,0,,Tae, is Hanako going to be okay?
+Dialogue: 0,0:11:08.00,0:11:08.91,dialogue,,0,0,0,,I'm sorry…
+Dialogue: 0,0:11:09.00,0:11:11.33,dialogue,,0,0,0,,It was too big, I couldn't handle it.
+Dialogue: 0,0:11:11.42,0:11:13.79,dialogue,,0,0,0,,Gosh, I wish I could show you\Nhow big it was.
+Dialogue: 0,0:11:13.88,0:11:15.63,dialogue,,0,0,0,,Did something happen?
+Dialogue: 0,0:11:16.51,0:11:17.51,dialogue,,0,0,0,,What's wrong?
+Dialogue: 0,0:11:17.88,0:11:18.80,dialogue,,0,0,0,,Kondou.
+Dialogue: 0,0:11:18.88,0:11:20.47,dialogue,,0,0,0,,Sorry, I have to go for a bit.
+Dialogue: 0,0:11:20.55,0:11:21.80,dialogue,,0,0,0,,Hey, Toushi.
+Dialogue: 0,0:11:21.89,0:11:23.93,dialogue,,0,0,0,,That's not the restroom!
+Dialogue: 0,0:11:27.98,0:11:29.43,dialogue,,0,0,0,,What took you so long?
+Dialogue: 0,0:11:29.52,0:11:31.06,dialogue,,0,0,0,,I was so worried.
+Dialogue: 0,0:11:34.48,0:11:35.48,dialogue,,0,0,0,,Hanako.
+Dialogue: 0,0:11:36.32,0:11:37.48,dialogue,,0,0,0,,Are you all right?
+Dialogue: 0,0:11:37.57,0:11:38.82,dialogue,,0,0,0,,We were so worried.
+Dialogue: 0,0:11:38.90,0:11:40.49,dialogue,,0,0,0,,I'm sorry I left so suddenly.
+Dialogue: 0,0:11:40.57,0:11:42.36,dialogue,,0,0,0,,But it's really nothing.
+Dialogue: 0,0:11:43.49,0:11:46.03,dialogue,,0,0,0,,Did I miss dinner time?
+Dialogue: 0,0:11:46.12,0:11:47.83,dialogue,,0,0,0,,I'm starving.
+Dialogue: 0,0:11:47.91,0:11:50.25,dialogue,,0,0,0,,I wonder if the store sells food.
+Dialogue: 0,0:11:50.75,0:11:52.96,dialogue,,0,0,0,,Who are those people?
+Dialogue: 0,0:11:54.38,0:11:56.21,dialogue,,0,0,0,,It wasn't a coincidental meeting, was it?
+Dialogue: 0,0:11:56.30,0:11:58.51,dialogue,,0,0,0,,They must have been waiting for you there.
+Dialogue: 0,0:11:58.59,0:12:00.26,dialogue,,0,0,0,,How is that possible?
+Dialogue: 0,0:12:00.34,0:12:01.84,dialogue,,0,0,0,,What exactly happened?
+Dialogue: 0,0:12:01.93,0:12:03.43,dialogue,,0,0,0,,Tell us, Hanako.
+Dialogue: 0,0:12:03.84,0:12:06.51,dialogue,,0,0,0,,It's none of your business.\NStay out of it!
+Dialogue: 0,0:12:06.60,0:12:08.93,dialogue,,0,0,0,,Hanako, are you done making a fuss?
+Dialogue: 0,0:12:09.02,0:12:10.89,dialogue,,0,0,0,,- Wait, Tae.\N- Hanako is going to die!
+Dialogue: 0,0:12:10.98,0:12:14.15,dialogue,,0,0,0,,I told you to tell us, so do it.
+Dialogue: 0,0:12:14.23,0:12:15.06,dialogue,,0,0,0,,Okay?
+Dialogue: 0,0:12:17.27,0:12:19.78,dialogue,,0,0,0,,You guys are too noisy.
+Dialogue: 0,0:12:19.86,0:12:20.82,dialogue,,0,0,0,,Hijikata.
+Dialogue: 0,0:12:20.90,0:12:22.57,dialogue,,0,0,0,,I'm on night patrol.
+Dialogue: 0,0:12:22.65,0:12:23.95,dialogue,,0,0,0,,What are you doing?
+Dialogue: 0,0:12:24.24,0:12:25.70,dialogue,,0,0,0,,Well… We're…
+Dialogue: 0,0:12:25.78,0:12:27.45,dialogue,,0,0,0,,It's nothing.
+Dialogue: 0,0:12:27.53,0:12:29.54,dialogue,,0,0,0,,Does it have something\Nto do with those thugs?
+Dialogue: 0,0:12:31.12,0:12:33.79,dialogue,,0,0,0,,I saw you earlier.
+Dialogue: 0,0:12:33.87,0:12:36.75,dialogue,,0,0,0,,I'm sorry for following you.
+Dialogue: 0,0:12:37.88,0:12:39.76,dialogue,,0,0,0,,Please explain.
+Dialogue: 0,0:12:39.84,0:12:44.13,dialogue,,0,0,0,,The Disciplinary Committee\Nis responsible for our classmates' safety.
+Dialogue: 0,0:12:48.35,0:12:49.77,dialogue,,0,0,0,,Before coming here,
+Dialogue: 0,0:12:49.85,0:12:52.98,dialogue,,0,0,0,,I often hung out with those delinquents.
+Dialogue: 0,0:12:53.48,0:12:57.11,dialogue,,0,0,0,,That delinquent leader\Ntook a liking to me.
+Dialogue: 0,0:12:58.44,0:13:02.07,dialogue,,0,0,0,,Hanging out with them was fun at first.
+Dialogue: 0,0:13:03.11,0:13:04.11,dialogue,,0,0,0,,But…
+Dialogue: 0,0:13:05.16,0:13:07.91,dialogue,,0,0,0,,I didn't know they were that dangerous.
+Dialogue: 0,0:13:08.95,0:13:12.87,dialogue,,0,0,0,,That's why I asked my parents\Nto let me transfer schools.
+Dialogue: 0,0:13:12.96,0:13:15.83,dialogue,,0,0,0,,If I move far away,\NI can cut ties with them.
+Dialogue: 0,0:13:15.92,0:13:17.29,dialogue,,0,0,0,,Or so I thought.
+Dialogue: 0,0:13:18.13,0:13:21.80,dialogue,,0,0,0,,That's why you transferred\Nto Gintama High School.
+Dialogue: 0,0:13:22.21,0:13:25.63,dialogue,,0,0,0,,So he knew you're on a school trip here
+Dialogue: 0,0:13:25.72,0:13:28.05,dialogue,,0,0,0,,and ambushed you?
+Dialogue: 0,0:13:28.14,0:13:31.18,dialogue,,0,0,0,,I have to give him money.
+Dialogue: 0,0:13:31.43,0:13:32.77,dialogue,,0,0,0,,Money?
+Dialogue: 0,0:13:33.10,0:13:35.64,dialogue,,0,0,0,,Actually, three days before I moved,
+Dialogue: 0,0:13:35.73,0:13:37.52,dialogue,,0,0,0,,I left a pile of dog poop
+Dialogue: 0,0:13:37.60,0:13:39.65,dialogue,,0,0,0,,in front of his house.
+Dialogue: 0,0:13:39.73,0:13:41.61,dialogue,,0,0,0,,He stepped on that pile of dog poop
+Dialogue: 0,0:13:41.69,0:13:44.32,dialogue,,0,0,0,,and was so stressed\Nthat he couldn't sleep.
+Dialogue: 0,0:13:45.24,0:13:46.99,dialogue,,0,0,0,,That's not all!
+Dialogue: 0,0:13:47.07,0:13:49.70,dialogue,,0,0,0,,I left dog poop ten days ago too.
+Dialogue: 0,0:13:49.78,0:13:50.83,dialogue,,0,0,0,,That's not all.
+Dialogue: 0,0:13:50.91,0:13:52.08,dialogue,,0,0,0,,I did it several times.
+Dialogue: 0,0:13:52.16,0:13:53.41,dialogue,,0,0,0,,Several piles of dog poop.
+Dialogue: 0,0:13:53.87,0:13:56.29,dialogue,,0,0,0,,How much do you like dog poop?
+Dialogue: 0,0:13:56.37,0:13:59.13,dialogue,,0,0,0,,He's traumatized because of it
+Dialogue: 0,0:13:59.21,0:14:01.09,dialogue,,0,0,0,,and wants me to compensate him\Nfor emotional distress.
+Dialogue: 0,0:14:01.17,0:14:04.55,dialogue,,0,0,0,,But there's no way I can pay 100,000 yen.
+Dialogue: 0,0:14:04.63,0:14:05.97,dialogue,,0,0,0,,- 100,000 yen?\N- 100,000 yen?
+Dialogue: 0,0:14:06.05,0:14:08.22,dialogue,,0,0,0,,That's too much for emotional distress!
+Dialogue: 0,0:14:08.30,0:14:09.93,dialogue,,0,0,0,,Did you discuss it with the teacher?
+Dialogue: 0,0:14:10.01,0:14:12.14,dialogue,,0,0,0,,That's impossible. Because he said…
+Dialogue: 0,0:14:12.64,0:14:17.48,dialogue,,0,0,0,,Bring me 100,000 yen tonight.
+Dialogue: 0,0:14:17.56,0:14:19.77,dialogue,,0,0,0,,If you don't,
+Dialogue: 0,0:14:19.86,0:14:24.53,dialogue,,0,0,0,,I don't know what would happen\Nto your classmates.
+Dialogue: 0,0:14:26.07,0:14:27.65,dialogue,,0,0,0,,Let's beat him up.
+Dialogue: 0,0:14:27.74,0:14:30.41,dialogue,,0,0,0,,There's no need to pay them at all.
+Dialogue: 0,0:14:30.49,0:14:32.08,dialogue,,0,0,0,,Hey, calm down.
+Dialogue: 0,0:14:32.16,0:14:34.29,dialogue,,0,0,0,,I heard that, Ms. Tae.
+Dialogue: 0,0:14:34.37,0:14:36.58,dialogue,,0,0,0,,Where were you eavesdropping?
+Dialogue: 0,0:14:36.66,0:14:40.17,dialogue,,0,0,0,,I'd love to beat up\Nthose despicable delinquents.
+Dialogue: 0,0:14:40.25,0:14:43.21,dialogue,,0,0,0,,Let me, Isao Kondou, help you.
+Dialogue: 0,0:14:43.30,0:14:46.84,dialogue,,0,0,0,,Kondou wasn't the only one who heard it.
+Dialogue: 0,0:14:48.59,0:14:50.51,dialogue,,0,0,0,,We'll help too.
+Dialogue: 0,0:14:51.22,0:14:52.72,dialogue,,0,0,0,,You guys…
+Dialogue: 0,0:14:53.39,0:14:55.31,dialogue,,0,0,0,,Let's go then, Toushi!
+Dialogue: 0,0:14:56.60,0:15:00.06,dialogue,,0,0,0,,There's a problem. We…
+Dialogue: 0,0:15:00.15,0:15:03.23,dialogue,,0,0,0,,have an ironclad rule to follow.
+Dialogue: 0,0:15:03.69,0:15:06.19,dialogue,,0,0,0,,School Trip Rule No. 4.
+Dialogue: 0,0:15:07.19,0:15:10.78,dialogue,,0,0,0,,Those who clash with students\Nfrom other schools will commit seppuku.
+Dialogue: 0,0:15:11.66,0:15:14.28,dialogue,,0,0,0,,I didn't think you'd read it.
+Dialogue: 0,0:15:14.37,0:15:16.91,dialogue,,0,0,0,,Seppuku means expulsion,
+Dialogue: 0,0:15:17.00,0:15:17.91,dialogue,,0,0,0,,right?
+Dialogue: 0,0:15:18.00,0:15:18.96,dialogue,,0,0,0,,So if we're exposed,
+Dialogue: 0,0:15:19.04,0:15:20.21,dialogue,,0,0,0,,we'll be expelled?
+Dialogue: 0,0:15:20.29,0:15:21.29,dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:15:22.29,0:15:24.04,dialogue,,0,0,0,,I can't do it.
+Dialogue: 0,0:15:24.13,0:15:27.26,dialogue,,0,0,0,,How can I drag everyone\Ninto something so dangerous?
+Dialogue: 0,0:15:32.26,0:15:34.56,dialogue,,0,0,0,,What are you guys afraid of?
+Dialogue: 0,0:15:35.31,0:15:36.68,dialogue,,0,0,0,,Sir…
+Dialogue: 0,0:15:36.77,0:15:39.94,dialogue,,0,0,0,,If you give up, the game is over.
+Dialogue: 0,0:15:41.02,0:15:42.02,dialogue,,0,0,0,,Besides,
+Dialogue: 0,0:15:42.52,0:15:44.86,dialogue,,0,0,0,,you can think of a way, right,
+Dialogue: 0,0:15:44.94,0:15:46.19,dialogue,,0,0,0,,Hijikata?
+Dialogue: 0,0:15:47.53,0:15:48.99,dialogue,,0,0,0,,Aren't you going to stop us?
+Dialogue: 0,0:15:49.49,0:15:51.32,dialogue,,0,0,0,,Do you want me to stop you?
+Dialogue: 0,0:15:51.41,0:15:53.70,dialogue,,0,0,0,,I don't mind doing that, but…
+Dialogue: 0,0:15:53.78,0:15:54.91,dialogue,,0,0,0,,Didn't I tell you?
+Dialogue: 0,0:15:54.99,0:15:59.25,dialogue,,0,0,0,,If you run into trouble,\Nremember to consult me.
+Dialogue: 0,0:15:59.79,0:16:01.46,dialogue,,0,0,0,,I'll clean up your mess.
+Dialogue: 0,0:16:01.54,0:16:04.08,dialogue,,0,0,0,,Just handle it well.
+Dialogue: 0,0:16:04.17,0:16:06.80,dialogue,,0,0,0,,There's a paid channel\NI want to watch, after all.
+Dialogue: 0,0:16:10.01,0:16:13.76,dialogue,,0,0,0,,I'm not mentioning the rules\Nto stop anyone,
+Dialogue: 0,0:16:13.84,0:16:15.64,dialogue,,0,0,0,,but to make up our minds.
+Dialogue: 0,0:16:17.06,0:16:19.10,dialogue,,0,0,0,,I have an idea.
+Dialogue: 0,0:16:19.18,0:16:22.81,dialogue,,0,0,0,,It's a plan that doesn't violate rules,\Nbut can get rid of those guys.
+Dialogue: 0,0:16:22.90,0:16:24.65,dialogue,,0,0,0,,Are you in?
+Dialogue: 0,0:16:24.73,0:16:26.65,dialogue,,0,0,0,,But…
+Dialogue: 0,0:16:26.73,0:16:29.61,dialogue,,0,0,0,,How can we make it a win-win?
+Dialogue: 0,0:16:30.07,0:16:31.57,dialogue,,0,0,0,,Don't worry.
+Dialogue: 0,0:16:31.65,0:16:33.99,dialogue,,0,0,0,,Toushi is the brains\Nof the Disciplinary Committee.
+Dialogue: 0,0:16:34.07,0:16:35.70,dialogue,,0,0,0,,If he says he can do it,
+Dialogue: 0,0:16:35.78,0:16:37.53,dialogue,,0,0,0,,then there's no problem.
+Dialogue: 0,0:16:37.83,0:16:41.33,dialogue,,0,0,0,,When it comes to scheming,\Nthere's no one better than him.
+Dialogue: 0,0:16:41.41,0:16:44.08,dialogue,,0,0,0,,You're one to talk, you sly fox.
+Dialogue: 0,0:16:44.17,0:16:45.54,dialogue,,0,0,0,,That's true.
+Dialogue: 0,0:16:50.67,0:16:52.22,dialogue,,0,0,0,,Hanako, what do you think?
+Dialogue: 0,0:16:54.55,0:16:55.89,dialogue,,0,0,0,,I'm counting on you all.
+Dialogue: 0,0:16:55.97,0:16:57.60,dialogue,,0,0,0,,Please help me.
+Dialogue: 0,0:16:58.14,0:16:59.52,dialogue,,0,0,0,,It's decided then.
+Dialogue: 0,0:17:06.36,0:17:07.48,dialogue,,0,0,0,,Hey.
+Dialogue: 0,0:17:07.81,0:17:09.23,dialogue,,0,0,0,,Ha… Hanako.
+Dialogue: 0,0:17:09.32,0:17:10.36,dialogue,,0,0,0,,You…
+Dialogue: 0,0:17:10.44,0:17:12.57,dialogue,,0,0,0,,It's commendable that you came on time.
+Dialogue: 0,0:17:12.65,0:17:15.07,dialogue,,0,0,0,,But why did you bring your boyfriend?
+Dialogue: 0,0:17:15.16,0:17:18.70,dialogue,,0,0,0,,You never told me you have a boyfriend.
+Dialogue: 0,0:17:18.78,0:17:19.62,dialogue,,0,0,0,,Hey!
+Dialogue: 0,0:17:25.54,0:17:28.04,dialogue,,0,0,0,,He… He's not my boyfriend!
+Dialogue: 0,0:17:28.13,0:17:30.13,dialogue,,0,0,0,,And even if I do,
+Dialogue: 0,0:17:30.21,0:17:32.84,dialogue,,0,0,0,,I'm not obligated to tell you!
+Dialogue: 0,0:17:32.92,0:17:35.88,dialogue,,0,0,0,,You're as sharp-tongued as ever.
+Dialogue: 0,0:17:35.97,0:17:37.22,dialogue,,0,0,0,,Forget it.
+Dialogue: 0,0:17:37.30,0:17:40.64,dialogue,,0,0,0,,Anyway, give me the money you promised.
+Dialogue: 0,0:17:41.64,0:17:42.93,dialogue,,0,0,0,,The money…
+Dialogue: 0,0:17:45.10,0:17:46.44,dialogue,,0,0,0,,I don't have any money on me.
+Dialogue: 0,0:17:47.48,0:17:49.27,dialogue,,0,0,0,,What did you say?
+Dialogue: 0,0:17:49.82,0:17:51.48,dialogue,,0,0,0,,And I don't intend to pay you.
+Dialogue: 0,0:17:52.03,0:17:54.07,dialogue,,0,0,0,,That's what I came to say.
+Dialogue: 0,0:17:54.15,0:17:56.41,dialogue,,0,0,0,,Hey, did you hear that?
+Dialogue: 0,0:17:59.20,0:18:01.58,dialogue,,0,0,0,,Don't look down on me!
+Dialogue: 0,0:18:01.66,0:18:03.08,dialogue,,0,0,0,,You won't pay for my emotional distress?
+Dialogue: 0,0:18:03.16,0:18:04.96,dialogue,,0,0,0,,How did your parents raise you?
+Dialogue: 0,0:18:05.04,0:18:07.04,dialogue,,0,0,0,,Why should we pay for emotional distress?
+Dialogue: 0,0:18:07.12,0:18:09.17,dialogue,,0,0,0,,Stop pestering her.
+Dialogue: 0,0:18:10.63,0:18:12.88,dialogue,,0,0,0,,As a Disciplinary Committee member,\NI'm warning you.
+Dialogue: 0,0:18:12.96,0:18:15.22,dialogue,,0,0,0,,Don't get involved with her again.
+Dialogue: 0,0:18:17.55,0:18:20.30,dialogue,,0,0,0,,But only a top-notch\NDisciplinary Committee member
+Dialogue: 0,0:18:20.39,0:18:22.56,dialogue,,0,0,0,,can make a ruthless judgement\Nin an emergency.
+Dialogue: 0,0:18:22.64,0:18:26.60,dialogue,,0,0,0,,If you don't do as I say,\NI guarantee you'll regret it.
+Dialogue: 0,0:18:26.81,0:18:31.94,dialogue,,0,0,0,,Where did you learn to say\Nsomething so cool like that?
+Dialogue: 0,0:18:32.02,0:18:35.99,dialogue,,0,0,0,,I guess you won't understand\Nunless you learn the hard way.
+Dialogue: 0,0:18:36.07,0:18:37.65,dialogue,,0,0,0,,Go!
+Dialogue: 0,0:18:43.12,0:18:45.00,dialogue,,0,0,0,,That's enough.
+Dialogue: 0,0:18:46.66,0:18:48.33,dialogue,,0,0,0,,I'm a woman of dance…
+Dialogue: 0,0:18:48.42,0:18:49.63,dialogue,,0,0,0,,Tae.
+Dialogue: 0,0:18:50.21,0:18:51.71,dialogue,,0,0,0,,A woman of dance?
+Dialogue: 0,0:18:53.34,0:18:54.88,dialogue,,0,0,0,,I'm Kyu.
+Dialogue: 0,0:18:58.63,0:19:00.09,dialogue,,0,0,0,,I'm Kurako.
+Dialogue: 0,0:19:00.72,0:19:03.18,dialogue,,0,0,0,,- Nice to meet you.\N- Nice to meet you.
+Dialogue: 0,0:19:03.26,0:19:05.39,dialogue,,0,0,0,,Who are you guys?
+Dialogue: 0,0:19:05.47,0:19:07.89,dialogue,,0,0,0,,A woman of dance, not bad.
+Dialogue: 0,0:19:10.15,0:19:10.98,dialogue,,0,0,0,,That's it.
+Dialogue: 0,0:19:11.06,0:19:13.73,dialogue,,0,0,0,,To avoid revealing our identities,\Nplease disguise yourselves.
+Dialogue: 0,0:19:13.82,0:19:15.98,dialogue,,0,0,0,,I see. Leave it to us.
+Dialogue: 0,0:19:16.44,0:19:19.28,dialogue,,0,0,0,,Leaving it to Kondou was right indeed.
+Dialogue: 0,0:19:19.36,0:19:21.53,dialogue,,0,0,0,,Hello, I'm Gorina.
+Dialogue: 0,0:19:21.62,0:19:23.33,dialogue,,0,0,0,,You're not cut out to be a woman of dance!
+Dialogue: 0,0:19:23.41,0:19:24.58,dialogue,,0,0,0,,I'm Sadomi.
+Dialogue: 0,0:19:24.66,0:19:25.62,dialogue,,0,0,0,,I'm Pachie.
+Dialogue: 0,0:19:25.70,0:19:27.00,dialogue,,0,0,0,,I'm Dorko.
+Dialogue: 0,0:19:27.08,0:19:28.00,dialogue,,0,0,0,,I'm Badoko.
+Dialogue: 0,0:19:28.08,0:19:29.16,dialogue,,0,0,0,,Hey!
+Dialogue: 0,0:19:29.25,0:19:32.04,dialogue,,0,0,0,,The quality of your disguises is terrible!
+Dialogue: 0,0:19:34.42,0:19:35.46,dialogue,,0,0,0,,Why a deer?
+Dialogue: 0,0:19:35.55,0:19:36.71,dialogue,,0,0,0,,We didn't go to Nara.
+Dialogue: 0,0:19:36.80,0:19:38.22,dialogue,,0,0,0,,I'm Mazoko.
+Dialogue: 0,0:19:38.30,0:19:41.18,dialogue,,0,0,0,,The disguise quality improved,\Nbut where's the woman of dance element?
+Dialogue: 0,0:19:41.26,0:19:43.30,dialogue,,0,0,0,,It just sounds like woman of dance!
+Dialogue: 0,0:19:43.89,0:19:45.51,dialogue,,0,0,0,,Why are you dressed as an insect?
+Dialogue: 0,0:19:45.60,0:19:46.52,dialogue,,0,0,0,,I'm Aiko.
+Dialogue: 0,0:19:46.60,0:19:48.10,dialogue,,0,0,0,,You're a horn beetle.
+Dialogue: 0,0:19:49.14,0:19:50.81,dialogue,,0,0,0,,Katsura.
+Dialogue: 0,0:19:50.89,0:19:52.40,dialogue,,0,0,0,,This isn't a disguise anymore.
+Dialogue: 0,0:19:52.48,0:19:53.56,dialogue,,0,0,0,,Are you an idiot?
+Dialogue: 0,0:19:53.65,0:19:55.07,dialogue,,0,0,0,,I'm not an idiot. I'm a woman of dance.
+Dialogue: 0,0:19:55.15,0:19:56.32,dialogue,,0,0,0,,You are an idiot.
+Dialogue: 0,0:19:57.44,0:19:59.57,dialogue,,0,0,0,,Miraculously, we're back\Nto women of dance.
+Dialogue: 0,0:20:00.70,0:20:04.58,dialogue,,0,0,0,,What's with these ugly women of dance?
+Dialogue: 0,0:20:04.66,0:20:07.20,dialogue,,0,0,0,,Gorina, he called you ugly.
+Dialogue: 0,0:20:07.74,0:20:09.58,dialogue,,0,0,0,,That's rude.
+Dialogue: 0,0:20:10.66,0:20:11.92,dialogue,,0,0,0,,I hate you.
+Dialogue: 0,0:20:13.58,0:20:15.29,dialogue,,0,0,0,,Hanako, are you all right?
+Dialogue: 0,0:20:15.38,0:20:17.92,dialogue,,0,0,0,,We're here, so you don't have to worry.
+Dialogue: 0,0:20:18.34,0:20:20.59,dialogue,,0,0,0,,You actually want\Nto extort money from a girl.
+Dialogue: 0,0:20:20.67,0:20:21.93,dialogue,,0,0,0,,I won't forgive you.
+Dialogue: 0,0:20:22.18,0:20:25.43,dialogue,,0,0,0,,- Let us help you.\N- Let us help you.
+Dialogue: 0,0:20:26.14,0:20:27.43,dialogue,,0,0,0,,You've got guts.
+Dialogue: 0,0:20:27.51,0:20:29.43,dialogue,,0,0,0,,I don't believe\Nwomen of dance can do anything.
+Dialogue: 0,0:20:29.73,0:20:30.98,dialogue,,0,0,0,,Go!
+Dialogue: 0,0:20:31.06,0:20:32.69,dialogue,,0,0,0,,Crush them!
+Dialogue: 0,0:20:33.81,0:20:35.56,dialogue,,0,0,0,,Kill them!
+Dialogue: 0,0:20:42.91,0:20:44.70,dialogue,,0,0,0,,That's about it.
+Dialogue: 0,0:20:47.12,0:20:49.33,dialogue,,0,0,0,,I have something to ask you.
+Dialogue: 0,0:20:49.41,0:20:52.21,dialogue,,0,0,0,,I heard you couldn't sleep\Nbecause you stepped on dog poop.
+Dialogue: 0,0:20:52.29,0:20:53.46,dialogue,,0,0,0,,Is that true?
+Dialogue: 0,0:20:53.54,0:20:56.00,dialogue,,0,0,0,,It's… it's a lie!
+Dialogue: 0,0:20:56.08,0:20:58.46,dialogue,,0,0,0,,Then there's no reason for you\Nto find trouble.
+Dialogue: 0,0:20:58.55,0:20:59.38,dialogue,,0,0,0,,Am I right?
+Dialogue: 0,0:20:59.46,0:21:02.26,dialogue,,0,0,0,,Yes, I won't do it again.
+Dialogue: 0,0:21:02.34,0:21:04.13,dialogue,,0,0,0,,That's great.
+Dialogue: 0,0:21:04.22,0:21:07.43,dialogue,,0,0,0,,But if you go back on your word…
+Dialogue: 0,0:21:07.51,0:21:11.14,dialogue,,0,0,0,,the Women of Dance Troupe\Nwill appear before you again.
+Dialogue: 0,0:21:11.23,0:21:14.19,dialogue,,0,0,0,,- Please guide us.\N- Please guide us.
+Dialogue: 0,0:21:17.11,0:21:18.73,dialogue,,0,0,0,,Everyone…
+Dialogue: 0,0:21:18.82,0:21:20.36,dialogue,,0,0,0,,Thank you so much.
+Dialogue: 0,0:21:31.58,0:21:34.21,dialogue,,0,0,0,,Well, shall we go home now?
+Dialogue: 0,0:21:34.29,0:21:35.87,dialogue,,0,0,0,,We must even get up early tomorrow.
+Dialogue: 0,0:21:35.96,0:21:38.17,dialogue,,0,0,0,,The school trip is almost over too.
+Dialogue: 0,0:21:38.25,0:21:41.80,dialogue,,0,0,0,,My only regret is that the pillow fight\Nwinner hasn't been determined yet.
+Dialogue: 0,0:21:41.88,0:21:43.80,dialogue,,0,0,0,,Okay, let's continue the pillow fight!
+Dialogue: 0,0:21:43.88,0:21:45.51,dialogue,,0,0,0,,No, Kondou.
+Dialogue: 0,0:21:45.59,0:21:48.01,dialogue,,0,0,0,,Hijikata might scold us again.
+Dialogue: 0,0:21:48.10,0:21:51.43,dialogue,,0,0,0,,As expected of the Disciplinary\NCommittee's brains. Well done.
+Dialogue: 0,0:21:52.06,0:21:54.35,dialogue,,0,0,0,,I'll take care of the rest.
+Dialogue: 0,0:21:56.56,0:21:57.81,dialogue,,0,0,0,,Thank you.
+Dialogue: 0,0:22:00.44,0:22:03.49,dialogue,,0,0,0,,I didn't expect that guy to thank me.
+Dialogue: 0,0:22:03.57,0:22:04.70,dialogue,,0,0,0,,Well then,
+Dialogue: 0,0:22:04.78,0:22:06.82,dialogue,,0,0,0,,as for this…
+Dialogue: 0,0:22:07.49,0:22:10.28,dialogue,,0,0,0,,I'll just give it to the chairman.

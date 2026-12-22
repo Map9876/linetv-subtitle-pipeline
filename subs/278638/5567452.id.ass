@@ -1,0 +1,442 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 3840
+PlayResY: 2160
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,200,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,10,3,2,192,192,130,1
+Style: dialog - atas,Noto Sans,200,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,10,3,8,192,192,130,1
+Style: judul main,Noto Sans,120,&H008600E8,&H000000FF,&H00EAB628,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0,0,160,1
+Style: judul ep,Noto Sans,150,&H00F2F3F5,&H000000FF,&H007C2624,&H00000000,-1,0,0,0,100,100,0,0,1,8,0,8,0,0,160,1
+Style: tanda,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,160,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:04:15.98,0:04:20.99,judul ep,,0,0,0,,{\pos(1930,750)\fs140\an5\b1\bord6\shad8\c&HCA8573&\3c&HCA8573&\4c&H522E20&\blur4}Episode 11
+Dialogue: 0,0:04:15.98,0:04:20.99,judul ep,,0,0,0,,{\an5\pos(1930,750)\fs140\b1\bord8\c&HEEF2EA&\3c&H7C2624&}Episode 11
+Dialogue: 0,0:04:15.98,0:04:20.99,judul ep,,0,0,0,,{\an5\fs140\pos(1920,1426.666)\b1\bord6\shad8\c&HCA8573&\3c&HCA8573&\4c&H522E20&\blur4}Meski Begitu, Mengalahkan Monster Jahat Seperti Kesatria Suci
+Dialogue: 0,0:04:15.98,0:04:20.99,judul ep,,0,0,0,,{\an5\fs140\pos(1920,1426.666)\b1\bord8\c&HEEF2EA&\3c&H7C2624&}Meski Begitu, Mengalahkan Monster Jahat Seperti Kesatria Suci
+Dialogue: 0,0:06:43.94,0:06:45.76,tanda,,0,0,0,,{\fad(500,0)\an5\fs200\blur\bord8\3c&H000912&\pos(3092,1876)}Api Langit
+Dialogue: 0,0:07:24.75,0:07:32.26,tanda,,0,0,0,,{\an5\fs170\blur\bord7\3c&H001E3C&\c&HD3D8D0&\move(500,760,500,2152,28,7493)}Api Langit
+Dialogue: 0,0:07:24.75,0:07:32.26,tanda,,0,0,0,,{\an5\fs170\blur\bord7\3c&H93E6F8&\c&H2B282F&\move(3300,760,3300,2152,28,7493)}Sisik Langit
+Dialogue: 0,0:07:46.65,0:07:47.63,tanda,,0,0,0,,{\fad(75,330)\an5\blur\fs160\bord8\pos(3516,772)\c&H86B1E1&\3c&H082144&}Terkaget
+Dialogue: 0,0:08:03.12,0:08:04.00,tanda,,0,0,0,,{\fad(0,0)\an5\fs200\blur\bord10\c&HEAE370&\3c&H614322&\pos(320,540)\frz21.93}Kesal
+Dialogue: 0,0:09:51.52,0:09:57.57,tanda,,0,0,0,,{\an5\fs160\blur\bord8\c&H282423&\move(220,1096,228,76,29,6035)\3c&HD9DBDB&}Uwaa
+Dialogue: 0,0:09:51.52,0:09:57.57,tanda,,0,0,0,,{\an5\fs160\blur\bord8\c&H282423&\move(2264,1008,2272,-12,29,6035)\3c&HD9DBDB&}Uwaa
+Dialogue: 0,0:09:51.52,0:09:57.57,tanda,,0,0,0,,{\an5\fs160\blur\bord8\c&H282423&\move(3540,316,3548,-704,29,6035)\3c&HD9DBDB&}Serang
+Dialogue: 0,0:09:51.52,0:09:57.57,tanda,,0,0,0,,{\an5\fs160\blur\bord8\c&H282423&\move(1772,1324,1780,326,29,6035)\3c&HD9DBDB&\frz30.09}Serang
+Dialogue: 0,0:10:45.93,0:10:47.25,tanda,,0,0,0,,{\fad(200,0)\an5\blur\fs180\bord8\pos(2096,156)\c&HCE2F94&\3c&HDDD6E0&}Aduh
+Dialogue: 0,0:12:39.02,0:12:44.03,judul main,,0,0,0,,{\an5\fs120\bord4\3c&HFFFFFF&\frz7.176\pos(633.777,988.445)}An Archdemon's Dilemma:\NHow to Love Your Elf Bride
+Dialogue: 0,0:17:01.47,0:17:07.42,tanda,,0,0,0,,{\fad(150,0)\an5\blur\bord10\fs160\c&HAFDCF9&\pos(1416,448)\3c&H3847BD&}Menangis
+Dialogue: 0,0:17:52.61,0:17:57.09,tanda,,0,0,0,,{\fad(150,0)\an5\blur\bord8\fs160\c&H8A7EED&\3c&H313131&\pos(3012,152)}Aku membunuhnya
+Dialogue: 0,0:17:57.09,0:18:00.68,tanda,,0,0,0,,{\fad(150,0)\an5\blur\bord8\fs160\c&HEFEFEF&\3c&H313131&\frz15.94\pos(392,300)}Bukan Foll
+Dialogue: 0,0:23:30.01,0:23:35.01,judul ep,,0,0,0,,{\pos(1930,720)\fs140\an5\b1\bord6\shad8\c&HCA8573&\3c&HCA8573&\4c&H522E20&\blur4}Selanjutnya
+Dialogue: 0,0:23:30.01,0:23:35.01,judul ep,,0,0,0,,{\an5\pos(1930,720)\fs140\b1\bord8\c&HEEF2EA&\3c&H7C2624&}Selanjutnya
+Dialogue: 0,0:23:30.01,0:23:35.01,judul ep,,0,0,0,,{\an5\fs140\pos(1920,1476.666)\b1\bord6\shad8\c&HCA8573&\3c&HCA8573&\4c&H522E20&\blur4}Konser Malam yang Diterangi Cahaya Bulan Memang Indah,
+Dialogue: 0,0:23:30.01,0:23:35.01,judul ep,,0,0,0,,{\an5\fs140\pos(1920,1476.666)\b1\bord8\c&HEEF2EA&\3c&H7C2624&}Konser Malam yang Diterangi Cahaya Bulan Memang Indah,
+Dialogue: 0,0:23:30.01,0:23:35.01,judul ep,,0,0,0,,{\an5\fs140\pos(1920,1606.666)\b1\bord6\shad8\c&HCA8573&\3c&HCA8573&\4c&H522E20&\blur4}Tapi Masih Terlalu Cepat Untuk Masalah Komunikasi
+Dialogue: 0,0:23:30.01,0:23:35.01,judul ep,,0,0,0,,{\an5\fs140\pos(1920,1606.666)\b1\bord8\c&HEEF2EA&\3c&H7C2624&}Tapi Masih Terlalu Cepat Untuk Masalah Komunikasi
+Dialogue: 10,0:00:02.66,0:00:03.85,dialog,,0,0,0,,Kau...
+Dialogue: 10,0:00:03.85,0:00:06.84,dialog,,0,0,0,,Menganggapku musuh Orobas?
+Dialogue: 10,0:00:07.14,0:00:08.44,dialog,,0,0,0,,Ya!
+Dialogue: 10,0:00:08.68,0:00:10.22,dialog,,0,0,0,,Aku minta maaf untuk itu.
+Dialogue: 10,0:00:10.64,0:00:15.61,dialog,,0,0,0,,Namun, aku bukanlah orang yang bisa\Nmengalahkan naga sehebat dirinya.
+Dialogue: 10,0:00:15.92,0:00:18.22,dialog,,0,0,0,,Bohong! Aku melihatnya.
+Dialogue: 10,0:00:18.22,0:00:21.33,dialog,,0,0,0,,Aku melihatmu sedang memakan tubuh ayah!
+Dialogue: 10,0:00:21.73,0:00:23.94,dialog,,0,0,0,,Kau pasti menjebaknya, 'kan?
+Dialogue: 10,0:00:24.46,0:00:26.06,dialog,,0,0,0,,Kalau begitu, jawab aku.
+Dialogue: 10,0:00:26.06,0:00:28.06,dialog,,0,0,0,,Apa menurutmu Orobas adalah
+Dialogue: 10,0:00:28.06,0:00:32.88,dialog,,0,0,0,,naga lemah yang dapat dikalahkan\Noleh manusia yang berkhianat sepertiku?
+Dialogue: 10,0:00:33.42,0:00:34.76,dialog,,0,0,0,,Apa maksudmu?
+Dialogue: 10,0:00:35.88,0:00:36.76,dialog,,0,0,0,,Pada hari itu...
+Dialogue: 10,0:00:37.14,0:00:42.48,dialog,,0,0,0,,Aku meminta bantuan Naga Agung Orobas\Nuntuk mengalahkan musuhku.
+Dialogue: 10,0:00:42.73,0:00:46.31,dialog,,0,0,0,,Kemudian, ia menyetujuinya.
+Dialogue: 10,0:00:46.98,0:00:47.94,dialog,,0,0,0,,Musuh?
+Dialogue: 10,0:00:48.28,0:00:49.40,dialog,,0,0,0,,Iblis.
+Dialogue: 10,0:00:49.92,0:00:52.86,dialog,,0,0,0,,Itu sebutan mereka dari zaman dahulu.
+Dialogue: 10,0:00:54.49,0:00:58.32,dialog,,0,0,0,,Apa kau sekarang sedang mencoba menipu\Ndengan mengatakan omong kosong seperti itu?
+Dialogue: 10,0:00:58.32,0:01:01.20,dialog,,0,0,0,,Aku tidak percaya iblis itu masih ada.
+Dialogue: 10,0:01:01.68,0:01:04.48,dialog,,0,0,0,,Aku mengerti alasanmu tidak memercayainya.
+Dialogue: 10,0:01:04.48,0:01:08.58,dialog,,0,0,0,,Aku juga pernah berpikir\Nmereka sudah meninggalkan dunia ini.
+Dialogue: 10,0:01:08.98,0:01:11.84,dialog,,0,0,0,,Akan tetapi,\Niblis sungguh muncul di dunia ini,
+Dialogue: 10,0:01:11.84,0:01:15.68,dialog,,0,0,0,,dan menyebabkan kematian pada naga agung\Nyang berpihak pada kesatria suci.
+Dialogue: 10,0:01:16.69,0:01:19.05,dialog,,0,0,0,,Kelak mereka akan
+Dialogue: 10,0:01:19.05,0:01:21.57,dialog,,0,0,0,,segera muncul kembali.
+Dialogue: 10,0:01:24.04,0:01:24.57,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:01:25.66,0:01:28.27,dialog,,0,0,0,,Aku telah melihat bayangan iblis.
+Dialogue: 10,0:01:29.85,0:01:32.62,dialog,,0,0,0,,Aku tidak tahu apakah mereka akan kembali\Nke dunia ini atau tidak,
+Dialogue: 10,0:01:32.62,0:01:35.62,dialog,,0,0,0,,tapi kenyataannya mereka sekarang\Nada di suatu tempat.
+Dialogue: 10,0:01:36.08,0:01:39.82,dialog,,0,0,0,,Karena itu, aku sedang mencari\Ncara membunuh mereka,
+Dialogue: 10,0:01:39.82,0:01:41.41,dialog,,0,0,0,,dan mencari tahu tentang asal-usulnya.
+Dialogue: 10,0:01:41.77,0:01:43.65,dialog,,0,0,0,,Kau juga sudah membantuku 'kan?
+Dialogue: 10,0:01:44.64,0:01:45.50,dialog,,0,0,0,,Jadi?
+Dialogue: 10,0:01:46.22,0:01:49.44,dialog,,0,0,0,,Jadi ayah kalah saat melawan iblis?
+Dialogue: 10,0:01:49.81,0:01:51.33,dialog,,0,0,0,,Tidak kalah.
+Dialogue: 10,0:01:52.30,0:01:55.47,dialog,,0,0,0,,Ia mengorbankan nyawanya\Nuntuk mengalahkan musuh.
+Dialogue: 10,0:01:55.47,0:01:56.59,dialog,,0,0,0,,Kalau begitu...!
+Dialogue: 10,0:01:57.00,0:02:00.35,dialog,,0,0,0,,Aku harus membenci siapa?
+Dialogue: 10,0:02:00.72,0:02:02.35,dialog,,0,0,0,,Bukan benci,
+Dialogue: 10,0:02:02.85,0:02:04.06,dialog,,0,0,0,,berbanggalah.
+Dialogue: 10,0:02:05.39,0:02:10.65,dialog,,0,0,0,,Orobas mengorbankan nyawanya,\Nuntuk melindungimu dan duniamu.
+Dialogue: 10,0:02:10.92,0:02:14.65,dialog,,0,0,0,,Jika kau tidak bangga akan hal itu,\Nsiapa yang akan membanggakannya?
+Dialogue: 10,0:02:15.01,0:02:18.20,dialog,,0,0,0,,Jika kau hanya bisa bangga\Nsetelah membunuhku,
+Dialogue: 10,0:02:18.74,0:02:20.99,dialog,,0,0,0,,maka silakan penggal aku\Ndengan tanganmu sendiri.
+Dialogue: 10,0:02:22.22,0:02:23.79,dialog,,0,0,0,,Iblis itu kuat.
+Dialogue: 10,0:02:24.13,0:02:27.66,dialog,,0,0,0,,Jika mereka kembali ke dunia ini\Nsaat gereja dan penyihir masih berselisih,
+Dialogue: 10,0:02:27.66,0:02:29.61,dialog,,0,0,0,,kita tak akan punya kesempatan menang.
+Dialogue: 10,0:02:29.61,0:02:31.25,dialog,,0,0,0,,Kita harus menyiapkan diri.
+Dialogue: 10,0:02:31.60,0:02:35.76,dialog,,0,0,0,,Karena itulah, kuanggap minum darah Orobas
+Dialogue: 10,0:02:36.14,0:02:42.76,dialog,,0,0,0,,sebagai aib untuk kembali\Ndari tanah kematian itu.
+Dialogue: 10,0:02:44.36,0:02:46.68,dialog,,0,0,0,,Jadi itu adalah pemandangan\Nyang telah dilihat oleh Foll.
+Dialogue: 10,0:02:47.14,0:02:49.82,dialog,,0,0,0,,Namun, tugasku kini sudah selesai.
+Dialogue: 10,0:02:50.28,0:02:52.69,dialog,,0,0,0,,Benih-benih simbiotik telah bertunas.
+Dialogue: 10,0:02:52.69,0:02:56.94,dialog,,0,0,0,,Jika tugas terakhir itu menuju\Nke tempat Orobas, aku tidak apa-apa.
+Dialogue: 10,0:02:57.65,0:02:59.45,dialog,,0,0,0,,Jadi sesuai dengan yang dia katakan...
+Dialogue: 10,0:02:59.74,0:03:02.70,dialog,,0,0,0,,Pengantar pesan simbiotik itu\Nmemang benar dirimu, ya?
+Dialogue: 10,0:03:03.02,0:03:03.74,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:03:04.12,0:03:09.20,dialog,,0,0,0,,Konflik antara gereja dan penyihir\Ntelah berlangsung selama seribu tahun.
+Dialogue: 10,0:03:09.20,0:03:11.36,dialog,,0,0,0,,Kita harus mengakhiri ini\Ndan hidup bersama.
+Dialogue: 10,0:03:11.36,0:03:13.37,dialog,,0,0,0,,Oi, oi, oi...
+Dialogue: 10,0:03:13.37,0:03:15.80,dialog,,0,0,0,,Kau mau memercayainya begitu saja?
+Dialogue: 10,0:03:16.32,0:03:20.59,dialog,,0,0,0,,Menurutmu selama ini\Nkau sudah membunuh berapa ratus penyihir?
+Dialogue: 10,0:03:20.77,0:03:22.41,dialog,,0,0,0,,Sekarang kau mau hidup bersama?
+Dialogue: 10,0:03:23.01,0:03:24.18,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:03:24.18,0:03:26.81,dialog,,0,0,0,,Aku tidak mungkin\Nmenjadi pemimpin simbiotik.
+Dialogue: 10,0:03:27.46,0:03:28.68,dialog,,0,0,0,,Karena itulah...
+Dialogue: 10,0:03:28.98,0:03:31.61,dialog,,0,0,0,,Kami butuh gadis pedang roh kudus!
+Dialogue: 10,0:03:31.61,0:03:33.60,dialog,,0,0,0,,Tu-Tunggu...
+Dialogue: 10,0:03:34.20,0:03:37.56,dialog,,0,0,0,,Masalah itu aku masih belum menerimanya.
+Dialogue: 10,0:03:43.65,0:03:48.83,dialog,,0,0,0,,Sepertinya, banyak sekali makhluk abadi\Nyang berkeliaran di dunia ini...
+Dialogue: 10,0:03:49.16,0:03:51.12,dialog,,0,0,0,,Akan kucoba bereskan ini sekali lagi.
+Dialogue: 10,0:03:51.12,0:03:52.42,dialog,,0,0,0,,Kau tunggulah sebentar.
+Dialogue: 10,0:03:53.10,0:03:54.21,dialog,,0,0,0,,Apa rencanamu?
+Dialogue: 10,0:03:54.62,0:03:56.63,dialog,,0,0,0,,Meski golem bukan keahlianku,
+Dialogue: 10,0:03:56.63,0:04:00.80,dialog,,0,0,0,,tapi selama ia dibuat pakai sihir\Nmungkin bisa dihancurkan.
+Dialogue: 10,0:04:00.80,0:04:02.94,dialog,,0,0,0,,Itu bukan sekadar golem...
+Dialogue: 10,0:04:03.69,0:04:09.39,dialog,,0,0,0,,Itu adalah golem yang tercipta\Ndengan sihir dan satu hal yang lain.
+Dialogue: 10,0:04:09.62,0:04:10.52,dialog,,0,0,0,,Jangan-jangan...
+Dialogue: 10,0:04:10.96,0:04:11.98,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:04:11.98,0:04:15.98,dialog,,0,0,0,,Itu adalah chimera\Nyang disilangkan dengan iblis.
+Dialogue: 10,0:04:23.24,0:04:24.64,dialog,,0,0,0,,Tidak salah lagi.
+Dialogue: 10,0:04:24.64,0:04:27.66,dialog,,0,0,0,,Itu adalah iblis yang kukalahkan\Nbersama Orobas.
+Dialogue: 10,0:04:27.66,0:04:31.64,dialog,,0,0,0,,Bagian sisa itu,\Ndiambil oleh Raja Iblis Marchosias
+Dialogue: 10,0:04:31.64,0:04:33.58,dialog,,0,0,0,,dan digunakan untuk menciptakan chimera.
+Dialogue: 10,0:04:35.46,0:04:37.10,dialog,,0,0,0,,Marchosias kurang ajar.
+Dialogue: 10,0:04:37.10,0:04:39.71,dialog,,0,0,0,,Kenapa dia meninggalkan\Nsesuatu yang merepotkan?
+Dialogue: 10,0:04:40.06,0:04:42.65,dialog,,0,0,0,,Meskipun bagian sisa saja,\Niblis tetaplah iblis.
+Dialogue: 10,0:04:42.65,0:04:45.17,dialog,,0,0,0,,Meskipun kekuatannya\Ntidak sama dengan aslinya,
+Dialogue: 10,0:04:45.17,0:04:48.16,dialog,,0,0,0,,tidak akan bisa mengalahkannya\Ndengan meninjunya.
+Dialogue: 10,0:04:48.93,0:04:50.06,dialog,,0,0,0,,Waktu yang tepat.
+Dialogue: 10,0:04:50.42,0:04:53.26,dialog,,0,0,0,,Akan kucoba menggunakan\Njurus baru satu lagi.
+Dialogue: 10,0:04:55.13,0:04:56.02,dialog,,0,0,0,,Zagan.
+Dialogue: 10,0:04:56.73,0:04:59.74,dialog,,0,0,0,,Aku tidak memintamu\Nmemercayai kesatria suci sepertiku.
+Dialogue: 10,0:04:59.74,0:05:01.53,dialog,,0,0,0,,Namun, izinkan aku bertarung bersamamu.
+Dialogue: 10,0:05:01.94,0:05:05.78,dialog,,0,0,0,,Aku tidak yakin\Nkau bisa memanfaatkan cara licik.
+Dialogue: 10,0:05:05.78,0:05:09.20,dialog,,0,0,0,,Kau memuji atau meledekku?
+Dialogue: 10,0:05:09.65,0:05:10.49,dialog,,0,0,0,,Entahlah.
+Dialogue: 10,0:05:11.29,0:05:12.20,dialog,,0,0,0,,Pokoknya...
+Dialogue: 10,0:05:13.02,0:05:14.96,dialog,,0,0,0,,Aku menerima tanggung jawab\Nuntuk membuka jalan.
+Dialogue: 10,0:05:17.17,0:05:18.54,dialog,,0,0,0,,Aku sudah tidak ragu lagi.
+Dialogue: 10,0:05:19.69,0:05:21.60,dialog,,0,0,0,,Karena itu, pinjamkan kekuatanmu.
+Dialogue: 10,0:05:22.60,0:05:24.34,dialog,,0,0,0,,Pedang Suci, Azrael.
+Dialogue: 10,0:05:30.54,0:05:32.06,dialog,,0,0,0,,"Api Pemurnian," ya...?
+Dialogue: 10,0:05:32.48,0:05:35.28,dialog,,0,0,0,,Namun, berbeda dengan api milik Raphael.
+Dialogue: 10,0:05:35.62,0:05:37.73,dialog,,0,0,0,,Sepertinya terpusat ke dalam pedangnya.
+Dialogue: 10,0:05:41.02,0:05:44.53,dialog,,0,0,0,,Hei! Kau tidak memakai zirah apa pun,\Nnanti bisa mati!
+Dialogue: 10,0:05:44.53,0:05:47.11,dialog,,0,0,0,,Aku sudah bilang akan jadi pembuka jalan!
+Dialogue: 10,0:05:48.32,0:05:49.32,dialog,,0,0,0,,Awas!
+Dialogue: 10,0:05:49.74,0:05:51.09,dialog,,0,0,0,,Aku mengerti!
+Dialogue: 10,0:05:58.97,0:06:00.38,dialog,,0,0,0,,Sekarang saatnya, Zagan!
+Dialogue: 10,0:06:00.69,0:06:03.46,dialog,,0,0,0,,Kau jadi sok begitu, ya!
+Dialogue: 10,0:06:16.68,0:06:17.81,dialog,,0,0,0,,Dia ini...
+Dialogue: 10,0:06:18.09,0:06:20.26,dialog,,0,0,0,,Apa asap hitam itu adalah wujud aslinya?
+Dialogue: 10,0:06:20.26,0:06:22.98,dialog,,0,0,0,,Berarti ia akan kembali utuh\Nkuhancurkan sekalipun.
+Dialogue: 10,0:06:23.13,0:06:24.19,dialog,,0,0,0,,Jangan berhenti, Zagan!
+Dialogue: 10,0:06:31.37,0:06:32.53,dialog,,0,0,0,,Cepatnya!
+Dialogue: 10,0:06:32.82,0:06:36.95,dialog,,0,0,0,,Jika aku juga terkena serangan ini,\Nmungkin akan mati.
+Dialogue: 10,0:06:37.44,0:06:38.83,dialog,,0,0,0,,Namun, dengan begini...
+Dialogue: 10,0:06:42.32,0:06:43.54,dialog,,0,0,0,,Terbakarlah menjadi abu!
+Dialogue: 10,0:06:43.85,0:06:44.70,dialog,,0,0,0,,Api Langit!
+Dialogue: 10,0:06:47.54,0:06:48.47,dialog,,0,0,0,,Tidak mempan?
+Dialogue: 10,0:06:49.06,0:06:49.89,dialog,,0,0,0,,Tidak...
+Dialogue: 10,0:06:55.77,0:06:57.18,dialog,,0,0,0,,Sudah selesai.
+Dialogue: 10,0:07:00.84,0:07:02.18,dialog,,0,0,0,,Apa yang kau lakukan?
+Dialogue: 10,0:07:02.96,0:07:05.44,dialog,,0,0,0,,Ada mantra yang bernama Sisik Langit.
+Dialogue: 10,0:07:05.63,0:07:08.46,dialog,,0,0,0,,Sihir itu menguras kekuatan sihir\Nyang tidak terbatas dari sekitarnya
+Dialogue: 10,0:07:08.46,0:07:10.06,dialog,,0,0,0,,untuk memperkuat diri sebagai perisai...
+Dialogue: 10,0:07:10.78,0:07:14.62,dialog,,0,0,0,,Aku membalik fungsinya dan melepasnya\Nke dalam tubuhnya.
+Dialogue: 10,0:07:14.88,0:07:16.00,dialog,,0,0,0,,Membalik fungsinya?
+Dialogue: 10,0:07:16.60,0:07:20.29,dialog,,0,0,0,,Dengan begitu, dapat mengisap\Nkekuatan sihir tak terbatas dan membakarnya.
+Dialogue: 10,0:07:20.62,0:07:24.75,dialog,,0,0,0,,Api hitam yang muncul adalah wujud\Ndari kekuatan sihir yang sedang terbakar.
+Dialogue: 10,0:07:25.02,0:07:26.98,dialog,,0,0,0,,Sisik langit dan Api Langit.
+Dialogue: 10,0:07:26.98,0:07:28.97,dialog,,0,0,0,,Mantra anti-suci dan mantra anti-iblis.
+Dialogue: 10,0:07:28.97,0:07:32.26,dialog,,0,0,0,,Sihir ini tercipta dari dua mantra\Nyang saling berlawanan.
+Dialogue: 10,0:07:32.57,0:07:35.02,dialog,,0,0,0,,Namun, masih terlalu melenceng.
+Dialogue: 10,0:07:35.02,0:07:38.52,dialog,,0,0,0,,Jika efisiensinya tidak kukembangkan,\Nmungkin tak akan berpengaruh pada iblis.
+Dialogue: 10,0:07:38.89,0:07:42.14,dialog,,0,0,0,,Kau memang penyihir yang mengerikan, ya.
+Dialogue: 10,0:07:42.66,0:07:46.40,dialog,,0,0,0,,Jangan bicara seolah-olah\Nkau ini orang baik, Chastille.
+Dialogue: 10,0:07:47.63,0:07:48.34,dialog,,0,0,0,,Kenapa?
+Dialogue: 10,0:07:48.34,0:07:52.94,dialog,,0,0,0,,Tidak. Hanya saja tadi baru pertama kali\Nkau menyebut namaku.
+Dialogue: 10,0:07:52.94,0:07:55.84,dialog,,0,0,0,,Benarkah? Maaf, ya.
+Dialogue: 10,0:07:55.84,0:07:57.79,dialog,,0,0,0,,Kau minta maaf?
+Dialogue: 10,0:07:58.30,0:08:01.04,dialog,,0,0,0,,Karena kau adalah teman Nephy.
+Dialogue: 10,0:08:01.04,0:08:02.75,dialog,,0,0,0,,Jadi aku harus menghargaimu.
+Dialogue: 10,0:08:04.17,0:08:07.92,dialog,,0,0,0,,Alasanku ke sini bukan hanya untuk Nephy.
+Dialogue: 10,0:08:07.92,0:08:10.76,dialog,,0,0,0,,Aku ke sini untuk bertarung bersamamu.
+Dialogue: 10,0:08:11.24,0:08:13.38,dialog,,0,0,0,,Meskipun kita penyihir dan kesatria suci?
+Dialogue: 10,0:08:13.74,0:08:16.39,dialog,,0,0,0,,Meskipun kita penyihir dan kesatria suci, dah.
+Dialogue: 10,0:08:17.36,0:08:18.26,dialog,,0,0,0,,Yah,
+Dialogue: 10,0:08:18.26,0:08:21.72,dialog,,0,0,0,,jika ada yang bisa diandalkan\Ndi samping kita,
+Dialogue: 10,0:08:21.72,0:08:24.02,dialog,,0,0,0,,ternyata bukan hal yang buruk.
+Dialogue: 10,0:08:24.02,0:08:25.12,dialog,,0,0,0,,Zagan!
+Dialogue: 10,0:08:29.37,0:08:34.92,dialog,,0,0,0,,Aku bersyukur sempat menyaksikan\Nteknik pedang tercepat di kalangan kesatria suci.
+Dialogue: 10,0:08:34.92,0:08:36.62,dialog,,0,0,0,,Kau diam dulu.
+Dialogue: 10,0:08:36.62,0:08:38.74,dialog,,0,0,0,,Aku tidak terlalu pandai\Nmemakai sihir penyembuhan.
+Dialogue: 10,0:08:39.13,0:08:40.90,dialog,,0,0,0,,Lukanya terlalu dalam.
+Dialogue: 10,0:08:40.90,0:08:43.50,dialog,,0,0,0,,Kekuatan regenerasi dari naga\Njuga melemah.
+Dialogue: 10,0:08:43.92,0:08:45.33,dialog,,0,0,0,,Chastille.
+Dialogue: 10,0:08:46.25,0:08:48.34,dialog,,0,0,0,,Bagaimanapun pendapatmu,
+Dialogue: 10,0:08:48.34,0:08:53.38,dialog,,0,0,0,,tindakanmu tadi sudah bisa menjadi\Npanutan bagi gerakan simbiotik.
+Dialogue: 10,0:08:53.77,0:08:59.05,dialog,,0,0,0,,Mereka yang setuju denganku\Npasti akan mulai membantumu...
+Dialogue: 10,0:08:59.42,0:09:03.21,dialog,,0,0,0,,Apakah alasan menggunakan nama Orobas
+Dialogue: 10,0:09:03.21,0:09:05.98,dialog,,0,0,0,,karena jika menggunakan namamu,\Ntidak akan ada yang percaya?
+Dialogue: 10,0:09:06.32,0:09:08.65,dialog,,0,0,0,,Itu salah satunya, tapi...
+Dialogue: 10,0:09:09.06,0:09:12.69,dialog,,0,0,0,,Alasan dibuatnya simbiotik\Nsebenarnya adalah wasiat dari Orobas.
+Dialogue: 10,0:09:12.69,0:09:15.65,dialog,,0,0,0,,Nyawa ini juga pemberian dari Orobas.
+Dialogue: 10,0:09:16.10,0:09:20.79,dialog,,0,0,0,,Maka, nama itu jugalah yang pantas\Nuntuk menjadi nama pemimpinnya.
+Dialogue: 10,0:09:21.10,0:09:22.28,dialog,,0,0,0,,Begitukah?
+Dialogue: 10,0:09:22.28,0:09:23.79,dialog,,0,0,0,,Lagi pula,
+Dialogue: 10,0:09:23.79,0:09:27.36,dialog,,0,0,0,,kenapa kau banyak membunuh penyihir\Nsampai seperti itu?
+Dialogue: 10,0:09:27.36,0:09:29.49,dialog,,0,0,0,,Apa kau mempunyai dendam?
+Dialogue: 10,0:09:29.49,0:09:32.51,dialog,,0,0,0,,Aku tidak membunuh mereka sesukaku.
+Dialogue: 10,0:09:32.97,0:09:36.43,dialog,,0,0,0,,Namun, mereka terlebih dahulu\Nyang menyerangku.
+Dialogue: 10,0:09:36.69,0:09:37.70,dialog,,0,0,0,,Hah?
+Dialogue: 10,0:09:38.08,0:09:39.43,dialog,,0,0,0,,Entah kenapa, ya.
+Dialogue: 10,0:09:40.08,0:09:43.64,dialog,,0,0,0,,Padahal aku sudah mencoba bicara baik-baik.
+Dialogue: 10,0:09:44.00,0:09:47.16,dialog,,0,0,0,,Meski sudah senyum\Nuntuk membuktikan aku tidak berbahaya,
+Dialogue: 10,0:09:47.16,0:09:51.52,dialog,,0,0,0,,mereka tetap menyerangku\Nseperti tidak mau mendengarku.
+Dialogue: 10,0:09:53.00,0:09:53.68,dialog,,0,0,0,,Serang!
+Dialogue: 10,0:09:54.00,0:09:57.57,dialog,,0,0,0,,Karenanya aku tidak bisa tinggal diam.
+Dialogue: 10,0:09:57.57,0:10:00.32,dialog,,0,0,0,,Akhirnya aku jadi kebablasan\Nmembunuh mereka.
+Dialogue: 10,0:10:00.32,0:10:01.95,dialog,,0,0,0,,Tunggu dulu!
+Dialogue: 10,0:10:02.25,0:10:08.25,dialog,,0,0,0,,Bukankah kau sangat provokatif\Nsaat bertemu denganku di bar?
+Dialogue: 10,0:10:08.25,0:10:12.74,dialog,,0,0,0,,Aku hanya ingin memperingatkanmu\Ntentang bahaya karena kau dekat dengan Chastille.
+Dialogue: 10,0:10:12.74,0:10:14.05,dialog,,0,0,0,,Karena itu?
+Dialogue: 10,0:10:14.05,0:10:19.94,dialog,,0,0,0,,Tapi kau juga langsung menanyakan\Njumlah penyihir yang sudah kubunuh!
+Dialogue: 10,0:10:19.94,0:10:23.53,dialog,,0,0,0,,Kalau kau seperti aku,\Nmaka tidak akan bisa sebagai pelopor.
+Dialogue: 10,0:10:23.53,0:10:27.44,dialog,,0,0,0,,Tapi kau menjawab dengan angka\Nyang tidak bisa dibanggakan.
+Dialogue: 10,0:10:27.44,0:10:30.33,dialog,,0,0,0,,Saat itulah aku yakin bahwa kau\Nadalah orang yang tepat.
+Dialogue: 10,0:10:30.33,0:10:31.73,dialog,,0,0,0,,Cara tanyanya jelek!
+Dialogue: 10,0:10:32.32,0:10:32.98,dialog,,0,0,0,,Kau...
+Dialogue: 10,0:10:32.98,0:10:34.78,dialog,,0,0,0,,Kau ini...!
+Dialogue: 10,0:10:34.78,0:10:37.17,dialog,,0,0,0,,Pikirkanlah penampilanmu!
+Dialogue: 10,0:10:37.17,0:10:39.57,dialog,,0,0,0,,Jika ucapanmu rancu\Ndengan penampilan seperti itu,
+Dialogue: 10,0:10:39.57,0:10:42.00,dialog,,0,0,0,,siapa pun akan merasa terancam olehmu!
+Dialogue: 10,0:10:42.00,0:10:44.21,dialog,,0,0,0,,Memang boleh kau bicara begitu?
+Dialogue: 10,0:10:45.93,0:10:47.25,dialog,,0,0,0,,Aduh...
+Dialogue: 10,0:10:47.25,0:10:50.25,dialog,,0,0,0,,Chastille, kembalilah ke gereja.
+Dialogue: 10,0:10:50.57,0:10:54.57,dialog,,0,0,0,,Aku akan mengurus orang\Nyang mencoba menyingkirkanmu.
+Dialogue: 10,0:10:54.57,0:10:58.16,dialog,,0,0,0,,Paling tidak aku masih bisa hidup\Nhingga menghabisinya.
+Dialogue: 10,0:10:58.16,0:11:01.39,dialog,,0,0,0,,Kau tahu pelakunya?
+Dialogue: 10,0:11:01.89,0:11:04.89,dialog,,0,0,0,,Kau pun pasti sudah menyadarinya.
+Dialogue: 10,0:11:08.89,0:11:10.93,dialog,,0,0,0,,Putri Orobas.
+Dialogue: 10,0:11:10.93,0:11:14.02,dialog,,0,0,0,,Apa kau mau menungguku\Nsebelum mengeksekusiku?
+Dialogue: 10,0:11:14.45,0:11:15.94,dialog,,0,0,0,,Jawab satu pertanyaanku.
+Dialogue: 10,0:11:16.76,0:11:20.74,dialog,,0,0,0,,Menurutmu Orobas itu naga seperti apa?
+Dialogue: 10,0:11:22.90,0:11:24.70,dialog,,0,0,0,,Naga yang hebat.
+Dialogue: 10,0:11:25.08,0:11:29.12,dialog,,0,0,0,,Menaiki punggung dan bertarung bersamanya,
+Dialogue: 10,0:11:29.60,0:11:32.83,dialog,,0,0,0,,adalah momen terbaik dalam hidupku.
+Dialogue: 10,0:11:42.88,0:11:44.08,dialog,,0,0,0,,Apa tidak apa-apa?
+Dialogue: 10,0:11:44.45,0:11:45.93,dialog,,0,0,0,,Tidak tahu...
+Dialogue: 10,0:11:46.21,0:11:51.10,dialog,,0,0,0,,Namun, aku sudah tidak yakin\Njika membunuhnya adalah hal yang benar.
+Dialogue: 10,0:11:51.34,0:11:53.85,dialog,,0,0,0,,Kalau begitu, bukankah itu bagus?
+Dialogue: 10,0:11:58.12,0:11:59.18,dialog,,0,0,0,,Ayo pulang.
+Dialogue: 10,0:11:59.52,0:12:01.33,dialog,,0,0,0,,Nephy pasti sudah menunggu.
+Dialogue: 10,0:12:06.69,0:12:11.71,dialog,,0,0,0,,Aku juga tidak mengerti jika berhenti\Nmembalas dendam adalah hal yang benar.
+Dialogue: 10,0:12:12.00,0:12:17.00,dialog,,0,0,0,,Mungkin setelah ini akan ada hal\Nyang membuat kebencian membesar dan membuat ragu.
+Dialogue: 10,0:12:17.68,0:12:18.59,dialog,,0,0,0,,Meski begitu...
+Dialogue: 10,0:12:24.00,0:12:26.55,dialog,,0,0,0,,Selamat datang kembali, Tuan Zagan.
+Dialogue: 10,0:12:26.89,0:12:29.00,dialog,,0,0,0,,Selamat datang kembali, Foll.
+Dialogue: 10,0:12:29.32,0:12:30.61,dialog,,0,0,0,,Nona Chastille.
+Dialogue: 10,0:12:30.61,0:12:32.25,dialog,,0,0,0,,Tuan Barbatos.
+Dialogue: 10,0:12:32.25,0:12:33.36,dialog,,0,0,0,,Kami pulang.
+Dialogue: 10,0:12:34.06,0:12:39.02,dialog,,0,0,0,,Aku dan Nephy sudah memutuskan\Nuntuk mendukung anak ini.
+Dialogue: 10,0:12:45.34,0:12:46.78,dialog,,0,0,0,,Hmm...
+Dialogue: 10,0:12:46.78,0:12:50.41,dialog,,0,0,0,,Jadi keberadaan Chastille\Nmasih belum diketahui, ya.
+Dialogue: 10,0:12:50.41,0:12:53.96,dialog,,0,0,0,,Mohon maaf.\NBelum ada petunjuk yang kami temukan.
+Dialogue: 10,0:12:54.30,0:12:57.49,dialog,,0,0,0,,Tidak apa-apa.
+Dialogue: 10,0:12:57.49,0:13:01.05,dialog,,0,0,0,,Aku juga bertanggung jawab\Natas keselamatannya.
+Dialogue: 10,0:13:01.05,0:13:04.84,dialog,,0,0,0,,Hari sudah larut, beristirahatlah.
+Dialogue: 10,0:13:05.16,0:13:05.80,dialog,,0,0,0,,Baik.
+Dialogue: 10,0:13:08.25,0:13:10.56,dialog,,0,0,0,,Ah, Chastille.
+Dialogue: 10,0:13:11.06,0:13:12.61,dialog,,0,0,0,,Kesatriaku...
+Dialogue: 10,0:13:14.64,0:13:15.98,dialog,,0,0,0,,Kenapa...?
+Dialogue: 10,0:13:16.54,0:13:20.02,dialog,,0,0,0,,Kenapa tidak mati demi diriku?!
+Dialogue: 10,0:13:20.48,0:13:22.64,dialog,,0,0,0,,Penyihir adalah jahat!
+Dialogue: 10,0:13:23.32,0:13:25.70,dialog,,0,0,0,,Orang yang mendukung mereka juga jahat!
+Dialogue: 10,0:13:26.50,0:13:29.38,dialog,,0,0,0,,Jika bukan karena kardinal lain,
+Dialogue: 10,0:13:29.38,0:13:31.99,dialog,,0,0,0,,aku sudah langsung mengeksekusinya...
+Dialogue: 10,0:13:32.45,0:13:36.17,dialog,,0,0,0,,Terlebih sekarang orang itu merepotkan.
+Dialogue: 10,0:13:36.64,0:13:40.42,dialog,,0,0,0,,Sekarang dia malah bersembunyi\Nsambil menenteng pedang sucinya.
+Dialogue: 10,0:13:40.58,0:13:44.63,dialog,,0,0,0,,Sialan!\NKenapa dia tidak tewas karena racun itu?
+Dialogue: 10,0:13:45.09,0:13:50.64,dialog,,0,0,0,,Jika Chastille mati,\Npedang suci akan memilih pengguna barunya.
+Dialogue: 10,0:13:50.90,0:13:54.02,dialog,,0,0,0,,Seperti yang sudah-sudah.
+Dialogue: 10,0:13:54.30,0:13:58.52,dialog,,0,0,0,,Mereka yang tidak pantas\Nmendapat pedang suci akan disingkirkan.
+Dialogue: 10,0:13:58.52,0:14:01.47,dialog,,0,0,0,,Semua orang bodoh yang menentangku
+Dialogue: 10,0:14:01.47,0:14:04.90,dialog,,0,0,0,,dan pengecut yang ragu\Nmengalahkan kejahatan...
+Dialogue: 10,0:14:04.90,0:14:06.68,dialog,,0,0,0,,Aku yang akan menyingkirkan...
+Dialogue: 10,0:14:10.12,0:14:11.91,dialog,,0,0,0,,Permisi, Clavwell.
+Dialogue: 10,0:14:11.91,0:14:13.50,dialog,,0,0,0,,Tuan Raphael...
+Dialogue: 10,0:14:13.50,0:14:15.00,dialog,,0,0,0,,Ada apa dengan lengan Anda?
+Dialogue: 10,0:14:15.28,0:14:16.75,dialog,,0,0,0,,Tidak usah dipikirkan.
+Dialogue: 10,0:14:16.75,0:14:19.97,dialog,,0,0,0,,Aku datang hanya untuk\Nmenyelesaikan suatu tugas.
+Dialogue: 10,0:14:19.97,0:14:22.46,dialog,,0,0,0,,Anda bicara apa?\NSegera cari pengobatan.
+Dialogue: 10,0:14:24.76,0:14:25.92,dialog,,0,0,0,,Sekarang saatnya.
+Dialogue: 10,0:14:25.92,0:14:28.47,dialog,,0,0,0,,Entah apa yang dia rencanakan...
+Dialogue: 10,0:14:28.47,0:14:31.60,dialog,,0,0,0,,Namun, pria ini adalah\Nsalah satu orang jahat.
+Dialogue: 10,0:14:31.60,0:14:33.93,dialog,,0,0,0,,Ini, seteguk obat untuk Anda...
+Dialogue: 10,0:14:39.52,0:14:41.15,dialog,,0,0,0,,Maaf sekali...
+Dialogue: 10,0:14:41.38,0:14:45.32,dialog,,0,0,0,,Aku tidak ingin tersentuh\Ntanganmu yang beracun.
+Dialogue: 10,0:14:45.76,0:14:48.49,dialog,,0,0,0,,Tidak!
+Dialogue: 10,0:14:49.86,0:14:51.57,dialog,,0,0,0,,Jangan berisik.
+Dialogue: 10,0:14:51.57,0:14:55.49,dialog,,0,0,0,,Ini baru pertama kali\Naku membunuh tanpa terpaksa.
+Dialogue: 10,0:14:55.49,0:14:57.66,dialog,,0,0,0,,Karenanya aku sedikit gugup.
+Dialogue: 10,0:14:58.08,0:15:00.20,dialog,,0,0,0,,Aku dan kau sudah tua.
+Dialogue: 10,0:15:00.20,0:15:04.01,dialog,,0,0,0,,Tidak usah mengusik generasi muda.
+Dialogue: 10,0:15:04.01,0:15:08.17,dialog,,0,0,0,,Jangan mengubur potensi mereka\Ndengan hal tidak jelas.
+Dialogue: 10,0:15:08.17,0:15:10.44,dialog,,0,0,0,,Siapa pun, tolong aku.
+Dialogue: 10,0:15:10.44,0:15:14.18,dialog,,0,0,0,,Seorang wakil Tuhan\Ndan penegak keadilan sepertiku.
+Dialogue: 10,0:15:14.38,0:15:16.68,dialog,,0,0,0,,Siapa pun!\NTiga kesatria yang tadi di mana?
+Dialogue: 10,0:15:16.68,0:15:18.31,dialog,,0,0,0,,Kenapa tidak ada yang datang?
+Dialogue: 10,0:15:18.54,0:15:21.94,dialog,,0,0,0,,Kau bisa mati\Ndengan pedang suci kesukaanmu.
+Dialogue: 10,0:15:22.17,0:15:25.94,dialog,,0,0,0,,Harusnya kau bisa lebih terlihat senang.
+Dialogue: 10,0:15:28.86,0:15:31.45,dialog,,0,0,0,,Sebentar lagi aku juga akan menyusulmu.
+Dialogue: 10,0:15:31.84,0:15:34.40,dialog,,0,0,0,,Tunggulah di akhirat terlebih dahulu.
+Dialogue: 10,0:15:36.86,0:15:37.79,dialog,,0,0,0,,Ternyata...
+Dialogue: 10,0:15:38.14,0:15:41.00,dialog,,0,0,0,,Pelakunya memang kardinal Clavwell.
+Dialogue: 10,0:15:41.24,0:15:43.06,dialog,,0,0,0,,Apakah kau sudah mengetahuinya?
+Dialogue: 10,0:15:43.06,0:15:44.93,dialog,,0,0,0,,Aku hanya mengira-ngira.
+Dialogue: 10,0:15:44.93,0:15:48.67,dialog,,0,0,0,,Dia orang yang selalu sangat meyakini\Ngereja sebagai peradilan.
+Dialogue: 10,0:15:48.97,0:15:50.21,dialog,,0,0,0,,Konyol.
+Dialogue: 10,0:15:50.21,0:15:54.43,dialog,,0,0,0,,Orang yang terlalu menjunjung tinggi keadilan\Nmemang tidak ada yang waras.
+Dialogue: 10,0:15:55.16,0:15:57.64,dialog,,0,0,0,,Kau selalu kasar, ya.
+Dialogue: 10,0:15:58.02,0:16:01.21,dialog,,0,0,0,,Kurasa cara gereja beroperasi\Nsekarang cukup aneh.
+Dialogue: 10,0:16:01.21,0:16:03.90,dialog,,0,0,0,,Namun, aku ingin mengubahnya\Nmeski sedikit demi sedikit.
+Dialogue: 10,0:16:04.40,0:16:06.61,dialog,,0,0,0,,Aku akan kembali ke gereja.
+Dialogue: 10,0:16:07.06,0:16:07.94,dialog,,0,0,0,,Begitu, ya.
+Dialogue: 10,0:16:09.80,0:16:12.61,dialog,,0,0,0,,Sebenarnya, teh itu diberi racun.
+Dialogue: 10,0:16:14.74,0:16:15.82,dialog,,0,0,0,,Bercanda.
+Dialogue: 10,0:16:15.82,0:16:19.28,dialog,,0,0,0,,Kau akan bernasib sama\Njika tidak belajar untuk curiga pada orang.
+Dialogue: 10,0:16:20.89,0:16:23.75,dialog,,0,0,0,,Tapi jangan bercanda seperti itu!
+Dialogue: 10,0:16:23.75,0:16:27.30,dialog,,0,0,0,,Aku hampir memuntahkan teh\Nyang dibuat oleh Nephy!
+Dialogue: 10,0:16:27.30,0:16:30.73,dialog,,0,0,0,,Yang membuat teh itu bukan Nephy.
+Dialogue: 10,0:16:39.17,0:16:40.31,dialog,,0,0,0,,Pada akhirnya,
+Dialogue: 10,0:16:40.53,0:16:43.78,dialog,,0,0,0,,kita tetap tidak ada kesempatan\Nuntuk mengobrol, ya.
+Dialogue: 10,0:16:48.22,0:16:52.24,dialog,,0,0,0,,Yah, sepertinya untuk bisa akrab\Nagak sulit, ya.
+Dialogue: 10,0:16:52.49,0:16:53.49,dialog,,0,0,0,,Sampai jumpa.
+Dialogue: 10,0:16:55.34,0:16:57.28,dialog,,0,0,0,,Datanglah lagi, Chastille.
+Dialogue: 10,0:17:01.47,0:17:05.50,dialog,,0,0,0,,Wah, akhirnya kau memanggilku\Ndengan benar.
+Dialogue: 10,0:17:05.50,0:17:07.42,dialog,,0,0,0,,Ujungnya menangis lagi?
+Dialogue: 10,0:17:07.72,0:17:10.38,dialog,,0,0,0,,Meski hanya sebentar,\Nterima kasih sudah merawatku.
+Dialogue: 10,0:17:10.38,0:17:13.63,dialog,,0,0,0,,Meski aku masih ragu untuk mengemban\Ntanggung jawab pada gerakan simbiotik.
+Dialogue: 10,0:17:13.63,0:17:18.47,dialog,,0,0,0,,Namun, aku akan berusaha membuat dunia ini\Nagar semua bisa hidup lebih nyaman.
+Dialogue: 10,0:17:18.47,0:17:21.85,dialog,,0,0,0,,Bagus. Akhirnya tekadmu sudah bulat, ya.
+Dialogue: 10,0:17:22.56,0:17:25.24,dialog,,0,0,0,,Jika ada yang membuatmu bingung,\Nbilang saja.
+Dialogue: 10,0:17:25.24,0:17:28.06,dialog,,0,0,0,,Ya. Terima kasih, Tuan Raphael.
+Dialogue: 10,0:17:31.36,0:17:34.05,dialog,,0,0,0,,Apa kau sudah sehat, Raphael?
+Dialogue: 10,0:17:34.05,0:17:37.70,dialog,,0,0,0,,Ya, sejak awal\Naku punya perlindungan dari Orobas.
+Dialogue: 10,0:17:37.70,0:17:42.83,dialog,,0,0,0,,Ditambah sihir dari Nona Elf,\Nlukaku jadi tidak terasa lagi.
+Dialogue: 10,0:17:42.83,0:17:47.08,dialog,,0,0,0,,Hei! Kenapa kalian mengobrol\Ndengan santai seperti itu?!
+Dialogue: 10,0:17:47.37,0:17:48.94,dialog,,0,0,0,,Memangnya kenapa?
+Dialogue: 10,0:17:48.94,0:17:52.40,dialog,,0,0,0,,Tapi kan dia sudah sempat sekarat?!
+Dialogue: 10,0:17:52.40,0:17:56.25,dialog,,0,0,0,,Yang memberi tahu\Nsoal Clavwell itu dia ini.
+Dialogue: 10,0:17:57.42,0:17:59.41,dialog,,0,0,0,,Omong-omong, aku yang menyeduh teh.
+Dialogue: 10,0:18:02.34,0:18:05.85,dialog,,0,0,0,,Namun, syukurlah kau bisa selamat.
+Dialogue: 10,0:18:06.16,0:18:07.96,dialog,,0,0,0,,Jangan naif!
+Dialogue: 10,0:18:07.96,0:18:11.57,dialog,,0,0,0,,Kau tak akan diberi ampun\Njika ada yang menusuk dari belakang!
+Dialogue: 10,0:18:11.57,0:18:15.02,dialog,,0,0,0,,Situasimu sekarang\Nbisa dikhianati setiap waktu,
+Dialogue: 10,0:18:15.02,0:18:17.14,dialog,,0,0,0,,jadi bahaya jika pola pikirmu seperti itu.
+Dialogue: 10,0:18:17.14,0:18:18.56,dialog,,0,0,0,,Mungkin itu maksud perkataannya.
+Dialogue: 10,0:18:18.56,0:18:20.37,dialog,,0,0,0,,Tuanku sungguh cepat paham.
+Dialogue: 10,0:18:20.94,0:18:23.29,dialog,,0,0,0,,Aku juga tahu maksudnya.
+Dialogue: 10,0:18:23.78,0:18:25.54,dialog,,0,0,0,,Eh? Tuanku?
+Dialogue: 10,0:18:25.54,0:18:28.68,dialog,,0,0,0,,Aku dipekerjakan sebagai pelayan\Noleh Tuan Zagan.
+Dialogue: 10,0:18:29.01,0:18:31.84,dialog,,0,0,0,,Mulai sekarang aku pensiun dari posisiku\Nsebagai kapten kesatria suci.
+Dialogue: 10,0:18:31.88,0:18:33.84,dialog,,0,0,0,,Apa?!
+Dialogue: 10,0:18:34.34,0:18:37.51,dialog,,0,0,0,,Raphael kelelahan di depan gerbang istana.
+Dialogue: 10,0:18:37.51,0:18:39.26,dialog,,0,0,0,,Aku merasakan hawanya.
+Dialogue: 10,0:18:39.26,0:18:43.26,dialog,,0,0,0,,Sesuai janji,\Naku datang untuk menyerahkan diri.
+Dialogue: 10,0:18:43.73,0:18:44.96,dialog,,0,0,0,,Bagaimana, Foll?
+Dialogue: 10,0:18:45.61,0:18:46.84,dialog,,0,0,0,,Kau yang putuskan.
+Dialogue: 10,0:18:52.01,0:18:55.69,dialog,,0,0,0,,Kalau begitu, abdikan dirimu\Npada Zagan dan Nephy.
+Dialogue: 10,0:18:55.69,0:18:57.61,dialog,,0,0,0,,Itu yang aku inginkan.
+Dialogue: 10,0:19:00.21,0:19:02.61,dialog,,0,0,0,,Jika ada pedang suci dan penggunanya,
+Dialogue: 10,0:19:02.61,0:19:06.37,dialog,,0,0,0,,mungkin risetku pada segel iblis\Nakan berkembang pesat.
+Dialogue: 10,0:19:06.37,0:19:09.73,dialog,,0,0,0,,Katanya Tuan Raphael\Njuga mahir memasak, lo.
+Dialogue: 10,0:19:09.73,0:19:11.83,dialog,,0,0,0,,Aku juga mau diajari.
+Dialogue: 10,0:19:12.02,0:19:15.86,dialog,,0,0,0,,Selain itu, aku tidak merasa\Ndia sebagai orang asing.
+Dialogue: 10,0:19:20.69,0:19:22.88,dialog,,0,0,0,,Tidak ada lengan, apa tidak apa-apa?
+Dialogue: 10,0:19:22.88,0:19:24.96,dialog,,0,0,0,,Kau tidak perlu memikirkannya.
+Dialogue: 10,0:19:25.44,0:19:26.57,dialog,,0,0,0,,Sebentar, ya.
+Dialogue: 10,0:19:36.72,0:19:38.94,dialog,,0,0,0,,Dengan ini harusnya bisa bergerak.
+Dialogue: 10,0:19:39.34,0:19:41.65,dialog,,0,0,0,,Ini adalah zirah yang dipakai Wolfore.
+Dialogue: 10,0:19:43.48,0:19:48.25,dialog,,0,0,0,,Tidak hanya pada Orobas,\Naku juga berutang budi pada putrinya.
+Dialogue: 10,0:19:48.46,0:19:50.79,dialog,,0,0,0,,Akan kuabdikan hidupku padamu.
+Dialogue: 10,0:19:51.49,0:19:52.67,dialog,,0,0,0,,Berlebihan.
+Dialogue: 10,0:19:52.98,0:19:56.84,dialog,,0,0,0,,Itu, jadi yang pergi hanya aku saja, kah?
+Dialogue: 10,0:19:56.84,0:19:58.21,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:20:00.04,0:20:02.10,dialog,,0,0,0,,Kau boleh datang ke sini kapan saja, kok.
+Dialogue: 10,0:20:02.10,0:20:04.05,dialog,,0,0,0,,Nephy dan Foll juga senang.
+Dialogue: 10,0:20:04.53,0:20:05.38,dialog,,0,0,0,,Aku juga?
+Dialogue: 10,0:20:05.81,0:20:06.93,dialog,,0,0,0,,Kau juga, 'kan?
+Dialogue: 10,0:20:07.40,0:20:08.43,dialog,,0,0,0,,Kalau Zagan?
+Dialogue: 10,0:20:09.68,0:20:13.77,dialog,,0,0,0,,Yah, untuk teman minum juga menurutku oke.
+Dialogue: 10,0:20:17.26,0:20:18.94,dialog,,0,0,0,,Sampai ketemu!
+Dialogue: 10,0:20:18.94,0:20:22.28,dialog,,0,0,0,,Dasar, orang yang ribut sekali.
+Dialogue: 10,0:20:22.28,0:20:25.78,dialog,,0,0,0,,Kalian, apa tidak melupakan sesuatu?
+Dialogue: 10,0:20:27.30,0:20:29.53,dialog,,0,0,0,,Karena aku sudah tidur nyenyak,\Njadi lupakan saja.
+Dialogue: 10,0:20:29.53,0:20:30.83,dialog,,0,0,0,,Aku lapar.
+Dialogue: 10,0:20:31.32,0:20:33.05,dialog,,0,0,0,,Boleh minta sarapan?
+Dialogue: 10,0:20:33.34,0:20:35.40,dialog,,0,0,0,,Maaf saja, kau juga pergi sana.
+Dialogue: 10,0:20:36.22,0:20:38.85,dialog,,0,0,0,,Aku minta tolong\Nuntuk sementara jaga Chastille.
+Dialogue: 10,0:20:38.85,0:20:40.92,dialog,,0,0,0,,Karena kondisinya masih seperti itu.
+Dialogue: 10,0:20:41.36,0:20:43.74,dialog,,0,0,0,,Kau ini menganggapku apa sebenarnya?
+Dialogue: 10,0:20:43.74,0:20:46.58,dialog,,0,0,0,,Jangan banyak protes, nanti aku bayar.
+Dialogue: 10,0:20:46.58,0:20:49.78,dialog,,0,0,0,,Lalu, kau juga sudah menghabiskan\Nbanyak uang untuk sake, 'kan?
+Dialogue: 10,0:20:49.78,0:20:54.65,dialog,,0,0,0,,Wah, akan rugi\Njika aku tidak menjaga bakatku, 'kan?
+Dialogue: 10,0:21:06.69,0:21:07.57,dialog,,0,0,0,,Nephy?
+Dialogue: 10,0:21:07.86,0:21:09.61,dialog,,0,0,0,,Kenapa kau marah?
+Dialogue: 10,0:21:10.00,0:21:12.08,dialog,,0,0,0,,Apa terlihat begitu?
+Dialogue: 10,0:21:12.49,0:21:14.83,dialog,,0,0,0,,Terlihat, karena itu aku bertanya...
+Dialogue: 10,0:21:19.40,0:21:22.92,dialog,,0,0,0,,Kalau begitu, tebak kenapa...
+Dialogue: 10,0:21:23.25,0:21:27.80,dialog,,0,0,0,,Ini dia marah,\Ntapi dia juga mengharapkan sesuatu.
+Dialogue: 10,0:21:28.16,0:21:30.04,dialog,,0,0,0,,Situasi yang sulit dimengerti.
+Dialogue: 10,0:21:30.04,0:21:31.06,dialog,,0,0,0,,Namun...
+Dialogue: 10,0:21:37.25,0:21:40.48,dialog,,0,0,0,,Mengenai semalam,\Naku minta maaf sudah meninggalkanmu.
+Dialogue: 10,0:21:41.46,0:21:42.96,dialog,,0,0,0,,Tuan Zagan.
+Dialogue: 10,0:21:43.70,0:21:45.20,dialog,,0,0,0,,Tuan curang.
+Dialogue: 10,0:21:49.42,0:21:51.54,dialog,,0,0,0,,Raphael, aku tidak bisa lihat.
+Dialogue: 10,0:21:51.96,0:21:55.08,dialog,,0,0,0,,Foll, ini terlalu dini untukmu.
+Comment: 0,0:04:15.98,0:04:20.99,judul ep,,0,0,0,,{\an5\pos(1920,754)}Episode 11
+Comment: 0,0:04:15.98,0:04:20.99,judul ep,,0,0,0,,{\an5\fs150\pos(1920,1392.666)}Meski Begitu, Mengalahkan Monster Jahat Seperti Kesatria Suci
+Comment: 0,0:23:30.01,0:23:35.01,judul ep,,0,0,0,,{\an5\pos(1931.428,735.62)}Selanjutnya
+Comment: 0,0:23:30.01,0:23:35.01,judul ep,,0,0,0,,{\an5\fs140\pos(1912,1509.808)}Konser Malam yang Diterangi Cahaya Bulan Memang Indah,\NTapi Masih Terlalu Cepat Untuk Masalah Komunikasi
+Comment: 0,0:12:39.02,0:12:44.03,judul main,,0,0,0,,{\an5\fs100\bord4\3c&HFFFFFF&\frz7.176\pos(740.444,991.112)}An Archdemon's Dilemma:\NHow to Love Your Elf Bride
+Comment: 0,0:06:43.94,0:06:45.76,tanda,,0,0,0,,{\fad(500,0)\an5\fs200\blur4\bord8\3c&H001E3C&\pos(3144,1876)}Api Langit
+Comment: 0,0:07:24.75,0:07:32.26,tanda,,0,0,0,,{\an5\fs170\blur4\bord10\3c&H001E3C&\c&HD3D8D0&\move(524,760,500,2152,28,7493)}Api Langit
+Comment: 0,0:07:24.75,0:07:32.26,tanda,,0,0,0,,{\an5\fs170\blur4\bord10\3c&H001E3C&\c&H9FCACA&\move(3344,788,3320,2180,28,7493)}Sisik Langit
+Comment: 0,0:07:46.63,0:07:47.63,tanda,,0,0,0,,{\fad(300,330)\an5\blur1\fs160\bord8\pos(3516,772)\c&H86B1E1&\3c&H082144&}Terkaget
+Comment: 0,0:08:03.10,0:08:04.00,tanda,,0,0,0,,{\fad(150,0)\an5\fs200\blur1\bord10\c&HE8E170&\3c&H61481F&\pos(428,524)}Kesal
+Comment: 0,0:09:51.52,0:09:57.57,tanda,,0,0,0,,{\an5\fs160\blur1\bord8\c&H282423&\move(220,1096,228,76,29,6035)}Uwaa
+Comment: 0,0:09:51.52,0:09:57.57,tanda,,0,0,0,,{\an5\fs160\blur1\bord8\c&H282423&\move(2164,68,2172,-952,29,6035)}Uwaa
+Comment: 0,0:09:51.52,0:09:57.57,tanda,,0,0,0,,{\an5\fs160\blur1\bord8\c&H282423&\move(3540,316,3548,-704,29,6035)}Serang
+Comment: 0,0:09:51.52,0:09:57.57,tanda,,0,0,0,,{\an5\fs160\blur1\bord8\c&H282423&\move(1372,84,1380,-936,29,6035)}Serang
+Comment: 0,0:10:45.93,0:10:47.25,tanda,,0,0,0,,{\fad(200,0)\an5\blur1\fs200\bord8\pos(2096,156)\c&HCB2E93&\3c&HF0CDDE&}Aduh
+Comment: 0,0:17:01.47,0:17:07.42,tanda,,0,0,0,,{\fad(150,0)\an5\blur1\bord10\fs160\c&HAFDCF9&\pos(1416,448)\3c&H3847BD&}Menangis
+Comment: 0,0:17:52.61,0:17:57.09,tanda,,0,0,0,,{\fad(150,0)\an5\blur1\bord10\fs160\c&H867CE9&\3c&H2C2F39&\pos(3012,152)}Aku membunuhnya
+Comment: 0,0:17:57.09,0:18:00.68,tanda,,0,0,0,,{\fad(150,0)\an5\blur1\bord10\fs160\c&HF5F5F5&\3c&H2C2F39&\pos(404,272)}Bukan Foll

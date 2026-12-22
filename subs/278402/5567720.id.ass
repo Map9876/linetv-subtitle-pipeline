@@ -1,0 +1,397 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0,0,0,1
+Style: judul,Noto Sans,60,&H00FFFFFF,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0,0,0,1
+Style: judul ep1,Noto Sans,80,&H000F0500,&H000000FF,&H00FAF9F1,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: judul ep2,Noto Sans,70,&H00FFFFFF,&H000000FF,&H001E7683,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 10,0:00:05.45,0:00:08.29,dialog,,0,0,0,,Penerimaan seluruh pembayaran\Ntelah dikonfirmasi.
+Dialogue: 0,0:00:08.36,0:00:10.49,tanda,,0,0,0,,{\fad(128,0)\an5\bord3\c&H1D232D&\3c&HF8F8F8&\pos(418,514)}Glind, Pengrajin Mebel\NManusia Setengah Monster, 21 Tahun
+Dialogue: 10,0:00:10.45,0:00:13.99,dialog,,0,0,0,,Kau melakukannya\Ndengan sangat baik kali ini. Terima kasih!
+Dialogue: 10,0:00:14.54,0:00:17.37,dialog,,0,0,0,,Maaf, waktu penyerahan barangnya\Nsangat singkat.
+Dialogue: 10,0:00:17.75,0:00:19.12,dialog,,0,0,0,,Lain kali tidak boleh lagi, ya.
+Dialogue: 10,0:00:19.41,0:00:21.64,dialog,,0,0,0,,Sebagai imbalannya,\Napa ada yang kau inginkan?
+Dialogue: 10,0:00:21.91,0:00:24.12,dialog,,0,0,0,,Kalau kau ingin memasok barang,\Nserahkan saja padaku.
+Dialogue: 10,0:00:25.58,0:00:27.14,dialog,,0,0,0,,Aku mau meminta tolong satu hal padamu.
+Dialogue: 10,0:00:30.83,0:00:33.13,dialog,,0,0,0,,Aku menginginkan seorang kekasih\Nyang imut.
+Dialogue: 10,0:00:35.79,0:00:38.83,dialog,,0,0,0,,Ada tanah liat kertas di rak sana.\NKau bisa menggunakannya.
+Dialogue: 10,0:00:38.83,0:00:40.66,dialog,,0,0,0,,Apa kau mau aku membuatnya sendiri?
+Dialogue: 10,0:00:40.66,0:00:42.64,dialog,,0,0,0,,Kursimu ini sangat cantik.
+Dialogue: 10,0:00:42.91,0:00:45.33,dialog,,0,0,0,,Sikapmu terlalu cuek kepada teman sendiri.
+Dialogue: 10,0:00:45.33,0:00:47.66,dialog,,0,0,0,,Kau tidak disukai\Nkarena hal ini, peri perjaka!
+Dialogue: 10,0:00:47.66,0:00:50.23,dialog,,0,0,0,,Kau tidak perlu ikut campur,\Nmanusia setengah monster perjaka!
+Dialogue: 10,0:00:51.08,0:00:52.54,dialog,,0,0,0,,Kumohon.
+Dialogue: 10,0:00:52.54,0:00:58.16,dialog,,0,0,0,,Kenalkan seorang peri yang kuat, cantik,\Ncocok rambut panjang, dan posturnya tinggi.
+Dialogue: 10,0:00:58.37,0:01:01.70,dialog,,0,0,0,,Manusia setengah monster juga ingin\Ndipermainkan oleh wanita.
+Dialogue: 10,0:01:01.70,0:01:04.94,dialog,,0,0,0,,Jangan katakan perkataan yang membuat\Norang menolak mengenalkan pasangan kepadamu.
+Dialogue: 10,0:01:05.66,0:01:07.98,dialog,,0,0,0,,Kau berani bersikap seperti ini\Nketika berbicara denganku?
+Dialogue: 10,0:01:08.29,0:01:12.30,dialog,,0,0,0,,Kau bisa berbisnis di desa kami\Nberkat bantuan dariku.
+Dialogue: 10,0:01:15.50,0:01:17.50,dialog,,0,0,0,,Kalau kau bisa menerima\Nsuku lain selain peri,
+Dialogue: 10,0:01:17.50,0:01:20.08,dialog,,0,0,0,,aku punya seorang kandidat.
+Dialogue: 0,0:01:46.33,0:01:53.29,judul,,0,0,0,,{\fad(0,200)\bord2\an8\fs80\blur0.6\c&H420BD6&\3c&HFFFFFF&}The Family Circumstances of {\c&H871D5E&}the Irregular Witch
+Dialogue: 0,0:02:54.02,0:02:59.03,judul ep1,,0,0,0,,{\an5\fs60\blur0.6\pos(960,444)\c&H207673&}Kisah Permintaan Manusia Setengah Monster yang Kanak-Kanak
+Dialogue: 10,0:02:55.25,0:02:59.03,dialog,,0,0,0,,"Kisah Permintaan Manusia Setengah Monster\Nyang Kanak-kanak."
+Dialogue: 10,0:03:05.87,0:03:07.41,dialog,,0,0,0,,Begitu, ceritanya.
+Dialogue: 10,0:03:07.66,0:03:09.35,dialog,,0,0,0,,Dia adalah penyihir, Viola.
+Dialogue: 10,0:03:10.12,0:03:12.17,dialog,,0,0,0,,Salam kenal.
+Dialogue: 10,0:03:13.95,0:03:15.13,dialog,,0,0,0,,Tendangan penyihir!
+Dialogue: 10,0:03:17.20,0:03:19.63,dialog,,0,0,0,,Nama jurus yang bodoh sekali.
+Dialogue: 10,0:03:21.41,0:03:25.62,dialog,,0,0,0,,Apa maksudmu mendadak mengajakku keluar,\Nlalu mengenalkan seorang pria padaku?
+Dialogue: 10,0:03:25.87,0:03:28.79,dialog,,0,0,0,,Kalau aku menuntutmu,\Naku pasti akan menang.
+Dialogue: 10,0:03:29.87,0:03:31.77,dialog,,0,0,0,,Sesuai perkataanmu.
+Dialogue: 10,0:03:35.66,0:03:37.62,dialog,,0,0,0,,Aku benar-benar minta maaf.
+Dialogue: 10,0:03:37.62,0:03:40.41,dialog,,0,0,0,,Namun, aku hanya bisa mengandalkanmu.
+Dialogue: 10,0:03:40.41,0:03:42.54,dialog,,0,0,0,,Kau hanya perlu pergi\Nminum teh dengannya saja.
+Dialogue: 10,0:03:42.54,0:03:44.41,dialog,,0,0,0,,Tidak mau.
+Dialogue: 10,0:03:44.79,0:03:48.16,dialog,,0,0,0,,Kalau tidak, kau bilang padanya,\N"Jangan berjalan dengan dua kaki."
+Dialogue: 10,0:03:48.16,0:03:50.41,dialog,,0,0,0,,Lalu, tampar dia dan meludahinya.
+Dialogue: 10,0:03:50.70,0:03:51.62,dialog,,0,0,0,,Enak sekali.
+Dialogue: 10,0:03:51.62,0:03:52.45,dialog,,0,0,0,,Enak sekali.
+Dialogue: 10,0:03:52.45,0:03:53.12,dialog,,0,0,0,,Pergi!
+Dialogue: 10,0:03:53.12,0:03:53.62,dialog,,0,0,0,,Baik.
+Dialogue: 10,0:03:53.83,0:03:55.29,dialog,,0,0,0,,Aku lebih tidak mau melakukannya.
+Dialogue: 10,0:03:55.50,0:03:59.08,dialog,,0,0,0,,Temanku ini biasanya sangat menjagaku.\NJadi, aku berpikir untuk membantunya.
+Dialogue: 10,0:03:59.08,0:04:00.65,dialog,,0,0,0,,Cukup sebentar saja, kumohon.
+Dialogue: 10,0:04:02.20,0:04:05.62,dialog,,0,0,0,,Meskipun dia memang tidak terlihat\Nseperti orang jahat.
+Dialogue: 10,0:04:09.00,0:04:10.05,dialog,,0,0,0,,Apa boleh buat.
+Dialogue: 10,0:04:10.05,0:04:13.96,dialog,,0,0,0,,Kalau kau menyetujui persyaratanku,\Naku akan menemani dia mengobrol.
+Dialogue: 10,0:04:15.08,0:04:16.06,dialog,,0,0,0,,Persyaratan apa?
+Dialogue: 10,0:04:16.45,0:04:20.95,dialog,,0,0,0,,"Tolong bantu aku yang bodoh,\Nlemah, dan kasihan ini, Viola".
+Dialogue: 10,0:04:20.95,0:04:22.07,dialog,,0,0,0,,Katakan itu.
+Dialogue: 10,0:04:22.16,0:04:31.66,dialog,,0,0,0,,To-Tolong bantu aku yang bodoh,\Nlemah, dan kasihan ini, Viola.
+Dialogue: 10,0:04:33.41,0:04:35.46,dialog,,0,0,0,,Boleh.
+Dialogue: 10,0:04:40.70,0:04:42.44,dialog,,0,0,0,,Ini adalah soda es krimmu.
+Dialogue: 10,0:04:43.83,0:04:47.24,dialog,,0,0,0,,Kalau begitu, kita ulang sekali lagi.\NMulai dari mengenalkan diri.
+Dialogue: 10,0:04:47.45,0:04:49.70,dialog,,0,0,0,,Namaku Glind, aku adalah\Nmanusia setengah monster.
+Dialogue: 10,0:04:50.12,0:04:52.43,dialog,,0,0,0,,Namaku Viola, aku adalah seorang penyihir.
+Dialogue: 10,0:04:54.83,0:04:57.45,dialog,,0,0,0,,Fennel, selama kau berniat,\Nkau bisa melakukan apa pun.
+Dialogue: 10,0:04:57.45,0:04:58.83,dialog,,0,0,0,,Dia imut sekali.
+Dialogue: 10,0:04:58.83,0:05:00.66,dialog,,0,0,0,,Aku hanya bertanggung jawab mengenalkan.
+Dialogue: 10,0:05:00.66,0:05:02.30,dialog,,0,0,0,,Aku tidak peduli bagaimana kelanjutannya.
+Dialogue: 10,0:05:02.79,0:05:05.91,dialog,,0,0,0,,Omong-omong, meskipun dia terlihat dewasa,\Ndia baru berusia 16 tahun saja tahun ini.
+Dialogue: 10,0:05:05.91,0:05:08.60,dialog,,0,0,0,,Kau jangan melakukan hal\Nyang aneh kepadanya.
+Dialogue: 10,0:05:09.16,0:05:11.45,dialog,,0,0,0,,Tidak peduli berapa umurnya,\Naku tidak akan melakukan hal aneh.
+Dialogue: 10,0:05:11.45,0:05:15.58,dialog,,0,0,0,,Selain itu, kau jangan melihat dia begitu tenang.\NKita tak tahu kapan dia hilang kendali.
+Dialogue: 10,0:05:15.58,0:05:19.20,dialog,,0,0,0,,Kalau itu terjadi, ingat untuk lari\Nsekuat tenaga atau menyerah sepenuhnya.
+Dialogue: 10,0:05:19.20,0:05:21.61,dialog,,0,0,0,,Eh? Apa yang kau katakan?
+Dialogue: 10,0:05:23.91,0:05:27.13,dialog,,0,0,0,,Eh, bagaimana kalian bisa berteman?
+Dialogue: 10,0:05:27.50,0:05:31.95,dialog,,0,0,0,,Karena aku membeli furnitur buatannya,\Njadi kami pun saling mengenal karena hal ini.
+Dialogue: 10,0:05:31.95,0:05:36.77,dialog,,0,0,0,,Setelah itu, kami menjadi akrab tanpa alasan.\NJadi, kami terus menjalin komunikasi.
+Dialogue: 10,0:05:37.29,0:05:38.90,dialog,,0,0,0,,Kami bisa dianggap teman lama.
+Dialogue: 10,0:05:39.08,0:05:42.15,dialog,,0,0,0,,Kalau begitu, kau seharusnya sangat\Nmemahami kelemahan Fennel?
+Dialogue: 10,0:05:42.25,0:05:44.53,dialog,,0,0,0,,Kau tidak boleh memanfaatkan\Nhubungan persahabatan kami.
+Dialogue: 10,0:05:44.87,0:05:48.12,dialog,,0,0,0,,Kalau kau ingin tahu, aku bisa\Nmenjual informasi apa pun kepadamu.
+Dialogue: 10,0:05:48.12,0:05:50.03,dialog,,0,0,0,,Dasar kau pengkhianat bodoh!
+Dialogue: 10,0:05:52.87,0:05:57.04,dialog,,0,0,0,,Karena aku adalah seorang pengrajin mebel,\Njadi aku juga mahir dalam kerajinan tangan.
+Dialogue: 10,0:05:57.25,0:05:59.33,dialog,,0,0,0,,Hebat sekali.
+Dialogue: 10,0:05:59.33,0:06:03.05,dialog,,0,0,0,,Tanganku tidak terlalu cekatan.\NBenar-benar membuat iri.
+Dialogue: 10,0:06:03.29,0:06:05.79,dialog,,0,0,0,,Orang yang bisa menggunakan sihir\Nbarulah hebat.
+Dialogue: 10,0:06:05.79,0:06:07.30,dialog,,0,0,0,,Bagaimana caramu mengeluarkan sihir?
+Dialogue: 10,0:06:07.91,0:06:09.69,dialog,,0,0,0,,Selama mengandalkan\Nkekuatan sihirku yang besar,
+Dialogue: 10,0:06:09.69,0:06:11.33,dialog,,0,0,0,,sebagian besar masalah bisa diselesaikan.
+Dialogue: 10,0:06:11.83,0:06:14.12,dialog,,0,0,0,,Apa sihir memang tidak perlu\Nmenggunakan otak?
+Dialogue: 10,0:06:14.12,0:06:16.31,dialog,,0,0,0,,Tidak, kira-kira hanya wanita ini\Nyang seperti ini.
+Dialogue: 10,0:06:16.45,0:06:19.50,dialog,,0,0,0,,Apa aku perlu memperlihatkan sebuah\Nsihir pemanggilan untukmu?
+Dialogue: 10,0:06:19.50,0:06:23.87,dialog,,0,0,0,,Aku bisa memanggil seekor monster\Nyang senang memakan peri hidup-hidup.
+Dialogue: 10,0:06:25.00,0:06:27.07,dialog,,0,0,0,,Hentikan!
+Dialogue: 10,0:06:29.95,0:06:31.87,dialog,,0,0,0,,Ini adalah parfe pesanan Anda.
+Dialogue: 10,0:06:33.04,0:06:34.66,dialog,,0,0,0,,Terima kasih.
+Dialogue: 10,0:06:34.66,0:06:35.91,dialog,,0,0,0,,Silakan dinikmati.
+Dialogue: 10,0:06:35.91,0:06:38.08,dialog,,0,0,0,,Omong-omong, kau tipe orang yang seperti apa?
+Dialogue: 10,0:06:38.58,0:06:39.73,dialog,,0,0,0,,Mamaku.
+Dialogue: 10,0:06:40.50,0:06:41.73,dialog,,0,0,0,,Kalau begitu, apa hobimu?
+Dialogue: 10,0:06:41.91,0:06:43.06,dialog,,0,0,0,,Mamaku.
+Dialogue: 10,0:06:43.50,0:06:46.07,dialog,,0,0,0,,A-Apa dia membenciku?
+Dialogue: 10,0:06:46.37,0:06:48.16,dialog,,0,0,0,,Seharusnya tidak.
+Dialogue: 10,0:06:48.16,0:06:50.47,dialog,,0,0,0,,Namun, jawabannya sangat asal-asalan.
+Dialogue: 10,0:06:51.16,0:06:53.72,dialog,,0,0,0,,Semua itu adalah perkataan\Ndari dalam hatinya, tidak masalah.
+Dialogue: 10,0:06:54.04,0:06:56.47,dialog,,0,0,0,,Apa seperti itu benar-benar\Ntidak bermasalah?
+Dialogue: 10,0:07:00.04,0:07:04.25,dialog,,0,0,0,,Karena mamaku adalah seorang peracik obat,\Njadi aku menjadi asistennya.
+Dialogue: 10,0:07:04.25,0:07:08.54,dialog,,0,0,0,,Selain itu, penduduk kota terkadang\Njuga akan memintaku menggunakan sihir.
+Dialogue: 10,0:07:08.54,0:07:12.70,dialog,,0,0,0,,Seperti mencari barang yang hilang,\Nmeramal, dan sebagainya.
+Dialogue: 10,0:07:16.08,0:07:20.29,dialog,,0,0,0,,Hari ini aku sebenarnya ingin\Nke perpustakaan bersama mamaku.
+Dialogue: 10,0:07:20.29,0:07:23.70,dialog,,0,0,0,,Namun, Fennel memaksaku untuk kemari.
+Dialogue: 10,0:07:23.70,0:07:26.25,dialog,,0,0,0,,Jadi, mamaku pun menyuruhku untuk datang.
+Dialogue: 10,0:07:28.62,0:07:31.28,dialog,,0,0,0,,Mamaku benar-benar sangat lembut.
+Dialogue: 10,0:07:31.87,0:07:33.57,dialog,,0,0,0,,Tidak sama seperti diriku.
+Dialogue: 10,0:07:34.33,0:07:38.27,dialog,,0,0,0,,Glind sama sekali tidak salah,\Njadi kau tidak perlu merasa bersalah.
+Dialogue: 10,0:07:38.45,0:07:40.41,dialog,,0,0,0,,"Yang aku katakan hanya Glind".
+Dialogue: 10,0:07:40.41,0:07:44.46,dialog,,0,0,0,,Sekarang kau tahu aku sedang mempertaruhkan\Nnyawa mengatur kencan buta untukmu, 'kan?
+Dialogue: 10,0:07:44.95,0:07:46.83,dialog,,0,0,0,,Tidaklah.
+Dialogue: 10,0:07:46.83,0:07:48.70,dialog,,0,0,0,,Aku hanya bercanda saja.
+Dialogue: 10,0:07:48.70,0:07:50.08,dialog,,0,0,0,,Kalian pasti sudah terkejut, 'kan?
+Dialogue: 10,0:07:50.08,0:07:52.78,dialog,,0,0,0,,Penipu! Kau jelas-jelas serius!
+Dialogue: 10,0:07:53.16,0:07:54.87,dialog,,0,0,0,,Aku sungguhan.
+Dialogue: 10,0:07:54.87,0:07:57.29,dialog,,0,0,0,,Kalau aku sudah punya janji dengan mamaku,\Nbagaimana mungkin aku masih kemari?
+Dialogue: 10,0:07:57.29,0:07:59.04,dialog,,0,0,0,,Apa lelucon yang kau maksud adalah itu?
+Dialogue: 10,0:08:00.66,0:08:02.04,dialog,,0,0,0,,Kau jangan salah paham.
+Dialogue: 10,0:08:02.04,0:08:05.04,dialog,,0,0,0,,Aku tidak bilang tidak ingin bertemu\Ndengan Glind.
+Dialogue: 10,0:08:05.04,0:08:09.05,dialog,,0,0,0,,Tidak apa-apa. Awalnya memang aku\Nyang memaksanya untuk mengajakmu keluar.
+Dialogue: 10,0:08:10.41,0:08:12.00,dialog,,0,0,0,,Nona Viola.
+Dialogue: 10,0:08:12.00,0:08:14.80,dialog,,0,0,0,,Kau benar-benar gadis\Nyang pengertian dan lembut.
+Dialogue: 10,0:08:15.16,0:08:17.96,dialog,,0,0,0,,Sebelum kau mengatakan hal ini,\Ntolong pikirkan sikapnya kepadaku dulu.
+Dialogue: 10,0:08:18.20,0:08:20.26,dialog,,0,0,0,,Melihat kau mengagumi ibumu seperti ini,
+Dialogue: 10,0:08:20.26,0:08:22.70,dialog,,0,0,0,,kurasa dia pasti seseorang\Nyang sangat luar biasa.
+Dialogue: 10,0:08:22.70,0:08:25.19,dialog,,0,0,0,,Aku ingin bertemu dengannya.
+Dialogue: 10,0:08:27.16,0:08:31.16,dialog,,0,0,0,,Apa mungkin kau menyukai Nona Alyssa?
+Dialogue: 10,0:08:31.16,0:08:34.12,dialog,,0,0,0,,Kalau berani mendekati mamaku,\Naku tidak akan mengampunimu dengan mudah.
+Dialogue: 10,0:08:35.29,0:08:37.33,dialog,,0,0,0,,Kalian sudah salah paham.\NAku tidak bermaksud begitu.
+Dialogue: 10,0:08:37.33,0:08:39.45,dialog,,0,0,0,,Aku sama sekali tidak tertarik kepadanya.
+Dialogue: 10,0:08:39.54,0:08:42.20,dialog,,0,0,0,,Padahal kau tidak memahaminya,\Nbagaimana kau bisa begitu yakin?
+Dialogue: 10,0:08:42.20,0:08:44.21,dialog,,0,0,0,,Apa maksudmu mamaku tidak punya pesona?
+Dialogue: 10,0:08:44.29,0:08:46.27,dialog,,0,0,0,,Kalian ingin aku bagaimana?
+Dialogue: 10,0:08:47.20,0:08:52.08,dialog,,0,0,0,,Namun, kau bisa tahu mamaku sangat luar biasa\Nhanya dengan informasi sedikit seperti ini.
+Dialogue: 10,0:08:52.08,0:08:53.29,dialog,,0,0,0,,Kelihatannya, seleramu sangat bagus.
+Dialogue: 10,0:08:53.29,0:08:55.22,dialog,,0,0,0,,Entah bagaimana, aku telah diakui olehnya.
+Dialogue: 10,0:08:55.50,0:08:58.25,dialog,,0,0,0,,Jika kau bisa menjamin\Ntidak akan melirik mamaku secara diam-diam,
+Dialogue: 10,0:08:58.25,0:09:00.24,dialog,,0,0,0,,kau juga boleh bermain ke rumahku.
+Dialogue: 10,0:09:00.58,0:09:02.48,dialog,,0,0,0,,Bagaimanapun juga,\Nkau adalah teman baruku.
+Dialogue: 10,0:09:02.87,0:09:03.98,dialog,,0,0,0,,Jatuh cinta.
+Dialogue: 10,0:09:04.08,0:09:07.79,dialog,,0,0,0,,Aku beri penjelasan tambahan sebentar.\NMaksudku bukan "Mulai dari berteman",
+Dialogue: 10,0:09:07.79,0:09:12.00,dialog,,0,0,0,,tetapi "Mulai sekarang kita juga\Nhanya akan menjadi teman".
+Dialogue: 10,0:09:12.00,0:09:16.54,dialog,,0,0,0,,Terima kasih kau bicara begitu jelas.\NJadi, aku tidak akan punya khayalan berlebih.
+Dialogue: 10,0:09:16.54,0:09:18.41,dialog,,0,0,0,,Ini adalah tagihan Anda.
+Dialogue: 10,0:09:18.41,0:09:20.00,dialog,,0,0,0,,Terima kasih.
+Dialogue: 10,0:09:20.91,0:09:22.62,dialog,,0,0,0,,Terima kasih sudah berkunjung.
+Dialogue: 10,0:09:26.87,0:09:28.75,dialog,,0,0,0,,Ternyata memang tidak berhasil.
+Dialogue: 10,0:09:28.75,0:09:30.45,dialog,,0,0,0,,Jangan menyerah.
+Dialogue: 10,0:09:30.45,0:09:32.53,dialog,,0,0,0,,Bukan sama sekali tidak ada kesempatan.
+Dialogue: 10,0:09:34.33,0:09:37.16,dialog,,0,0,0,,Tidak peduli apa pun yang terjadi,\Naku tetap adalah rekanmu.
+Dialogue: 10,0:09:37.16,0:09:38.51,dialog,,0,0,0,,Aku akan menyemangatimu.
+Dialogue: 10,0:09:39.12,0:09:40.76,dialog,,0,0,0,,Fennel.
+Dialogue: 10,0:09:41.20,0:09:42.66,dialog,,0,0,0,,Bagaimanapun juga, jika dia punya kekasih,
+Dialogue: 10,0:09:42.66,0:09:45.83,dialog,,0,0,0,,kewaspadaan anak manja itu\Nseharusnya akan sedikit berkurang, 'kan?
+Dialogue: 10,0:09:45.83,0:09:47.08,dialog,,0,0,0,,Kau melakukannya demi diri sendiri.
+Dialogue: 10,0:09:47.08,0:09:49.83,dialog,,0,0,0,,Aku sama sekali tidak senang dengan\Ndukungan yang punya maksud lain darimu.
+Dialogue: 10,0:09:49.83,0:09:51.08,dialog,,0,0,0,,Kenapa?
+Dialogue: 10,0:09:51.08,0:09:53.65,dialog,,0,0,0,,Kita yang punya maksud tersendiri\Nseharusnya saling membantu.
+Dialogue: 10,0:09:53.87,0:09:55.04,dialog,,0,0,0,,Jangan melanjutkan kesalahan\Nyang sudah kau lakukan.
+Dialogue: 10,0:09:55.04,0:09:59.16,dialog,,0,0,0,,Tidak masalah. Sebenarnya, wanita itu\Njuga mudah untuk didapatkan.
+Dialogue: 10,0:09:59.45,0:10:00.95,dialog,,0,0,0,,Selama kau berusaha,\Nitu tidak akan menjadi masalah.
+Dialogue: 10,0:10:00.95,0:10:01.41,dialog,,0,0,0,,Eh...
+Dialogue: 10,0:10:01.41,0:10:02.58,dialog,,0,0,0,,Jika kalian berhasil berpacaran,
+Dialogue: 10,0:10:02.58,0:10:05.47,dialog,,0,0,0,,aku bisa dengan mudah\Nmendekati Nona Alyssa yang
+Dialogue: 10,0:10:05.47,0:10:08.37,dialog,,0,0,0,,merasa kesepian karena\Nanaknya yang menjadi dewasa.
+Dialogue: 10,0:10:08.37,0:10:10.33,dialog,,0,0,0,,Itu...
+Dialogue: 10,0:10:11.91,0:10:14.54,dialog,,0,0,0,,Kau melupakan dompet di toko.
+Dialogue: 10,0:10:25.45,0:10:27.37,dialog,,0,0,0,,Aku sudah pulang.
+Dialogue: 10,0:10:29.04,0:10:30.29,dialog,,0,0,0,,Selamat pu...
+Dialogue: 10,0:10:30.29,0:10:32.61,dialog,,0,0,0,,Eh? Siapa ini?
+Dialogue: 10,0:10:32.79,0:10:34.25,dialog,,0,0,0,,Dia adalah Glind.
+Dialogue: 10,0:10:34.25,0:10:35.86,dialog,,0,0,0,,Teman baruku.
+Dialogue: 10,0:10:36.41,0:10:39.62,dialog,,0,0,0,,Halo, aku ibu Viola, Alyssa.
+Dialogue: 10,0:10:41.16,0:10:41.95,dialog,,0,0,0,,Itu...
+Dialogue: 10,0:10:41.95,0:10:45.37,dialog,,0,0,0,,Melawan putri Anda...
+Dialogue: 10,0:10:46.20,0:10:50.00,dialog,,0,0,0,,Aku tidak akan melawan putri Anda.
+Dialogue: 10,0:10:50.04,0:10:51.41,dialog,,0,0,0,,Apa yang telah terjadi?
+Dialogue: 10,0:10:51.41,0:10:53.54,dialog,,0,0,0,,Tidak terjadi apa pun.
+Dialogue: 10,0:11:09.95,0:11:11.29,dialog,,0,0,0,,Aku sudah pulang.
+Dialogue: 10,0:11:11.29,0:11:13.15,dialog,,0,0,0,,Selamat pulang.
+Dialogue: 10,0:11:13.83,0:11:16.65,dialog,,0,0,0,,Apa yang Mama lakukan\Nsetelah tiba-tiba keluar?
+Dialogue: 10,0:11:16.87,0:11:18.66,dialog,,0,0,0,,Eh? Apa itu?
+Dialogue: 10,0:11:19.62,0:11:21.91,dialog,,0,0,0,,Ini...
+Dialogue: 10,0:11:23.45,0:11:25.66,dialog,,0,0,0,,Mama bertelur?
+Dialogue: 10,0:11:25.66,0:11:27.66,dialog,,0,0,0,,Kenapa kau berpikir seperti itu?
+Dialogue: 0,0:11:27.66,0:11:32.67,judul ep1,,0,0,0,,{\an5\blur0.6\pos(960,444)\c&H8A732A&}Kisah Merawat Telur dan Kakak
+Dialogue: 10,0:11:28.83,0:11:32.67,dialog,,0,0,0,,"Kisah Merawat Telur dan Kakak."
+Dialogue: 10,0:11:32.91,0:11:35.29,dialog,,0,0,0,,Ternyata bidadari lahir dari telur.
+Dialogue: 10,0:11:35.29,0:11:38.80,dialog,,0,0,0,,Aku sepertinya telah mendengar pernyataan\Nyang menakutkan. Kau salah paham!
+Dialogue: 10,0:11:39.04,0:11:41.80,dialog,,0,0,0,,Ini adalah telur lizard.
+Dialogue: 10,0:11:42.04,0:11:43.62,dialog,,0,0,0,,Lizard?
+Dialogue: 10,0:11:43.62,0:11:48.43,dialog,,0,0,0,,Apa mungkin ini adalah telur Nona Gita\Ndan Tuan Malak yang tinggal di kota?
+Dialogue: 10,0:11:49.58,0:11:51.54,dialog,,0,0,0,,Benar-benar maaf sekali\Nkarena mendadak meminta bantuanmu.
+Dialogue: 10,0:11:51.54,0:11:54.16,dialog - atas,,0,0,0,,Benar, pasangan pemburu itu.
+Dialogue: 0,0:11:51.98,0:11:56.96,tanda,,0,0,0,,{\fad(128,0)\an5\bord3\c&H1D232D&\3c&HF8F8F8&\pos(438,546)}Gita, Pemburu Lizard, 27 Tahun
+Dialogue: 10,0:11:54.16,0:11:56.91,dialog - atas,,0,0,0,,Mereka tiba-tiba menerima tugas\Nyang harus diselesaikan bersama-sama.
+Dialogue: 10,0:11:56.91,0:11:59.87,dialog,,0,0,0,,Jadi, mereka memintaku untuk menjaganya sebentar.
+Dialogue: 0,0:11:57.94,0:11:59.44,tanda,,0,0,0,,{\fad(128,0)\an5\bord3\c&H1D232D&\3c&HF8F8F8&\pos(406,26)}Malak, Pemburu Lizard, 31 Tahun
+Dialogue: 10,0:11:59.87,0:12:03.20,dialog,,0,0,0,,Maaf, aku terlalu terkejut\Nsampai otakku sedikit kacau.
+Dialogue: 10,0:12:03.20,0:12:06.70,dialog,,0,0,0,,Omong-omong, aku bukan lahir dari telur.
+Dialogue: 10,0:12:06.87,0:12:09.20,dialog,,0,0,0,,Kalau begitu,\NMama pasti lahir dari bunga, 'kan?
+Dialogue: 10,0:12:11.33,0:12:13.37,dialog,,0,0,0,,Apa otakmu masih dalam keadaan kacau?
+Dialogue: 10,0:12:15.50,0:12:16.91,dialog,,0,0,0,,Jangan bicarakan hal ini lagi.
+Dialogue: 10,0:12:16.91,0:12:19.41,dialog,,0,0,0,,Apa kau mau memeluk telur ini?
+Dialogue: 10,0:12:19.41,0:12:20.46,dialog,,0,0,0,,Aku?
+Dialogue: 10,0:12:30.25,0:12:35.48,dialog,,0,0,0,,Orang yang belum terbiasa menyentuh bayi\Nakan selalu merasakan kekakuan ini.
+Dialogue: 10,0:12:38.20,0:12:40.24,dialog,,0,0,0,,Tidak bisa. Aku merasa aku akan\Nmembuatnya terjatuh.
+Dialogue: 10,0:12:40.66,0:12:42.86,dialog,,0,0,0,,Orang yang tidak terbiasa\Nmemang akan merasa takut.
+Dialogue: 10,0:12:43.29,0:12:47.16,dialog,,0,0,0,,Namun, dia seharusnya sangat aman\Nkarena dilindungi kulit telur.
+Dialogue: 10,0:12:47.16,0:12:50.39,dialog,,0,0,0,,Kalau itu adalah bayi manusia,\Naku seharusnya akan lebih takut.
+Dialogue: 10,0:12:51.16,0:12:53.87,dialog,,0,0,0,,Meskipun biasanya telur tidak akan pecah\Njika tidak terjadi hal yang besar,
+Dialogue: 10,0:12:53.87,0:12:55.87,dialog,,0,0,0,,mereka sepertinya juga\Nakan merasa tidak tenang.
+Dialogue: 10,0:12:56.16,0:13:00.87,dialog,,0,0,0,,Hei. Aku terus khawatir telurnya akan hilang,\Npecah, atau dicuri orang lain.
+Dialogue: 10,0:13:00.87,0:13:03.12,dialog,,0,0,0,,Aku selalu ketakutan setiap harinya.
+Dialogue: 10,0:13:03.12,0:13:08.00,dialog,,0,0,0,,Aku sangat ingin seperti manusia yang memasukkan\Nanak ke dalam perut sebelum lahir.
+Dialogue: 10,0:13:08.00,0:13:09.91,dialog,,0,0,0,,"Tekanan dari bertelur".
+Dialogue: 10,0:13:09.91,0:13:13.14,dialog,,0,0,0,,Masing-masing punya kekhawatiran sendiri.
+Dialogue: 10,0:13:13.70,0:13:17.62,dialog,,0,0,0,,Omong-omong, apa garis-garis\Nsetiap telur terlihat seperti ini?
+Dialogue: 10,0:13:17.62,0:13:19.50,dialog,,0,0,0,,Pada dasarnya itu berbeda-beda\Nuntuk setiap orang.
+Dialogue: 10,0:13:19.50,0:13:21.82,dialog,,0,0,0,,Namun, jika itu dilahirkan\Ndari orang tua yang sama,
+Dialogue: 10,0:13:21.82,0:13:23.65,dialog,,0,0,0,,biasanya garis telurnya akan sama.
+Dialogue: 10,0:13:24.12,0:13:29.66,dialog,,0,0,0,,Jadi, jika wanita lizard berselingkuh,\Ndia pasti akan ketahuan.
+Dialogue: 0,0:13:29.72,0:13:30.68,tanda,,0,0,0,,{\fad(128,0)\fs80\an5\c&H8C689D&\3c&HF8F8F8&\frz22.2\pos(1058,88)}Anak Pertama
+Dialogue: 0,0:13:30.66,0:13:31.66,tanda,,0,0,0,,{\an5\fs80\c&H8C689D&\3c&HF8F8F8&\frz22.2\pos(544,666)}Anak Kedua
+Dialogue: 0,0:13:30.66,0:13:31.66,tanda,,0,0,0,,{\an5\fs80\c&H8C689D&\3c&HF8F8F8&\frz22.2\pos(1476,102)}Anak Pertama
+Dialogue: 10,0:13:33.50,0:13:35.91,dialog,,0,0,0,,Aku merasa ketakutan\Nmeski hanya memikirkannya.
+Dialogue: 10,0:13:44.20,0:13:46.93,dialog,,0,0,0,,Siapa makhluk hidup yang bertelur itu?
+Dialogue: 10,0:13:48.20,0:13:51.31,dialog,,0,0,0,,Mereka pasti akan seperti ini\Nketika ketahuan berselingkuh.
+Dialogue: 10,0:13:54.04,0:13:57.75,dialog,,0,0,0,,Ternyata begitu.\NIni adalah anak dari lizard.
+Dialogue: 10,0:13:57.75,0:14:01.83,dialog,,0,0,0,,Kalau aku menyentuhnya,\Nitu mungkin akan mendatangkan malapetaka.
+Dialogue: 10,0:14:01.83,0:14:03.82,dialog,,0,0,0,,Apa ada rumor seperti itu?
+Dialogue: 10,0:14:04.29,0:14:10.41,dialog,,0,0,0,,Tidak. Aku merasa mereka sepertinya tidak suka\Norang asing menyentuh anak mereka sembarangan.
+Dialogue: 10,0:14:10.41,0:14:12.83,dialog,,0,0,0,,Benar-benar alasan yang realistis.
+Dialogue: 10,0:14:13.16,0:14:18.08,dialog,,0,0,0,,Pembuat kontrak sebagai kakak.\NTolong bantu aku untuk menjaganya dengan baik.
+Dialogue: 10,0:14:19.75,0:14:21.44,dialog,,0,0,0,,Kakak?
+Dialogue: 10,0:14:24.41,0:14:27.83,dialog,,0,0,0,,Mama, aku akan membantu dia\Nmengganti popok.
+Dialogue: 10,0:14:27.83,0:14:30.29,dialog,,0,0,0,,Namun, dia masih belum menetas.
+Dialogue: 10,0:14:30.29,0:14:32.37,dialog,,0,0,0,,Apa dia perlu mandi?
+Dialogue: 10,0:14:32.37,0:14:35.91,dialog,,0,0,0,,Sebelum menetas sepertinya\Njuga tidak perlu mandi.
+Dialogue: 10,0:14:35.91,0:14:37.60,dialog,,0,0,0,,Ternyata begitu.
+Dialogue: 10,0:14:37.79,0:14:40.62,dialog,,0,0,0,,Namun, di kampung lizard,
+Dialogue: 10,0:14:40.62,0:14:42.81,dialog,,0,0,0,,tampaknya ada tradisi\Nyang merendam telur di air panas
+Dialogue: 10,0:14:42.81,0:14:45.87,dialog,,0,0,0,,untuk mendoakan mereka tumbuh\Ndengan sehat.
+Dialogue: 0,0:14:45.87,0:14:52.62,tanda,,0,0,0,,{\an8\bord3\c&H07003C&\3c&H4E38C4&}Upacara Tradisi Setempat
+Dialogue: 10,0:14:47.00,0:14:49.36,dialog,,0,0,0,,Rasanya sangat imut.
+Dialogue: 10,0:14:49.70,0:14:51.66,dialog,,0,0,0,,Seperti sedang memasak telur air panas.
+Dialogue: 10,0:14:51.66,0:14:52.62,dialog,,0,0,0,,Hei.
+Dialogue: 10,0:14:54.29,0:15:00.50,dialog,,0,0,0,,Lihat ucapan aneh yang kau katakan.\NViola kembali bersikap defensif lagi.
+Dialogue: 10,0:15:00.50,0:15:03.63,dialog,,0,0,0,,Naluri keibuannya membuatnya\Nmenunjukkan permusuhan kepadaku.
+Dialogue: 10,0:15:06.41,0:15:08.87,dialog,,0,0,0,,Tidak bisa mandi, juga tidak bisa\Nmengganti popok dan memberi makan.
+Dialogue: 10,0:15:08.87,0:15:12.01,dialog,,0,0,0,,Sebelum dia menetas, hal yang\Nbisa kita lakukan sangat terbatas.
+Dialogue: 10,0:15:13.16,0:15:17.02,dialog,,0,0,0,,Aku juga ingin merawatnya.
+Dialogue: 10,0:15:17.91,0:15:20.52,dialog,,0,0,0,,Kalau begitu, kau bacakan\Nbuku bergambar untuknya.
+Dialogue: 10,0:15:21.04,0:15:24.70,dialog,,0,0,0,,Dengar-dengar, tidak peduli\Ndi dalam telur atau perut,
+Dialogue: 10,0:15:24.70,0:15:27.78,dialog,,0,0,0,,bayi tetap bisa mendengar suara dari luar.
+Dialogue: 10,0:15:27.95,0:15:30.83,dialog,,0,0,0,,Kalau begitu, aku akan menjelaskan padanya\Nalbum foto Mama.
+Dialogue: 10,0:15:30.83,0:15:34.04,dialog,,0,0,0,,Dia pasti akan disembuhkan\Noleh orang terimut di dunia seperti mama.
+Dialogue: 10,0:15:34.04,0:15:37.54,dialog,,0,0,0,,Mari kita gunakan pandangan yang umum\Nuntuk memilih bahan ajarannya.
+Dialogue: 10,0:15:37.66,0:15:40.62,dialog,,0,0,0,,Benar, mari kita lihat\Nalbum foto Viola saja.
+Dialogue: 10,0:15:40.62,0:15:43.79,dialog,,0,0,0,,Tolong kau lebih banyak belajar dari\Norang lain dan mengintrospeksi diri.
+Dialogue: 10,0:15:43.95,0:15:47.70,dialog,,0,0,0,,Jika dia bisa mendengar suara,\Nnyanyianku seharusnya juga tidak buruk, 'kan?
+Dialogue: 10,0:15:47.70,0:15:50.58,dialog,,0,0,0,,Biarkan dia mendengar suara nyanyian\Nyang manis seperti burung kecil ini.
+Dialogue: 10,0:15:51.45,0:15:52.41,dialog,,0,0,0,,Kau bilang burung kecil?
+Dialogue: 10,0:15:52.50,0:15:53.66,dialog,,0,0,0,,Apa benar-benar tidak masalah?
+Dialogue: 10,0:15:53.66,0:15:55.87,dialog,,0,0,0,,Kau tidak akan mengeluarkan\Ngelombang yang aneh, 'kan?
+Dialogue: 10,0:15:56.33,0:15:57.54,dialog,,0,0,0,,Kau sungguh kelewatan.
+Dialogue: 10,0:15:57.79,0:16:03.66,dialog,,0,0,0,,Melodi yang aku nyanyikan ini adalah\Nsuara yang bisa membuat semua makhluk tenang.
+Dialogue: 10,0:16:03.66,0:16:07.57,dialog,,0,0,0,,Kalau kalian mendengarnya, kalian pasti\Nakan dituntun ke tempat penyembuhan.
+Dialogue: 10,0:16:08.95,0:16:12.00,dialog,,0,0,0,,Itu sungguh membuatku ingin mendengarnya.
+Dialogue: 10,0:16:12.00,0:16:13.50,dialog,,0,0,0,,Namun, satu-satunya kekurangannya adalah
+Dialogue: 10,0:16:13.50,0:16:15.18,dialog,,0,0,0,,kau akan mengalami halusinasi penglihatan
+Dialogue: 10,0:16:15.18,0:16:17.41,dialog,,0,0,0,,dan pendengaran setelah\Nmendengar lebih dari lima menit.
+Dialogue: 10,0:16:17.41,0:16:19.73,dialog,,0,0,0,,Bukankah itu berarti mengeluarkan\Nsuatu gelombang tertentu?
+Dialogue: 10,0:16:22.37,0:16:24.58,dialog,,0,0,0,,Aku akan menggendongnya.
+Dialogue: 10,0:16:24.58,0:16:26.66,dialog,,0,0,0,,Kau bicaralah padanya.
+Dialogue: 10,0:16:26.66,0:16:28.59,dialog,,0,0,0,,Baiklah, aku akan coba.
+Dialogue: 10,0:16:28.95,0:16:31.87,dialog,,0,0,0,,Kau harus tumbuh besar dengan sehat.
+Dialogue: 10,0:16:31.87,0:16:34.59,dialog,,0,0,0,,Lebih detailnya, kau harus tumbuh\Nsekitar lima meter.
+Dialogue: 10,0:16:36.04,0:16:38.10,dialog,,0,0,0,,Harapanmu itu terlalu tinggi.
+Dialogue: 10,0:16:38.29,0:16:39.29,dialog,,0,0,0,,Dia hanya sebutir telur saat ini.
+Dialogue: 10,0:16:39.29,0:16:42.66,dialog,,0,0,0,,Jangan berikan tekanan kepadanya\Nmulai dari sekarang.
+Dialogue: 10,0:16:42.66,0:16:46.10,dialog,,0,0,0,,Masuk akal. Anak akan lebih bahagia\Njika tumbuh dengan santai.
+Dialogue: 10,0:16:46.41,0:16:49.16,dialog,,0,0,0,,Tidak masalah kau besar atau kecil.
+Dialogue: 10,0:16:49.16,0:16:52.79,dialog,,0,0,0,,Selama kau menyukainya, tidak masalah\Nkalau kau tidak menjadi lizard.
+Dialogue: 10,0:16:53.66,0:16:55.58,dialog,,0,0,0,,Aku ingin menjadi rumput laut.
+Dialogue: 10,0:16:55.58,0:16:57.62,dialog,,0,0,0,,Ini benar-benar terlalu bebas.
+Dialogue: 10,0:17:11.50,0:17:13.63,dialog,,0,0,0,,Hari ini benar-benar terima kasih sekali.
+Dialogue: 10,0:17:13.95,0:17:16.33,dialog,,0,0,0,,Tidak apa-apa. Bukan masalah.
+Dialogue: 10,0:17:16.33,0:17:18.25,dialog,,0,0,0,,Ini adalah hadiah terima kasih.
+Dialogue: 10,0:17:18.25,0:17:20.51,dialog,,0,0,0,,Telur air panas lava burung unta.
+Dialogue: 10,0:17:21.00,0:17:23.25,dialog,,0,0,0,,Ini adalah bingkisan\Ndari kampung lizard.
+Dialogue: 10,0:17:23.25,0:17:26.66,dialog,,0,0,0,,Inspirasinya berasal dari ritual doa sehat\Nuntuk telur lizard.
+Dialogue: 10,0:17:26.66,0:17:32.29,dialog,,0,0,0,,Orang asing tidak tahu bereaksi saat menerimanya.\NIni adalah bingkisan berwarna hitam.
+Dialogue: 10,0:17:32.29,0:17:33.28,dialog,,0,0,0,,Enak sekali.
+Dialogue: 10,0:17:33.50,0:17:35.87,dialog,,0,0,0,,Kau bisa mengeksekusi telur ini\Nsesuka hatimu.
+Dialogue: 10,0:17:37.79,0:17:40.68,dialog,,0,0,0,,Te-Terima kasih.
+Dialogue: 10,0:17:41.91,0:17:44.20,dialog,,0,0,0,,Viola, apa kau juga sudah membantu\Nuntuk menjaganya?
+Dialogue: 10,0:17:44.20,0:17:47.00,dialog,,0,0,0,,Benar, Phoenix juga ikut membantu.
+Dialogue: 10,0:17:47.00,0:17:48.56,dialog,,0,0,0,,Siapa Phoenix?
+Dialogue: 10,0:17:48.91,0:17:50.00,dialog,,0,0,0,,Apa kau memanggilku?
+Dialogue: 10,0:17:50.00,0:17:50.67,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:17:51.00,0:17:52.58,dialog,,0,0,0,,Siapa burung besar ini?
+Dialogue: 10,0:17:52.58,0:17:54.45,dialog,,0,0,0,,- Apa kau memanggilku?\N- Itu, dia adalah burung abadi.
+Dialogue: 10,0:17:54.45,0:17:55.67,dialog,,0,0,0,,Ia adalah budak sihir Viola.
+Dialogue: 10,0:17:55.91,0:17:58.75,dialog,,0,0,0,,Benar-benar luar biasa.
+Dialogue: 10,0:17:59.83,0:18:01.16,dialog,,0,0,0,,Viola.
+Dialogue: 10,0:18:02.20,0:18:04.81,dialog,,0,0,0,,Mari, berikan pelukan perpisahan untuknya.
+Dialogue: 10,0:18:04.91,0:18:08.08,dialog,,0,0,0,,Tidak lagi. Aku tidak pernah\Nmenggendong anak.
+Dialogue: 10,0:18:08.08,0:18:10.44,dialog,,0,0,0,,Karena tidak terbiasa,\Naku mungkin akan menjatuhkannya.
+Dialogue: 10,0:18:10.66,0:18:11.87,dialog,,0,0,0,,Tenang saja.
+Dialogue: 10,0:18:11.87,0:18:14.16,dialog,,0,0,0,,Anak kami tidak selemah itu.
+Dialogue: 10,0:18:14.16,0:18:15.30,dialog,,0,0,0,,Coba kau gendong dia.
+Dialogue: 10,0:18:21.54,0:18:24.16,dialog,,0,0,0,,Hebat sekali! Kau menggendongnya\Ndengan sangat baik.
+Dialogue: 10,0:18:24.16,0:18:25.79,dialog,,0,0,0,,Benar!
+Dialogue: 10,0:18:25.79,0:18:28.31,dialog,,0,0,0,,Mulai sekarang, kau harus menjalin\Nhubungan yang baik dengannya.
+Dialogue: 10,0:18:31.79,0:18:36.37,dialog,,0,0,0,,Sekalipun anak ini bilang dia ingin menjadi\Nrumput laut, aku juga akan mendukungnya.
+Dialogue: 10,0:18:36.37,0:18:38.47,dialog,,0,0,0,,Kenapa kau berpikir seperti itu?
+Dialogue: 10,0:18:48.41,0:18:51.62,dialog,,0,0,0,,Tidak disangka, Nona Alyssa bisa\Nmengajakku untuk makan.
+Dialogue: 10,0:18:51.62,0:18:53.66,dialog,,0,0,0,,Apa akhirnya aku sudah akan berhasil?
+Dialogue: 10,0:18:55.79,0:18:57.37,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:19:14.33,0:19:16.96,dialog,,0,0,0,,Jadi, apa yang kau lakukan?
+Dialogue: 10,0:19:17.37,0:19:19.47,dialog,,0,0,0,,Perkumpulan untuk berteman.
+Dialogue: 10,0:19:19.79,0:19:22.37,dialog,,0,0,0,,Kau kira aku umur berapa?
+Dialogue: 10,0:19:23.45,0:19:25.37,dialog,,0,0,0,,A-apa mungkin kau
+Dialogue: 10,0:19:26.00,0:19:29.23,dialog,,0,0,0,,masih dendam karena aku membantumu\Nmengatur pertemuan terakhir kali itu?
+Dialogue: 10,0:19:29.45,0:19:30.58,dialog,,0,0,0,,Tidak.
+Dialogue: 10,0:19:30.58,0:19:34.18,dialog,,0,0,0,,Aku hanya ingin bilang,\Nkalau kau punya teman baru,
+Dialogue: 10,0:19:34.18,0:19:37.48,dialog,,0,0,0,,kau mungkin tidak akan terus mengejar mamaku.
+Dialogue: 10,0:19:37.87,0:19:40.72,dialog,,0,0,0,,Kau pasti masih dendam.
+Dialogue: 10,0:19:41.37,0:19:44.79,dialog,,0,0,0,,Bukankah terakhir kali kau membantu\Nmengenalkan pasangan untukku?
+Dialogue: 10,0:19:44.79,0:19:49.62,dialog,,0,0,0,,Jadi, kali ini aku juga akan membantumu\Nmencari seorang pasangan yang baik.
+Dialogue: 10,0:19:49.82,0:19:51.35,dialog,,0,0,0,,Eh? Pasangan yang baik?
+Dialogue: 10,0:19:52.08,0:19:56.33,dialog,,0,0,0,,Apa dia benar-benar ingin\Nmembantu mengenalkan pacar untukku?
+Dialogue: 10,0:19:56.33,0:19:59.18,dialog,,0,0,0,,Tidak benar!\NAku sangat setia kepada Nona Alyssa!
+Dialogue: 10,0:20:02.62,0:20:04.45,dialog,,0,0,0,,Dia adalah Tuan Odorigui-kun.
+Dialogue: 10,0:20:06.12,0:20:08.58,dialog,,0,0,0,,Kau jelas-jelas masih dendam!
+Dialogue: 10,0:20:09.16,0:20:10.14,dialog,,0,0,0,,Dasar bocah tengik!
+Dialogue: 10,0:20:10.50,0:20:14.65,dialog,,0,0,0,,Omong-omong, kenapa kau bisa ada di sini?\NJangan mendekatiku.
+Dialogue: 10,0:20:15.16,0:20:17.58,dialog,,0,0,0,,Dia bilang dia ingin menjalin hubungan\Nyang baik denganmu.
+Dialogue: 10,0:20:17.58,0:20:20.90,dialog,,0,0,0,,Bagus sekali! Dia sangat menyukaimu.
+Dialogue: 10,0:20:21.04,0:20:24.00,dialog,,0,0,0,,Rasa suka orang ini sama sekali\Nbukan jenis rasa suka itu.
+Dialogue: 10,0:20:24.00,0:20:25.91,dialog,,0,0,0,,Ini adalah rasa suka kepada makanan.
+Dialogue: 10,0:20:26.12,0:20:28.41,dialog,,0,0,0,,Kenapa kau bicara seperti itu?
+Dialogue: 10,0:20:28.41,0:20:31.20,dialog,,0,0,0,,Orang yang tidak bisa memperlakukan\Norang lain dengan lembut adalah
+Dialogue: 10,0:20:31.20,0:20:35.17,dialog,,0,0,0,,tipe yang paling dibenci oleh mamaku.
+Dialogue: 10,0:20:40.37,0:20:41.58,dialog,,0,0,0,,Menakutkan sekali.
+Dialogue: 10,0:20:41.58,0:20:43.25,dialog,,0,0,0,,Dia juga memberikannya nama\Nyang menakutkan.
+Dialogue: 10,0:20:43.25,0:20:47.43,dialog,,0,0,0,,Dia bilang monster yang suka\Nmakan peri hidup-hidup. Ini aneh sekali!
+Dialogue: 10,0:20:48.00,0:20:51.93,dialog,,0,0,0,,Aduh. Aku juga sangat suka minum\Nnektar dan embun air.
+Dialogue: 10,0:20:52.20,0:20:54.19,dialog,,0,0,0,,Kau masih bisa bicara?
+Dialogue: 10,0:20:54.37,0:20:56.70,dialog,,0,0,0,,Tunggu! Jangan begini.
+Dialogue: 10,0:20:56.70,0:20:58.16,dialog,,0,0,0,,Kau jangan diam saja.
+Dialogue: 10,0:20:58.16,0:21:01.19,dialog,,0,0,0,,Bocah ini sudah menahan diri\Nsampai batasannya.
+Dialogue: 10,0:21:01.58,0:21:04.70,dialog,,0,0,0,,Sampai jumpa. Pembuat masalah\Nsudah waktunya untuk menghilang.
+Dialogue: 10,0:21:04.70,0:21:07.82,dialog,,0,0,0,,Selanjutnya,\Nkalian mengobrolah dengan baik.
+Dialogue: 10,0:21:08.00,0:21:09.20,dialog,,0,0,0,,Tu-Tunggu sebentar!
+Dialogue: 10,0:21:09.20,0:21:11.37,dialog,,0,0,0,,Jangan tinggalkan aku dan dia di sini.
+Dialogue: 10,0:21:20.62,0:21:22.16,dialog,,0,0,0,,I-Itu...
+Dialogue: 10,0:21:22.16,0:21:25.58,dialog,,0,0,0,,Kau bilang kau sangat suka\Nminum nektar, 'kan?
+Dialogue: 10,0:21:40.79,0:21:42.95,dialog,,0,0,0,,Tolong!
+Dialogue: 10,0:21:46.12,0:21:48.50,dialog,,0,0,0,,Apa keonaranku sudah sedikit berlebihan?
+Dialogue: 0,0:22:58.87,0:23:01.58,tanda,,0,0,0,,{\fad(300,0)\an5\fs80\blur0.6\c&H643524&\pos(952,766)}Episode Selanjutnya
+Dialogue: 10,0:22:59.87,0:23:00.66,dialog,,0,0,0,,Aku Alyssa.
+Dialogue: 10,0:23:00.66,0:23:01.45,dialog,,0,0,0,,Aku Viola.
+Dialogue: 10,0:23:01.45,0:23:02.50,dialog,,0,0,0,,Bersiap, mulai!
+Dialogue: 10,0:23:02.50,0:23:05.54,dialog,,0,0,0,,Episode selanjutnya,\Nkeseharian ibu dan anak yang erat adalah...
+Dialogue: 10,0:23:05.54,0:23:07.57,dialog,,0,0,0,,Rahasia kampung yang diceritakan\Noleh Fennel.
+Dialogue: 10,0:23:08.20,0:23:10.04,dialog,,0,0,0,,Pergi menggali ubi bersama mamaku.
+Dialogue: 10,0:23:10.04,0:23:11.87,dialog,,0,0,0,,"Kisah Hutan Peri yang Tidak Dipublikasi."
+Dialogue: 10,0:23:11.87,0:23:13.70,dialog,,0,0,0,,"Kisah Cinta dan Menggali Ubi\Nyang Dirumorkan."
+Dialogue: 0,0:23:12.59,0:23:18.93,judul ep1,,0,0,0,,{\an5\blur0.6\c&H167775&\pos(960,350)}Kisah Hutan Peri yang Tidak Dipublikasi
+Dialogue: 0,0:23:12.59,0:23:18.93,judul ep1,,0,0,0,,{\an5\blur0.6\c&H167775&\pos(960,538)}Cinta dan Menggali Ubi yang Dirumorkan
+Dialogue: 10,0:23:13.70,0:23:14.95,dialog,,0,0,0,,Hei, Viola.
+Dialogue: 10,0:23:14.95,0:23:17.25,dialog,,0,0,0,,Apa benda yang sedang berlari di sana?
+Dialogue: 10,0:23:17.25,0:23:18.58,dialog,,0,0,0,,Itu adalah ubi.

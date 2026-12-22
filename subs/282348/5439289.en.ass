@@ -1,0 +1,357 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:33.03,0:01:36.65,6-normal,,0,0,0,,{\fs75\bord3\shad0\pos(1824,853)\b1\c&HF8FFE1&\3c&HF6B936&}Episode 3: The One Well-Suited to Dominate
+Dialogue: 0,0:03:28.39,0:03:30.64,tanda-5,signs,0,0,0,,{\fs90\bord0\fad(0,400)\shad0\c&HF2C573&\pos(940,215)}Warning
+Dialogue: 0,0:03:28.39,0:03:30.64,tanda-5,signs,0,0,0,,{\fad(0,400)\fs75\bord0\shad0\c&HF2C573&\pos(940,665)}The relic's bloodthirsty aura is permeating your body
+Dialogue: 0,0:03:30.73,0:03:32.90,tanda-5,signs,0,0,0,,{\fad(270,0)\fs90\bord0\shad0\c&HF2C573&\pos(959.2,252)}Warning
+Dialogue: 0,0:03:30.73,0:03:32.90,tanda-5,signs,0,0,0,,{\fad(270,0)\fs75\bord0\shad0\c&HF2C573&\pos(955.2,860.8)}Your skin is being damaged,\Nyou need protection
+Dialogue: 0,0:06:06.42,0:06:09.43,tanda-5,signs,0,0,0,,{\bord0\fs70\shad0\pos(1280,665)\c&HFFFFF2&}Tomb raider basic skills
+Dialogue: 0,0:06:06.42,0:06:09.43,tanda-5,signs,0,0,0,,{\fs70\bord0\shad0\c&HFFFFF2&\pos(1296,895)}Nimble Fingers (Rank F) activated
+Dialogue: 0,0:06:06.42,0:06:09.43,tanda-5,signs,0,0,0,,{\fs80\bord0\shad0\pos(713.6,185.6)\c&HFFFFCD&}Title Thief's Hand Unlocked
+Dialogue: 0,0:06:06.42,0:06:09.43,tanda-5,signs,0,0,0,,{\fs65\bord3\shad0\c&HFFFFCD&\pos(712,485)\3c&HA67247&}New skill obtained
+Dialogue: 0,0:06:12.93,0:06:15.39,tanda-5,signs,0,0,0,,{\fad(0,400)\bord0\fs70\shad0\pos(1065,246)\c&HFFFFF2&}Nimble Fingers (Rank F)
+Dialogue: 0,0:06:12.93,0:06:15.39,6-normal,,0,0,0,,{\fs65\bord3\b1\c&HFFFFF2&\3c&H8F6542&\fad(0,400)\pos(842,431.333)}By simply touching an item once,\Nthe user is able to learn how to use it.
+Dialogue: 0,0:06:12.93,0:06:15.39,6-normal,,0,0,0,,{\fs58\bord3\b1\c&HFFFFF2&\3c&H8F6542&\fad(0,400)\pos(842,577)}When the user is using consumable relics, the\Nrate at which it wears down is slightly decreased.
+Dialogue: 0,0:06:12.93,0:06:15.39,6-normal,,0,0,0,,{\fs65\bord3\b1\c&HFFFFF2&\3c&H8F6542&\fad(0,400)\pos(842,871.333)}The user has a greater chance\Nat successfully stealing relics from others.
+Dialogue: 0,0:06:12.94,0:06:15.39,6-normal,,0,0,0,,{\fs65\bord3\b1\c&HFFFFF2&\3c&H8F6542&\fad(0,400)\pos(842,723.667)}The ability to repair relics\Nhas slightly increased.
+Dialogue: 0,0:06:15.02,0:06:17.94,5-normal,,0,0,0,,{\bord0\fs70\fad(939,0)\shad0\c&HFEFDED&\pos(980,96)\b1}Tomb Raider Basic Skills (4/4)
+Dialogue: 0,0:06:15.02,0:06:17.94,4-normal,,0,0,0,,{\pos(838,244)\fs65\b1\bord3\fad(939,0)\shad0\c&HFEFDED&\3c&H392515&}Spy (Rank F)
+Dialogue: 0,0:06:15.02,0:06:17.94,4-normal,,0,0,0,,{\fs60\b1\bord3\fad(939,0)\shad0\c&HFEFDED&\3c&H392515&\pos(836,387)}Able to see everything in 1 metre radius
+Dialogue: 0,0:06:15.02,0:06:17.94,4-normal,,0,0,0,,{\pos(836,430)\fs65\b1\bord3\fad(939,0)\shad0\c&HFEFDED&\3c&H392515&}Linguistics (Rank F)
+Dialogue: 0,0:06:15.02,0:06:17.94,4-normal,,0,0,0,,{\fs60\b1\bord3\fad(939,0)\shad0\c&HFEFDED&\3c&H392515&\pos(836,575)}Your ability to understand all languages is improved
+Dialogue: 0,0:06:15.02,0:06:17.94,4-normal,,0,0,0,,{\pos(836,619)\fs65\b1\bord3\fad(939,0)\shad0\c&HFEFDED&\3c&H392515&}Tomb Excavation (Rank F)
+Dialogue: 0,0:06:15.02,0:06:17.94,4-normal,,0,0,0,,{\fs60\b1\bord3\fad(939,0)\shad0\c&HFEFDED&\3c&H392515&\pos(836,761)}Increased understanding of tombs
+Dialogue: 0,0:06:15.02,0:06:17.94,4-normal,,0,0,0,,{\fs65\b1\bord3\fad(939,0)\shad0\c&HFEFDED&\3c&H392515&\pos(836,808.333)}Nimble Fingers (Rank F)
+Dialogue: 0,0:06:15.02,0:06:17.94,4-normal,,0,0,0,,{\fs60\b1\bord3\fad(939,0)\shad0\c&HFEFDED&\3c&H392515&\pos(836,950.333)}Increased dexterity of your hands
+Dialogue: 0,0:06:19.94,0:06:22.40,tanda-5,signs,0,0,0,,{\bord3\fad(0,360)\fs80\shad0\c&HFFFDE1&\pos(1006,352)\3c&H6F4B33&}You have successfully awakened all the four hidden talents within,\Nyou have now become a fully-fledged tomb raider
+Dialogue: 0,0:06:22.61,0:06:24.94,tanda-5,signs,0,0,0,,{\fad(240,0)\fs90\bord0\shad0\pos(960,270)\c&HFFFDE1&}Mission Complete
+Dialogue: 0,0:06:22.61,0:06:24.94,tanda-5,signs,0,0,0,,{\fad(240,0)\bord0\fs75\shad0\pos(962,775)\c&HFFFDE1&}You will receive your reward after extracting from the tomb
+Dialogue: 0,0:13:13.48,0:13:18.98,5-normal,,0,0,0,,{\pos(282,25)\fs65\b1\bord3\c&HFFFEFF&\3c&HAF2106&}Earthquake in Kawasaki
+Dialogue: 0,0:13:13.48,0:13:18.98,5-normal,,0,0,0,,{\fs65\b1\bord3\c&HFFFEFF&\3c&HAF2106&\pos(273.2,714.2)}Kawasaki - Atsugi,\NKanagawa
+Dialogue: 0,0:13:13.48,0:13:18.98,4-normal,,0,0,0,,{\fs66\b1\bord3\c&H2D2B2D&\3c&HFFFFFF&\pos(477.267,768.933)}The government is awaiting an official response from the Republic of Bent.\NMeanwhile, the Korean and Russian governments have condemned Bent,\Nand the American...
+Comment: 0,0:13:18.99,0:13:28.18,5-normal,,0,0,0,,{\move(264,140,370,110,517,9151)\fs37.5\b1\bord2.25\c&HFFFEFF&\3c&HAF2106&}Earthquake in Kawasaki
+Comment: 0,0:13:18.99,0:13:28.18,5-normal,,0,0,0,,{\move(258,563,362,462,517,9151)\fs37.5\b1\bord2.25\c&HFFFEFF&\3c&HAF2106&}Kawasaki - Atsugi, Kanagawa
+Comment: 0,0:13:18.99,0:13:28.18,4-normal,,0,0,0,,{\move(153,774,277,648,517,9151)\fs37.5\b1\bord2.25\c&H2D2B2D&\3c&HFFFFFF&}The government is awaiting an official response from the Republic of Bent.\NMeanwhile, the Korean and Russian governments have condemned Bent, \Nand the American...
+Dialogue: 0,0:14:31.93,0:14:34.93,tanda-6,signs,0,0,0,,{\fs70\bord3\shad0\c&H9C873C&\3c&HFFF8A1&\frz0\pos(411.6,292.8)}Business Hotel
+Dialogue: 0,0:14:56.45,0:14:59.71,tanda-5,signs,0,0,0,,{\fs80\bord3\fad(0,900)\shad0\pos(990,354.667)\c&HFFFAC7&\3c&H6F4B33&}You have exited the tomb\NYou will now be rewarded for completing\Nthe mission "activate tomb raider's basic skills"
+Dialogue: 0,0:14:59.54,0:15:03.46,tanda-5,signs,0,0,0,,{\fad(600,0)\fs80\bord0\shad0\pos(980,342)\c&HFEFDED&}Before you receive your reward, please choose carefully
+Dialogue: 0,0:14:59.54,0:15:03.46,tanda-5,signs,0,0,0,,{\fad(600,0)\fs70\bord3\shad0\c&HFFFCC3&\pos(999,530)\3c&HAB7441&}Path of Domination
+Dialogue: 0,0:14:59.54,0:15:03.46,tanda-5,signs,0,0,0,,{\fad(600,0)\fs70\bord3\shad0\c&HFFFCC3&\pos(999,706)\3c&HAB7441&}Path of Affinity
+Dialogue: 0,0:15:11.89,0:15:13.47,tanda-5,signs,0,0,0,,{\fad(360,0)\fs90\bord0\shad0\c&HFFFDE1&\pos(1118,540)}You have received your mission reward
+Dialogue: 0,0:15:40.25,0:15:41.54,tanda-5,signs,0,0,0,,{\fad(360,0)\fs80\bord0\shad0\c&HFFFDE1&\pos(955,852)}Rank ?/Consumable relic,\NInstant food type
+Dialogue: 0,0:16:02.56,0:16:06.57,tanda-5,signs,0,0,0,,{\fs80\bord3\shad0\c&HFEFDED&\pos(960,268)\3c&H744A2B&}You have withstood the relic poisoning\Nand have made a full recovery
+Dialogue: 0,0:16:02.56,0:16:06.57,5-normal,,0,0,0,,{\pos(960,613)\fs80\bord0\shad0\c&HFEFDED&\3c&H744A2B&\b1}You have discovered the skill tolerance (immunity)
+Dialogue: 0,0:16:40.60,0:16:44.10,tanda-5,signs,0,0,0,,{\fs80\bord0\shad0\pos(984,345)\c&HFFFDE1&}You have been marked by an S rank relic\Nyour future is being read
+Dialogue: 0,0:16:48.11,0:16:56.87,5-normal,,0,0,0,,{\frz20.37\fax-0.3\fs70\b1\bord4\c&H070907&\3c&H2B256B&\fad(1000,0)\pos(754.778,197)}\h\h\hFuture Guide\h\h\h
+Comment: 0,0:17:01.38,0:17:06.38,5-normal,,0,0,0,,{\move(-408,552,232,552,15,4979)\frz19.59\fax1\fs50\b1\bord4\c&H07011B&\3c&H383B9A&}Future Guide
+Dialogue: 0,0:18:27.96,0:18:30.96,5-normal,,0,0,0,,{\pos(960,85)\fs100\b1\bord8\c&HD7F7FF&\3c&HD7F7FF&}Sasaki dies
+Dialogue: 0,0:18:27.96,0:18:30.96,5-normal,,0,0,0,,{\pos(960,85)\fs100\b1\bord5\c&HA7EAFB&\3c&H9DADB9&}Sasaki dies
+Dialogue: 0,0:18:47.39,0:18:48.98,tanda-5,signs,0,0,0,,{\fad(500,0)\fs70\fax0.25\bord3\shad0\c&H636363&\frz12.89\3c&HE0E2E5&\pos(1372.8,968.4)}\h\h\hSasaki Yuka dies\h\h\h
+Comment: 0,0:18:47.40,0:18:48.98,5-normal,,0,0,0,,{\pos(754,120)\frz6.352\fax0.3\fs50\b1\bord0\c&H6A6A6C&\fad(769,1)}Sasaki Yuka dies
+Comment: 0,0:18:47.40,0:18:48.98,5-normal,,0,0,0,,{\pos(782,196)\frz6.352\fax0.3\fs50\b1\bord0\c&H6A6A6C&\fad(769,1)}Sasaki Yuka dies
+Comment: 0,0:18:47.40,0:18:48.98,5-normal,,0,0,0,,{\pos(723,41)\frz6.352\fax0.3\fs50\b1\bord0\c&H6A6A6C&\fad(769,1)}Sasaki Yuka dies
+Comment: 0,0:18:47.40,0:18:48.98,5-normal,,0,0,0,,{\pos(816,271)\frz6.352\fax0.3\fs50\b1\bord0\c&H6A6A6C&\fad(769,1)}Sasaki Yuka dies
+Comment: 0,0:18:47.40,0:18:48.98,5-normal,,0,0,0,,{\pos(850,348)\frz6.352\fax0.3\fs50\b1\bord0\c&H6A6A6C&\fad(769,1)}Sasaki Yuka dies
+Comment: 0,0:18:47.40,0:18:48.98,5-normal,,0,0,0,,{\pos(876,427)\frz6.352\fax0.3\fs50\b1\bord0\c&H6A6A6C&\fad(769,1)}Sasaki Yuka dies
+Comment: 0,0:18:47.40,0:18:48.98,5-normal,,0,0,0,,{\pos(916,508)\frz8.403\fax0.3\fs50\b1\bord0\c&H6A6A6C&\fad(769,1)}Sasaki Yuka dies
+Comment: 0,0:18:47.40,0:18:48.98,5-normal,,0,0,0,,{\pos(957,588)\frz8.403\fax0.3\fs50\b1\bord0\c&H6A6A6C&\fad(769,1)}Sasaki Yuka dies
+Comment: 0,0:18:47.40,0:18:48.98,5-normal,,0,0,0,,{\pos(1008,668)\frz8.403\fax0.3\fs50\b1\bord0\c&H6A6A6C&\fad(769,1)}Sasaki Yuka dies
+Comment: 0,0:18:47.40,0:18:48.98,5-normal,,0,0,0,,{\pos(1045,748)\frz8.403\fax0.3\fs50\b1\bord0\c&H6A6A6C&\fad(769,1)}Sasaki Yuka dies
+Comment: 0,0:18:47.40,0:18:48.98,5-normal,,0,0,0,,{\pos(1084,833)\frz10.57\fax0.3\fs50\b1\bord0\c&H6A6A6C&\fad(769,1)}Sasaki Yuka dies
+Comment: 0,0:18:47.40,0:18:48.98,5-normal,,0,0,0,,{\pos(1122,916)\frz10.57\fax0.3\fs50\b1\bord0\c&H6A6A6C&\fad(769,1)}Sasaki Yuka dies
+Dialogue: 0,0:20:40.96,0:20:43.97,4-normal,,0,0,0,,{\pos(839,635)\fs70\b1\bord3\3c&H915DF1&}I fol in love withchu u totes hot mr >_<\NWhew whew (out of words)\NWanna boba together later?\NAlso glis frend iru?
+Dialogue: 0,0:20:43.97,0:20:46.98,5-normal,,0,0,0,,{\move(417,103,460,103,23,2984)\fs80\b1\bord0\c&HFEF5FF&}Totes hot
+Dialogue: 0,0:20:43.97,0:20:46.98,5-normal,,0,0,0,,{\move(220,404,263,403,23,2984)\fs80\b1\bord0\c&HFEF5FF&}Fol in love
+Dialogue: 0,0:20:43.97,0:20:46.98,5-normal,,0,0,0,,{\move(382,801,425,800,23,2984)\fs80\b1\bord0\c&HFEF5FF&}Whew whew
+Dialogue: 0,0:20:43.97,0:20:46.98,5-normal,,0,0,0,,{\move(1593,162,1636,161,23,2984)\fs70\b1\bord0\c&HFEF5FF&}Boba together?
+Dialogue: 0,0:20:43.97,0:20:46.98,5-normal,,0,0,0,,{\move(1509,709,1552,708,23,2984)\fs70\b1\bord0\c&HFEF5FF&}Glis frend iru^3^?
+Dialogue: 0,0:23:36.51,0:23:39.89,5-normal,,0,0,0,,{\fs70\fad(240,0)\bord3\shad0\c&HFFFFFF&\3c&HA66832&\pos(960,385)\b1}Episode 4
+Dialogue: 0,0:23:36.51,0:23:39.89,5-normal,,0,0,0,,{\fs85\fad(240,0)\bord3\shad0\c&HFFFFFF&\3c&HA66832&\pos(940,700)\b1}The One Who Stole the Future
+Dialogue: 0,0:01:30.48,0:01:31.86,Default,,0,0,0,,Bingo!
+Dialogue: 0,0:01:31.86,0:01:34.28,Default Above,,0,0,0,,The tomb spiral is starting.
+Dialogue: 0,0:01:34.28,0:01:36.08,Default Above,,0,0,0,,A tomb is about to appear here.
+Dialogue: 0,0:01:36.08,0:01:38.93,Default Above,,0,0,0,,Nice. Just as the prophecy said.
+Dialogue: 0,0:01:42.08,0:01:44.67,Default,,0,0,0,,The spiral is about to begin now.
+Dialogue: 0,0:01:44.67,0:01:50.13,Default,,0,0,0,,I know that. But there's a prophecy that\Nthe Japanese who stole the axe relic is near you.
+Dialogue: 0,0:01:50.69,0:01:56.30,Default,,0,0,0,,Also, I don't know what it means, but you've\Nbeen warned to "be careful with alcohol."
+Dialogue: 0,0:01:58.29,0:01:59.31,Default,,0,0,0,,That guy!
+Dialogue: 0,0:01:59.90,0:02:02.75,Default,,0,0,0,,The one in the prophecy?!
+Dialogue: 0,0:02:44.32,0:02:47.02,Default,,0,0,0,,A menacing aura hangs in the air.
+Dialogue: 0,0:02:47.02,0:02:49.17,Default,,0,0,0,,Here comes a troublesome one.
+Dialogue: 0,0:02:51.06,0:02:52.03,Default,,0,0,0,,Are you okay?
+Dialogue: 0,0:02:52.03,0:02:54.43,Default,,0,0,0,,A tomb filled with broken katanas.
+Dialogue: 0,0:02:54.43,0:02:57.28,Default,,0,0,0,,It's definitely Muramasa's Katana tomb.
+Dialogue: 0,0:03:00.40,0:03:05.00,Default,,0,0,0,,Muramasa was the name of a swordsmith active\Nfrom the Sengoku period through the Edo period.
+Dialogue: 0,0:03:05.87,0:03:09.38,Default,,0,0,0,,It was known as the famous sword\N"Muramasa" because of its sharpness.
+Dialogue: 0,0:03:11.26,0:03:15.49,Default,,0,0,0,,The grandfather, father,\Nand son of the family
+Dialogue: 0,0:03:15.49,0:03:18.37,Default,,0,0,0,,were all killed by that Muramasa in the end.
+Dialogue: 0,0:03:19.39,0:03:23.54,Default,,0,0,0,,The cursed Muramasa sword\Nthat slaughtered an entire clan.
+Dialogue: 0,0:03:23.54,0:03:27.14,Default,,0,0,0,,This tomb was particularly\Nhostile toward humans.
+Dialogue: 0,0:03:27.14,0:03:28.40,Default,,0,0,0,,Oh...
+Dialogue: 0,0:03:35.51,0:03:38.41,Default,,0,0,0,,It has begun.\NGotta clear this one quickly.
+Dialogue: 0,0:03:38.96,0:03:40.45,Default,,0,0,0,,Let's go, then.
+Dialogue: 0,0:03:40.45,0:03:42.56,Default,,0,0,0,,Wait for me, Muramasa.
+Dialogue: 0,0:03:51.46,0:03:53.06,Default,,0,0,0,,Sheesh...
+Dialogue: 0,0:03:53.58,0:03:57.47,Default,,0,0,0,,Damn it! Why is the tomb\Nso freaking huge?!
+Dialogue: 0,0:03:58.85,0:04:02.21,Default,,0,0,0,,No time to dawdle.\NPull yourself together.
+Dialogue: 0,0:04:04.77,0:04:09.48,Default,,0,0,0,,This place is too big, I can't even locate\Nthe relic using the Golden Axe.
+Dialogue: 0,0:04:10.21,0:04:13.65,Default,,0,0,0,,The Bentian guy\Nshould know where it is.
+Dialogue: 0,0:04:15.51,0:04:19.84,Default,,0,0,0,,If I’d known it'd turn out like this, I should've\Nstalked him and waited for the right moment.
+Dialogue: 0,0:04:19.84,0:04:22.56,Default,,0,0,0,,At this rate, the Muramasa will be dibsed.
+Dialogue: 0,0:04:22.56,0:04:25.04,Default,,0,0,0,,I gotta hurry and find him first.
+Dialogue: 0,0:04:25.04,0:04:27.55,Default,,0,0,0,,Where did that prick go?
+Dialogue: 0,0:04:27.55,0:04:28.75,Default,,0,0,0,,Wha...
+Dialogue: 0,0:04:30.66,0:04:31.73,Default,,0,0,0,,What happened?!
+Dialogue: 0,0:04:31.73,0:04:33.04,Default,,0,0,0,,Calm down!
+Dialogue: 0,0:04:33.04,0:04:36.05,Default,,0,0,0,,Papa, that person is weird!
+Dialogue: 0,0:04:38.18,0:04:39.87,Default,,0,0,0,,Stop it!
+Dialogue: 0,0:04:40.78,0:04:42.55,Default,,0,0,0,,That high school girl...
+Dialogue: 0,0:04:43.97,0:04:46.26,Default,,0,0,0,,She's been possessed by that relic.
+Dialogue: 0,0:04:46.26,0:04:49.71,Default,,0,0,0,,If someone is cut by that sword,\Nthey’ll be possessed, too.
+Dialogue: 0,0:04:49.71,0:04:51.31,Default,,0,0,0,,- She's acting strange!\N- If more people start swinging
+Dialogue: 0,0:04:51.31,0:04:54.18,Default,,0,0,0,,that sword around,\Nthings will get out of hand.
+Dialogue: 0,0:04:58.53,0:05:00.82,Default,,0,0,0,,There it is.
+Dialogue: 0,0:05:01.52,0:05:05.83,Default,,0,0,0,,A mechanism where a bridge is built\Nwhen a sacrifice is offered into the hole.
+Dialogue: 0,0:05:06.99,0:05:08.19,Default,,0,0,0,,Hey!
+Dialogue: 0,0:05:08.19,0:05:12.16,Default,,0,0,0,,Was it a Bentian guy\Nwho dropped you here and bailed?
+Dialogue: 0,0:05:12.16,0:05:13.81,Default,,0,0,0,,That's right!
+Dialogue: 0,0:05:13.81,0:05:17.59,Default,,0,0,0,,When that guy started singing a weird song\Nin Bentian, a hole suddenly appeared!
+Dialogue: 0,0:05:17.59,0:05:21.34,Default,,0,0,0,,Then he shoved us\Ndown here and bailed!
+Dialogue: 0,0:05:21.86,0:05:22.98,Default,,0,0,0,,All right.
+Dialogue: 0,0:05:22.98,0:05:26.82,Default,,0,0,0,,If he was here just a moment ago,\Nthen there's still a chance.
+Dialogue: 0,0:05:29.98,0:05:33.23,Default,,0,0,0,,Okay, time to borrow this one's power.
+Dialogue: 0,0:05:34.90,0:05:36.32,Default,,0,0,0,,What are you doing?!
+Dialogue: 0,0:05:40.29,0:05:42.26,Default,,0,0,0,,A rope-patterned bracelet.
+Dialogue: 0,0:05:43.01,0:05:44.91,Default,,0,0,0,,Inside this case is a mochi.
+Dialogue: 0,0:05:46.35,0:05:49.41,Default,,0,0,0,,The relic of the brother and sister\Nwho became the sun and the moon.
+Dialogue: 0,0:05:49.86,0:05:53.25,Default,,0,0,0,,The rice cakes that a tiger\Ndemanded from a mother
+Dialogue: 0,0:05:53.25,0:05:55.90,Default,,0,0,0,,on her way home from work...
+Dialogue: 0,0:05:58.08,0:06:00.67,Default,,0,0,0,,And the thick rope that\Ncame down from the sky
+Dialogue: 0,0:06:00.67,0:06:03.87,Default,,0,0,0,,to save the brother and sister\Nwho were about to be eaten by the tiger.
+Dialogue: 0,0:06:05.44,0:06:06.43,Default,,0,0,0,,Oh...
+Dialogue: 0,0:06:09.43,0:06:12.94,Default,,0,0,0,,A new skill, huh? Now I got all four.
+Dialogue: 0,0:06:26.19,0:06:27.95,Default,,0,0,0,,Nice timing.
+Dialogue: 0,0:06:54.12,0:06:54.81,Default,,0,0,0,,Tie her!
+Dialogue: 0,0:06:54.81,0:07:00.62,Default,,0,0,0,,Ooh! Can I?!\NSpin, spin, spin and tie!
+Dialogue: 0,0:07:07.39,0:07:10.41,Default,,0,0,0,,You know where that Bentian guy went to?
+Dialogue: 0,0:07:10.96,0:07:15.41,Default,,0,0,0,,Yeah, he crossed the bridge over\Nthe hole and went into the cave.
+Dialogue: 0,0:07:15.94,0:07:19.52,Default,,0,0,0,,So it was the user of the prophetic relic\Nwho told him, after all.
+Dialogue: 0,0:07:19.52,0:07:20.94,Default,,0,0,0,,Hey!
+Dialogue: 0,0:07:21.42,0:07:24.42,Default,,0,0,0,,Could you do something about this rope?
+Dialogue: 0,0:07:25.55,0:07:29.43,Default,,0,0,0,,Missy, come play with me!\NCome on!
+Dialogue: 0,0:07:29.90,0:07:32.19,Default,,0,0,0,,These relics, I swear...
+Dialogue: 0,0:07:32.19,0:07:33.47,Default,,0,0,0,,Come back to me.
+Dialogue: 0,0:07:33.47,0:07:38.38,Default,,0,0,0,,Why?! No way! I wanna play more!
+Dialogue: 0,0:07:40.94,0:07:44.94,Default,,0,0,0,,I'll let you out, so help me\Ncatch that Bentian guy.
+Dialogue: 0,0:07:45.70,0:07:50.51,Default,,0,0,0,,Since he's the scoundrel who set you guys up,\Nlet's give him a taste of his own medicine.
+Dialogue: 0,0:07:57.39,0:08:01.17,Default,,0,0,0,,Yes, yes. The Future Guide\Nsaid it's around here, huh.
+Dialogue: 0,0:08:01.17,0:08:02.96,Default,,0,0,0,,Bingo.
+Dialogue: 0,0:08:14.16,0:08:16.64,Default,,0,0,0,,Let's take a look.
+Dialogue: 0,0:08:17.23,0:08:20.73,Default,,0,0,0,,Where's that cute relic bastard?
+Dialogue: 0,0:08:20.73,0:08:24.26,Default,,0,0,0,,I've taken care of all the witnesses,
+Dialogue: 0,0:08:24.26,0:08:27.67,Default,,0,0,0,,so as long as I get my hands on the Muramasa,\Nthe mission will be complete.
+Dialogue: 0,0:08:27.67,0:08:30.74,Default,,0,0,0,,Also, that annoying Japanese\Nwho ripped me off...
+Dialogue: 0,0:08:31.36,0:08:34.74,Default,,0,0,0,,I've got to track down that son of a bitch\Nand take him out.
+Dialogue: 0,0:08:34.74,0:08:40.00,Default,,0,0,0,,If I get my hands on the Muramasa, no one,\NI mean no one, will be a match for me.
+Dialogue: 0,0:08:41.41,0:08:43.75,Default,,0,0,0,,I'll win this!
+Dialogue: 0,0:08:48.30,0:08:50.26,Default,,0,0,0,,Shit! What the hell?!
+Dialogue: 0,0:08:50.75,0:08:52.88,Default,,0,0,0,,It's nothing but broken katanas!
+Dialogue: 0,0:08:52.88,0:08:55.01,Default,,0,0,0,,Where's the Muramasa?!
+Dialogue: 0,0:08:59.06,0:09:00.52,Default,,0,0,0,,There he is!
+Dialogue: 0,0:09:00.52,0:09:02.42,Default,,0,0,0,,- How did they get here?!\N- It's him!
+Dialogue: 0,0:09:02.42,0:09:03.41,Default,,0,0,0,,That's the one!
+Dialogue: 0,0:09:03.41,0:09:05.52,Default,,0,0,0,,Hey, you! You're getting your ass kicked!
+Dialogue: 0,0:09:05.52,0:09:07.78,Default,,0,0,0,,How dare you!
+Dialogue: 0,0:09:09.18,0:09:11.28,Default,,0,0,0,,Hey, wait!
+Dialogue: 0,0:09:17.62,0:09:20.08,Default,,0,0,0,,Is this your doing?!
+Dialogue: 0,0:09:21.01,0:09:25.63,Default,,0,0,0,,Who else? To have come all this way\Nand not find a single relic...
+Dialogue: 0,0:09:25.63,0:09:28.67,Default,,0,0,0,,Well, I suppose this is the best\Nyour army can do.
+Dialogue: 0,0:09:29.81,0:09:31.38,Default,,0,0,0,,Now...
+Dialogue: 0,0:09:31.38,0:09:34.85,Default,,0,0,0,,Find the relic, Golden Axe!
+Dialogue: 0,0:09:56.00,0:09:58.64,Default,,0,0,0,,You have finally found me!
+Dialogue: 0,0:09:59.17,0:10:03.62,Default,,0,0,0,,If you want to gain power,\Nlet me drink the blood of ten people.
+Dialogue: 0,0:10:03.62,0:10:08.42,Default,,0,0,0,,If I drink human blood,\NI can regain my true form.
+Dialogue: 0,0:10:09.12,0:10:13.13,Default,,0,0,0,,Otherwise,\NI will lock you all up here forever.
+Dialogue: 0,0:10:13.62,0:10:15.64,Default,,0,0,0,,Whose voice is that?
+Dialogue: 0,0:10:16.19,0:10:18.82,Default,,0,0,0,,This is exactly why blade relics\Nare such a hassle.
+Dialogue: 0,0:10:18.82,0:10:20.89,Default,,0,0,0,,Is that what you call a trial?
+Dialogue: 0,0:10:20.89,0:10:25.38,Default,,0,0,0,,Correct! What are you doing?\NHurry and kill people!
+Dialogue: 0,0:10:25.38,0:10:26.80,Default,,0,0,0,,No, thank you.
+Dialogue: 0,0:10:28.00,0:10:30.36,Default,,0,0,0,,I'll show you the power of Dominance!
+Dialogue: 0,0:10:30.36,0:10:32.57,Default,,0,0,0,,W-Wait!
+Dialogue: 0,0:10:33.15,0:10:34.91,Default,,0,0,0,,Oww!
+Dialogue: 0,0:10:37.91,0:10:41.45,Default,,0,0,0,,You're the one being tested, not me!
+Dialogue: 0,0:10:41.45,0:10:44.90,Default,,0,0,0,,Suck in all your clones, Muramasa!
+Dialogue: 0,0:10:44.90,0:10:49.42,Default,,0,0,0,,A mere human like you!
+Dialogue: 0,0:11:26.21,0:11:28.92,Default,,0,0,0,,Slowly, carefully climb up.
+Dialogue: 0,0:11:33.01,0:11:34.80,Default,,0,0,0,,How do we climb up?
+Dialogue: 0,0:11:37.26,0:11:40.38,Default,,0,0,0,,Hey, you can't just line up.
+Dialogue: 0,0:11:41.66,0:11:43.93,Default,,0,0,0,,Please, let me out.
+Dialogue: 0,0:11:44.45,0:11:46.39,Default,,0,0,0,,I'll recommend you to our government.
+Dialogue: 0,0:11:46.39,0:11:50.27,Default,,0,0,0,,The annual salary is good, and we have\Nthe prophetic relic, the Future Guide.
+Dialogue: 0,0:11:50.27,0:11:52.30,Default,,0,0,0,,Why not take this opportunity\Nto join our team?
+Dialogue: 0,0:11:52.30,0:11:55.87,Default,,0,0,0,,I thought the Future Guide is supposed\Nto be a relic that only its owner can use?
+Dialogue: 0,0:11:55.87,0:11:58.45,Default,,0,0,0,,There's a company that can solve that problem,
+Dialogue: 0,0:11:58.45,0:12:01.20,Default,,0,0,0,,and they won't hesitate\Nto support you either.
+Dialogue: 0,0:12:01.20,0:12:02.90,Default,,0,0,0,,Everyone's up!
+Dialogue: 0,0:12:04.16,0:12:08.29,Default,,0,0,0,,That's interesting.\NA company that supports excavators?
+Dialogue: 0,0:12:08.29,0:12:12.46,Default,,0,0,0,,Surely you've heard of TKBM?
+Dialogue: 0,0:12:14.06,0:12:15.88,Default,,0,0,0,,So that's what it's about.
+Dialogue: 0,0:12:25.04,0:12:28.23,Default,,0,0,0,,- See you never.\N- Wait!
+Dialogue: 0,0:12:30.23,0:12:31.73,Default,,0,0,0,,Sorry about this.
+Dialogue: 0,0:12:31.73,0:12:36.74,Default,,0,0,0,,If you need help,\Njust ask your beloved TKBM.
+Dialogue: 0,0:12:36.74,0:12:38.28,Default,,0,0,0,,Seal off the tomb!
+Dialogue: 0,0:12:46.29,0:12:50.67,Default,,0,0,0,,Shit! Someone help!
+Dialogue: 0,0:12:56.32,0:12:59.97,Default,,0,0,0,,Today, an earthquake occurred\Nin Kawasaki.
+Dialogue: 0,0:13:00.53,0:13:03.41,Default,,0,0,0,,In addition, an unidentified structure appeared,
+Dialogue: 0,0:13:03.41,0:13:05.15,Default,,0,0,0,,- temporarily trapping more than 50 people.\N- Calm down.
+Dialogue: 0,0:13:05.15,0:13:06.54,Default,,0,0,0,,- temporarily trapping more than 50 people.\N- This way.
+Dialogue: 0,0:13:06.54,0:13:07.98,Default,,0,0,0,,- It is reported that the interior\N- You're okay now.
+Dialogue: 0,0:13:07.98,0:13:09.46,Default,,0,0,0,,was in a dangerous condition,
+Dialogue: 0,0:13:09.46,0:13:11.94,Default,,0,0,0,,with knives protruding from the walls.
+Dialogue: 0,0:13:13.48,0:13:18.08,Default Above,,0,0,0,,He said he was from the Bent army.
+Dialogue: 0,0:13:18.08,0:13:18.99,Default Above,,0,0,0,,And then...
+Dialogue: 0,0:13:18.99,0:13:21.40,Default,,0,0,0,,The government is awaiting an official response
+Dialogue: 0,0:13:21.40,0:13:23.63,Default,,0,0,0,,from the Republic of Bent.
+Dialogue: 0,0:13:23.63,0:13:26.37,Default,,0,0,0,,Meanwhile, the Korean and Russian governments
+Dialogue: 0,0:13:26.37,0:13:27.54,Default,,0,0,0,,have condemned Bent,
+Dialogue: 0,0:13:27.54,0:13:28.82,Default,,0,0,0,,and the American...
+Dialogue: 0,0:13:31.42,0:13:33.41,Default,,0,0,0,,This has turned big...
+Dialogue: 0,0:13:35.65,0:13:40.01,Default,,0,0,0,,Now the mass media knows about\Nthe tombs and relics! How?!
+Dialogue: 0,0:13:40.62,0:13:44.01,Default,,0,0,0,,Not to mention,\Nyou made Bent look terrible!
+Dialogue: 0,0:13:44.75,0:13:47.71,Default,,0,0,0,,An unexpected situation arose this time.
+Dialogue: 0,0:13:47.71,0:13:50.52,Default,,0,0,0,,It's because of that Japanese in the prophecy.
+Dialogue: 0,0:13:50.52,0:13:54.05,Default,,0,0,0,,Wasn't it you, Mori Hiroyuki,\Nthe head of the excavation team,
+Dialogue: 0,0:13:54.05,0:13:57.81,Default,,0,0,0,,who said, "We'll take care of that\NJapanese agent, no problem"?!
+Dialogue: 0,0:13:59.44,0:14:01.28,Default,,0,0,0,,My apologies.
+Dialogue: 0,0:14:02.66,0:14:05.03,Default,,0,0,0,,But it's all right now.
+Dialogue: 0,0:14:05.94,0:14:08.11,Default,,0,0,0,,With the power of Future Guide,
+Dialogue: 0,0:14:08.11,0:14:11.04,Default,,0,0,0,,we can track down that guy.
+Dialogue: 0,0:14:11.04,0:14:15.08,Default,,0,0,0,,What? That’s something only someone the user\Nhas met in person should be able to do, right?
+Dialogue: 0,0:14:15.58,0:14:19.59,Default,,0,0,0,,Because Abe, marked by the Future Guide\Ncame into contact with him,
+Dialogue: 0,0:14:20.13,0:14:23.55,Default,,0,0,0,,it is now possible to mark him,\Nalbeit imperfectly.
+Dialogue: 0,0:14:24.56,0:14:29.04,Default,,0,0,0,,Please give me one more chance!\NI'll make it a success this time!
+Dialogue: 0,0:14:38.32,0:14:42.72,Default,,0,0,0,,Damn it... This is the problem\Nwith forced Dominance.
+Dialogue: 0,0:14:42.72,0:14:47.49,Default,,0,0,0,,It's from using Dominance to obtain\Nthe relic instead of clearing the trial.
+Dialogue: 0,0:14:47.49,0:14:51.04,Default,,0,0,0,,The more powerful the relic,\Nthe harder it resists.
+Dialogue: 0,0:14:51.04,0:14:53.96,Default,,0,0,0,,If I keep using this method,\Nmy body won't last.
+Dialogue: 0,0:14:54.91,0:14:55.92,Default,,0,0,0,,Oh...
+Dialogue: 0,0:14:56.94,0:14:58.94,Default,,0,0,0,,Reward, huh?
+Dialogue: 0,0:15:00.22,0:15:03.47,Default,,0,0,0,,Path of Domination or Path of Affinity?
+Dialogue: 0,0:15:04.21,0:15:06.64,Default,,0,0,0,,You still don't understand me yet?
+Dialogue: 0,0:15:06.64,0:15:08.97,Default,,0,0,0,,What a shame, really.
+Dialogue: 0,0:15:09.41,0:15:11.47,Default,,0,0,0,,I will choose the Path of Dominance.
+Dialogue: 0,0:15:13.48,0:15:15.48,Default,,0,0,0,,All right.
+Dialogue: 0,0:15:22.14,0:15:23.22,Default,,0,0,0,,Huh?
+Dialogue: 0,0:15:27.30,0:15:29.94,Default,,0,0,0,,Hey, why aren't you giving me anything?
+Dialogue: 0,0:15:29.94,0:15:33.28,Default,,0,0,0,,Shouldn't there be a loot box or something?
+Dialogue: 0,0:15:41.55,0:15:45.55,Default,,0,0,0,,Looks like your average candy.\NYou want me to eat this?
+Dialogue: 0,0:15:47.44,0:15:51.05,Default,,0,0,0,,If I die after eating this,\Nguess that's the end of me.
+Dialogue: 0,0:15:53.20,0:15:55.06,Default,,0,0,0,,That's bitter!
+Dialogue: 0,0:16:00.43,0:16:02.57,Default,,0,0,0,,My wound is healed?
+Dialogue: 0,0:16:07.81,0:16:09.26,Default,,0,0,0,,Tolerance?
+Dialogue: 0,0:16:15.27,0:16:17.06,Default,,0,0,0,,Tolerance, huh...
+Dialogue: 0,0:16:18.21,0:16:22.59,Default,,0,0,0,,If this can protect me against relic poisoning,\Nit’s an outstanding skill.
+Dialogue: 0,0:16:24.80,0:16:27.59,Default,,0,0,0,,So this is the Crow's work too?
+Dialogue: 0,0:16:27.59,0:16:30.59,Default,,0,0,0,,Hey, what are you thinking, Crow?
+Dialogue: 0,0:16:31.87,0:16:35.60,Default,,0,0,0,,What's in it for you\Nto give me an advantage?
+Dialogue: 0,0:16:36.67,0:16:38.83,Default,,0,0,0,,Damn prick.
+Dialogue: 0,0:16:44.11,0:16:48.05,Default,,0,0,0,,Tsk. The Future Guide found me.
+Dialogue: 0,0:16:48.80,0:16:51.55,Default,,0,0,0,,Prince Shotoku's Future Guide.
+Dialogue: 0,0:16:51.55,0:16:54.16,Default,,0,0,0,,A book of prophecies said to have been written
+Dialogue: 0,0:16:54.16,0:16:56.87,Default,,0,0,0,,by Prince Shotoku, a statesman in ancient Japan.
+Dialogue: 0,0:16:56.87,0:17:01.38,Default,,0,0,0,,Rather than creating a tomb,\Nit has chosen its owners.
+Dialogue: 0,0:17:01.38,0:17:04.37,Default,,0,0,0,,Sasaki Yuka was chosen to be its owner.
+Dialogue: 0,0:17:06.86,0:17:11.39,Default,,0,0,0,,It wasn't long before the Bent government\Nlearned of her and the Future Guide's existence.
+Dialogue: 0,0:17:11.92,0:17:14.56,Default,,0,0,0,,The excavation team,\Nwanting to use its power for themselves,
+Dialogue: 0,0:17:14.56,0:17:17.46,Default,,0,0,0,,spared no expense to secure\NSasaki's cooperation.
+Dialogue: 0,0:17:18.30,0:17:21.70,Default,,0,0,0,,Normally, it should be a happy ending...
+Dialogue: 0,0:17:25.95,0:17:28.86,Default,,0,0,0,,Sasaki, who was not good at studying,
+Dialogue: 0,0:17:28.86,0:17:31.38,Default,,0,0,0,,was unable to make\Nfull use of the prophecy
+Dialogue: 0,0:17:31.38,0:17:34.37,Default,,0,0,0,,written in difficult classical language.
+Dialogue: 0,0:17:34.37,0:17:38.43,Default,,0,0,0,,Eventually, by someone who possessed\Na more powerful prophetic relic,
+Dialogue: 0,0:17:38.43,0:17:40.00,Default,,0,0,0,,she ended up...
+Dialogue: 0,0:17:55.35,0:17:56.80,Default,,0,0,0,,Sousuke!
+Dialogue: 0,0:17:56.80,0:17:58.90,Default,,0,0,0,,Um, Miss Sasaki?
+Dialogue: 0,0:17:58.90,0:18:01.22,Default,,0,0,0,,It's time to read the Future Guide.
+Dialogue: 0,0:18:01.22,0:18:03.65,Default,,0,0,0,,Oh, already?
+Dialogue: 0,0:18:07.14,0:18:10.44,Default,,0,0,0,,The text is too complicated,\NI'm getting a vertigo...
+Dialogue: 0,0:18:12.07,0:18:14.85,Default,,0,0,0,,It's all Kanji I don't know...
+Dialogue: 0,0:18:16.27,0:18:19.74,Default,,0,0,0,,If you don't know the characters,\Njust copy them as is.
+Dialogue: 0,0:18:21.46,0:18:23.31,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:18:23.31,0:18:27.96,Default,,0,0,0,,I-It says I'm about to die!
+Dialogue: 0,0:18:37.34,0:18:39.97,Default,,0,0,0,,That's Hakata for you.\NThey have authentic sushi.
+Dialogue: 0,0:18:40.86,0:18:44.83,Default,,0,0,0,,By the way, even though\NI went all the way here by plane,
+Dialogue: 0,0:18:44.83,0:18:47.23,Default,,0,0,0,,when are they going to show up?
+Dialogue: 0,0:18:49.51,0:18:52.59,Default,,0,0,0,,The prophecy shouldn't fail to mention\Nthe content cursing Sasaki Yuka,
+Dialogue: 0,0:18:52.59,0:18:54.69,Default,,0,0,0,,the owner of the relic.
+Dialogue: 0,0:18:54.69,0:18:56.99,Default,,0,0,0,,They should've been aware of it.
+Dialogue: 0,0:18:59.41,0:19:01.79,Default,,0,0,0,,What are they hesitating for?
+Dialogue: 0,0:19:07.66,0:19:09.90,Default,,0,0,0,,Are you ready? Calm down.
+Dialogue: 0,0:19:09.90,0:19:12.58,Default,,0,0,0,,He's here to kill me...
+Dialogue: 0,0:19:12.58,0:19:16.26,Default,,0,0,0,,No way I can bring sushi to him...
+Dialogue: 0,0:19:16.91,0:19:19.26,Default,,0,0,0,,Just look him in the eye and get out.
+Dialogue: 0,0:19:19.26,0:19:22.56,Default,,0,0,0,,That way, we can mark him fully.
+Dialogue: 0,0:19:23.27,0:19:26.32,Default,,0,0,0,,Besides, he doesn't know who you are.
+Dialogue: 0,0:19:26.77,0:19:30.42,Default,,0,0,0,,If something happens,\NI'll protect you. Go for it.
+Dialogue: 0,0:19:31.57,0:19:33.76,Default,,0,0,0,,Excuse me.
+Dialogue: 0,0:19:33.76,0:19:37.07,Default,,0,0,0,,I've brought your order of sushi.
+Dialogue: 0,0:19:46.74,0:19:48.08,Default,,0,0,0,,There's no doubt.
+Dialogue: 0,0:19:48.91,0:19:51.73,Default,,0,0,0,,The Future Guide owner\Nis presenting herself?
+Dialogue: 0,0:19:51.73,0:19:53.52,Default,,0,0,0,,Now that's bold.
+Dialogue: 0,0:19:54.18,0:19:55.59,Default,,0,0,0,,How amusing.
+Dialogue: 0,0:19:57.59,0:19:59.74,Default,,0,0,0,,His hand is on the katana!
+Dialogue: 0,0:19:59.74,0:20:01.81,Default,,0,0,0,,Sasaki's in danger! Go in!
+Dialogue: 0,0:20:03.81,0:20:06.70,Default,,0,0,0,,All right, time to breach.
+Dialogue: 0,0:20:06.70,0:20:08.40,Default,,0,0,0,,One, two!
+Dialogue: 0,0:20:20.95,0:20:23.76,Default,,0,0,0,,Mister...
+Dialogue: 0,0:20:23.76,0:20:26.43,Default,,0,0,0,,Can I be your fan?
+Dialogue: 0,0:20:26.43,0:20:29.96,Default,,0,0,0,,What's going on here?
+Dialogue: 0,0:20:30.48,0:20:32.32,Default,,0,0,0,,I want to talk to you...
+Dialogue: 0,0:20:32.32,0:20:34.51,Default,,0,0,0,,Oh, I guess we can't\Nlet anyone outside know.
+Dialogue: 0,0:20:34.51,0:20:35.96,Default,,0,0,0,,Hang on.
+Dialogue: 0,0:20:39.62,0:20:40.97,Default,,0,0,0,,Here!
+Dialogue: 0,0:20:41.79,0:20:43.13,Default,,0,0,0,,Totes hot?
+Dialogue: 0,0:20:43.97,0:20:45.60,Default,,0,0,0,,What is this language?
+Dialogue: 0,0:20:45.60,0:20:48.05,Default,,0,0,0,,What's her idea here?
+Dialogue: 0,0:20:48.05,0:20:50.22,Default,,0,0,0,,Is this really the right thing to do now?
+Dialogue: 0,0:20:52.50,0:20:55.63,Default,,0,0,0,,Well, it's a good opportunity for me.
+Dialogue: 0,0:21:00.77,0:21:01.53,Default,,0,0,0,,Here.
+Dialogue: 0,0:21:05.15,0:21:08.66,Default,,0,0,0,,We don't know what's going on inside at all.
+Dialogue: 0,0:21:08.66,0:21:10.18,Default,,0,0,0,,Check the cameras...
+Dialogue: 0,0:21:17.92,0:21:19.67,Default,,0,0,0,,Let's go now.
+Dialogue: 0,0:21:19.67,0:21:21.85,Default,,0,0,0,,Now that we've gotten rid\Nof the troublemakers,
+Dialogue: 0,0:21:21.85,0:21:25.99,Default,,0,0,0,,why don't we go on a date\Nsomewhere with a nice atmosphere?
+Dialogue: 0,0:23:03.54,0:23:05.95,Default,,0,0,0,,What are you doing, gosh?!
+Dialogue: 0,0:23:05.95,0:23:08.18,Default,,0,0,0,,Sasaki's getting taken away!
+Dialogue: 0,0:23:08.18,0:23:11.12,Default,,0,0,0,,It was quite a large-scale operation,
+Dialogue: 0,0:23:11.12,0:23:13.02,Default,,0,0,0,,but it was just too half-baked.
+Dialogue: 0,0:23:13.02,0:23:16.46,Default,,0,0,0,,Damn you! This is the only time\Nyou get to be cocky!
+Dialogue: 0,0:23:16.46,0:23:19.98,Default,,0,0,0,,We'll show you what\Nthe Bent government is made of!
+Dialogue: 0,0:23:19.98,0:23:21.92,Default,,0,0,0,,Can't wait for that.
+Dialogue: 0,0:23:21.92,0:23:24.47,Default,,0,0,0,,Now that I've confirmed\Nthe prophecy in the Future Guide,
+Dialogue: 0,0:23:24.47,0:23:26.72,Default,,0,0,0,,I'm going for the next relic.
+Dialogue: 0,0:23:26.72,0:23:27.97,Default,,0,0,0,,Say what?!
+Dialogue: 0,0:23:27.97,0:23:30.99,Default,,0,0,0,,Where are you going while ignoring us?!
+Dialogue: 0,0:23:30.99,0:23:33.82,Default,,0,0,0,,Next time, "The One Who Stole the Future."
+Dialogue: 0,0:23:33.82,0:23:38.38,Default,,0,0,0,,Now, the relic I'm looking for\Nis in the auction in Las Vegas.

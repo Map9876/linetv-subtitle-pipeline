@@ -1,0 +1,459 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.6,1.8,2,30,30,40,1
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0,0,0,1
+Style: judul,Noto Sans,60,&H007938E4,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,0,0,0,1
+Style: judul ep1,Noto Sans,70,&H000F0500,&H000000FF,&H00FAF9F1,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,0,0,0,1
+Style: judul ep2,Noto Sans,70,&H00FFFFFF,&H000000FF,&H001E7683,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0,0,0,1
+Style: Copy of dialog,Noto Sans,70,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,4,3,0,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:35.69,0:00:38.94,tanda,,0,0,0,,{\an2\fs100\bord7\blur0\c&H2B2B39&\3c&HFFFEFF&\pos(960,766)}Taman Bunga Rabuzono
+Dialogue: 0,0:01:20.36,0:01:22.98,tanda,,0,0,0,,{\an5\fs80\bord1\blur0\c&HD391EE&\pos(960,221.143)}Acara {\c&HB0E6F4&}Utama {\c&HF2F7B4&}Taman Rabuzono, {\c&HB397E4&}Melempar Buket Bunga
+Dialogue: 0,0:03:23.98,0:03:26.23,tanda,,0,0,0,,{\an5\fs80\bord1\blur0\c&HD391EE&\move(968,99.143,968,133.143,15,2226)}Acara {\c&HB0E6F4&}Utama {\c&HF2F7B4&}Taman Rabuzono, {\c&HB397E4&}Melempar Buket Bunga
+Dialogue: 0,0:04:05.52,0:04:09.53,tanda,,0,0,0,,{\an8\blur0\fs100\bord5\c&HFFFEFF&\3c&H64D6F1&}Gorira
+Dialogue: 0,0:04:34.34,0:04:37.85,tanda,,0,0,0,,{\an8\blur0\fs100\bord5\c&HFFFEFF&\3c&H64D6F1&}Gorira
+Dialogue: 0,0:04:48.36,0:04:50.23,tanda,,0,0,0,,{\an5\blur0\fs100\c&H2B2B32&\pos(960,638)}Keluarga Rentaro
+Dialogue: 0,0:05:06.62,0:05:08.24,tanda,,0,0,0,,{\an5\blur0\fs100\c&H2B2B32&\frz14.8\move(874,272,786,270,20,1605)}Keluarga Rentaro
+Dialogue: 0,0:15:24.92,0:15:26.50,tanda,,0,0,0,,{\fad(150,0)\an5\fs55\fax-0.4\blur0\c&HEAEDE9&\b1\frz352.5\pos(1144.8,366.534)}\h\hNomor tidak dikenal\h\h
+Dialogue: 10,0:00:33.68,0:00:35.69,dialog,,0,0,0,,Wah, indah banget!
+Dialogue: 10,0:00:38.94,0:00:43.44,dialog,,0,0,0,,Sungguh sarana yang efisien\Nuntuk melihat berbagai macam bunga.
+Dialogue: 10,0:00:43.44,0:00:47.02,dialog,,0,0,0,,Kusuri bisa mengumpulkan semua nektar\Nuntuk penelitian obat baru!
+Dialogue: 10,0:00:47.02,0:00:49.26,dialog,,0,0,0,,"Ini pemandangan yang sering\Ndilihat bangsawan."
+Dialogue: 10,0:00:49.26,0:00:53.13,dialog,,0,0,0,,Bunga!
+Dialogue: 10,0:00:54.20,0:00:56.83,dialog,,0,0,0,,Ini adalah tempat berkencan yang bagus.
+Dialogue: 10,0:00:56.83,0:00:58.99,dialog,,0,0,0,,Terima kasih, Hakari.
+Dialogue: 10,0:00:58.99,0:01:01.59,dialog,,0,0,0,,Aku senang kalau kalian menyukainya.
+Dialogue: 10,0:01:01.59,0:01:05.12,dialog,,0,0,0,,Dari dulu aku ingin datang\Nke sini bersama Rentaro.
+Dialogue: 10,0:01:05.12,0:01:08.09,dialog,,0,0,0,,Sebenarnya, aku ingin...
+Dialogue: 10,0:01:08.09,0:01:11.85,dialog,,0,0,0,,Acara melempar buket bunga bulan ini\Nakan segera dimulai.
+Dialogue: 10,0:01:11.85,0:01:13.67,dialog,,0,0,0,,Melempar buket bunga?
+Dialogue: 10,0:01:13.67,0:01:16.10,dialog,,0,0,0,,Itu adalah acara khas di taman ini.
+Dialogue: 10,0:01:16.10,0:01:18.10,dialog,,0,0,0,,Siapa pun yang mendapatkan buket bunga
+Dialogue: 10,0:01:18.10,0:01:22.98,dialog,,0,0,0,,bisa berfoto mengenakan gaun pengantin\Nbersama pasangannya dihiasi bunga-bunga.
+Dialogue: 10,0:01:22.98,0:01:25.29,dialog,,0,0,0,,Kita harus mengikuti acara ini!
+Dialogue: 10,0:01:25.29,0:01:27.62,dialog,,0,0,0,,Mari kita lakukan!
+Dialogue: 10,0:01:27.62,0:01:30.07,dialog,,0,0,0,,Mengenakan gaun pengantin,\Ndengan Rentaro...
+Dialogue: 10,0:01:30.07,0:01:32.44,dialog,,0,0,0,,"Di sinilah akad nikah dilaksanakan."
+Dialogue: 10,0:01:32.44,0:01:33.49,dialog,,0,0,0,,Sangat efisien.
+Dialogue: 10,0:01:33.49,0:01:34.51,dialog,,0,0,0,,Ayo!
+Dialogue: 10,0:01:34.51,0:01:38.00,dialog,,0,0,0,,Dan mengenakan gaun pengantin itu
+Dialogue: 10,0:01:38.77,0:01:41.57,dialog,,0,0,0,,sudah menjadi impianku sejak masih kecil.
+Dialogue: 10,0:01:41.57,0:01:44.93,dialog,,0,0,0,,Pemandangan cinta yang kudambakan.
+Dialogue: 10,0:01:44.93,0:01:49.79,dialog,,0,0,0,,Hari ini, bagaimanapun caranya,\Naku akan membuat impian itu menjadi kenyataan.
+Dialogue: 10,0:01:51.01,0:01:57.15,dialog,,0,0,0,,Aku sayang, aku sangat suka, sangatlah cinta,\Ntak terhentikan♪
+Dialogue: 10,0:01:57.15,0:01:59.67,dialog,,0,0,0,,Perasaan egois ini♪
+Dialogue: 10,0:01:59.67,0:02:05.31,dialog,,0,0,0,,Di dunia ini, hanya kamu kekasih hatiku♪
+Dialogue: 10,0:02:05.31,0:02:07.00,dialog,,0,0,0,,(Serius! Cenut!)\NAku sangat cinta♪
+Dialogue: 10,0:02:16.99,0:02:21.72,dialog,,0,0,0,,Apa pun takdirnya,\Nmata kita sudah saling merasakan♪
+Dialogue: 10,0:02:21.72,0:02:25.11,dialog,,0,0,0,,Gravitasi saling menarik satu sama lain\Nsudah sejak dahulu kala♪
+Dialogue: 10,0:02:25.11,0:02:27.33,dialog,,0,0,0,,Karena cintamu bagaikan cahaya mentari♪
+Dialogue: 10,0:02:27.33,0:02:30.00,dialog,,0,0,0,,Setiap kamu nekat melakukan sesuatu♪
+Dialogue: 10,0:02:30.00,0:02:32.56,dialog,,0,0,0,,Terlihat begitu manis♪
+Dialogue: 10,0:02:32.56,0:02:35.13,dialog,,0,0,0,,Aku bangga karena kamu menyukaiku♪
+Dialogue: 10,0:02:35.13,0:02:37.56,dialog,,0,0,0,,Hatiku menemukan penemuan baru♪
+Dialogue: 10,0:02:37.56,0:02:42.65,dialog,,0,0,0,,Kalau kamu memandang dengan begitu tulus♪
+Dialogue: 10,0:02:42.65,0:02:45.11,dialog,,0,0,0,,Aku tidak tahu harus berbuat apa♪
+Dialogue: 10,0:02:45.11,0:02:47.88,dialog,,0,0,0,,Rasanya kamu bisa melakukan apa saja♪
+Dialogue: 10,0:02:47.88,0:02:51.69,dialog,,0,0,0,,Apa saja untukmu, ya♪
+Dialogue: 10,0:02:51.69,0:02:57.19,dialog,,0,0,0,,Hai kekasih yang sangat amat kucintai♪
+Dialogue: 10,0:02:57.19,0:02:59.62,dialog,,0,0,0,,Kapasitas cintaku tak ada batasnya♪
+Dialogue: 10,0:02:59.62,0:03:02.15,dialog,,0,0,0,,Aku juga, lo♪
+Dialogue: 10,0:03:02.15,0:03:07.96,dialog,,0,0,0,,Makanya kan terus kunyatakan\Nbahwa aku sangat amat mencintaimu♪
+Dialogue: 10,0:03:07.96,0:03:11.56,dialog,,0,0,0,,Jadi cepat peluk dan cium aku♪
+Dialogue: 10,0:03:11.56,0:03:16.50,dialog,,0,0,0,,Mandikan aku dengan cintamu x100\Nbukan yang seperseratus♪
+Dialogue: 10,0:03:16.50,0:03:16.98,dialog,,0,0,0,,(Yang banyak♪)
+Dialogue: 10,0:03:16.98,0:03:18.42,dialog,,0,0,0,,Aku sayang kamu♪\N(Muah)
+Dialogue: 10,0:03:23.98,0:03:26.85,dialog,,0,0,0,,Ra-Ramai sekali...
+Dialogue: 10,0:03:26.85,0:03:27.90,dialog,,0,0,0,,Iya...
+Dialogue: 10,0:03:27.90,0:03:29.48,dialog,,0,0,0,,Dengar, kalian semua!
+Dialogue: 10,0:03:29.48,0:03:31.46,dialog,,0,0,0,,Tangkap buket bunga itu
+Dialogue: 10,0:03:31.46,0:03:34.48,dialog,,0,0,0,,dan menangkan foto pasangan untukku\Nbeserta Yuu meski itu membunuhmu!
+Dialogue: 10,0:03:34.48,0:03:36.99,dialog,,0,0,0,,Baik, Bos!
+Dialogue: 10,0:03:39.38,0:03:40.87,dialog,,0,0,0,,Siapa mereka?!
+Dialogue: 10,0:03:40.87,0:03:46.12,dialog,,0,0,0,,Mereka adalah Aliansi Gorira,\Ngeng motor yang dibentuk pada awal abad 21.
+Dialogue: 10,0:03:46.12,0:03:48.49,dialog,,0,0,0,,Terima kasih penjelasannya, Wiki-Eiai.
+Dialogue: 10,0:03:48.49,0:03:53.01,dialog,,0,0,0,,Ini bukan waktunya bagi kita\Nuntuk bersaing satu sama lain.
+Dialogue: 10,0:03:53.01,0:03:54.97,dialog,,0,0,0,,Bagaimana kalau kita berenam bekerja sama
+Dialogue: 10,0:03:54.97,0:03:58.38,dialog,,0,0,0,,dan soal fotonya kita tentukan\Ndengan undian?
+Dialogue: 10,0:03:58.38,0:03:59.27,dialog,,0,0,0,,Kamu benar.
+Dialogue: 10,0:03:59.27,0:04:00.03,dialog,,0,0,0,,Efisien.
+Dialogue: 10,0:04:00.03,0:04:00.95,dialog,,0,0,0,,"Untuk hari ini saja."
+Dialogue: 10,0:04:00.95,0:04:01.77,dialog,,0,0,0,,Saja!
+Dialogue: 10,0:04:01.77,0:04:05.52,dialog,,0,0,0,,Ayo ayo, Gorira!
+Dialogue: 10,0:04:05.52,0:04:09.53,dialog,,0,0,0,,Aliansi Gorira!
+Dialogue: 10,0:04:09.53,0:04:12.41,dialog,,0,0,0,,Ekstremis sekali mereka.
+Dialogue: 10,0:04:12.41,0:04:13.70,dialog,,0,0,0,,Di kerumunan juga...
+Dialogue: 10,0:04:13.70,0:04:17.07,dialog,,0,0,0,,Shizuka, bagaimana kalau kamu\Nmenyemangati kami saja?
+Dialogue: 10,0:04:17.07,0:04:21.56,dialog,,0,0,0,,Memang, aku khawatir dia akan terjebak\Ndi tengah keramaian karena tinggi badannya.
+Dialogue: 10,0:04:21.56,0:04:22.93,dialog,,0,0,0,,"Baiklah."
+Dialogue: 10,0:04:22.93,0:04:24.33,dialog,,0,0,0,,Bagaimana denganmu, Kak Kusuri?
+Dialogue: 10,0:04:24.33,0:04:26.34,dialog,,0,0,0,,Tidak masalah!
+Dialogue: 10,0:04:30.33,0:04:32.61,dialog,,0,0,0,,Dengan begini, tidak akan ada masalah!
+Dialogue: 10,0:04:32.61,0:04:33.64,dialog,,0,0,0,,Iya!
+Dialogue: 10,0:04:34.34,0:04:37.85,dialog,,0,0,0,,Aku juga ingin kita\Nmemiliki spanduk seperti mereka.
+Dialogue: 10,0:04:38.84,0:04:40.60,dialog,,0,0,0,,Benar juga!
+Dialogue: 10,0:04:40.60,0:04:42.60,dialog,,0,0,0,,Dengan handuk, dan spidol permanen!
+Dialogue: 10,0:04:42.60,0:04:45.35,dialog,,0,0,0,,Kenapa kamu membawa benda-benda itu?
+Dialogue: 10,0:04:48.36,0:04:50.23,dialog,,0,0,0,,Bagaimana menurut kalian?
+Dialogue: 10,0:04:50.23,0:04:51.23,dialog,,0,0,0,,Keluarga!
+Dialogue: 10,0:04:51.23,0:04:51.98,dialog,,0,0,0,,Kita adalah...
+Dialogue: 10,0:04:51.98,0:04:53.26,dialog,,0,0,0,,Keluarga?!
+Dialogue: 10,0:04:53.26,0:04:54.74,dialog,,0,0,0,,Romantis sekali!
+Dialogue: 10,0:04:56.24,0:04:57.99,dialog,,0,0,0,,Keluarga Rentaro!
+Dialogue: 10,0:04:57.99,0:04:59.37,dialog,,0,0,0,,Ayo kita menangkan ini!
+Dialogue: 10,0:04:59.37,0:05:01.38,dialog,,0,0,0,,Baik!
+Dialogue: 10,0:05:12.00,0:05:13.03,dialog,,0,0,0,,Apa-apaan makhluk ini?!
+Dialogue: 10,0:05:13.03,0:05:13.68,dialog,,0,0,0,,Imut sekali!
+Dialogue: 10,0:05:13.68,0:05:15.26,dialog,,0,0,0,,Mau kumasukkan karung.
+Dialogue: 10,0:05:16.08,0:05:18.70,dialog,,0,0,0,,Sebelum kita mulai acaranya,
+Dialogue: 10,0:05:18.70,0:05:21.76,dialog,,0,0,0,,menggunakan kekerasan\Nke sesama peserta dilarang.
+Dialogue: 10,0:05:22.82,0:05:25.89,dialog,,0,0,0,,Berikut adalah tamu yang akan diminta\Nuntuk melempar buket bunga hari ini!
+Dialogue: 10,0:05:25.89,0:05:28.14,dialog,,0,0,0,,Mantan juara nasional Jepang dalam tolak peluru.
+Dialogue: 10,0:05:28.14,0:05:30.64,dialog,,0,0,0,,Wanita yang memiliki kecepatan lempar\Nmelewati kecepatan suara!
+Dialogue: 10,0:05:30.64,0:05:33.69,dialog,,0,0,0,,Baba An!
+Dialogue: 10,0:05:34.65,0:05:35.98,dialog,,0,0,0,,Wakil Kepala Sekolah?!
+Dialogue: 10,0:05:35.98,0:05:38.63,dialog,,0,0,0,,Jadi beliau adalah\Nmantan atlet tolak peluru?!
+Dialogue: 10,0:05:38.63,0:05:40.49,dialog,,0,0,0,,Sepertinya dia mengikuti semua cabang.
+Dialogue: 10,0:05:40.49,0:05:42.29,dialog,,0,0,0,,Apa dia benar-benar manusia?
+Dialogue: 10,0:05:45.28,0:05:48.29,dialog,,0,0,0,,Nona Baba, tolong berikan\Nbeberapa kata sambutan.
+Dialogue: 10,0:05:48.29,0:05:52.57,dialog,,0,0,0,,Semoga buketnya menembus atmosfer,\Nsehingga tidak ada seorang pun yang bahagia.
+Dialogue: 10,0:05:52.57,0:05:54.79,dialog,,0,0,0,,Itu bukan sambutan\Ndari pelempar buket bunga!
+Dialogue: 10,0:05:54.79,0:05:56.67,dialog,,0,0,0,,Baiklah, mari kita mulai!
+Dialogue: 10,0:05:56.67,0:05:57.72,dialog,,0,0,0,,Tiga!
+Dialogue: 10,0:05:57.72,0:05:58.49,dialog,,0,0,0,,Dua!
+Dialogue: 10,0:05:58.49,0:06:02.85,dialog,,0,0,0,,Cepat beri upahku supaya bisa\Nsegera pergi ke kabaret cowok!
+Dialogue: 10,0:06:02.85,0:06:03.69,dialog,,0,0,0,,Sebelah sana!
+Dialogue: 10,0:06:03.69,0:06:04.60,dialog,,0,0,0,,Lari!
+Dialogue: 10,0:06:05.35,0:06:06.38,dialog,,0,0,0,,Rentaro!
+Dialogue: 10,0:06:06.38,0:06:07.10,dialog,,0,0,0,,Iya!
+Dialogue: 10,0:06:07.10,0:06:08.85,dialog,,0,0,0,,Buketnya terbang cukup tinggi!
+Dialogue: 10,0:06:12.51,0:06:15.36,dialog,,0,0,0,,Bukankah kekerasan dilarang?
+Dialogue: 10,0:06:15.36,0:06:18.37,dialog,,0,0,0,,Ini bukan kekerasan kepada sesama peserta!
+Dialogue: 10,0:06:18.37,0:06:21.23,dialog,,0,0,0,,Ini adalah latihan bersama
+Dialogue: 10,0:06:21.23,0:06:22.99,dialog,,0,0,0,,bagi Aliansi Gorira!
+Dialogue: 10,0:06:22.99,0:06:23.75,dialog,,0,0,0,,Apa?!
+Dialogue: 10,0:06:24.58,0:06:25.44,dialog,,0,0,0,,Eh?!
+Dialogue: 10,0:06:25.44,0:06:27.58,dialog,,0,0,0,,Ini tidak melanggar peraturan!
+Dialogue: 10,0:06:28.41,0:06:30.08,dialog,,0,0,0,,Benar, bukan?
+Dialogue: 10,0:06:30.08,0:06:31.09,dialog,,0,0,0,,Iya!
+Dialogue: 10,0:06:32.44,0:06:35.84,dialog,,0,0,0,,Jangan salahkan aku jika kalian kena!
+Dialogue: 10,0:06:35.84,0:06:37.44,dialog,,0,0,0,,Hakari!
+Dialogue: 10,0:06:39.36,0:06:40.47,dialog,,0,0,0,,Karane!
+Dialogue: 10,0:06:40.47,0:06:44.43,dialog,,0,0,0,,Kamu pikir aku akan menerima\Nlogika tidak masuk akal itu?
+Dialogue: 10,0:06:46.35,0:06:50.10,dialog,,0,0,0,,Kalau begitu, mulai sekarang\Naku juga anggota Aliansi Gorira!
+Dialogue: 10,0:06:50.10,0:06:52.10,dialog,,0,0,0,,Keren sekali!
+Dialogue: 10,0:06:52.10,0:06:53.35,dialog,,0,0,0,,Rasakan ini!
+Dialogue: 10,0:06:53.35,0:06:56.25,dialog,,0,0,0,,Aku ladeni latihan atau apalah itu!
+Dialogue: 10,0:06:56.25,0:06:59.20,dialog,,0,0,0,,Kekuatan lenganmu ini seperti gorila saja!
+Dialogue: 10,0:06:59.20,0:07:01.24,dialog,,0,0,0,,Aku tak mau dibilang begitu olehmu!
+Dialogue: 10,0:07:01.24,0:07:04.90,dialog,,0,0,0,,Aku akan menahan gorila ini,\Nkalian pergi dapatkan buketnya!
+Dialogue: 10,0:07:04.90,0:07:05.87,dialog,,0,0,0,,Baiklah!
+Dialogue: 10,0:07:07.87,0:07:10.30,dialog,,0,0,0,,Lakukan sekarang!
+Dialogue: 10,0:07:11.12,0:07:15.13,dialog,,0,0,0,,Jurus andalan Aliansi Gorira: Badai Gorira!
+Dialogue: 10,0:07:18.82,0:07:21.14,dialog,,0,0,0,,Buket itu adalah milik kami!
+Dialogue: 10,0:07:21.14,0:07:22.18,dialog,,0,0,0,,Sial!
+Dialogue: 10,0:07:22.18,0:07:23.89,dialog,,0,0,0,,Buket itu akan...!
+Dialogue: 10,0:07:23.89,0:07:25.22,dialog,,0,0,0,,Lihat ke langit!
+Dialogue: 10,0:07:25.22,0:07:26.06,dialog,,0,0,0,,Itu burung!
+Dialogue: 10,0:07:26.06,0:07:27.13,dialog,,0,0,0,,Itu pesawat!
+Dialogue: 10,0:07:27.13,0:07:29.89,dialog,,0,0,0,,Bukan, itu adalah Shizuka!
+Dialogue: 10,0:07:29.89,0:07:33.65,dialog,,0,0,0,,Shizuka tadi berada di sebelah\Nregu penyemangat mereka,
+Dialogue: 10,0:07:33.65,0:07:36.90,dialog,,0,0,0,,di mana dorongan angin\Ndari serangan mereka lebih kuat!
+Dialogue: 10,0:07:36.90,0:07:39.86,dialog,,0,0,0,,Lalu tubuhnya yang ringan seperti kapas
+Dialogue: 10,0:07:39.86,0:07:43.53,dialog,,0,0,0,,dan angin yang mendorong handuknya\Nakan memberi efek paralayang!
+Dialogue: 10,0:07:44.87,0:07:48.04,dialog,,0,0,0,,Apakah dia peri taman bunga?!
+Dialogue: 10,0:07:49.06,0:07:51.24,dialog,,0,0,0,,"Sekarang waktunya untuk meraih kemenangan!"
+Dialogue: 10,0:07:51.24,0:07:52.54,dialog,,0,0,0,,Dia menangkapnya!
+Dialogue: 10,0:07:58.04,0:08:01.61,dialog,,0,0,0,,Paralayangnya berhenti\Nkarena dia melepaskan handuknya!
+Dialogue: 10,0:08:01.61,0:08:03.30,dialog,,0,0,0,,"Aku masih ingin hidup!"
+Dialogue: 10,0:08:03.30,0:08:04.44,dialog,,0,0,0,,Shizuka!
+Dialogue: 10,0:08:04.44,0:08:06.44,dialog,,0,0,0,,Kami akan menangkapmu!
+Dialogue: 10,0:08:06.44,0:08:08.39,dialog,,0,0,0,,Tempat jatuhnya di sebelah sana.
+Dialogue: 10,0:08:08.39,0:08:12.00,dialog,,0,0,0,,Jangan!\NKalian semua akan terluka jika mencoba
+Dialogue: 10,0:08:12.00,0:08:13.64,dialog,,0,0,0,,menangkap orang dari ketinggian itu!
+Dialogue: 10,0:08:13.64,0:08:15.27,dialog,,0,0,0,,Shizuka!
+Dialogue: 10,0:08:16.68,0:08:19.19,dialog,,0,0,0,,Kantong udara pemberian Dewa?!
+Dialogue: 10,0:08:19.19,0:08:24.03,dialog,,0,0,0,,Tidak!\NDia akan terjatuh karena reaksi pantulannya!
+Dialogue: 10,0:08:28.58,0:08:29.73,dialog,,0,0,0,,Aduh!
+Dialogue: 10,0:08:29.73,0:08:32.64,dialog,,0,0,0,,Syukurlah!\NAku tepat waktu.
+Dialogue: 10,0:08:32.64,0:08:34.37,dialog,,0,0,0,,"A-Abang!"
+Dialogue: 10,0:08:34.37,0:08:36.29,dialog,,0,0,0,,"Menikahlah denganku!"
+Dialogue: 10,0:08:36.29,0:08:40.11,dialog,,0,0,0,,Sialan!
+Dialogue: 10,0:08:40.11,0:08:41.18,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:08:41.18,0:08:42.42,dialog,,0,0,0,,Terima kasih.
+Dialogue: 10,0:08:43.11,0:08:45.55,dialog,,0,0,0,,Terima kasih sudah bertarung denganku.
+Dialogue: 10,0:08:46.84,0:08:49.06,dialog,,0,0,0,,Aku tertolong berkat dirimu.
+Dialogue: 10,0:08:49.06,0:08:52.94,dialog,,0,0,0,,Apakah ini persahabatan antara wanita?
+Dialogue: 10,0:08:52.94,0:08:56.31,dialog,,0,0,0,,Aku benar-benar tertolong.
+Dialogue: 10,0:08:56.31,0:08:59.31,dialog,,0,0,0,,Benar-benar bersyukur
+Dialogue: 10,0:08:59.99,0:09:01.75,dialog,,0,0,0,,aku tidak ada di sana tadi.
+Dialogue: 10,0:09:04.32,0:09:06.70,dialog,,0,0,0,,Keluarga Rentaro adalah...
+Dialogue: 10,0:09:06.70,0:09:08.20,dialog,,0,0,0,,Pemenangnya!
+Dialogue: 10,0:09:08.20,0:09:08.85,dialog,,0,0,0,,Iya!
+Dialogue: 10,0:09:08.85,0:09:10.33,dialog,,0,0,0,,"Kami tertawa dengan keras!"
+Dialogue: 10,0:09:10.33,0:09:15.22,dialog,,0,0,0,,Mari kita tentukan siapa\Nyang akan foto bersama Rentaro.
+Dialogue: 10,0:09:15.22,0:09:19.22,dialog,,0,0,0,,Kebetulan, aku membawa undian supaya kita\Nbisa bermain permainan jujur atau tantangan.
+Dialogue: 10,0:09:19.22,0:09:22.34,dialog,,0,0,0,,Kenapa kamu membawa itu?\NDasar pink mesum.
+Dialogue: 10,0:09:22.34,0:09:26.71,dialog,,0,0,0,,Siapa pun yang mendapatkan sumpit\Ndengan warna merah adalah pemenangnya.
+Dialogue: 10,0:09:26.71,0:09:30.22,dialog,,0,0,0,,Semuanya berjalan sesuai rencana.
+Dialogue: 10,0:09:30.22,0:09:32.20,dialog,,0,0,0,,Aku sudah tahu betapa kerasnya acara ini,
+Dialogue: 10,0:09:32.20,0:09:36.23,dialog,,0,0,0,,dan aku tidak mungkin menang\Ntanpa bantuan semuanya.
+Dialogue: 10,0:09:36.23,0:09:40.11,dialog,,0,0,0,,Dan penentuan dari undian\Nyang kusarankan sebelum acara ini
+Dialogue: 10,0:09:40.11,0:09:41.81,dialog,,0,0,0,,adalah siasat terbaikku!
+Dialogue: 10,0:09:41.81,0:09:47.32,dialog,,0,0,0,,Undian yang tepat sudah ditandai\Ndengan sayatan kecil.
+Dialogue: 10,0:09:47.32,0:09:49.33,dialog,,0,0,0,,Ini keuntungan sumpit sekali pakai!
+Dialogue: 10,0:09:49.33,0:09:55.28,dialog,,0,0,0,,Tentu saja, kalau aku yang menarik duluan\Ndan mendapatkannya akan membuat mereka curiga.
+Dialogue: 10,0:09:55.28,0:10:01.00,dialog,,0,0,0,,Oleh karena itu, aku harus membuat salah satu\Ndari mereka menariknya duluan, kemudian diriku.
+Dialogue: 10,0:10:01.00,0:10:03.11,dialog,,0,0,0,,Dan orang itu adalah...
+Dialogue: 10,0:10:03.11,0:10:05.51,dialog,,0,0,0,,Kamu, Nano!
+Dialogue: 10,0:10:06.11,0:10:07.96,dialog,,0,0,0,,Nano yang mengutamakan efisiensi
+Dialogue: 10,0:10:07.96,0:10:11.09,dialog,,0,0,0,,selalu memilih barang\Nyang ada di dekatnya tanpa ragu!
+Dialogue: 10,0:10:11.09,0:10:15.36,dialog,,0,0,0,,Dengan mengacak sumpit yang tepat\Nsejauh mungkin darinya
+Dialogue: 10,0:10:15.36,0:10:17.98,dialog,,0,0,0,,dia pasti tidak akan mengambilnya!
+Dialogue: 10,0:10:17.98,0:10:19.95,dialog,,0,0,0,,Maafkan aku, semuanya.
+Dialogue: 10,0:10:19.95,0:10:24.44,dialog,,0,0,0,,Tetapi hari ini, aku harus membuat impianku\Nmenjadi kenyataan.
+Dialogue: 10,0:10:24.52,0:10:27.65,dialog,,0,0,0,,Mari kita mulai dari Nano.
+Dialogue: 10,0:10:27.65,0:10:30.15,dialog,,0,0,0,,Mengambilnya secara bersamaan lebih efisien.
+Dialogue: 10,0:10:31.41,0:10:33.91,dialog,,0,0,0,,Perhitunganku salah besar!
+Dialogue: 10,0:10:33.91,0:10:39.17,dialog,,0,0,0,,Apakah efisiensi Nano\Nmengalahkan perhitunganku?!
+Dialogue: 10,0:10:39.17,0:10:42.12,dialog,,0,0,0,,Dia sudah bukan manusia!
+Dialogue: 10,0:10:42.12,0:10:43.80,dialog,,0,0,0,,- "Inilah kehidupan."\N- Tidak mungkin!
+Dialogue: 10,0:10:43.80,0:10:45.17,dialog,,0,0,0,,Tunggu!
+Dialogue: 10,0:10:47.61,0:10:49.69,dialog,,0,0,0,,Berhasil!
+Dialogue: 10,0:10:49.69,0:10:52.43,dialog,,0,0,0,,Terbalik.\NMuka palsu dan isi hatimu tertukar.
+Dialogue: 10,0:10:52.43,0:10:55.08,dialog,,0,0,0,,Berhasil!
+Dialogue: 10,0:10:55.08,0:10:57.68,dialog,,0,0,0,,Impianku akan menjadi kenyataan!
+Dialogue: 10,0:10:59.38,0:11:05.19,dialog,,0,0,0,,Kusuri ingin berfoto dengan Rentaro\Nmengenakan gaun pengantin yang berbunga!
+Dialogue: 10,0:11:05.19,0:11:08.85,dialog,,0,0,0,,Jangan khawatir, akan ada kesempatan lain.
+Dialogue: 10,0:11:08.85,0:11:10.74,dialog,,0,0,0,,Ayo kembali lagi ke sini bulan depan.
+Dialogue: 10,0:11:10.74,0:11:11.95,dialog,,0,0,0,,Tidak mau!
+Dialogue: 10,0:11:11.95,0:11:14.46,dialog,,0,0,0,,Aku tidak akan pulang sampai\Naku foto dengan gaun pengantin!
+Dialogue: 10,0:11:14.46,0:11:16.70,dialog,,0,0,0,,Tentu saja...
+Dialogue: 10,0:11:16.70,0:11:21.71,dialog,,0,0,0,,Ada orang yang lebih pantas\Nmendapatkan ini daripada aku.
+Dialogue: 10,0:11:22.22,0:11:25.03,dialog,,0,0,0,,Dengan begitu, ini akan menjadi
+Dialogue: 10,0:11:25.03,0:11:28.88,dialog,,0,0,0,,kenangan yang sangat berharga baginya\Ndan juga Rentaro.
+Dialogue: 10,0:11:29.97,0:11:35.35,dialog,,0,0,0,,Kak Kusuri, jika kamu begitu menginginkannya,\Naku bisa menyerahkannya padamu.
+Dialogue: 10,0:11:35.35,0:11:36.10,dialog,,0,0,0,,Eh?!
+Dialogue: 10,0:11:36.10,0:11:39.97,dialog,,0,0,0,,Tunggu dulu,\Napa kamu sedang sakit, Hakari?!
+Dialogue: 10,0:11:41.22,0:11:45.35,dialog,,0,0,0,,Terima kasih, Hakari!\NKusuri menyayangimu!
+Dialogue: 10,0:11:53.83,0:11:56.66,dialog,,0,0,0,,Tetapi, tidak apa-apa.
+Dialogue: 10,0:11:56.66,0:11:57.49,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:11:57.49,0:11:58.99,dialog,,0,0,0,,Kenapa?
+Dialogue: 10,0:11:58.99,0:11:59.78,dialog,,0,0,0,,Tidak perlu sungkan.
+Dialogue: 10,0:11:59.78,0:12:02.52,dialog,,0,0,0,,Bukan seperti itu.
+Dialogue: 10,0:12:02.52,0:12:06.63,dialog,,0,0,0,,Kusuri juga menyayangi Rentaro dan Hakari.
+Dialogue: 10,0:12:06.63,0:12:11.01,dialog,,0,0,0,,Kalau Kusuri melihat dua orang\Nyang dia sayangi foto bersama,
+Dialogue: 10,0:12:11.01,0:12:13.14,dialog,,0,0,0,,itu akan membuat Kusuri senang!
+Dialogue: 10,0:12:13.14,0:12:16.89,dialog,,0,0,0,,Maaf, karena Kusuri sudah egois.
+Dialogue: 10,0:12:18.29,0:12:22.32,dialog,,0,0,0,,Ayo, cepat kita ambil fotonya.
+Dialogue: 10,0:12:22.89,0:12:26.85,dialog,,0,0,0,,Maukah kalian berfoto bersama?
+Dialogue: 10,0:12:26.85,0:12:30.19,dialog,,0,0,0,,Kita bisa mengambil foto bersama\Nkapan saja, 'kan?
+Dialogue: 10,0:12:30.19,0:12:33.92,dialog,,0,0,0,,Tidak!\NAku mau kita berfoto bersama!
+Dialogue: 10,0:12:34.90,0:12:37.07,dialog,,0,0,0,,Kalau begitu, saya akan memotretnya!
+Dialogue: 10,0:12:37.07,0:12:40.18,dialog,,0,0,0,,Semuanya, tersenyumlah!
+Dialogue: 10,0:12:40.18,0:12:43.70,dialog,,0,0,0,,Tiga, dua, satu...
+Dialogue: 10,0:12:51.33,0:12:54.13,dialog,,0,0,0,,Kusuri tidak sabar melihat fotonya!
+Dialogue: 10,0:12:54.13,0:12:56.97,dialog,,0,0,0,,Mereka bilang fotonya akan segera dicetak.
+Dialogue: 10,0:12:57.91,0:13:00.70,dialog,,0,0,0,,Terima kasih, Rentaro.
+Dialogue: 10,0:13:00.70,0:13:01.76,dialog,,0,0,0,,Iya?
+Dialogue: 10,0:13:01.76,0:13:04.54,dialog,,0,0,0,,Sudah menjadi impianku sejak dulu
+Dialogue: 10,0:13:04.54,0:13:09.78,dialog,,0,0,0,,untuk foto bersama orang yang aku cintai\Nsambil mengenakan gaun pengantin ini.
+Dialogue: 10,0:13:09.78,0:13:16.61,dialog,,0,0,0,,Sejak aku bertemu Rentaro hingga hari ini,\Naku merasa sangat bahagia,
+Dialogue: 10,0:13:16.61,0:13:19.78,dialog,,0,0,0,,seperti di dalam mimpi saja.
+Dialogue: 10,0:13:19.78,0:13:22.98,dialog,,0,0,0,,Seharusnya aku yang mengatakan itu.
+Dialogue: 10,0:13:22.98,0:13:25.51,dialog,,0,0,0,,Terima kasih atas semuanya, Hakari!
+Dialogue: 10,0:13:25.51,0:13:30.24,dialog,,0,0,0,,Apa boleh aku meminta satu permintaan lagi?
+Dialogue: 10,0:13:30.24,0:13:32.69,dialog,,0,0,0,,Satu?\NJangan sungkan begitu!
+Dialogue: 10,0:13:32.69,0:13:36.34,dialog,,0,0,0,,Aku akan mendengarkan\Nsebanyak apa pun permintaanmu!
+Dialogue: 10,0:13:38.44,0:13:40.01,dialog,,0,0,0,,Rentaro...
+Dialogue: 10,0:13:40.78,0:13:41.97,dialog,,0,0,0,,Maukah kamu...
+Dialogue: 10,0:13:44.68,0:13:46.98,dialog,,0,0,0,,putus denganku?
+Dialogue: 10,0:13:49.99,0:13:52.98,dialog,,0,0,0,,Apa yang terjadi, Hakari?
+Dialogue: 10,0:13:53.06,0:13:55.73,dialog,,0,0,0,,Maukah kamu putus denganku?
+Dialogue: 10,0:13:56.57,0:13:58.74,dialog,,0,0,0,,Yang lebih penting,\Naku harus menanyakan alasannya!
+Dialogue: 10,0:13:58.74,0:14:01.49,dialog,,0,0,0,,Aku harus berbicara serius kepadanya.
+Dialogue: 10,0:14:02.48,0:14:04.53,dialog,,0,0,0,,Di mana Hakari?
+Dialogue: 10,0:14:04.53,0:14:05.49,dialog,,0,0,0,,Iya?
+Dialogue: 10,0:14:05.49,0:14:08.50,dialog,,0,0,0,,Pacar Anda tadi bilang\Nada urusan penting yang mendadak,
+Dialogue: 10,0:14:08.50,0:14:11.30,dialog,,0,0,0,,jadi setelah mengambil fotonya,\Ndia pergi dijemput dengan mobil.
+Dialogue: 10,0:14:11.30,0:14:13.42,dialog,,0,0,0,,Mendadak? Buang air kecil?
+Dialogue: 10,0:14:13.42,0:14:15.12,dialog,,0,0,0,,Dia bukan kamu.
+Dialogue: 10,0:14:15.12,0:14:17.80,dialog,,0,0,0,,Semua orang buang air kecil,\Ntidak hanya Kusuri.
+Dialogue: 10,0:14:17.80,0:14:19.32,dialog,,0,0,0,,Apa yang ingin kamu katakan?
+Dialogue: 10,0:14:19.32,0:14:20.62,dialog,,0,0,0,,Apa ada sesuatu yang terjadi?
+Dialogue: 10,0:14:20.62,0:14:22.43,dialog,,0,0,0,,"Aku sangat cemas."
+Dialogue: 10,0:14:22.43,0:14:26.02,dialog,,0,0,0,,Tidak ada apa-apa,\Naku akan mencoba meneleponnya.
+Dialogue: 10,0:14:27.38,0:14:32.44,dialog,,0,0,0,,Sebaiknya tidak membuat mereka khawatir\Nketika aku belum mengetahui alasannya.
+Dialogue: 10,0:14:33.49,0:14:35.04,dialog,,0,0,0,,Dia tidak menjawab panggilanku.
+Dialogue: 10,0:14:35.04,0:14:38.57,dialog,,0,0,0,,Jika seperti ini,\Naku harus pergi ke alamat rumahnya
+Dialogue: 10,0:14:38.57,0:14:40.89,dialog,,0,0,0,,yang ditulis di bagian belakang amplop
+Dialogue: 10,0:14:40.89,0:14:44.04,dialog,,0,0,0,,berisi foto seksi yang dia kirim padaku\Nbelakangan ini.
+Dialogue: 10,0:14:48.16,0:14:49.58,dialog,,0,0,0,,Besar sekali.
+Dialogue: 10,0:14:49.58,0:14:52.46,dialog,,0,0,0,,Ada kolam dan air mancur?!
+Dialogue: 10,0:14:52.46,0:14:55.14,dialog,,0,0,0,,Rumah yang sangat megah.
+Dialogue: 10,0:14:56.34,0:14:58.18,dialog,,0,0,0,,Hakari!
+Dialogue: 10,0:14:58.18,0:15:01.22,dialog,,0,0,0,,Hei, Hakari!
+Dialogue: 10,0:15:01.91,0:15:05.44,dialog,,0,0,0,,Hakari! Hei!
+Dialogue: 10,0:15:06.22,0:15:07.61,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:15:07.61,0:15:08.50,dialog,,0,0,0,,Dia ingin aku jongkok?
+Dialogue: 10,0:15:08.50,0:15:09.72,dialog,,0,0,0,,Siapa di sana?!
+Dialogue: 10,0:15:14.76,0:15:16.98,dialog,,0,0,0,,Hanya perasaanku saja.
+Dialogue: 10,0:15:19.02,0:15:20.44,dialog,,0,0,0,,Apa itu?
+Dialogue: 10,0:15:20.44,0:15:22.79,dialog,,0,0,0,,Rumah ini ada satpam?
+Dialogue: 10,0:15:26.50,0:15:27.72,dialog,,0,0,0,,Halo?
+Dialogue: 10,0:15:27.72,0:15:28.75,dialog,,0,0,0,,Ini aku.
+Dialogue: 10,0:15:28.75,0:15:29.62,dialog,,0,0,0,,Hakari!
+Dialogue: 10,0:15:29.62,0:15:32.75,dialog,,0,0,0,,Aku tidak punya banyak waktu,\Njadi aku akan menjelaskannya dengan singkat.
+Dialogue: 10,0:15:32.75,0:15:35.60,dialog,,0,0,0,,Itu kan telepon rumah?
+Dialogue: 10,0:15:35.60,0:15:37.46,dialog,,0,0,0,,Ada apa dengan ponselnya?
+Dialogue: 10,0:15:37.46,0:15:42.47,dialog,,0,0,0,,Tidak mungkin aku akan menerima\Nputus tiba-tiba tanpa mengetahui alasannya!
+Dialogue: 10,0:15:42.47,0:15:44.16,dialog,,0,0,0,,Aku benar-benar serius mencintaimu!
+Dialogue: 10,0:15:44.16,0:15:48.89,dialog,,0,0,0,,Alasannya?\NAku sudah bosan denganmu.
+Dialogue: 10,0:15:48.89,0:15:54.02,dialog,,0,0,0,,Jadi menyerahlah dan terima\Ndengan lapang dada, Aijo.
+Dialogue: 10,0:15:56.40,0:15:57.97,dialog,,0,0,0,,Jangan bohong padaku.
+Dialogue: 10,0:15:57.97,0:15:59.90,dialog,,0,0,0,,Kebohongan seperti itu aku pun tahu.
+Dialogue: 10,0:15:59.90,0:16:02.65,dialog,,0,0,0,,Aku tidak akan pulang sampai\Nkamu memberi tahu alasan sebenarnya.
+Dialogue: 10,0:16:04.65,0:16:07.74,dialog,,0,0,0,,Ibuku mengetahui semuanya.
+Dialogue: 10,0:16:07.74,0:16:11.41,dialog,,0,0,0,,Tentang kita semua,\Ntentang hubungan kita.
+Dialogue: 10,0:16:11.41,0:16:15.42,dialog,,0,0,0,,Dia tahu kalau aku berpacaran\Ndengan mereka semua?
+Dialogue: 10,0:16:15.42,0:16:19.27,dialog,,0,0,0,,Aku memberi tahu soal Rentaro,\Nsoal ketulusanmu,
+Dialogue: 10,0:16:19.27,0:16:26.17,dialog,,0,0,0,,tentang mereka semua,\Ntentang kebahagiaanku saat bersama kalian.
+Dialogue: 10,0:16:26.17,0:16:31.06,dialog,,0,0,0,,Kemudian ponselku disita, dan Ibu langsung\Nmempersiapkan surat pindah sekolah.
+Dialogue: 10,0:16:31.06,0:16:33.19,dialog,,0,0,0,,Aku tidak tahu akan pergi ke mana nanti.
+Dialogue: 10,0:16:33.19,0:16:35.43,dialog,,0,0,0,,Itu berlebihan!
+Dialogue: 10,0:16:35.43,0:16:37.94,dialog,,0,0,0,,Seperti itulah Ibuku.
+Dialogue: 10,0:16:37.94,0:16:43.95,dialog,,0,0,0,,Dengan kekerasan bernama uang,\NIbu dapat melakukan apa pun yang dia inginkan.
+Dialogue: 10,0:16:43.95,0:16:49.44,dialog,,0,0,0,,Bahkan jika ada keajaiban kita bisa bertemu lagi,\NIbu akan memisahkan kita lagi.
+Dialogue: 10,0:16:49.44,0:16:54.76,dialog,,0,0,0,,Hari di mana kita bisa habiskan waktu bersama,\Ntidak akan pernah datang lagi.
+Dialogue: 10,0:16:54.76,0:16:56.66,dialog,,0,0,0,,Tidak akan pernah lagi!
+Dialogue: 10,0:16:56.66,0:16:58.40,dialog,,0,0,0,,Te-Tetapi!
+Dialogue: 10,0:16:58.40,0:17:02.67,dialog,,0,0,0,,Aku sudah memberitahumu\Nalasan sebenarnya, pulanglah...!
+Dialogue: 10,0:17:03.29,0:17:04.46,dialog,,0,0,0,,Hakari!
+Dialogue: 10,0:17:04.46,0:17:07.30,dialog,,0,0,0,,Jangan pernah muncul di depan Hakari lagi.
+Dialogue: 10,0:17:07.30,0:17:12.02,dialog,,0,0,0,,Aku bisa menghancurkan hama\Nyang masih duduk di bangku SMA kapan saja.
+Dialogue: 10,0:17:12.02,0:17:13.06,dialog,,0,0,0,,Suara ini...
+Dialogue: 10,0:17:13.06,0:17:15.55,dialog,,0,0,0,,Ibu Hakari...?!
+Dialogue: 10,0:17:15.55,0:17:18.27,dialog,,0,0,0,,Tolong izinkan saya berbicara dengan Anda!
+Dialogue: 10,0:17:18.27,0:17:19.81,dialog,,0,0,0,,Saya memohon dengan sangat!
+Dialogue: 10,0:17:20.05,0:17:21.08,dialog,,0,0,0,,Saya mohon!
+Dialogue: 10,0:17:21.08,0:17:22.44,dialog,,0,0,0,,- Hei, kamu!\N- Izinkan saya berbicara dengan Anda!
+Dialogue: 10,0:17:22.45,0:17:24.99,dialog,,0,0,0,,Berhenti membuat keributan di sini!
+Dialogue: 10,0:17:24.99,0:17:27.45,dialog,,0,0,0,,Tidak, saya hanya ingin berbicara\Ndengan pemilik rumah.
+Dialogue: 10,0:17:27.45,0:17:28.45,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:17:28.45,0:17:31.92,dialog,,0,0,0,,Kamu adalah Aijo Rentaro,\Nmantan Nona Hakari, ya?
+Dialogue: 10,0:17:31.92,0:17:34.64,dialog,,0,0,0,,Nyonya memerintahkan agar kamu\Ntidak masuk ke rumah ini!
+Dialogue: 10,0:17:34.64,0:17:36.69,dialog,,0,0,0,,Ini penting! Saya mohon!
+Dialogue: 10,0:17:36.69,0:17:38.29,dialog,,0,0,0,,Apa kamu ingin dilaporkan ke polisi?!
+Dialogue: 10,0:17:38.29,0:17:39.78,dialog,,0,0,0,,Menyerahlah!
+Dialogue: 10,0:17:39.78,0:17:43.11,dialog,,0,0,0,,Ada banyak hal di dunia ini\Nyang tidak bisa dilawan.
+Dialogue: 10,0:17:43.11,0:17:45.30,dialog,,0,0,0,,Terutama untuk anak kecil sepertimu.
+Dialogue: 10,0:17:49.19,0:17:53.73,dialog,,0,0,0,,Bukankah sudah kukatakan padamu?\NUntuk tidak berhubungan dengannya lagi.
+Dialogue: 10,0:17:53.73,0:17:57.73,dialog,,0,0,0,,Aku mohon! Maafkan aku!
+Dialogue: 10,0:17:57.73,0:18:00.34,dialog,,0,0,0,,Kalau kamu tidak bisa mematuhi Ibu,
+Dialogue: 10,0:18:00.34,0:18:06.36,dialog,,0,0,0,,Ibu akan membuatnya pergi ke tempat\Ndi mana kamu tidak akan pernah melihatnya lagi.
+Dialogue: 10,0:18:07.36,0:18:11.61,dialog,,0,0,0,,Aku mohon!\NAku tidak akan melanggar perintah Ibu lagi!
+Dialogue: 10,0:18:11.61,0:18:15.17,dialog,,0,0,0,,Tolong jangan melukai Rentaro!
+Dialogue: 10,0:18:15.17,0:18:18.04,dialog,,0,0,0,,Aku mohon!
+Dialogue: 10,0:18:18.04,0:18:20.96,dialog,,0,0,0,,Bagus, Hakari.\NIni untuk kebaikanmu sendiri.
+Dialogue: 10,0:18:20.96,0:18:25.46,dialog,,0,0,0,,Ibu peduli denganmu lebih dari apa pun.
+Dialogue: 10,0:18:25.46,0:18:28.25,dialog,,0,0,0,,Hakari sayangku.
+Dialogue: 10,0:18:28.25,0:18:31.23,dialog,,0,0,0,,Hakari, anak gadisku yang imut.
+Dialogue: 10,0:18:31.23,0:18:35.47,dialog,,0,0,0,,Aku tidak akan pernah memberikanmu pada belatung\Nyang akan membuatmu sengsara.
+Dialogue: 10,0:18:36.34,0:18:40.75,dialog,,0,0,0,,Akan kubasmi semua lalat yang berkerumun\Ndi sekitar bunga berhargaku.
+Dialogue: 10,0:18:44.55,0:18:48.96,dialog,,0,0,0,,Hari di mana kita bisa habiskan waktu bersama,\Ntidak akan pernah datang lagi.
+Dialogue: 10,0:18:48.96,0:18:53.76,dialog,,0,0,0,,Aku bisa menghancurkan hama\Nyang masih duduk di bangku SMA kapan saja.
+Dialogue: 10,0:18:53.76,0:18:57.23,dialog,,0,0,0,,Ada banyak hal di dunia ini\Nyang tidak bisa dilawan.
+Dialogue: 10,0:18:57.23,0:18:59.50,dialog,,0,0,0,,Terutama untuk anak kecil sepertimu.
+Dialogue: 10,0:19:06.13,0:19:11.04,dialog,,0,0,0,,Aku lemah, tidak pintar, dan\Ntidak memiliki uang atau kekuasaan!
+Dialogue: 10,0:19:11.04,0:19:13.17,dialog,,0,0,0,,Aku hanyalah bocah ingusan!
+Dialogue: 10,0:19:13.17,0:19:17.03,dialog,,0,0,0,,Cinta, kebahagiaan?\NSemuanya hanyalah omong kosong belaka!
+Dialogue: 10,0:19:17.03,0:19:20.98,dialog,,0,0,0,,Apa memang tidak ada\Nyang bisa aku lakukan lagi?
+Dialogue: 10,0:19:41.59,0:19:44.62,dialog,,0,0,0,,Orang tua Hakari\Nmemaksanya untuk putus denganmu?!
+Dialogue: 10,0:19:44.62,0:19:46.73,dialog,,0,0,0,,Dan dia akan pindah sekolah besok?!
+Dialogue: 10,0:19:46.73,0:19:49.63,dialog,,0,0,0,,Kenapa dia tidak bilang apa pun soal ini?
+Dialogue: 10,0:19:49.63,0:19:52.12,dialog,,0,0,0,,"Orang dewasa selalu bermain kotor."
+Dialogue: 10,0:19:52.12,0:19:54.39,dialog,,0,0,0,,Secara logika,\Nmasalah ini tidak ada solusi.
+Dialogue: 10,0:19:54.39,0:19:57.92,dialog,,0,0,0,,Apa yang harus kita lakukan, Rentaro?
+Dialogue: 10,0:19:57.92,0:20:00.54,dialog,,0,0,0,,Aku akan menyusup ke dalam rumahnya,
+Dialogue: 10,0:20:00.54,0:20:02.39,dialog,,0,0,0,,dan menjemput Hakari!
+Dialogue: 10,0:20:02.39,0:20:06.48,dialog,,0,0,0,,Kusuri tahu!\NIni yang disebut dengan kawin lari, bukan?
+Dialogue: 10,0:20:06.48,0:20:08.77,dialog,,0,0,0,,"Dunia ini tidaklah semudah itu!"
+Dialogue: 10,0:20:08.77,0:20:11.28,dialog,,0,0,0,,Lawanmu adalah orang kaya!
+Dialogue: 10,0:20:11.28,0:20:14.26,dialog,,0,0,0,,Dia bisa menggunakan banyak cara\Nmencari kalian dengan uang!
+Dialogue: 10,0:20:14.26,0:20:16.90,dialog,,0,0,0,,Kemungkinan untuk berhasil, nol persen.
+Dialogue: 10,0:20:16.90,0:20:22.03,dialog,,0,0,0,,Iya, aku tidak tahu sampai kapan\Nkami bisa lari.
+Dialogue: 10,0:20:22.03,0:20:22.91,dialog,,0,0,0,,Tetapi...
+Dialogue: 10,0:20:22.91,0:20:27.19,dialog,,0,0,0,,Yang bisa aku lakukan sekarang\Nadalah berjuang sekuat tenagaku
+Dialogue: 10,0:20:27.19,0:20:29.76,dialog,,0,0,0,,untuk membuat Hakari bahagia
+Dialogue: 10,0:20:29.76,0:20:34.26,dialog,,0,0,0,,dengan mengerahkan semua yang kumiliki!
+Dialogue: 10,0:20:35.69,0:20:41.01,dialog,,0,0,0,,Setelah melihat wajahnya yang seperti itu,\Naku tak bisa membiarkannya!
+Dialogue: 10,0:20:41.01,0:20:45.49,dialog,,0,0,0,,Malam ini, aku berencana untuk pergi\Ndari kota ini dengan membawa Hakari.
+Dialogue: 10,0:20:45.49,0:20:51.03,dialog,,0,0,0,,Aku tidak tahu harus ke mana,\Natau berapa lama kami bisa lari.
+Dialogue: 10,0:20:51.03,0:20:54.26,dialog,,0,0,0,,Tetapi kami akan kembali suatu hari nanti.
+Dialogue: 10,0:20:54.26,0:20:56.55,dialog,,0,0,0,,Kembali kepada kalian semua!
+Dialogue: 10,0:20:56.55,0:20:58.03,dialog,,0,0,0,,Jadi...
+Dialogue: 10,0:20:58.03,0:21:00.37,dialog,,0,0,0,,Maukah kalian menunggu kami?
+Dialogue: 10,0:21:05.23,0:21:07.38,dialog,,0,0,0,,Kok, kamu bisa seenakmu sendiri?
+Dialogue: 10,0:21:08.40,0:21:10.45,dialog,,0,0,0,,Apa yang membuatmu berpikir,
+Dialogue: 10,0:21:10.45,0:21:15.65,dialog,,0,0,0,,kalau kami akan terus menunggu orang\Nyang tidak tahu kapan dia akan kembali?!
+Dialogue: 10,0:21:15.65,0:21:17.14,dialog,,0,0,0,,Mana mungkin bisa!
+Dialogue: 10,0:21:17.14,0:21:20.03,dialog,,0,0,0,,Tentu saja, inilah jawaban yang sewajarnya.
+Dialogue: 10,0:21:20.03,0:21:21.80,dialog,,0,0,0,,Karena itulah, aku akan ikut denganmu!
+Dialogue: 10,0:21:21.80,0:21:22.52,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:21:23.68,0:21:28.27,dialog,,0,0,0,,Aku akan ikut untuk menjemput si bodoh itu!
+Dialogue: 10,0:21:29.76,0:21:31.78,dialog,,0,0,0,,Karane juga ingin kawin lari?
+Dialogue: 10,0:21:31.78,0:21:32.56,dialog,,0,0,0,,Apa?!
+Dialogue: 10,0:21:32.56,0:21:34.28,dialog,,0,0,0,,Kusuri juga mau kawin lari!
+Dialogue: 10,0:21:34.28,0:21:38.33,dialog,,0,0,0,,Untuk meningkatkan tingkat keberhasilan\Nbahkan 0,01 persen saja,
+Dialogue: 10,0:21:38.33,0:21:40.66,dialog,,0,0,0,,lebih banyak orang yang membantu, lebih baik.
+Dialogue: 10,0:21:40.66,0:21:43.54,dialog,,0,0,0,,"Mari kita pergi, menuju pelarian cinta."
+Dialogue: 10,0:21:43.54,0:21:45.55,dialog,,0,0,0,,Tu-Tunggu dulu!
+Dialogue: 10,0:21:45.55,0:21:48.79,dialog,,0,0,0,,Ini bukanlah hal yang bisa\Nkalian putuskan seenaknya...!
+Dialogue: 10,0:21:53.05,0:21:56.56,dialog,,0,0,0,,Mereka juga sama sepertiku.
+Dialogue: 10,0:21:56.56,0:22:00.30,dialog,,0,0,0,,Mereka semua menyayangi Hakari.
+Dialogue: 10,0:22:00.30,0:22:03.06,dialog,,0,0,0,,Baiklah, ayo kita pergi!
+Dialogue: 10,0:22:06.64,0:22:08.52,dialog,,0,0,0,,Untuk menjemput Hakari!
+Dialogue: 10,0:22:27.97,0:22:32.35,dialog,,0,0,0,,Tak bisa diduga, tak bisa dipercaya♪
+Dialogue: 10,0:22:32.35,0:22:36.85,dialog,,0,0,0,,Di tempat berbeda, musim silih berganti♪
+Dialogue: 10,0:22:36.85,0:22:41.34,dialog,,0,0,0,,Kamu yang setia menjadi pusat dunia♪
+Dialogue: 10,0:22:41.34,0:22:47.85,dialog,,0,0,0,,Aku akan melukis warna yang takkan pudar♪
+Dialogue: 10,0:22:54.06,0:22:58.64,dialog,,0,0,0,,Kata-kata yang kau telan tengah tersesat♪
+Dialogue: 10,0:22:58.64,0:23:02.77,dialog,,0,0,0,,Pandanganmu yang terhuyung tengah mencari♪
+Dialogue: 10,0:23:02.77,0:23:07.44,dialog,,0,0,0,,Aku tetap bisa dengar meski saling memunggungi♪
+Dialogue: 10,0:23:07.44,0:23:10.24,dialog,,0,0,0,,Ritme yang sedang naik ini♪
+Dialogue: 10,0:23:10.24,0:23:11.79,dialog,,0,0,0,,Ah ah♪
+Dialogue: 10,0:23:11.79,0:23:16.28,dialog,,0,0,0,,Sembari merasakan hangat tubuhmu♪
+Dialogue: 10,0:23:16.28,0:23:20.51,dialog,,0,0,0,,Kuingin selalu memandang wajahmu dari samping♪
+Dialogue: 10,0:23:20.51,0:23:24.80,dialog,,0,0,0,,Tetap bersamamu meski dalam duka♪
+Dialogue: 10,0:23:24.80,0:23:32.34,dialog,,0,0,0,,Kuingin memastikan pertanda manis ini♪
+Dialogue: 10,0:00:35.69,0:00:38.94,dialog - atas,,0,0,0,,Jadi, ini taman bunga Rabuzono!
+Dialogue: 10,0:01:12.53,0:01:16.47,dialog - atas,,0,0,0,,Semua yang ingin bergabung silakan\Nberkumpul di lapangan tengah.
+Dialogue: 10,0:11:03.43,0:11:05.19,dialog - atas,,0,0,0,,Rengekan yang persis\Niklan layanan masyarakat!
+Dialogue: 10,0:11:23.81,0:11:27.08,dialog - atas,,0,0,0,,Aku ingin berfoto dengan Rentaro!
+Dialogue: 10,0:11:27.08,0:11:29.97,dialog - atas,,0,0,0,,Rentaro!
+Dialogue: 10,0:11:30.79,0:11:33.59,dialog - atas,,0,0,0,,Rentaro!
+Dialogue: 10,0:14:26.02,0:14:28.35,dialog - atas,,0,0,0,,Apa Karane tidak pernah buang air kecil?
+Dialogue: 10,0:14:28.35,0:14:30.65,dialog - atas,,0,0,0,,Kemungkinan dia bisa buang\Nair kecil adalah 99 persen.
+Dialogue: 10,0:14:30.65,0:14:32.43,dialog - atas,,0,0,0,,Terus sisa satu persennya ke mana?
+Dialogue: 10,0:14:32.43,0:14:35.04,dialog - atas,,0,0,0,,"Spesies bukan manusia?"
+Comment: 0,0:00:35.69,0:00:38.94,tanda,,0,0,0,,{\an2\fs100\bord7\blur0.5\c&H2B2B39&\3c&HFFFEFF&\pos(960,766)}Taman Bunga Rabuzono
+Comment: 0,0:01:20.36,0:01:22.98,tanda,,0,0,0,,{\an5\fs60\bord1\blur0.5\c&HD391EE&\pos(968.286,221.143)}Acara {\c&HB0E6F4&}Utama {\c&HF2F7B4&}Taman Rabuzono, {\c&HB397E4&}Melempar Buket Bunga
+Comment: 0,0:03:23.98,0:03:26.23,tanda,,0,0,0,,{\an5\fs60\bord1\blur0.5\c&HD391EE&\move(996.286,99.143,996.286,137.143,15,2226)}Acara {\c&HB0E6F4&}Utama {\c&HF2F7B4&}Taman Rabuzono, {\c&HB397E4&}Melempar Buket Bunga
+Comment: 0,0:04:05.52,0:04:09.53,tanda,,0,0,0,,{\an8\blur0.5\fs100\bord5\c&HFFFEFF&\3c&H64D6F1&}Gorira
+Comment: 0,0:04:34.34,0:04:37.85,tanda,,0,0,0,,{\an8\blur0.5\fs100\bord5\c&HFFFEFF&\3c&H64D6F1&}Gorira
+Comment: 0,0:04:48.36,0:04:50.23,tanda,,0,0,0,,{\an5\blur0.5\fs100\c&H2B2B32&\pos(960,638)}Keluarga Rentaro
+Comment: 0,0:05:06.62,0:05:08.24,tanda,,0,0,0,,{\an5\blur0.5\fs100\c&H2B2B32&\frz13.8\move(874,272,786,270,20,1605)}Keluarga Rentaro
+Comment: 0,0:15:24.92,0:15:26.50,tanda,,0,0,0,,{\fad(150,0)\an5\fs40\fax-0.4\blur0.5\c&HEAEDE9&\b0\frz353.3\pos(1164,371.334)}Nomor tidak dikenal

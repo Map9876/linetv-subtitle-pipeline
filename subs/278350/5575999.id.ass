@@ -1,0 +1,372 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0,0,0,1
+Style: judul,Noto Sans,60,&H007938E4,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,0,0,0,1
+Style: judul ep1,Noto Sans,70,&H000F0500,&H000000FF,&H00FAF9F1,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,0,0,0,1
+Style: judul ep2,Noto Sans,70,&H00FFFFFF,&H000000FF,&H001E7683,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0,0,0,1
+Style: Copy of dialog,Noto Sans,70,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,4,3,0,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:05:54.84,0:06:00.10,tanda,,0,0,0,,{\an4\fs70\blur0\bord3\c&H172434&\3c&H94B2D9&\pos(1170,164)}Guru UKS Sedang Perjalanan Dinas
+Dialogue: 0,0:08:09.63,0:08:13.43,tanda,,0,0,0,,{\fad(300,0)\an5\fs90\bord5\blur\c&H202049&\3c&H1B28DF&\pos(268,188)}Ketapel Karane
+Dialogue: 0,0:08:11.65,0:08:13.43,tanda,,0,0,0,,{\fad(300,0)\an5\fs90\bord5\blur\c&H202049&\3c&H1B28DF&\pos(1304,40)}Peluru Bintang Hakari
+Dialogue: 0,0:10:24.39,0:10:26.39,tanda,,0,0,0,,{\an5\fax-0.4\fs90\blur0\c&H1A1F32&\frz21\pos(1146,196.333)}\h\hLaboratorium Kimia\h\h
+Dialogue: 0,0:13:52.97,0:13:57.48,tanda,,0,0,0,,{\an1\fs80\blur0\pos(174,834)}Zombi Kecupan, Nano muncul!
+Dialogue: 0,0:13:57.48,0:13:58.49,tanda,,0,0,0,,{\an1\fs80\blur0\pos(174,834)}Nano kembali normal!
+Dialogue: 0,0:19:28.02,0:19:30.53,tanda,,0,0,0,,{\an5\fax-0.33\fs70\blur0\c&H232E4C&\frz17.78\pos(993.334,282)}\h\hRuang UKS\h\h
+Dialogue: 0,0:22:05.92,0:22:09.94,tanda,,0,0,0,,{\fad(600,0)\fs150\bord4\an5\blur0\3c&H924EEC&\pos(960,596)}Selamat!
+Dialogue: 10,0:00:03.62,0:00:05.49,dialog,,0,0,0,,Selamat datang di ekskul kimia!
+Dialogue: 10,0:00:05.49,0:00:09.99,dialog,,0,0,0,,Dia adalah jodoh berikutnya untuk Rentaro.
+Dialogue: 10,0:00:10.73,0:00:14.25,dialog,,0,0,0,,Tubuhnya dapat mengecil\Nmaupun menjadi besar.
+Dialogue: 10,0:00:14.25,0:00:19.25,dialog,,0,0,0,,Dia adalah Yakuzen Kusuri, ketua ekskul kimia\Nyang menyukai obat-obatan.
+Dialogue: 10,0:00:19.95,0:00:24.13,dialog,,0,0,0,,Namun, obat yang disiapkan Kusuri\Nuntuk Rentaro,
+Dialogue: 10,0:00:24.13,0:00:28.77,dialog,,0,0,0,,yaitu "obat yang membuatmu ingin\Nmencium orang yang dicintai",
+Dialogue: 10,0:00:28.77,0:00:32.01,dialog,,0,0,0,,secara keliru diminum oleh Hakari, Karane,
+Dialogue: 10,0:00:32.01,0:00:36.27,dialog,,0,0,0,,Shizuka, dan Nano.
+Dialogue: 10,0:00:37.77,0:00:39.11,dialog,,0,0,0,,Cium...
+Dialogue: 10,0:00:39.83,0:00:41.03,dialog,,0,0,0,,Cium...
+Dialogue: 10,0:00:41.03,0:00:44.03,dialog,,0,0,0,,Mereka pun berubah menjadi\Nzombi kecupan!
+Dialogue: 10,0:00:45.23,0:00:50.90,dialog,,0,0,0,,Jika mereka tidak segera minum obat penetral\Nsebelum obatnya menyebar ke seluruh tubuh,
+Dialogue: 10,0:00:50.90,0:00:52.92,dialog,,0,0,0,,mereka akan seperti itu selamanya!
+Dialogue: 10,0:00:52.92,0:00:54.87,dialog,,0,0,0,,Mengirim kepribadian mereka ke surga?!
+Dialogue: 10,0:00:54.87,0:00:56.29,dialog,,0,0,0,,Cium!
+Dialogue: 10,0:00:58.29,0:01:00.79,dialog,,0,0,0,,Resident Evil: Edisi Ciuman
+Dialogue: 10,0:01:01.96,0:01:06.00,dialog,,0,0,0,,yang dibintangi Rentaro dan\Npara pacarnya telah dimulai!
+Dialogue: 10,0:01:06.05,0:01:08.05,dialog,,0,0,0,,Lari, Rentaro!
+Dialogue: 10,0:01:08.05,0:01:09.14,dialog,,0,0,0,,Tapi...!
+Dialogue: 10,0:01:09.14,0:01:10.68,dialog,,0,0,0,,Ayo cepat!
+Dialogue: 10,0:01:18.22,0:01:22.15,dialog,,0,0,0,,Kusuri tidak bisa membuat obat penetral\Nuntuk empat orang di sini!
+Dialogue: 10,0:01:22.15,0:01:27.89,dialog,,0,0,0,,Dengan kata lain, kita harus kabur dari mereka\Ndan pergi ke laboratorium kimia!
+Dialogue: 10,0:01:27.89,0:01:29.15,dialog,,0,0,0,,Baiklah!
+Dialogue: 10,0:01:29.15,0:01:30.63,dialog,,0,0,0,,Ayo kita bergegas!
+Dialogue: 10,0:01:30.63,0:01:34.50,dialog,,0,0,0,,Aku pasti akan menyelamatkan kalian semua!
+Dialogue: 10,0:01:38.50,0:01:40.00,dialog,,0,0,0,,Cium...
+Dialogue: 10,0:01:40.00,0:01:46.14,dialog,,0,0,0,,Aku sayang, aku sangat suka, sangatlah cinta,\Ntak terhentikan♪
+Dialogue: 10,0:01:46.14,0:01:48.66,dialog,,0,0,0,,Perasaan egois ini♪
+Dialogue: 10,0:01:48.66,0:01:54.30,dialog,,0,0,0,,Di dunia ini, hanya kamu kekasih hatiku♪
+Dialogue: 10,0:01:54.30,0:01:55.99,dialog,,0,0,0,,(Serius! Cenut!)\NAku sangat cinta♪
+Dialogue: 10,0:02:05.98,0:02:10.71,dialog,,0,0,0,,Apa pun takdirnya,\Nmata kita sudah saling merasakan♪
+Dialogue: 10,0:02:10.71,0:02:14.10,dialog,,0,0,0,,Gravitasi saling menarik satu sama lain\Nsudah sejak dahulu kala♪
+Dialogue: 10,0:02:14.10,0:02:16.32,dialog,,0,0,0,,Karena cintamu bagaikan cahaya mentari♪
+Dialogue: 10,0:02:16.32,0:02:18.99,dialog,,0,0,0,,Setiap kamu nekat melakukan sesuatu♪
+Dialogue: 10,0:02:18.99,0:02:21.55,dialog,,0,0,0,,Terlihat begitu manis♪
+Dialogue: 10,0:02:21.55,0:02:24.12,dialog,,0,0,0,,Aku bangga karena kamu menyukaiku♪
+Dialogue: 10,0:02:24.12,0:02:26.55,dialog,,0,0,0,,Hatiku menemukan penemuan baru♪
+Dialogue: 10,0:02:26.55,0:02:31.64,dialog,,0,0,0,,Kalau kamu memandang dengan begitu tulus♪
+Dialogue: 10,0:02:31.64,0:02:34.10,dialog,,0,0,0,,Aku tidak tahu harus berbuat apa♪
+Dialogue: 10,0:02:34.10,0:02:36.87,dialog,,0,0,0,,Rasanya kamu bisa melakukan apa saja♪
+Dialogue: 10,0:02:36.87,0:02:40.68,dialog,,0,0,0,,Apa saja untukmu, ya♪
+Dialogue: 10,0:02:40.68,0:02:46.18,dialog,,0,0,0,,Hai kekasih yang sangat amat kucintai♪
+Dialogue: 10,0:02:46.18,0:02:48.61,dialog,,0,0,0,,Kapasitas cintaku tak ada batasnya♪
+Dialogue: 10,0:02:48.61,0:02:51.14,dialog,,0,0,0,,Aku juga, lo♪
+Dialogue: 10,0:02:51.14,0:02:56.95,dialog,,0,0,0,,Makanya kan terus kunyatakan\Nbahwa aku sangat amat mencintaimu♪
+Dialogue: 10,0:02:56.95,0:03:00.55,dialog,,0,0,0,,Jadi cepat peluk dan cium aku♪
+Dialogue: 10,0:03:00.55,0:03:05.49,dialog,,0,0,0,,Mandikan aku dengan cintamu x100\Nbukan yang seperseratus♪
+Dialogue: 10,0:03:05.49,0:03:05.97,dialog,,0,0,0,,(Yang banyak♪)
+Dialogue: 10,0:03:05.97,0:03:07.41,dialog,,0,0,0,,Aku sayang kamu♪\N(Muah)
+Dialogue: 10,0:03:22.27,0:03:24.52,dialog,,0,0,0,,Ayo kita bergegas ke laboratorium kimia!
+Dialogue: 10,0:03:26.69,0:03:29.52,dialog,,0,0,0,,Mereka berhasil mendahului kita!
+Dialogue: 10,0:03:29.52,0:03:32.78,dialog,,0,0,0,,Obat yang bisa menghambat mereka...
+Dialogue: 10,0:03:32.78,0:03:35.20,dialog,,0,0,0,,Ini...!
+Dialogue: 10,0:03:35.20,0:03:38.71,dialog,,0,0,0,,Obat yang membuat kulit melepuh\Ndengan sakit yang luar biasa jika terkena.
+Dialogue: 10,0:03:38.71,0:03:39.95,dialog,,0,0,0,,Tidak boleh!
+Dialogue: 10,0:03:41.84,0:03:43.09,dialog,,0,0,0,,Kita lewat jalan memutar!
+Dialogue: 10,0:03:43.09,0:03:44.70,dialog,,0,0,0,,Baiklah!
+Dialogue: 10,0:03:47.06,0:03:48.09,dialog,,0,0,0,,Cium!
+Dialogue: 10,0:03:55.84,0:03:57.01,dialog,,0,0,0,,Cepat sekali!
+Dialogue: 10,0:03:57.01,0:04:00.70,dialog,,0,0,0,,Jadi ini kemampuan manusia\Nsaat batas akal sehatnya hilang?
+Dialogue: 10,0:04:00.70,0:04:03.04,dialog,,0,0,0,,Beraninya kalian berlari di koridor!
+Dialogue: 10,0:04:03.04,0:04:04.10,dialog,,0,0,0,,Wakil Kepala Sekolah?!
+Dialogue: 10,0:04:05.70,0:04:10.69,dialog,,0,0,0,,Rasakan ciumanku!
+Dialogue: 10,0:04:14.34,0:04:15.70,dialog,,0,0,0,,Wakil Kepala Sekolah!
+Dialogue: 10,0:04:15.70,0:04:17.17,dialog,,0,0,0,,Kusuri minta maaf!
+Dialogue: 10,0:04:17.17,0:04:21.95,dialog,,0,0,0,,Lumpur penuh dendam kesumat\Nyang butuh tiga jam untuk dibuat ini...
+Dialogue: 10,0:04:21.95,0:04:23.20,dialog,,0,0,0,,akan meleleh!
+Dialogue: 10,0:04:23.20,0:04:25.26,dialog,,0,0,0,,Teror yang mengintai\Ndari balik dinding lumpur?!
+Dialogue: 10,0:04:25.26,0:04:29.39,dialog,,0,0,0,,Kalau begini terus,\Nmanusia akan bisa melihat wajah asliku!
+Dialogue: 10,0:04:30.46,0:04:31.97,dialog,,0,0,0,,Obatnya tidak bekerja padanya...
+Dialogue: 10,0:04:31.97,0:04:35.84,dialog,,0,0,0,,Obat Kusuri bisa ditahan\Noleh bedak dandan?
+Dialogue: 10,0:04:35.84,0:04:36.37,dialog,,0,0,0,,Apa?!
+Dialogue: 10,0:04:36.37,0:04:38.14,dialog,,0,0,0,,Terkejutnya kok yang itu?!
+Dialogue: 10,0:04:39.63,0:04:42.45,dialog,,0,0,0,,Sudah sewajarnya sains\Ntidak mempan pada dedemit!
+Dialogue: 10,0:04:42.45,0:04:43.50,dialog,,0,0,0,,Ayo kita pergi!
+Dialogue: 10,0:04:43.50,0:04:46.42,dialog,,0,0,0,,Pelarutan kimianya kalah dengan dedemit...!
+Dialogue: 10,0:04:46.42,0:04:48.32,dialog,,0,0,0,,Permisi, mau lewat.
+Dialogue: 10,0:04:48.32,0:04:50.74,dialog,,0,0,0,,Cium, cium, cium, cium, cium.
+Dialogue: 10,0:04:50.74,0:04:51.65,dialog,,0,0,0,,Cium!
+Dialogue: 10,0:04:55.30,0:04:56.41,dialog,,0,0,0,,Mereka berpencar?!
+Dialogue: 10,0:04:56.41,0:05:00.15,dialog,,0,0,0,,Dengan kata lain,\Nmereka ingin mengepung kita!
+Dialogue: 10,0:05:01.41,0:05:06.75,dialog,,0,0,0,,Tunggu dulu, mereka mengejar\Nkarena ingin menciumku, 'kan?
+Dialogue: 10,0:05:06.75,0:05:09.77,dialog,,0,0,0,,Kak Kusuri, ayo kita berpencar di sini!
+Dialogue: 10,0:05:09.77,0:05:11.92,dialog,,0,0,0,,Baiklah!
+Dialogue: 10,0:05:18.34,0:05:20.93,dialog,,0,0,0,,Sudah kuduga, dia hanya mengejarku!
+Dialogue: 10,0:05:20.93,0:05:23.96,dialog,,0,0,0,,Lari Shizuka tidak secepat yang lain.
+Dialogue: 10,0:05:23.96,0:05:28.02,dialog,,0,0,0,,Meski batasannya hilang,\Nkemampuan fisiknya masih sama.
+Dialogue: 10,0:05:28.02,0:05:31.06,dialog,,0,0,0,,Jika aku bisa kabur\Nsebelum mereka mengepungku...
+Dialogue: 10,0:05:31.73,0:05:33.06,dialog,,0,0,0,,"Cium!"
+Dialogue: 10,0:05:34.53,0:05:36.99,dialog,,0,0,0,,Shizuka!
+Dialogue: 10,0:05:38.42,0:05:40.26,dialog,,0,0,0,,Dahimu jadi merah!
+Dialogue: 10,0:05:40.26,0:05:41.99,dialog,,0,0,0,,Kita harus bergegas ke UKS sekarang juga!
+Dialogue: 10,0:05:41.99,0:05:42.62,dialog,,0,0,0,,"Cium!"
+Dialogue: 10,0:05:43.46,0:05:46.15,dialog,,0,0,0,,Kamu akan baik-baik saja, kok.
+Dialogue: 10,0:05:52.55,0:05:54.84,dialog,,0,0,0,,Kita harus segera mengobati.
+Dialogue: 10,0:05:56.26,0:05:57.89,dialog,,0,0,0,,Perjalanan dinas?!
+Dialogue: 10,0:05:57.89,0:06:00.10,dialog,,0,0,0,,Bodoh amat!\NIni adalah keadaan darurat!
+Dialogue: 10,0:06:05.47,0:06:08.35,dialog,,0,0,0,,Terima kasih sudah menaikkan rambut ponimu,
+Dialogue: 10,0:06:08.35,0:06:11.73,dialog,,0,0,0,,Aku juga sudah mengompresnya,\Njadi sudah tidak apa-apa.
+Dialogue: 10,0:06:11.73,0:06:14.08,dialog,,0,0,0,,Rasa sakit, pergilah!
+Dialogue: 10,0:06:14.08,0:06:15.24,dialog,,0,0,0,,"Cium!"
+Dialogue: 10,0:06:24.57,0:06:28.80,dialog,,0,0,0,,Benar juga, kita sedang ada\Ndi situasi Resident Evil!
+Dialogue: 10,0:06:28.80,0:06:30.58,dialog,,0,0,0,,Bagaimana bisa aku melupakan itu?!
+Dialogue: 10,0:06:31.64,0:06:33.38,dialog,,0,0,0,,Shizuka...
+Dialogue: 10,0:06:33.38,0:06:34.58,dialog,,0,0,0,,Cium.
+Dialogue: 10,0:06:43.35,0:06:46.08,dialog,,0,0,0,,Ciuman yang panjang...
+Dialogue: 10,0:06:47.14,0:06:48.94,dialog,,0,0,0,,Shizuka...!
+Dialogue: 10,0:07:06.36,0:07:13.38,dialog,,0,0,0,,Gawat, aku tidak bisa berpikir jernih...
+Dialogue: 10,0:07:16.63,0:07:18.00,dialog,,0,0,0,,Tidak!
+Dialogue: 10,0:07:18.00,0:07:21.14,dialog,,0,0,0,,Aku harus membuatmu kembali normal!
+Dialogue: 10,0:07:30.34,0:07:32.64,dialog,,0,0,0,,Maaf, ya, Shizuka.
+Dialogue: 10,0:07:32.64,0:07:35.18,dialog,,0,0,0,,Aku pasti akan membuatmu kembali normal!
+Dialogue: 10,0:07:36.35,0:07:39.11,dialog,,0,0,0,,Jadi, tunggulah di sana!
+Dialogue: 10,0:07:42.11,0:07:43.39,dialog,,0,0,0,,"Cium."
+Dialogue: 10,0:07:44.40,0:07:45.38,dialog,,0,0,0,,"Cium."
+Dialogue: 10,0:07:50.18,0:07:52.13,dialog,,0,0,0,,Cium!
+Dialogue: 10,0:07:53.19,0:07:55.54,dialog,,0,0,0,,Aku tidak bisa lewat sini!
+Dialogue: 10,0:07:55.54,0:07:59.54,dialog,,0,0,0,,Cium, cium, cium!
+Dialogue: 10,0:07:59.54,0:08:02.18,dialog,,0,0,0,,Cium!
+Dialogue: 10,0:08:09.63,0:08:11.65,dialog,,0,0,0,,Ketapel Karane!
+Dialogue: 10,0:08:11.65,0:08:13.43,dialog,,0,0,0,,Dan Peluru Bintang Hakari!
+Dialogue: 10,0:08:16.15,0:08:21.27,dialog,,0,0,0,,Ini bukan pertandingan gulat\Ntag tim profesional Jepang!
+Dialogue: 10,0:08:22.27,0:08:26.27,dialog,,0,0,0,,Hakari, Karane...
+Dialogue: 10,0:08:35.98,0:08:36.83,dialog,,0,0,0,,Cium.
+Dialogue: 10,0:08:37.61,0:08:38.57,dialog,,0,0,0,,Cium.
+Dialogue: 10,0:08:39.44,0:08:40.05,dialog,,0,0,0,,Cium.
+Dialogue: 10,0:08:41.12,0:08:41.97,dialog,,0,0,0,,Cium.
+Dialogue: 10,0:08:42.30,0:08:46.55,dialog,,0,0,0,,Gawat, aku tidak bisa berpikir jernih lagi.
+Dialogue: 10,0:08:47.35,0:08:52.63,dialog,,0,0,0,,Mereka lebih kuat dari Shizuka,\Naku tidak bisa lepas dari mereka.
+Dialogue: 10,0:08:52.63,0:08:53.90,dialog,,0,0,0,,Cium, cium!
+Dialogue: 10,0:08:53.90,0:08:55.21,dialog,,0,0,0,,Cium, cium, cium!
+Dialogue: 10,0:08:55.21,0:08:56.06,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:08:56.06,0:09:00.54,dialog,,0,0,0,,Cium, cium, cium, cium!
+Dialogue: 10,0:09:00.54,0:09:03.82,dialog,,0,0,0,,Mereka berdua berkelahi lagi...
+Dialogue: 10,0:09:03.82,0:09:06.65,dialog,,0,0,0,,Meski sudah menjadi zombi,\Nmereka masih sama, tidak berubah.
+Dialogue: 10,0:09:06.65,0:09:07.98,dialog,,0,0,0,,Ya ampun...
+Dialogue: 10,0:09:09.37,0:09:11.08,dialog,,0,0,0,,Meski sudah menjadi zombi?!
+Dialogue: 10,0:09:11.08,0:09:13.60,dialog,,0,0,0,,Mereka masih sama, tidak berubah?
+Dialogue: 10,0:09:15.53,0:09:16.58,dialog,,0,0,0,,Benar juga!
+Dialogue: 10,0:09:16.58,0:09:18.09,dialog,,0,0,0,,Cium, cium...
+Dialogue: 10,0:09:18.09,0:09:19.33,dialog,,0,0,0,,Cium, cium, cium!
+Dialogue: 10,0:09:19.33,0:09:22.37,dialog,,0,0,0,,- Cium!\N- Cium!
+Dialogue: 10,0:09:33.34,0:09:35.85,dialog,,0,0,0,,Cium, cium!
+Dialogue: 10,0:09:35.85,0:09:38.35,dialog,,0,0,0,,Cium, cium, cium!
+Dialogue: 10,0:09:42.10,0:09:44.36,dialog,,0,0,0,,Berhasil!
+Dialogue: 10,0:09:44.36,0:09:45.43,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:09:45.43,0:09:46.89,dialog,,0,0,0,,Yang mereka minum adalah
+Dialogue: 10,0:09:46.89,0:09:50.37,dialog,,0,0,0,,obat yang membuat\Ningin mencium orang yang dicintai.
+Dialogue: 10,0:09:51.03,0:09:55.75,dialog,,0,0,0,,Mereka berdua bertengkar setiap hari\Nkarena mereka sangat dekat!
+Dialogue: 10,0:09:55.75,0:09:57.87,dialog,,0,0,0,,Dengan kata lain,\Nmereka juga saling mencintai!
+Dialogue: 10,0:09:57.87,0:10:01.60,dialog,,0,0,0,,Kita sangat dekat sampai kita bisa\Nberciuman bertiga langsung.
+Dialogue: 10,0:10:01.60,0:10:04.62,dialog,,0,0,0,,Aku bisa percaya penuh pada mereka.
+Dialogue: 10,0:10:04.62,0:10:08.13,dialog,,0,0,0,,Rentaro salah mengartikan persahabatan\Nsebagai sesuatu yang lain.
+Dialogue: 10,0:10:09.20,0:10:14.89,dialog,,0,0,0,,Mereka memang zombi,\Nintensitas ciuman mereka makin meningkat!
+Dialogue: 10,0:10:14.89,0:10:17.75,dialog,,0,0,0,,Ini bukan waktunya\Nterkagum dengan mereka!
+Dialogue: 10,0:10:17.75,0:10:19.78,dialog,,0,0,0,,Aku harus segera pergi ke laboratorium kimia!
+Dialogue: 10,0:10:29.91,0:10:32.98,dialog,,0,0,0,,Untunglah aku bisa sampai duluan.
+Dialogue: 10,0:10:33.90,0:10:36.16,dialog,,0,0,0,,Apakah Kak Kusuri juga sudah sampai?
+Dialogue: 10,0:10:38.16,0:10:40.66,dialog,,0,0,0,,Kenapa Nano ada di laboratorium kimia?!
+Dialogue: 10,0:10:40.66,0:10:43.92,dialog,,0,0,0,,Gawat!\NTidak akan sempat untuk kabur!
+Dialogue: 10,0:10:46.68,0:10:47.67,dialog,,0,0,0,,Cium, cium!
+Dialogue: 10,0:10:51.18,0:10:52.70,dialog,,0,0,0,,Cium, cium...
+Dialogue: 10,0:10:56.28,0:10:58.18,dialog,,0,0,0,,Meski aku bisa bersembunyi sekarang,
+Dialogue: 10,0:10:58.18,0:11:01.19,dialog,,0,0,0,,cuma masalah waktu\Nsampai dia bisa menemukanku!
+Dialogue: 10,0:11:01.88,0:11:03.94,dialog,,0,0,0,,Tapi masih ada harapan!
+Dialogue: 10,0:11:03.94,0:11:06.47,dialog,,0,0,0,,Kita juga berpencar!
+Dialogue: 10,0:11:06.47,0:11:10.70,dialog,,0,0,0,,Jika Kak Kusuri bisa menggunakan kesempatan\Nini untuk masuk ke laboratorium kimia...
+Dialogue: 10,0:11:10.70,0:11:12.33,dialog,,0,0,0,,Kusuri...
+Dialogue: 10,0:11:12.33,0:11:13.95,dialog,,0,0,0,,tidak bisa bernapas.
+Dialogue: 10,0:11:13.95,0:11:16.45,dialog,,0,0,0,,Kak Kusuri?!
+Dialogue: 10,0:11:16.60,0:11:19.17,dialog,,0,0,0,,Harapannya pun hancur.
+Dialogue: 10,0:11:22.07,0:11:26.21,dialog,,0,0,0,,Kenapa kamu ada di sini?!
+Dialogue: 10,0:11:26.21,0:11:31.34,dialog,,0,0,0,,Kusuri bersembunyi di sini karena Nano\Nmenemukanku di laboratorium kimia!
+Dialogue: 10,0:11:31.34,0:11:37.66,dialog,,0,0,0,,Kemudian dia mulai berkeliling mencari Kusuri,\Njadi Kusuri tidak bisa keluar!
+Dialogue: 10,0:11:37.66,0:11:42.86,dialog,,0,0,0,,Tapi kenapa?\NTarget mereka adalah aku, bukan?
+Dialogue: 10,0:11:42.86,0:11:48.48,dialog,,0,0,0,,Mereka mungkin sadar\Nkalau Kusuri sedang menolongmu.
+Dialogue: 10,0:11:48.48,0:11:50.03,dialog,,0,0,0,,Begitu, ya?
+Dialogue: 10,0:11:50.03,0:11:52.49,dialog,,0,0,0,,Yang memerintahkan\Nuntuk mengepung juga Nano, sih.
+Dialogue: 10,0:11:52.49,0:11:57.21,dialog,,0,0,0,,Menjadi zombi tidak mengurangi kecerdasannya.
+Dialogue: 10,0:11:57.99,0:12:02.62,dialog,,0,0,0,,Jika terus seperti ini,\Ndia akan bisa menangkap kami berdua!
+Dialogue: 10,0:12:02.62,0:12:04.25,dialog,,0,0,0,,Bagaimana dengan ini...?
+Dialogue: 10,0:12:04.25,0:12:07.05,dialog,,0,0,0,,Rentaro keluar dan memancing Nano\Nuntuk menjauh dari sini,
+Dialogue: 10,0:12:07.05,0:12:11.13,dialog,,0,0,0,,lalu Kusuri masuk ke laboratorium\Nsaat Nano mengejarmu.
+Dialogue: 10,0:12:11.13,0:12:13.81,dialog,,0,0,0,,Aku juga punya ide yang sama.
+Dialogue: 10,0:12:13.81,0:12:17.09,dialog,,0,0,0,,Tapi, itu akan membuatnya curiga\Nkarena aku keluar setelah
+Dialogue: 10,0:12:17.09,0:12:18.39,dialog,,0,0,0,,susah payah sembunyi darinya.
+Dialogue: 10,0:12:18.39,0:12:21.64,dialog,,0,0,0,,Akan terlihat jelas kalau aku\Nkeluar untuk memancingnya,
+Dialogue: 10,0:12:21.64,0:12:26.29,dialog,,0,0,0,,dan saat dia menyadari kalau aku\Nmemancingnya untuk menjauh dari sini,
+Dialogue: 10,0:12:26.29,0:12:30.50,dialog,,0,0,0,,itu akan membuatnya mengerti\Nposisimu.
+Dialogue: 10,0:12:32.40,0:12:35.09,dialog,,0,0,0,,Sial!\NApa yang harus kita lakukan?
+Dialogue: 10,0:12:35.09,0:12:36.31,dialog,,0,0,0,,Apa yang harus kita lakukan?
+Dialogue: 10,0:12:36.31,0:12:39.66,dialog,,0,0,0,,Jika seperti ini, kita tidak akan bisa\Nmenghentikan penyebaran obatnya!
+Dialogue: 10,0:12:39.66,0:12:44.07,dialog,,0,0,0,,Padahal aku harus menyelamatkan mereka!
+Dialogue: 10,0:12:45.62,0:12:48.48,dialog,,0,0,0,,Pada akhirnya, terjadi lagi.
+Dialogue: 10,0:12:48.48,0:12:49.42,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:12:49.42,0:12:52.42,dialog,,0,0,0,,Kusuri selalu berakhir seperti ini...
+Dialogue: 10,0:12:52.42,0:12:59.18,dialog,,0,0,0,,Masalah selalu terjadi pada saat Kusuri\Nterlalu fokus pada obat-obatan.
+Dialogue: 10,0:12:59.78,0:13:04.43,dialog,,0,0,0,,Karena itulah anggota ekskul keluar.
+Dialogue: 10,0:13:08.23,0:13:09.61,dialog,,0,0,0,,Kak Kusuri...
+Dialogue: 10,0:13:09.61,0:13:12.45,dialog,,0,0,0,,Kusuri tidak masalah kalau orang\Nlain membenci Kusuri karena ini.
+Dialogue: 10,0:13:12.45,0:13:18.30,dialog,,0,0,0,,Tapi Kusuri tidak mau Rentaro\Nyang Kusuri cintai membenci Kusuri
+Dialogue: 10,0:13:18.30,0:13:20.45,dialog,,0,0,0,,karena masalah yang Kusuri buat ini.
+Dialogue: 10,0:13:20.45,0:13:22.40,dialog,,0,0,0,,Mulai sekarang...
+Dialogue: 10,0:13:22.40,0:13:23.95,dialog,,0,0,0,,Kusuri akan...
+Dialogue: 10,0:13:23.95,0:13:26.71,dialog,,0,0,0,,Kusuri akan berhenti membuat obat-obatan!
+Dialogue: 10,0:13:27.68,0:13:31.46,dialog,,0,0,0,,- Kak Kusuri.\N- Kusuri benar-benar minta maaf, Rentaro.
+Dialogue: 10,0:13:33.54,0:13:37.89,dialog,,0,0,0,,Rentaro, Kusuri punya ide\Nuntuk mengatasi Resident Evil ini.
+Dialogue: 10,0:13:37.89,0:13:38.77,dialog,,0,0,0,,Eh?!
+Dialogue: 10,0:13:38.77,0:13:42.85,dialog,,0,0,0,,Karena Kusuri selalu membawa ini\Njika sesuatu terjadi.
+Dialogue: 10,0:13:42.85,0:13:46.60,dialog,,0,0,0,,Satu botol obat penetral!
+Dialogue: 10,0:13:46.60,0:13:47.79,dialog,,0,0,0,,Benar juga!
+Dialogue: 10,0:13:47.79,0:13:51.98,dialog,,0,0,0,,Kita memang membutuhkan\Nobat penetral untuk empat orang.
+Dialogue: 10,0:13:58.49,0:14:00.49,dialog,,0,0,0,,Ide bagus, Kak Kusuri!
+Dialogue: 10,0:14:00.49,0:14:01.89,dialog,,0,0,0,,Benar sekali!
+Dialogue: 10,0:14:02.42,0:14:03.62,dialog,,0,0,0,,Kenapa?!
+Dialogue: 10,0:14:03.62,0:14:06.50,dialog,,0,0,0,,Berhenti!
+Dialogue: 10,0:14:07.74,0:14:10.46,dialog,,0,0,0,,Apa yang sudah kamu lakukan?!
+Dialogue: 10,0:14:10.46,0:14:12.43,dialog,,0,0,0,,Aku yang seharusnya mengatakan itu!
+Dialogue: 10,0:14:12.43,0:14:14.75,dialog,,0,0,0,,Bukankah lebih baik membuat Nano minum ini?
+Dialogue: 10,0:14:14.75,0:14:16.74,dialog,,0,0,0,,Kamu benar!\NCara itu juga bisa!
+Dialogue: 10,0:14:16.74,0:14:18.63,dialog,,0,0,0,,Memangnya ada cara lain?!
+Dialogue: 10,0:14:19.35,0:14:21.89,dialog,,0,0,0,,Soal itu, Kusuri berpikir,
+Dialogue: 10,0:14:21.89,0:14:27.39,dialog,,0,0,0,,karena Nano tidak mengetahui wujud ini,\NKusuri mungkin bisa masuk ke laboratorium.
+Dialogue: 10,0:14:28.74,0:14:30.67,dialog,,0,0,0,,Ada apa, Rentaro?
+Dialogue: 10,0:14:30.67,0:14:32.49,dialog,,0,0,0,,Wajahmu memerah, lo.
+Dialogue: 10,0:14:32.49,0:14:35.90,dialog,,0,0,0,,Itu karena...
+Dialogue: 10,0:14:35.90,0:14:39.41,dialog,,0,0,0,,Tubuhmu menyentuh\Nberbagai bagian tubuhku!
+Dialogue: 10,0:14:39.41,0:14:43.32,dialog,,0,0,0,,Namun, efeknya akan bertahan sebentar,
+Dialogue: 10,0:14:43.32,0:14:45.20,dialog,,0,0,0,,karena Kusuri cuma minum sedikit.
+Dialogue: 10,0:14:45.20,0:14:49.61,dialog,,0,0,0,,Ada kemungkinan Nano\Nakan menghentikanku membuat obat
+Dialogue: 10,0:14:49.61,0:14:51.48,dialog,,0,0,0,,saat Kusuri menjadi kecil lagi.
+Dialogue: 10,0:14:52.28,0:14:55.54,dialog,,0,0,0,,Mungkin Kusuri bisa menghentikan Nano\Ndengan mengikatnya.
+Dialogue: 10,0:14:55.54,0:14:58.41,dialog,,0,0,0,,Apa kamu bisa?
+Dialogue: 10,0:14:58.41,0:15:02.24,dialog,,0,0,0,,Mungkin, jika Kusuri melakukannya\Ndengan wujud yang berbeda.
+Dialogue: 10,0:15:02.24,0:15:06.30,dialog,,0,0,0,,Pokoknya, kita harus melakukannya\Nsebelum efek obatnya habis!
+Dialogue: 10,0:15:16.17,0:15:17.57,dialog,,0,0,0,,Ciuman lebih penting.
+Dialogue: 10,0:15:17.57,0:15:20.49,dialog,,0,0,0,,Dia tidak menyadarinya!
+Dialogue: 10,0:15:20.49,0:15:22.74,dialog,,0,0,0,,Ini mungkin akan berhasil!
+Dialogue: 10,0:15:23.96,0:15:25.23,dialog,,0,0,0,,Cium?
+Dialogue: 10,0:15:25.23,0:15:27.75,dialog,,0,0,0,,Cium...
+Dialogue: 10,0:15:27.75,0:15:32.25,dialog,,0,0,0,,Kusuri hanya numpang lewat, kok.
+Dialogue: 10,0:15:32.25,0:15:33.91,dialog,,0,0,0,,Identitasnya dibocorkan sendiri!
+Dialogue: 10,0:15:34.58,0:15:37.92,dialog,,0,0,0,,Bagaimana kamu bisa tahu?!
+Dialogue: 10,0:15:37.92,0:15:40.93,dialog,,0,0,0,,Sial!\NApa cuman sampai di sini saja!
+Dialogue: 10,0:15:40.93,0:15:45.18,dialog,,0,0,0,,Kita tidak bisa membuat obat penetral lagi\Nkarena Kak Kusuri sudah tertangkap!
+Dialogue: 10,0:15:45.18,0:15:48.18,dialog,,0,0,0,,Apa yang harus aku lakukan?
+Dialogue: 10,0:15:53.81,0:15:54.69,dialog,,0,0,0,,Cium, cium!
+Dialogue: 10,0:15:54.69,0:15:56.19,dialog,,0,0,0,,Rentaro?!
+Dialogue: 10,0:15:56.19,0:15:57.55,dialog,,0,0,0,,Jangan biarkan dia menangkapmu!
+Dialogue: 10,0:15:57.55,0:16:01.40,dialog,,0,0,0,,Terus lari sampai titik keringat penghabisan!
+Dialogue: 10,0:16:01.40,0:16:07.10,dialog,,0,0,0,,Untuk melawan zombi kecupan\Ndengan batasan akal sehatnya yang hilang,
+Dialogue: 10,0:16:07.10,0:16:10.79,dialog,,0,0,0,,aku juga akan berlari dengan melepas\Nkekuatan cinta pada semua pacarku!
+Dialogue: 10,0:16:37.51,0:16:39.45,dialog,,0,0,0,,Dia berniat untuk\Nmenghancurkan pintunya!
+Dialogue: 10,0:16:49.24,0:16:52.25,dialog,,0,0,0,,Cium...
+Dialogue: 10,0:16:52.25,0:16:55.19,dialog,,0,0,0,,Nano!
+Dialogue: 10,0:17:15.95,0:17:17.52,dialog,,0,0,0,,Cium.
+Dialogue: 10,0:18:25.25,0:18:26.71,dialog,,0,0,0,,Nano!
+Dialogue: 10,0:18:35.70,0:18:38.98,dialog,,0,0,0,,Dengan begini, ketika dia sadar,\Ndia akan kembali normal lagi.
+Dialogue: 10,0:18:39.59,0:18:40.97,dialog,,0,0,0,,Syukurlah.
+Dialogue: 10,0:18:40.97,0:18:43.97,dialog,,0,0,0,,Kamu datang tepat waktu, Kak Kusuri.
+Dialogue: 10,0:18:43.97,0:18:48.49,dialog,,0,0,0,,Apakah semua ini rencanamu, Rentaro?
+Dialogue: 10,0:18:48.49,0:18:54.49,dialog,,0,0,0,,Daripada rencana,\Nmungkin lebih tepat disebut taruhan.
+Dialogue: 10,0:18:55.19,0:19:01.04,dialog,,0,0,0,,Memancing perhatian Nano dan menjauhkannya\Ndari sana adalah untuk mengulur waktu.
+Dialogue: 10,0:19:01.04,0:19:02.84,dialog,,0,0,0,,Tujuanku adalah untuk menunggu.
+Dialogue: 10,0:19:02.84,0:19:05.98,dialog,,0,0,0,,Menunggumu yang hanya\Nmeminum sedikit dari obat penetral,
+Dialogue: 10,0:19:05.98,0:19:10.01,dialog,,0,0,0,,dan ikatan talinya akan melonggar saat\Ntubuhmu mengecil karena efek obatnya hilang.
+Dialogue: 10,0:19:10.01,0:19:11.42,dialog,,0,0,0,,Begitu, ya!
+Dialogue: 10,0:19:11.42,0:19:13.33,dialog,,0,0,0,,Jadi karena itu Kusuri bisa bergerak lagi!
+Dialogue: 10,0:19:13.33,0:19:15.26,dialog,,0,0,0,,Tidak, kok, malah kamu yang enggak sadar?!
+Dialogue: 10,0:19:15.26,0:19:20.27,dialog,,0,0,0,,Kusuri kira Rentaro memakai\Nobat yang bisa melelehkan tali.
+Dialogue: 10,0:19:20.27,0:19:25.27,dialog,,0,0,0,,Yang lebih penting, mari kita beri\Nobat penetral pada yang lainnya juga!
+Dialogue: 10,0:19:26.39,0:19:28.02,dialog,,0,0,0,,Iya!
+Dialogue: 10,0:19:32.82,0:19:34.15,dialog,,0,0,0,,Di mana ini?
+Dialogue: 10,0:19:35.45,0:19:38.16,dialog,,0,0,0,,Aku tidak sedang tidur sambil berjalan!
+Dialogue: 10,0:19:38.16,0:19:43.49,dialog,,0,0,0,,Apa yang sebenarnya terjadi?\NKenapa aku melakukan itu kepada Aijo Rentaro?
+Dialogue: 10,0:19:43.49,0:19:45.84,dialog,,0,0,0,,"Aku minta maaf sebesar-besarnya."
+Dialogue: 10,0:19:45.84,0:19:46.92,dialog,,0,0,0,,Kalian semua!
+Dialogue: 10,0:19:46.92,0:19:50.87,dialog,,0,0,0,,Rentaro, aku minta maaf!
+Dialogue: 10,0:19:50.87,0:19:53.32,dialog,,0,0,0,,Maaf karena aku...
+Dialogue: 10,0:19:55.42,0:19:58.21,dialog,,0,0,0,,Eh?!
+Dialogue: 10,0:19:58.21,0:20:03.19,dialog,,0,0,0,,Maaf, tapi aku tidak\Nbisa mengingat apa-apa!
+Dialogue: 10,0:20:03.19,0:20:07.67,dialog,,0,0,0,,Benar, bukan, Karane?!\NKamu tidak mengingat apa pun, bukan?!
+Dialogue: 10,0:20:07.67,0:20:09.67,dialog,,0,0,0,,Apa maksudmu?
+Dialogue: 10,0:20:09.67,0:20:12.82,dialog,,0,0,0,,Kita 'kan mengingat semuanya...
+Dialogue: 10,0:20:12.90,0:20:15.53,dialog,,0,0,0,,Minum obat penetral ini!
+Dialogue: 10,0:20:15.53,0:20:17.83,dialog,,0,0,0,,Mereka berdua terlalu mencintai satu sama lain!
+Dialogue: 10,0:20:21.06,0:20:25.93,dialog,,0,0,0,,Kamu benar!\NAku tidak mengingat apa pun!
+Dialogue: 10,0:20:25.93,0:20:28.05,dialog,,0,0,0,,Kamu benar!
+Dialogue: 10,0:20:28.05,0:20:30.84,dialog,,0,0,0,,Kita tidak mengingat apa pun, 'kan!
+Dialogue: 10,0:20:32.43,0:20:36.64,dialog,,0,0,0,,Dengan begini, hubungan mereka\Nmenjadi lebih dalam lagi.
+Dialogue: 10,0:20:36.64,0:20:39.18,dialog,,0,0,0,,Ini semua salah Kusuri!
+Dialogue: 10,0:20:40.39,0:20:42.58,dialog,,0,0,0,,Kusuri benar-benar minta maaf!
+Dialogue: 10,0:20:42.58,0:20:49.02,dialog,,0,0,0,,Kalian semua menjadi seperti itu\Nkarena obat yang Kusuri buat!
+Dialogue: 10,0:20:49.02,0:20:52.69,dialog,,0,0,0,,Maaf!\NMaaf!
+Dialogue: 10,0:20:52.69,0:20:55.50,dialog,,0,0,0,,Kusuri benar-benar minta maaf!
+Dialogue: 10,0:20:55.50,0:20:56.61,dialog,,0,0,0,,Kusuri...
+Dialogue: 10,0:20:56.61,0:20:57.81,dialog,,0,0,0,,Kak Kusuri...
+Dialogue: 10,0:20:57.81,0:20:59.03,dialog,,0,0,0,,"Ahli obat."
+Dialogue: 10,0:20:59.03,0:21:03.28,dialog,,0,0,0,,Memang benar obatmu yang sudah\Nmembuat mereka jadi seperti itu.
+Dialogue: 10,0:21:03.28,0:21:07.29,dialog,,0,0,0,,Tapi obatmu juga yang telah\Nmembuat mereka kembali normal.
+Dialogue: 10,0:21:07.29,0:21:10.67,dialog,,0,0,0,,Kalau begitu, bukankah ini seimbang?
+Dialogue: 10,0:21:10.67,0:21:13.54,dialog,,0,0,0,,Tapi, tapi...
+Dialogue: 10,0:21:13.54,0:21:15.77,dialog,,0,0,0,,Mulai sekarang,\Naku akan memecahkannya bersamamu!
+Dialogue: 10,0:21:15.77,0:21:16.68,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:21:16.68,0:21:20.68,dialog,,0,0,0,,Tidak peduli seberapa besar masalah\Nyang terjadi karena obatmu,
+Dialogue: 10,0:21:20.68,0:21:24.93,dialog,,0,0,0,,aku akan memecahkan\Nmasalah itu bersamamu, seperti tadi!
+Dialogue: 10,0:21:25.68,0:21:27.26,dialog,,0,0,0,,Rentaro?
+Dialogue: 10,0:21:27.26,0:21:28.61,dialog,,0,0,0,,Jangan pernah bilang
+Dialogue: 10,0:21:28.61,0:21:32.88,dialog,,0,0,0,,kamu akan berhenti membuat\Nobat-obatan yang kamu sukai!
+Dialogue: 10,0:21:32.88,0:21:36.66,dialog,,0,0,0,,Aku mencintai Kak Kusuri
+Dialogue: 10,0:21:37.65,0:21:41.34,dialog,,0,0,0,,yang berdedikasi pada hal tersebut!
+Dialogue: 10,0:21:42.16,0:21:43.54,dialog,,0,0,0,,Luar biasa.
+Dialogue: 10,0:21:43.54,0:21:45.17,dialog,,0,0,0,,Keren sekali.
+Dialogue: 10,0:21:45.17,0:21:46.91,dialog,,0,0,0,,Gantengnya di luar nalar.
+Dialogue: 10,0:21:48.46,0:21:49.67,dialog,,0,0,0,,Aku basah banget.
+Dialogue: 10,0:21:49.67,0:21:51.73,dialog,,0,0,0,,Rentaro!
+Dialogue: 10,0:21:51.73,0:21:55.67,dialog,,0,0,0,,Kusuri, Kusuri...
+Dialogue: 10,0:21:56.42,0:22:01.11,dialog,,0,0,0,,Kusuri benar-benar...!
+Dialogue: 10,0:22:01.11,0:22:03.93,dialog,,0,0,0,,Benar-benar mencintaimu\Ndan obat-obatan!
+Dialogue: 10,0:22:27.97,0:22:32.35,dialog,,0,0,0,,Tak bisa diduga, tak bisa dipercaya♪
+Dialogue: 10,0:22:32.35,0:22:36.85,dialog,,0,0,0,,Di tempat berbeda, musim silih berganti♪
+Dialogue: 10,0:22:36.85,0:22:41.34,dialog,,0,0,0,,Kamu yang setia menjadi pusat dunia♪
+Dialogue: 10,0:22:41.34,0:22:47.85,dialog,,0,0,0,,Aku akan melukis warna yang takkan pudar♪
+Dialogue: 10,0:22:54.06,0:22:58.64,dialog,,0,0,0,,Kata-kata yang kau telan tengah tersesat♪
+Dialogue: 10,0:22:58.64,0:23:02.77,dialog,,0,0,0,,Pandanganmu yang terhuyung tengah mencari♪
+Dialogue: 10,0:23:02.77,0:23:07.44,dialog,,0,0,0,,Aku tetap bisa dengar meski saling memunggungi♪
+Dialogue: 10,0:23:07.44,0:23:10.24,dialog,,0,0,0,,Ritme yang sedang naik ini♪
+Dialogue: 10,0:23:10.24,0:23:11.79,dialog,,0,0,0,,Ah ah♪
+Dialogue: 10,0:23:11.79,0:23:16.28,dialog,,0,0,0,,Sembari merasakan hangat tubuhmu♪
+Dialogue: 10,0:23:16.28,0:23:20.51,dialog,,0,0,0,,Kuingin selalu memandang wajahmu dari samping♪
+Dialogue: 10,0:23:20.51,0:23:24.80,dialog,,0,0,0,,Tetap bersamamu meski dalam duka♪
+Dialogue: 10,0:23:24.80,0:23:32.34,dialog,,0,0,0,,Kuingin memastikan pertanda manis ini♪
+Dialogue: 10,0:13:51.98,0:13:54.54,dialog - atas,,0,0,0,,Tapi dengan ini bisa membuat\NNano kembali normal,
+Dialogue: 10,0:13:54.54,0:13:56.20,dialog - atas,,0,0,0,,dan bisa masuk ke laboratorium!
+Dialogue: 10,0:13:56.20,0:13:58.49,dialog - atas,,0,0,0,,Lalu kita bisa membuat sisanya!
+Comment: 0,0:05:54.84,0:06:00.10,tanda,,0,0,0,,{\an5\fs51\blur0.5\bord3\c&H172434&\3c&H94B2D9&\pos(1558,24)}Guru UKS Sedang Perjalanan Dinas
+Comment: 0,0:08:09.63,0:08:11.65,tanda,,0,0,0,,{\fad(300,0)\an5\fs80\bord5\blur2\pos(392,192)\c&H202049&\3c&H1B28DF&}Ketapel Karane
+Comment: 0,0:08:11.65,0:08:13.43,tanda,,0,0,0,,{\fad(300,0)\an5\fs80\bord5\blur2\c&H202049&\3c&H1B28DF&\pos(1364,40)}Peluru Bintang Hakari
+Comment: 0,0:10:24.39,0:10:26.39,tanda,,0,0,0,,{\an5\fax-0.4\fs80\blur0.5\c&H232E4C&\frz20.38\pos(1148,201.333)}Laboratorium Kimia
+Comment: 0,0:13:52.97,0:13:57.48,tanda,,0,0,0,,{\an1\fs70\blur0.5\pos(174,834)}Zombi Kecupan, Nano muncul!
+Comment: 0,0:13:57.48,0:13:58.49,tanda,,0,0,0,,{\an1\fs70\blur0.5\pos(174,834)}Nano kembali normal!
+Comment: 0,0:19:28.02,0:19:30.53,tanda,,0,0,0,,{\an5\fax-0.33\fs60\blur0.5\c&H232E4C&\frz17.78\pos(1006.667,281.333)}Ruang UKS
+Comment: 0,0:22:05.92,0:22:09.94,tanda,,0,0,0,,{\fad(300,0)\fs100\bord3\an5\blur0.5\3c&H924EEC&\pos(960,596)}Selamat!

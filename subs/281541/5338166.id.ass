@@ -1,0 +1,360 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:12.63,0:01:15.93,tanda-5,signs,0,0,0,,{\fad(1500,0)\bord0\fs100\shad0\c&H020202&\pos(960,190)}Pasangan dari Alam Baka
+Dialogue: 0,0:04:53.77,0:04:56.27,tanda-5,signs,0,0,0,,{\bord0\fs70\shad0\c&H253EBC&\b1\pos(1181.333,75)}Episode 2
+Dialogue: 0,0:04:54.52,0:04:56.27,tanda-5,signs,0,0,0,,{\bord0\fs100\shad0\c&H253EBC&\b0\b1\pos(960,799)}Migi dan Hidari
+Dialogue: 0,0:12:44.53,0:12:46.03,tanda-5,signs,0,0,0,,{\bord0\fs100\shad0\c&HFBF9F9&\pos(960,204)}Pasangan dari Alam Baka
+Dialogue: 0,0:12:46.66,0:12:50.54,tanda-5,signs,0,0,0,,{\fs80\bord3\b1\c&H374F4E&\3c&HA5D2CD&\move(985,1240,985,340,23,3860)}Pintu masuk jalur pendakian Desa HIGASHI lama
+Comment: 0,0:13:18.44,0:13:23.53,tanda-4,signs,0,0,0,,{\blur0.5\bord1\shad1\pos(34,52)\c&H95CDC4&}Pintu masuk jalur pendakian Desa HIGASHI lama
+Dialogue: 0,0:15:33.24,0:15:36.49,tanda-5,signs,0,0,0,,{\fs80\bord3\b1\c&H374F4E&\3c&HA5D2CD&\pos(985,280)}Pintu masuk jalur pendakian Desa HIGASHI lama
+Dialogue: 0,0:15:43.00,0:15:45.34,4-normal,,0,0,0,,{\fs75\bord3\b1\c&H434542&\3c&H40E645&\frz19.1\move(400,422.667,400,-189.334,25,2319)}Kami di papan pintu masuk jalur\Npendakian Desa HIGASHI lama
+Dialogue: 0,0:15:43.00,0:15:44.79,5-normal,,0,0,0,,{\fs80\bord0\b1\c&H353235&\3c&HD2AC6C&\frz20.15\move(836.533,405.8,836.533,-73,25,1777)}Menunggu
+Dialogue: 0,0:15:43.00,0:15:47.09,4-normal,,0,0,0,,{\fs75\bord3\b1\c&H364033&\3c&H37DE39&\frz23.22\move(858.666,904.8,858.666,-180,25,4071)}Kalian sudah sampai mana?
+Dialogue: 0,0:15:43.00,0:15:47.50,4-normal,,0,0,0,,{\fs75\bord3\b1\c&H595458&\3c&HFAF7F3&\frz25.4\move(245.714,1462.667,245.714,266.096,25,4488)}Sebentar lagi sampai
+Dialogue: 0,0:15:43.58,0:15:47.50,5-normal,,0,0,0,,{\fs80\bord0\b1\c&H2F1EAE&\3c&HA5D2CD&\move(1087.999,1291.333,1087.999,237.066,29,3908)\frz28.2}Masih di jalan!
+Dialogue: 0,0:23:31.63,0:23:33.01,tanda-5,signs,0,0,0,,{\bord0\fs90\shad0\c&H233CAB&\b1\pos(960,248)}Episode Selanjutnya
+Dialogue: 0,0:23:42.02,0:23:45.02,tanda-5,signs,0,0,0,,{\bord0\fs70\shad0\c&HDEDBF5&\b1\pos(1181.333,75)}Episode 3
+Dialogue: 0,0:23:42.02,0:23:45.02,tanda-5,signs,0,0,0,,{\bord0\shad0\c&HDEDBF5&\b0\b1\fs100\pos(960,920)}Dera dan Hana
+Dialogue: 10,0:00:11.02,0:00:12.99,dialog,,0,0,0,,Ayah, tempat apa ini?
+Dialogue: 10,0:00:12.99,0:00:15.98,dialog,,0,0,0,,Lorong penghubung pusat kastel\Ndan Penjaga Ilahi Sayuu.
+Dialogue: 10,0:00:15.98,0:00:17.24,dialog,,0,0,0,,Aku baru tahu.
+Dialogue: 10,0:00:17.78,0:00:20.91,dialog,,0,0,0,,Dulu sekali, waktu desa ini\Nmasih berupa kastel gunung,
+Dialogue: 10,0:00:20.91,0:00:23.75,dialog,,0,0,0,,lorong rahasia ini dibangun\Npenguasa zaman itu.
+Dialogue: 10,0:00:23.75,0:00:26.75,dialog,,0,0,0,,Cuma sedikit orang yang tahu.
+Dialogue: 10,0:00:27.28,0:00:29.55,dialog,,0,0,0,,Rahasiakan dari yang lain, ya.
+Dialogue: 10,0:00:29.55,0:00:31.76,dialog,,0,0,0,,Gunakan ini saat darurat saja.
+Dialogue: 10,0:00:34.41,0:00:38.04,dialog,,0,0,0,,Di atas sana ada patung Penjaga Ilahi Sayuu,\Npintu keluar desa.
+Dialogue: 10,0:00:41.30,0:00:42.77,dialog,,0,0,0,,Ingatlah, Yuru.
+Dialogue: 10,0:00:42.77,0:00:45.37,dialog,,0,0,0,,Penjaga Ilahi Sayuu akan selalu
+Dialogue: 10,0:00:45.37,0:00:47.75,dialog,,0,0,0,,mengawasi kalian.
+Dialogue: 10,0:00:48.87,0:00:51.97,dialog,,0,0,0,,Kami selalu mengawasimu, lo, Yuru.
+Dialogue: 10,0:00:51.97,0:00:56.03,dialog,,0,0,0,,Mulai sekarang, kami Tsugai milikmu.
+Dialogue: 10,0:00:56.75,0:00:59.80,dialog,,0,0,0,,Kalian, Penjaga Ilahi Sayuu?
+Dialogue: 10,0:02:32.90,0:02:36.22,dialog,,0,0,0,,Tak kusangka bocah cengeng itu\Nkini menjadi tuan kita.
+Dialogue: 10,0:02:36.22,0:02:39.97,dialog,,0,0,0,,Hentikan, Migi, jangan membuatnya bingung.
+Dialogue: 10,0:02:39.97,0:02:41.52,dialog,,0,0,0,,Halo, Penjaga Ilahi Sayuu.
+Dialogue: 10,0:02:42.00,0:02:42.83,dialog,,0,0,0,,Salam kenal.
+Dialogue: 10,0:02:42.83,0:02:45.13,dialog,,0,0,0,,Kamu Dera sang Abdi, ya.
+Dialogue: 10,0:02:45.13,0:02:47.33,dialog,,0,0,0,,Kami juga mengawasimu, lo.
+Dialogue: 10,0:02:47.81,0:02:52.27,dialog,,0,0,0,,Yang penting, kami menjatuhkannya\Nkarena tampak membahayakan kalian.
+Dialogue: 10,0:02:52.27,0:02:54.08,dialog,,0,0,0,,Burung macam apa itu?
+Dialogue: 10,0:02:54.08,0:02:56.65,dialog,,0,0,0,,Itu kendaraan dataran rendah di zaman ini.
+Dialogue: 10,0:02:56.65,0:02:59.03,dialog,,0,0,0,,Tapi tidak ada waktu menjelaskan.
+Dialogue: 10,0:02:59.51,0:03:02.34,dialog,,0,0,0,,Dua orang berbahaya sedang mendekat.
+Dialogue: 10,0:03:02.34,0:03:05.56,dialog,,0,0,0,,Tolong bantu kami turun gunung.
+Dialogue: 10,0:03:05.56,0:03:06.54,dialog,,0,0,0,,Dera.
+Dialogue: 10,0:03:07.07,0:03:09.29,dialog,,0,0,0,,Kamu bukanlah tuan kami.
+Dialogue: 10,0:03:09.29,0:03:11.68,dialog,,0,0,0,,Tuan kami itu Yuru.
+Dialogue: 10,0:03:11.68,0:03:13.27,dialog,,0,0,0,,Dialah yang kami patuhi.
+Dialogue: 10,0:03:13.27,0:03:14.82,dialog,,0,0,0,,Aku tahu, kok!
+Dialogue: 10,0:03:14.82,0:03:17.07,dialog,,0,0,0,,Tapi dia tidak sempat diberi penjelasan!
+Dialogue: 10,0:03:17.07,0:03:18.68,dialog,,0,0,0,,Waduh.
+Dialogue: 10,0:03:19.61,0:03:21.68,dialog,,0,0,0,,Mereka terlihat kuat.
+Dialogue: 10,0:03:21.68,0:03:24.21,dialog,,0,0,0,,Tsugai siapa? Punya Om?
+Dialogue: 10,0:03:24.21,0:03:25.95,dialog,,0,0,0,,Kok ada monster gigi?
+Dialogue: 10,0:03:25.95,0:03:27.79,dialog,,0,0,0,,Tuh, kan, datang!
+Dialogue: 10,0:03:27.79,0:03:30.69,dialog,,0,0,0,,Dia segar bugar meski kulempar granat!
+Dialogue: 10,0:03:31.03,0:03:32.94,dialog,,0,0,0,,Tsugai-ku itu tangguh.
+Dialogue: 10,0:03:33.41,0:03:35.20,dialog,,0,0,0,,Dan jangan panggil dia monster.
+Dialogue: 10,0:03:36.06,0:03:40.62,dialog,,0,0,0,,Eng, pemuda berusia 16 tahun.\NKamu Yuru, ya?
+Dialogue: 10,0:03:40.93,0:03:42.76,dialog,,0,0,0,,Maksudmu aku? Tapi usiaku 17.
+Dialogue: 10,0:03:42.76,0:03:45.87,dialog,,0,0,0,,Kalau di dataran rendah, usiamu 16.
+Dialogue: 10,0:03:45.87,0:03:46.67,dialog,,0,0,0,,Kok beda?
+Dialogue: 10,0:03:46.67,0:03:49.67,dialog,,0,0,0,,Oh, jadi kamu kakaknya Asa.
+Dialogue: 10,0:03:50.92,0:03:51.92,dialog,,0,0,0,,Asa?
+Dialogue: 10,0:03:56.18,0:03:58.51,dialog,,0,0,0,,Akan kubunuh semua orang kecuali Kakak!
+Dialogue: 10,0:03:59.26,0:04:01.76,dialog,,0,0,0,,Ikutlah denganku.
+Dialogue: 10,0:04:03.77,0:04:06.52,dialog,,0,0,0,,Kalian yang membunuh orang-orang desa?
+Dialogue: 10,0:04:06.52,0:04:08.06,dialog,,0,0,0,,Iya, dong.
+Dialogue: 10,0:04:08.59,0:04:13.84,dialog,,0,0,0,,Tuan Yuru, kami siap melakukan\Napa pun perintahmu.
+Dialogue: 10,0:04:13.84,0:04:16.16,dialog,,0,0,0,,Aku tidak akan memerintah.
+Dialogue: 10,0:04:17.00,0:04:19.22,dialog,,0,0,0,,Kalian adalah dewa pelindung,
+Dialogue: 10,0:04:19.22,0:04:21.49,dialog,,0,0,0,,tidak pantas diperintah olehku.
+Dialogue: 10,0:04:23.85,0:04:27.15,dialog,,0,0,0,,Meski tidak memerintah,\Naku mau minta dua hal.
+Dialogue: 10,0:04:27.72,0:04:31.69,dialog,,0,0,0,,Pertama, seharusnya masih ada\Nwarga yang hidup.
+Dialogue: 10,0:04:31.69,0:04:34.01,dialog,,0,0,0,,Tolong amankan mereka.
+Dialogue: 10,0:04:34.86,0:04:37.67,dialog,,0,0,0,,Dan yang kedua...
+Dialogue: 10,0:04:38.46,0:04:41.76,dialog,,0,0,0,,Si Cebol itu mangsaku, jangan ikut campur!
+Dialogue: 10,0:04:43.20,0:04:46.31,dialog,,0,0,0,,Sisanya terserah kalian,\NPenjaga Ilahi Sayuu.
+Dialogue: 10,0:04:48.66,0:04:50.27,dialog,,0,0,0,,Kita beruntung, Hidari.
+Dialogue: 10,0:04:50.27,0:04:53.77,dialog,,0,0,0,,Tuan baru kita tidak banyak aturan.
+Dialogue: 10,0:04:54.26,0:04:56.28,dialog,,0,0,0,,Siap laksanakan!
+Dialogue: 10,0:05:06.29,0:05:07.96,dialog,,0,0,0,,Nenek Yamaha.
+Dialogue: 10,0:05:08.60,0:05:11.71,dialog,,0,0,0,,Kami tidak akan pernah memaafkan kalian.
+Dialogue: 10,0:05:12.25,0:05:14.50,dialog,,0,0,0,,Kalian harus terima hukumannya.
+Dialogue: 10,0:05:29.61,0:05:31.56,dialog,,0,0,0,,Tidak banyak aturan.
+Dialogue: 10,0:05:31.56,0:05:33.77,dialog,,0,0,0,,Siap laksanakan!
+Dialogue: 10,0:05:38.17,0:05:40.65,dialog,,0,0,0,,Aku akan mencari warga desa.
+Dialogue: 10,0:05:41.08,0:05:44.16,dialog,,0,0,0,,Hati-hati,\Ndia orangnya gampang terbawa emosi.
+Dialogue: 10,0:05:48.66,0:05:49.91,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:05:51.83,0:05:54.36,dialog,,0,0,0,,Tuan telah berkata,
+Dialogue: 10,0:05:54.36,0:05:56.67,dialog,,0,0,0,,terserah aku mau apa.
+Dialogue: 10,0:06:02.68,0:06:04.43,dialog,,0,0,0,,Dia memanah lagi!
+Dialogue: 10,0:06:11.77,0:06:13.86,dialog,,0,0,0,,Tsugai itu tangguh juga.
+Dialogue: 10,0:06:13.86,0:06:14.55,dialog,,0,0,0,,Biar kukejar!
+Dialogue: 10,0:06:14.55,0:06:16.94,dialog,,0,0,0,,Hei! Astaga!
+Dialogue: 10,0:06:16.94,0:06:20.11,dialog,,0,0,0,,Kok jadi begini?\NKapan turun gunungnya, dong?
+Dialogue: 10,0:06:30.24,0:06:33.43,dialog,,0,0,0,,Hei, kamu masih hidup?
+Dialogue: 10,0:06:36.56,0:06:38.63,dialog,,0,0,0,,Oh, ternyata hidup.
+Dialogue: 10,0:06:42.58,0:06:45.68,dialog,,0,0,0,,Ini darah orang lain, kamu tidak terluka.
+Dialogue: 10,0:06:45.68,0:06:47.18,dialog,,0,0,0,,Syukurlah.
+Dialogue: 10,0:06:50.52,0:06:55.12,dialog,,0,0,0,,Benar juga, kamu tidak bisa melihatku, ya?
+Dialogue: 10,0:06:57.00,0:07:00.34,dialog,,0,0,0,,Aku bukan monster, tenang saja.
+Dialogue: 10,0:07:00.34,0:07:03.83,dialog,,0,0,0,,Kamu akan kubawa ke tempat aman.
+Dialogue: 10,0:07:05.74,0:07:06.76,dialog,,0,0,0,,Lah?
+Dialogue: 10,0:07:10.19,0:07:14.59,dialog,,0,0,0,,Apa coba, semuanya pingsan saat melihatku.
+Dialogue: 10,0:07:14.59,0:07:16.54,dialog,,0,0,0,,Bikin sakit hati saja.
+Dialogue: 10,0:07:17.64,0:07:20.02,dialog,,0,0,0,,Meski kejam ke orang dewasa,
+Dialogue: 10,0:07:20.02,0:07:22.76,dialog,,0,0,0,,mereka tidak mengusik anak-anak.
+Dialogue: 10,0:07:26.25,0:07:29.35,dialog,,0,0,0,,Oh, kamu bisa melihatku?
+Dialogue: 10,0:07:43.69,0:07:46.27,dialog,,0,0,0,,Kenapa tiba-tiba menyerangku?
+Dialogue: 10,0:07:46.27,0:07:48.82,dialog,,0,0,0,,Seranganmu berbahaya, tahu!
+Dialogue: 10,0:07:48.82,0:07:52.62,dialog,,0,0,0,,Boleh saja kalau mau berkelahi,\Ntapi tuanku bilang...
+Dialogue: 10,0:07:56.16,0:07:59.41,dialog,,0,0,0,,Anak zaman sekarang\Ntidak mau mendengar orang lain, ya!
+Dialogue: 10,0:08:04.70,0:08:06.15,dialog,,0,0,0,,Gadis itu...
+Dialogue: 10,0:08:20.27,0:08:23.48,dialog,,0,0,0,,Mustahil!\NPadahal ini dua lawan satu!
+Dialogue: 10,0:08:44.63,0:08:46.82,dialog,,0,0,0,,Panah kedua!
+Dialogue: 10,0:08:48.05,0:08:49.01,dialog,,0,0,0,,Asa?
+Dialogue: 10,0:08:58.10,0:08:59.14,dialog,,0,0,0,,Sial!
+Dialogue: 10,0:09:00.02,0:09:01.26,dialog,,0,0,0,,Gabuchan!
+Dialogue: 10,0:09:02.23,0:09:04.71,dialog,,0,0,0,,Asa, terima kasih.
+Dialogue: 10,0:09:04.71,0:09:05.98,dialog,,0,0,0,,Jangan bergerak!
+Dialogue: 10,0:09:09.30,0:09:11.41,dialog,,0,0,0,,Siapa kalian?\NJawab!
+Dialogue: 10,0:09:11.41,0:09:14.24,dialog,,0,0,0,,Aku Asa adikmu, Kakak.
+Dialogue: 10,0:09:14.24,0:09:17.12,dialog,,0,0,0,,Bohong, Asa tidak sebongsor kamu!
+Dialogue: 10,0:09:17.12,0:09:20.50,dialog,,0,0,0,,Makanan dataran rendah gizinya tinggi.
+Dialogue: 10,0:09:20.50,0:09:22.74,dialog,,0,0,0,,Mata Asa tidak segarang kamu!
+Dialogue: 10,0:09:22.74,0:09:25.80,dialog,,0,0,0,,Keadaan membuatku banyak berubah.
+Dialogue: 10,0:09:27.27,0:09:28.72,dialog,,0,0,0,,Hei!
+Dialogue: 10,0:09:28.72,0:09:32.34,dialog,,0,0,0,,Adik kakak jangan bertengkar!
+Dialogue: 10,0:09:36.97,0:09:41.19,dialog,,0,0,0,,Gadis ini,\Nbau darahnya sama persis dengan Yuru.
+Dialogue: 10,0:09:41.19,0:09:42.75,dialog,,0,0,0,,Kalian bersaudara, kan?
+Dialogue: 10,0:09:42.75,0:09:43.77,dialog,,0,0,0,,Hah?
+Dialogue: 10,0:09:44.15,0:09:47.73,dialog,,0,0,0,,Terus, siapa Asa yang bekerja\Ndi pusat kastel?
+Dialogue: 10,0:09:47.73,0:09:48.96,dialog,,0,0,0,,Dia palsu.
+Dialogue: 10,0:09:52.08,0:09:57.87,dialog,,0,0,0,,10 tahun lalu, setelah Ayah dan Ibu\Nmembawaku kabur dari desa ini,
+Dialogue: 10,0:09:58.37,0:10:02.49,dialog,,0,0,0,,Nenek dan warga desa takut Kakak kabur juga.
+Dialogue: 10,0:10:04.97,0:10:10.17,dialog,,0,0,0,,Jadi, mereka membuat Asa palsu\Nuntuk mengikatmu.
+Dialogue: 10,0:10:11.01,0:10:13.41,dialog,,0,0,0,,Rasa sayang kakak pada adiknya
+Dialogue: 10,0:10:13.41,0:10:17.16,dialog,,0,0,0,,dimanfaatkan agar kamu\Ntidak meninggalkan desa.
+Dialogue: 10,0:10:18.70,0:10:21.98,dialog,,0,0,0,,Dia adalah Asa bohongan.
+Dialogue: 10,0:10:33.49,0:10:36.75,dialog,,0,0,0,,Maaf mengganggu reuni keluarganya.
+Dialogue: 10,0:10:36.75,0:10:40.00,dialog,,0,0,0,,Tapi bisakah kamu pergi dulu, Asa?
+Dialogue: 10,0:10:40.00,0:10:40.83,dialog,,0,0,0,,Dera?
+Dialogue: 10,0:10:41.64,0:10:43.82,dialog,,0,0,0,,Kamulah target mereka.
+Dialogue: 10,0:10:43.82,0:10:47.70,dialog,,0,0,0,,Kita belum tahu kekuatan penuh\NAsa yang asli.
+Dialogue: 10,0:10:47.70,0:10:51.74,dialog,,0,0,0,,Kalau kamu tetap di sini,\Ndesanya bakal lebih hancur.
+Dialogue: 10,0:10:52.94,0:10:55.48,dialog,,0,0,0,,Masih ada warga yang hidup, kan?
+Dialogue: 10,0:11:04.15,0:11:04.92,dialog,,0,0,0,,Hei!
+Dialogue: 10,0:11:06.34,0:11:08.83,dialog,,0,0,0,,Jangan melukai warga desa lagi.
+Dialogue: 10,0:11:08.83,0:11:11.89,dialog,,0,0,0,,Si Cebol juga akan kulepaskan, pergilah!
+Dialogue: 10,0:11:14.31,0:11:15.12,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:11:15.12,0:11:16.07,dialog,,0,0,0,,Asa!
+Dialogue: 10,0:11:16.49,0:11:17.55,dialog,,0,0,0,,Sampai jumpa.
+Dialogue: 10,0:11:27.45,0:11:29.09,dialog,,0,0,0,,Aduh.
+Dialogue: 10,0:11:29.09,0:11:31.45,dialog,,0,0,0,,Kenapa tidak menangkapnya?
+Dialogue: 10,0:11:31.45,0:11:34.07,dialog,,0,0,0,,Aku tidak bisa membiarkanmu terluka.
+Dialogue: 10,0:11:34.07,0:11:36.72,dialog,,0,0,0,,Yang penting aku tahu Kakak baik-baik saja.
+Dialogue: 10,0:11:38.19,0:11:39.30,dialog,,0,0,0,,Kamu tidak apa-apa?
+Dialogue: 10,0:11:39.64,0:11:45.37,dialog,,0,0,0,,Duh, kakakmu tidak kenal ampun.
+Dialogue: 10,0:11:45.37,0:11:46.37,dialog,,0,0,0,,Iya.
+Dialogue: 10,0:11:46.94,0:11:49.12,dialog,,0,0,0,,Dia hebat.
+Dialogue: 10,0:11:49.12,0:11:50.02,dialog,,0,0,0,,Iya.
+Dialogue: 10,0:11:50.43,0:11:51.67,dialog,,0,0,0,,Dia hidup, tuh.
+Dialogue: 10,0:11:52.18,0:11:53.12,dialog,,0,0,0,,Iya.
+Dialogue: 10,0:11:54.69,0:11:56.03,dialog,,0,0,0,,Dia hidup.
+Dialogue: 10,0:12:00.35,0:12:03.09,dialog,,0,0,0,,Kakak masih hidup.
+Dialogue: 10,0:12:23.59,0:12:25.17,dialog,,0,0,0,,Pelindungnya muncul lagi.
+Dialogue: 10,0:12:26.04,0:12:27.65,dialog,,0,0,0,,Ayo kita turun gunung.
+Dialogue: 10,0:12:46.85,0:12:50.54,dialog,,0,0,0,,Kok helikopter tadi berisik banget, ya?
+Dialogue: 10,0:12:50.54,0:12:53.35,dialog,,0,0,0,,Mungkin ada orang tersesat.
+Dialogue: 10,0:12:53.35,0:12:56.94,dialog,,0,0,0,,Sering ada orang hilang di gunung ini.
+Dialogue: 10,0:12:56.94,0:12:59.67,dialog,,0,0,0,,Bahkan banyak yang tidak ditemukan lagi.
+Dialogue: 10,0:13:00.29,0:13:03.31,dialog,,0,0,0,,Bukankah itu kisah misteri gunung...
+Dialogue: 10,0:13:03.31,0:13:04.63,dialog,,0,0,0,,Apa, ya...
+Dialogue: 10,0:13:04.63,0:13:05.45,dialog,,0,0,0,,Mayoiga!
+Dialogue: 10,0:13:05.45,0:13:06.68,dialog,,0,0,0,,Nah, iya.
+Dialogue: 10,0:13:07.02,0:13:11.46,dialog,,0,0,0,,Kisah orang tersesat ke dunia lain\Nwaktu berjalan di gunung.
+Dialogue: 10,0:13:11.46,0:13:14.29,dialog,,0,0,0,,Dia menemukan desa tidak dikenal.
+Dialogue: 10,0:13:14.29,0:13:18.44,dialog,,0,0,0,,Tapi saat dicari lagi,\Ndesanya hilang bak ditelan bumi.
+Dialogue: 10,0:13:18.44,0:13:20.38,dialog,,0,0,0,,Selamat siang.
+Dialogue: 10,0:13:22.05,0:13:23.53,dialog,,0,0,0,,Selamat siang.
+Dialogue: 10,0:13:23.53,0:13:25.12,dialog,,0,0,0,,Mereka Porter gunung?
+Dialogue: 10,0:13:25.12,0:13:26.87,dialog,,0,0,0,,Atau pemburu tradisional?
+Dialogue: 10,0:13:27.86,0:13:28.92,dialog,,0,0,0,,Anginnya brutal!
+Dialogue: 10,0:13:28.92,0:13:30.87,dialog,,0,0,0,,Ayo kita turun gunung!
+Dialogue: 10,0:13:33.47,0:13:35.79,dialog,,0,0,0,,Desanya sudah menghilang.
+Dialogue: 10,0:13:35.79,0:13:38.48,dialog,,0,0,0,,Pelindungnya sudah kembali.
+Dialogue: 10,0:13:38.48,0:13:40.79,dialog,,0,0,0,,Kita sudah tidak bisa kembali?
+Dialogue: 10,0:13:40.79,0:13:43.66,dialog,,0,0,0,,Kalau mau kembali, bisa saja.
+Dialogue: 10,0:13:44.26,0:13:48.35,dialog,,0,0,0,,Tapi lokasi desa sudah ketahuan\Ndan ada yang bisa merusak pelindungnya.
+Dialogue: 10,0:13:48.35,0:13:52.66,dialog,,0,0,0,,Kamulah yang mereka incar,\Njadi percuma sembunyi di desa.
+Dialogue: 10,0:13:52.66,0:13:54.27,dialog,,0,0,0,,Tidak usah kembali.
+Dialogue: 10,0:13:54.27,0:13:56.45,dialog,,0,0,0,,Mending membaur ke dataran rendah.
+Dialogue: 10,0:13:58.45,0:13:59.46,dialog,,0,0,0,,Sini.
+Dialogue: 10,0:14:09.46,0:14:11.45,dialog,,0,0,0,,Maaf lama, Hana.
+Dialogue: 10,0:14:11.45,0:14:14.00,dialog,,0,0,0,,Apa-apaan ini, Senior?
+Dialogue: 10,0:14:14.00,0:14:17.79,dialog,,0,0,0,,Aku tahu kamu bawa manusia,\Ntapi kok ada Tsugai juga?
+Dialogue: 10,0:14:19.08,0:14:19.82,dialog,,0,0,0,,Oh.
+Dialogue: 10,0:14:19.82,0:14:20.95,dialog,,0,0,0,,Dia bisa melihat.
+Dialogue: 10,0:14:20.95,0:14:22.60,dialog,,0,0,0,,Maaf, ya.
+Dialogue: 10,0:14:23.44,0:14:25.63,dialog,,0,0,0,,Akan kujelaskan sambil jalan.
+Dialogue: 10,0:14:26.17,0:14:28.58,dialog,,0,0,0,,Pokoknya kita harus pergi dulu.
+Dialogue: 10,0:14:28.58,0:14:30.65,dialog,,0,0,0,,Yuru sedang diincar.
+Dialogue: 10,0:14:30.65,0:14:33.12,dialog,,0,0,0,,Jadi dia si kembar yang digosipkan?
+Dialogue: 10,0:14:33.12,0:14:35.35,dialog,,0,0,0,,Dan mereka Penjaga Ilahi Sayuu...
+Dialogue: 10,0:14:35.35,0:14:37.85,dialog,,0,0,0,,Wah, apa ini?
+Dialogue: 10,0:14:37.85,0:14:39.94,dialog,,0,0,0,,Besinya besar.
+Dialogue: 10,0:14:39.94,0:14:42.12,dialog,,0,0,0,,Yah, mereka tidak mendengarkan.
+Dialogue: 10,0:14:42.12,0:14:43.87,dialog,,0,0,0,,Salam kenal, Yuru.
+Dialogue: 10,0:14:43.87,0:14:45.07,dialog,,0,0,0,,I-Iya.
+Dialogue: 10,0:14:45.47,0:14:47.01,dialog,,0,0,0,,Namaku Hana.
+Dialogue: 10,0:14:47.01,0:14:50.28,dialog,,0,0,0,,Aku dan Senior Dera bekerja sebagai Abdi.
+Dialogue: 10,0:14:50.74,0:14:54.37,dialog,,0,0,0,,Penjaga Ilahi Sayuu,\Nadakah pengguna Tsugai di dekat sini?
+Dialogue: 10,0:14:55.00,0:14:56.52,dialog,,0,0,0,,Tidak ada.
+Dialogue: 10,0:14:56.52,0:15:00.21,dialog,,0,0,0,,Sip, saatnya pergi ke tempat ramai.
+Dialogue: 10,0:15:00.21,0:15:01.34,dialog,,0,0,0,,Masuklah, Yuru.
+Dialogue: 10,0:15:01.34,0:15:02.80,dialog,,0,0,0,,Apa ini?
+Dialogue: 10,0:15:03.16,0:15:06.09,dialog,,0,0,0,,Aku disuruh masuk ke benda mencurigakan ini?
+Dialogue: 10,0:15:06.61,0:15:07.88,dialog,,0,0,0,,Betul juga.
+Dialogue: 10,0:15:07.88,0:15:10.34,dialog,,0,0,0,,Ini disebut mobil,
+Dialogue: 10,0:15:10.34,0:15:12.35,dialog,,0,0,0,,kendaraan dataran rendah.
+Dialogue: 10,0:15:12.35,0:15:15.01,dialog,,0,0,0,,Dan terbuat dari besi.
+Dialogue: 10,0:15:15.01,0:15:17.39,dialog,,0,0,0,,Kakak ini pengemudinya.
+Dialogue: 10,0:15:17.39,0:15:18.85,dialog,,0,0,0,,Apa sebutannya, ya?
+Dialogue: 10,0:15:21.74,0:15:24.73,dialog,,0,0,0,,Ada kuda di dalam sini,\Njadi larinya kencang!
+Dialogue: 10,0:15:26.07,0:15:27.25,dialog,,0,0,0,,Aku mengerti.
+Dialogue: 10,0:15:27.25,0:15:28.72,dialog,,0,0,0,,Begitu, ya.
+Dialogue: 10,0:15:28.72,0:15:29.84,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:15:30.74,0:15:32.18,dialog,,0,0,0,,Asal banget.
+Dialogue: 10,0:15:33.83,0:15:36.50,dialog,,0,0,0,,Jemputannya lama banget.
+Dialogue: 10,0:15:37.02,0:15:40.43,dialog,,0,0,0,,Jangan-jangan kita masih dalam pelindung?
+Dialogue: 10,0:15:40.43,0:15:43.00,dialog,,0,0,0,,Seharusnya tidak, soalnya ada sinyal.
+Dialogue: 10,0:15:43.69,0:15:47.51,dialog,,0,0,0,,Kalaupun masih di dalam,\Ntinggal aku buka lagi.
+Dialogue: 10,0:15:48.80,0:15:50.26,dialog,,0,0,0,,Ketemu.
+Dialogue: 10,0:15:50.82,0:15:54.26,dialog,,0,0,0,,Maaf lama, kelihatannya cukup kacau, ya.
+Dialogue: 10,0:15:54.26,0:15:56.89,dialog,,0,0,0,,Jin, terima kasih sudah datang.
+Dialogue: 10,0:15:57.35,0:16:00.35,dialog,,0,0,0,,Maaf memintamu ke pelosok gunung begini.
+Dialogue: 10,0:16:00.35,0:16:03.02,dialog,,0,0,0,,Katanya muncul Tsugai baru.
+Dialogue: 10,0:16:03.02,0:16:05.69,dialog,,0,0,0,,Kalau tahu, aku ikut dari awal.
+Dialogue: 10,0:16:06.35,0:16:08.09,dialog,,0,0,0,,Tolong gelar tandunya.
+Dialogue: 10,0:16:08.09,0:16:10.48,dialog,,0,0,0,,Gabuchan, bagaimana kondisimu?
+Dialogue: 10,0:16:10.48,0:16:12.20,dialog,,0,0,0,,Pendarahannya sudah berhenti.
+Dialogue: 10,0:16:12.54,0:16:16.06,dialog,,0,0,0,,Tolong cabut anak panah di bahuku nanti.
+Dialogue: 10,0:16:16.06,0:16:18.14,dialog,,0,0,0,,Kakiku juga berlubang.
+Dialogue: 10,0:16:18.14,0:16:22.25,dialog,,0,0,0,,Lukamu parah sekali,\Njangan bicara seolah itu luka kecil.
+Dialogue: 10,0:16:22.63,0:16:26.50,dialog,,0,0,0,,Santai saja, aku terbiasa sama rasa sakit.
+Dialogue: 10,0:16:27.65,0:16:30.63,dialog,,0,0,0,,Berarti, kalau si Abang tidak di sini...
+Dialogue: 10,0:16:31.03,0:16:32.48,dialog,,0,0,0,,Dia kabur.
+Dialogue: 10,0:16:32.48,0:16:34.87,dialog,,0,0,0,,Sudah dipastikan hidup, kan?
+Dialogue: 10,0:16:34.87,0:16:36.64,dialog,,0,0,0,,Dia sehat-sehat saja.
+Dialogue: 10,0:16:37.02,0:16:39.54,dialog,,0,0,0,,Kalian tidak berpapasan di jalan?
+Dialogue: 10,0:16:39.54,0:16:43.65,dialog,,0,0,0,,Semua jalan ke gunung ini\Nsudah kami blokir, sih.
+Dialogue: 10,0:16:44.10,0:16:46.27,dialog,,0,0,0,,Mungkin mereka lewat jalan pintas?
+Dialogue: 10,0:16:46.27,0:16:48.15,dialog,,0,0,0,,Atau masih di sekitar sini?
+Dialogue: 10,0:16:48.15,0:16:49.86,dialog,,0,0,0,,Andai ada helikopter...
+Dialogue: 10,0:16:51.08,0:16:53.91,dialog,,0,0,0,,Kita kehilangan dua helikopter dan pasukan.
+Dialogue: 10,0:16:54.32,0:16:56.13,dialog,,0,0,0,,Bos pasti marah.
+Dialogue: 10,0:16:56.13,0:16:58.04,dialog,,0,0,0,,Semangat, Jin.
+Dialogue: 10,0:16:58.04,0:17:01.16,dialog,,0,0,0,,Kakaknya Asa kabur sama om-om bernama Dera.
+Dialogue: 10,0:17:01.74,0:17:02.84,dialog,,0,0,0,,Dera?
+Dialogue: 10,0:17:02.84,0:17:05.71,dialog,,0,0,0,,Kayaknya dia yang menghabisi pasukan kita.
+Dialogue: 10,0:17:05.71,0:17:08.17,dialog,,0,0,0,,Pak Kagemori, bukankah Dera...
+Dialogue: 10,0:17:09.21,0:17:11.22,dialog,,0,0,0,,Klan Tadera, ya.
+Dialogue: 10,0:17:11.55,0:17:15.30,dialog,,0,0,0,,Sial sekali kita datang\Nwaktu dia ada di sini.
+Dialogue: 10,0:17:16.47,0:17:20.27,dialog,,0,0,0,,Seharusnya aku memang membawa Tsugai-ku.
+Dialogue: 10,0:17:21.84,0:17:25.48,dialog,,0,0,0,,Intinya, kami membebaskan\NPenjaga Ilahi Sayuu,
+Dialogue: 10,0:17:25.48,0:17:29.78,dialog,,0,0,0,,menjatuhkan helikopter,\Nmenghajar Tsugai musuh, dan kabur.
+Dialogue: 10,0:17:29.78,0:17:34.02,dialog,,0,0,0,,Sebagian pasukannya aku kalahkan,\Ntapi masih banyak.
+Dialogue: 10,0:17:34.02,0:17:38.49,dialog,,0,0,0,,Pasukannya banyak?\NPasti mereka musuh merepotkan!
+Dialogue: 10,0:17:38.49,0:17:41.67,dialog,,0,0,0,,Betul, kayaknya Klan Kagemori.
+Dialogue: 10,0:17:41.67,0:17:43.00,dialog,,0,0,0,,Kagemori?
+Dialogue: 10,0:17:43.00,0:17:45.84,dialog,,0,0,0,,Wajah dan namaku sudah dikenali.
+Dialogue: 10,0:17:46.67,0:17:50.00,dialog,,0,0,0,,Aku harus bercukur dan pindah rumah.
+Dialogue: 10,0:17:51.41,0:17:53.93,dialog,,0,0,0,,Padahal aku hanya ingin hidup damai.
+Dialogue: 10,0:17:57.47,0:17:59.87,dialog,,0,0,0,,Ada Tsugai mendekat.
+Dialogue: 10,0:17:59.87,0:18:01.10,dialog,,0,0,0,,Serius?
+Dialogue: 10,0:18:01.10,0:18:03.43,dialog,,0,0,0,,Wah, kita dibuntuti?
+Dialogue: 10,0:18:03.43,0:18:06.16,dialog,,0,0,0,,Cepat banget?
+Dialogue: 10,0:18:06.16,0:18:07.55,dialog,,0,0,0,,Jangan khawatir.
+Dialogue: 10,0:18:09.24,0:18:11.99,dialog,,0,0,0,,Kita tidak dalam bahaya.
+Dialogue: 10,0:18:12.87,0:18:14.66,dialog,,0,0,0,,Mereka teman lama kami.
+Dialogue: 10,0:18:21.97,0:18:24.46,dialog,,0,0,0,,Lama tidak berjumpa, Sayuu.
+Dialogue: 10,0:18:24.87,0:18:28.75,dialog,,0,0,0,,Kalian ada di sini,\Nberarti sudah dapat tuan baru, ya?
+Dialogue: 10,0:18:28.75,0:18:33.30,dialog,,0,0,0,,Iya, saking lamanya tersegel\Nkami tidak tahu apa-apa.
+Dialogue: 10,0:18:33.30,0:18:35.34,dialog,,0,0,0,,Sudah 400 tahun.
+Dialogue: 10,0:18:35.34,0:18:38.12,dialog,,0,0,0,,Tuan baru kami masih anak-anak.
+Dialogue: 10,0:18:38.12,0:18:41.39,dialog,,0,0,0,,Itu bagus, aku suka anak-anak.
+Dialogue: 10,0:18:41.82,0:18:45.23,dialog,,0,0,0,,Dia kembar yang memisah siang dan malam.
+Dialogue: 10,0:18:47.86,0:18:49.59,dialog,,0,0,0,,Pasti berat, ya.
+Dialogue: 10,0:18:51.26,0:18:52.94,dialog,,0,0,0,,Apa rencana kalian?
+Dialogue: 10,0:18:52.94,0:18:57.64,dialog,,0,0,0,,Entahlah, tapi kami mau\Nsembunyi dulu di desa yang ramai.
+Dialogue: 10,0:18:58.23,0:18:59.53,dialog,,0,0,0,,Begitu, ya.
+Dialogue: 10,0:19:00.14,0:19:02.69,dialog,,0,0,0,,Kalau kembali, ceritakan kisah kalian, ya.
+Dialogue: 10,0:19:04.42,0:19:06.25,dialog,,0,0,0,,Selamat bertualang.
+Dialogue: 10,0:19:09.42,0:19:13.02,dialog,,0,0,0,,Pertama kali aku melihatnya!
+Dialogue: 10,0:19:13.02,0:19:14.88,dialog,,0,0,0,,Ternyata benaran ada!
+Dialogue: 10,0:19:14.88,0:19:16.76,dialog,,0,0,0,,Tadi itu apa?
+Dialogue: 10,0:19:16.76,0:19:18.38,dialog,,0,0,0,,Tidak sopan!
+Dialogue: 10,0:19:18.79,0:19:20.36,dialog,,0,0,0,,Dia Oshirasama!
+Dialogue: 10,0:19:20.36,0:19:24.00,dialog,,0,0,0,,Dia itu dewa,\Nlevelnya berbeda dengan Tsugai biasa!
+Dialogue: 10,0:19:24.00,0:19:24.81,dialog,,0,0,0,,Level?
+Dialogue: 10,0:19:24.81,0:19:26.23,dialog,,0,0,0,,Tingkatan!
+Dialogue: 10,0:19:26.70,0:19:29.44,dialog,,0,0,0,,Hoki banget bisa melihatnya selagi hidup.
+Dialogue: 10,0:19:29.44,0:19:32.33,dialog,,0,0,0,,Aku bersyukur masih hidup.
+Dialogue: 10,0:19:33.29,0:19:37.06,dialog,,0,0,0,,Padahal kita juga\Ndianggap dewa kalau di desa.
+Dialogue: 10,0:19:37.06,0:19:40.16,dialog,,0,0,0,,Perlakuannya beda banget.
+Dialogue: 10,0:19:40.16,0:19:42.41,dialog,,0,0,0,,Ternyata Tsugai itu beragam, ya.
+Dialogue: 10,0:19:42.41,0:19:43.79,dialog,,0,0,0,,Betul.
+Dialogue: 10,0:19:43.79,0:19:47.36,dialog,,0,0,0,,Sebenarnya manusia melabeli mereka\Nsecara sepihak saja, sih.
+Dialogue: 10,0:19:47.36,0:19:48.50,dialog,,0,0,0,,Melabeli?
+Dialogue: 10,0:19:48.50,0:19:51.85,dialog,,0,0,0,,Membagi berdasarkan jenisnya.
+Dialogue: 10,0:19:51.85,0:19:54.85,dialog,,0,0,0,,Ada yang dianggap dewa maupun youkai.
+Dialogue: 10,0:19:54.85,0:19:59.20,dialog,,0,0,0,,Kayak Oshirasama tadi,\Nada yang hidup santai bareng manusia
+Dialogue: 10,0:19:59.20,0:20:01.62,dialog,,0,0,0,,sambil bawa hoki ke pemiliknya.
+Dialogue: 10,0:20:01.62,0:20:05.47,dialog,,0,0,0,,Tapi ada juga yang memancing\Ntuannya untuk berbuat jahat.
+Dialogue: 10,0:20:05.47,0:20:09.09,dialog,,0,0,0,,Mungkin gigi palsu itu tipe petarung.
+Dialogue: 10,0:20:09.09,0:20:11.60,dialog,,0,0,0,,Mereka Tsugai rahang atas dan rahang bawah.
+Dialogue: 10,0:20:12.31,0:20:15.98,dialog,,0,0,0,,Bahkan kudengar ada yang memakan\Ntuannya karena tidak suka.
+Dialogue: 10,0:20:16.59,0:20:20.74,dialog,,0,0,0,,Maaf, aku yang membiarkan Kakak kabur.
+Dialogue: 10,0:20:20.74,0:20:23.37,dialog,,0,0,0,,Aku akan ikut menghadap Bos.
+Dialogue: 10,0:20:23.37,0:20:27.59,dialog,,0,0,0,,Asa tidak bersalah,\Ndia cuma mau melindungiku.
+Dialogue: 10,0:20:27.59,0:20:30.35,dialog,,0,0,0,,Tidak usah khawatir.
+Dialogue: 10,0:20:30.35,0:20:33.55,dialog,,0,0,0,,Laporan bahwa dia akan hidup\Ndi dataran rendah
+Dialogue: 10,0:20:33.55,0:20:35.71,dialog,,0,0,0,,sudah cukup buat Bos.
+Dialogue: 10,0:20:35.71,0:20:40.09,dialog,,0,0,0,,Kalau tidak ada Asa, aku pasti tertangkap.
+Dialogue: 10,0:20:40.51,0:20:42.85,dialog,,0,0,0,,Tsugai-nya sekuat itu?
+Dialogue: 10,0:20:42.85,0:20:45.43,dialog,,0,0,0,,Kuat, sih.
+Dialogue: 10,0:20:45.43,0:20:48.43,dialog,,0,0,0,,Tapi aku begini karena panah kakaknya Asa.
+Dialogue: 10,0:20:48.43,0:20:51.98,dialog,,0,0,0,,Dia melumpuhkan kaki dan tangan dominanku.
+Dialogue: 10,0:20:51.98,0:20:54.30,dialog,,0,0,0,,Wah, ngeri juga si Abang.
+Dialogue: 10,0:20:54.30,0:20:57.50,dialog,,0,0,0,,Kakak memang pemburu sejati.
+Dialogue: 10,0:21:07.42,0:21:10.88,dialog,,0,0,0,,Sial, hujannya deras.
+Dialogue: 10,0:21:10.88,0:21:15.09,dialog,,0,0,0,,Kalau tidak segera ketemu Pak Kagemori,\Nkita bakal ditinggal.
+Dialogue: 10,0:21:15.09,0:21:16.03,dialog,,0,0,0,,Ayo ber...
+Dialogue: 10,0:21:17.06,0:21:19.02,dialog,,0,0,0,,gegas...
+Dialogue: 10,0:21:23.17,0:21:25.68,dialog,,0,0,0,,Sudah lima kali lewat tempat ini.
+Dialogue: 10,0:21:26.14,0:21:28.44,dialog,,0,0,0,,Kita terjebak.
+Dialogue: 10,0:23:33.02,0:23:35.92,dialog,,0,0,0,,Setelah buang hajat, siram.
+Dialogue: 10,0:23:35.92,0:23:38.53,dialog,,0,0,0,,Prefektur Guntama.
+Dialogue: 10,0:23:38.53,0:23:42.03,dialog,,0,0,0,,Kenapa aku harus menikah sama Senior?

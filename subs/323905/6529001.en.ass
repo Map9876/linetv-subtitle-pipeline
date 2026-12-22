@@ -1,0 +1,504 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.73,5-normal,,0,0,0,,{\move(1120,240,939,596,0,3712)\frz340.8\fs80\b1\bord0\c&H4A3C39&}District 7
+Dialogue: 0,0:03:35.23,0:03:38.99,5-normal,,0,0,0,,{\fs95\bord0\fad(600,0)\b1\c&HC5EC10&\pos(1102,55.667)}A Certain {\c&HC41EE1&}Dark Side's Item
+Dialogue: 0,0:03:38.99,0:03:41.45,5-normal,,0,0,0,,{\move(918,122,694,122,20,2440)\frz\fs100\b1\bord3\c&HF49C37&\3c&HBE400B&}District 3
+Dialogue: 0,0:03:54.17,0:03:56.38,5-normal,,0,0,0,,{\fs70\bord3\b1\pos(666,66)\c&H4967D8&\3c&HF4EDD1&}Shoot Up High!
+Dialogue: 0,0:05:45.80,0:05:46.88,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Right?
+Dialogue: 0,0:07:16.06,0:07:18.77,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Is there a problem\Nwith me just walking in?
+Dialogue: 0,0:07:18.77,0:07:21.39,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Are you saying executives\Nhave to arrive by car?
+Dialogue: 0,0:07:22.12,0:07:24.73,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- No, it's not like that...
+Dialogue: 0,0:07:24.73,0:07:28.32,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Since you usually commute by car,\NI was a bit worried.
+Dialogue: 0,0:07:28.32,0:07:31.86,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- And it's my job to make sure everything is okay.
+Dialogue: 0,0:07:31.86,0:07:34.87,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- You've made enough sure, haven't you?
+Dialogue: 0,0:07:58.16,0:07:59.54,5-normal,,0,0,0,,{\fs75\fad(400,0)\bord3\b1\c&HF9FBF9&\3c&HCAA178&\pos(1384,402)\frz297.6}Employee ID Card
+Dialogue: 0,0:09:30.73,0:09:33.28,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Ugh, guess there's no stopping you, huh?
+Dialogue: 0,0:09:48.37,0:09:50.34,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- The sensors have detected an abnormality.
+Dialogue: 0,0:09:50.34,0:09:54.21,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- All staff, please evacuate the building promptly.
+Dialogue: 0,0:10:45.72,0:10:47.39,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- I've connected to the server now!
+Dialogue: 0,0:10:47.39,0:10:50.40,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Siphoning data now!
+Dialogue: 0,0:14:14.50,0:14:16.96,4-normal,,0,0,0,,{\fs90\bord0\b1\c&HFFFFFF&\3c&H919191&\pos(206.333,352)}Episode 5 Infiltration
+Dialogue: 0,0:14:14.50,0:14:16.96,5-normal,,0,0,0,,{\fs75\bord0\b1\c&HC5EC10&\pos(1602,374)}A Certain {\c&HC41EE1&}Dark Side's Item
+Dialogue: 0,0:15:19.46,0:15:21.87,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- La-la-la-lunchtime!
+Dialogue: 0,0:15:53.55,0:15:54.43,5-normal,,0,0,0,,{\pos(546,656)\frz350.8\fs80\b1\bord4\c&H2D7CB7&\3c&H261898&}Super-Scientific Chinese Cuisine
+Dialogue: 0,0:16:21.96,0:16:23.46,5-normal,,0,0,0,,{\fs70\fad(240,0)\bord3\c&HEAEBFF&\b1\3c&H2414A1&\pos(885.333,498)\frz32.97}Cold Summer Ramen,\N{\c&H3318B9&\3c&HF1F1F1&}Summer Special
+Dialogue: 0,0:16:21.96,0:16:23.46,5-normal,,0,0,0,,{\fs65\b1\frz32.97\bord3\c&HEFF3FF&\3c&H272C70&\fad(240,0)\pos(462.133,724.6)}Recommended
+Dialogue: 0,0:17:20.45,0:17:22.66,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Hey, you listenin'? Huh?
+Dialogue: 0,0:17:22.66,0:17:23.75,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- Shut up, Kinuhata.
+Dialogue: 0,0:17:23.73,0:17:25.69,5-normal,,0,0,0,,{\fs70\b1\bord3\c&H11161D&\3c&HDDF5F1&\frz349.7\pos(966.6,450.467)}Ground Red\NChili Pepper
+Dialogue: 0,0:17:50.73,0:17:52.78,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- One, just one!
+Dialogue: 0,0:17:52.78,0:17:54.36,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- One bite of my almond tofu
+Dialogue: 0,0:17:54.36,0:17:58.41,5-normal,,0,0,0,,{\an8\fs90\bord3\b1}- for that sesame dumplings\Nbasically isn't such a bad trade!
+Dialogue: 0,0:21:25.38,0:21:27.47,4-normal,,0,0,0,,{\fs65\bord3\c&H6534D2&\b1\3c&HEFEBF5&\frz7.626\pos(852.667,670.667)}New message from\NShizuri Mugino
+Dialogue: 0,0:21:42.98,0:21:47.95,5-normal,,0,0,0,,{\fs70\bord3\b1\c&H414EC1&\3c&HFFFFFF&\pos(1598,100)}Tanabata-{\c&H9D6D61&\3c&HFFFFFF&}Exclusive\N{\c&H81C170&\3c&HFFFFFF&}Bamboo Leaf {\c&H3864C6&}Ice Cream
+Dialogue: 0,0:00:04.46,0:00:06.59,dialogue,,0,0,0,,I'm home...
+Dialogue: 0,0:00:21.98,0:00:25.60,dialogue,,0,0,0,,Yep, the base body condition\Nis pretty decent, I'd say.
+Dialogue: 0,0:00:25.60,0:00:27.61,dialogue,,0,0,0,,Now then...
+Dialogue: 0,0:00:28.44,0:00:30.65,dialogue,,0,0,0,,Male, 52 years old.
+Dialogue: 0,0:00:30.65,0:00:33.24,dialogue,,0,0,0,,Black hair, slightly oily.
+Dialogue: 0,0:00:33.24,0:00:35.74,dialogue,,0,0,0,,Refer to the separate sheet\Nfor the distribution of gray hair.
+Dialogue: 0,0:00:36.31,0:00:38.83,dialogue,,0,0,0,,Skin type with cool undertone, also oily.
+Dialogue: 0,0:00:38.83,0:00:42.45,dialogue,,0,0,0,,Eye color is blackish with\Na slight tinge of brown.
+Dialogue: 0,0:00:42.45,0:00:46.38,dialogue,,0,0,0,,Perhaps it would be better to condition\Nthe skin to be a bit rougher?
+Dialogue: 0,0:00:47.13,0:00:50.30,dialogue,,0,0,0,,Oh, the managing director\Nalso doesn't smoke.
+Dialogue: 0,0:00:50.30,0:00:52.88,dialogue,,0,0,0,,Tobacco smell is a no-no.
+Dialogue: 0,0:00:52.88,0:00:57.39,dialogue,,0,0,0,,I'll just use an odorless cool mint\Ntablet to deal with that...
+Dialogue: 0,0:00:58.55,0:01:02.77,dialogue,,0,0,0,,His dialect is standard Japanese\Nwith a slight Tokai accent.
+Dialogue: 0,0:01:02.77,0:01:04.23,dialogue,,0,0,0,,Dry eyes.
+Dialogue: 0,0:01:04.23,0:01:07.44,dialogue,,0,0,0,,Has stiffness from his neck\Nthrough both shoulders.
+Dialogue: 0,0:01:07.44,0:01:10.40,dialogue,,0,0,0,,Shifts weight to the right leg\Nwhen standing.
+Dialogue: 0,0:01:10.90,0:01:13.15,dialogue,,0,0,0,,Holds chopsticks incorrectly.
+Dialogue: 0,0:01:13.15,0:01:15.78,dialogue,,0,0,0,,Tends to answer questions with questions.
+Dialogue: 0,0:01:16.28,0:01:18.74,dialogue,,0,0,0,,Basically looks down\Non anyone of lower status.
+Dialogue: 0,0:01:18.74,0:01:21.29,dialogue,,0,0,0,,Becomes a mouth-breather\Nwhen panicked...
+Dialogue: 0,0:01:21.78,0:01:23.25,dialogue,,0,0,0,,It's your turn, Hanano.
+Dialogue: 0,0:01:23.25,0:01:25.25,dialogue,,0,0,0,,We're going with the plan that uses you.
+Dialogue: 0,0:01:25.25,0:01:26.29,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:01:26.29,0:01:29.04,dialogue,,0,0,0,,If we just keep questioning\Nthe shady crowd over and over,
+Dialogue: 0,0:01:29.04,0:01:31.63,dialogue,,0,0,0,,we won't get any info\Nrelated to the Colosseum.
+Dialogue: 0,0:01:31.63,0:01:35.59,dialogue,,0,0,0,,As for leads, all we have is\Nthe company's managing director.
+Dialogue: 0,0:01:36.17,0:01:38.09,dialogue,,0,0,0,,- So, Hanano...\N- Y-Yes?
+Dialogue: 0,0:01:38.09,0:01:43.27,dialogue,,0,0,0,,I need you to find out who's paying\Nlarge insurance payouts to whom,
+Dialogue: 0,0:01:43.64,0:01:46.02,dialogue,,0,0,0,,by looking it up on the HQ's\Ncentral server, obviously.
+Dialogue: 0,0:01:46.02,0:01:49.23,dialogue,,0,0,0,,Uh, I don't know anything\Nabout hacking a server...
+Dialogue: 0,0:01:49.23,0:01:52.15,dialogue,,0,0,0,,It's not something you can\Nhack from the outside, you know.
+Dialogue: 0,0:01:52.15,0:01:54.15,dialogue,,0,0,0,,Which is exactly why we choose you.
+Dialogue: 0,0:01:54.69,0:01:58.36,dialogue,,0,0,0,,Disguise yourself as the managing director\Nand walk boldly in through the front.
+Dialogue: 0,0:01:59.93,0:02:02.10,dialogue,,0,0,0,,I guess this will do...
+Dialogue: 0,0:02:03.70,0:02:08.46,dialogue,,0,0,0,,I wish I had friends who would cosplay\NMagical Powered Kanamin with me...
+Dialogue: 0,0:02:29.54,0:02:34.50,dialogue,,0,0,0,,♪Zero light, deep within it,\NI breathe shallowly♪
+Dialogue: 0,0:02:34.50,0:02:39.55,dialogue,,0,0,0,,♪No such thing as justice\Nwas ever here in the first place♪
+Dialogue: 0,0:02:39.55,0:02:42.17,dialogue,,0,0,0,,♪A rain of gunfire, scorching echoes♪
+Dialogue: 0,0:02:42.17,0:02:44.64,dialogue,,0,0,0,,♪I trample down anything\Nthat stands in my way♪
+Dialogue: 0,0:02:44.64,0:02:47.01,dialogue,,0,0,0,,♪Exploding flashes, a gray wind♪
+Dialogue: 0,0:02:47.01,0:02:50.35,dialogue,,0,0,0,,♪The boundary line is a meltdown♪
+Dialogue: 0,0:02:50.35,0:02:59.44,dialogue,,0,0,0,,♪Loneliness can never\Nbe filled by loneliness♪
+Dialogue: 0,0:03:00.15,0:03:02.74,dialogue,,0,0,0,,♪Even so♪
+Dialogue: 0,0:03:02.74,0:03:07.83,dialogue,,0,0,0,,♪Under the broken sky,\Nwe rewrite the stars♪
+Dialogue: 0,0:03:07.83,0:03:15.29,dialogue,,0,0,0,,♪Even if this is nothing\Nmore than a fleeting blink♪
+Dialogue: 0,0:03:15.29,0:03:17.75,dialogue,,0,0,0,,♪The wishes that have seeped through♪
+Dialogue: 0,0:03:17.75,0:03:24.55,dialogue,,0,0,0,,♪Turn into a sequence carved with\Nour backs to each other♪
+Dialogue: 0,0:03:24.55,0:03:29.56,dialogue,,0,0,0,,♪Just stay in this fleeting heat♪
+Dialogue: 0,0:03:39.97,0:03:41.47,dialogue,,0,0,0,,Ouch...
+Dialogue: 0,0:03:42.01,0:03:44.43,dialogue,,0,0,0,,My whole body is stiff as a board.
+Dialogue: 0,0:03:44.43,0:03:46.80,dialogue,,0,0,0,,This is why I hate used cars...
+Dialogue: 0,0:03:46.80,0:03:47.89,dialogue,,0,0,0,,Basically,
+Dialogue: 0,0:03:47.89,0:03:52.60,dialogue,,0,0,0,,the funds are tight, so that's why\Nwe had to cut corners, mind you.
+Dialogue: 0,0:03:54.92,0:03:56.40,dialogue,,0,0,0,,Are they doing fireworks?
+Dialogue: 0,0:03:58.53,0:04:00.48,dialogue,,0,0,0,,- It opened!\N- It went that way!
+Dialogue: 0,0:04:00.49,0:04:02.36,dialogue,,0,0,0,,Kids sure are full of energy...
+Dialogue: 0,0:04:02.36,0:04:06.07,dialogue,,0,0,0,,Basically, it's not summer vacation yet.\NAre they ditching school?
+Dialogue: 0,0:04:06.07,0:04:07.91,dialogue,,0,0,0,,Maybe it's a school anniversary?
+Dialogue: 0,0:04:07.91,0:04:10.70,dialogue,,0,0,0,,Honestly, Frenda-san sensing the smell\Nof gunpowder from this distance
+Dialogue: 0,0:04:10.71,0:04:14.00,dialogue,,0,0,0,,and getting excited\Nfor it is ultra not normal.
+Dialogue: 0,0:04:15.17,0:04:17.59,dialogue,,0,0,0,,Frenda, that's not a compliment.
+Dialogue: 0,0:04:17.59,0:04:19.38,dialogue,,0,0,0,,Kinuhata's genuinely\Nweirded out.
+Dialogue: 0,0:04:19.38,0:04:21.05,dialogue,,0,0,0,,Anyway, Mugino...
+Dialogue: 0,0:04:21.05,0:04:23.23,dialogue,,0,0,0,,Are you sure Hanano can handle it?
+Dialogue: 0,0:04:23.23,0:04:25.22,dialogue,,0,0,0,,We're dealing with that\Nold man's company, right?
+Dialogue: 0,0:04:25.22,0:04:27.14,dialogue,,0,0,0,,Basically, an infiltration like this
+Dialogue: 0,0:04:27.14,0:04:30.81,dialogue,,0,0,0,,is something I could breeze through\Nwith a full-on cute act!
+Dialogue: 0,0:04:30.81,0:04:32.93,dialogue,,0,0,0,,That you could so far, but...
+Dialogue: 0,0:04:32.93,0:04:37.36,dialogue,,0,0,0,,Now that we have a disguise specialist,\Nit's better to use her instead, right?
+Dialogue: 0,0:04:38.57,0:04:39.78,dialogue,,0,0,0,,Then I would say...
+Dialogue: 0,0:04:39.78,0:04:43.21,dialogue,,0,0,0,,"My! Basically my share\Nof the job got taken!"
+Dialogue: 0,0:04:43.21,0:04:45.74,dialogue,,0,0,0,,Mugino's just worried about you.
+Dialogue: 0,0:04:45.74,0:04:48.83,dialogue,,0,0,0,,She fears you might do something\Ndangerous, like using a honey trap.
+Dialogue: 0,0:04:48.83,0:04:50.04,dialogue,,0,0,0,,I know!
+Dialogue: 0,0:04:50.04,0:04:53.71,dialogue,,0,0,0,,Rather, I'll be in control\Nand won't let them lay a finger on me!
+Dialogue: 0,0:04:53.71,0:04:55.62,dialogue,,0,0,0,,Basically, while luring them,
+Dialogue: 0,0:04:55.62,0:04:59.00,dialogue,,0,0,0,,it's important to draw the line\Nand follow through!
+Dialogue: 0,0:04:59.75,0:05:00.88,dialogue,,0,0,0,,Hanano.
+Dialogue: 0,0:05:00.88,0:05:01.96,dialogue,,0,0,0,,You ready?
+Dialogue: 0,0:05:01.96,0:05:03.59,dialogue,,0,0,0,,Y-Yes...
+Dialogue: 0,0:05:05.10,0:05:06.76,dialogue,,0,0,0,,U-Umm...
+Dialogue: 0,0:05:06.76,0:05:10.31,dialogue,,0,0,0,,W-Whether this infiltration\Nsucceeds or fails,
+Dialogue: 0,0:05:10.31,0:05:12.89,dialogue,,0,0,0,,a lot of people will see me, right?
+Dialogue: 0,0:05:12.89,0:05:14.14,dialogue,,0,0,0,,I feel like
+Dialogue: 0,0:05:14.14,0:05:17.35,dialogue,,0,0,0,,the real managing director is going\Nto get arrested in a scandal, though...
+Dialogue: 0,0:05:17.35,0:05:18.52,dialogue,,0,0,0,,Then what?
+Dialogue: 0,0:05:18.52,0:05:21.27,dialogue,,0,0,0,,He's a scumbag who knows\Npeople are dying continuously
+Dialogue: 0,0:05:21.27,0:05:23.53,dialogue,,0,0,0,,but never even reports it to Anti-Skill,
+Dialogue: 0,0:05:23.53,0:05:28.36,dialogue,,0,0,0,,and also commits fraud at his company\Nfor his own sake.
+Dialogue: 0,0:05:28.37,0:05:30.37,dialogue,,0,0,0,,But if he has a family or something,
+Dialogue: 0,0:05:30.37,0:05:34.62,dialogue,,0,0,0,,basically, it's best to tell them\Nto split up early after all.
+Dialogue: 0,0:05:34.62,0:05:36.82,dialogue,,0,0,0,,Ah, yeah, maybe...
+Dialogue: 0,0:05:36.82,0:05:39.59,dialogue,,0,0,0,,Even if they rush to get a divorce\Nafter that idiot gets arrested,
+Dialogue: 0,0:05:39.59,0:05:41.41,dialogue,,0,0,0,,they might still be treated\Nas accomplices
+Dialogue: 0,0:05:41.42,0:05:45.80,dialogue,,0,0,0,,and held liable for damages\Nand other legal liabilities.
+Dialogue: 0,0:05:46.17,0:05:49.01,dialogue,,0,0,0,,That's the kindest advice you'll get...
+Dialogue: 0,0:05:49.01,0:05:51.33,dialogue,,0,0,0,,The dark side is really that terrifying.
+Dialogue: 0,0:05:51.97,0:05:55.23,dialogue,,0,0,0,,It's the perfect time for\Nthe executive to arrive at work.
+Dialogue: 0,0:05:55.23,0:05:56.60,dialogue,,0,0,0,,- Hanano!\N- Yes?
+Dialogue: 0,0:05:57.14,0:05:59.90,dialogue,,0,0,0,,You enter the company building\Nas the managing director.
+Dialogue: 0,0:05:59.90,0:06:02.98,dialogue,,0,0,0,,Straight through the front doors.
+Dialogue: 0,0:06:02.98,0:06:04.19,dialogue,,0,0,0,,And then?
+Dialogue: 0,0:06:04.19,0:06:09.36,dialogue,,0,0,0,,Um, take the elevator to the upper floors\Nby using a senior staff key card,
+Dialogue: 0,0:06:09.36,0:06:11.58,dialogue,,0,0,0,,and headed straight\Nto the central server.
+Dialogue: 0,0:06:11.58,0:06:14.74,dialogue,,0,0,0,,In other words, when I use\Nthe elevator from the ground floor,
+Dialogue: 0,0:06:14.74,0:06:17.29,dialogue,,0,0,0,,it's best for me to be alone...
+Dialogue: 0,0:06:17.29,0:06:18.37,dialogue,,0,0,0,,Yep, sounds right.
+Dialogue: 0,0:06:18.37,0:06:19.37,dialogue,,0,0,0,,Here.
+Dialogue: 0,0:06:19.37,0:06:22.50,dialogue,,0,0,0,,Once you connect that to\Nthe central server with a cable,
+Dialogue: 0,0:06:22.50,0:06:25.89,dialogue,,0,0,0,,the program will automatically\Nsiphon off the data we need.
+Dialogue: 0,0:06:25.89,0:06:28.22,dialogue,,0,0,0,,So no need for funny stuff.
+Dialogue: 0,0:06:28.22,0:06:30.43,dialogue,,0,0,0,,And don't get caught at reception, okay?
+Dialogue: 0,0:06:31.20,0:06:32.08,dialogue,,0,0,0,,O...
+Dialogue: 0,0:06:34.35,0:06:36.18,dialogue,,0,0,0,,Obviously!
+Dialogue: 0,0:06:36.18,0:06:38.75,dialogue,,0,0,0,,Who do you think I am?
+Dialogue: 0,0:06:42.44,0:06:43.44,dialogue,,0,0,0,,Well then...
+Dialogue: 0,0:06:43.82,0:06:44.98,dialogue,,0,0,0,,I'm going in.
+Dialogue: 0,0:06:47.49,0:06:50.86,dialogue,,0,0,0,,Comms and security footage\Nare both clear, Hanano.
+Dialogue: 0,0:06:50.86,0:06:55.12,dialogue,,0,0,0,,Still, taking over all the security\Ncameras in the target building...
+Dialogue: 0,0:06:55.12,0:06:57.75,dialogue,,0,0,0,,Basically, how in the world\Ndid you tap into them?
+Dialogue: 0,0:06:58.33,0:07:02.20,dialogue,,0,0,0,,Apparently the security cameras' fiber\Noptics are all bundled together first,
+Dialogue: 0,0:07:02.20,0:07:06.13,dialogue,,0,0,0,,then the data is passed to the security\Ncompany through one thick line.
+Dialogue: 0,0:07:06.51,0:07:10.13,dialogue,,0,0,0,,So we tamper with that point\Nand monitor the footage.
+Dialogue: 0,0:07:10.13,0:07:14.19,dialogue,,0,0,0,,It's handled by a subordinate dressed in\Nwork clothes, so I don't know the details.
+Dialogue: 0,0:07:14.19,0:07:16.06,dialogue,,0,0,0,,Huh? What's your deal?
+Dialogue: 0,0:07:16.68,0:07:17.68,dialogue,,0,0,0,,Wait.
+Dialogue: 0,0:07:18.18,0:07:19.39,dialogue,,0,0,0,,Has she been found out?
+Dialogue: 0,0:07:19.39,0:07:21.39,dialogue,,0,0,0,,Well, how does that ultra-look?
+Dialogue: 0,0:07:21.39,0:07:23.73,dialogue,,0,0,0,,The guy was absent without\Nleave for quite a bit,
+Dialogue: 0,0:07:23.73,0:07:26.02,dialogue,,0,0,0,,so they probably started\Nkeeping tabs on him, I guess?
+Dialogue: 0,0:07:26.69,0:07:28.90,dialogue,,0,0,0,,But if they awkwardly poke around
+Dialogue: 0,0:07:28.90,0:07:31.86,dialogue,,0,0,0,,and end up uncovering an affair\Nor something, it's no good,
+Dialogue: 0,0:07:31.86,0:07:34.99,dialogue,,0,0,0,,so no staff would directly\Nquestion him about it.
+Dialogue: 0,0:07:41.04,0:07:42.71,dialogue,,0,0,0,,Come on, come on, come on...
+Dialogue: 0,0:07:42.71,0:07:43.79,dialogue,,0,0,0,,- Basically,\N- Come on, come on, come on...
+Dialogue: 0,0:07:43.79,0:07:46.29,dialogue,,0,0,0,,moving like that looks risky, so why do it?
+Dialogue: 0,0:07:46.29,0:07:48.09,dialogue,,0,0,0,,Are you challenging yourself or what?
+Dialogue: 0,0:07:48.09,0:07:50.67,dialogue,,0,0,0,,Easy for you to say that\Nwhen you're just watching!
+Dialogue: 0,0:07:50.67,0:07:53.47,dialogue,,0,0,0,,My life and my future\Nare on the line here!
+Dialogue: 0,0:07:53.47,0:07:57.01,dialogue,,0,0,0,,Please don't abandon me\Nif something happens, okay?!
+Dialogue: 0,0:07:58.56,0:08:00.73,dialogue,,0,0,0,,Well, Mugino-san...
+Dialogue: 0,0:08:00.73,0:08:03.85,dialogue,,0,0,0,,What floor was\Nthe ultra-central server on again?
+Dialogue: 0,0:08:03.85,0:08:05.56,dialogue,,0,0,0,,The 28th floor.
+Dialogue: 0,0:08:05.56,0:08:10.07,dialogue,,0,0,0,,Hanano, if the company's security team\Nsurrounds you, there's no escape.
+Dialogue: 0,0:08:11.32,0:08:13.74,dialogue,,0,0,0,,I will literally curse you all, for real!
+Dialogue: 0,0:08:14.49,0:08:18.08,dialogue,,0,0,0,,Who is that munching popcorn\Nright next to the mic?!
+Dialogue: 0,0:08:18.08,0:08:19.16,dialogue,,0,0,0,,Dunno.
+Dialogue: 0,0:08:19.16,0:08:21.71,dialogue,,0,0,0,,Who would ultra do something like that?
+Dialogue: 0,0:08:29.92,0:08:32.68,dialogue,,0,0,0,,So this is the central server room...
+Dialogue: 0,0:08:34.09,0:08:37.01,dialogue,,0,0,0,,Um, the password is 10 digits long...
+Dialogue: 0,0:08:39.60,0:08:41.81,dialogue,,0,0,0,,What, no way, are you serious?
+Dialogue: 0,0:08:41.81,0:08:44.31,dialogue,,0,0,0,,Uwaa... Why won't it open?!
+Dialogue: 0,0:08:45.56,0:08:47.38,dialogue,,0,0,0,,What's going on here?
+Dialogue: 0,0:08:47.86,0:08:49.86,dialogue,,0,0,0,,Didn't we spend a whole week
+Dialogue: 0,0:08:49.86,0:08:53.28,dialogue,,0,0,0,,investigating the managing\Ndirector from top to bottom?!
+Dialogue: 0,0:08:53.28,0:08:55.86,dialogue,,0,0,0,,That one week seems\Nto be the exact problem!
+Dialogue: 0,0:08:55.86,0:08:58.87,dialogue,,0,0,0,,It seems the door password\Nchanges weekly...
+Dialogue: 0,0:08:58.87,0:09:03.91,dialogue,,0,0,0,,so with only the managing\Ndirector's info up to July 1st...
+Dialogue: 0,0:09:03.91,0:09:07.04,dialogue,,0,0,0,,I don't know this week's\Ncorrect password...
+Dialogue: 0,0:09:07.58,0:09:09.21,dialogue,,0,0,0,,Im-ply-ing?
+Dialogue: 0,0:09:10.62,0:09:12.58,dialogue,,0,0,0,,Isn't there any trick\Nto bypass it or something?!
+Dialogue: 0,0:09:12.95,0:09:14.26,dialogue,,0,0,0,,That's, uh...
+Dialogue: 0,0:09:14.26,0:09:17.68,dialogue,,0,0,0,,For instance, if a disaster big enough\Nto bring this whole building down happens,
+Dialogue: 0,0:09:17.68,0:09:19.64,dialogue,,0,0,0,,there's supposed to be a mechanism
+Dialogue: 0,0:09:19.64,0:09:23.27,dialogue,,0,0,0,,to forcibly unlock all doors\Nto prioritize personnel evacuation.
+Dialogue: 0,0:09:25.39,0:09:27.06,dialogue,,0,0,0,,Frenda, you stay put.
+Dialogue: 0,0:09:28.78,0:09:30.59,dialogue,,0,0,0,,Frenda, watch the surroundings.
+Dialogue: 0,0:09:31.12,0:09:32.63,dialogue,,0,0,0,,Takitsubo, use that thing.
+Dialogue: 0,0:09:33.20,0:09:34.24,dialogue,,0,0,0,,Roger.
+Dialogue: 0,0:09:34.24,0:09:36.24,dialogue,,0,0,0,,Well then, let's get moving.
+Dialogue: 0,0:09:36.24,0:09:37.49,dialogue,,0,0,0,,Ugh...
+Dialogue: 0,0:09:38.14,0:09:39.28,dialogue,,0,0,0,,Basically,
+Dialogue: 0,0:09:39.28,0:09:43.62,dialogue,,0,0,0,,I hope no civilians are unfortunate enough\Nto witness the dark side's bad deeds.
+Dialogue: 0,0:09:50.67,0:09:52.88,dialogue,,0,0,0,,What... What are you doing?!
+Dialogue: 0,0:09:52.88,0:09:54.21,dialogue,,0,0,0,,What do you mean by "what"?
+Dialogue: 0,0:09:54.21,0:09:57.59,dialogue,,0,0,0,,You said that all locks\Nrelease during a disaster, right?
+Dialogue: 0,0:09:57.59,0:09:59.68,dialogue,,0,0,0,,So, well, I did it in a jiffy.
+Dialogue: 0,0:10:00.55,0:10:02.18,dialogue,,0,0,0,,Don't worry,
+Dialogue: 0,0:10:02.18,0:10:07.14,dialogue,,0,0,0,,I had Takitsubo check for human signals\Nnearby and only blasted at an empty spot.
+Dialogue: 0,0:10:07.64,0:10:11.19,dialogue,,0,0,0,,As expected of Mugino,\Nsaving money that way.
+Dialogue: 0,0:10:11.19,0:10:14.94,dialogue,,0,0,0,,This building belongs to\Na normal corporation, you know.
+Dialogue: 0,0:10:14.95,0:10:17.28,dialogue,,0,0,0,,If you cause a gaudy scene like this...
+Dialogue: 0,0:10:17.28,0:10:19.82,dialogue,,0,0,0,,we'll be noticed by\Nthe nemesis of the dark side.
+Dialogue: 0,0:10:19.82,0:10:23.43,dialogue,,0,0,0,,We'll be stealthily hunted down\Nby that No. 6 or whatever
+Dialogue: 0,0:10:23.43,0:10:25.62,dialogue,,0,0,0,,- Listen, Hanano.\N- and wiped out in a back alley!
+Dialogue: 0,0:10:25.62,0:10:28.33,dialogue,,0,0,0,,Is the door in front of you still locked?
+Dialogue: 0,0:10:28.33,0:10:32.04,dialogue,,0,0,0,,Should I blast at\Na few more critical spots?
+Dialogue: 0,0:10:32.04,0:10:34.96,dialogue,,0,0,0,,Maybe the thick pillars or the base\Nof seismic isolation structures...
+Dialogue: 0,0:10:34.96,0:10:37.05,dialogue,,0,0,0,,Okay, okay, it opened!
+Dialogue: 0,0:10:37.47,0:10:40.43,dialogue,,0,0,0,,Everything is fine! Thanks for\Nthe very generous support!
+Dialogue: 0,0:10:41.45,0:10:42.66,dialogue,,0,0,0,,You monster!
+Dialogue: 0,0:10:42.66,0:10:43.68,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:10:43.68,0:10:47.39,dialogue,,0,0,0,,That last bit was probably her\Nthoughts slipping out by accident.
+Dialogue: 0,0:10:47.39,0:10:51.77,dialogue,,0,0,0,,And she probably didn't even\Nrealize she said it ultra-loud.
+Dialogue: 0,0:10:51.77,0:10:55.53,dialogue,,0,0,0,,Well, basically, a little slip-up is\Nunderstandable given the situation, right?
+Dialogue: 0,0:10:55.98,0:10:57.24,dialogue,,0,0,0,,Dammit!
+Dialogue: 0,0:10:59.74,0:11:04.45,dialogue,,0,0,0,,Do you really think this will tell us\Nwho got the insurance money
+Dialogue: 0,0:11:04.45,0:11:06.91,dialogue,,0,0,0,,when the Colosseum fighters died?
+Dialogue: 0,0:11:07.62,0:11:10.04,dialogue,,0,0,0,,It should clarify things to some degree.
+Dialogue: 0,0:11:10.58,0:11:13.13,dialogue,,0,0,0,,Though whoever's\Nname remains on the record
+Dialogue: 0,0:11:13.13,0:11:15.80,dialogue,,0,0,0,,is likely using a fake\Nidentity or fraudulent ID,
+Dialogue: 0,0:11:15.80,0:11:19.22,dialogue,,0,0,0,,or is just a disposable pawn\Nas in a wire-fraud scheme.
+Dialogue: 0,0:11:20.26,0:11:22.14,dialogue,,0,0,0,,But then what will we do?
+Dialogue: 0,0:11:22.14,0:11:23.89,dialogue,,0,0,0,,If this turns out to be a dead end...
+Dialogue: 0,0:11:23.89,0:11:26.22,dialogue,,0,0,0,,First off, there's absolutely\Nno way this is a dead end.
+Dialogue: 0,0:11:26.22,0:11:27.31,dialogue,,0,0,0,,Whuh?
+Dialogue: 0,0:11:27.31,0:11:30.56,dialogue,,0,0,0,,The ringleader behind this whole\Ngrand scheme is heavily guarded.
+Dialogue: 0,0:11:30.56,0:11:33.48,dialogue,,0,0,0,,But the disposable fighters aren't.
+Dialogue: 0,0:11:33.48,0:11:35.90,dialogue,,0,0,0,,We're not after a corpse or a culprit,
+Dialogue: 0,0:11:35.90,0:11:39.75,dialogue,,0,0,0,,but still-living policyholders\Nof the high-value life insurance.
+Dialogue: 0,0:11:39.75,0:11:41.49,dialogue,,0,0,0,,First off, here are the conditions:
+Dialogue: 0,0:11:41.49,0:11:45.62,dialogue,,0,0,0,,Teenage students,\Nwhose death benefit is in the millions.
+Dialogue: 0,0:11:45.62,0:11:46.91,dialogue,,0,0,0,,And also,
+Dialogue: 0,0:11:46.91,0:11:49.62,dialogue,,0,0,0,,their policies have to be signed\Nurgently within a month.
+Dialogue: 0,0:11:49.62,0:11:51.16,dialogue,,0,0,0,,Once we know the face and the name,
+Dialogue: 0,0:11:51.17,0:11:53.21,dialogue,,0,0,0,,we just have to follow them\Nthe old-fashioned way,
+Dialogue: 0,0:11:53.21,0:11:55.84,dialogue,,0,0,0,,and they'll lead us\Nto the Colosseum arena, right?
+Dialogue: 0,0:11:55.84,0:11:57.17,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:11:57.17,0:11:58.46,dialogue,,0,0,0,,- I see. -
+Dialogue: 0,0:11:59.48,0:12:01.44,dialogue,,0,0,0,,Oh, it's done.
+Dialogue: 0,0:12:01.45,0:12:02.80,dialogue,,0,0,0,,Pulling out now.
+Dialogue: 0,0:12:03.38,0:12:04.05,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:12:05.22,0:12:07.79,dialogue,,0,0,0,,The blast from earlier\Nmade the elevator stop?
+Dialogue: 0,0:12:09.48,0:12:12.57,dialogue,,0,0,0,,Just walk down the stairs!\NIt'll be good exercise, won't it?
+Dialogue: 0,0:12:13.98,0:12:17.77,dialogue,,0,0,0,,What a goddess of destruction who loves\Nblowing away the entire terrain she is...
+Dialogue: 0,0:12:18.61,0:12:21.95,dialogue,,0,0,0,,Hanano is saying what's on\Nher mind out loud again.
+Dialogue: 0,0:12:21.96,0:12:23.96,dialogue,,0,0,0,,It's kind of cute and clumsy.
+Dialogue: 0,0:12:23.96,0:12:27.56,dialogue,,0,0,0,,That's beyond being clumsy though,\Nit's definitely ultra-fatal by now.
+Dialogue: 0,0:12:28.08,0:12:29.49,dialogue,,0,0,0,,Mugino! Easy there!
+Dialogue: 0,0:12:29.49,0:12:31.37,dialogue,,0,0,0,,Basically, if you wanna\Ncrush her into cinders,
+Dialogue: 0,0:12:31.37,0:12:32.91,dialogue,,0,0,0,,at least wait until she gets back!
+Dialogue: 0,0:12:35.63,0:12:40.17,dialogue,,0,0,0,,28 floors down...\NIsn't this practically a mountain descent?
+Dialogue: 0,0:12:41.36,0:12:43.01,dialogue,,0,0,0,,I'm sweating like crazy under this mask.
+Dialogue: 0,0:12:43.01,0:12:45.37,dialogue,,0,0,0,,I think this disguise\Nis literally peeling off...
+Dialogue: 0,0:12:46.55,0:12:48.05,dialogue,,0,0,0,,I had to jinx it!
+Dialogue: 0,0:12:48.05,0:12:50.35,dialogue,,0,0,0,,This is not good.\NWhat if I run into someone...
+Dialogue: 0,0:12:50.35,0:12:52.11,dialogue,,0,0,0,,Check every floor thoroughly.
+Dialogue: 0,0:12:52.76,0:12:55.47,dialogue,,0,0,0,,Squad A and B, follow me this way.
+Dialogue: 0,0:12:57.31,0:12:58.61,dialogue,,0,0,0,,Is someone there?!
+Dialogue: 0,0:12:58.61,0:13:00.32,dialogue,,0,0,0,,Good work, sir!
+Dialogue: 0,0:13:01.19,0:13:02.66,dialogue,,0,0,0,,Did you come from upstairs?
+Dialogue: 0,0:13:02.66,0:13:03.69,dialogue,,0,0,0,,Never seen you before...
+Dialogue: 0,0:13:03.70,0:13:06.24,dialogue,,0,0,0,,Yes! Exactly as you say, sir!
+Dialogue: 0,0:13:06.24,0:13:08.45,dialogue,,0,0,0,,Huh? Eh, whatever.
+Dialogue: 0,0:13:09.12,0:13:11.45,dialogue,,0,0,0,,Just head down now\Nand join the others.
+Dialogue: 0,0:13:11.45,0:13:13.04,dialogue,,0,0,0,,Roger that, sir!
+Dialogue: 0,0:13:19.67,0:13:24.51,dialogue,,0,0,0,,Good thing I prepped a security disguise\Nfor emergencies like this.
+Dialogue: 0,0:13:25.01,0:13:28.47,dialogue,,0,0,0,,At times like this, the right momentum\Nreally does save the day, doesn't it...
+Dialogue: 0,0:13:28.47,0:13:30.91,dialogue,,0,0,0,,Hanano! Basically,\Neven if you changed your disguise,
+Dialogue: 0,0:13:30.91,0:13:33.23,dialogue,,0,0,0,,I'm still checking your position\Nfrom the cameras,
+Dialogue: 0,0:13:33.23,0:13:37.48,dialogue,,0,0,0,,so if you want an easy shortcut,\Njust take a look at the wall.
+Dialogue: 0,0:13:37.48,0:13:38.48,dialogue,,0,0,0,,Whuh?
+Dialogue: 0,0:13:46.70,0:13:50.10,dialogue,,0,0,0,,W-W-Whatta-ta-to-on earth are you doing?!
+Dialogue: 0,0:13:50.55,0:13:53.37,dialogue,,0,0,0,,I'm ultra sure that you were\Nthe one who told me
+Dialogue: 0,0:13:53.37,0:13:55.04,dialogue,,0,0,0,,not to abandon you when things get bad.
+Dialogue: 0,0:13:55.75,0:13:57.00,dialogue,,0,0,0,,Come on, hurry up.
+Dialogue: 0,0:13:57.00,0:13:59.79,dialogue,,0,0,0,,Huh?Uh, wait... What?
+Dialogue: 0,0:14:00.75,0:14:01.79,dialogue,,0,0,0,,It's fine.
+Dialogue: 0,0:14:01.79,0:14:04.59,dialogue,,0,0,0,,If I turn my Offense Armor\Ninto a cushion,
+Dialogue: 0,0:14:04.59,0:14:07.33,dialogue,,0,0,0,,even if we ultra-crash into\Nthe ground, we won't die.
+Dialogue: 0,0:14:08.01,0:14:12.10,dialogue,,0,0,0,,E-Even so, there had to\Nbe a better way than this!
+Dialogue: 0,0:14:12.10,0:14:16.39,dialogue,,0,0,0,,Geez, you dark side people are the worst!
+Dialogue: 0,0:14:17.74,0:14:18.98,dialogue,,0,0,0,,You're late.
+Dialogue: 0,0:14:19.36,0:14:21.15,dialogue,,0,0,0,,It's already lunchtime, you know?
+Dialogue: 0,0:14:21.15,0:14:24.86,dialogue,,0,0,0,,How much time did you need\Nto escape a loosely secured building?
+Dialogue: 0,0:14:24.86,0:14:28.28,dialogue,,0,0,0,,She's really in full-on queen mode, huh.
+Dialogue: 0,0:14:29.82,0:14:34.20,dialogue,,0,0,0,,After lunch, let's examine what's inside\Nthis thing and start tracking the fighter.
+Dialogue: 0,0:14:34.20,0:14:37.46,dialogue,,0,0,0,,By the way, is it really okay\Nnot to hurry up and get away?
+Dialogue: 0,0:14:37.96,0:14:41.13,dialogue,,0,0,0,,Even from here,\Nit'll shock anyone who sees it, won't it?
+Dialogue: 0,0:14:41.54,0:14:43.84,dialogue,,0,0,0,,If you think so, get in already.
+Dialogue: 0,0:14:45.05,0:14:46.09,dialogue,,0,0,0,,Ack?!
+Dialogue: 0,0:14:46.09,0:14:47.97,dialogue,,0,0,0,,W-Wait a minute!
+Dialogue: 0,0:14:47.97,0:14:50.05,dialogue,,0,0,0,,I'm supposed to change\Nin this cramped van?!
+Dialogue: 0,0:14:50.05,0:14:54.24,dialogue,,0,0,0,,I have to strip naked\Nright in front of all of you?!
+Dialogue: 0,0:14:54.24,0:14:56.47,dialogue,,0,0,0,,It's not like you'll lose\Nanything from being seen.
+Dialogue: 0,0:14:56.47,0:15:00.33,dialogue,,0,0,0,,Come on, basically, just hurry up\Nbefore we reach the next stop!
+Dialogue: 0,0:15:00.33,0:15:02.42,dialogue,,0,0,0,,F-Fine...
+Dialogue: 0,0:15:03.15,0:15:04.57,dialogue,,0,0,0,,It's okay, Hanano.
+Dialogue: 0,0:15:04.98,0:15:07.27,dialogue,,0,0,0,,I'm rooting for you, despite everything.
+Dialogue: 0,0:15:07.28,0:15:09.11,dialogue,,0,0,0,,Hey, you busty tracksuit girl!
+Dialogue: 0,0:15:09.12,0:15:11.49,dialogue,,0,0,0,,Where were you looking at\Nwhen you just pitied me?!
+Dialogue: 0,0:15:11.49,0:15:14.41,dialogue,,0,0,0,,Besides, this is because of my shapewear!
+Dialogue: 0,0:15:16.37,0:15:19.46,dialogue,,0,0,0,,Lunchtime! Lunchtime!
+Dialogue: 0,0:15:20.16,0:15:22.88,dialogue,,0,0,0,,Is the lunch at that shop\Nreally ultra-delicious
+Dialogue: 0,0:15:22.88,0:15:24.79,dialogue,,0,0,0,,that it makes you hum like that?
+Dialogue: 0,0:15:24.79,0:15:27.34,dialogue,,0,0,0,,Basically, it's based on online reviews.
+Dialogue: 0,0:15:27.34,0:15:31.72,dialogue,,0,0,0,,Supposedly it's a spot where elite\Noffice workers from District 3 gather.
+Dialogue: 0,0:15:32.68,0:15:34.93,dialogue,,0,0,0,,As expected of an office worker town.
+Dialogue: 0,0:15:34.93,0:15:38.68,dialogue,,0,0,0,,Basically, miniskirted girls are\Nhanding out canned beer over there!
+Dialogue: 0,0:15:38.68,0:15:41.81,dialogue,,0,0,0,,In this damn heat,\Nmust be tough for them.
+Dialogue: 0,0:15:42.27,0:15:45.40,dialogue,,0,0,0,,So where's the place?
+Dialogue: 0,0:15:45.40,0:15:46.28,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:15:46.28,0:15:48.28,dialogue,,0,0,0,,The top floor of that building!
+Dialogue: 0,0:15:48.74,0:15:49.77,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:15:54.45,0:15:55.45,dialogue,,0,0,0,,So ordinary...
+Dialogue: 0,0:15:55.99,0:15:58.12,dialogue,,0,0,0,,It's so damn ordinary,\NI want to punch Frenda...
+Dialogue: 0,0:15:58.12,0:16:01.16,dialogue,,0,0,0,,W-Well, a plain ordinary place isn't\Nso bad once in a while, right!
+Dialogue: 0,0:16:01.79,0:16:04.25,dialogue,,0,0,0,,Since office workers\Ncan't wait in long lines,
+Dialogue: 0,0:16:04.25,0:16:07.50,dialogue,,0,0,0,,shops with ultra lots\Nof seating and decent food
+Dialogue: 0,0:16:07.50,0:16:09.46,dialogue,,0,0,0,,get high reviews, it seems.
+Dialogue: 0,0:16:09.47,0:16:12.76,dialogue,,0,0,0,,Basically, it might actually be\Ndelicious once we try it, right!
+Dialogue: 0,0:16:12.76,0:16:13.76,dialogue,,0,0,0,,You're right.
+Dialogue: 0,0:16:14.30,0:16:17.47,dialogue,,0,0,0,,Well then, I'll have the vegetable\Ngyoza set meal, without the garlic.
+Dialogue: 0,0:16:17.47,0:16:19.99,dialogue,,0,0,0,,Let me ultra-test the\Nchef's skills with the basics.
+Dialogue: 0,0:16:19.99,0:16:20.93,dialogue,,0,0,0,,"The basics", she said?
+Dialogue: 0,0:16:20.93,0:16:22.35,dialogue,,0,0,0,,What will you have, Takitsubo-san?
+Dialogue: 0,0:16:22.35,0:16:23.48,dialogue,,0,0,0,,This one.
+Dialogue: 0,0:16:23.48,0:16:27.06,dialogue,,0,0,0,,Whoa! Basically, they're already\Nserving cold summer ramen too!
+Dialogue: 0,0:16:27.06,0:16:29.25,dialogue,,0,0,0,,I'll go with the sesame sauce one too!
+Dialogue: 0,0:16:29.25,0:16:32.11,dialogue,,0,0,0,,It's summer, isn't it...\NFeels utterly tiresome.
+Dialogue: 0,0:16:32.47,0:16:34.03,dialogue,,0,0,0,,Well, for me...
+Dialogue: 0,0:16:35.03,0:16:37.91,dialogue,,0,0,0,,Seafood starchy sauce fried rice!\NSorry for the wait!
+Dialogue: 0,0:16:38.45,0:16:39.87,dialogue,,0,0,0,,Time to eat.
+Dialogue: 0,0:16:39.87,0:16:44.67,dialogue,,0,0,0,,On top of something already greasy,\Na massive blob of calories...
+Dialogue: 0,0:16:44.67,0:16:48.67,dialogue,,0,0,0,,Mugino's worried about\Nher legs, so should I warn her?
+Dialogue: 0,0:16:51.09,0:16:54.93,dialogue,,0,0,0,,Nah, if I carelessly blab it out,\Nshe'll disintegrate my upper half,
+Dialogue: 0,0:16:54.93,0:16:57.89,dialogue,,0,0,0,,and cut my weight in half...
+Dialogue: 0,0:16:57.89,0:16:59.06,dialogue,,0,0,0,,I'll pass.
+Dialogue: 0,0:16:59.06,0:17:00.14,dialogue,,0,0,0,,Kinuhata.
+Dialogue: 0,0:17:01.31,0:17:02.98,dialogue,,0,0,0,,They're gyoza,\Nyet they're all green...
+Dialogue: 0,0:17:02.98,0:17:05.69,dialogue,,0,0,0,,You should eat more meat.
+Dialogue: 0,0:17:05.69,0:17:07.56,dialogue,,0,0,0,,What was that, all of a sudden?
+Dialogue: 0,0:17:07.57,0:17:09.11,dialogue,,0,0,0,,Are you an ultra-old man?
+Dialogue: 0,0:17:09.11,0:17:12.15,dialogue,,0,0,0,,Otherwise your body won't grow.
+Dialogue: 0,0:17:12.15,0:17:14.91,dialogue,,0,0,0,,You waste your huge rack\Nin that lame tracksuit,
+Dialogue: 0,0:17:14.91,0:17:18.24,dialogue,,0,0,0,,and now you dare look down on me by\Nrubbing the boob gap in my face?
+Dialogue: 0,0:17:18.24,0:17:19.24,dialogue,,0,0,0,,Are you trying to pick a fight with me?!
+Dialogue: 0,0:17:19.24,0:17:20.45,dialogue,,0,0,0,,- Hanano.\NAre you trying to pick a fight with me?!
+Dialogue: 0,0:17:21.24,0:17:23.75,dialogue,,0,0,0,,For the meat-and-vegetable\Nstir-fry, try this.
+Dialogue: 0,0:17:24.06,0:17:25.71,dialogue,,0,0,0,,It looks so tasty,
+Dialogue: 0,0:17:26.12,0:17:28.96,dialogue,,0,0,0,,but touching up my face disguise\Nwould be a pain, so I'll pass.
+Dialogue: 0,0:17:29.38,0:17:33.46,dialogue,,0,0,0,,The thing about your lips swelling up\Nfrom eating chili peppers
+Dialogue: 0,0:17:33.46,0:17:36.13,dialogue,,0,0,0,,isn't just something that happens\Nin a comedy manga, you know?
+Dialogue: 0,0:17:36.13,0:17:40.76,dialogue,,0,0,0,,See, there are plumping lip creams\Nwith capsaicin in them, right?
+Dialogue: 0,0:17:40.76,0:17:41.81,dialogue,,0,0,0,,Hanano.
+Dialogue: 0,0:17:43.27,0:17:45.65,dialogue,,0,0,0,,Would you stop\Nrecommending that thing to me
+Dialogue: 0,0:17:45.65,0:17:47.65,dialogue,,0,0,0,,with that excited look in your eyes?
+Dialogue: 0,0:17:49.10,0:17:50.23,dialogue,,0,0,0,,Thanks for the meal.
+Dialogue: 0,0:17:50.82,0:17:53.36,dialogue,,0,0,0,,Well, it wasn't as bad as I expected.
+Dialogue: 0,0:17:53.36,0:17:54.83,dialogue,,0,0,0,,As expected of Academy City.
+Dialogue: 0,0:17:54.83,0:17:57.20,dialogue,,0,0,0,,even the broth made in factories\Ndoes the trick.
+Dialogue: 0,0:17:57.20,0:17:58.41,dialogue,,0,0,0,,So, Frenda...
+Dialogue: 0,0:17:58.41,0:17:59.66,dialogue,,0,0,0,,What do you want, Mugino?!
+Dialogue: 0,0:18:00.24,0:18:03.50,dialogue,,0,0,0,,You're always watching\Nthe Colosseum matches online, right?
+Dialogue: 0,0:18:03.50,0:18:05.35,dialogue,,0,0,0,,What time is today's match?
+Dialogue: 0,0:18:06.04,0:18:09.96,dialogue,,0,0,0,,Hmm, the closest time slot from now
+Dialogue: 0,0:18:09.96,0:18:12.84,dialogue,,0,0,0,,basically starts around 8 PM.
+Dialogue: 0,0:18:12.84,0:18:16.84,dialogue,,0,0,0,,I often watch while eating\Ndinner in my room, so I remember.
+Dialogue: 0,0:18:16.84,0:18:19.09,dialogue,,0,0,0,,That's an ultra prime-time slot, isn't it?
+Dialogue: 0,0:18:19.09,0:18:22.93,dialogue,,0,0,0,,Maybe the mastermind targets family\Ndinner time when everyone relaxes?
+Dialogue: 0,0:18:22.93,0:18:23.93,dialogue,,0,0,0,,Eww...
+Dialogue: 0,0:18:24.56,0:18:27.48,dialogue,,0,0,0,,As far as dark side hobbies go,\Nthat's on the cute side.
+Dialogue: 0,0:18:27.48,0:18:28.56,dialogue,,0,0,0,,Just so you know.
+Dialogue: 0,0:18:28.56,0:18:30.40,dialogue,,0,0,0,,It's 1 PM now...
+Dialogue: 0,0:18:30.40,0:18:33.77,dialogue,,0,0,0,,So there's no point chasing\Nthe fighter right away, then.
+Dialogue: 0,0:18:34.15,0:18:36.74,dialogue,,0,0,0,,Let's give ourselves leeway and\Nstart tailing them at around 5.
+Dialogue: 0,0:18:42.70,0:18:44.44,dialogue,,0,0,0,,Ugh...
+Dialogue: 0,0:18:46.29,0:18:49.46,dialogue,,0,0,0,,Isn't napping actually\Nbad for you, though?
+Dialogue: 0,0:18:49.46,0:18:51.17,dialogue,,0,0,0,,What a headache...
+Dialogue: 0,0:18:51.67,0:18:53.09,dialogue,,0,0,0,,If we're moving at 5,
+Dialogue: 0,0:18:53.09,0:18:55.67,dialogue,,0,0,0,,basically, we'd better\Nstart getting ready soon,
+Dialogue: 0,0:18:55.67,0:18:59.78,dialogue,,0,0,0,,or Mugino will throw you\Noutside with that bedhead face.
+Dialogue: 0,0:19:00.34,0:19:01.89,dialogue,,0,0,0,,Right...
+Dialogue: 0,0:19:03.85,0:19:07.14,dialogue,,0,0,0,,You did a good job on that\Ninfiltration earlier, Hanano.
+Dialogue: 0,0:19:08.14,0:19:09.16,dialogue,,0,0,0,,Thanks...
+Dialogue: 0,0:19:09.94,0:19:13.69,dialogue,,0,0,0,,Honestly, at first\NI thought it'd be bad, but...
+Dialogue: 0,0:19:13.69,0:19:18.20,dialogue,,0,0,0,,Look, on the day you arrived, you fought\Nthat scheming VIP's bodyguard, right?
+Dialogue: 0,0:19:18.21,0:19:19.40,dialogue,,0,0,0,,Yeah...
+Dialogue: 0,0:19:19.40,0:19:21.28,dialogue,,0,0,0,,The one who controlled the metal dolls?
+Dialogue: 0,0:19:21.28,0:19:22.53,dialogue,,0,0,0,,Back then,
+Dialogue: 0,0:19:22.53,0:19:26.91,dialogue,,0,0,0,,Mugino's ignoring defense from the start\Nand blasting them head-on was because
+Dialogue: 0,0:19:26.91,0:19:30.21,dialogue,,0,0,0,,she thought that a drawn-out fight\Nwould likely get the newcomers killed,
+Dialogue: 0,0:19:30.22,0:19:32.75,dialogue,,0,0,0,,so she had to finish it fast, basically.
+Dialogue: 0,0:19:32.75,0:19:35.13,dialogue,,0,0,0,,Oh, keep this a secret from Mugino.
+Dialogue: 0,0:19:35.13,0:19:38.21,dialogue,,0,0,0,,She'd tear my torso apart and\Nkill me out of embarrassment.
+Dialogue: 0,0:19:38.21,0:19:39.34,dialogue,,0,0,0,,Okay...
+Dialogue: 0,0:19:39.34,0:19:44.17,dialogue,,0,0,0,,But you proved\Nthat you're actually useful.
+Dialogue: 0,0:19:44.18,0:19:47.68,dialogue,,0,0,0,,In direct combat and\Nin indirect infiltration, too.
+Dialogue: 0,0:19:47.68,0:19:50.06,dialogue,,0,0,0,,Otherwise,\Nwe'd have been stuck,
+Dialogue: 0,0:19:50.06,0:19:52.77,dialogue,,0,0,0,,unable to extract the info\Nfrom the insurance company building.
+Dialogue: 0,0:19:53.44,0:19:55.98,dialogue,,0,0,0,,I don't think Mugino would\Nhave given up over that,
+Dialogue: 0,0:19:55.98,0:19:59.08,dialogue,,0,0,0,,but it would have taken\Na lot more brute force.
+Dialogue: 0,0:19:59.08,0:20:03.33,dialogue,,0,0,0,,So blasting a hole in the building\Nwas still the gentler option.
+Dialogue: 0,0:20:03.34,0:20:04.71,dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:20:06.14,0:20:07.62,dialogue,,0,0,0,,So this counts as one favor...
+Dialogue: 0,0:20:07.62,0:20:08.66,dialogue,,0,0,0,,I owe you.
+Dialogue: 0,0:20:08.66,0:20:09.79,dialogue,,0,0,0,,What?
+Dialogue: 0,0:20:09.79,0:20:11.87,dialogue,,0,0,0,,Is there something you want me to do?
+Dialogue: 0,0:20:11.88,0:20:13.79,dialogue,,0,0,0,,Or an item you want.
+Dialogue: 0,0:20:13.79,0:20:17.03,dialogue,,0,0,0,,As your senior, I'll grant\Nyour wish as a special favor.
+Dialogue: 0,0:20:18.05,0:20:21.12,dialogue,,0,0,0,,Oh, um, in that case...
+Dialogue: 0,0:20:24.05,0:20:27.64,dialogue,,0,0,0,,Seriously? That's a pretty\Ndangerous thing, though...
+Dialogue: 0,0:20:27.64,0:20:30.06,dialogue,,0,0,0,,Well, I've ended up\Nin the dark side now,
+Dialogue: 0,0:20:30.06,0:20:33.18,dialogue,,0,0,0,,and it's, like, a precaution for\Nwhen it really matters.
+Dialogue: 0,0:20:33.19,0:20:37.52,dialogue,,0,0,0,,I thought asking you for this\Nkind of thing would be the best.
+Dialogue: 0,0:20:37.53,0:20:39.36,dialogue,,0,0,0,,Well, all right then.
+Dialogue: 0,0:20:39.36,0:20:41.61,dialogue,,0,0,0,,Got it, I'll prepare it\Nfor you right away.
+Dialogue: 0,0:20:42.24,0:20:44.03,dialogue,,0,0,0,,Ultra pardon me.
+Dialogue: 0,0:20:44.03,0:20:45.53,dialogue,,0,0,0,,Is Hanano-san here...
+Dialogue: 0,0:20:45.53,0:20:46.37,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:20:46.37,0:20:49.12,dialogue,,0,0,0,,Kinuhata-san? Why are you here?
+Dialogue: 0,0:20:49.66,0:20:53.16,dialogue,,0,0,0,,C-Could it be that,\Nafter just one success,
+Dialogue: 0,0:20:53.16,0:20:55.75,dialogue,,0,0,0,,I'll finally make lots of friends\Nlike I've always wanted?!
+Dialogue: 0,0:20:56.17,0:20:58.00,dialogue,,0,0,0,,What are you ultra yapping about?
+Dialogue: 0,0:20:58.50,0:21:00.38,dialogue,,0,0,0,,There's apparently a tradition\Nfor the newcomer
+Dialogue: 0,0:21:00.38,0:21:03.93,dialogue,,0,0,0,,to be ultra welcomed with a dress-up hell\Nby the previous member.
+Dialogue: 0,0:21:04.51,0:21:05.51,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:21:08.14,0:21:10.43,dialogue,,0,0,0,,Hey, this is basically\Njust underwear, right?!
+Dialogue: 0,0:21:10.43,0:21:14.48,dialogue,,0,0,0,,Isn't this super thin fabric like\Nwhat people wear under a waterfall?!
+Dialogue: 0,0:21:14.48,0:21:17.98,dialogue,,0,0,0,,It's fine, it's just\Nan ultra-mini yukata for Tanabata.
+Dialogue: 0,0:21:17.98,0:21:20.20,dialogue,,0,0,0,,Oh, but it's pretty see-through...
+Dialogue: 0,0:21:20.20,0:21:21.48,dialogue,,0,0,0,,It's exposing, it's see-through,
+Dialogue: 0,0:21:21.49,0:21:24.49,dialogue,,0,0,0,,I'll die wearing this as a cute girl\Nwho'd make even flowers blush!
+Dialogue: 0,0:21:26.17,0:21:27.49,dialogue,,0,0,0,,Mugino-san?
+Dialogue: 0,0:21:27.49,0:21:29.95,dialogue,,0,0,0,,The student believed to be the fighter
+Dialogue: 0,0:21:29.95,0:21:33.04,dialogue,,0,0,0,,with the insurance payout\Nhas been ultra identified.
+Dialogue: 0,0:21:33.04,0:21:36.83,dialogue,,0,0,0,,We'll start tailing them from their\Nstudent dorm in District 7, apparently.
+Dialogue: 0,0:21:38.25,0:21:41.33,dialogue,,0,0,0,,Takitsubo, basically,\Nwhat are you eating?
+Dialogue: 0,0:21:42.21,0:21:44.93,dialogue,,0,0,0,,It's a Tanabata-limited\Nbamboo leaf ice cream.
+Dialogue: 0,0:21:45.34,0:21:46.94,dialogue,,0,0,0,,The stall over there is selling it.
+Dialogue: 0,0:21:47.47,0:21:50.16,dialogue,,0,0,0,,Sounds like panda food to me.
+Dialogue: 0,0:21:50.43,0:21:51.43,dialogue,,0,0,0,,Mugino.
+Dialogue: 0,0:21:51.97,0:21:55.17,dialogue,,0,0,0,,For what it's worth, don't just\Nsnatch a lick from the side like that.
+Dialogue: 0,0:21:55.52,0:21:57.17,dialogue,,0,0,0,,And you guys shouldn't follow suit.
+Dialogue: 0,0:21:57.73,0:21:58.98,dialogue,,0,0,0,,She's coming out.
+Dialogue: 0,0:21:59.48,0:22:00.19,dialogue,,0,0,0,,Mugino.
+Dialogue: 0,0:22:00.60,0:22:02.35,dialogue,,0,0,0,,You're sure that's the girl?
+Dialogue: 0,0:22:02.35,0:22:03.69,dialogue,,0,0,0,,Yeah, that's her.
+Dialogue: 0,0:22:05.24,0:22:07.36,dialogue,,0,0,0,,The fighter with a huge insurance payout,
+Dialogue: 0,0:22:07.36,0:22:10.16,dialogue,,0,0,0,,who'll be competing\Nat the Colosseum tonight...
+Dialogue: 0,0:22:10.78,0:22:13.08,dialogue,,0,0,0,,Now then, lead the way to the arena
+Dialogue: 0,0:22:13.08,0:22:16.96,dialogue,,0,0,0,,of this blood-pumping, flesh-leaping\Ndeath tournament, will you?
+Dialogue: 0,0:22:28.72,0:22:32.10,dialogue,,0,0,0,,♪A dim light like a cradle♪
+Dialogue: 0,0:22:32.10,0:22:35.14,dialogue,,0,0,0,,♪The space creaks, torn open♪
+Dialogue: 0,0:22:35.14,0:22:38.10,dialogue,,0,0,0,,♪Rusted iron flows by♪
+Dialogue: 0,0:22:38.10,0:22:41.73,dialogue,,0,0,0,,♪Amid the mundane daily life♪
+Dialogue: 0,0:22:41.73,0:22:47.69,dialogue,,0,0,0,,♪The world weaves\Nsuch cruel stories, anyway♪
+Dialogue: 0,0:22:47.69,0:22:54.53,dialogue,,0,0,0,,♪As long as the sinful "thing" called\Nhumanity plays the lead role♪
+Dialogue: 0,0:22:54.53,0:22:59.33,dialogue,,0,0,0,,♪Surrender to the passion\Nthat consumes the body♪
+Dialogue: 0,0:22:59.33,0:23:02.79,dialogue,,0,0,0,,♪Flash, pierce the sky♪
+Dialogue: 0,0:23:02.79,0:23:06.13,dialogue,,0,0,0,,♪Etch this madness into it♪
+Dialogue: 0,0:23:06.13,0:23:12.14,dialogue,,0,0,0,,♪So that the order of law will crumble♪
+Dialogue: 0,0:23:12.14,0:23:15.14,dialogue,,0,0,0,,♪I won't end this with mere despair♪
+Dialogue: 0,0:23:15.14,0:23:18.43,dialogue,,0,0,0,,♪Show me more of that nightmarish reality♪
+Dialogue: 0,0:23:18.43,0:23:26.78,dialogue,,0,0,0,,♪Devour that soul\Ninstead of merely surviving♪

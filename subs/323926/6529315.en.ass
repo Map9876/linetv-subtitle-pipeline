@@ -1,0 +1,499 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:29.13,0:00:29.88,5-normal,,0,0,0,,{\fs85\bord4\b1\3c&HD05C49&\pos(960,52)}Obtained Phantom Leaf
+Dialogue: 0,0:00:31.09,0:00:32.22,5-normal,,0,0,0,,{\fs85\fad(125,0)\bord4\b1\3c&HD05C49&\pos(960,92)}Reckless Rush
+Dialogue: 0,0:00:51.36,0:00:57.57,5-normal,,0,0,0,,{\fs100\fad(180,0)\bord0\b1\3c&HC05445&\c&H020202&\pos(960,188)}The World's {\c&H0300F0&}Strongest Witch
+Dialogue: 0,0:01:16.55,0:01:18.09,5-normal,,0,0,0,,{\fs90\bord3\b1\3c&H010202&\pos(922,72)\c&HFFFFFF&}Love this part! Yep! I feel ya
+Dialogue: 0,0:01:52.09,0:01:55.76,5-normal,,0,0,0,,{\fad(400,0)\bord2\shad2\fs80\c&H040800&\3c&HFFFFFF&\pos(1414,876)\b1}Episode 1: I Tried Using the {\c&H0B00E6&}Internet!
+Dialogue: 0,0:02:11.98,0:02:14.98,tanda-5,signs,0,0,0,,{\bord3\fs70\shad0\pos(960,710)\c&HFFFFFF&\3c&H2B2B2B&}Ipple Woods
+Dialogue: 0,0:02:23.03,0:02:24.49,tanda-5,signs,0,0,0,,{\bord3\fs65\shad0\c&HFFFFFF&\3c&H2B2B2B&\pos(708,225)}Lorna Hermit
+Dialogue: 0,0:02:23.03,0:02:24.49,4-normal,,0,0,0,,{\fs65\bord3\b1\3c&H010202&\c&HFFFFFF&\pos(1388,542)}HP: 10/10, MP: 12/12\NATK: 3, DEF: 9\NM-ATK: 9, Spirit: 9\NSpeed: 6, Luck: 8\NEquipment\NWeapon: None\NArmor: Cloth Clothes (G)\NArmor: Leather Shoes (G)\NSkills: Internet (SSS),\NMagic I (G)\NTitle: The Abandoned One
+Dialogue: 0,0:02:24.49,0:02:26.50,tanda-5,signs,0,0,0,,{\bord2\shad2\fs70\frz11.26\4c&H9B8619&\3c&H9B8619&\move(451.6,231.2,494.444,292.444,29,1990)}Lorna Hermit
+Comment: 0,0:02:24.49,0:02:26.50,4-normal,,0,0,0,,{\fs60\bord3\3c&HF5D917&\c&HFFFFFF&\frz13.6\pos(678,612)\b1}HP: 10/10, MP: 12/12\NATK: 3, DEF: 9\NM-ATK: 9, Spirit: 9\NSpeed: 6, Luck: 8\NEquipment\NWeapon: None\NArmor: Cloth Clothes (G)\NArmor: Leather Shoes (G)\NSkills: Internet (SSS), Magic I (G)\NTitle: The Abandoned One
+Dialogue: 0,0:02:34.17,0:02:41.18,4-normal,,0,0,0,,{\fs85\bord3\b1\move(1184,468,1360,456,26,6991)\3c&HF5D917&\c&HFFFFFF&\frz12.75\pos(1252,402)}Skills:\NInternet (SSS)\NMagic I (G)\NTitle:\NThe Abandoned One
+Dialogue: 0,0:03:07.58,0:03:09.08,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(960,794)\3c&HC35A50&}Lorna was optimistic!
+Dialogue: 0,0:04:00.80,0:04:01.92,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(950,799)\3c&HC35A50&\c&HFFFFFF&}Lorna is just too weak!
+Dialogue: 0,0:04:19.23,0:04:20.07,tanda-5,signs,0,0,0,,{\fs65\fad(125,0)\bord3\shad0\c&H8A8988&\frz12.43\move(881.8,339.8,887.571,345.857,29,821)\3c&HFEF1E8&}Connecting
+Dialogue: 0,0:04:44.59,0:04:50.01,5-normal,,0,0,0,,{\fs70\bord3\b1\3c&H2D2B2B&\c&HFFFFFF&\pos(745.077,216)}Lorna
+Dialogue: 0,0:04:45.01,0:04:46.97,4-normal,,0,0,0,,{\fad(500,0)\fs65\bord3\shad0\c&HF6F6F6&\pos(660,676)\3c&H2B2B2B&\b1}Ipple Slime defeated! You gained 4 EXP!
+Dialogue: 0,0:04:46.97,0:04:50.01,4-normal,,0,0,0,,{\fad(0,0)\fs65\bord3\shad0\c&HF6F6F6&\pos(660,676)\3c&H2B2B2B&\b1}You gained 4 EXP!  LEVEL UP! Lv.1>Lv.2
+Dialogue: 0,0:05:00.98,0:05:01.86,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(960,794)\3c&HC35A50&}Lorna felt empty!
+Dialogue: 0,0:05:57.21,0:05:58.96,tanda-5,signs,0,0,0,,{\bord3\fs75\shad0\3c&H2B2B2B&\pos(960,712)\c&HFCFCFC&}10 minutes later...
+Dialogue: 0,0:05:57.21,0:05:58.96,5-normal,,0,0,0,,{\fs65\bord3\b1\3c&H2C2C2C&\c&HFFFFFF&\pos(1274,202)}SKILLS
+Dialogue: 0,0:05:57.21,0:05:58.96,4-normal,,0,0,0,,{\fs65\bord3\b1\3c&H2C2C2C&\c&HFFFFFF&\pos(1392,340)}Internet\NMagic
+Dialogue: 0,0:05:57.21,0:05:58.96,5-normal,,0,0,0,,{\fs65\bord3\b1\3c&H101010&\c&H989A96&\pos(652,200)}COMMAND
+Dialogue: 0,0:05:57.21,0:05:58.96,6-normal,,0,0,0,,{\fs65\bord3\3c&H101010&\c&H989A96&\b1\pos(520.4,350.8)}Talk, Skills\NStats, Items\NEquipment, Spells
+Dialogue: 0,0:05:58.96,0:06:01.71,tanda-5,signs,0,0,0,,{\fs80\bord3\shad0\c&HA7A9A5&\frz6.062\3c&HFEFEFE&\pos(790.8,372.8)}Internet
+Comment: 0,0:06:05.99,0:06:06.69,5-normal,,0,0,0,,{\fs90\bord0\b1\3c&H010202&\c&HA1A1A3&\frz5.379\pos(418,78)}Internet
+Dialogue: 0,0:06:05.97,0:06:13.29,tanda-4,signs,0,0,0,,{\bord3\fs70\shad0\c&H936866&\frz6.473\move(310,378,298,-16,21,7278)\3c&HFEFEFE&}What Is the Internet? A Beginner's Guide
+Dialogue: 0,0:06:05.97,0:06:18.56,tanda-4,signs,0,0,0,,{\bord3\fs70\shad0\c&H8A5E63&\frz6.473\move(338,735,316,49,21,12575)\3c&HFEFEFE&}Web vs. Internet: What's the Difference?
+Dialogue: 0,0:06:05.97,0:06:18.56,tanda-4,signs,0,0,0,,{\bord3\fs70\shad0\c&H885960&\move(379,1080,355,394,21,12575)\frz7.223\3c&HFEFEFE&}How to Fix Internet Connection Issues
+Dialogue: 0,0:06:51.05,0:06:55.60,5-normal,,0,0,0,,{\fs65\bord0\shad0\c&H8F948B&\frz7.269\pos(404.8,226.4)\b1}Ipple Woods
+Dialogue: 0,0:06:51.05,0:06:55.60,4-normal,,0,0,0,,{\fs70\bord0\b1\3c&H010202&\c&H8A6463&\frz7.491\pos(295,494)}Ipple Woods Map
+Dialogue: 0,0:06:51.05,0:06:55.60,4-normal,,0,0,0,,{\fs65\bord3\b1\3c&HFFFFFF&\c&H795859&\frz7.596\pos(325,773)}Beginners' Guide Ipple Woods Walk through
+Dialogue: 0,0:07:01.31,0:07:03.94,4-normal,,0,0,0,,{\bord3\fad(100,0)\shad0\fs70\c&HDAC89D&\move(658,60,681.956,105.956,111,2613)\3c&HFEFEFE&\b1}Ipple Woods
+Dialogue: 0,0:07:15.79,0:07:17.70,5-normal,,0,0,0,,{\fs80\bord3\fad(270,0)\b1\3c&HFFFFFF&\c&H4499E2&\b1\frz321\pos(603.818,247.273)}Grooooowl
+Dialogue: 0,0:07:20.75,0:07:26.84,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(960,794)\3c&HC35A50&}Lorna wanted to satisfy her hunger in a town ASAP!
+Dialogue: 0,0:07:26.84,0:07:28.59,tanda-5,signs,0,0,0,,{\bord3\fs80\shad0\c&HDCB254&\3c&HFEFEFE&\frz1\pos(1488,290)}Lootable Item #4:500 shil
+Dialogue: 0,0:08:00.33,0:08:04.71,5-normal,,0,0,0,,{\fs65\bord0\b1\3c&HFFFFFF&\c&H211C0A&\frz7.896\pos(320.182,339.273)}Ranking
+Dialogue: 0,0:08:00.33,0:08:04.71,4-normal,,0,0,0,,{\fs65\bord3\b1\3c&HF3D189&\c&HFFFFFF&\frz7.896\pos(449.778,434.889)}World Map List
+Dialogue: 0,0:08:00.33,0:08:04.71,4-normal,,0,0,0,,{\fs70\bord0\b1\3c&HFFFFFF&\c&HE39B40&\frz7.896\pos(274.222,534.667)}Character List
+Dialogue: 0,0:08:00.33,0:08:04.71,4-normal,,0,0,0,,{\fs65\bord3\b1\3c&HF7F0D6&\c&H211C0A&\frz8.015\pos(218,627.778)}Character List (Encyclopedia)
+Dialogue: 0,0:08:00.33,0:08:04.71,4-normal,,0,0,0,,{\fs65\bord3\b1\3c&HF7F0D6&\c&H211C0A&\frz8.015\pos(234.222,695.333)}Strongest Character Ranking
+Dialogue: 0,0:08:00.33,0:08:04.71,4-normal,,0,0,0,,{\fs65\bord3\b1\3c&HF7F0D6&\c&H211C0A&\frz8.015\pos(245,764)}Rarity List
+Dialogue: 0,0:08:00.33,0:08:04.71,4-normal,,0,0,0,,{\fs65\bord3\b1\3c&HF7F0D6&\c&H211C0A&\frz8.206\pos(252.571,832)}Attribute & Job List
+Dialogue: 0,0:08:00.33,0:08:04.71,4-normal,,0,0,0,,{\fs65\bord3\b1\3c&HF7F0D6&\c&H211C0A&\frz8.206\pos(260.571,899.143)}Skill & Ability List
+Dialogue: 0,0:08:00.33,0:08:04.71,4-normal,,0,0,0,,{\fs65\bord3\b1\3c&HF7F0D6&\c&H211C0A&\frz8.206\pos(264.667,965.334)}Growth & Enhancement Guide
+Dialogue: 0,0:08:00.33,0:08:04.71,5-normal,,0,0,0,,{\fs80\bord0\b1\3c&HFFFFFF&\c&HEDB654&\pos(1019.556,240.444)\frz7.619}Remlia Continent
+Dialogue: 0,0:08:00.33,0:08:04.71,5-normal,,0,0,0,,{\fs75\bord3\b1\3c&HFAD991&\c&HFFFFFF&\frz7.896\pos(1226.714,400.286)}Ipple Woods
+Dialogue: 0,0:08:04.71,0:08:13.43,tanda-5,signs,0,0,0,,{\fad(0,210)\fs70\bord3\shad0\c&H3B3533&\3c&HFFFFFF&\move(364,198,422,350,24,8700)\frz15.06}Equipment List
+Dialogue: 0,0:08:04.71,0:08:12.38,tanda-5,signs,0,0,0,,{\fad(0,210)\fs80\bord3\shad0\c&H494038&\3c&HFFFFFF&\move(428,720,506,956,24,7657)\frz15.44}Skill List
+Dialogue: 0,0:08:04.71,0:08:12.38,tanda-5,signs,0,0,0,,{\fad(0,210)\fs75\bord3\shad0\c&H554D43&\3c&HFFFFFF&\move(1422,264,1606,512,24,7657)\frz16.31}Character List
+Dialogue: 0,0:10:21.22,0:10:24.01,tanda-5,signs,0,0,0,,{\fad(125,0)\bord3\fs90\shad0\pos(960,757)\c&HFFFCFE&\3c&HCB5549&}10 minutes later
+Dialogue: 0,0:11:05.39,0:11:07.60,tanda-5,signs,0,0,0,,{\fs70\bord3\shad0\c&H141610&\3c&HFDFDFD&\frz11.3\pos(929.333,296)}Hidden Passage
+Dialogue: 0,0:11:13.23,0:11:17.86,4-normal,,0,0,0,,{\fs80\bord0\b1\3c&HFADE83&\c&HFFFFFF&\frz5.222\pos(698,249)}Lootable Item
+Dialogue: 0,0:11:13.23,0:11:17.86,4-normal,,0,0,0,,{\fs85\bord4\b1\3c&HFCFBFC&\c&H030402&\pos(1313,564)\frz6.108}Staff of World Tree
+Dialogue: 0,0:11:32.25,0:11:33.67,4-normal,,0,0,0,,{\fs75\fad(210,180)\bord3\b1\3c&HF8CE45&\c&HFFFFFF&\frz9.678\pos(400.349,237.415)}Terminology Guide
+Dialogue: 0,0:11:32.25,0:11:33.67,4-normal,,0,0,0,,{\fs80\fad(210,180)\bord4\b1\3c&HFCFBFC&\c&H000301&\frz10.57\pos(367.2,372.857)}What are {\c&HE9B84B&}Ranks?
+Dialogue: 0,0:11:32.25,0:11:33.38,4-normal,,0,0,0,,{\fs80\fad(210,0)\bord4\b1\3c&HFCFBFC&\c&H000301&\frz11.84\pos(412.857,710)}Equipment and skill ranks increase in this order.
+Dialogue: 0,0:11:45.76,0:11:51.35,5-normal,,0,0,0,,{\fs100\fad(150,0)\bord4\b1\3c&H2664F5&\c&HBCEAFC&\pos(276,88)}Smug
+Comment: 0,0:12:31.58,0:12:35.88,5-normal,,0,0,0,,{\fs85\bord3\b1\3c&HFADE83&\c&HFFFFFF&\frz11.19\pos(834,140)}Lootable Item
+Comment: 0,0:12:31.58,0:12:35.88,5-normal,,0,0,0,,{\fs85\bord0\b1\3c&H010202&\c&H44484A&\frz10.57\pos(956,328)}Staff of World Tree
+Dialogue: 0,0:14:11.53,0:14:13.49,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(960,794)\3c&HC35A50&}Obtained Title: Yggdrasil's Chosen!
+Dialogue: 0,0:14:41.02,0:14:44.65,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(960,794)\3c&HC35A50&}Lorna moved on so quickly!
+Dialogue: 0,0:14:44.65,0:14:45.86,5-normal,,0,0,0,,{\fs65\bord3\b1\3c&H2E2C2C&\c&HFFFFFF&\pos(652,200)}COMMAND
+Dialogue: 0,0:14:44.65,0:14:45.86,6-normal,,0,0,0,,{\fs65\bord3\3c&H2E2C2C&\c&HFFFFFF&\b1\pos(463.778,351.333)}Talk, Skills\NStats, Items\NEquipment, Spells
+Dialogue: 0,0:14:45.86,0:14:51.03,5-normal,,0,0,0,,{\fs65\bord3\b1\3c&H2E2C2C&\c&HFFFFFF&\pos(776.667,229.333)}Lorna Hermit
+Dialogue: 0,0:14:45.86,0:14:51.03,4-normal,,0,0,0,,{\fs65\bord3\b1\3c&H010202&\c&HFFFFFF&\pos(1380,536)}HP: 14/14, MP: 9999/18\NATK: 364, DEF: 16\NM-ATK: 3613, Spirit: 13\NSpeed: 10, Luck: 10\NSkills: Internet, Terra Drain\NMagic I\NTitle:\NThe Abandoned One\NYggdrasil's Chosen
+Dialogue: 0,0:15:20.94,0:15:28.32,4-normal,,0,0,0,,{\fs75\bord4\b1\3c&HF8FAFA&\c&H44484A&\frz10.57\pos(780,222.8)}Staff of World Tree
+Dialogue: 0,0:15:20.94,0:15:28.32,5-normal,,0,0,0,,{\fs70\bord3\b1\3c&HF5DA6A&\c&HFFFFFF&\pos(492,495)\frz11.23}Description
+Dialogue: 0,0:15:20.94,0:15:28.32,4-normal,,0,0,0,,{\fs65\bord3\b1\3c&HFFFFFF&\c&H44484A&\pos(582,602)\frz10.94}ATK +360, M-ATK +3,600, MP\NStock: 99,999, Equip Skill: Terra Drain
+Dialogue: 0,0:15:32.78,0:15:37.29,5-normal,,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(960,794)\3c&HC35A50&\b1}Lorna pretended she saw nothing!
+Dialogue: 0,0:15:55.76,0:15:57.47,4-normal,,0,0,0,,{\fad(125,0)\bord4\an7\fs75\shad0\3c&HCB5549&\pos(60,36)\b1}Ipple Slimes defeated! You gained 28 EXP!\NLEVEL UP! Lv.2 → Lv.3\NPoison Flowers defeated! You gained 148 EXP!\NLEVEL UP! Lv.3 → Lv.5\NGreen Goblins defeated! You gained 360 EXP!\NLEVEL UP! Lv.5 → Lv.8
+Dialogue: 0,0:15:57.47,0:15:59.39,5-normal,,0,0,0,,{\fad(0,210)\bord4\an7\fs75\shad0\3c&HCB5549&\pos(60,36)\b1}Goblin King defeated! You gained 2,180 EXP!\NLEVEL UP! Lv.8 → Lv.14\NSKILL UP! Magic I → Magic II\NObtained Title: Calamity Witch!
+Dialogue: 0,0:16:11.86,0:16:12.91,5-normal,,0,0,0,,{\fad(125,0)\bord4\an7\fs75\shad0\3c&HCB5549&\pos(60,36)\b1}Sword Plants defeated! Gained 165 EXP!\NEvil Treants defeated! You gained 420 EXP!\NLEVEL UP! Lv.14 → Lv.15\NParalyze Flowers defeated! You gained 220 EXP!
+Dialogue: 0,0:16:12.91,0:16:13.74,5-normal,,0,0,0,,{\fad(0,210)\bord4\an7\fs75\shad0\3c&HCB5549&\pos(60,36)\b1}Forest Wolves defeated! You gained 318 EXP!\NLEVEL UP! Lv.15 → Lv.16\NGreat Bear defeated! You gained 950 EXP!\NLEVEL UP! Lv.16 → Lv.17\NSKILL UP! Magic III → Magic IV
+Dialogue: 0,0:17:18.89,0:17:21.01,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(960,796)\3c&HC35A50&}Sleeping soundly for her first time camping outside
+Dialogue: 0,0:17:24.14,0:17:28.90,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(960,794)\3c&HC35A50&}Lorna had the ability to move on overnight!
+Dialogue: 0,0:17:32.40,0:17:34.15,5-normal,,0,0,0,,{\fs80\bord3\b1\3c&HF7D259&\c&HFFFFFF&\pos(466,164)}Lootable Item
+Dialogue: 0,0:17:32.40,0:17:34.15,4-normal,,0,0,0,,{\bord4\fs85\shad0\pos(795,328)\c&H090707&\3c&HFFFFFF&\b1}Phantom Leaf
+Dialogue: 0,0:17:32.40,0:17:34.15,4-normal,,0,0,0,,{\bord4\fs70\shad0\c&H090707&\3c&HFFFFFF&\pos(583.999,874.668)\b1}A phantom leaf that rarely grows in the Enchanted Forest.\NAn ingredient for [Elf's Secret Potion]. Can be sold for 50,000 shil.
+Dialogue: 0,0:17:36.28,0:17:39.57,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(960,802)\3c&HC35A50&}Lorna started hallucinating!
+Dialogue: 0,0:18:15.07,0:18:17.57,tanda-5,signs,0,0,0,,{\fad(0,0)\bord4\fs85\shad0\pos(960,800)\3c&HC35A50&}Terra Drain
+Dialogue: 0,0:18:17.57,0:18:24.33,tanda-5,signs,0,0,0,,{\fad(0,0)\bord4\fs70\shad0\pos(960,754)\3c&HC35A50&}Staff of World Tree's Equipped Skill\N{\fs80}Effect: Absorbs the MP of all enemies within range
+Dialogue: 0,0:18:39.55,0:18:40.84,5-normal,,0,0,0,,{\fs85\bord4\b1\3c&HC05445&\frz11.94\move(922,680,735.6,-268.8,27,1278)}Brown Goblins defeated! You gained 108 EXP!
+Dialogue: 0,0:18:56.40,0:19:04.91,5-normal,,0,0,0,,{\fs70\bord3\b1\3c&HF7CE51&\pos(427.538,175.846)\frz10.99}Skill
+Dialogue: 0,0:18:56.40,0:19:04.91,4-normal,,0,0,0,,{\fs80\bord4\b1\3c&HFFFFFF&\c&H141315&\pos(318,290)\frz10.44}Giant Killer I
+Dialogue: 0,0:18:56.40,0:19:04.91,4-normal,,0,0,0,,{\fs65\bord4\b1\3c&HFFFFFF&\c&H141315&\frz12.22\pos(467,404)}Effect:
+Dialogue: 0,0:18:56.40,0:19:04.91,4-normal,,0,0,0,,{\fs65\bord4\b1\3c&HFFFFFF&\c&H141315&\frz12.22\pos(602.286,538.286)}Requirement: Defeat an enemy 20+ levels higher alone.
+Dialogue: 0,0:19:41.99,0:19:44.95,5-normal,,0,0,0,,{\fs65\bord3\b1\3c&HF9CF51&\frz10.57\pos(480.857,192.571)}Monster
+Dialogue: 0,0:19:41.99,0:19:44.95,4-normal,,0,0,0,,{\fs85\bord4\b1\3c&HFFFFFF&\c&H141315&\pos(788,245.111)\frz10.52}Lord of the Woods
+Dialogue: 0,0:19:41.99,0:19:44.95,5-normal,,0,0,0,,{\fs70\bord3\b1\3c&HF2C03A&\c&HFFFFFF&\pos(530,653.778)\frz11.49}Description
+Dialogue: 0,0:19:41.99,0:19:44.95,4-normal,,0,0,0,,{\fs70\bord4\b1\3c&HFFFFFF&\c&H160E08&\frz11.86\pos(401,799)}An area boss of Ipple Woods
+Dialogue: 0,0:20:24.91,0:20:26.16,5-normal,,0,0,0,,{\fs100\bord3\fad(0,0)\b1\3c&H264D3D&\c&H5BB28A&\pos(960,652)}Phantom Leaf {\c&H0E0B27&\3c&HFFFFFF&}= {\c&H37FFFF&\3c&H2C9FD0&}Money {\c&HFFFFFF&\3c&H080503&}= {\c&H3671C5&\3c&H1B4279&}Food
+Dialogue: 0,0:20:36.54,0:20:37.17,tanda-5,signs,0,0,0,,{\bord3\fs80\shad0\pos(960,710)\c&HFFFFFF&\3c&H2B2B2B&}Whoaaaaaaa!?
+Dialogue: 0,0:20:37.17,0:20:38.00,tanda-5,signs,0,0,0,,{\bord3\fs80\shad0\pos(960,710)\c&HFFFFFF&\3c&H2B2B2B&}Petit Wall!
+Dialogue: 0,0:20:39.80,0:20:41.26,tanda-5,signs,0,0,0,,{\bord3\fs80\shad0\pos(960,710)\c&HFFFFFF&\3c&H2B2B2B&}Whoaaaaaaa!?
+Dialogue: 0,0:20:41.26,0:20:42.09,tanda-5,signs,0,0,0,,{\bord3\fs80\shad0\pos(960,710)\c&HFFFFFF&\3c&H2B2B2B&}Petit Wall!
+Dialogue: 0,0:20:43.13,0:20:45.47,tanda-5,signs,0,0,0,,{\bord3\fs80\shad0\pos(960,710)\c&HFFFFFF&\3c&H2B2B2B&}Whoaaaaaaaaa!?
+Dialogue: 0,0:20:59.07,0:21:02.07,tanda-5,signs,0,0,0,,{\fad(125,0)\bord4\fs85\shad0\pos(945,802)\3c&HC35A50&}Referencing Internet!
+Dialogue: 0,0:21:02.07,0:21:02.49,5-normal,,0,0,0,,{\fs65\bord3\b1\3c&HF9CF51&\frz10.57\pos(480.857,192.571)}Monster
+Dialogue: 0,0:21:02.07,0:21:02.49,4-normal,,0,0,0,,{\fs85\bord4\b1\3c&HFFFFFF&\c&H141315&\pos(788,245.111)\frz10.52}Lord of the Woods
+Dialogue: 0,0:21:02.65,0:21:04.70,5-normal,,0,0,0,,{\fs70\bord3\b1\3c&HF2C03A&\c&HFFFFFF&\frz11.49\pos(450,331.111)}Description
+Dialogue: 0,0:21:02.65,0:21:04.70,4-normal,,0,0,0,,{\fs70\bord4\b1\3c&HFFFFFF&\c&H160E08&\pos(323.667,471)\frz11.74}An area boss of Ipple Woods
+Dialogue: 0,0:21:02.65,0:21:04.70,5-normal,,0,0,0,,{\fs70\bord3\b1\3c&HF2C03A&\c&HFFFFFF&\frz11.49\pos(576.857,643.492)}Strategy
+Dialogue: 0,0:21:19.75,0:21:22.05,4-normal,,0,0,0,,{\fad(125,210)\bord4\an7\fs75\shad0\3c&HCB5549&\pos(60,36)\b1}Lord of the Woods defeated! You gained 7,500 EXP!\NLEVEL UP! Lv.18 → Lv.22\NSKILL UP! Giant Killer I → Giant Killer II\NObtained Title: Lord of the Woods Slayer!
+Dialogue: 0,0:21:44.53,0:21:59.42,5-normal,,0,0,0,,{\fs90\bord5\fad(125,210)\b1\3c&HCC554F&\c&HFFFFFF&\pos(1627.333,118)}x2
+Dialogue: 0,0:21:45.99,0:21:59.42,5-normal,,0,0,0,,{\fs75\bord3\fad(125,210)\b1\3c&HF4864D&\c&HFFFFFF&\pos(260.571,648.286)\frz12.07}Skill:
+Dialogue: 0,0:21:45.99,0:21:59.42,4-normal,,0,0,0,,{\fs85\bord3\fad(125,210)\b1\3c&HFFFFFF&\c&HFFAB60&\frz14.49\pos(392,728)}Magic V x1.3
+Dialogue: 0,0:21:50.37,0:21:59.42,5-normal,,0,0,0,,{\fs75\fad(125,210)\bord3\b1\3c&HF4864D&\c&HFFFFFF&\frz353.3\pos(1494,630)}Skill:
+Dialogue: 0,0:21:50.37,0:21:59.42,4-normal,,0,0,0,,{\fs85\fad(125,210)\bord3\b1\3c&HFFFFFF&\c&HFFAB60&\frz350.9\pos(1354,728.667)}Giant Killer I x1.32
+Dialogue: 0,0:21:54.75,0:21:59.42,5-normal,,0,0,0,,{\fs80\fad(125,210)\bord3\b1\3c&HFFFFFF&\c&HDE6F48&\frz342.9\pos(339,464)}Weaknesses: {\c&H2B14DF&}Fire, {\c&HDE6F48&}Ice
+Dialogue: 0,0:22:07.80,0:22:10.05,5-normal,,0,0,0,,{\fad(0,0)\bord4\fs85\shad0\pos(945,802)\3c&HC35A50&\b1}Lorna stopped thinking!
+Dialogue: 0,0:00:14.59,0:00:17.22,dialogue,,0,0,0,,No, no!\NThat's not it!
+Dialogue: 0,0:00:17.22,0:00:21.71,dialogue,,0,0,0,,All I want is just\Na peaceful and free life!
+Dialogue: 0,0:00:22.77,0:00:24.44,dialogue,,0,0,0,,♪A cute hairstyle (Cute)♪
+Dialogue: 0,0:00:24.44,0:00:26.02,dialogue,,0,0,0,,♪Tell me, oh God (God)♪
+Dialogue: 0,0:00:26.02,0:00:27.65,dialogue,,0,0,0,,♪No matter how much I dig or ignore,\Nit keeps coming♪
+Dialogue: 0,0:00:27.65,0:00:29.15,dialogue,,0,0,0,,♪We are the Internet (Net)♪
+Dialogue: 0,0:00:29.15,0:00:30.73,dialogue,,0,0,0,,♪Freaky at efficiency (Meat's so juicy)♪
+Dialogue: 0,0:00:30.73,0:00:32.24,dialogue,,0,0,0,,♪Baby tooth's falling out\N(Ow-wow-wow!)♪
+Dialogue: 0,0:00:32.24,0:00:35.49,dialogue,,0,0,0,,♪Wanna see something\Nunedited like magic? Oh-so-cute!♪
+Dialogue: 0,0:00:35.49,0:00:38.58,dialogue,,0,0,0,,♪I'm the strongest, it's my turn (Turn)♪
+Dialogue: 0,0:00:38.58,0:00:41.62,dialogue,,0,0,0,,♪Too much power and I'll get a ban? (Ban)♪
+Dialogue: 0,0:00:41.62,0:00:44.87,dialogue,,0,0,0,,♪It might be a cheat, but this is reality♪
+Dialogue: 0,0:00:44.87,0:00:47.33,dialogue,,0,0,0,,♪Let's treat each other with\Nmore love and care, 'kay?♪
+Dialogue: 0,0:00:47.33,0:00:50.60,dialogue,,0,0,0,,♪Stand up! Bow! Sit down!♪
+Dialogue: 0,0:00:57.59,0:01:00.76,dialogue,,0,0,0,,♪There's no one below me, anyway♪
+Dialogue: 0,0:01:00.76,0:01:03.93,dialogue,,0,0,0,,♪I have zero influence, too♪
+Dialogue: 0,0:01:03.93,0:01:07.02,dialogue,,0,0,0,,♪But even so, this whole\Nworld still goes on♪
+Dialogue: 0,0:01:07.02,0:01:09.65,dialogue,,0,0,0,,♪It's all thanks to you\Nthat I could change myself♪
+Dialogue: 0,0:01:10.27,0:01:11.82,dialogue,,0,0,0,,♪Emergency quest (Whaat?)♪
+Dialogue: 0,0:01:11.82,0:01:13.32,dialogue,,0,0,0,,♪Alone makes me question (Question)♪
+Dialogue: 0,0:01:13.32,0:01:14.99,dialogue,,0,0,0,,♪Do whatever I want,\Nmake mistakes and regret them♪
+Dialogue: 0,0:01:14.99,0:01:16.57,dialogue,,0,0,0,,♪We are the Internet (Net)♪
+Dialogue: 0,0:01:16.57,0:01:18.12,dialogue,,0,0,0,,♪Innocent and carefree\N(Like penguin in shorts?)♪
+Dialogue: 0,0:01:18.12,0:01:19.66,dialogue,,0,0,0,,♪One punch cuteness\N(Ow-wow-wow!)♪
+Dialogue: 0,0:01:19.66,0:01:21.37,dialogue,,0,0,0,,♪Picturesque face,\Nmelting at your old phase♪
+Dialogue: 0,0:01:21.37,0:01:22.87,dialogue,,0,0,0,,♪Happy-go-lucky, yes!♪
+Dialogue: 0,0:01:22.87,0:01:26.04,dialogue,,0,0,0,,♪The shortest way to level up\Nthrough giant killing♪
+Dialogue: 0,0:01:26.04,0:01:28.53,dialogue,,0,0,0,,♪Got me a bug exploit\Nand skipped levels ahead♪
+Dialogue: 0,0:01:29.08,0:01:32.38,dialogue,,0,0,0,,♪Oblivious and an airhead,\Nand that makes me cute♪
+Dialogue: 0,0:01:32.38,0:01:34.51,dialogue,,0,0,0,,♪Time to gain more rep in the slyest way♪
+Dialogue: 0,0:01:34.51,0:01:35.51,dialogue,,0,0,0,,♪Here we go!♪
+Dialogue: 0,0:01:35.51,0:01:38.64,dialogue,,0,0,0,,♪I'm the strongest, it's my turn (Turn)♪
+Dialogue: 0,0:01:38.64,0:01:41.60,dialogue,,0,0,0,,♪Too much power and I'll get a ban? (Ban)♪
+Dialogue: 0,0:01:41.60,0:01:44.93,dialogue,,0,0,0,,♪It might be a cheat, but this is reality♪
+Dialogue: 0,0:01:44.93,0:01:47.35,dialogue,,0,0,0,,♪Let's treat each other with\Nmore love and care, 'kay?♪
+Dialogue: 0,0:01:47.35,0:01:50.69,dialogue,,0,0,0,,♪Stand up! Bow! Sit down!♪
+Dialogue: 0,0:01:52.40,0:01:55.78,dialogue,,0,0,0,,{\an8}Ugh, get out of my house!
+Dialogue: 0,0:01:57.90,0:02:00.87,dialogue,,0,0,0,,Don't you dare call yourself\Na Guugelheit anymore.
+Dialogue: 0,0:02:00.87,0:02:03.08,dialogue,,0,0,0,,You're no longer my sister.
+Dialogue: 0,0:02:03.08,0:02:05.75,dialogue,,0,0,0,,Feel free to die like\Nprey in these woods.
+Dialogue: 0,0:02:09.00,0:02:11.46,dialogue,,0,0,0,,Whaaaaat?!
+Dialogue: 0,0:02:13.63,0:02:18.13,dialogue,,0,0,0,,{\pos(962,1027)}I can't believe I got kicked out \Nwith nothing but my clothes...
+Dialogue: 0,0:02:18.63,0:02:19.89,dialogue,,0,0,0,,Right.
+Dialogue: 0,0:02:20.34,0:02:21.76,dialogue,,0,0,0,,How are my stats?
+Dialogue: 0,0:02:25.18,0:02:26.52,dialogue,,0,0,0,,Hermit...
+Dialogue: 0,0:02:26.52,0:02:30.44,dialogue,,0,0,0,,My family name's been changed\Nto my late mother's maiden name...
+Dialogue: 0,0:02:30.44,0:02:34.19,dialogue,,0,0,0,,Looks like I really was kicked out\Nof the Guugelheit family.
+Dialogue: 0,0:02:34.82,0:02:39.11,dialogue,,0,0,0,,The SSS-Rank skill is called Internet...
+Dialogue: 0,0:02:39.11,0:02:42.07,dialogue,,0,0,0,,SSS-Rank?!
+Dialogue: 0,0:02:42.07,0:02:46.79,dialogue,,0,0,0,,You've manifested the lowest possible\Nrank of skill, even below G-Rank!
+Dialogue: 0,0:02:46.79,0:02:49.67,dialogue,,0,0,0,,You're a disgrace to the\Ndistinguished family of warriors!
+Dialogue: 0,0:02:52.79,0:02:56.61,dialogue,,0,0,0,,I'm at level 1, and\NI'm practically barehanded...
+Dialogue: 0,0:02:56.61,0:02:59.68,dialogue,,0,0,0,,I feel like my death's\Njust around the corner...
+Dialogue: 0,0:02:59.68,0:03:02.80,dialogue,,0,0,0,,But... still...
+Dialogue: 0,0:03:04.72,0:03:07.56,dialogue,,0,0,0,,I can finally go outside!
+Dialogue: 0,0:03:09.10,0:03:11.81,dialogue,,0,0,0,,So this is what the outside world looks like!
+Dialogue: 0,0:03:12.23,0:03:14.44,dialogue,,0,0,0,,So big! So wow!
+Dialogue: 0,0:03:16.23,0:03:18.90,dialogue,,0,0,0,,The air is so tasty out here!
+Dialogue: 0,0:03:19.82,0:03:22.82,dialogue,,0,0,0,,A tree feels so sturdy!
+Dialogue: 0,0:03:22.82,0:03:26.24,dialogue,,0,0,0,,I'd been locked up in\Nthe mansion my whole life...
+Dialogue: 0,0:03:26.24,0:03:28.45,dialogue,,0,0,0,,Everything feels so fresh and fun!
+Dialogue: 0,0:03:31.50,0:03:33.83,dialogue,,0,0,0,,Oh, it's just a slime.
+Dialogue: 0,0:03:33.83,0:03:37.64,dialogue,,0,0,0,,All right, I should be able to\Ntake on something this size now.
+Dialogue: 0,0:03:37.64,0:03:41.34,dialogue,,0,0,0,,After all, I've studied and\Npracticed magic a lot until now.
+Dialogue: 0,0:03:45.14,0:03:46.66,dialogue,,0,0,0,,Starter Spell:
+Dialogue: 0,0:03:47.31,0:03:49.06,dialogue,,0,0,0,,Petit Ice!
+Dialogue: 0,0:03:58.28,0:04:00.49,dialogue,,0,0,0,,S-So strong!
+Dialogue: 0,0:04:02.45,0:04:04.07,dialogue,,0,0,0,,When push comes to shove...
+Dialogue: 0,0:04:04.74,0:04:06.83,dialogue,,0,0,0,,I'll just have to use that!
+Dialogue: 0,0:04:07.37,0:04:10.25,dialogue,,0,0,0,,I summon you, Internet!
+Dialogue: 0,0:04:11.41,0:04:15.71,dialogue,,0,0,0,,The unique SSS-Rank skill\NI have just manifested!
+Dialogue: 0,0:04:15.71,0:04:18.59,dialogue,,0,0,0,,I'm activating it now!
+Dialogue: 0,0:04:20.09,0:04:23.55,dialogue,,0,0,0,,Go, Internet!
+Dialogue: 0,0:04:27.85,0:04:28.86,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:04:38.10,0:04:39.35,dialogue,,0,0,0,,Ahem.
+Dialogue: 0,0:04:40.07,0:04:42.32,dialogue,,0,0,0,,Internet Kick!
+Dialogue: 0,0:04:48.83,0:04:52.87,dialogue,,0,0,0,,This is the power of Internet!
+Dialogue: 0,0:04:56.08,0:05:00.88,dialogue,,0,0,0,,Why did I even manifest this random skill\Nout of all the other skills...
+Dialogue: 0,0:05:01.88,0:05:06.84,dialogue,,0,0,0,,I guess it's just what you'd expect from an\NSSS-Rank skill that's way below even G-Rank.
+Dialogue: 0,0:05:08.53,0:05:11.88,dialogue,,0,0,0,,I think this gem is worth 10 shil?
+Dialogue: 0,0:05:11.88,0:05:15.31,dialogue,,0,0,0,,All I can afford with this\Nis bread crusts...
+Dialogue: 0,0:05:17.60,0:05:21.36,dialogue,,0,0,0,,At this rate, I might actually\Ndie in the wilderness here!
+Dialogue: 0,0:05:21.36,0:05:24.03,dialogue,,0,0,0,,Oh, no!\NWhat should I do?!
+Dialogue: 0,0:05:24.03,0:05:27.94,dialogue,,0,0,0,,If I could at least know\Nhow to use this Internet thing...
+Dialogue: 0,0:05:27.94,0:05:28.95,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:05:28.95,0:05:34.33,dialogue,,0,0,0,,What's this? I should tap\Nthe letters to make a word?
+Dialogue: 0,0:05:34.33,0:05:37.00,dialogue,,0,0,0,,Maybe a password or something?
+Dialogue: 0,0:05:38.62,0:05:40.96,dialogue,,0,0,0,,Well, the proof of the\Npudding is in the eating.
+Dialogue: 0,0:05:40.96,0:05:43.46,dialogue,,0,0,0,,Let's try inputting the word Internet.
+Dialogue: 0,0:05:43.46,0:05:47.08,dialogue,,0,0,0,,Inter...
+Dialogue: 0,0:05:47.08,0:05:50.10,dialogue,,0,0,0,,Wait, which one is the R?
+Dialogue: 0,0:05:50.10,0:05:53.03,dialogue,,0,0,0,,Is this it?\NWait, that's wrong!
+Dialogue: 0,0:05:53.04,0:05:56.48,dialogue,,0,0,0,,How do you even erase the letters?
+Dialogue: 0,0:05:58.94,0:06:01.73,dialogue,,0,0,0,,This should do it. And tap!
+Dialogue: 0,0:06:03.44,0:06:05.99,dialogue,,0,0,0,,That's a lot of words.
+Dialogue: 0,0:06:06.69,0:06:11.67,dialogue,,0,0,0,,It looks like a list of book titles.\NAre these all books about Internet?
+Dialogue: 0,0:06:11.67,0:06:14.16,dialogue,,0,0,0,,Is this skill like a library?
+Dialogue: 0,0:06:14.16,0:06:18.58,dialogue,,0,0,0,,Since it's an information skill,\Nnothing happened when I activated it...
+Dialogue: 0,0:06:19.40,0:06:23.11,dialogue,,0,0,0,,I wish I could have some\Nbattle skills instead,
+Dialogue: 0,0:06:23.12,0:06:26.26,dialogue,,0,0,0,,but if I'm going adventuring, I'll need\Ninformation first and foremost.
+Dialogue: 0,0:06:26.26,0:06:29.13,dialogue,,0,0,0,,Maybe this skill isn't\Nas bad as I thought.
+Dialogue: 0,0:06:30.05,0:06:34.18,dialogue,,0,0,0,,Okay, for now I'll look up\Nthe information I want to know.
+Dialogue: 0,0:06:34.18,0:06:36.89,dialogue,,0,0,0,,It's gotta be the map\Nfor these woods first.
+Dialogue: 0,0:06:36.89,0:06:39.85,dialogue,,0,0,0,,Can't start my adventure\Nwithout getting out of here.
+Dialogue: 0,0:06:39.85,0:06:44.29,dialogue,,0,0,0,,Maps are valuable, and I know it's\Nnot something you can just look up easily,
+Dialogue: 0,0:06:44.29,0:06:47.03,dialogue,,0,0,0,,but trying is free!
+Dialogue: 0,0:06:47.03,0:06:50.36,dialogue,,0,0,0,,I-P-P... Wait, I can't find the P.
+Dialogue: 0,0:06:51.07,0:06:55.62,dialogue,,0,0,0,,Ipple Woods Walkthrough Wiki...\NWhat's this?
+Dialogue: 0,0:06:55.62,0:06:58.22,dialogue,,0,0,0,,Can I get the map from here?
+Dialogue: 0,0:06:58.22,0:07:01.21,dialogue,,0,0,0,,Yeah, right!\NLike that's ever gonna happen!
+Dialogue: 0,0:07:02.38,0:07:03.96,dialogue,,0,0,0,,I actually got it...
+Dialogue: 0,0:07:03.96,0:07:06.42,dialogue,,0,0,0,,And it's so detailed...
+Dialogue: 0,0:07:06.42,0:07:09.26,dialogue,,0,0,0,,Isn't this thing supposed\Nto be a state secret?!
+Dialogue: 0,0:07:11.18,0:07:13.97,dialogue,,0,0,0,,It's just straight illegal, isn't it...
+Dialogue: 0,0:07:15.05,0:07:16.06,dialogue,,0,0,0,,But...
+Dialogue: 0,0:07:17.72,0:07:20.24,dialogue,,0,0,0,,Eh, whatever!\NLet's take a look!
+Dialogue: 0,0:07:22.35,0:07:25.33,dialogue,,0,0,0,,{\pos(960,1029)}I guess I'm currently around this part.
+Dialogue: 0,0:07:26.86,0:07:28.61,dialogue,,0,0,0,,What's this?
+Dialogue: 0,0:07:28.61,0:07:31.74,dialogue,,0,0,0,,Does that mean\Nthere's 500 shil nearby?!
+Dialogue: 0,0:07:31.74,0:07:36.49,dialogue,,0,0,0,,Hang on,\Nit can't be that convenient...
+Dialogue: 0,0:07:39.00,0:07:43.12,dialogue,,0,0,0,,Found it!\NAnd it's exactly 500 shil!
+Dialogue: 0,0:07:43.71,0:07:48.38,dialogue,,0,0,0,,How did it even know there was loose\Nchange whose previous owner is unknown...
+Dialogue: 0,0:07:48.96,0:07:52.05,dialogue,,0,0,0,,This is getting kinda scary...
+Dialogue: 0,0:07:53.18,0:07:57.83,dialogue,,0,0,0,,Like, how did it know?\NWhat the heck is this Internet thing?
+Dialogue: 0,0:07:57.83,0:08:00.35,dialogue,,0,0,0,,Hang on. This is...
+Dialogue: 0,0:08:00.35,0:08:02.43,dialogue,,0,0,0,,not just Ipple Woods.
+Dialogue: 0,0:08:02.43,0:08:04.73,dialogue,,0,0,0,,{\pos(1134,1017)}It has maps of the whole wide world!
+Dialogue: 0,0:08:04.73,0:08:07.94,dialogue,,0,0,0,,There's also Character List,
+Dialogue: 0,0:08:07.94,0:08:10.94,dialogue,,0,0,0,,Equipment List, and even Skill List, to boot.
+Dialogue: 0,0:08:10.94,0:08:14.74,dialogue,,0,0,0,,Maybe Internet really is\Na dangerous skill...
+Dialogue: 0,0:08:14.74,0:08:18.41,dialogue,,0,0,0,,There's no way a skill like\Nthis could be lower than G-Rank.
+Dialogue: 0,0:08:18.41,0:08:23.96,dialogue,,0,0,0,,This has gotta be... a skill that lets you\Ntap into divine wisdom!
+Dialogue: 0,0:08:23.96,0:08:28.38,dialogue,,0,0,0,,The gods' library, where everything\Nin this world is recorded...
+Dialogue: 0,0:08:28.38,0:08:30.96,dialogue,,0,0,0,,That is precisely Internet.
+Dialogue: 0,0:08:30.96,0:08:33.94,dialogue,,0,0,0,,If I can master this skill...
+Dialogue: 0,0:08:33.94,0:08:35.22,dialogue,,0,0,0,,Lorna.
+Dialogue: 0,0:08:35.22,0:08:37.93,dialogue,,0,0,0,,You should live your life freely.
+Dialogue: 0,0:08:38.93,0:08:41.81,dialogue,,0,0,0,,Just like the main character\Nof this story.
+Dialogue: 0,0:08:41.81,0:08:43.58,dialogue,,0,0,0,,Mom?
+Dialogue: 0,0:08:43.58,0:08:45.19,dialogue,,0,0,0,,I'm sorry.
+Dialogue: 0,0:08:45.19,0:08:49.90,dialogue,,0,0,0,,The aristocracy's social obligations\Neven got you locked in this mansion.
+Dialogue: 0,0:08:50.61,0:08:54.95,dialogue,,0,0,0,,But I'm sure one day you'll be free\Nas the wind under the vast sky.
+Dialogue: 0,0:08:57.12,0:09:02.29,dialogue,,0,0,0,,When that happens, I want you to\Nview many scenes, see many people,
+Dialogue: 0,0:09:02.29,0:09:05.46,dialogue,,0,0,0,,and smile every day\Nas you live your life.
+Dialogue: 0,0:09:05.46,0:09:09.13,dialogue,,0,0,0,,That's my wish for you, Lorna.
+Dialogue: 0,0:09:09.79,0:09:15.22,dialogue,,0,0,0,,I thought I would spend my whole life\Nin the mansion, just like my mother did.
+Dialogue: 0,0:09:15.22,0:09:21.72,dialogue,,0,0,0,,But with this skill, I might just\Nbe able to live a free life.
+Dialogue: 0,0:09:23.39,0:09:29.44,dialogue,,0,0,0,,Still, I'm glad I was banished\Nbefore I knew how to use Internet.
+Dialogue: 0,0:09:29.44,0:09:33.65,dialogue,,0,0,0,,If I figured it out before that,\Nthe Guugelheit family would confine me,
+Dialogue: 0,0:09:33.65,0:09:36.74,dialogue,,0,0,0,,and milk my skill dry\Nfor intelligence gathering.
+Dialogue: 0,0:09:42.03,0:09:46.12,dialogue,,0,0,0,,I can even figure out where the monsters\Nspawn and where the traps are!
+Dialogue: 0,0:09:46.12,0:09:49.63,dialogue,,0,0,0,,Maybe it's actually an amazing\Nskill with untapped potential.
+Dialogue: 0,0:09:49.63,0:09:52.74,dialogue,,0,0,0,,All right, let's look\Nfor some more info!
+Dialogue: 0,0:09:52.74,0:09:56.13,dialogue,,0,0,0,,There are too many things\NI need to know now!
+Dialogue: 0,0:09:56.92,0:09:58.13,dialogue,,0,0,0,,What?
+Dialogue: 0,0:09:58.13,0:10:01.51,dialogue,,0,0,0,,Something weird just popped up...\NWhat's an ad?
+Dialogue: 0,0:10:01.51,0:10:06.85,dialogue,,0,0,0,,Uh, geez... I guess I have to tap this\NX symbol to go back to the previous page?
+Dialogue: 0,0:10:06.85,0:10:09.23,dialogue,,0,0,0,,Why is it so small?
+Dialogue: 0,0:10:09.23,0:10:14.57,dialogue,,0,0,0,,Huh? What?! More weird things are\Npopping up on the screen!
+Dialogue: 0,0:10:14.57,0:10:16.90,dialogue,,0,0,0,,No way!
+Dialogue: 0,0:10:17.53,0:10:20.66,dialogue,,0,0,0,,The Internet's broken!
+Dialogue: 0,0:10:21.49,0:10:24.03,dialogue,,0,0,0,,{\pos(960,1043)}I'm glad it got fixed...
+Dialogue: 0,0:10:24.04,0:10:28.22,dialogue,,0,0,0,,But I guess Internet\Ngets broken easily, huh?
+Dialogue: 0,0:10:28.22,0:10:30.67,dialogue,,0,0,0,,Gotta be careful with how to use it.
+Dialogue: 0,0:10:31.83,0:10:32.84,dialogue,,0,0,0,,Okay.
+Dialogue: 0,0:10:32.84,0:10:36.60,dialogue,,0,0,0,,I'm getting the hang of\Nthis Internet thing.
+Dialogue: 0,0:10:36.60,0:10:39.19,dialogue,,0,0,0,,I can open multiple "windows" now,
+Dialogue: 0,0:10:39.19,0:10:44.85,dialogue,,0,0,0,,and turn on "incognito mode,"\Nso no one can see what I'm searching for.
+Dialogue: 0,0:10:44.85,0:10:49.39,dialogue,,0,0,0,,Uh, I think the path\Nshould split here...
+Dialogue: 0,0:10:49.39,0:10:51.90,dialogue,,0,0,0,,Oh, there it is.
+Dialogue: 0,0:10:51.90,0:10:57.28,dialogue,,0,0,0,,All the information written\Non the Internet is really true!
+Dialogue: 0,0:10:57.28,0:11:00.62,dialogue,,0,0,0,,All right, let's look for\Nsome more coins first.
+Dialogue: 0,0:11:00.62,0:11:03.48,dialogue,,0,0,0,,Can't rent a room with only 500 shil.
+Dialogue: 0,0:11:04.16,0:11:05.41,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:11:05.41,0:11:07.62,dialogue,,0,0,0,,A hidden passage?
+Dialogue: 0,0:11:07.62,0:11:11.83,dialogue,,0,0,0,,Maybe there're a lot of coins this way?!
+Dialogue: 0,0:11:11.83,0:11:13.25,dialogue,,0,0,0,,Let's see...
+Dialogue: 0,0:11:13.25,0:11:17.88,dialogue,,0,0,0,,Lootable Item, Staff of World Tree?
+Dialogue: 0,0:11:17.88,0:11:21.07,dialogue,,0,0,0,,Seems more impressive than I thought.
+Dialogue: 0,0:11:21.07,0:11:25.24,dialogue,,0,0,0,,Judging by the name alone, this can't\Nbe a G-rank or lower staff, right?
+Dialogue: 0,0:11:25.24,0:11:29.93,dialogue,,0,0,0,,Maybe SSS-Rank is higher than A-Rank?
+Dialogue: 0,0:11:29.93,0:11:32.27,dialogue,,0,0,0,,That's when we consult the Internet!
+Dialogue: 0,0:11:33.44,0:11:35.77,dialogue,,0,0,0,,Three ranks higher than A-Rank?!
+Dialogue: 0,0:11:35.77,0:11:41.03,dialogue,,0,0,0,,Why is S-Rank after A-Rank, and SS-Rank\Nafter S-Rank?! That's just confusing...
+Dialogue: 0,0:11:41.03,0:11:45.70,dialogue,,0,0,0,,Why not just make it AAA,\Nor use stars or something?!
+Dialogue: 0,0:11:45.70,0:11:47.66,dialogue,,0,0,0,,Oh, well!
+Dialogue: 0,0:11:47.66,0:11:51.37,dialogue,,0,0,0,,Thanks to this overcomplicated nonsense,\NI got to be chased out!
+Dialogue: 0,0:11:51.83,0:11:55.25,dialogue,,0,0,0,,That aside, I gotta find\Nthe hidden passage now.
+Dialogue: 0,0:11:56.13,0:11:58.13,dialogue,,0,0,0,,Is this it?
+Dialogue: 0,0:12:07.81,0:12:09.97,dialogue,,0,0,0,,It really is a hidden passage...
+Dialogue: 0,0:12:09.97,0:12:15.31,dialogue,,0,0,0,,A staff of the highest rank shouldn't\Nbe lying around these parts...
+Dialogue: 0,0:12:15.31,0:12:19.23,dialogue,,0,0,0,,But the words on the Internet\Nare from gods, so it can't be a lie.
+Dialogue: 0,0:12:25.24,0:12:27.58,dialogue,,0,0,0,,So where's this staff?
+Dialogue: 0,0:12:28.12,0:12:31.58,dialogue,,0,0,0,,I guess it can't be lying on the ground\Nlike the loose change I found earlier.
+Dialogue: 0,0:12:31.58,0:12:35.88,dialogue,,0,0,0,,Yeah, I'll just try saying these keywords.
+Dialogue: 0,0:12:37.96,0:12:41.59,dialogue,,0,0,0,,Halt, O time!\NWorld, be thou beautiful!
+Dialogue: 0,0:12:56.85,0:12:59.82,dialogue,,0,0,0,,It is a pleasure to meet you,\NO child of man.
+Dialogue: 0,0:13:00.36,0:13:04.36,dialogue,,0,0,0,,I am the spirit of\NWorld Tree, Yggdrasil.
+Dialogue: 0,0:13:04.36,0:13:08.28,dialogue,,0,0,0,,Well done overcoming\Nthe Trial of the Twelve Stars.
+Dialogue: 0,0:13:10.29,0:13:12.16,dialogue,,0,0,0,,What trial?!
+Dialogue: 0,0:13:12.16,0:13:15.79,dialogue,,0,0,0,,Did I just skip over a few things?!
+Dialogue: 0,0:13:15.79,0:13:18.54,dialogue,,0,0,0,,Um, I...
+Dialogue: 0,0:13:18.54,0:13:20.55,dialogue,,0,0,0,,No need to explain.
+Dialogue: 0,0:13:20.55,0:13:27.14,dialogue,,0,0,0,,Only the pure souls who have overcome\Nthe trial can speak the hallowed words.
+Dialogue: 0,0:13:27.55,0:13:28.64,dialogue,,0,0,0,,Oh, shoot...
+Dialogue: 0,0:13:28.64,0:13:33.85,dialogue,,0,0,0,,You must have had many adventures\Non your journey to this hallowed place.
+Dialogue: 0,0:13:33.85,0:13:36.77,dialogue,,0,0,0,,Actually, my adventure just\Nstarted about an hour ago...
+Dialogue: 0,0:13:36.77,0:13:38.94,dialogue,,0,0,0,,You must have met\Nmany people along the way
+Dialogue: 0,0:13:38.94,0:13:40.82,dialogue,,0,0,0,,and endured many\Na bittersweet parting.
+Dialogue: 0,0:13:40.82,0:13:43.53,dialogue,,0,0,0,,You're the first person\NI've met so far!
+Dialogue: 0,0:13:44.24,0:13:46.24,dialogue,,0,0,0,,It's for these reasons...
+Dialogue: 0,0:13:46.24,0:13:49.78,dialogue,,0,0,0,,...that I am confident in\Nentrusting this child to you.
+Dialogue: 0,0:13:53.16,0:13:54.83,dialogue,,0,0,0,,I entrust this staff,
+Dialogue: 0,0:13:54.83,0:13:59.25,dialogue,,0,0,0,,along with this world, to you.
+Dialogue: 0,0:14:00.38,0:14:01.54,dialogue,,0,0,0,,Huh...
+Dialogue: 0,0:14:04.09,0:14:05.96,dialogue,,0,0,0,,The world?
+Dialogue: 0,0:14:05.97,0:14:07.53,dialogue,,0,0,0,,Ah...
+Dialogue: 0,0:14:07.54,0:14:11.09,dialogue,,0,0,0,,I can finally return to his side...
+Dialogue: 0,0:14:12.07,0:14:13.51,dialogue,,0,0,0,,{\pos(960,1035)}What?
+Dialogue: 0,0:14:13.51,0:14:15.68,dialogue,,0,0,0,,Huuuuuuuh?!
+Dialogue: 0,0:14:15.68,0:14:17.52,dialogue,,0,0,0,,Um, hello?!
+Dialogue: 0,0:14:17.52,0:14:20.65,dialogue,,0,0,0,,Can I return this thing, please?!
+Dialogue: 0,0:14:20.65,0:14:23.61,dialogue,,0,0,0,,I'm sorry! I'm sorry! I'm really sorry!
+Dialogue: 0,0:14:23.61,0:14:27.15,dialogue,,0,0,0,,I thought I could just grab this thing\Ncasually and be on my way!
+Dialogue: 0,0:14:27.65,0:14:33.91,dialogue,,0,0,0,,Entrusting the world to me?\NFeels like I've been handed a big bomb...
+Dialogue: 0,0:14:33.91,0:14:36.80,dialogue,,0,0,0,,Well, there's no harm\Nin getting stronger.
+Dialogue: 0,0:14:36.80,0:14:40.42,dialogue,,0,0,0,,Can't get rid of it now, either.\NI guess that's fine.
+Dialogue: 0,0:14:41.63,0:14:44.67,dialogue,,0,0,0,,{\pos(962,1029)}Let's look at my stats for now.
+Dialogue: 0,0:14:46.71,0:14:51.05,dialogue,,0,0,0,,MP 99,999?
+Dialogue: 0,0:14:51.05,0:14:53.97,dialogue,,0,0,0,,Looks like the display's broken...
+Dialogue: 0,0:14:54.60,0:15:00.23,dialogue,,0,0,0,,Oh, so the maximum stat\Npoints aren't 999...
+Dialogue: 0,0:15:00.23,0:15:04.59,dialogue,,0,0,0,,Even court sorcerers\Nonly have around 500...
+Dialogue: 0,0:15:06.48,0:15:08.36,dialogue,,0,0,0,,Does this mean...
+Dialogue: 0,0:15:10.07,0:15:12.95,dialogue,,0,0,0,,I've become\Nthe strongest in the world?
+Dialogue: 0,0:15:12.95,0:15:18.08,dialogue,,0,0,0,,Guess this staff exceeded\Nmy expectations by a hundred times.
+Dialogue: 0,0:15:18.08,0:15:20.96,dialogue,,0,0,0,,Might be a bit too late,\Nbut what's the deal with this staff?
+Dialogue: 0,0:15:21.58,0:15:25.08,dialogue,,0,0,0,,When calamity befalls the land someday,
+Dialogue: 0,0:15:25.08,0:15:28.34,dialogue,,0,0,0,,the Savior will take up this staff...
+Dialogue: 0,0:15:29.37,0:15:32.73,dialogue,,0,0,0,,Anyway, I should set up\Ncamp here for today.
+Dialogue: 0,0:15:32.87,0:15:37.31,dialogue,,0,0,0,,{\an8\pos(960,43)}According to the Internet,\Nno monsters will show up around here.
+Dialogue: 0,0:15:37.89,0:15:40.44,dialogue,,0,0,0,,Let's set up our bonfire first.
+Dialogue: 0,0:15:40.44,0:15:45.65,dialogue,,0,0,0,,Now I have plenty of MP,\Nand that means a buffet of spells!
+Dialogue: 0,0:15:45.65,0:15:47.40,dialogue,,0,0,0,,Starter Spell:
+Dialogue: 0,0:15:47.40,0:15:48.99,dialogue,,0,0,0,,Petit Flame!
+Dialogue: 0,0:16:01.25,0:16:02.75,dialogue,,0,0,0,,Oh, my...
+Dialogue: 0,0:16:02.75,0:16:05.38,dialogue,,0,0,0,,This wasn't supposed to happen, right?
+Dialogue: 0,0:16:05.38,0:16:07.00,dialogue,,0,0,0,,Whoa!
+Dialogue: 0,0:16:07.00,0:16:10.76,dialogue,,0,0,0,,Petit Ice! Petit Ice! Petit Ice!
+Dialogue: 0,0:16:11.38,0:16:14.30,dialogue,,0,0,0,,Whyyyyy?!
+Dialogue: 0,0:16:15.00,0:16:19.04,dialogue,,0,0,0,,Gosh... What if someone sees this?
+Dialogue: 0,0:16:21.52,0:16:25.77,dialogue,,0,0,0,,Time for me to get the heck out of here!
+Dialogue: 0,0:16:26.65,0:16:32.15,dialogue,,0,0,0,,All I want is just\Na peaceful and free life!
+Dialogue: 0,0:16:32.15,0:16:34.16,dialogue,,0,0,0,,What?!
+Dialogue: 0,0:16:34.16,0:16:37.62,dialogue,,0,0,0,,The great mana vein in\NIpple Woods is gone?!
+Dialogue: 0,0:16:37.62,0:16:38.69,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:16:40.79,0:16:47.13,dialogue,,0,0,0,,The Guugelheit family only prospered\Nby monopolizing the Ipple Woods vein.
+Dialogue: 0,0:16:47.13,0:16:52.42,dialogue,,0,0,0,,If the king hears about this, he'll have\Nour heads for the loss of a great vein!
+Dialogue: 0,0:16:52.80,0:16:54.55,dialogue,,0,0,0,,But how?!
+Dialogue: 0,0:16:54.56,0:16:57.21,dialogue,,0,0,0,,We've detected\Na huge mana reaction there.
+Dialogue: 0,0:16:57.21,0:16:58.22,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:16:58.22,0:17:01.81,dialogue,,0,0,0,,I hear the spell used\Nover ten thousand MP.
+Dialogue: 0,0:17:01.81,0:17:03.48,dialogue,,0,0,0,,Impossible!
+Dialogue: 0,0:17:03.48,0:17:07.62,dialogue,,0,0,0,,If there was actually a being\Nwho could use a spell that big,
+Dialogue: 0,0:17:07.62,0:17:11.65,dialogue,,0,0,0,,that would mean...\Nthe Demon Lord was there or something!
+Dialogue: 0,0:17:11.65,0:17:16.11,dialogue,,0,0,0,,What in the world has\Ndescended upon our lands?!
+Dialogue: 0,0:17:16.11,0:17:17.62,dialogue,,0,0,0,,What is it?
+Dialogue: 0,0:17:18.16,0:17:21.04,dialogue,,0,0,0,,{\pos(962,1029)}What could it possibly be?!
+Dialogue: 0,0:17:21.95,0:17:24.21,dialogue,,0,0,0,,I'm almost at the town now.
+Dialogue: 0,0:17:24.96,0:17:26.92,dialogue,,0,0,0,,{\pos(960,1039)}But before that...
+Dialogue: 0,0:17:27.79,0:17:28.92,dialogue,,0,0,0,,{\pos(960,1027)}Found it.
+Dialogue: 0,0:17:28.92,0:17:31.67,dialogue,,0,0,0,,The gathering point\Nas written on the map.
+Dialogue: 0,0:17:33.17,0:17:34.17,dialogue,,0,0,0,,{\an8}What?
+Dialogue: 0,0:17:34.18,0:17:37.35,dialogue,,0,0,0,,{\pos(958,1029)}Wait, I can sell one of these for 50,000 shil?!
+Dialogue: 0,0:17:39.59,0:17:41.43,dialogue,,0,0,0,,I can't just leave it like this!
+Dialogue: 0,0:17:41.43,0:17:45.05,dialogue,,0,0,0,,Though, I suppose it's rather cheap\Nfor a mythical herb...
+Dialogue: 0,0:17:45.05,0:17:47.48,dialogue,,0,0,0,,Gotta catch 'em all.
+Dialogue: 0,0:17:47.48,0:17:49.73,dialogue,,0,0,0,,What a steal!
+Dialogue: 0,0:17:49.73,0:17:53.36,dialogue,,0,0,0,,I can't wait to get to a town and\Nfind something to eat now.
+Dialogue: 0,0:17:53.36,0:17:58.36,dialogue,,0,0,0,,But before that, there's a pitfall\Ncreated by Goblins...
+Dialogue: 0,0:17:58.91,0:18:01.87,dialogue,,0,0,0,,It certainly does look\Nunnaturally laid out.
+Dialogue: 0,0:18:01.87,0:18:07.12,dialogue,,0,0,0,,And there are three Lv.4\NBrown Goblins in the nearby bushes.
+Dialogue: 0,0:18:07.12,0:18:11.54,dialogue,,0,0,0,,They must be planning to ambush me\Nwhen I get caught in the trap.
+Dialogue: 0,0:18:11.54,0:18:15.09,dialogue,,0,0,0,,Sucks to be them, for I've already\Ndone my prep work through the Internet!
+Dialogue: 0,0:18:15.84,0:18:17.59,dialogue,,0,0,0,,{\pos(960,1031)}Terra Drain!
+Dialogue: 0,0:18:19.09,0:18:21.68,dialogue,,0,0,0,,{\pos(950,1055)}When a monster's MP becomes zero,
+Dialogue: 0,0:18:21.68,0:18:24.35,dialogue,,0,0,0,,{\pos(950,1055)}it'll stop moving for a while.
+Dialogue: 0,0:18:24.35,0:18:27.52,dialogue,,0,0,0,,While that happens...\NWhat should I do, again?
+Dialogue: 0,0:18:27.52,0:18:31.73,dialogue,,0,0,0,,Oh, yeah!\NBrown Goblins are weak to wind.
+Dialogue: 0,0:18:31.73,0:18:34.86,dialogue,,0,0,0,,In that case... Petit Wind!
+Dialogue: 0,0:18:42.53,0:18:45.91,dialogue,,0,0,0,,This thing's definitely too strong...
+Dialogue: 0,0:18:45.91,0:18:50.29,dialogue,,0,0,0,,But... I can't use\Nthese spells in a town!
+Dialogue: 0,0:18:53.04,0:18:55.92,dialogue,,0,0,0,,Internet sure is something else.
+Dialogue: 0,0:18:55.92,0:19:01.01,dialogue,,0,0,0,,Not to mention, it even lists things\Nthat most people don't even know about,
+Dialogue: 0,0:19:01.01,0:19:04.93,dialogue,,0,0,0,,like how to obtain skills\Nand monster weaknesses.
+Dialogue: 0,0:19:05.81,0:19:09.33,dialogue,,0,0,0,,Innate skills are valued\Nabove all else precisely
+Dialogue: 0,0:19:09.33,0:19:13.15,dialogue,,0,0,0,,because people don't even know\Nhow to acquire them in the first place.
+Dialogue: 0,0:19:13.15,0:19:16.48,dialogue,,0,0,0,,If one knew how to train\Nto acquire a particular skill,
+Dialogue: 0,0:19:16.48,0:19:18.54,dialogue,,0,0,0,,it would be classified as a state secret.
+Dialogue: 0,0:19:19.24,0:19:24.45,dialogue,,0,0,0,,There's just too much valuable\Ninformation to share openly...
+Dialogue: 0,0:19:24.45,0:19:27.63,dialogue,,0,0,0,,But I'd love to learn\Nall kinds of skills!
+Dialogue: 0,0:19:27.63,0:19:32.29,dialogue,,0,0,0,,It's definitely exciting\Nto be able to use new skills!
+Dialogue: 0,0:19:33.00,0:19:36.10,dialogue,,0,0,0,,I'm almost at the exit now...
+Dialogue: 0,0:19:37.46,0:19:39.01,dialogue,,0,0,0,,But before that...
+Dialogue: 0,0:19:42.43,0:19:44.97,dialogue,,0,0,0,,One last job.
+Dialogue: 0,0:19:44.97,0:19:47.34,dialogue,,0,0,0,,I did my prep work properly,\Nso I'll be fine.
+Dialogue: 0,0:19:47.34,0:19:50.25,dialogue,,0,0,0,,The Internet only contains\Ntrue information...
+Dialogue: 0,0:19:51.77,0:19:53.35,dialogue,,0,0,0,,Eek!
+Dialogue: 0,0:19:54.62,0:19:58.15,dialogue,,0,0,0,,Even with all the prep work,\Nit's still scary!
+Dialogue: 0,0:19:58.15,0:20:00.78,dialogue,,0,0,0,,Anyway, it's weak against fire and ice...
+Dialogue: 0,0:20:00.78,0:20:03.78,dialogue,,0,0,0,,But I can't use fire\Nsince it'll burn the trees...
+Dialogue: 0,0:20:03.78,0:20:04.95,dialogue,,0,0,0,,Petit Ice!
+Dialogue: 0,0:20:12.62,0:20:14.82,dialogue,,0,0,0,,That's a Lv.50 monster for you.
+Dialogue: 0,0:20:14.82,0:20:17.75,dialogue,,0,0,0,,I can't just take it down\Nwith a starter spell.
+Dialogue: 0,0:20:21.42,0:20:24.83,dialogue,,0,0,0,,M-My precious food!
+Dialogue: 0,0:20:29.09,0:20:30.26,dialogue,,0,0,0,,How dare you!
+Dialogue: 0,0:20:31.36,0:20:33.27,dialogue,,0,0,0,,Petit Wall!
+Dialogue: 0,0:20:45.49,0:20:46.87,dialogue,,0,0,0,,You fell for it!
+Dialogue: 0,0:20:49.78,0:20:53.83,dialogue,,0,0,0,,Yes. This is the pitfall made by\Nthe Brown Goblins I avoided.
+Dialogue: 0,0:20:53.83,0:20:58.33,dialogue,,0,0,0,,I made plenty of walls\Nto lure you out here!
+Dialogue: 0,0:21:00.00,0:21:02.09,dialogue,,0,0,0,,{\pos(966,1029)}The Internet really has everything, huh...
+Dialogue: 0,0:21:02.09,0:21:04.72,dialogue,,0,0,0,,Like, everything.
+Dialogue: 0,0:21:04.72,0:21:09.10,dialogue,,0,0,0,,All in all, I just have to\Nattack until it's down!
+Dialogue: 0,0:21:09.10,0:21:12.29,dialogue,,0,0,0,,The Lord of the Woods\Nwill become my food!
+Dialogue: 0,0:21:12.29,0:21:13.98,dialogue,,0,0,0,,Petit Ice!
+Dialogue: 0,0:21:15.44,0:21:17.02,dialogue,,0,0,0,,Followed by...
+Dialogue: 0,0:21:19.40,0:21:20.32,dialogue,,0,0,0,,What?
+Dialogue: 0,0:21:22.65,0:21:25.36,dialogue,,0,0,0,,H-Huh? That's it?
+Dialogue: 0,0:21:25.36,0:21:29.66,dialogue,,0,0,0,,It was such an easy win that\Nit was almost anticlimactic...
+Dialogue: 0,0:21:29.66,0:21:34.79,dialogue,,0,0,0,,Wait, does that mean I could've\Njust won by attacking it twice?
+Dialogue: 0,0:21:35.16,0:21:38.92,dialogue,,0,0,0,,My M-ATK now is over 3,600...
+Dialogue: 0,0:21:38.92,0:21:42.92,dialogue,,0,0,0,,And with the effect of the Staff of World Tree,
+Dialogue: 0,0:21:42.92,0:21:45.30,dialogue,,0,0,0,,my magic power is doubled.
+Dialogue: 0,0:21:45.30,0:21:49.55,dialogue,,0,0,0,,{\pos(1190,989)}Then another x1.3 from Magic V.
+Dialogue: 0,0:21:49.55,0:21:53.89,dialogue,,0,0,0,,And then another x1.32\Nfrom Giant Killer I.
+Dialogue: 0,0:21:53.89,0:21:57.65,dialogue,,0,0,0,,Plus x2 for exploiting\Nthe Lord of the Woods' elemental weaknesses.
+Dialogue: 0,0:21:57.65,0:21:59.75,dialogue,,0,0,0,,Multiplying all of those...
+Dialogue: 0,0:22:02.94,0:22:07.39,dialogue,,0,0,0,,Yeah, anyway, I guess\NI've gotten stronger for now!
+Dialogue: 0,0:22:10.95,0:22:14.16,dialogue,,0,0,0,,♪Your voice, saying "I love you"♪
+Dialogue: 0,0:22:14.16,0:22:17.79,dialogue,,0,0,0,,♪Like the repeating waves,\Nit grows dear to me♪
+Dialogue: 0,0:22:17.79,0:22:21.38,dialogue,,0,0,0,,♪A gentle song, like magic♪
+Dialogue: 0,0:22:21.38,0:22:26.45,dialogue,,0,0,0,,♪Let me hear it by your side,\Nat the end of this journey♪
+Dialogue: 0,0:22:32.68,0:22:35.89,dialogue,,0,0,0,,♪Hey, I want to save you♪
+Dialogue: 0,0:22:35.89,0:22:39.40,dialogue,,0,0,0,,♪But I want to be saved too♪
+Dialogue: 0,0:22:39.40,0:22:42.86,dialogue,,0,0,0,,♪Searching for a reason to exist♪
+Dialogue: 0,0:22:42.86,0:22:45.15,dialogue,,0,0,0,,♪A solo session of self-reflection♪
+Dialogue: 0,0:22:46.40,0:22:50.28,dialogue,,0,0,0,,♪Before this world comes to an end♪
+Dialogue: 0,0:22:50.28,0:22:53.87,dialogue,,0,0,0,,♪I have to find you soon♪
+Dialogue: 0,0:22:53.87,0:22:57.33,dialogue,,0,0,0,,♪Toward the tomorrow I've held onto♪
+Dialogue: 0,0:22:57.33,0:22:59.71,dialogue,,0,0,0,,♪Please, keep moving forward♪
+Dialogue: 0,0:23:01.54,0:23:04.71,dialogue,,0,0,0,,♪A lazy wish,\NI don't even have any certainty♪
+Dialogue: 0,0:23:04.71,0:23:06.55,dialogue,,0,0,0,,♪We don't need winners or losers♪
+Dialogue: 0,0:23:06.55,0:23:08.72,dialogue,,0,0,0,,♪Let's turn the switch off♪
+Dialogue: 0,0:23:08.72,0:23:11.89,dialogue,,0,0,0,,♪Need to be early tomorrow,\Nbut I can't sleep from overthinking♪
+Dialogue: 0,0:23:11.89,0:23:14.31,dialogue,,0,0,0,,♪Ah, time to say goodbye to today♪
+Dialogue: 0,0:23:16.02,0:23:19.18,dialogue,,0,0,0,,♪Your voice, saying "I love you"♪
+Dialogue: 0,0:23:19.18,0:23:22.77,dialogue,,0,0,0,,♪Like the repeating waves,\Nit grows dear to me♪
+Dialogue: 0,0:23:22.77,0:23:26.36,dialogue,,0,0,0,,♪I recall it, like magic♪
+Dialogue: 0,0:23:26.36,0:23:31.28,dialogue,,0,0,0,,♪That warmth, halfway\Nthrough my journey♪

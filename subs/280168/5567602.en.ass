@@ -1,0 +1,514 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:01.89,5-normal,,0,0,0,,{\fs70\bord3\fad(0,800)\b1\c&H2B27A8&\3c&HEFEFEF&\pos(254,302)}Big Sale!
+Dialogue: 0,0:00:01.23,0:00:06.11,4-normal,,0,0,0,,{\fad(400,450)\blur0\bord3\fs70\shad0\b1\pos(323.286,820)}When Watching Mr. Ginpachi,\NMaintain Appropriate Light and Distance
+Dialogue: 0,0:01:25.18,0:01:28.31,4-normal,,0,0,0,,{\fs75\bord0\3c&H010101&\b1\c&H3D4142&\frz26.6\pos(65.765,221.804)}Class 3-Z
+Dialogue: 0,0:01:30.32,0:01:31.94,4-normal,,0,0,0,,{\fs75\bord0\3c&H010101&\frz25.5\c&H4D5455&\b1\pos(1123.047,364)}The Good Old Days
+Dialogue: 0,0:03:13.96,0:03:19.34,5-normal,,0,0,0,,{\blur0\bord3.5\fs85\shad0\pos(960,106)\3c&HFD6629&\b1}Shigeru Mori, 38, 169 cm, 55 kg\NWife Is 12 Years Younger, Mosuke's Dad
+Dialogue: 0,0:03:19.34,0:03:23.97,5-normal,,0,0,0,,{\blur0\bord3.5\fs85\shad0\pos(960,106)\3c&HFD6629&\b1}From Tokyo, Lives in Asagaya\NFavorite Phrase: “Stay True to Yourself”
+Dialogue: 0,0:03:24.64,0:03:28.98,4-normal,,0,0,0,,{\fad(1800,0)\fs80\blur0\bord0\shad0\c&HF8F8F9&\b1\3c&H335834&\frz0\pos(851,940)}Episode 12\NThe Class Reunion and Anime Recap\NJust Helps to Lengthen the Ending
+Dialogue: 0,0:03:28.98,0:03:31.73,5-normal,,0,0,0,,{\fs80\bord3.5\fax-0.45\c&H5474F0&\b1\3c&HD9E0F8&\move(826.134,20,826.134,845,20,2731)\frz24.4}\h\h\hKabukicho Ichiban Street\h\h\h
+Dialogue: 0,0:04:13.77,0:04:16.40,5-normal,,0,0,0,,{\fs70\bord0\fad(0,300)\3c&H2A2E90&\c&HE6E6E6&\pos(1535.999,836)}Gorilla
+Dialogue: 0,0:04:13.77,0:04:16.40,5-normal,,0,0,0,,{\fs70\bord0\fad(0,300)\3c&H2A2E90&\c&HE6E6E6&\pos(391.666,707)}Gorilla
+Dialogue: 0,0:04:13.77,0:04:16.40,5-normal,,0,0,0,,{\fs70\bord0\fad(0,300)\3c&H2A2E90&\c&HE6E6E6&\pos(1593.333,609.333)}Pervert
+Dialogue: 0,0:04:14.27,0:04:16.40,5-normal,,0,0,0,,{\fs70\bord0\fad(75,300)\3c&H2A2E90&\c&HE6E6E6&\pos(1758,401.713)}Gori
+Dialogue: 0,0:04:14.73,0:04:16.40,5-normal,,0,0,0,,{\fs70\bord0\fad(300,300)\3c&H2A2E90&\c&HE6E6E6&\pos(308.424,316)}Stalker
+Dialogue: 0,0:04:15.27,0:04:16.40,5-normal,,0,0,0,,{\fs70\bord0\fad(75,300)\3c&H2A2E90&\c&HE6E6E6&\pos(1524,177)}Idiot
+Dialogue: 0,0:04:37.96,0:04:39.42,4-normal,,0,0,0,,{\fs75\bord4\fad(150,0)\3c&H3F1911&\b1\c&HE9E9E9&\pos(1146,533.333)}Scrap the old and build the new.\NThat's our company's rule.
+Dialogue: 0,0:04:39.42,0:04:42.92,5-normal,,0,0,0,,{\fs100\bord0\3c&H926E2F&\b1\c&H090503&\pos(1100,55.199)}Gorilla Construction Co., Ltd.
+Dialogue: 0,0:05:30.64,0:05:32.10,4-normal,,0,0,0,,{\fs75\bord4\fad(150,0)\3c&H3F1911&\b1\c&HE9E9E9&\pos(1146,533.333)}Scrap the old and build the new.\NThat's our company's rule.
+Dialogue: 0,0:05:32.10,0:05:36.23,5-normal,,0,0,0,,{\fs100\bord0\3c&H926E2F&\b1\c&H090503&\pos(1100,55.199)}Yagyu Construction Co., Ltd.
+Dialogue: 0,0:07:06.57,0:07:09.45,4-normal,,0,0,0,,{\fs70\bord3\c&H424B60&\3c&HA1ABC7&\move(987.238,174.096,992.667,201,23,2859)\b1}Affidavit: I Swear to Make My Disciple\NA Shinuchi or I'll Give Him My Assets
+Dialogue: 0,0:07:06.57,0:07:09.45,5-normal,,0,0,0,,{\fs73\bord0\c&H413B58&\3c&HA0ABC7&\b1\frz316.3\move(317.333,240.363,406.333,270.763,23,2859)}Dear
+Dialogue: 0,0:07:22.58,0:07:30.97,5-normal,,0,0,0,,{\fs75\bord3\c&H8595C5&\3c&HF0F1F6&\b1\pos(1795,378.667)}Okita
+Dialogue: 0,0:07:22.58,0:07:30.97,5-normal,,0,0,0,,{\fs68\bord3\c&H8594B2&\3c&HF7F7F7&\b1\pos(1590.667,702)}Since Ancient Times
+Dialogue: 0,0:07:22.58,0:07:30.97,5-normal,,0,0,0,,{\fs80\bord3\c&H4186CF&\3c&H6CC4F3&\b1\pos(959.999,175)}One Good Deed a Day
+Dialogue: 0,0:08:34.11,0:08:37.12,5-normal,,0,0,0,,{\fs95\fax0.18\shad3\bord0\c&HC3C567&\3c&HF2DCEF&\b1\frz351.2\4c&H757E52&\move(1113.066,242.4,1063.733,206.4,29,2990)}\h\h\hHello Work Job Assistance\h\h\h
+Dialogue: 0,0:08:37.12,0:08:40.12,5-normal,,0,0,0,,{\fs85\fax-0.3\bord3\c&H68D1F4&\3c&H0C2572&\b1\frz17.3\move(1277.334,327,1443.334,657,22,2983)}\h\h\hSarutobi\h\h\h
+Dialogue: 0,0:08:58.64,0:09:00.64,4-normal,,0,0,0,,{\fs70\bord3\c&H8F7D90&\3c&HD5C2D7&\b1\pos(417.728,130.476)}Grandpa, Take the Medicine\NThree Times a Day
+Dialogue: 0,0:08:58.64,0:09:00.64,5-normal,,0,0,0,,{\fs80\bord3\c&H544B4E&\3c&HD3CBCF&\b1\pos(1500,372)}Trash Collection Day
+Dialogue: 0,0:10:10.08,0:10:11.29,6-normal,,0,0,0,,{\fs75\bord4\fad(150,0)\3c&H3F1911&\b1\c&HE9E9E9&\pos(1096,160)}Scrap the old and build the new.\NThat's our company's rule.
+Dialogue: 0,0:10:11.29,0:10:17.30,5-normal,,0,0,0,,{\fs100\bord0\3c&H926E2F&\b1\c&H090503&\pos(1100,60.199)}Super Masochistic Construction Co., Ltd.
+Dialogue: 0,0:10:45.37,0:10:49.21,4-normal,,0,0,0,,{\fs80\bord3\fad(330,0)\3c&HFBF4EF&\b1\c&HD4A473&\move(681.066,81.866,881.066,81.866)}Gintama High School Sports Day
+Dialogue: 0,0:12:01.40,0:12:06.03,5-normal,,0,0,0,,{\fs70\fax0.25\bord3\3c&H010101&\b1\c&HE6E6E6&\frz343\pos(407.999,100.888)}\h\h\hKotarou\h\h\h
+Dialogue: 0,0:12:01.40,0:12:06.03,6-normal,,0,0,0,,{\fs70\bord3\3c&H010101&\b1\c&HE6E6E6&\frz0\pos(179.511,222.134)}Hero
+Dialogue: 0,0:12:01.40,0:12:06.03,6-normal,,0,0,0,,{\fs70\bord3\3c&H010101&\b1\c&HE6E6E6&\frz0\pos(179.511,465.778)}Level 1
+Dialogue: 0,0:12:09.79,0:12:11.29,5-normal,,0,0,0,,{\fs70\fax0.25\bord3\3c&H010101&\b1\c&HE6E6E6&\frz343\pos(407.999,100.888)}\h\h\hKotarou\h\h\h
+Comment: 0,0:12:10.04,0:12:11.29,6-normal,,0,0,0,,{\fs70\bord3\fax0.18\3c&H010101&\b1\c&HE6E6E6&\frz349\pos(205.51,220.8)}\h\h\hHero\h\h\h
+Dialogue: 0,0:12:09.79,0:12:11.29,6-normal,,0,0,0,,{\fs70\bord3\3c&H010101&\b1\c&HE6E6E6&\frz0\pos(179.511,222.134)}Hero
+Dialogue: 0,0:12:10.04,0:12:11.29,6-normal,,0,0,0,,{\fs70\bord3\3c&H010101&\b1\c&HE6E6E6&\frz0\pos(179.511,338.689)}Female
+Dialogue: 0,0:12:09.79,0:12:11.29,6-normal,,0,0,0,,{\fs70\bord3\3c&H010101&\b1\c&HE6E6E6&\frz0\pos(179.511,465.778)}Level 1
+Dialogue: 0,0:12:11.29,0:12:14.04,4-normal,,0,0,0,,{\fs100\bord0\3c&H010101&\b1\c&HF8F8F8&\pos(136,368)}Hero, Female, Level 1
+Dialogue: 0,0:12:19.80,0:12:24.55,5-normal,,0,0,0,,{\fs70\bord3\fax-0.23\3c&H010101&\b1\c&HE6E6E6&\b1\pos(1512,101.333)\frz15.3}\h\h\hToujou\h\h\h
+Dialogue: 0,0:12:19.80,0:12:24.55,6-normal,,0,0,0,,{\fs70\bord3\3c&H010101&\b1\c&HE6E6E6&\b1\pos(1291.047,330.095)}Playboy
+Dialogue: 0,0:12:19.80,0:12:24.55,6-normal,,0,0,0,,{\fs70\bord3\3c&H010101&\b1\c&HE6E6E6&\b1\pos(1291.047,434.666)}Male
+Dialogue: 0,0:12:19.80,0:12:24.55,6-normal,,0,0,0,,{\fs70\bord3\3c&H010101&\b1\c&HE6E6E6&\b1\pos(1291.047,544.952)}Level 99
+Dialogue: 0,0:12:34.48,0:12:36.48,5-normal,,0,0,0,,{\fs70\bord3\fax0.25\3c&H010101&\c&H1F0ACA&\b1\pos(364.444,82.888)\frz343.4}\h\h\hToujou\h\h\h
+Dialogue: 0,0:12:34.48,0:12:36.48,4-normal,,0,0,0,,{\fs70\bord3\3c&H010101&\c&H1F0ACA&\b1\pos(604,270.666)}Playboy
+Dialogue: 0,0:12:34.48,0:12:36.48,4-normal,,0,0,0,,{\fs70\bord3\3c&H010101&\c&H1F0ACA&\b1\b1\pos(604,393.866)}Male
+Dialogue: 0,0:12:34.48,0:12:36.48,4-normal,,0,0,0,,{\fs70\bord3\3c&H010101&\c&H1F0ACA&\b1\b1\pos(604,481.422)}Level 99
+Dialogue: 0,0:12:34.48,0:12:36.48,5-normal,,0,0,0,,{\fs70\bord3\fax0.15\3c&H010101&\c&H1F0ACA&\frz352.2\b1\pos(423.618,797.903)}\h\h\hToujou Is Dead to Kyube\h\h\h
+Dialogue: 0,0:12:43.95,0:12:46.95,4-normal,,0,0,0,,{\fs70\bord3\3c&H010101&\c&H1F0ACA&\frz358.9\b1\pos(1499.333,217.866)}Hasegawa,\NRobot
+Dialogue: 0,0:12:43.95,0:12:46.95,5-normal,,0,0,0,,{\fs70\bord3\fax0.2\3c&H010101&\c&H1F0ACA&\\b1\frz358.5\pos(1459.733,757.333)}\h\h\hThe Human Hasegawa Died\h\h\h
+Dialogue: 0,0:12:50.83,0:12:54.08,5-normal,,0,0,0,,{\fs70\fax-0.08\bord3\3c&H010101&\c&HE6E6E6&\b1\frz4\pos(1628.533,144.647)}\h\h\hKagura\h\h\h
+Dialogue: 0,0:12:50.83,0:12:54.08,6-normal,,0,0,0,,{\fs70\bord3\3c&H010101&\c&HE6E6E6&\b1\pos(1400,354.666)}Female
+Dialogue: 0,0:12:50.83,0:12:54.08,6-normal,,0,0,0,,{\fs70\bord3\3c&H010101&\c&HE6E6E6&\b1\pos(1400,490.666)}Level 99
+Dialogue: 0,0:12:57.08,0:13:01.71,5-normal,,0,0,0,,{\fs100\bord0\3c&H010101&\b1\c&HFFFFFF&\pos(1183.333,440)}Kagura
+Dialogue: 0,0:12:57.33,0:13:01.71,5-normal,,0,0,0,,{\fs100\bord0\3c&H010101&\b1\c&HFFFFFF&\pos(862.133,621.333)}Chappa
+Dialogue: 0,0:13:13.48,0:13:14.94,5-normal,,0,0,0,,{\fs70\bord0\c&H4115D4&\b1\pos(1695.2,470.8)}Everybody's\NAmazing
+Dialogue: 0,0:13:53.14,0:13:54.27,5-normal,,0,0,0,,{\fs80\bord0\b1\c&HC5CEC7&\pos(648,66)}Foolproof Cheating Method
+Dialogue: 0,0:14:47.74,0:14:49.24,4-normal,,0,0,0,,{\fs75\fad(300,0)\bord3\b1\c&H1B1B1B&\3c&HE7E7E7&\frz3\pos(1032.667,72.667)}Go Clock Out Now
+Dialogue: 0,0:16:50.61,0:16:52.61,5-normal,,0,0,0,,{\blur0\bord2\fax-0.4\shad2\fs90\c&HE1F6F5&\3c&H2D4443&\4c&H2D4443&\frz28.83\move(953.2,119.8,813.8,340.6,25,1985)\b1}\h\h\h\hGintama High School\h\h\h\h
+Dialogue: 0,0:16:52.61,0:16:55.99,5-normal,,0,0,0,,{\blur0\fs65\bord3\shad0\c&H2D4241&\3c&HD1E7E6&\move(960,720,960,1160,27,3363)\b1}The Great and Most Revered Hada
+Dialogue: 0,0:16:59.37,0:17:00.87,4-normal,,0,0,0,,{\blur0\fs90\fax0\bord4\shad0\c&H2D3B3B&\frz0\3c&HEDF6F7&\move(604.8,147.2,516.8,147.2,23,1483)\b1}Principal's Office
+Dialogue: 0,0:17:03.16,0:17:04.87,5-normal,,0,0,0,,{\fad(450,0)\fs100\blur0\bord3\shad0\c&H191816&\3c&HFFFFFF&\b1\pos(1264.4,68)}Principal Hada
+Dialogue: 0,0:17:06.92,0:17:09.50,4-normal,,0,0,0,,{\fad(450,0)\fs80\blur0\bord3\shad0\c&H191816&\3c&HE6E6E6&\pos(300,801.6)\b1}Vice Principal,\NJii
+Dialogue: 0,0:17:09.50,0:17:12.26,5-normal,,0,0,0,,{\blur0\fs60\bord3\shad0\c&H555E57&\3c&HC2C9C1&\pos(846.4,817)\b1}Principal
+Dialogue: 0,0:17:15.93,0:17:19.89,6-normal,,0,0,0,,{\fad(450,0)\fs90\blur0\bord3\shad0\c&H191816&\3c&HE6E6E6&\b1\pos(1808.4,845.6)}Language Teacher
+Dialogue: 0,0:17:16.43,0:17:19.89,5-normal,,0,0,0,,{\fad(450,0)\fs100\blur0\bord3\shad0\c&H191816&\3c&HE6E6E6&\b1\pos(830,95)}Ginpachi Sakata
+Dialogue: 0,0:17:15.93,0:17:19.89,5-normal,,0,0,0,,{\fad(450,0)\fs90\blur0\bord3\shad0\c&H191816&\3c&HE6E6E6&\b1\pos(420,820)}Class 3-Z
+Dialogue: 0,0:17:19.89,0:17:29.52,5-normal,,0,0,0,,{\fs80\blur0\bord3\shad0\pos(1135,73.6)\c&H201F1A&\3c&HF5F1E8&\b1}Love and Peace
+Dialogue: 0,0:20:27.66,0:20:28.66,5-normal,,0,0,0,,{\fs85\bord0\c&H404040&\pos(1460,162)}Takasugi
+Dialogue: 0,0:21:06.57,0:21:07.32,5-normal,,0,0,0,,{\fs70\bord3\c&H4D4D4D&\3c&HF2F2F2&\b1\pos(738.667,473.333)}Take This!
+Dialogue: 0,0:21:25.13,0:21:31.10,5-normal,,0,0,0,,{\fs95\fad(150,950)\bord0\c&H122CE5&\3c&HFFFFFF&\b1\pos(1110,78)}Gintama High School Admissions Now Open!
+Dialogue: 0,0:21:25.13,0:21:31.10,4-normal,,0,0,0,,{\fs70\bord4\fad(150,950)\3c&H3F1911&\b1\c&HEEE3DE&\pos(1115.333,686.333)}Scrap the old and build the new\NThat's our school's rule.
+Dialogue: 0,0:21:38.98,0:21:40.61,5-normal,,0,0,0,,{\fs75\fad(210,0)\bord3\c&H5B5C59&\b1\frz43.97\3c&HE8E3DD&\pos(351.6,341.6)}Gintama High School Admissions PR Video
+Dialogue: 0,0:22:23.98,0:22:29.99,5-normal,,0,0,0,,{\fs90\bord3\b1\c&HE9E276&\pos(765,992.667)\3c&H2B240C&}Mr. Ginpachi's Zany Class ZZ {\c&H22262A&\3c&HFFFFFF&}Is Back
+Dialogue: 0,0:22:20.86,0:22:29.99,5-normal,,0,0,0,,{\fad(1200,0)\blur0\fs55\bord3\shad0\frz17.16\c&H1E1E1E&\b1\3c&HE5E5E5&\pos(377.667,158.133)}Mr. Ginpachi
+Dialogue: 0,0:22:25.74,0:22:29.99,5-normal,,0,0,0,,{\fs90\bord0\shad3\b1\c&H3016EC&\4c&HEBE3F9&\frz344.6\pos(1586.667,669.333)}Undecided
+Comment: 0,0:22:27.13,0:22:29.99,5-normal,,0,0,0,,So it's still undecided!
+Dialogue: 0,0:23:59.94,0:24:04.71,5-normal,,0,0,0,,{\blur0\bord3.5\fs85\shad0\pos(960,66)\3c&HFD6629&\b1}Thank You for Your Support!
+Dialogue: 0,0:24:04.71,0:24:09.88,5-normal,,0,0,0,,{\blur0\bord3.5\fs85\shad0\pos(960,106)\3c&HFD6629&\b1}Botchi, to Make Up for Last Week's\NEpisode, We Played the Opening Song More!
+Dialogue: 0,0:00:02.00,0:00:03.67,dialogue,,0,0,0,,{\an8}Samurai Nation.
+Dialogue: 0,0:00:03.75,0:00:06.17,dialogue,,0,0,0,,{\an8}Our country was called such
+Dialogue: 0,0:00:06.25,0:00:07.96,dialogue,,0,0,0,,a long time ago.
+Dialogue: 0,0:00:08.84,0:00:13.38,dialogue,,0,0,0,,The Edo sky once filled\Nwith samurai dreams
+Dialogue: 0,0:00:13.47,0:00:15.97,dialogue,,0,0,0,,is now filled with foreign airships.
+Dialogue: 0,0:00:17.05,0:00:20.64,dialogue,,0,0,0,,The streets where samurais\Nonce raced through the wind
+Dialogue: 0,0:00:20.72,0:00:23.56,dialogue,,0,0,0,,are now bustling with foreigners.
+Dialogue: 0,0:00:24.06,0:00:25.69,dialogue,,0,0,0,,You idiot!
+Dialogue: 0,0:00:25.77,0:00:27.90,dialogue,,0,0,0,,I told you, it's not like that!
+Dialogue: 0,0:00:28.40,0:00:30.69,dialogue,,0,0,0,,How many years have you worked here?
+Dialogue: 0,0:00:30.78,0:00:31.74,dialogue,,0,0,0,,Eight years.
+Dialogue: 0,0:00:31.82,0:00:35.41,dialogue,,0,0,0,,Eight years, and you still\Ncan't serve an overseas customer?
+Dialogue: 0,0:00:35.49,0:00:36.95,dialogue,,0,0,0,,"How much" is such simple English.
+Dialogue: 0,0:00:37.03,0:00:39.37,dialogue,,0,0,0,,Even middle schoolers know it\Nwithout a cheat sheet.
+Dialogue: 0,0:00:39.45,0:00:40.54,dialogue,,0,0,0,,Look at you.
+Dialogue: 0,0:00:40.62,0:00:42.08,dialogue,,0,0,0,,How can you possibly mishear hamachi
+Dialogue: 0,0:00:42.16,0:00:43.66,dialogue,,0,0,0,,and how much?
+Dialogue: 0,0:00:43.75,0:00:44.83,dialogue,,0,0,0,,I'm sorry.
+Dialogue: 0,0:00:44.92,0:00:47.75,dialogue,,0,0,0,,Just use a cheat sheet or what.
+Dialogue: 0,0:00:47.84,0:00:51.59,dialogue,,0,0,0,,Can't you be a little more useful?
+Dialogue: 0,0:00:52.17,0:00:53.34,dialogue,,0,0,0,,Sorry…
+Dialogue: 0,0:00:53.42,0:00:54.84,dialogue,,0,0,0,,Thank you…
+Dialogue: 0,0:01:10.98,0:01:12.69,dialogue,,0,0,0,,I'm home.
+Dialogue: 0,0:01:12.99,0:01:14.44,dialogue,,0,0,0,,Welcome home.
+Dialogue: 0,0:01:17.20,0:01:18.91,dialogue,,0,0,0,,Tae, what's in that box?
+Dialogue: 0,0:01:19.45,0:01:22.24,dialogue,,0,0,0,,I found it while tidying up\Nthe storage room.
+Dialogue: 0,0:01:26.00,0:01:27.96,dialogue,,0,0,0,,Isn't it nostalgic?
+Dialogue: 0,0:01:37.05,0:01:38.05,dialogue,,0,0,0,,Tae.
+Dialogue: 0,0:01:38.47,0:01:39.64,dialogue,,0,0,0,,Shin?
+Dialogue: 0,0:01:40.10,0:01:43.97,dialogue,,0,0,0,,How about a reunion?
+Dialogue: 0,0:03:30.21,0:03:31.83,dialogue,,0,0,0,,- Cheers!\N- Cheers!
+Dialogue: 0,0:03:35.29,0:03:36.25,dialogue,,0,0,0,,Gosh.
+Dialogue: 0,0:03:36.34,0:03:38.42,dialogue,,0,0,0,,It's really been a long time.
+Dialogue: 0,0:03:38.51,0:03:39.59,dialogue,,0,0,0,,It has.
+Dialogue: 0,0:03:39.67,0:03:40.67,dialogue,,0,0,0,,True.
+Dialogue: 0,0:03:40.76,0:03:42.26,dialogue,,0,0,0,,Is everyone here today?
+Dialogue: 0,0:03:42.34,0:03:43.18,dialogue,,0,0,0,,No.
+Dialogue: 0,0:03:43.26,0:03:45.05,dialogue,,0,0,0,,A few more will be late.
+Dialogue: 0,0:03:45.43,0:03:46.35,dialogue,,0,0,0,,Shinpachi.
+Dialogue: 0,0:03:46.43,0:03:48.18,dialogue,,0,0,0,,Did you contact Takasugi and the others?
+Dialogue: 0,0:03:48.72,0:03:50.35,dialogue,,0,0,0,,Yes, of course.
+Dialogue: 0,0:03:50.43,0:03:52.44,dialogue,,0,0,0,,But I didn't get a reply.
+Dialogue: 0,0:03:54.23,0:03:57.07,dialogue,,0,0,0,,By the way, what are you all\Ndoing now for work?
+Dialogue: 0,0:03:57.69,0:03:59.28,dialogue,,0,0,0,,The committee leader started a business
+Dialogue: 0,0:03:59.36,0:04:03.07,dialogue,,0,0,0,,and runs a demolition\Nand construction company, right?
+Dialogue: 0,0:04:03.16,0:04:05.41,dialogue,,0,0,0,,A business owner? That's amazing!
+Dialogue: 0,0:04:05.49,0:04:07.83,dialogue,,0,0,0,,No, it's not that big of a deal.
+Dialogue: 0,0:04:07.91,0:04:10.41,dialogue,,0,0,0,,It's just a small business.
+Dialogue: 0,0:04:10.50,0:04:11.62,dialogue,,0,0,0,,That's surprising.
+Dialogue: 0,0:04:11.71,0:04:13.71,dialogue,,0,0,0,,I have no data indicating
+Dialogue: 0,0:04:13.79,0:04:14.96,dialogue,,0,0,0,,Mr. Kondou's interest
+Dialogue: 0,0:04:15.04,0:04:16.21,dialogue,,0,0,0,,in architecture.
+Dialogue: 0,0:04:17.00,0:04:18.50,dialogue,,0,0,0,,The turning point was…
+Dialogue: 0,0:04:19.55,0:04:21.72,dialogue,,0,0,0,,Through my relentless invasions\Nof Ms. Tae's home,
+Dialogue: 0,0:04:21.80,0:04:25.80,dialogue,,0,0,0,,I've mastered most security system\Nand trap disarming methods.
+Dialogue: 0,0:04:25.89,0:04:28.97,dialogue,,0,0,0,,Disarming? You mean you deactivated\Nmy house's security system!
+Dialogue: 0,0:04:29.60,0:04:31.73,dialogue,,0,0,0,,Not to mention that it's reassembled
+Dialogue: 0,0:04:31.81,0:04:34.69,dialogue,,0,0,0,,so perfectly that even experts can't tell.
+Dialogue: 0,0:04:35.35,0:04:38.02,dialogue,,0,0,0,,We scrap the old and build the new.
+Dialogue: 0,0:04:38.11,0:04:39.43,dialogue,,0,0,0,,That's our company's rule.
+Dialogue: 0,0:04:40.03,0:04:42.95,dialogue,,0,0,0,,No, please abide by human rules first.
+Dialogue: 0,0:04:43.32,0:04:45.49,dialogue,,0,0,0,,Instead of a turning point,
+Dialogue: 0,0:04:45.57,0:04:48.66,dialogue,,0,0,0,,it's more like your life\Nhas been on a downward spiral.
+Dialogue: 0,0:04:48.91,0:04:52.33,dialogue,,0,0,0,,You're still being stalked as usual.
+Dialogue: 0,0:04:52.41,0:04:55.96,dialogue,,0,0,0,,Tae, you can't work in peace, can you?
+Dialogue: 0,0:04:56.04,0:04:57.63,dialogue,,0,0,0,,That's not true at all.
+Dialogue: 0,0:04:57.71,0:04:58.75,dialogue,,0,0,0,,Right, Kyu?
+Dialogue: 0,0:04:58.84,0:05:01.51,dialogue,,0,0,0,,That's right. I invested,
+Dialogue: 0,0:05:01.59,0:05:04.80,dialogue,,0,0,0,,and we opened a small\Nconstruction company together.
+Dialogue: 0,0:05:06.05,0:05:10.10,dialogue,,0,0,0,,Kyube aside, I didn't know\NTae had a talent for management.
+Dialogue: 0,0:05:10.18,0:05:13.35,dialogue,,0,0,0,,I'm a complete pragmatist.
+Dialogue: 0,0:05:14.02,0:05:17.35,dialogue,,0,0,0,,Now, I'm mainly in charge\Nof supervising demolition sites.
+Dialogue: 0,0:05:18.19,0:05:22.40,dialogue,,0,0,0,,Wait, you're not supervising construction,\Nbut Gorilla's autopsy!
+Dialogue: 0,0:05:22.99,0:05:24.86,dialogue,,0,0,0,,Not to mention that it's reassembled
+Dialogue: 0,0:05:24.95,0:05:28.12,dialogue,,0,0,0,,so perfectly that even experts can't tell.
+Dialogue: 0,0:05:28.20,0:05:30.66,dialogue,,0,0,0,,We scrap the old and build the new.
+Dialogue: 0,0:05:30.74,0:05:32.37,dialogue,,0,0,0,,That's our company's rule.
+Dialogue: 0,0:05:32.45,0:05:34.79,dialogue,,0,0,0,,No, it's not reassembled into Gorilla.
+Dialogue: 0,0:05:34.87,0:05:36.25,dialogue,,0,0,0,,It's not Gorilla, it's COBRA!
+Dialogue: 0,0:05:36.33,0:05:39.13,dialogue,,0,0,0,,We've graduated, but we're still\Ndividing the work among ourselves.
+Dialogue: 0,0:05:39.21,0:05:40.96,dialogue,,0,0,0,,What a small world.
+Dialogue: 0,0:05:41.25,0:05:42.55,dialogue,,0,0,0,,So, Mr. Hijikata,
+Dialogue: 0,0:05:42.63,0:05:45.63,dialogue,,0,0,0,,what kind of work do you do now?
+Dialogue: 0,0:05:46.09,0:05:49.55,dialogue,,0,0,0,,You can say I'm an international\Nbusiness elite.
+Dialogue: 0,0:05:50.85,0:05:52.85,dialogue,,0,0,0,,I travel all over the world
+Dialogue: 0,0:05:52.93,0:05:55.52,dialogue,,0,0,0,,to collect all kinds of scrap materials.
+Dialogue: 0,0:05:55.89,0:05:58.35,dialogue,,0,0,0,,Wait, you call them scrap materials,\Nbut they're mayonnaise bottles!
+Dialogue: 0,0:05:58.65,0:06:03.23,dialogue,,0,0,0,,My main clients are construction companies\Nlike Kondou's or Shimura's.
+Dialogue: 0,0:06:03.73,0:06:06.99,dialogue,,0,0,0,,What kind of construction business\Nbuilds a house
+Dialogue: 0,0:06:07.07,0:06:08.16,dialogue,,0,0,0,,out of cardboard boxes?
+Dialogue: 0,0:06:08.41,0:06:11.53,dialogue,,0,0,0,,Please… Please give me that thing.
+Dialogue: 0,0:06:11.62,0:06:13.74,dialogue,,0,0,0,,By the way, why is Hasegawa here too?
+Dialogue: 0,0:06:13.83,0:06:16.25,dialogue,,0,0,0,,Even if that's useless to some,
+Dialogue: 0,0:06:16.33,0:06:20.17,dialogue,,0,0,0,,it's still a useful resource to others.
+Dialogue: 0,0:06:20.25,0:06:23.13,dialogue,,0,0,0,,Useful? It's just not nutritious enough!
+Dialogue: 0,0:06:23.21,0:06:27.09,dialogue,,0,0,0,,Besides, it's not just a one-way sale.
+Dialogue: 0,0:06:27.17,0:06:29.80,dialogue,,0,0,0,,Sometimes, we buy things\Nthat our clients don't want
+Dialogue: 0,0:06:29.89,0:06:31.89,dialogue,,0,0,0,,and sell them to others too.
+Dialogue: 0,0:06:31.97,0:06:33.81,dialogue,,0,0,0,,It's a win-win relationship.
+Dialogue: 0,0:06:33.89,0:06:35.02,dialogue,,0,0,0,,What kind of relationship is that?
+Dialogue: 0,0:06:35.10,0:06:36.77,dialogue,,0,0,0,,And there's a gorilla in the mix.
+Dialogue: 0,0:06:36.85,0:06:39.56,dialogue,,0,0,0,,Gorilla's parts will become useless!
+Dialogue: 0,0:06:39.81,0:06:42.15,dialogue,,0,0,0,,Be it Kondou or Hijikata,
+Dialogue: 0,0:06:42.23,0:06:45.61,dialogue,,0,0,0,,many people are still connected\Neven after graduation.
+Dialogue: 0,0:06:45.69,0:06:48.03,dialogue,,0,0,0,,So what do you do now?
+Dialogue: 0,0:06:48.11,0:06:49.53,dialogue,,0,0,0,,You're asking me?
+Dialogue: 0,0:06:49.61,0:06:51.62,dialogue,,0,0,0,,I just do rakugo.
+Dialogue: 0,0:06:51.70,0:06:54.83,dialogue,,0,0,0,,I believe you'll be promoted\Nto the Shinuchi rank soon.
+Dialogue: 0,0:06:54.91,0:06:56.58,dialogue,,0,0,0,,A Shinuchi at your age?
+Dialogue: 0,0:06:56.66,0:06:58.91,dialogue,,0,0,0,,That's quite early in the industry.
+Dialogue: 0,0:06:59.00,0:07:01.33,dialogue,,0,0,0,,Is this considered early?
+Dialogue: 0,0:07:02.25,0:07:04.42,dialogue,,0,0,0,,I just found my master's weakness\Nand interrogated him.
+Dialogue: 0,0:07:04.50,0:07:06.59,dialogue,,0,0,0,,He immediately agreed.
+Dialogue: 0,0:07:06.67,0:07:07.97,dialogue,,0,0,0,,That's not a rakugo artist,
+Dialogue: 0,0:07:08.05,0:07:09.42,dialogue,,0,0,0,,but a blackmailer.
+Dialogue: 0,0:07:09.76,0:07:12.64,dialogue,,0,0,0,,Being a rakugo artist is interesting.
+Dialogue: 0,0:07:12.72,0:07:14.64,dialogue,,0,0,0,,It's my first time meeting\Na rakugo artist in person.
+Dialogue: 0,0:07:14.72,0:07:16.60,dialogue,,0,0,0,,Tell a funny party joke
+Dialogue: 0,0:07:16.68,0:07:18.52,dialogue,,0,0,0,,and make everyone laugh.
+Dialogue: 0,0:07:18.60,0:07:20.14,dialogue,,0,0,0,,I guess I have no choice.
+Dialogue: 0,0:07:20.23,0:07:22.56,dialogue,,0,0,0,,Then I'll tell you a little story.
+Dialogue: 0,0:07:28.65,0:07:30.40,dialogue,,0,0,0,,Here's a joke for you.
+Dialogue: 0,0:07:31.20,0:07:34.91,dialogue,,0,0,0,,I heard the house next door\Nhas a new wall.
+Dialogue: 0,0:07:36.95,0:07:38.37,dialogue,,0,0,0,,What the heck?
+Dialogue: 0,0:07:38.45,0:07:41.67,dialogue,,0,0,0,,Why are Kondou, the useless man,\Nand I stuck in it?
+Dialogue: 0,0:07:41.75,0:07:43.92,dialogue,,0,0,0,,Even if that's useless to some,
+Dialogue: 0,0:07:44.00,0:07:48.21,dialogue,,0,0,0,,it's still a useful resource for others.
+Dialogue: 0,0:07:48.30,0:07:49.76,dialogue,,0,0,0,,Everybody's happy in the end.
+Dialogue: 0,0:07:50.26,0:07:51.47,dialogue,,0,0,0,,As if!
+Dialogue: 0,0:07:51.55,0:07:53.68,dialogue,,0,0,0,,And who are you calling useless?
+Dialogue: 0,0:07:55.97,0:07:56.81,dialogue,,0,0,0,,I really envy you.
+Dialogue: 0,0:07:56.89,0:07:59.89,dialogue,,0,0,0,,You're still in touch with old classmates\Nafter graduation.
+Dialogue: 0,0:08:00.39,0:08:04.31,dialogue,,0,0,0,,Ms. Sarutobi, what do you do now?
+Dialogue: 0,0:08:04.40,0:08:05.69,dialogue,,0,0,0,,I'm an accountant.
+Dialogue: 0,0:08:05.77,0:08:08.53,dialogue,,0,0,0,,I do accounting at a small company\Nrun by a relative.
+Dialogue: 0,0:08:08.61,0:08:10.40,dialogue,,0,0,0,,That's amazing.
+Dialogue: 0,0:08:10.49,0:08:12.07,dialogue,,0,0,0,,From a business owner's perspective,
+Dialogue: 0,0:08:12.15,0:08:13.86,dialogue,,0,0,0,,an accountant is indispensable.
+Dialogue: 0,0:08:14.32,0:08:15.32,dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:08:15.41,0:08:20.16,dialogue,,0,0,0,,Compared to her vulgar and obscene self,\Nshe's changed a lot. Incredible!
+Dialogue: 0,0:08:20.25,0:08:22.16,dialogue,,0,0,0,,Tae, that's not a compliment.
+Dialogue: 0,0:08:22.25,0:08:23.54,dialogue,,0,0,0,,What did you go through
+Dialogue: 0,0:08:23.62,0:08:26.50,dialogue,,0,0,0,,to get a proper job like that?
+Dialogue: 0,0:08:27.21,0:08:29.59,dialogue,,0,0,0,,It's not a big deal.
+Dialogue: 0,0:08:29.67,0:08:31.47,dialogue,,0,0,0,,After graduating from senior high,
+Dialogue: 0,0:08:32.26,0:08:34.43,dialogue,,0,0,0,,I looked for a job everywhere.
+Dialogue: 0,0:08:34.51,0:08:37.14,dialogue,,0,0,0,,But I couldn't find a suitable company.
+Dialogue: 0,0:08:37.39,0:08:40.35,dialogue,,0,0,0,,So I ended up helping out with the family business
+Dialogue: 0,0:08:40.43,0:08:42.31,dialogue,,0,0,0,,and stayed at my hometown.
+Dialogue: 0,0:08:42.39,0:08:43.81,dialogue,,0,0,0,,But…
+Dialogue: 0,0:08:47.36,0:08:49.48,dialogue,,0,0,0,,The longer I stayed at home,
+Dialogue: 0,0:08:49.57,0:08:52.36,dialogue,,0,0,0,,the more I thought of that person\Nand felt a sense of emptiness.
+Dialogue: 0,0:08:53.07,0:08:55.74,dialogue,,0,0,0,,So I decided to get a job at a company
+Dialogue: 0,0:08:55.82,0:08:58.53,dialogue,,0,0,0,,to at least put my parents at ease.
+Dialogue: 0,0:08:59.54,0:09:00.62,dialogue,,0,0,0,,More importantly,
+Dialogue: 0,0:09:01.37,0:09:05.42,dialogue,,0,0,0,,I had to move on to forget\Nabout that person.
+Dialogue: 0,0:09:06.79,0:09:09.17,dialogue,,0,0,0,,So I used my connections
+Dialogue: 0,0:09:09.25,0:09:11.76,dialogue,,0,0,0,,to get a job at my relative's company
+Dialogue: 0,0:09:21.97,0:09:23.85,dialogue,,0,0,0,,and settle the score\Nof my past relationship.
+Dialogue: 0,0:09:23.93,0:09:25.48,dialogue,,0,0,0,,So that's what you meant by accounting?
+Dialogue: 0,0:09:25.56,0:09:27.65,dialogue,,0,0,0,,How are you a company's accountant?
+Dialogue: 0,0:09:27.73,0:09:29.61,dialogue,,0,0,0,,There's a code word in our industry.
+Dialogue: 0,0:09:29.69,0:09:31.73,dialogue,,0,0,0,,We call on-site supervision "accounting".
+Dialogue: 0,0:09:31.82,0:09:34.74,dialogue,,0,0,0,,This site is a murder scene, okay?
+Dialogue: 0,0:09:34.82,0:09:35.74,dialogue,,0,0,0,,And what's this?
+Dialogue: 0,0:09:35.82,0:09:38.49,dialogue,,0,0,0,,I was just picked up scrap, wasn't I?
+Dialogue: 0,0:09:39.41,0:09:41.54,dialogue,,0,0,0,,Even if that's useless to some,
+Dialogue: 0,0:09:41.62,0:09:45.33,dialogue,,0,0,0,,it's still a useful resource for others.
+Dialogue: 0,0:09:45.41,0:09:46.58,dialogue,,0,0,0,,What resource?
+Dialogue: 0,0:09:46.67,0:09:47.88,dialogue,,0,0,0,,And I'm a corpse?
+Dialogue: 0,0:09:47.96,0:09:49.50,dialogue,,0,0,0,,I don't remember this at all!
+Dialogue: 0,0:09:51.34,0:09:52.88,dialogue,,0,0,0,,Just like that,
+Dialogue: 0,0:09:52.96,0:09:54.80,dialogue,,0,0,0,,we travel around the world
+Dialogue: 0,0:09:54.88,0:09:57.59,dialogue,,0,0,0,,to collect all kinds of scrap materials.
+Dialogue: 0,0:09:57.68,0:09:59.80,dialogue,,0,0,0,,So those guys are here too.
+Dialogue: 0,0:10:02.01,0:10:04.10,dialogue,,0,0,0,,Not to mention that it's reassembled
+Dialogue: 0,0:10:04.18,0:10:07.19,dialogue,,0,0,0,,so perfectly that even experts can't tell.
+Dialogue: 0,0:10:08.27,0:10:11.02,dialogue,,0,0,0,,We scrap the old and build the new.
+Dialogue: 0,0:10:11.11,0:10:12.23,dialogue,,0,0,0,,That's our company's rule.
+Dialogue: 0,0:10:12.32,0:10:14.32,dialogue,,0,0,0,,Which company's PR video is this?
+Dialogue: 0,0:10:14.40,0:10:17.45,dialogue,,0,0,0,,No wonder my memory is blurry lately.
+Dialogue: 0,0:10:17.53,0:10:21.83,dialogue,,0,0,0,,No wonder the USB stick near\Nmy crotch is standing at attention.
+Dialogue: 0,0:10:21.91,0:10:24.29,dialogue,,0,0,0,,That's just a physiological phenomenon.
+Dialogue: 0,0:10:24.62,0:10:26.83,dialogue,,0,0,0,,By the way, am I a cyborg?
+Dialogue: 0,0:10:29.37,0:10:33.42,dialogue,,0,0,0,,Would you like me to repair you\Nto restore your memories?
+Dialogue: 0,0:10:33.50,0:10:34.63,dialogue,,0,0,0,,Forget about a reunion then.
+Dialogue: 0,0:10:34.71,0:10:36.42,dialogue,,0,0,0,,This will be a farewell party.
+Dialogue: 0,0:10:36.51,0:10:37.59,dialogue,,0,0,0,,Wait, Tama!
+Dialogue: 0,0:10:37.67,0:10:41.35,dialogue,,0,0,0,,By the way, I remember\Neverything once I close my eyes.
+Dialogue: 0,0:10:41.43,0:10:44.85,dialogue,,0,0,0,,The school trip,\Ncultural festival, sports day.
+Dialogue: 0,0:10:47.43,0:10:49.48,dialogue,,0,0,0,,Since it wasn't shown in the main anime,
+Dialogue: 0,0:10:49.56,0:10:51.31,dialogue,,0,0,0,,I'm sure you're all confused.
+Dialogue: 0,0:10:51.40,0:10:54.02,dialogue,,0,0,0,,That's right.\NIt's a high school, after all.
+Dialogue: 0,0:10:54.11,0:10:56.07,dialogue,,0,0,0,,Of course we'd have a sports day.
+Dialogue: 0,0:10:57.78,0:11:00.28,dialogue,,0,0,0,,That guy Chappa was hard to deal with.
+Dialogue: 0,0:11:00.36,0:11:01.87,dialogue,,0,0,0,,This isn't Sports Day.
+Dialogue: 0,0:11:01.95,0:11:04.24,dialogue,,0,0,0,,It's a martial arts tournament!
+Dialogue: 0,0:11:08.37,0:11:10.92,dialogue,,0,0,0,,And that exhausting midterm exam.
+Dialogue: 0,0:11:11.00,0:11:12.67,dialogue,,0,0,0,,This is the Chunin Exam, right?
+Dialogue: 0,0:11:12.75,0:11:14.75,dialogue,,0,0,0,,It has completely turned\Ninto a different anime.
+Dialogue: 0,0:11:15.05,0:11:17.13,dialogue,,0,0,0,,It's rare for us\Nto get together after so long.
+Dialogue: 0,0:11:17.21,0:11:20.97,dialogue,,0,0,0,,What if big shots tell us off\Nuntil we get canceled?
+Dialogue: 0,0:11:21.05,0:11:24.51,dialogue,,0,0,0,,Stop talking about Jump's\Nbiggest masterpiece!
+Dialogue: 0,0:11:24.60,0:11:26.52,dialogue,,0,0,0,,You're right, Shinpachi.
+Dialogue: 0,0:11:27.06,0:11:28.18,dialogue,,0,0,0,,That voice is…
+Dialogue: 0,0:11:29.02,0:11:30.27,dialogue,,0,0,0,,A reunion
+Dialogue: 0,0:11:30.35,0:11:34.23,dialogue,,0,0,0,,is where old friends gather\Nto encourage each other
+Dialogue: 0,0:11:34.31,0:11:38.86,dialogue,,0,0,0,,as spiritual sustenance\Nfor tomorrow's new adventure.
+Dialogue: 0,0:11:39.70,0:11:41.57,dialogue,,0,0,0,,It's not for looking back at the past
+Dialogue: 0,0:11:41.66,0:11:43.95,dialogue,,0,0,0,,or like an anime compilation
+Dialogue: 0,0:11:44.03,0:11:47.62,dialogue,,0,0,0,,created to escape reality\Nthat's stuck in the past.
+Dialogue: 0,0:11:48.41,0:11:49.54,dialogue,,0,0,0,,Not to mention…
+Dialogue: 0,0:11:50.16,0:11:52.46,dialogue,,0,0,0,,other anime shouldn't even be brought up.
+Dialogue: 0,0:11:52.54,0:11:56.50,dialogue,,0,0,0,,Forget anime.\NYou're forcing the topic of games!
+Dialogue: 0,0:11:57.05,0:11:58.34,dialogue,,0,0,0,,Seriously.
+Dialogue: 0,0:11:58.42,0:12:01.30,dialogue,,0,0,0,,What are you doing\Nnow that you're an adult?
+Dialogue: 0,0:12:01.63,0:12:03.51,dialogue,,0,0,0,,I've changed jobs several times.
+Dialogue: 0,0:12:03.59,0:12:05.22,dialogue,,0,0,0,,Now, I'm a hero.
+Dialogue: 0,0:12:05.30,0:12:06.14,dialogue,,0,0,0,,Who cares?
+Dialogue: 0,0:12:06.56,0:12:09.89,dialogue,,0,0,0,,Your brain is still stuck at Level 1\Nin the old town of Ariahan, Zura!
+Dialogue: 0,0:12:09.98,0:12:11.94,dialogue,,0,0,0,,I'm not Zura, I'm Zurako!
+Dialogue: 0,0:12:12.02,0:12:14.06,dialogue,,0,0,0,,Is that what you meant by changing jobs?
+Dialogue: 0,0:12:14.23,0:12:17.11,dialogue,,0,0,0,,I've also changed jobs several times.
+Dialogue: 0,0:12:17.19,0:12:19.99,dialogue,,0,0,0,,Finally, I decided to aim to be a sage.
+Dialogue: 0,0:12:20.07,0:12:22.11,dialogue,,0,0,0,,So you're still a playboy.
+Dialogue: 0,0:12:22.20,0:12:24.62,dialogue,,0,0,0,,You're at the maximum level,\Nbut haven't changed at all?
+Dialogue: 0,0:12:24.70,0:12:26.24,dialogue,,0,0,0,,Don't misunderstand, Young Master.
+Dialogue: 0,0:12:26.33,0:12:28.62,dialogue,,0,0,0,,I just realized that to reach\Nthe sage time realm in the end,
+Dialogue: 0,0:12:28.70,0:12:30.20,dialogue,,0,0,0,,I must enjoy myself to the fullest
+Dialogue: 0,0:12:30.29,0:12:32.79,dialogue,,0,0,0,,- until the very last moment, Young Master.\N- Tae, is someone talking to me?
+Dialogue: 0,0:12:32.87,0:12:33.75,dialogue,,0,0,0,,- until the very last moment, Young Master.\N- Are they?
+Dialogue: 0,0:12:34.33,0:12:36.46,dialogue,,0,0,0,,Did I mishear?
+Dialogue: 0,0:12:37.04,0:12:40.01,dialogue,,0,0,0,,Me too, I've changed jobs several times.
+Dialogue: 0,0:12:40.09,0:12:43.13,dialogue,,0,0,0,,Before I knew it, I became\Nthis hybrid, unemployed person.
+Dialogue: 0,0:12:43.22,0:12:44.05,dialogue,,0,0,0,,No, a suspicious demolition company
+Dialogue: 0,0:12:44.13,0:12:45.01,dialogue,,0,0,0,,just robbed you
+Dialogue: 0,0:12:45.09,0:12:46.89,dialogue,,0,0,0,,of your original body
+Dialogue: 0,0:12:46.97,0:12:47.80,dialogue,,0,0,0,,and memories.
+Dialogue: 0,0:12:48.56,0:12:50.64,dialogue,,0,0,0,,Why is Chappa here?
+Dialogue: 0,0:12:52.10,0:12:54.06,dialogue,,0,0,0,,Shinpachi, it's been a while.
+Dialogue: 0,0:12:54.35,0:12:57.31,dialogue,,0,0,0,,Kagura, what are you doing?
+Dialogue: 0,0:12:57.69,0:12:59.48,dialogue,,0,0,0,,I changed jobs several times.
+Dialogue: 0,0:12:59.57,0:13:01.69,dialogue,,0,0,0,,Now I'm Chappa.
+Dialogue: 0,0:13:02.95,0:13:05.53,dialogue,,0,0,0,,I've brought you extra wet towels.
+Dialogue: 0,0:13:06.82,0:13:10.95,dialogue,,0,0,0,,What's a professional Chappa?
+Dialogue: 0,0:13:16.67,0:13:18.09,dialogue,,0,0,0,,In the end,
+Dialogue: 0,0:13:18.17,0:13:20.13,dialogue,,0,0,0,,Takasugi and the others still didn't come.
+Dialogue: 0,0:13:20.63,0:13:24.09,dialogue,,0,0,0,,And I didn't expect everyone\Nto leave so snappily.
+Dialogue: 0,0:13:24.17,0:13:26.64,dialogue,,0,0,0,,After all, everyone has\Ntheir own new life to live.
+Dialogue: 0,0:13:27.72,0:13:29.56,dialogue,,0,0,0,,Didn't Katsura just say it too?
+Dialogue: 0,0:13:29.64,0:13:34.48,dialogue,,0,0,0,,A reunion's spiritual nourishment
+Dialogue: 0,0:13:34.56,0:13:36.98,dialogue,,0,0,0,,for tomorrow's new adventure.
+Dialogue: 0,0:13:37.69,0:13:39.19,dialogue,,0,0,0,,You're right.
+Dialogue: 0,0:13:39.27,0:13:44.57,dialogue,,0,0,0,,But I still want to chat\Nwith everyone more about the past.
+Dialogue: 0,0:13:44.65,0:13:48.20,dialogue,,0,0,0,,Shinpachi, what's your most\Nmemorable memory?
+Dialogue: 0,0:13:51.12,0:13:53.08,dialogue,,0,0,0,,There are many unforgettable things,
+Dialogue: 0,0:13:53.16,0:13:54.16,dialogue,,0,0,0,,but it has to be
+Dialogue: 0,0:13:54.25,0:13:56.50,dialogue,,0,0,0,,the Cheating Operation.
+Dialogue: 0,0:13:56.92,0:13:59.96,dialogue,,0,0,0,,Cheating isn't something to be proud of,
+Dialogue: 0,0:14:00.54,0:14:03.96,dialogue,,0,0,0,,but when I think about how seriously\Nwe all did those stupid things,
+Dialogue: 0,0:14:04.05,0:14:05.51,dialogue,,0,0,0,,it makes me nostalgic.
+Dialogue: 0,0:14:05.97,0:14:07.43,dialogue,,0,0,0,,Shinpachi…
+Dialogue: 0,0:14:08.22,0:14:11.51,dialogue,,0,0,0,,It's just that… as an adult,\NI've finally realized
+Dialogue: 0,0:14:11.60,0:14:15.43,dialogue,,0,0,0,,there are no answers in life\Nthat can be obtained from cheating.
+Dialogue: 0,0:14:16.19,0:14:17.56,dialogue,,0,0,0,,Shin…
+Dialogue: 0,0:14:19.27,0:14:21.73,dialogue,,0,0,0,,I unintentionally made the mood\Na bit heavy at the end.
+Dialogue: 0,0:14:21.82,0:14:22.98,dialogue,,0,0,0,,I'm sorry.
+Dialogue: 0,0:14:23.07,0:14:25.57,dialogue,,0,0,0,,Let's do it again with a lighter heart.
+Dialogue: 0,0:14:28.20,0:14:29.36,dialogue,,0,0,0,,You idiot!
+Dialogue: 0,0:14:29.45,0:14:31.83,dialogue,,0,0,0,,I told you, it's not like that!
+Dialogue: 0,0:14:31.91,0:14:33.16,dialogue,,0,0,0,,I… I'm sorry.
+Dialogue: 0,0:14:33.24,0:14:34.08,dialogue,,0,0,0,,Hey, you.
+Dialogue: 0,0:14:34.16,0:14:36.46,dialogue,,0,0,0,,Anyway, whether you use\Na cheat sheet or what,
+Dialogue: 0,0:14:36.54,0:14:39.67,dialogue,,0,0,0,,can't you be a little more useful?
+Dialogue: 0,0:14:41.54,0:14:44.21,dialogue,,0,0,0,,You keep chattering and babbling.
+Dialogue: 0,0:14:44.30,0:14:46.55,dialogue,,0,0,0,,Are you bastards in heat?
+Dialogue: 0,0:14:49.47,0:14:52.18,dialogue,,0,0,0,,Mr. Ginpachi, why?
+Dialogue: 0,0:14:52.26,0:14:54.89,dialogue,,0,0,0,,Shinpachi, didn't you say
+Dialogue: 0,0:14:54.97,0:14:57.73,dialogue,,0,0,0,,we should do it again\Nwith a lighter heart?
+Dialogue: 0,0:14:59.65,0:15:02.73,dialogue,,0,0,0,,Mr. Ginpachi… Guys…
+Dialogue: 0,0:15:03.32,0:15:04.23,dialogue,,0,0,0,,Besides,
+Dialogue: 0,0:15:04.32,0:15:07.03,dialogue,,0,0,0,,there were a few who didn't make it.
+Dialogue: 0,0:15:11.78,0:15:13.58,dialogue,,0,0,0,,It can't be helped.
+Dialogue: 0,0:15:13.66,0:15:15.41,dialogue,,0,0,0,,We can only play along.
+Dialogue: 0,0:15:17.37,0:15:20.33,dialogue,,0,0,0,,All right, let's do it again.
+Dialogue: 0,0:16:52.55,0:16:54.38,dialogue,,0,0,0,,I'll get
+Dialogue: 0,0:16:54.47,0:16:56.80,dialogue,,0,0,0,,straight to the point, Mr. Sakata.
+Dialogue: 0,0:16:56.89,0:16:59.26,dialogue,,0,0,0,,Your students
+Dialogue: 0,0:16:59.35,0:17:00.85,dialogue,,0,0,0,,from Class 3-Z
+Dialogue: 0,0:17:01.02,0:17:03.31,dialogue,,0,0,0,,have
+Dialogue: 0,0:17:03.39,0:17:04.85,dialogue,,0,0,0,,terrible grades.
+Dialogue: 0,0:17:05.56,0:17:07.27,dialogue,,0,0,0,,What's with these test scores?
+Dialogue: 0,0:17:07.36,0:17:09.40,dialogue,,0,0,0,,Are you sure it's not the average age
+Dialogue: 0,0:17:09.48,0:17:10.32,dialogue,,0,0,0,,of young comedians?
+Dialogue: 0,0:17:10.40,0:17:13.20,dialogue,,0,0,0,,How exactly did they get such scores?
+Dialogue: 0,0:17:13.28,0:17:15.11,dialogue,,0,0,0,,It's always like this in exams.
+Dialogue: 0,0:17:20.29,0:17:22.41,dialogue,,0,0,0,,Of course I know that.
+Dialogue: 0,0:17:22.50,0:17:23.87,dialogue,,0,0,0,,I'm the homeroom teacher.
+Dialogue: 0,0:17:23.96,0:17:26.25,dialogue,,0,0,0,,Mr. Sakata, please listen carefully.
+Dialogue: 0,0:17:26.33,0:17:27.58,dialogue,,0,0,0,,Okay.
+Dialogue: 0,0:17:29.84,0:17:32.26,dialogue,,0,0,0,,What do you want me to do, sir?
+Dialogue: 0,0:17:32.34,0:17:33.72,dialogue,,0,0,0,,He's considered the principal.
+Dialogue: 0,0:17:33.80,0:17:35.55,dialogue,,0,0,0,,No need to add "considered".
+Dialogue: 0,0:17:35.63,0:17:39.22,dialogue,,0,0,0,,Then I can only take drastic measures.
+Dialogue: 0,0:17:39.43,0:17:40.97,dialogue,,0,0,0,,Drastic measures?
+Dialogue: 0,0:17:41.06,0:17:43.81,dialogue,,0,0,0,,In next week's post-break exam,
+Dialogue: 0,0:17:43.89,0:17:46.14,dialogue,,0,0,0,,it doesn't matter\Nif it's just one subject,
+Dialogue: 0,0:17:46.23,0:17:48.06,dialogue,,0,0,0,,the class average score\Nmust be 80 or above.
+Dialogue: 0,0:17:48.15,0:17:50.44,dialogue,,0,0,0,,If they can't do that,
+Dialogue: 0,0:17:51.28,0:17:54.07,dialogue,,0,0,0,,Class 3-Z must come to the campus\Nfor remedial classes on weekends.
+Dialogue: 0,0:17:54.15,0:17:55.20,dialogue,,0,0,0,,Also,
+Dialogue: 0,0:17:55.28,0:17:58.07,dialogue,,0,0,0,,your salary will be cut by 20 percent!
+Dialogue: 0,0:17:58.16,0:18:00.24,dialogue,,0,0,0,,Pay cut…
+Dialogue: 0,0:18:01.62,0:18:04.12,dialogue,,0,0,0,,I'll deduct 20 percent from you first!
+Dialogue: 0,0:18:04.20,0:18:05.50,dialogue,,0,0,0,,Ouch…
+Dialogue: 0,0:18:05.58,0:18:07.46,dialogue,,0,0,0,,Seriously? Are you kidding me?
+Dialogue: 0,0:18:07.54,0:18:08.38,dialogue,,0,0,0,,It hurts.
+Dialogue: 0,0:18:08.58,0:18:10.75,dialogue,,0,0,0,,That's what I want, bloody principal.
+Dialogue: 0,0:18:10.84,0:18:12.92,dialogue,,0,0,0,,No, you're the one who made me bloody.
+Dialogue: 0,0:18:13.01,0:18:15.05,dialogue,,0,0,0,,Fine, challenge accepted.
+Dialogue: 0,0:18:15.13,0:18:16.68,dialogue,,0,0,0,,I'll make them do it.
+Dialogue: 0,0:18:17.26,0:18:20.64,dialogue,,0,0,0,,Not just on weekends,\Nbut remedial classes on weekdays too.
+Dialogue: 0,0:18:21.14,0:18:25.27,dialogue,,0,0,0,,Even cutting my salary\Nby ten percent is fine.
+Dialogue: 0,0:18:25.35,0:18:28.48,dialogue,,0,0,0,,You're obviously reducing your punishment\Nas if nothing happened.
+Dialogue: 0,0:18:28.56,0:18:29.77,dialogue,,0,0,0,,Anyway, Mr. Hata,
+Dialogue: 0,0:18:29.86,0:18:32.65,dialogue,,0,0,0,,since Mr. Sakata suggested that,
+Dialogue: 0,0:18:32.73,0:18:34.99,dialogue,,0,0,0,,why not let them have\Nremedial classes on weekdays too?
+Dialogue: 0,0:18:35.07,0:18:36.99,dialogue,,0,0,0,,Use honorifics with me, Vice Principal.
+Dialogue: 0,0:18:37.07,0:18:39.41,dialogue,,0,0,0,,I'm sorry. No, I apologize.
+Dialogue: 0,0:18:39.49,0:18:41.70,dialogue,,0,0,0,,Are you sure there won't be a problem?
+Dialogue: 0,0:18:41.78,0:18:43.20,dialogue,,0,0,0,,It's fine.
+Dialogue: 0,0:18:43.29,0:18:46.37,dialogue,,0,0,0,,But my salary\Ncan only be cut by ten percent.
+Dialogue: 0,0:18:46.46,0:18:47.75,dialogue,,0,0,0,,You still won't budge on that?
+Dialogue: 0,0:18:47.83,0:18:49.25,dialogue,,0,0,0,,Of course.
+Dialogue: 0,0:18:49.33,0:18:51.21,dialogue,,0,0,0,,All right, Mr. Blood.
+Dialogue: 0,0:18:51.29,0:18:54.51,dialogue,,0,0,0,,I told you, you're the one\Nwho made me bleed!
+Dialogue: 0,0:18:55.34,0:18:59.38,dialogue,,0,0,0,,I'll look forward to the result,
+Dialogue: 0,0:18:59.47,0:19:03.51,dialogue,,0,0,0,,Mr. Ginpachi of Class 3-Z.
+Dialogue: 0,0:19:08.94,0:19:10.40,dialogue,,0,0,0,,So that's what happened.
+Dialogue: 0,0:19:10.81,0:19:15.98,dialogue,,0,0,0,,In the post-break exam, even if it's just\None subject, you must score at least 80.
+Dialogue: 0,0:19:16.28,0:19:17.28,dialogue,,0,0,0,,What?
+Dialogue: 0,0:19:17.65,0:19:20.99,dialogue,,0,0,0,,Why are we restarting\Nfrom episode 1 of the Ginpachi anime?
+Dialogue: 0,0:19:21.07,0:19:23.91,dialogue,,0,0,0,,Didn't you say we should\Ndo it again with a lighter heart?
+Dialogue: 0,0:19:23.99,0:19:26.08,dialogue,,0,0,0,,I didn't mean to re-enact it\Nfrom the start!
+Dialogue: 0,0:19:26.16,0:19:28.79,dialogue,,0,0,0,,I just meant we should have\Nanother reunion, okay?
+Dialogue: 0,0:19:28.87,0:19:30.37,dialogue,,0,0,0,,Shinpachi.
+Dialogue: 0,0:19:30.62,0:19:32.63,dialogue,,0,0,0,,By the way, why is Kagura\Nstill in her Chappa state
+Dialogue: 0,0:19:32.71,0:19:34.67,dialogue,,0,0,0,,at the climax of the final episode?
+Dialogue: 0,0:19:39.13,0:19:42.18,dialogue,,0,0,0,,And Katsura has completely\Nturned into a different creature!
+Dialogue: 0,0:19:42.26,0:19:44.56,dialogue,,0,0,0,,I'm not Katsura. I'm Mama-san Zurako.
+Dialogue: 0,0:19:44.89,0:19:48.52,dialogue,,0,0,0,,Time only passes\Nin the mental time chamber.
+Dialogue: 0,0:19:49.27,0:19:50.73,dialogue,,0,0,0,,What does that have to do with me?
+Dialogue: 0,0:19:53.73,0:19:57.36,dialogue,,0,0,0,,We should start the Sports Festival Arc,\Nor the final episode will end.
+Dialogue: 0,0:19:58.32,0:20:00.61,dialogue,,0,0,0,,Why did it suddenly turn\Ninto a martial arts tournament?
+Dialogue: 0,0:20:00.70,0:20:02.91,dialogue,,0,0,0,,And Chappa quietly won!
+Dialogue: 0,0:20:03.16,0:20:06.33,dialogue,,0,0,0,,We're also ready\Nfor the Midterm Exam Arc here!
+Dialogue: 0,0:20:07.41,0:20:09.04,dialogue,,0,0,0,,You can't air this!
+Dialogue: 0,0:20:09.12,0:20:11.17,dialogue,,0,0,0,,It's totally "Naruto"!
+Dialogue: 0,0:20:11.25,0:20:13.04,dialogue,,0,0,0,,I'm so excited!
+Dialogue: 0,0:20:13.13,0:20:13.96,dialogue,,0,0,0,,Hey.
+Dialogue: 0,0:20:14.04,0:20:16.38,dialogue,,0,0,0,,I don't even know your worldview anymore!
+Dialogue: 0,0:20:16.46,0:20:18.51,dialogue,,0,0,0,,By the way, aren't these two\Ntaking a different test?
+Dialogue: 0,0:20:18.59,0:20:21.01,dialogue,,0,0,0,,You can't end it this messily.
+Dialogue: 0,0:20:21.09,0:20:23.34,dialogue,,0,0,0,,Anyway, let's quickly go back\Nto the topic just now.
+Dialogue: 0,0:20:23.43,0:20:24.76,dialogue,,0,0,0,,Go back to just now?
+Dialogue: 0,0:20:25.39,0:20:26.85,dialogue,,0,0,0,,How can we do that?
+Dialogue: 0,0:20:29.60,0:20:31.77,dialogue,,0,0,0,,Takasugi?
+Dialogue: 0,0:20:32.31,0:20:34.40,dialogue,,0,0,0,,Watch me destroy everything.
+Dialogue: 0,0:20:34.48,0:20:37.61,dialogue,,0,0,0,,I'll destroy this lousy orange\Nand school lunch.
+Dialogue: 0,0:20:38.11,0:20:40.69,dialogue,,0,0,0,,Why did you guys go all the way\Nback to elementary school?
+Dialogue: 0,0:20:40.78,0:20:42.91,dialogue,,0,0,0,,That's not what I meant by go back!
+Dialogue: 0,0:20:43.28,0:20:44.74,dialogue,,0,0,0,,I'm Mayo Man!
+Dialogue: 0,0:20:44.95,0:20:46.41,dialogue,,0,0,0,,I'm Sunglasses Man!
+Dialogue: 0,0:20:46.49,0:20:48.12,dialogue,,0,0,0,,I'm having an erection!
+Dialogue: 0,0:20:48.20,0:20:51.46,dialogue,,0,0,0,,Go back to being cyborgs if you want!
+Dialogue: 0,0:20:52.12,0:20:55.00,dialogue,,0,0,0,,Why are you all still useless\Nuntil the very end?
+Dialogue: 0,0:20:55.25,0:20:57.96,dialogue,,0,0,0,,Useless? Isn't that perfect?
+Dialogue: 0,0:20:59.13,0:21:01.30,dialogue,,0,0,0,,Creatures like humans
+Dialogue: 0,0:21:01.63,0:21:03.59,dialogue,,0,0,0,,are all useless.
+Dialogue: 0,0:21:04.22,0:21:06.43,dialogue,,0,0,0,,But everyone
+Dialogue: 0,0:21:06.51,0:21:07.55,dialogue,,0,0,0,,has their value.
+Dialogue: 0,0:21:08.43,0:21:10.81,dialogue,,0,0,0,,Didn't they say so too?
+Dialogue: 0,0:21:10.89,0:21:13.19,dialogue,,0,0,0,,Even if it's useless to some,
+Dialogue: 0,0:21:13.27,0:21:18.19,dialogue,,0,0,0,,it's still a useful resource to others.
+Dialogue: 0,0:21:19.23,0:21:20.61,dialogue,,0,0,0,,In other words,
+Dialogue: 0,0:21:21.11,0:21:25.07,dialogue,,0,0,0,,"scrap the old" and "build the new"\Nfor humanity.
+Dialogue: 0,0:21:25.16,0:21:26.99,dialogue,,0,0,0,,{\pos(644,995)}That's our school's rule.
+Dialogue: 0,0:21:27.07,0:21:29.99,dialogue,,0,0,0,,{\pos(644,995)}So it's another PR video!
+Dialogue: 0,0:21:34.12,0:21:35.37,dialogue,,0,0,0,,Not bad.
+Dialogue: 0,0:21:35.46,0:21:37.75,dialogue,,0,0,0,,For you guys, it's a pretty good job.
+Dialogue: 0,0:21:38.46,0:21:39.29,dialogue,,0,0,0,,But why
+Dialogue: 0,0:21:39.38,0:21:41.42,dialogue,,0,0,0,,are you suddenly doing this?
+Dialogue: 0,0:21:41.51,0:21:43.17,dialogue,,0,0,0,,You want to make a PR video
+Dialogue: 0,0:21:43.26,0:21:45.55,dialogue,,0,0,0,,of them having fun.
+Dialogue: 0,0:21:45.63,0:21:46.97,dialogue,,0,0,0,,Isn't it obvious?
+Dialogue: 0,0:21:47.05,0:21:48.93,dialogue,,0,0,0,,To convince the higher-ups,
+Dialogue: 0,0:21:49.01,0:21:52.52,dialogue,,0,0,0,,we need something that's obvious.
+Dialogue: 0,0:21:53.35,0:21:54.60,dialogue,,0,0,0,,You mean…
+Dialogue: 0,0:21:54.69,0:21:56.10,dialogue,,0,0,0,,Are we going to do it?
+Dialogue: 0,0:21:57.35,0:21:59.77,dialogue,,0,0,0,,Ginpachi anime Season 2…
+Dialogue: 0,0:22:00.94,0:22:04.36,dialogue,,0,0,0,,There's still a lot\Nof school drama material we haven't used.
+Dialogue: 0,0:22:04.44,0:22:08.20,dialogue,,0,0,0,,It'll be a waste\Nto end it in just one season.
+Dialogue: 0,0:22:08.95,0:22:11.66,dialogue,,0,0,0,,Gosh, what a hassle.
+Dialogue: 0,0:22:12.33,0:22:15.91,dialogue,,0,0,0,,It can't be helped. I can only play along.
+Dialogue: 0,0:22:17.79,0:22:20.42,dialogue,,0,0,0,,Class 3-Z.
+Dialogue: 0,0:22:21.09,0:22:23.92,dialogue,,0,0,0,,- Mr. Ginpachi.\N- Mr. Ginpachi.
+Dialogue: 0,0:22:27.13,0:22:29.97,dialogue,,0,0,0,,{\an8}So it's still undecided!

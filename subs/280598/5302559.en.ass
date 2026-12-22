@@ -1,0 +1,391 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:03.48,tanda-5,signs,0,0,0,,{\fad(1000,0)\fax-0.25\bord5\fs100\shad0\pos(948,526)\c&HA9FAEF&\3c&HF76FC1&\frz13.6}\h\h\hPopuri\h\h\h
+Dialogue: 0,0:00:00.48,0:00:03.48,tanda-5,signs,0,0,0,,{\fad(1000,0)\fax-0.25\bord2\fs100\shad0\pos(948,526)\c&HA9FAEF&\3c&H9884BB&\frz13.6}\h\h\hPopuri\h\h\h
+Dialogue: 0,0:00:03.73,0:00:07.98,tanda-5,signs,0,0,0,,{\bord4\fs100\shad0\c&HCC542B&\3c&HF9F7F9&\move(398.222,98.222,285.778,52.222,24,4236)}Baam
+Dialogue: 0,0:01:58.43,0:02:03.22,tanda-5,signs,0,0,0,,{\pos(960,313)\fs100\b1\bord0\c&H000000&}You and I Are Polar Opposites
+Dialogue: 0,0:03:21.18,0:03:23.34,tanda-5,signs,0,0,0,,{\frz356.8\fs65\b1\bord3\c&HAA3062&\3c&HF6F6F6&\fad(210,0)\pos(1479,532.143)}A day before\NTani's birthday
+Dialogue: 0,0:04:03.26,0:04:07.51,tanda-6,signs,0,0,0,,{\fs100\bord0\shad0\pos(930,66)\c&HF3F7F1&}November 1st
+Dialogue: 0,0:04:05.64,0:04:07.51,tanda-5,signs,0,0,0,,{\fad(120,0)\bord3\fs80\shad0\pos(358,728)\c&H303135&\3c&HFFFFFF&}Tani's birthday!
+Dialogue: 0,0:04:11.27,0:04:13.52,tanda-4,signs,0,0,0,,{\fs70\fad(450,0)\bord3\shad0\c&HBAE879&\3c&H8F5F12&\frz27.61\move(887.333,147.667,871.6,104.8,23,2233)}Nod...
+Dialogue: 0,0:04:18.02,0:04:21.03,tanda-5,signs,0,0,0,,{\fs70\bord3\shad0\pos(960,612)\c&H373737&\3c&HFBF8FB&}He does have gratitude
+Dialogue: 0,0:04:21.15,0:04:24.24,tanda-4,signs,0,0,0,,{\fad(1000,200)\fs70\bord3\shad0\c&H434141&\3c&HF3F1F1&\pos(592,430)}Reaction - Happy
+Dialogue: 0,0:04:24.07,0:04:27.58,tanda-4,signs,0,0,0,,{\fad(450,950)\fs70\bord3\shad0\c&H434141&\3c&HF3F1F1&\pos(592,890)}Reaction - Happy
+Dialogue: 0,0:04:25.53,0:04:27.58,5-normal,,0,0,0,,{\fs80\b1\bord4\c&HD6FF80&\3c&HA3710C&\fad(450,630)\pos(966.8,62.4)}Waah
+Dialogue: 0,0:05:25.59,0:05:27.97,5-normal,,0,0,0,,{\pos(1564,620)\fs80\b1\bord3\c&H322E33&\3c&HF9F9F9&\fad(150,0)}Taira's birthday
+Dialogue: 0,0:07:29.88,0:07:31.34,5-normal,,0,0,0,,{\fad(450,0)\fs100\bord5\shad0\c&H2274FF&\3c&HFFFDFE&\frz340\move(1476.4,735.867,1494,676,28,1446)\b1}You...
+Dialogue: 0,0:07:54.82,0:07:57.74,5-normal,,0,0,0,,{\fad(210,480)\bord3\fs75\shad0\c&H383838&\3c&HFFFFFF&\pos(1616,675)\b1}Tani goes to\Nsleep early
+Dialogue: 0,0:08:22.23,0:08:25.56,5-normal,,0,0,0,,{\fs62\bord0\shad0\fax-0.06\c&HEFEDEE&\pos(1060,286)\frz9.632\b1}\h\h\hMiyu Suzuki\h\h\h
+Dialogue: 0,0:08:22.23,0:08:25.56,5-normal,,0,0,0,,{\fs52\bord0\shad0\fax-0.06\c&HEFEDEE&\frz9.632\b1\pos(1078,394)}\h\h\hIncoming call\h\h\h
+Dialogue: 0,0:09:34.88,0:09:38.89,tanda-5,signs,0,0,0,,{\fad(0,1500)\fs80\bord0\shad0\c&H864202&\pos(1490,122)}Asleep
+Dialogue: 0,0:09:35.01,0:09:38.89,tanda-5,signs,0,0,0,,{\fad(500,1500)\fs80\bord4\shad0\frz27.38\move(794,122,754,18,23,3860)\c&HA4FDC1&\3c&H8E6E04&}Zzzz
+Dialogue: 0,0:09:46.69,0:09:47.85,tanda-5,signs,0,0,0,,{\fad(180,500)\bord3\fs70\shad0\move(736,42,780,42,21,1147)\c&H7D23FA&\3c&HFFFFFF&}Yaho
+Dialogue: 0,0:09:57.20,0:09:59.70,tanda-5,signs,0,0,0,,{\fad(0,1500)\bord4\fs80\shad0\move(794,526,782,504,22,2482)\c&HD96E01&\3c&HFFFFFF&}Bam
+Dialogue: 0,0:10:07.21,0:10:09.21,tanda-5,signs,0,0,0,,{\fad(450,0)\fs70\bord2\shad2\c&H39D2E8&\pos(990.286,399.143)\frz15.61}Thunder Choco
+Comment: 0,0:10:25.10,0:10:27.11,5-normal,,0,0,0,,{\pos(949,544)\frz14.49\fax-0.27\fs70\b1\bord4\c&H6FE5FB&\3c&HF2ACF7&}Popuri
+Dialogue: 0,0:12:22.22,0:12:25.22,5-normal,,0,0,0,,{\pos(1418,880)\fs80\b1\bord3\c&HCF88FE&\3c&HF9FAFF&\fad(0,950)}Got her own cake
+Dialogue: 0,0:12:58.00,0:13:00.25,5-normal,,0,0,0,,{\pos(295,150)\fs80\b1\bord3\c&H5E39BD&\3c&HB5ADE2&}...get me \Nreally excited
+Dialogue: 0,0:13:17.06,0:13:21.53,tanda-5,signs,0,0,0,,{\bord3\fs80\shad0\c&H962CF3&\3c&HFEDEFF&\pos(1104,102)}Bdmp
+Dialogue: 0,0:14:11.24,0:14:12.41,tanda-4,signs,0,0,0,,{\fad(120,180)\bord3\fs70\shad0\c&HE02BB9&\3c&HFEE6FF&\pos(1313.904,229.333)\frz16.93}Kiss...
+Dialogue: 0,0:14:30.76,0:14:34.22,5-normal,,0,0,0,,{\pos(425,260)\fs80\b1\bord4\c&HF9FC9B&\3c&HBF4E31&\fad(900,0)}What I want to do
+Dialogue: 0,0:14:30.76,0:14:34.22,5-normal,,0,0,0,,{\pos(425,320)\fs80\b1\bord4\c&HF9FC9B&\3c&HBF4E31&\fad(900,0)\c&HC6ABFF&}Where do I want to go
+Dialogue: 0,0:14:36.31,0:14:38.48,5-normal,,0,0,0,,{\fad(150,0)\bord3\fs80\shad0\c&H313131&\3c&HFFFFFF&\pos(971.2,977.2)\b1}Doesn't really care about sightseeing
+Dialogue: 0,0:14:46.90,0:14:48.49,tanda-5,signs,0,0,0,,{\move(1265,298,1244,267,28,2443)\fs80\b1\bord3.5\c&HE46ABF&\3c&HF2F2FF&\fad(300,0)\frz21.77}Meeow
+Dialogue: 0,0:15:20.56,0:15:31.57,tanda-5,signs,0,0,0,,{\bord3\fs100\shad0\c&H8E46FE&\3c&HECE4FC&\move(377,85,431,145,26,10996)}Movie
+Dialogue: 0,0:15:20.56,0:15:31.57,tanda-5,signs,0,0,0,,{\bord3\fs100\shad0\c&H8E46FE&\3c&HECE4FC&\move(377,145,431,205,26,10996)\fs70}Estimated time: 2,5 hours
+Dialogue: 0,0:15:23.31,0:15:31.57,tanda-5,signs,0,0,0,,{\bord3\fs100\shad0\c&H2873FF&\3c&HCAECFF&\move(1529,120,1495,160,29,8246)}Zoo
+Dialogue: 0,0:15:23.31,0:15:31.57,tanda-5,signs,0,0,0,,{\bord3\fs100\shad0\c&H2873FF&\3c&HCAECFF&\move(1529,180,1495,220,29,8246)\fs70}Estimated time: 2-3 hours
+Dialogue: 0,0:15:26.07,0:15:31.57,tanda-5,signs,0,0,0,,{\bord3\fs100\shad0\c&HF58A31&\3c&HFEF3CB&\move(410,556,435,566,22,5486)}Aquarium
+Dialogue: 0,0:15:26.07,0:15:31.57,tanda-5,signs,0,0,0,,{\bord3\fs100\shad0\c&HF58A31&\3c&HFEF3CB&\move(420,946,442,939,22,5486)\fs70}Estimated time: 1-2 hours
+Dialogue: 0,0:15:30.82,0:15:31.82,tanda-5,signs,0,0,0,,{\fad(0,210)\bord3\fs100\shad0\c&H95A100&\3c&HDBF1C2&\move(1525,559,1522,560,27,777)}Museum
+Dialogue: 0,0:15:30.82,0:15:31.82,tanda-5,signs,0,0,0,,{\fad(0,210)\bord3\fs100\shad0\c&H95A100&\3c&HDBF1C2&\move(1525,954,1522,952,27,777)\fs70}Estimated time: 3-4 hours
+Dialogue: 0,0:15:31.66,0:15:37.20,tanda-5,signs,0,0,0,,{\fad(150,0)\bord3\fs100\shad0\c&H95A100&\3c&HDBF1C2&\pos(1584,120)}Museum
+Dialogue: 0,0:15:31.66,0:15:37.20,tanda-5,signs,0,0,0,,{\fad(150,0)\bord3\fs100\shad0\c&H95A100&\3c&HDBF1C2&\pos(1584,546)\fs70}Estimated time: 3-4 hours
+Dialogue: 0,0:15:37.20,0:15:43.21,tanda-6,signs,0,0,0,,{\bord3\fs65\shad0\c&H969FB4&\3c&HFEFEFE&\move(1176,153.333,1410.334,227.334,28,5992)}Special Exhibition
+Dialogue: 0,0:15:37.20,0:15:43.21,tanda-6,signs,0,0,0,,{\bord3\fs80\shad0\c&H675254&\3c&HFEFEFE&\move(1176,213.333,1410.334,287.334,28,5992)}World of Treasures
+Dialogue: 0,0:16:04.23,0:16:06.48,tanda-5,signs,0,0,0,,{\bord3\fs80\shad0\pos(960,245)\c&H303030&\3c&HFFFFFF&}30 minutes later
+Dialogue: 0,0:16:50.07,0:16:52.03,tanda-5,signs,0,0,0,,{\fad(240,900)\bord4\fs75\shad0\c&HF7850A&\3c&HFEF6F2&\move(788,144,763,116,22,1941)}That was a moth
+Dialogue: 0,0:17:26.40,0:17:28.06,tanda-5,signs,0,0,0,,{\fad(300,900)\bord0\fs70\shad0\frz15.24\c&HBFCC00&\move(322,663,293,585,20,1647)}Phew
+Dialogue: 0,0:17:40.33,0:17:42.33,tanda-5,signs,0,0,0,,{\fs85\bord0\shad0\pos(956,114)\c&H2B2616&}Temporarily closed
+Dialogue: 0,0:17:59.22,0:18:04.22,4-normal,,0,0,0,,{\pos(432,580)\fs80\b1\bord3\c&H9FAE08&\3c&HF2ECEB&}Waiting time {\c&H97F5F1&\3c&H9FAE08&}+ {\c&H9FAE08&\3c&HF2ECEB&}eating time
+Dialogue: 0,0:18:00.47,0:18:04.22,4-normal,,0,0,0,,{\pos(432,650)\fs80\b1\bord3\c&H8CF6F9&\3c&H9F56FA&}=> {\c&H9F56FA&\3c&HF5F2F8&}going home time...
+Dialogue: 0,0:18:07.23,0:18:10.23,5-normal,,0,0,0,,{\move(901,423,912,430,23,2984)\fs70\b1\bord0\c&H294049&}Su
+Dialogue: 0,0:18:28.75,0:18:33.67,tanda-5,signs,0,0,0,,{\fad(1200,400)\bord3\fs75\shad0\c&H7C3BF3&\3c&HEEF89A&\frz18.28\pos(406,211.733)}I wanna go there!
+Dialogue: 0,0:18:28.75,0:18:33.67,tanda-5,signs,0,0,0,,{\fad(1200,400)\bord3\fs70\shad0\c&H3A8AFC&\3c&HFAF5F8&\pos(507.333,450)}Over here!
+Dialogue: 0,0:18:28.75,0:18:33.67,tanda-5,signs,0,0,0,,{\fad(1200,400)\bord3\fs65\shad0\c&HB4FFF2&\3c&HD17A43&\frz343.2\pos(189.422,513.467)}Hmm
+Dialogue: 0,0:18:28.75,0:18:33.67,tanda-5,signs,0,0,0,,{\fad(1200,400)\bord3\frz11\fs65\shad0\c&H1F291D&\3c&HF7FAF9&\pos(292.667,905)}Time schedule
+Dialogue: 0,0:20:17.36,0:20:20.49,5-normal,,0,0,0,,{\fad(120,0)\bord3\fs70\shad0\c&H363636&\3c&HFFFFFF&\b1\pos(1732.4,996.8)}It means a huge\Nbirthday party
+Dialogue: 0,0:00:01.87,0:00:03.48,Default,,0,0,0,,As you all know,
+Dialogue: 0,0:00:03.48,0:00:07.99,Default,,0,0,0,,November 1st is Tani-kun's birthday!
+Dialogue: 0,0:00:07.99,0:00:09.74,Default,,0,0,0,,Huh? Tani's birthday?
+Dialogue: 0,0:00:09.74,0:00:10.92,Default,,0,0,0,,No idea.
+Dialogue: 0,0:00:10.92,0:00:14.64,Default,,0,0,0,,What should I surprise him with?\NI can't decide.
+Dialogue: 0,0:00:14.64,0:00:16.50,Default,,0,0,0,,Also, don't hang around here chatting.
+Dialogue: 0,0:00:16.50,0:00:20.36,Default,,0,0,0,,Has Tani-kun shown any signs\Nof wanting something lately?
+Dialogue: 0,0:00:20.36,0:00:21.53,Default,,0,0,0,,I dunno.
+Dialogue: 0,0:00:21.53,0:00:23.50,Default,,0,0,0,,Just ask him yourself about that.
+Dialogue: 0,0:00:23.50,0:00:26.27,Default,,0,0,0,,Yamada, is there anything you've\Nreceived before that made you
+Dialogue: 0,0:00:26.27,0:00:28.99,Default,,0,0,0,,really happy or a surprise\Nthat left a strong impression?
+Dialogue: 0,0:00:28.99,0:00:33.76,Default,,0,0,0,,Hmm, I wonder...
+Dialogue: 0,0:00:33.76,0:00:36.19,Default,,0,0,0,,Why are you even asking Yamada?
+Dialogue: 0,0:00:36.19,0:00:37.77,Default,,0,0,0,,They're nothing alike.
+Dialogue: 0,0:00:38.18,0:00:39.61,Default,,0,0,0,,Maybe like a photo album?
+Dialogue: 0,0:00:40.14,0:00:42.64,Default,,0,0,0,,Wow! That's lovely!
+Dialogue: 0,0:00:42.64,0:00:44.15,Default,,0,0,0,,Someone with experience...
+Dialogue: 0,0:00:44.52,0:00:45.81,Default,,0,0,0,,But, you see...
+Dialogue: 0,0:00:45.81,0:00:50.41,Default,,0,0,0,,I don't know anything about Yamada's love life,\Nbut I just felt a huge gap between us.
+Dialogue: 0,0:00:50.41,0:00:51.95,Default,,0,0,0,,What about you, Taira?
+Dialogue: 0,0:00:51.95,0:00:52.55,Default,,0,0,0,,Huh?
+Dialogue: 0,0:00:52.91,0:00:55.91,Default,,0,0,0,,What about you?
+Dialogue: 0,0:00:58.29,0:01:04.20,Default,,0,0,0,,For things like this, the actual\N"thing" doesn't matter so much.
+Dialogue: 0,0:01:04.20,0:01:07.59,Default,,0,0,0,,It's more that it makes you happy that\Nsomeone remembered your birthday
+Dialogue: 0,0:01:07.59,0:01:11.00,Default,,0,0,0,,and wants to celebrate it with you.
+Dialogue: 0,0:01:11.97,0:01:13.59,Default,,0,0,0,,Not that I know anything about that.
+Dialogue: 0,0:01:14.05,0:01:18.06,Default,,0,0,0,,Stare...
+Dialogue: 0,0:01:21.81,0:01:23.27,Default,,0,0,0,,You're so mature.
+Dialogue: 0,0:01:23.27,0:01:24.97,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:01:26.86,0:01:31.80,Default,,0,0,0,,But I really want to surprise him\Nwithout him finding out.
+Dialogue: 0,0:01:31.80,0:01:33.48,Default,,0,0,0,,You're really particular about this.
+Dialogue: 0,0:01:33.48,0:01:36.37,Default,,0,0,0,,Because it's the first birthday\Nsince we started dating!
+Dialogue: 0,0:01:36.95,0:01:41.27,Default,,0,0,0,,I want it to be something\Nhe'll never forget and ensure
+Dialogue: 0,0:01:41.27,0:01:43.54,Default,,0,0,0,,he'll never be able to have\Na normal birthday again.
+Dialogue: 0,0:01:43.54,0:01:44.45,Default,,0,0,0,,Sounds like a curse.
+Dialogue: 0,0:01:44.45,0:01:45.54,Default,,0,0,0,,That's scary.
+Dialogue: 0,0:03:18.22,0:03:20.60,Default,,0,0,0,,Happy Halloween!
+Dialogue: 0,0:03:20.60,0:03:21.35,Default,,0,0,0,,Ah...
+Dialogue: 0,0:03:21.35,0:03:22.82,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:03:23.35,0:03:27.08,Default,,0,0,0,,Tani-kun, you don't have cram school\Nor librarian duty tomorrow, right?
+Dialogue: 0,0:03:27.08,0:03:27.69,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:03:28.16,0:03:30.11,Default,,0,0,0,,Then let's walk home together!
+Dialogue: 0,0:03:30.56,0:03:31.21,Default,,0,0,0,,Okay.
+Dialogue: 0,0:03:31.21,0:03:33.11,Default,,0,0,0,,Yaay!
+Dialogue: 0,0:03:33.11,0:03:36.24,Default,,0,0,0,,It's a birthday after-school date!
+Dialogue: 0,0:03:37.93,0:03:39.24,Default,,0,0,0,,What should I do?
+Dialogue: 0,0:03:40.64,0:03:43.31,Default,,0,0,0,,I feel like she's planning to surprise me.
+Dialogue: 0,0:03:45.19,0:03:47.35,Default,,0,0,0,,My middle school classmates...
+Dialogue: 0,0:03:47.95,0:03:50.50,Default,,0,0,0,,Happy birthday, Hinacchi!
+Dialogue: 0,0:03:50.50,0:03:52.56,Default,,0,0,0,,Thank you, guys!
+Dialogue: 0,0:03:52.56,0:03:54.51,Default,,0,0,0,,I'm so happy!
+Dialogue: 0,0:03:55.05,0:03:58.91,Default,,0,0,0,,We had a tradition of always\Ncelebrating each other's birthdays.
+Dialogue: 0,0:03:58.91,0:04:01.64,Default,,0,0,0,,It would be sad if someone\Ndidn't get celebrated,
+Dialogue: 0,0:04:01.64,0:04:03.26,Default,,0,0,0,,so everyone was treated equally.
+Dialogue: 0,0:04:03.77,0:04:06.06,Default,,0,0,0,,Eventually my turn came around...
+Dialogue: 0,0:04:07.52,0:04:09.78,Default,,0,0,0,,Happy birthday, Tani-kun!
+Dialogue: 0,0:04:09.78,0:04:11.23,Default,,0,0,0,,Happy birthday!
+Dialogue: 0,0:04:11.23,0:04:13.52,Default,,0,0,0,,Thanks.
+Dialogue: 0,0:04:13.52,0:04:17.03,Default,,0,0,0,,Huh? You barely reacted...
+Dialogue: 0,0:04:18.53,0:04:21.03,Default,,0,0,0,,I still don't know what the correct reaction was.
+Dialogue: 0,0:04:26.51,0:04:28.44,Default,,0,0,0,,This is troubling...
+Dialogue: 0,0:04:28.44,0:04:31.10,Default,,0,0,0,,I'm not confident I'll be able\Nto act surprised.
+Dialogue: 0,0:04:31.79,0:04:36.09,Default,,0,0,0,,Your reactions are so funny that\Nit makes you totally worth messing with.
+Dialogue: 0,0:04:40.55,0:04:41.83,Default,,0,0,0,,Nice one!
+Dialogue: 0,0:04:41.83,0:04:43.55,Default,,0,0,0,,Damn it!
+Dialogue: 0,0:04:45.24,0:04:47.66,Default,,0,0,0,,I'm beat.
+Dialogue: 0,0:04:48.50,0:04:51.39,Default,,0,0,0,,Taira-kun, there's something\NI want to ask you.
+Dialogue: 0,0:04:51.39,0:04:52.38,Default,,0,0,0,,Huh?
+Dialogue: 0,0:04:52.38,0:04:54.69,Default,,0,0,0,,Do you have any things you keep\Nin mind when reacting?
+Dialogue: 0,0:04:54.69,0:04:57.32,Default,,0,0,0,,What kind of a person do you think I am?
+Dialogue: 0,0:04:57.32,0:04:59.92,Default,,0,0,0,,Tani! It's our turn!
+Dialogue: 0,0:05:03.54,0:05:05.89,Default,,0,0,0,,Is he talking about Suzuki's surprise?
+Dialogue: 0,0:05:25.04,0:05:25.97,Default,,0,0,0,,Rain...
+Dialogue: 0,0:05:29.23,0:05:32.17,Default,,0,0,0,,Well, it doesn't matter\Nwhether it rains or shines.
+Dialogue: 0,0:05:32.57,0:05:35.98,Default,,0,0,0,,No one knows it's my birthday anyway.
+Dialogue: 0,0:05:39.17,0:05:42.36,Default,,0,0,0,,- Happy birthday to you~\N- Ayumi-chan!
+Dialogue: 0,0:05:42.36,0:05:44.80,Default,,0,0,0,,- Happy birthday to you~\N- Happy birthday!
+Dialogue: 0,0:05:44.80,0:05:47.08,Default,,0,0,0,,- Happy birthday dear Ayumi~\N- Eh?! Is this broadcast for me?
+Dialogue: 0,0:05:47.08,0:05:50.00,Default,,0,0,0,,- Happy birthday dear Ayumi~\N- Oh, come on! How embarrassing!
+Dialogue: 0,0:05:50.71,0:05:54.54,Default,,0,0,0,,Happy birthday to you!
+Dialogue: 0,0:05:54.54,0:05:56.25,Default,,0,0,0,,How embarrassing...
+Dialogue: 0,0:05:56.70,0:06:00.83,Default,,0,0,0,,For a moment, I thought\Nthey were surprising me.
+Dialogue: 0,0:06:01.57,0:06:02.59,Default,,0,0,0,,Taira.
+Dialogue: 0,0:06:03.45,0:06:04.69,Default,,0,0,0,,Your face is so red.
+Dialogue: 0,0:06:06.42,0:06:08.41,Default,,0,0,0,,What? Did you catch a cold\Nor something?
+Dialogue: 0,0:06:08.41,0:06:11.32,Default,,0,0,0,,No, it's nothing.
+Dialogue: 0,0:06:12.19,0:06:13.34,Default,,0,0,0,,Well, if you say so.
+Dialogue: 0,0:06:15.44,0:06:17.02,Default,,0,0,0,,Taira, where's your umbrella?
+Dialogue: 0,0:06:17.02,0:06:21.04,Default,,0,0,0,,I brought one, but it's a hassle\Nto use it in this kind of drizzle.
+Dialogue: 0,0:06:21.04,0:06:23.03,Default,,0,0,0,,I guess that's how boys are.
+Dialogue: 0,0:06:24.17,0:06:25.53,Default,,0,0,0,,Thunder...
+Dialogue: 0,0:06:27.25,0:06:29.22,Default,,0,0,0,,Let's get inside the school building.
+Dialogue: 0,0:06:34.25,0:06:36.29,Default,,0,0,0,,Geez! What the heck was that?!
+Dialogue: 0,0:06:38.02,0:06:40.70,Default,,0,0,0,,I'm so unlucky today.
+Dialogue: 0,0:06:40.70,0:06:43.05,Default,,0,0,0,,Even though it's your birthday.
+Dialogue: 0,0:06:44.00,0:06:46.05,Default,,0,0,0,,Huh? You knew?
+Dialogue: 0,0:06:46.47,0:06:49.44,Default,,0,0,0,,We asked each other questions\Nin English class before, remember?
+Dialogue: 0,0:06:49.44,0:06:50.56,Default,,0,0,0,,I just recalled it now.
+Dialogue: 0,0:06:50.56,0:06:51.88,Default,,0,0,0,,Did we?
+Dialogue: 0,0:06:51.88,0:06:55.98,Default,,0,0,0,,Your pronunciation of "October 10th"\Nwas hilariously over-the-top.
+Dialogue: 0,0:06:55.98,0:06:57.73,Default,,0,0,0,,You didn't have to add that last part.
+Dialogue: 0,0:06:57.73,0:07:01.64,Default,,0,0,0,,Were you maybe expecting\Na broadcast during lunch break?
+Dialogue: 0,0:07:01.64,0:07:03.08,Default,,0,0,0,,As if!
+Dialogue: 0,0:07:03.08,0:07:05.07,Default,,0,0,0,,I'm kidding.
+Dialogue: 0,0:07:05.07,0:07:07.57,Default,,0,0,0,,Oh right, I'll give you a present.
+Dialogue: 0,0:07:08.10,0:07:10.69,Default,,0,0,0,,It's the sticker from\Nthe bread I ate at lunch.
+Dialogue: 0,0:07:11.46,0:07:13.93,Default,,0,0,0,,What's with that disgusted face?
+Dialogue: 0,0:07:13.93,0:07:17.83,Default,,0,0,0,,No, my hands are dirty,\Nso I'll take it later.
+Dialogue: 0,0:07:18.55,0:07:19.93,Default,,0,0,0,,Thanks.
+Dialogue: 0,0:07:23.52,0:07:25.83,Default,,0,0,0,,Ah, it's a Yeti sticker.
+Dialogue: 0,0:07:26.30,0:07:29.10,Default,,0,0,0,,That's kind of unexpected of you\Nto have something cute like that.
+Dialogue: 0,0:07:29.47,0:07:30.24,Default,,0,0,0,,Huh?
+Dialogue: 0,0:07:34.35,0:07:37.66,Default,,0,0,0,,This is the one I gave you, right?
+Dialogue: 0,0:07:37.66,0:07:40.20,Default,,0,0,0,,You're pretty diligent\Nabout keeping things like that.
+Dialogue: 0,0:07:51.88,0:07:55.32,Default,,0,0,0,,Should I stay up until midnight?
+Dialogue: 0,0:07:56.64,0:07:59.28,Default,,0,0,0,,What if she calls me
+Dialogue: 0,0:07:59.28,0:08:01.63,Default,,0,0,0,,and I don't pick up?
+Dialogue: 0,0:08:04.14,0:08:08.83,Default,,0,0,0,,No, I might just be overthinking things again.
+Dialogue: 0,0:08:27.25,0:08:28.32,Default,,0,0,0,,Hello...
+Dialogue: 0,0:08:28.32,0:08:31.07,Default,,0,0,0,,Oh? I'm glad you're awake.
+Dialogue: 0,0:08:31.07,0:08:33.70,Default,,0,0,0,,Or did the notification wake you up?
+Dialogue: 0,0:08:33.70,0:08:34.80,Default,,0,0,0,,I was awake.
+Dialogue: 0,0:08:34.80,0:08:37.28,Default,,0,0,0,,No, you sound half-asleep.
+Dialogue: 0,0:08:37.28,0:08:40.96,Default,,0,0,0,,Sorry, I'll hang up right after I tell you\Nwhat I want to say, so just wait a second.
+Dialogue: 0,0:08:43.61,0:08:44.37,Default,,0,0,0,,Ah!
+Dialogue: 0,0:08:45.20,0:08:48.34,Default,,0,0,0,,Happy birthday, Tani-kun.
+Dialogue: 0,0:08:48.67,0:08:53.55,Default,,0,0,0,,I wanted to do something a little\Nmore involved and surprise you...
+Dialogue: 0,0:08:53.55,0:08:58.12,Default,,0,0,0,,But I just wanted to be the very first one\Nto wish you a happy birthday.
+Dialogue: 0,0:09:00.51,0:09:01.75,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:09:03.86,0:09:05.76,Default,,0,0,0,,Sorry for waking you up.
+Dialogue: 0,0:09:05.76,0:09:06.81,Default,,0,0,0,,I wasn't asleep...
+Dialogue: 0,0:09:06.81,0:09:08.36,Default,,0,0,0,,I know you're lying.
+Dialogue: 0,0:09:08.36,0:09:10.29,Default,,0,0,0,,But I'm not...
+Dialogue: 0,0:09:10.99,0:09:12.64,Default,,0,0,0,,He sounds so sleepy.
+Dialogue: 0,0:09:13.26,0:09:16.12,Default,,0,0,0,,Okay, good night.\NSee you tomorrow.
+Dialogue: 0,0:09:22.57,0:09:24.54,Default,,0,0,0,,I love you.
+Dialogue: 0,0:09:24.95,0:09:26.20,Default,,0,0,0,,Just kidding.
+Dialogue: 0,0:09:29.52,0:09:30.61,Default,,0,0,0,,I love you too.
+Dialogue: 0,0:09:43.92,0:09:45.65,Default,,0,0,0,,Good morning, Tani-kun!
+Dialogue: 0,0:09:45.65,0:09:48.42,Default,,0,0,0,,Happy birthday!
+Dialogue: 0,0:09:49.32,0:09:51.57,Default,,0,0,0,,Huh? It's your birthday today, Tani?
+Dialogue: 0,0:09:51.57,0:09:52.70,Default,,0,0,0,,Happy birthday.
+Dialogue: 0,0:09:52.70,0:09:54.89,Default,,0,0,0,,Happy birthday!\NDo you want a sticker?
+Dialogue: 0,0:09:54.89,0:09:56.12,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:09:57.11,0:09:58.87,Default,,0,0,0,,Here, gummies for you.
+Dialogue: 0,0:09:58.87,0:10:01.12,Default,,0,0,0,,Gummies? Thank you.
+Dialogue: 0,0:10:02.55,0:10:03.48,Default,,0,0,0,,Tani.
+Dialogue: 0,0:10:09.91,0:10:11.05,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:10:11.42,0:10:13.07,Default,,0,0,0,,See ya, I gotta go to work.
+Dialogue: 0,0:10:13.07,0:10:14.77,Default,,0,0,0,,He's hiding his embarrassment.
+Dialogue: 0,0:10:14.77,0:10:16.39,Default,,0,0,0,,That's so like Taira.
+Dialogue: 0,0:10:16.39,0:10:18.67,Default,,0,0,0,,Tani, I heard it's your birthday today.
+Dialogue: 0,0:10:18.67,0:10:20.72,Default,,0,0,0,,So, how old are you now?
+Dialogue: 0,0:10:20.72,0:10:22.23,Default,,0,0,0,,We're the same age.
+Dialogue: 0,0:10:22.23,0:10:24.68,Default,,0,0,0,,Come to think of it...
+Dialogue: 0,0:10:28.60,0:10:31.00,Default,,0,0,0,,Look! Taira's starting his shift!
+Dialogue: 0,0:10:32.71,0:10:34.11,Default,,0,0,0,,You two...
+Dialogue: 0,0:10:34.11,0:10:37.00,Default,,0,0,0,,Don't bother coming here\Nfor Tani's birthday.
+Dialogue: 0,0:10:38.15,0:10:41.12,Default,,0,0,0,,But his birthday isn't over yet.
+Dialogue: 0,0:10:47.98,0:10:49.65,Default,,0,0,0,,You wanna buy one too?
+Dialogue: 0,0:10:51.04,0:10:52.42,Default,,0,0,0,,Thank you for your patronage.
+Dialogue: 0,0:10:53.12,0:10:54.86,Default,,0,0,0,,Happy belated birthday.
+Dialogue: 0,0:10:55.43,0:10:56.35,Default,,0,0,0,,Huh?
+Dialogue: 0,0:10:56.35,0:10:59.86,Default,,0,0,0,,I didn't realize your birthday\Nhad already passed.
+Dialogue: 0,0:10:59.86,0:11:02.14,Default,,0,0,0,,I feel bad that I'm the only one\Nwho got a present.
+Dialogue: 0,0:11:03.50,0:11:05.77,Default,,0,0,0,,We just heard from Azu.
+Dialogue: 0,0:11:05.77,0:11:08.65,Default,,0,0,0,,Geez, you're being so cold.
+Dialogue: 0,0:11:08.65,0:11:10.26,Default,,0,0,0,,- Happy belated birthday!\N- Here's your present.
+Dialogue: 0,0:11:12.62,0:11:16.35,Default,,0,0,0,,Alright, let's go to today's\Nmain event, Tani-kun!
+Dialogue: 0,0:11:16.35,0:11:17.59,Default,,0,0,0,,Am I just the opening act?
+Dialogue: 0,0:11:17.59,0:11:19.48,Default,,0,0,0,,Happy belated birthday!
+Dialogue: 0,0:11:27.15,0:11:28.17,Default,,0,0,0,,Huh?
+Dialogue: 0,0:11:28.50,0:11:31.84,Default,,0,0,0,,Did something good happen to you, Taira-kun?
+Dialogue: 0,0:11:31.84,0:11:33.83,Default,,0,0,0,,N-No, it's nothing.
+Dialogue: 0,0:11:39.25,0:11:42.75,Default,,0,0,0,,Ta-daa! A lighter and a candle!
+Dialogue: 0,0:11:42.75,0:11:44.26,Default,,0,0,0,,You're so well-prepared.
+Dialogue: 0,0:11:47.33,0:11:50.19,Default,,0,0,0,,Whoops...
+Dialogue: 0,0:11:51.37,0:11:54.00,Default,,0,0,0,,This might be a bit much.
+Dialogue: 0,0:11:56.70,0:11:59.29,Default,,0,0,0,,Now, let's light it.
+Dialogue: 0,0:12:01.61,0:12:02.90,Default,,0,0,0,,Somehow...
+Dialogue: 0,0:12:06.67,0:12:07.71,Default,,0,0,0,,Tani-kun.
+Dialogue: 0,0:12:08.48,0:12:10.39,Default,,0,0,0,,Here's to a good 17th year.
+Dialogue: 0,0:12:11.23,0:12:12.39,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:12:13.34,0:12:14.94,Default,,0,0,0,,...I feel really happy.
+Dialogue: 0,0:12:25.73,0:12:28.04,Default,,0,0,0,,It's so yummy!
+Dialogue: 0,0:12:29.15,0:12:31.07,Default,,0,0,0,,Wanna swap bites?
+Dialogue: 0,0:12:31.07,0:12:32.23,Default,,0,0,0,,Sure.
+Dialogue: 0,0:12:41.66,0:12:44.74,Default,,0,0,0,,And now, here's your birthday present.
+Dialogue: 0,0:12:45.41,0:12:46.49,Default,,0,0,0,,A scarf.
+Dialogue: 0,0:12:47.12,0:12:49.35,Default,,0,0,0,,It's still a little bit early, but...
+Dialogue: 0,0:12:50.00,0:12:52.63,Default,,0,0,0,,If it's something he can\Nonly wear in casual clothes,
+Dialogue: 0,0:12:52.63,0:12:54.64,Default,,0,0,0,,there would be fewer chances to see it.
+Dialogue: 0,0:12:55.14,0:12:58.06,Default,,0,0,0,,Seeing you wear it will...
+Dialogue: 0,0:12:58.06,0:12:59.36,Default,,0,0,0,,...make me really happy!
+Dialogue: 0,0:13:05.00,0:13:06.30,Default,,0,0,0,,Suzuki-san.
+Dialogue: 0,0:13:06.30,0:13:07.07,Default,,0,0,0,,Huh?
+Dialogue: 0,0:13:13.41,0:13:16.08,Default,,0,0,0,,What? Is this...?
+Dialogue: 0,0:13:17.36,0:13:19.22,Default,,0,0,0,,Are we gonna kiss now?!
+Dialogue: 0,0:13:22.75,0:13:23.87,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:13:24.81,0:13:26.42,Default,,0,0,0,,I'm really happy.
+Dialogue: 0,0:13:46.68,0:13:50.12,Default,,0,0,0,,But it's not cold enough\Nto wear it yet.
+Dialogue: 0,0:13:50.12,0:13:51.57,Default,,0,0,0,,I just want to wear it.
+Dialogue: 0,0:13:52.69,0:13:56.92,Default,,0,0,0,,This weekend, let's go wherever you want\Nto go and do whatever you want to do.
+Dialogue: 0,0:13:56.92,0:13:58.13,Default,,0,0,0,,What I want to do?
+Dialogue: 0,0:13:58.13,0:14:01.20,Default,,0,0,0,,We always go wherever I want, after all.
+Dialogue: 0,0:14:01.74,0:14:04.18,Default,,0,0,0,,Okay. I'll think about it.
+Dialogue: 0,0:14:04.18,0:14:06.66,Default,,0,0,0,,Yaay! I can't wait!
+Dialogue: 0,0:14:23.97,0:14:27.97,Default,,0,0,0,,Let's go wherever you want to go\Nand do whatever you want to do.
+Dialogue: 0,0:14:28.91,0:14:30.47,Default,,0,0,0,,What should I do?
+Dialogue: 0,0:14:30.47,0:14:33.61,Default,,0,0,0,,The more I really think about it...
+Dialogue: 0,0:14:34.23,0:14:36.72,Default Above,,0,0,0,,Honestly, I don't actually\Ncare about where to go.
+Dialogue: 0,0:14:39.05,0:14:42.11,Default,,0,0,0,,Should I just tell her that?
+Dialogue: 0,0:14:42.92,0:14:43.99,Default,,0,0,0,,No...
+Dialogue: 0,0:14:43.99,0:14:44.99,Default,,0,0,0,,Do you want to go eat too?
+Dialogue: 0,0:14:44.99,0:14:46.37,Default,,0,0,0,,I'll come up with the perfect plan\Nto show you around!
+Dialogue: 0,0:14:46.37,0:14:48.49,Default,,0,0,0,,I have one more selfish little request to make.
+Dialogue: 0,0:14:49.06,0:14:52.89,Default,,0,0,0,,Could it be that I'm being too passive?
+Dialogue: 0,0:15:02.45,0:15:03.55,Default,,0,0,0,,The!
+Dialogue: 0,0:15:03.55,0:15:04.65,Default,,0,0,0,,Mu!
+Dialogue: 0,0:15:05.05,0:15:06.25,Default,,0,0,0,,Seum!
+Dialogue: 0,0:15:07.05,0:15:09.99,Default,,0,0,0,,I haven't been here since\Nelementary school!
+Dialogue: 0,0:15:09.99,0:15:11.67,Default,,0,0,0,,Do you come here much?
+Dialogue: 0,0:15:11.67,0:15:14.58,Default,,0,0,0,,No. I just remembered\Nliking it when I was little.
+Dialogue: 0,0:15:14.58,0:15:16.56,Default,,0,0,0,,Oh, yeah, I can see that.
+Dialogue: 0,0:15:17.63,0:15:19.57,Default,,0,0,0,,At least, that's part of it...
+Dialogue: 0,0:15:21.23,0:15:24.00,Default,,0,0,0,,The movies out right now aren't that good.
+Dialogue: 0,0:15:24.00,0:15:26.07,Default,,0,0,0,,We went there already.
+Dialogue: 0,0:15:26.98,0:15:28.74,Default,,0,0,0,,It's a bit too short.
+Dialogue: 0,0:15:33.47,0:15:37.21,Default,,0,0,0,,After spending a lot of time thinking about it,\Nhe finally arrived at this answer!
+Dialogue: 0,0:15:37.89,0:15:40.00,Default,,0,0,0,,Want to go to see the special exhibition?
+Dialogue: 0,0:15:40.00,0:15:41.45,Default,,0,0,0,,Sure, let's go!
+Dialogue: 0,0:15:41.45,0:15:43.21,Default,,0,0,0,,It seems very popular after all.
+Dialogue: 0,0:15:44.85,0:15:46.19,Default,,0,0,0,,Huh?
+Dialogue: 0,0:15:49.01,0:15:52.16,Default,,0,0,0,,I can't see anything.
+Dialogue: 0,0:15:54.74,0:15:57.98,Default,,0,0,0,,Huh? Tani-kun, where are you?!
+Dialogue: 0,0:15:57.98,0:16:00.21,Default,,0,0,0,,Suzuki-san, over here!
+Dialogue: 0,0:16:00.21,0:16:01.27,Default,,0,0,0,,What?
+Dialogue: 0,0:16:12.08,0:16:15.53,Default,,0,0,0,,All I could see was\Nthe back of people's heads.
+Dialogue: 0,0:16:23.36,0:16:24.34,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:16:24.85,0:16:28.01,Default,,0,0,0,,Huh? Why are you apologizing?
+Dialogue: 0,0:16:30.08,0:16:32.51,Default,,0,0,0,,We've still got the regular\Nexhibits to check out!
+Dialogue: 0,0:16:32.51,0:16:35.25,Default,,0,0,0,,Alright! Let's go see everything!
+Dialogue: 0,0:16:40.79,0:16:42.88,Default,,0,0,0,,It's so much easier to see stuff.
+Dialogue: 0,0:16:42.88,0:16:44.68,Default,,0,0,0,,This room is so big too.
+Dialogue: 0,0:16:48.41,0:16:50.14,Default,,0,0,0,,Is one of these Emil's?
+Dialogue: 0,0:16:50.14,0:16:51.26,Default,,0,0,0,,No.
+Dialogue: 0,0:16:52.22,0:16:54.30,Default,,0,0,0,,So cute!
+Dialogue: 0,0:16:55.43,0:16:57.94,Default,,0,0,0,,Its legs are so cute!
+Dialogue: 0,0:17:05.67,0:17:08.36,Default,,0,0,0,,This museum has so much to see!
+Dialogue: 0,0:17:15.34,0:17:17.06,Default,,0,0,0,,It's already dark outside.
+Dialogue: 0,0:17:17.41,0:17:18.83,Default,,0,0,0,,There are so many things.
+Dialogue: 0,0:17:18.83,0:17:23.31,Default,,0,0,0,,We couldn't see everything,\Nand the museum was amazing.
+Dialogue: 0,0:17:23.81,0:17:26.32,Default,,0,0,0,,That was so fun!
+Dialogue: 0,0:17:29.03,0:17:32.51,Default,,0,0,0,,I'm so hungry. Let's grab something\Nbefore we go home.
+Dialogue: 0,0:17:33.04,0:17:36.57,Default,,0,0,0,,There's a pretty good restaurant nearby.\NLet's go there.
+Dialogue: 0,0:17:36.57,0:17:40.33,Default,,0,0,0,,Huh? You did the research for me! Thanks!
+Dialogue: 0,0:17:42.33,0:17:43.38,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:17:43.38,0:17:45.30,Default,,0,0,0,,Well, it can't be helped.
+Dialogue: 0,0:17:45.30,0:17:47.86,Default,,0,0,0,,There's another place over that way.
+Dialogue: 0,0:17:47.86,0:17:50.72,Default,,0,0,0,,What? You really researched this!
+Dialogue: 0,0:17:53.72,0:17:57.51,Default,,0,0,0,,If it's ramen or something,\Nthe turnover is pretty fast.
+Dialogue: 0,0:17:57.51,0:17:59.73,Default,,0,0,0,,What do you want to do?\NShould we wait in line?
+Dialogue: 0,0:18:01.88,0:18:03.15,Default,,0,0,0,,Let's keep looking.
+Dialogue: 0,0:18:03.15,0:18:04.21,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:18:04.64,0:18:07.23,Default,,0,0,0,,I think that's outside our budget.
+Dialogue: 0,0:18:07.23,0:18:10.24,Default,,0,0,0,,I wanna go there when we're older.
+Dialogue: 0,0:18:10.73,0:18:13.24,Default,,0,0,0,,Look! Cheap eats!
+Dialogue: 0,0:18:16.61,0:18:19.30,Default,,0,0,0,,It's cold now that the sun's set.
+Dialogue: 0,0:18:21.96,0:18:23.75,Default,,0,0,0,,It's so warm.
+Dialogue: 0,0:18:24.18,0:18:29.37,Default,,0,0,0,,It feels like none of my ideas\Nreally worked out...
+Dialogue: 0,0:18:29.78,0:18:32.53,Default,,0,0,0,,Have I been relying on her too much?
+Dialogue: 0,0:18:33.62,0:18:36.26,Default,,0,0,0,,Suzuki-san, aren't you tired\Nfrom all the walking?
+Dialogue: 0,0:18:36.26,0:18:37.68,Default,,0,0,0,,So tired!
+Dialogue: 0,0:18:37.68,0:18:41.39,Default,,0,0,0,,But all that walking just makes\Nthe food taste better!
+Dialogue: 0,0:18:42.30,0:18:45.92,Default,,0,0,0,,It's unfortunate we couldn't try\Nthat place you looked up,
+Dialogue: 0,0:18:46.48,0:18:49.40,Default,,0,0,0,,but this is still super awesome!
+Dialogue: 0,0:18:50.21,0:18:53.15,Default,,0,0,0,,We always do whatever I want.
+Dialogue: 0,0:18:53.15,0:18:57.03,Default,,0,0,0,,So I wanted to make sure we did\Nsomething you wanted to do today.
+Dialogue: 0,0:18:57.03,0:19:00.08,Default,,0,0,0,,But I ended up having fun today.
+Dialogue: 0,0:19:03.84,0:19:04.92,Default,,0,0,0,,I...
+Dialogue: 0,0:19:05.47,0:19:08.23,Default,,0,0,0,,...like it most when you're having fun.
+Dialogue: 0,0:19:10.04,0:19:13.84,Default,,0,0,0,,Where we go, what we do...
+Dialogue: 0,0:19:13.84,0:19:16.80,Default,,0,0,0,,That stuff doesn't really matter to me.
+Dialogue: 0,0:19:17.89,0:19:20.83,Default,,0,0,0,,I just enjoy spending time with you.
+Dialogue: 0,0:19:23.84,0:19:24.68,Default,,0,0,0,,I...
+Dialogue: 0,0:19:24.68,0:19:26.98,Default,,0,0,0,,I get it!
+Dialogue: 0,0:19:26.98,0:19:27.86,Default,,0,0,0,,Huh?
+Dialogue: 0,0:19:27.86,0:19:29.94,Default,,0,0,0,,Me too!
+Dialogue: 0,0:19:30.89,0:19:35.20,Default,,0,0,0,,I talk a lot about what I want to do\Nand where I want to go...
+Dialogue: 0,0:19:35.20,0:19:39.70,Default,,0,0,0,,But it's all "I wanna go\Nwith Tani-kun" in the end!
+Dialogue: 0,0:19:39.70,0:19:41.26,Default,,0,0,0,,We're the same!
+Dialogue: 0,0:19:42.85,0:19:45.33,Default,,0,0,0,,Uh...Am I wrong?
+Dialogue: 0,0:19:47.43,0:19:49.71,Default,,0,0,0,,I feel the same way.
+Dialogue: 0,0:19:50.08,0:19:52.95,Default,,0,0,0,,Suzuki-san, thank you so much for everything.
+Dialogue: 0,0:19:52.95,0:19:56.51,Default,,0,0,0,,Huh? What's with the sudden thanks?
+Dialogue: 0,0:19:57.79,0:20:00.41,Default,,0,0,0,,What? That's what you were worried about?
+Dialogue: 0,0:20:00.41,0:20:03.62,Default,,0,0,0,,I just wish I could have\Nguided you around better.
+Dialogue: 0,0:20:03.62,0:20:05.76,Default,,0,0,0,,You don't need to worry about that.
+Dialogue: 0,0:20:05.76,0:20:08.08,Default,,0,0,0,,But I'm glad to hear you say that.
+Dialogue: 0,0:20:08.90,0:20:15.24,Default,,0,0,0,,Honestly, I was treating today as\Na continuation of Tani-kun's birthday bash!
+Dialogue: 0,0:20:15.24,0:20:17.63,Default,,0,0,0,,But I guess I ended up\Nwearing you out instead.
+Dialogue: 0,0:20:17.63,0:20:19.74,Default,,0,0,0,,Birthday bash...?
+Dialogue: 0,0:20:20.49,0:20:24.13,Default,,0,0,0,,No, I was just spinning\Nmy wheels on my own.
+Dialogue: 0,0:20:24.13,0:20:27.14,Default,,0,0,0,,Besides, the museum was fun.
+Dialogue: 0,0:20:27.14,0:20:31.41,Default,,0,0,0,,Right? I want to visit\Nthe art museum too next time!
+Dialogue: 0,0:20:31.41,0:20:33.00,Default,,0,0,0,,Yeah, let's.
+Dialogue: 0,0:20:33.41,0:20:36.09,Default,,0,0,0,,- I love looking at colorful pictures!\N- I'm a bit into Western art history.
+Dialogue: 0,0:20:40.22,0:20:44.36,Default,,0,0,0,,I might be a little lacking\Nin intellectual curiosity.
+Dialogue: 0,0:20:44.36,0:20:48.36,Default,,0,0,0,,No, it's just that I don't really\Nhave an artistic sense.
+Dialogue: 0,0:20:56.82,0:20:58.90,Default,,0,0,0,,See you at school.
+Dialogue: 0,0:21:32.78,0:21:33.98,Default,,0,0,0,,Good night.
+Dialogue: 0,0:21:55.98,0:21:57.29,Default,,0,0,0,,Good night!
+Dialogue: 0,0:22:14.62,0:22:16.42,Default,,0,0,0,,I'm home!
+Dialogue: 0,0:22:16.42,0:22:18.74,Default,,0,0,0,,Oh, my. Someone's just having\Na good time today.

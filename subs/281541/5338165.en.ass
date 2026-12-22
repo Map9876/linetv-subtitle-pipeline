@@ -1,0 +1,335 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:31.23,0:01:36.99,tanda-5,signs,0,0,0,,{\bord0\fs100\shad0\move(960,250,960,262)\c&HFCFCFC&}Daemons of the Shadow Realm
+Dialogue: 0,0:01:38.03,0:01:42.49,tanda-5,signs,0,0,0,,{\fad(800,900)\fs80\bord2.5\shad\pos(960,890)\b1}16 years later
+Dialogue: 0,0:02:40.68,0:02:43.18,tanda-5,signs,0,0,0,,{\bord0\fs70\shad0\c&H253EBC&\b1\pos(1181.333,75)}Episode 1
+Dialogue: 0,0:02:41.43,0:02:43.18,tanda-5,signs,0,0,0,,{\bord0\fs100\shad0\c&H253EBC&\b0\b1\pos(960,910)}Asa and Yuru
+Comment: 0,0:02:40.73,0:02:43.23,5-normal,,0,0,0,,{\fs85\bord0\fad(200,0)\c&H3149B6&\pos(929.333,98.666)}Episode 1
+Comment: 0,0:02:40.73,0:02:43.23,5-normal,,0,0,0,,{\fs90\bord0\b1\fad(200,0)\c&H2930BD&\pos(873.333,173.999)}Asa and Yuru
+Dialogue: 0,0:14:37.68,0:14:38.98,tanda-5,signs,0,0,0,,{\bord0\fs100\shad0\c&HE8E9E6&\pos(960,208)}Daemons of the Shadow Realm
+Dialogue: 0,0:23:31.59,0:23:32.97,tanda-5,signs,0,0,0,,{\bord0\fs90\shad0\c&H233CAB&\b1\pos(960,248)}Next Episode Preview
+Dialogue: 0,0:23:41.98,0:23:44.98,tanda-5,signs,0,0,0,,{\bord0\fs70\shad0\c&HDEDBF5&\b1\pos(1181.333,75)}Episode 2
+Dialogue: 0,0:23:41.98,0:23:44.98,tanda-5,signs,0,0,0,,{\bord0\shad0\c&HDEDBF5&\b0\b1\fs100\pos(960,799)}Right and Left
+Comment: 0,0:23:42.00,0:23:45.00,5-normal,,0,0,0,,{\fs85\bord0\c&HFFFFFF&\pos(923.333,210.666)}Episode 2
+Comment: 0,0:23:42.00,0:23:45.00,5-normal,,0,0,0,,{\fs90\bord0\b1\c&HFFFFFF&\pos(855.333,287.999)}Right and Left
+Dialogue: 0,0:00:31.45,0:00:33.45,dialogue,,0,0,0,,There's another child in her belly.
+Dialogue: 0,0:00:33.45,0:00:35.65,dialogue,,0,0,0,,I knew it, she's having twins.
+Dialogue: 0,0:00:37.44,0:00:39.45,dialogue,,0,0,0,,It's almost dawn.
+Dialogue: 0,0:00:39.45,0:00:41.96,dialogue,,0,0,0,,Don't give birth yet!
+Dialogue: 0,0:00:42.30,0:00:45.30,dialogue,,0,0,0,,Granny!\NDon't ask for the impossible.
+Dialogue: 0,0:00:45.30,0:00:46.47,dialogue,,0,0,0,,But she has to!
+Dialogue: 0,0:00:47.44,0:00:50.00,dialogue,,0,0,0,,Even if it's impossible, just do it.
+Dialogue: 0,0:00:50.67,0:00:56.98,dialogue,,0,0,0,,Because these children will be\Nthe ones who command the daemons!
+Dialogue: 0,0:01:23.07,0:01:26.88,dialogue,,0,0,0,,The children who sunder day and night\Nhave been born.
+Dialogue: 0,0:02:37.34,0:02:39.69,dialogue,,0,0,0,,What a beautiful dragon's fart.
+Dialogue: 0,0:03:02.55,0:03:03.47,dialogue,,0,0,0,,Oi! Yuru!
+Dialogue: 0,0:03:03.79,0:03:06.93,dialogue,,0,0,0,,Have ya gone huntin' alone again?
+Dialogue: 0,0:03:06.93,0:03:09.72,dialogue,,0,0,0,,Yo, Danji. I'm back.
+Dialogue: 0,0:03:09.72,0:03:12.26,dialogue,,0,0,0,,Why didn't ya tell me?
+Dialogue: 0,0:03:12.26,0:03:13.18,dialogue,,0,0,0,,My bad.
+Dialogue: 0,0:03:13.48,0:03:16.10,dialogue,,0,0,0,,What if somethin' happens to ya\Nall alone in the mountains?
+Dialogue: 0,0:03:16.65,0:03:18.33,dialogue,,0,0,0,,You can't call for help, ya know?
+Dialogue: 0,0:03:18.33,0:03:19.85,dialogue,,0,0,0,,It's fine.
+Dialogue: 0,0:03:20.17,0:03:22.11,dialogue,,0,0,0,,The Divine Guardians Right and Left\Nwill protect me.
+Dialogue: 0,0:03:25.41,0:03:26.57,dialogue,,0,0,0,,Wow!
+Dialogue: 0,0:03:26.57,0:03:29.58,dialogue,,0,0,0,,Ya caught a pheasant!\NWasn't that difficult?
+Dialogue: 0,0:03:29.58,0:03:30.78,dialogue,,0,0,0,,It was easy.
+Dialogue: 0,0:03:30.78,0:03:32.77,dialogue,,0,0,0,,Let's have a grilled bird!
+Dialogue: 0,0:03:32.77,0:03:33.58,dialogue,,0,0,0,,No, a hot pot.
+Dialogue: 0,0:03:33.58,0:03:35.68,dialogue,,0,0,0,,It tastes and smells better\Nwhen it's grilled.
+Dialogue: 0,0:03:35.68,0:03:37.48,dialogue,,0,0,0,,Hot pot is more satisfying.
+Dialogue: 0,0:03:37.48,0:03:38.52,dialogue,,0,0,0,,Yer wrong!
+Dialogue: 0,0:03:40.37,0:03:42.17,dialogue,,0,0,0,,Oh, Yuru!\NWelcome back.
+Dialogue: 0,0:03:42.52,0:03:43.45,dialogue,,0,0,0,,I'm back.
+Dialogue: 0,0:03:43.45,0:03:45.28,dialogue,,0,0,0,,The weather looks like\Nit's going to get bad.
+Dialogue: 0,0:03:45.91,0:03:48.18,dialogue,,0,0,0,,Will we finally get some rain?
+Dialogue: 0,0:03:48.71,0:03:50.32,dialogue,,0,0,0,,I'll come help later.
+Dialogue: 0,0:03:50.32,0:03:51.93,dialogue,,0,0,0,,Yeah! Thanks!
+Dialogue: 0,0:04:08.27,0:04:10.57,dialogue,,0,0,0,,Granny Yamaha, I'm back.
+Dialogue: 0,0:04:10.57,0:04:12.63,dialogue,,0,0,0,,Welcome back, Yuru.
+Dialogue: 0,0:04:12.63,0:04:14.83,dialogue,,0,0,0,,Danji, perfect timing.
+Dialogue: 0,0:04:14.83,0:04:16.70,dialogue,,0,0,0,,Oh no, it's Ma!
+Dialogue: 0,0:04:16.70,0:04:18.51,dialogue,,0,0,0,,Come 'ere and help me!
+Dialogue: 0,0:04:18.51,0:04:20.12,dialogue,,0,0,0,,Bye!
+Dialogue: 0,0:04:20.12,0:04:21.12,dialogue,,0,0,0,,Hey!
+Dialogue: 0,0:04:21.12,0:04:24.14,dialogue,,0,0,0,,Learn to be a hard worker like Yuru!
+Dialogue: 0,0:04:24.14,0:04:25.67,dialogue,,0,0,0,,Is Asa well?
+Dialogue: 0,0:04:25.67,0:04:29.66,dialogue,,0,0,0,,She's doing her duty properly\Nas always.
+Dialogue: 0,0:04:45.59,0:04:46.64,dialogue,,0,0,0,,Asa.
+Dialogue: 0,0:04:48.25,0:04:49.26,dialogue,,0,0,0,,How are you?
+Dialogue: 0,0:04:51.51,0:04:52.74,dialogue,,0,0,0,,Welcome back.
+Dialogue: 0,0:04:53.53,0:04:54.99,dialogue,,0,0,0,,Brother.
+Dialogue: 0,0:04:58.65,0:05:00.50,dialogue,,0,0,0,,I caught a pheasant today.
+Dialogue: 0,0:05:00.50,0:05:02.68,dialogue,,0,0,0,,You're amazing, Brother!
+Dialogue: 0,0:05:02.68,0:05:04.65,dialogue,,0,0,0,,Not really.
+Dialogue: 0,0:05:04.65,0:05:07.81,dialogue,,0,0,0,,I wanted to catch a boar or a deer.
+Dialogue: 0,0:05:07.81,0:05:10.83,dialogue,,0,0,0,,There hasn't been much rain this year,\Nso I'm worried about the harvest.
+Dialogue: 0,0:05:11.58,0:05:14.66,dialogue,,0,0,0,,There might be less food this winter.
+Dialogue: 0,0:05:14.66,0:05:18.95,dialogue,,0,0,0,,I have to hunt more\Nand make dried or salted meat.
+Dialogue: 0,0:05:19.39,0:05:24.90,dialogue,,0,0,0,,Will the adults of the village leave for\Nthe outside world to find work?
+Dialogue: 0,0:05:25.25,0:05:26.68,dialogue,,0,0,0,,Maybe.
+Dialogue: 0,0:05:27.91,0:05:29.82,dialogue,,0,0,0,,Will you go, too?
+Dialogue: 0,0:05:29.82,0:05:31.49,dialogue,,0,0,0,,I won't!
+Dialogue: 0,0:05:31.49,0:05:34.53,dialogue,,0,0,0,,Why do you think\NI trained myself to hunt?
+Dialogue: 0,0:05:35.25,0:05:38.15,dialogue,,0,0,0,,If I become indispensable to\Nthe village for hunting,
+Dialogue: 0,0:05:38.15,0:05:41.03,dialogue,,0,0,0,,I won't need to leave.
+Dialogue: 0,0:05:41.03,0:05:46.04,dialogue,,0,0,0,,You won't leave like\NMother and Father did?
+Dialogue: 0,0:05:46.36,0:05:48.36,dialogue,,0,0,0,,Don't worry, Asa.
+Dialogue: 0,0:05:48.36,0:05:50.98,dialogue,,0,0,0,,I'll never leave this village.
+Dialogue: 0,0:05:50.98,0:05:54.77,dialogue,,0,0,0,,As long as you're here,\NI'll always be with you.
+Dialogue: 0,0:05:54.77,0:05:56.26,dialogue,,0,0,0,,I'll protect you.
+Dialogue: 0,0:05:59.52,0:06:00.72,dialogue,,0,0,0,,Yeah!
+Dialogue: 0,0:06:02.39,0:06:03.48,dialogue,,0,0,0,,Yuru!
+Dialogue: 0,0:06:04.77,0:06:05.48,dialogue,,0,0,0,,Yes?
+Dialogue: 0,0:06:07.06,0:06:09.23,dialogue,,0,0,0,,Dera is here.
+Dialogue: 0,0:06:10.07,0:06:12.14,dialogue,,0,0,0,,It's good steel.
+Dialogue: 0,0:06:12.89,0:06:15.48,dialogue,,0,0,0,,Here, from the folks who\Nwent to the outside world.
+Dialogue: 0,0:06:15.48,0:06:17.63,dialogue,,0,0,0,,Thanks for always.
+Dialogue: 0,0:06:17.63,0:06:19.24,dialogue,,0,0,0,,How is it out there?
+Dialogue: 0,0:06:19.24,0:06:21.70,dialogue,,0,0,0,,The economy's pretty bad.
+Dialogue: 0,0:06:21.70,0:06:23.94,dialogue,,0,0,0,,There's a pandemic as well.
+Dialogue: 0,0:06:23.94,0:06:27.13,dialogue,,0,0,0,,Which is why, today, I want\Nto trade with some herbs.
+Dialogue: 0,0:06:27.44,0:06:29.13,dialogue,,0,0,0,,I'll trade this for salt.
+Dialogue: 0,0:06:29.13,0:06:31.67,dialogue,,0,0,0,,Do you have some vegetable seeds\Nthat can grow in drought?
+Dialogue: 0,0:06:32.09,0:06:33.56,dialogue,,0,0,0,,Here you go.
+Dialogue: 0,0:06:33.56,0:06:36.45,dialogue,,0,0,0,,My daughter will soon be seven.
+Dialogue: 0,0:06:36.45,0:06:37.70,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:06:37.70,0:06:40.15,dialogue,,0,0,0,,Then, I'll bring a witch doctor\Nnext time.
+Dialogue: 0,0:06:41.64,0:06:44.65,dialogue,,0,0,0,,I got some bad headaches lately.
+Dialogue: 0,0:06:44.65,0:06:46.40,dialogue,,0,0,0,,The usual painkillers, right?
+Dialogue: 0,0:06:46.73,0:06:48.12,dialogue,,0,0,0,,Stomach medicine, please.
+Dialogue: 0,0:06:48.12,0:06:49.80,dialogue,,0,0,0,,Sure!
+Dialogue: 0,0:06:49.80,0:06:50.65,dialogue,,0,0,0,,Dera.
+Dialogue: 0,0:06:50.65,0:06:53.50,dialogue,,0,0,0,,Oh, Yuru! How are you?
+Dialogue: 0,0:06:53.50,0:06:55.11,dialogue,,0,0,0,,Anything you want?
+Dialogue: 0,0:06:56.09,0:06:57.41,dialogue,,0,0,0,,Not really...
+Dialogue: 0,0:06:58.47,0:07:02.02,dialogue,,0,0,0,,"I don't want anything.\NAny souvenirs for Asa?"
+Dialogue: 0,0:07:02.02,0:07:02.79,dialogue,,0,0,0,,Right?
+Dialogue: 0,0:07:05.53,0:07:06.70,dialogue,,0,0,0,,Thanks.
+Dialogue: 0,0:07:07.20,0:07:10.58,dialogue,,0,0,0,,What?! Pheasant feathers?\NThat's great!
+Dialogue: 0,0:07:10.58,0:07:12.30,dialogue,,0,0,0,,I can sell it for a good price.
+Dialogue: 0,0:07:16.11,0:07:17.72,dialogue,,0,0,0,,How lucky.
+Dialogue: 0,0:07:18.06,0:07:21.11,dialogue,,0,0,0,,I wanna leave this village too.
+Dialogue: 0,0:07:21.11,0:07:23.43,dialogue,,0,0,0,,Is the world out there really great?
+Dialogue: 0,0:07:24.07,0:07:28.18,dialogue,,0,0,0,,The folks who left rarely return.
+Dialogue: 0,0:07:28.73,0:07:31.40,dialogue,,0,0,0,,The outside world must be\Na pretty good place.
+Dialogue: 0,0:07:31.40,0:07:33.28,dialogue,,0,0,0,,Really?
+Dialogue: 0,0:07:33.81,0:07:36.82,dialogue,,0,0,0,,I wouldn't mind living here\Nmy whole life.
+Dialogue: 0,0:07:37.27,0:07:39.38,dialogue,,0,0,0,,Yeah, right.
+Dialogue: 0,0:07:39.38,0:07:42.66,dialogue,,0,0,0,,Ya have a cute younger sister.
+Dialogue: 0,0:07:43.27,0:07:46.22,dialogue,,0,0,0,,Why don't ya leave with yer sister?
+Dialogue: 0,0:07:46.22,0:07:48.74,dialogue,,0,0,0,,If yer worried, I'll come with ya.
+Dialogue: 0,0:07:48.74,0:07:52.42,dialogue,,0,0,0,,Being with you will sully Asa.
+Dialogue: 0,0:07:52.42,0:07:53.76,dialogue,,0,0,0,,What did ya say?!
+Dialogue: 0,0:07:54.28,0:07:56.55,dialogue,,0,0,0,,She has an important duty!
+Dialogue: 0,0:07:56.94,0:08:00.60,dialogue,,0,0,0,,Come to think of it,\NI've never met Asa at all.
+Dialogue: 0,0:08:00.95,0:08:03.20,dialogue,,0,0,0,,She can only meet with certain people.
+Dialogue: 0,0:08:03.20,0:08:06.12,dialogue,,0,0,0,,Don't say that, Big Bro.
+Dialogue: 0,0:08:06.12,0:08:09.81,dialogue,,0,0,0,,I won't let a peasant like you meet her.
+Dialogue: 0,0:08:09.81,0:08:11.22,dialogue,,0,0,0,,What?!
+Dialogue: 0,0:08:11.22,0:08:13.44,dialogue,,0,0,0,,Then, fight me first!
+Dialogue: 0,0:08:13.44,0:08:14.78,dialogue,,0,0,0,,No, no, no, I don't want to!
+Dialogue: 0,0:08:18.41,0:08:20.17,dialogue,,0,0,0,,What's this sound?
+Dialogue: 0,0:08:20.17,0:08:21.88,dialogue,,0,0,0,,Isn't it a dragon cry?
+Dialogue: 0,0:08:22.51,0:08:23.66,dialogue,,0,0,0,,Look.
+Dialogue: 0,0:08:24.11,0:08:26.12,dialogue,,0,0,0,,Again, beautiful dragon's fart.
+Dialogue: 0,0:08:36.84,0:08:39.22,dialogue,,0,0,0,,But it's not roaring.
+Dialogue: 0,0:08:39.23,0:08:41.30,dialogue,,0,0,0,,It's different from the usual.
+Dialogue: 0,0:08:41.72,0:08:45.52,dialogue,,0,0,0,,I've heard it many times when\NI was hunting in the mountains.
+Dialogue: 0,0:08:46.03,0:08:48.01,dialogue,,0,0,0,,Isn't it getting loud?
+Dialogue: 0,0:08:48.01,0:08:49.96,dialogue,,0,0,0,,Maybe it's close.
+Dialogue: 0,0:08:49.96,0:08:52.29,dialogue,,0,0,0,,Have you ever seen a dragon?
+Dialogue: 0,0:08:52.29,0:08:53.52,dialogue,,0,0,0,,Nope.
+Dialogue: 0,0:09:16.63,0:09:17.76,dialogue,,0,0,0,,Look.
+Dialogue: 0,0:09:47.03,0:09:48.62,dialogue,,0,0,0,,Calm down!
+Dialogue: 0,0:10:08.43,0:10:10.84,dialogue,,0,0,0,,Wha...
+Dialogue: 0,0:10:22.27,0:10:24.15,dialogue,,0,0,0,,Gran! Granny Yamaha!
+Dialogue: 0,0:10:24.62,0:10:26.11,dialogue,,0,0,0,,What is happening?
+Dialogue: 0,0:10:26.11,0:10:29.50,dialogue,,0,0,0,,This is bad.\NThe barrier has been broken.
+Dialogue: 0,0:10:29.50,0:10:30.94,dialogue,,0,0,0,,Just how?!
+Dialogue: 0,0:10:30.94,0:10:34.02,dialogue,,0,0,0,,I don't know,\Nbut their target is probably Yuru.
+Dialogue: 0,0:10:35.03,0:10:38.45,dialogue,,0,0,0,,Anyway, hide him now.\NBring him to me!
+Dialogue: 0,0:10:38.45,0:10:39.24,dialogue,,0,0,0,,Yeah!
+Dialogue: 0,0:10:39.92,0:10:40.88,dialogue,,0,0,0,,Where is Yuru?
+Dialogue: 0,0:10:40.88,0:10:43.30,dialogue,,0,0,0,,Probably in the field!\NHurry up!
+Dialogue: 0,0:10:46.73,0:10:47.55,dialogue,,0,0,0,,What is happening?
+Dialogue: 0,0:10:48.67,0:10:50.76,dialogue,,0,0,0,,What the heck is happening here?
+Dialogue: 0,0:10:53.37,0:10:55.26,dialogue,,0,0,0,,Everyone was killed.
+Dialogue: 0,0:10:56.23,0:10:57.92,dialogue,,0,0,0,,Stay with me, Danji!
+Dialogue: 0,0:10:59.27,0:11:01.35,dialogue,,0,0,0,,Please live, Ma!
+Dialogue: 0,0:11:09.28,0:11:10.41,dialogue,,0,0,0,,We found him.
+Dialogue: 0,0:11:12.12,0:11:12.74,dialogue,,0,0,0,,Stop!
+Dialogue: 0,0:11:16.07,0:11:17.79,dialogue,,0,0,0,,Something weird just flew here!
+Dialogue: 0,0:11:17.79,0:11:20.54,dialogue,,0,0,0,,I don't know what that is,\Nbut it's pretty destructive.
+Dialogue: 0,0:11:26.55,0:11:29.30,dialogue,,0,0,0,,The dragons are flying around\Nthe outer walls!
+Dialogue: 0,0:11:29.76,0:11:31.56,dialogue,,0,0,0,,I don't think we can win against those.
+Dialogue: 0,0:11:31.56,0:11:34.16,dialogue,,0,0,0,,In the first place,\Nare those even dragons?
+Dialogue: 0,0:11:40.98,0:11:45.18,dialogue,,0,0,0,,I think Ma is workin' at\Nthe keep like usual.
+Dialogue: 0,0:11:46.13,0:11:48.78,dialogue,,0,0,0,,Yer goin' there too for Asa, right?
+Dialogue: 0,0:11:49.41,0:11:50.70,dialogue,,0,0,0,,Help me, Danji.
+Dialogue: 0,0:11:51.29,0:11:52.45,dialogue,,0,0,0,,What now?
+Dialogue: 0,0:11:52.45,0:11:53.96,dialogue,,0,0,0,,Just help me!
+Dialogue: 0,0:12:02.41,0:12:03.42,dialogue,,0,0,0,,What is this?
+Dialogue: 0,0:12:04.09,0:12:05.70,dialogue,,0,0,0,,Shortcut to the keep.
+Dialogue: 0,0:12:05.70,0:12:07.97,dialogue,,0,0,0,,A shortcut? To the keep?
+Dialogue: 0,0:12:07.97,0:12:09.80,dialogue,,0,0,0,,I never knew about this!
+Dialogue: 0,0:12:09.80,0:12:10.88,dialogue,,0,0,0,,I told you...
+Dialogue: 0,0:12:11.38,0:12:13.82,dialogue,,0,0,0,,The Divine Guardians Right and Left\Nwill protect us.
+Dialogue: 0,0:12:17.99,0:12:18.85,dialogue,,0,0,0,,Asa...
+Dialogue: 0,0:12:19.36,0:12:20.36,dialogue,,0,0,0,,Please be safe.
+Dialogue: 0,0:12:21.81,0:12:23.48,dialogue,,0,0,0,,Oi, Yuru!
+Dialogue: 0,0:12:33.49,0:12:35.66,dialogue,,0,0,0,,Hello there.
+Dialogue: 0,0:12:41.21,0:12:42.21,dialogue,,0,0,0,,Gobble.
+Dialogue: 0,0:12:48.68,0:12:49.47,dialogue,,0,0,0,,Gobble.
+Dialogue: 0,0:12:50.89,0:12:52.05,dialogue,,0,0,0,,Gobble. Gobble.
+Dialogue: 0,0:12:53.31,0:12:54.35,dialogue,,0,0,0,,Gobble. Gobble.
+Dialogue: 0,0:12:57.77,0:12:58.31,dialogue,,0,0,0,,Gobble.
+Dialogue: 0,0:13:09.59,0:13:10.82,dialogue,,0,0,0,,Ma...
+Dialogue: 0,0:13:12.11,0:13:14.28,dialogue,,0,0,0,,I won't bite children.
+Dialogue: 0,0:13:17.33,0:13:17.91,dialogue,,0,0,0,,Gobble.
+Dialogue: 0,0:13:21.97,0:13:24.66,dialogue,,0,0,0,,Hello, it's Gabby.
+Dialogue: 0,0:13:24.66,0:13:27.63,dialogue,,0,0,0,,I've taken over\Nthe outer and middle areas.
+Dialogue: 0,0:13:29.09,0:13:31.84,dialogue,,0,0,0,,Ground squad, you can come here.
+Dialogue: 0,0:13:38.25,0:13:40.18,dialogue,,0,0,0,,Hello, ground squad?
+Dialogue: 0,0:13:41.27,0:13:43.62,dialogue,,0,0,0,,Hooo, boy.
+Dialogue: 0,0:13:43.62,0:13:45.26,dialogue,,0,0,0,,What to do now?
+Dialogue: 0,0:13:46.93,0:13:49.46,dialogue,,0,0,0,,The barrier's been broken.
+Dialogue: 0,0:13:50.65,0:13:54.20,dialogue,,0,0,0,,Hello? Hana, hun?\NIt's me.
+Dialogue: 0,0:13:55.65,0:13:58.36,dialogue,,0,0,0,,Since I can contact you,\Nthis means bad.
+Dialogue: 0,0:13:58.91,0:14:00.64,dialogue,,0,0,0,,Can you see the smoke from there?
+Dialogue: 0,0:14:01.17,0:14:02.70,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:14:03.17,0:14:05.40,dialogue,,0,0,0,,Can we change our meeting point?
+Dialogue: 0,0:14:07.37,0:14:09.08,dialogue,,0,0,0,,I think...
+Dialogue: 0,0:14:09.61,0:14:11.10,dialogue,,0,0,0,,Asa has come.
+Dialogue: 0,0:14:25.11,0:14:29.10,dialogue,,0,0,0,,So that's how it is.
+Dialogue: 0,0:14:33.31,0:14:34.61,dialogue,,0,0,0,,What a sick joke.
+Dialogue: 0,0:14:41.05,0:14:42.10,dialogue,,0,0,0,,What a sick joke.
+Dialogue: 0,0:15:02.75,0:15:03.53,dialogue,,0,0,0,,Asa!
+Dialogue: 0,0:15:04.13,0:15:05.46,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:15:05.46,0:15:07.76,dialogue,,0,0,0,,Asa is here, Brother.
+Dialogue: 0,0:15:07.76,0:15:09.22,dialogue,,0,0,0,,I've come to pick you.
+Dialogue: 0,0:15:10.21,0:15:11.71,dialogue,,0,0,0,,And...
+Dialogue: 0,0:15:13.89,0:15:16.22,dialogue,,0,0,0,,I will kill everyone besides you.
+Dialogue: 0,0:15:17.19,0:15:18.24,dialogue,,0,0,0,,What...
+Dialogue: 0,0:15:19.71,0:15:22.18,dialogue,,0,0,0,,What are you talking about?
+Dialogue: 0,0:15:23.95,0:15:25.76,dialogue,,0,0,0,,No way...
+Dialogue: 0,0:15:26.65,0:15:27.78,dialogue,,0,0,0,,Someone like you...
+Dialogue: 0,0:15:28.96,0:15:31.77,dialogue,,0,0,0,,Could be my sister!
+Dialogue: 0,0:15:31.77,0:15:33.31,dialogue,,0,0,0,,Get out of my way!
+Dialogue: 0,0:15:39.45,0:15:42.80,dialogue,,0,0,0,,So they're pretending to\Nbe mountain rescuers.
+Dialogue: 0,0:15:51.55,0:15:55.36,dialogue,,0,0,0,,It'll be a problem if they keep going\Nalong the escape route from above.
+Dialogue: 0,0:16:01.16,0:16:02.30,dialogue,,0,0,0,,Oh dear.
+Dialogue: 0,0:16:02.89,0:16:05.12,dialogue,,0,0,0,,Would you look at that?
+Dialogue: 0,0:16:05.13,0:16:09.00,dialogue,,0,0,0,,What a great set of teeth you have.
+Dialogue: 0,0:16:11.94,0:16:12.85,dialogue,,0,0,0,,Oh!
+Dialogue: 0,0:16:13.31,0:16:15.86,dialogue,,0,0,0,,Are you a Seer, mister?
+Dialogue: 0,0:16:20.45,0:16:22.12,dialogue,,0,0,0,,That's some strong enamel.
+Dialogue: 0,0:16:22.12,0:16:25.33,dialogue,,0,0,0,,Were you the one who eliminated\Nthe ground squad?
+Dialogue: 0,0:16:37.67,0:16:40.75,dialogue,,0,0,0,,Sorry, I only meant to break the arrow.
+Dialogue: 0,0:16:42.11,0:16:44.04,dialogue,,0,0,0,,I'm still not used to this.
+Dialogue: 0,0:17:03.05,0:17:05.16,dialogue,,0,0,0,,Dera! Take Yuru and run!
+Dialogue: 0,0:17:11.24,0:17:12.83,dialogue,,0,0,0,,Hide in the outside world!
+Dialogue: 0,0:17:13.13,0:17:14.83,dialogue,,0,0,0,,Don't let them find him!
+Dialogue: 0,0:17:14.83,0:17:16.34,dialogue,,0,0,0,,Aye, aye!
+Dialogue: 0,0:17:17.51,0:17:19.21,dialogue,,0,0,0,,Ma, are you okay?
+Dialogue: 0,0:17:21.31,0:17:22.59,dialogue,,0,0,0,,Yuru?
+Dialogue: 0,0:17:23.00,0:17:24.43,dialogue,,0,0,0,,Yuru!
+Dialogue: 0,0:17:47.95,0:17:50.85,dialogue,,0,0,0,,Yuru, we'll descend the mountain.
+Dialogue: 0,0:17:51.79,0:17:53.98,dialogue,,0,0,0,,What is going on here?
+Dialogue: 0,0:17:54.83,0:17:58.22,dialogue,,0,0,0,,What is happening, really?
+Dialogue: 0,0:17:58.22,0:17:59.75,dialogue,,0,0,0,,Just follow me for now!
+Dialogue: 0,0:18:09.18,0:18:10.89,dialogue,,0,0,0,,Damn it! Missed our chance.
+Dialogue: 0,0:18:15.12,0:18:19.07,dialogue,,0,0,0,,If the girl with teeth comes,\Nwe'll be trapped.
+Dialogue: 0,0:18:19.07,0:18:19.92,dialogue,,0,0,0,,Asa...
+Dialogue: 0,0:18:21.61,0:18:23.24,dialogue,,0,0,0,,Asa is dead.
+Dialogue: 0,0:18:24.83,0:18:28.90,dialogue,,0,0,0,,Wait. Is she?\NBut she moved.
+Dialogue: 0,0:18:29.37,0:18:31.79,dialogue,,0,0,0,,We left Granny behind.
+Dialogue: 0,0:18:31.79,0:18:33.66,dialogue,,0,0,0,,Who was that woman?
+Dialogue: 0,0:18:34.45,0:18:36.42,dialogue,,0,0,0,,She killed everyone.
+Dialogue: 0,0:18:36.80,0:18:39.91,dialogue,,0,0,0,,Even though no one did\Nanything wrong...
+Dialogue: 0,0:18:39.92,0:18:42.63,dialogue,,0,0,0,,No time to explain.
+Dialogue: 0,0:18:45.92,0:18:48.14,dialogue,,0,0,0,,You gotta use the Right and Left.
+Dialogue: 0,0:18:48.51,0:18:52.01,dialogue,,0,0,0,,Huh? The Divine Guardians?\NWhat do you mean by that?
+Dialogue: 0,0:18:52.01,0:18:53.39,dialogue,,0,0,0,,There.
+Dialogue: 0,0:18:53.93,0:18:58.26,dialogue,,0,0,0,,There's a hole between them.\NPut it into the hole.
+Dialogue: 0,0:19:00.06,0:19:02.07,dialogue,,0,0,0,,I don't understand!
+Dialogue: 0,0:19:02.07,0:19:03.98,dialogue,,0,0,0,,It's a present from me!
+Dialogue: 0,0:19:03.98,0:19:05.82,dialogue,,0,0,0,,Pre... what?
+Dialogue: 0,0:19:05.82,0:19:07.07,dialogue,,0,0,0,,Just do it!
+Dialogue: 0,0:19:07.47,0:19:09.76,dialogue,,0,0,0,,You do it, Yuru!
+Dialogue: 0,0:19:10.31,0:19:12.99,dialogue,,0,0,0,,Seriously!\NWhat's this all about exactly?!
+Dialogue: 0,0:19:13.33,0:19:15.90,dialogue,,0,0,0,,And no one explains anything!
+Dialogue: 0,0:19:17.47,0:19:19.16,dialogue,,0,0,0,,The hole is filled with trash!
+Dialogue: 0,0:19:19.16,0:19:19.92,dialogue,,0,0,0,,Dig it!
+Dialogue: 0,0:19:21.85,0:19:23.43,dialogue,,0,0,0,,It's the boy.
+Dialogue: 0,0:19:23.43,0:19:26.22,dialogue,,0,0,0,,Capture him!\NYou can kill the others!
+Dialogue: 0,0:19:26.22,0:19:28.71,dialogue,,0,0,0,,You should've cleaned that up properly!
+Dialogue: 0,0:19:30.02,0:19:31.92,dialogue,,0,0,0,,It's in, Dera!
+Dialogue: 0,0:19:34.68,0:19:37.40,dialogue,,0,0,0,,What was that for, Dera?!
+Dialogue: 0,0:20:04.95,0:20:06.67,dialogue,,0,0,0,,What are those?
+Dialogue: 0,0:20:41.89,0:20:43.71,dialogue,,0,0,0,,No!
+Dialogue: 0,0:20:46.73,0:20:49.22,dialogue,,0,0,0,,My ride home is gone.
+Dialogue: 0,0:20:49.93,0:20:52.72,dialogue,,0,0,0,,I hate walking down the mountain.
+Dialogue: 0,0:20:54.87,0:20:56.66,dialogue,,0,0,0,,Calm down, you two.
+Dialogue: 0,0:20:57.87,0:20:59.92,dialogue,,0,0,0,,Something's appeared.
+Dialogue: 0,0:21:00.93,0:21:02.98,dialogue,,0,0,0,,I wonder whose daemons?
+Dialogue: 0,0:21:03.75,0:21:05.98,dialogue,,0,0,0,,I hope they're weakling.
+Dialogue: 0,0:21:14.39,0:21:16.83,dialogue,,0,0,0,,Good grief.
+Dialogue: 0,0:21:17.35,0:21:20.18,dialogue,,0,0,0,,Our new master is a kid.
+Dialogue: 0,0:21:20.95,0:21:23.79,dialogue,,0,0,0,,He looks easy to get along with, Left.
+Dialogue: 0,0:21:24.63,0:21:31.30,dialogue,,0,0,0,,Be it a child or an adult,\Nwe have to obey our master, Right.
+Dialogue: 0,0:21:33.17,0:21:40.69,dialogue,,0,0,0,,Ghosts, demons, monsters,\NUMAs, spirits, pairs...
+Dialogue: 0,0:21:40.69,0:21:45.65,dialogue,,0,0,0,,Well, humans call them with\Na lot of different names.
+Dialogue: 0,0:21:46.35,0:21:50.65,dialogue,,0,0,0,,Yuru, they are your daemons.
+Dialogue: 0,0:21:56.65,0:21:57.99,dialogue,,0,0,0,,Daemons?
+Dialogue: 0,0:22:15.75,0:22:18.73,dialogue,,0,0,0,,♪All the pain I've experienced♪
+Dialogue: 0,0:22:22.55,0:22:27.08,dialogue,,0,0,0,,♪Has traveled through my veins♪
+Dialogue: 0,0:22:29.22,0:22:32.16,dialogue,,0,0,0,,♪And passed through my heart♪
+Dialogue: 0,0:22:35.98,0:22:39.42,dialogue,,0,0,0,,♪By the time I've forgotten, it arrives♪
+Dialogue: 0,0:22:39.42,0:22:40.56,dialogue,,0,0,0,,♪In my brain♪
+Dialogue: 0,0:22:40.56,0:22:42.56,dialogue,,0,0,0,,♪I guess it's not that bad♪
+Dialogue: 0,0:22:42.57,0:22:45.64,dialogue,,0,0,0,,♪But there's this tiny little draft♪
+Dialogue: 0,0:22:45.64,0:22:50.11,dialogue,,0,0,0,,♪Of resentment and sadness♪
+Dialogue: 0,0:22:50.12,0:22:54.16,dialogue,,0,0,0,,♪Just let me have this♪
+Dialogue: 0,0:22:54.16,0:22:57.49,dialogue,,0,0,0,,♪I'm spineless♪
+Dialogue: 0,0:22:57.49,0:23:01.04,dialogue,,0,0,0,,♪All my words and tears♪
+Dialogue: 0,0:23:01.04,0:23:04.88,dialogue,,0,0,0,,♪And these feathers grown from my feelings♪
+Dialogue: 0,0:23:04.88,0:23:07.74,dialogue,,0,0,0,,♪I'll put all of them on my back♪
+Dialogue: 0,0:23:07.74,0:23:11.00,dialogue,,0,0,0,,♪Well, see you later♪
+Dialogue: 0,0:23:11.00,0:23:14.76,dialogue,,0,0,0,,♪I'll leave it all behind here♪
+Dialogue: 0,0:23:14.77,0:23:16.02,dialogue,,0,0,0,,♪I'm not scared♪
+Dialogue: 0,0:23:16.02,0:23:18.13,dialogue,,0,0,0,,♪Up in the sky♪
+Dialogue: 0,0:23:18.13,0:23:21.15,dialogue,,0,0,0,,♪See these feathers flutter in the wind♪
+Dialogue: 0,0:23:21.15,0:23:26.88,dialogue,,0,0,0,,♪And follow along♪
+Dialogue: 0,0:23:32.99,0:23:34.91,dialogue,,0,0,0,,Above here leads to the village exit.
+Dialogue: 0,0:23:35.46,0:23:36.41,dialogue,,0,0,0,,Listen, Yuru.
+Dialogue: 0,0:23:37.29,0:23:42.00,dialogue,,0,0,0,,The Divine Guardians Right and Left\Nwill always protect both of you.

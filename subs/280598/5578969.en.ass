@@ -1,0 +1,650 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.52,0:00:06.48,tanda-5,signs,0,0,0,,{\fad(300,420)\bord3\fs90\shad0\c&H9961FA&\3c&HFFF8FF&\move(1193,806,1153,806)}April
+Dialogue: 0,0:00:01.48,0:00:05.94,tanda-5,signs,0,0,0,,{\fad(500,0)\bord7\fs70\shad0\move(445,66,2250,66,21,4443)\c&H82FFFA&\3c&HFFFEFC&}New Classes
+Dialogue: 0,0:00:01.48,0:00:05.94,tanda-5,signs,0,0,0,,{\fad(500,0)\bord3\fs70\shad0\move(445,66,2250,66,21,4443)\c&H82FFFA&\3c&H8D63EB&}New Classes
+Dialogue: 0,0:00:02.10,0:00:07.36,tanda-5,signs,0,0,0,,{\fad(500,0)\bord7\fs70\shad0\c&H80FDF4&\3c&HFFFEFC&\move(0,70,2120,70,27,5241)}Club Activities
+Dialogue: 0,0:00:02.10,0:00:07.36,tanda-5,signs,0,0,0,,{\fad(500,0)\bord3\fs70\shad0\c&H7DFFF8&\3c&HE7A41D&\move(0,70,2120,70,27,5241)}Club Activities
+Dialogue: 0,0:00:02.48,0:00:07.98,tanda-5,signs,0,0,0,,{\fad(500,0)\bord7\fs70\shad0\c&H7CFFEE&\3c&HFAFAFF&\move(-135,404,2105,404,22,5486)}Studying
+Dialogue: 0,0:00:02.48,0:00:07.98,tanda-5,signs,0,0,0,,{\fad(500,0)\bord3\fs70\shad0\c&H85F6F1&\3c&H9A167B&\move(-135,404,2105,404,22,5486)}Studying
+Dialogue: 0,0:00:03.73,0:00:08.57,tanda-5,signs,0,0,0,,{\fad(500,0)\bord4\fs70\shad0\c&HA58A11&\3c&HFFFFFF&\move(196,84,2148,84,24,4820)}Good luck!
+Dialogue: 0,0:00:06.02,0:00:10.24,tanda-5,signs,0,0,0,,{\fad(330,450)\bord3\fs90\shad0\c&H50CB84&\3c&HFFF8FF&\move(1188,806,1154,806,28,4199)}May
+Dialogue: 0,0:00:06.86,0:00:11.53,tanda-5,signs,0,0,0,,{\fad(500,0)\bord4\fs70\shad0\c&HB21487&\3c&HFDFDFD&\move(334,56,2236,56,22,4651)}Lemme hear you
+Dialogue: 0,0:00:07.48,0:00:11.19,tanda-5,signs,0,0,0,,{\fad(500,0)\bord7\fs65\shad0\c&H7FFEF5&\3c&HF7FBFE&\move(775,396,2300,390,27,3698)\frz345.3}Final field trip in May
+Dialogue: 0,0:00:07.48,0:00:11.19,tanda-5,signs,0,0,0,,{\fad(500,0)\bord3\fs65\shad0\c&H7FFEF5&\3c&H3CC387&\frz345.3\move(775,396,2300,390,27,3698)}Final field trip in May
+Dialogue: 0,0:00:08.98,0:00:12.90,tanda-4,signs,0,0,0,,{\fad(500,0)\bord3\fs70\shad0\c&HF8F6F5&\3c&H8A7C3F&\move(395,548,2300,548,29,4672)}Scavenger\Nhunt race
+Dialogue: 0,0:00:09.78,0:00:14.99,tanda-5,signs,0,0,0,,{\fad(330,0)\bord3\fs90\shad0\c&HD3648C&\3c&HFCFBFD&\move(1125,800,1080,800,21,5193)}June
+Dialogue: 0,0:00:11.86,0:00:14.99,tanda-4,signs,0,0,0,,{\fad(500,0)\bord3\fs70\shad0\c&H87FFF6&\3c&HCC7C5F&\move(550,338,2460,338,27,4672)}The final sports\Nfestival in {\c&HCE7B58&\3c&HFFFFFF&}June
+Dialogue: 0,0:00:01.48,0:00:05.81,5-normal,,0,0,0,,{\move(257,557,2015,557,21,4317)\fs80\b1\bord3\c&HF8EBDC&\3c&H69B71C&\fad(500,0)}Prep School
+Dialogue: 0,0:00:03.14,0:00:07.61,5-normal,,0,0,0,,{\move(391,635,2193,634,20,4441)\fs70\b1\bord4\c&HA056F6&\3c&HFFFBFD&\fad(500,0)}Meow... Meow...
+Dialogue: 0,0:00:04.98,0:00:06.40,5-normal,,0,0,0,,{\move(1377,528,3505,528,21,5236)\fs70\b1\bord6\c&HFFFDF8&\3c&HFFFDF8&\fad(215,0)}Farewell Match
+Dialogue: 0,0:00:04.98,0:00:06.40,5-normal,,0,0,0,,{\move(1377,528,3505,528,21,5236)\fs70\b1\bord3\c&H7FF8F5&\3c&H9EB545&\fad(215,0)}Farewell Match
+Dialogue: 0,0:00:08.98,0:00:13.45,5-normal,,0,0,0,,{\move(586,50,2388,50,19,4440)\fs80\b1\bord3\c&HE6DCA4&\3c&H8A6427&\fad(500,0)}Sports festival
+Dialogue: 0,0:00:08.98,0:00:13.45,5-normal,,0,0,0,,{\move(240,445,2042,445,29,4450)\fs70\b1\bord3\c&HF4EFEA&\3c&H8D7D40&\fad(500,0)}Relay
+Dialogue: 0,0:00:11.28,0:00:14.99,5-normal,,0,0,0,,{\move(8,316,1507,316,23,3693)\fs65\b1\bord4\c&HDE882C&\3c&HFFFFFF&\fad(500,0)}Hmph
+Dialogue: 0,0:00:13.53,0:00:14.99,5-normal,,0,0,0,,{\move(993,616,2491,616,23,3693)\fs70\b1\bord4\c&H037BFE&\3c&HFFFFFF&\fad(500,0)}Woaah
+Dialogue: 0,0:00:13.53,0:00:14.99,5-normal,,0,0,0,,{\move(820,600,2318,600,23,3693)\frz343.5\fs70\b1\bord6\3c&HFFFFFF&\fad(500,0)}Waah
+Dialogue: 0,0:00:13.53,0:00:14.99,5-normal,,0,0,0,,{\move(820,600,2318,600,23,3693)\frz343.5\fs70\b1\bord3\c&HE3C6FF&\3c&HAA57FF&\fad(500,0)}Waah
+Dialogue: 0,0:00:30.05,0:00:39.68,5-normal,,0,0,0,,{\pos(960,139)\fs100\b1\bord4\c&H000000&\3c&HFFFFFF&\fad(150,0)}You and I Are Polar Opposites Season 2
+Dialogue: 0,0:01:50.04,0:01:52.13,5-normal,,0,0,0,,{\fs80\b1\bord6\c&HE4EBFF&\3c&HE4EBFF&\fad(360,0)\pos(841,645)}The second daughter
+Dialogue: 0,0:01:50.04,0:01:52.13,5-normal,,0,0,0,,{\fs80\b1\bord3\c&HBDF6FE&\3c&H1648E8&\fad(360,0)\pos(841,645)}The second daughter
+Dialogue: 0,0:01:50.04,0:01:52.13,5-normal,,0,0,0,,{\fs80\b1\bord6\c&HE4EBFF&\3c&HE4EBFF&\fad(360,0)\pos(841,715)}of the Yamada family
+Dialogue: 0,0:01:50.04,0:01:52.13,5-normal,,0,0,0,,{\fs80\b1\bord3\c&HBDF6FE&\3c&H1648E8&\fad(360,0)\pos(841,715)}of the Yamada family
+Dialogue: 0,0:01:50.04,0:01:52.13,4-normal,,0,0,0,,{\fs100\b1\bord4\c&H1A4BF4&\3c&HEDEFF8&\fad(360,0)\pos(932.2,955)}Kiiko
+Dialogue: 0,0:01:52.13,0:01:57.76,5-normal,,0,0,0,,{\pos(996,758)\frz6.818\fs80\b1\bord4\c&H1D376F&\3c&HECF9FE&}There are even squirrels\Nin that forest park
+Dialogue: 0,0:01:55.38,0:01:57.76,5-normal,,0,0,0,,{\move(341,562,336,541,27,2363)\frz31.68\fs75\b1\bord3\c&HF7C07E&\3c&H7F0E4C&\fad(351,0)}The rainy season\Nis about to begin
+Dialogue: 0,0:02:51.90,0:02:54.44,5-normal,,0,0,0,,{\pos(1709,313)\fs100\b1\bord10\c&HF9FAF7&\3c&HF9FAF7&}Hmph
+Dialogue: 0,0:02:51.90,0:02:54.44,5-normal,,0,0,0,,{\pos(1709,313)\fs100\b1\bord5\c&HD8B3F9&\3c&H74068D&}Hmph
+Dialogue: 0,0:02:52.94,0:02:54.44,5-normal,,0,0,0,,{\move(233,297,177,307,24,1484)\frz9.442\fs80\b1\bord4\c&HAC086C&\3c&HEBECF2&\fad(358,1)}Good\Nto know
+Dialogue: 0,0:03:35.73,0:03:37.57,5-normal,,0,0,0,,{\pos(251,195)\fs90\b1\bord4\c&HAC7D02&\3c&HE2F9DA&\fad(330,360)}So that's what\Nshe meant
+Dialogue: 0,0:03:43.36,0:03:47.62,5-normal,,0,0,0,,{\fad(210,0)\bord4\fs75\shad0\pos(970,395)\c&H9107C2&\3c&HF9F5FB&\b1}Nishi in the photo
+Dialogue: 0,0:04:08.06,0:04:10.52,5-normal,,0,0,0,,{\pos(999,555)\frz14.36\fs70\b1\bord3\c&HA5F7D5&\3c&H5F7C1F&\fad(450,0)}The Yamada\Nsiblings
+Comment: 0,0:04:08.06,0:04:10.52,5-normal,,0,0,0,,{\pos(730,256)\fs30\b1\bord0\c&H9341AC&\3c&HFFFFFF&\fad(450,0)}Eldest daughter, {\bord4\c&HFFFFFF&}Kasumi
+Dialogue: 0,0:04:08.06,0:04:10.52,6-normal,,0,0,0,,{\fs65\bord3\b1\c&HAA16BF&\3c&HFFFFFF&\fad(450,0)\pos(640.222,222.222)}Eldest daughter,\N{\c&HD79DFA&\3c&HA526C6&}Kasumi
+Dialogue: 0,0:04:08.06,0:04:10.52,4-normal,,0,0,0,,{\frz358.6\fs65\bord3\b1\c&H9F15C3&\3c&HFFFFFF&\fad(450,0)\pos(1048.364,155.364)}Job hunting and\Nlives on her own
+Comment: 0,0:04:08.06,0:04:10.52,5-normal,,0,0,0,,{\pos(735,420)\fs30\b1\bord0\c&H9341AC&\3c&HFFFFFF&\fad(450,0)}Second daughter, {\bord4\c&HFFFFFF&}Kiiko
+Dialogue: 0,0:04:08.06,0:04:10.52,6-normal,,0,0,0,,{\fs65\bord3\b1\c&H9952F8&\3c&HFFFFFF&\fad(450,0)\pos(629,406)}Second daughter,\N{\c&HD1BCFC&\3c&H915CE8&}Kiiko
+Dialogue: 0,0:04:08.06,0:04:10.52,4-normal,,0,0,0,,{\bord3\frz358.6\fs65\b1\c&H8E53EC&\3c&HFFFFFF&\fad(450,0)\pos(1027.556,308.889)}A college\Nstudent
+Dialogue: 0,0:04:08.06,0:04:10.52,5-normal,,0,0,0,,{\fs65\bord3\b1\c&HF3880A&\3c&HFFFFFF&\fad(450,0)\pos(715.571,603.429)}Youngest child\Nand only son
+Dialogue: 0,0:04:21.19,0:04:23.40,5-normal,,0,0,0,,{\move(693,339,708,298,29,2198)\frz342.7\fs100\b1\bord5\c&H9AFACF&\3c&H273C61&\fad(210,0)}Hokkaido
+Dialogue: 0,0:04:59.94,0:05:03.69,5-normal,,0,0,0,,{\pos(1533,362)\fs80\b1\bord3.5\c&HADF9FC&\3c&H0F5DEC&}Bounce
+Dialogue: 0,0:04:59.94,0:05:03.69,5-normal,,0,0,0,,{\pos(1063,655)\fs80\b1\bord3\c&HADF9FC&\3c&H0456E0&}Bounce
+Dialogue: 0,0:05:02.44,0:05:03.69,5-normal,,0,0,0,,{\fad(180,0)\bord3\fs70\shad0\pos(602,670)\c&H323232&\3c&HF9F9F9&\frz0.93\b1}Never makes his bed
+Dialogue: 0,0:05:27.22,0:05:27.97,5-normal,,0,0,0,,{\pos(1099,368)\fs100\b1\bord4\c&HD7BBDB&\3c&H807392&\fad(125,125)}Smirk
+Dialogue: 0,0:05:28.34,0:05:29.10,5-normal,,0,0,0,,{\pos(1099,368)\fs100\b1\bord4\c&HD7BBDB&\3c&H807392&\fad(125,125)}Smirk
+Dialogue: 0,0:05:29.47,0:05:30.22,5-normal,,0,0,0,,{\pos(1099,368)\fs100\b1\bord4\c&HD7BBDB&\3c&H807392&\fad(125,125)}Smirk
+Dialogue: 0,0:05:30.60,0:05:31.39,5-normal,,0,0,0,,{\pos(1099,368)\fs100\b1\bord4\c&HD7BBDB&\3c&H807392&\fad(125,125)}Smirk
+Dialogue: 0,0:05:27.59,0:05:28.34,5-normal,,0,0,0,,{\pos(1742,515)\fs100\b1\bord4\c&HBBA4C2&\3c&H6E647E&\fad(125,125)}Smirk
+Dialogue: 0,0:05:28.72,0:05:29.47,5-normal,,0,0,0,,{\pos(1742,515)\fs100\b1\bord4\c&HBBA4C2&\3c&H6E647E&\fad(125,125)}Smirk
+Dialogue: 0,0:05:29.85,0:05:30.60,5-normal,,0,0,0,,{\pos(1742,515)\fs100\b1\bord4\c&HBBA4C2&\3c&H6E647E&\fad(125,125)}Smirk
+Dialogue: 0,0:05:30.97,0:05:31.60,5-normal,,0,0,0,,{\pos(1742,515)\fs100\b1\bord4\c&HBBA4C2&\3c&H6E647E&\fad(125,0)}Smirk
+Dialogue: 0,0:05:34.35,0:05:37.35,5-normal,,0,0,0,,{\pos(441,205)\fs80\b1\bord0\c&H6E573A&\3c&HABC29B&\fad(210,1300)}Technically not a lie
+Dialogue: 0,0:06:25.57,0:06:29.28,5-normal,,0,0,0,,{\frz354.7\fs80\b1\bord3\c&H9F0969&\3c&HFBFCFE&\fad(180,235)\pos(1727.8,450.2)}Teacher!
+Dialogue: 0,0:06:43.34,0:06:45.55,5-normal,,0,0,0,,{\fad(75,0)\bord3\fs80\shad0\c&HA9365E&\3c&HBEF3F8&\b1\pos(373,641)\frz2.471}Maximum smile
+Dialogue: 0,0:06:47.84,0:06:49.05,5-normal,,0,0,0,,{\frz347.1\fs100\b1\bord3\c&H388100&\3c&HF7F7F6&\fad(180,0)\pos(1637.333,117.667)}Green team
+Dialogue: 0,0:07:28.71,0:07:38.72,5-normal,,0,0,0,,{\pos(1651,472)\fs100\b1\bord4\c&H286BF9&\3c&HF2F7F9&\2c&H286BFB&}Thump\Nwhump
+Dialogue: 0,0:07:28.71,0:07:29.22,5-normal,,0,0,0,,{\pos(745,746)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:28.71,0:07:29.22,5-normal,,0,0,0,,{\pos(1048,72)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:29.47,0:07:29.97,5-normal,,0,0,0,,{\pos(745,746)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:29.47,0:07:29.97,5-normal,,0,0,0,,{\pos(1048,72)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:30.22,0:07:30.72,5-normal,,0,0,0,,{\pos(745,746)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:30.22,0:07:30.72,5-normal,,0,0,0,,{\pos(1048,72)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:30.97,0:07:31.47,5-normal,,0,0,0,,{\pos(745,746)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:30.97,0:07:31.47,5-normal,,0,0,0,,{\pos(1048,72)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:31.72,0:07:32.22,5-normal,,0,0,0,,{\pos(745,746)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:31.72,0:07:32.22,5-normal,,0,0,0,,{\pos(1048,72)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:32.47,0:07:32.97,5-normal,,0,0,0,,{\pos(745,746)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:32.47,0:07:32.97,5-normal,,0,0,0,,{\pos(1048,72)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:33.22,0:07:33.72,5-normal,,0,0,0,,{\pos(745,746)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:33.22,0:07:33.72,5-normal,,0,0,0,,{\pos(1048,72)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:33.97,0:07:34.47,5-normal,,0,0,0,,{\pos(745,746)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:33.97,0:07:34.47,5-normal,,0,0,0,,{\pos(1048,72)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:34.72,0:07:35.22,5-normal,,0,0,0,,{\pos(745,746)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:34.72,0:07:35.22,5-normal,,0,0,0,,{\pos(1048,72)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:35.47,0:07:35.97,5-normal,,0,0,0,,{\pos(745,746)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:35.47,0:07:35.97,5-normal,,0,0,0,,{\pos(1048,72)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:36.22,0:07:36.72,5-normal,,0,0,0,,{\pos(745,746)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:36.22,0:07:36.72,5-normal,,0,0,0,,{\pos(1048,72)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:36.97,0:07:37.47,5-normal,,0,0,0,,{\pos(745,746)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:36.97,0:07:37.47,5-normal,,0,0,0,,{\pos(1048,72)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:37.72,0:07:38.22,5-normal,,0,0,0,,{\pos(745,746)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:37.72,0:07:38.22,5-normal,,0,0,0,,{\pos(1048,72)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:38.47,0:07:38.72,5-normal,,0,0,0,,{\pos(745,746)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:38.47,0:07:38.72,5-normal,,0,0,0,,{\pos(1048,72)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:28.96,0:07:29.47,5-normal,,0,0,0,,{\pos(728,222)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:29.72,0:07:30.22,5-normal,,0,0,0,,{\pos(728,222)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:30.47,0:07:30.97,5-normal,,0,0,0,,{\pos(728,222)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:31.22,0:07:31.72,5-normal,,0,0,0,,{\pos(728,222)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:31.97,0:07:32.47,5-normal,,0,0,0,,{\pos(728,222)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:32.72,0:07:33.22,5-normal,,0,0,0,,{\pos(728,222)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:33.47,0:07:33.97,5-normal,,0,0,0,,{\pos(728,222)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:34.22,0:07:34.72,5-normal,,0,0,0,,{\pos(728,222)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:34.97,0:07:35.47,5-normal,,0,0,0,,{\pos(728,222)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:35.72,0:07:36.22,5-normal,,0,0,0,,{\pos(728,222)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:36.47,0:07:36.97,5-normal,,0,0,0,,{\pos(728,222)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:37.22,0:07:37.72,5-normal,,0,0,0,,{\pos(728,222)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:37.97,0:07:38.47,5-normal,,0,0,0,,{\pos(728,222)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:29.22,0:07:29.72,5-normal,,0,0,0,,{\pos(1239,655)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:29.97,0:07:30.47,5-normal,,0,0,0,,{\pos(1239,655)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:30.72,0:07:31.22,5-normal,,0,0,0,,{\pos(1239,655)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:31.47,0:07:31.97,5-normal,,0,0,0,,{\pos(1239,655)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:32.22,0:07:32.72,5-normal,,0,0,0,,{\pos(1239,655)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:32.97,0:07:33.47,5-normal,,0,0,0,,{\pos(1239,655)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:33.72,0:07:34.22,5-normal,,0,0,0,,{\pos(1239,655)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:34.47,0:07:34.97,5-normal,,0,0,0,,{\pos(1239,655)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:35.22,0:07:35.72,5-normal,,0,0,0,,{\pos(1239,655)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:35.97,0:07:36.47,5-normal,,0,0,0,,{\pos(1239,655)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:36.72,0:07:37.22,5-normal,,0,0,0,,{\pos(1239,655)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:37.47,0:07:37.97,5-normal,,0,0,0,,{\pos(1239,655)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:38.22,0:07:38.72,5-normal,,0,0,0,,{\pos(1239,655)\fs100\b1\bord4\c&H933CF8&\3c&HFEF7FE&}Badump
+Dialogue: 0,0:07:31.59,0:07:38.72,5-normal,,0,0,0,,{\pos(257,846)\fs70\b1\bord4\c&H680AA5&\3c&HFDF7FE&}My blood is\Npumping like crazy
+Dialogue: 0,0:07:37.01,0:07:38.72,5-normal,,0,0,0,,{\fad(330,0)\bord3\fs70\shad0\c&H880D70&\pos(1029.2,820.4)\3c&HB2F0FA&\b1}Critical overload
+Dialogue: 0,0:07:39.39,0:07:41.48,5-normal,,0,0,0,,{\move(1504,172,1528,79,27,2071)\fs100\b1\bord0\c&HE89538&\fad(420,478)\frz340.5}Phew...
+Dialogue: 0,0:07:53.53,0:07:55.24,5-normal,,0,0,0,,{\move(177,131,169,102,26,610)\frz16.46\fs80\b1\bord3\c&HE88912&\3c&HF5F5F5&\fad(75,0)}I'm sorry...
+Dialogue: 0,0:07:57.03,0:07:57.74,5-normal,,0,0,0,,{\move(1547,108,1574,41,30,697)\frz335.6\fs70\b1\bord4\c&HB3F8FB&\3c&HB35DF7&\fad(103,190)}Waah...
+Dialogue: 0,0:07:57.49,0:07:58.49,6-normal,,0,0,0,,{\fad(75,200)\bord0\fs70\shad0\c&HE08B03&\3c&HA74EE0&\frz12.09\b1\move(421.311,194.644,419.778,163.933,29,988)}She's leaning
+Dialogue: 0,0:09:20.24,0:09:20.74,5-normal,,0,0,0,,{\frz9.16\fs100\b1\bord4\c&H7E30EF&\3c&HFAF6F5&\fad(143,148)\pos(1525,208)}Thud
+Dialogue: 0,0:09:21.24,0:09:21.74,5-normal,,0,0,0,,{\frz9.16\fs100\b1\bord4\c&H7E30EF&\3c&HFAF6F5&\fad(143,148)\pos(1525,208)}Thud
+Dialogue: 0,0:09:22.24,0:09:22.75,5-normal,,0,0,0,,{\frz9.16\fs100\b1\bord4\c&H7E30EF&\3c&HFAF6F5&\fad(143,148)\pos(1525,208)}Thud
+Dialogue: 0,0:09:20.74,0:09:21.24,5-normal,,0,0,0,,{\pos(604,507)\fs100\b1\bord4\c&H7E30EF&\3c&HFAF6F5&\fad(143,148)\frz26.88}Thud
+Dialogue: 0,0:09:21.74,0:09:22.24,5-normal,,0,0,0,,{\pos(604,507)\frz26.88\fs100\b1\bord4\c&H7E30EF&\3c&HFAF6F5&\fad(143,148)}Thud
+Dialogue: 0,0:09:22.75,0:09:23.00,5-normal,,0,0,0,,{\pos(604,507)\frz26.88\fs100\b1\bord4\c&H7E30EF&\3c&HFAF6F5&\fad(143,0)}Thud
+Dialogue: 0,0:09:23.25,0:09:27.00,5-normal,,0,0,0,,{\move(655,132,623,57,21,3733)\frz20.17\fs95\b1\bord3.5\c&HB9316B&\3c&HFFFFFF&\fad(355,0)}Blank...
+Dialogue: 0,0:09:27.00,0:09:28.63,5-normal,,0,0,0,,{\pos(344,915)\fs80\b1\bord4\c&HC7C7C7&\3c&H7E4832&\fad(0,510)}Seminar
+Dialogue: 0,0:09:27.00,0:09:28.63,5-normal,,0,0,0,,{\pos(1617,883)\fs85\b1\bord4\c&H625F51&\3c&H8A8903&\fad(0,510)}Prep
+Dialogue: 0,0:09:30.50,0:09:33.51,6-normal,,0,0,0,,{\fs60\b1\bord3\c&HD5D6DC&\3c&H6370BA&\pos(1409.667,494)}Training session
+Dialogue: 0,0:09:30.50,0:09:33.51,4-normal,,0,0,0,,{\pos(1426,494)\fs60\b1\bord3\c&HD5D6DC&\3c&H6370BA&}Pass record
+Dialogue: 0,0:09:30.50,0:09:33.51,5-normal,,0,0,0,,{\pos(1429,564)\fs60\b1\bord3\c&HD5D6DC&\3c&H6370BA&}Registration open
+Dialogue: 0,0:09:39.26,0:09:40.76,5-normal,,0,0,0,,{\fad(75,0)\bord7.5\fs100\shad0\pos(944,122)\c&HA853F0&\3c&HF8F3F9&\b1}Argh
+Dialogue: 0,0:09:39.26,0:09:40.76,5-normal,,0,0,0,,{\fad(75,0)\bord3.5\fs100\shad0\pos(944,122)\c&HAA81F9&\3c&H600074&\b1}Argh
+Dialogue: 0,0:10:28.48,0:10:34.44,5-normal,,0,0,0,,{\fad(600,0)\bord3\fs70\shad0\c&H1CA329&\3c&HF4F7F6&\frz2.6\move(1398,295.429,1619,295.429,23,5945)\b1\2c&H109121&}Science class
+Dialogue: 0,0:10:28.48,0:10:34.44,5-normal,,0,0,0,,{\move(1399,613,1622,613,23,5945)\fs80\b1\bord4\c&HA86716&\3c&HFAFAFA&\fad(648,0)}College entrance exams
+Dialogue: 0,0:10:28.48,0:10:34.44,5-normal,,0,0,0,,{\move(1105,122,1328,122,23,5945)\fs70\b1\bord4\c&HAA6B1B&\3c&HFAFAFA&\fad(648,0)}Nurse
+Dialogue: 0,0:10:28.48,0:10:34.44,5-normal,,0,0,0,,{\move(1654,110,1877,110,23,5945)\fs70\b1\bord4\c&H9C6B26&\3c&HFAFAFA&\fad(648,0)}Pharmacist
+Dialogue: 0,0:10:29.98,0:10:34.44,5-normal,,0,0,0,,{\move(806,519,1029,519,23,5945)\frz3.148\fs70\b1\bord3\c&H2457FC&\3c&HFAFAFA&\fad(648,0)}Arts class
+Dialogue: 0,0:10:29.98,0:10:34.44,5-normal,,0,0,0,,{\move(818,859,1041,859,23,5945)\fs80\b1\bord4\c&H5226FE&\3c&HFAFAFA&\fad(648,0)}Vocational schools
+Dialogue: 0,0:10:29.98,0:10:34.44,5-normal,,0,0,0,,{\fad(600,0)\bord3\fs70\shad0\c&H84D5FF&\3c&H285BF5&\move(1040,712,1258,712,24,5945)\b1}Yaay!
+Dialogue: 0,0:10:31.99,0:10:34.44,5-normal,,0,0,0,,{\move(601,452,824,452,23,5945)\fs70\b1\bord4\c&HB423D3&\3c&HFAFAFA&\fad(648,0)}Education
+Dialogue: 0,0:10:31.99,0:10:34.44,5-normal,,0,0,0,,{\move(327,60,550,60,23,5945)\fs80\b1\bord4\c&H831C85&\3c&HFAFAFA&\fad(648,0)}College entrance exams
+Dialogue: 0,0:10:48.50,0:10:58.59,5-normal,,0,0,0,,{\fad(600,0)\bord3\fs85\shad0\pos(945,748)\c&H810670&\3c&HC9F9F9&\b1}Kawasaki always gives her friends good advice when they're in doubt
+Dialogue: 0,0:11:20.78,0:11:22.24,5-normal,,0,0,0,,{\fad(450,0)\bord3\fs90\shad0\pos(960,793)\c&H980BC9&\3c&HE2CCF9&\b1}Eavesdropping from a safe distance
+Dialogue: 0,0:11:39.17,0:11:42.13,5-normal,,0,0,0,,{\pos(1574,163)\frz24.8\fs100\b1\bord4\c&H8300C6&\3c&HF8F6F3&\fad(360,0)}Stare...
+Dialogue: 0,0:12:09.91,0:12:12.16,5-normal,,0,0,0,,{\fs65\bord3\shad0\pos(246,348)\3c&H5E63E2&\b1}Fireworks festival
+Comment: 0,0:12:15.67,0:12:20.18,5-normal,,0,0,0,,{\move(771,170,714,206,23,4486)\frz21.05\fax-0.37\fs60\b1\bord3\c&H235B9D&\3c&H6F8BC3&\fad(1,149)}Karaage
+Comment: 0,0:12:15.67,0:12:20.18,5-normal,,0,0,0,,{\move(1052,49,954,100,23,4486)\frz21.05\fax-0.37\fs60\b1\bord3\c&H2D3F6A&\3c&H8186C1&\fad(1,149)}Yakisoba
+Comment: 0,0:12:15.67,0:12:20.18,5-normal,,0,0,0,,{\move(1623,197,1451,233,23,4486)\frz10.71\fax-0.17\fs60\b1\bord3\c&H2645C1&\3c&HA1ACDE&\fad(1,149)}Shaved ice
+Dialogue: 0,0:12:20.59,0:12:23.45,tanda-5,signs,0,0,0,,{\bord4\fs80\shad0\c&HBAA3FE&\3c&H821078&\pos(1359.333,129.667)\frz8.469}Chirpy
+Dialogue: 0,0:12:20.51,0:12:23.45,tanda-5,signs,0,0,0,,{\bord4\fs80\shad0\c&HBAA3FE&\3c&H821078&\pos(884.857,449.285)\frz8.385}Chirpy
+Dialogue: 0,0:12:20.92,0:12:23.43,tanda-5,signs,0,0,0,,{\fad(420,0)\bord3\fs85\shad0\c&H85003F&\3c&HFADDBF&\pos(1513.6,666)\frz14.6}Waiting for fireworks
+Dialogue: 0,0:13:00.63,0:13:01.55,5-normal,,0,0,0,,{\move(329,217,309,172,25,901)\fs100\b1\bord5\c&HCFB6FF&\3c&H5A0877&\fad(180,353)\frz20.41}Hmph!
+Dialogue: 0,0:13:03.34,0:13:04.84,5-normal,,0,0,0,,{\pos(1313,65)\frz9.966\fs85\b1\bord4\c&HDFBAFF&\3c&H8E0BC5&\fad(480,400)}Hehe
+Dialogue: 0,0:15:00.71,0:15:03.71,5-normal,,0,0,0,,{\pos(760,316)\frz22.64\fs80\b1\bord0\c&H752DD9&\fad(450,0)}What did\NI do?
+Dialogue: 0,0:15:03.72,0:15:05.72,5-normal,,0,0,0,,{\pos(1219.143,427)\frz357.2\shad3\fax0.05\fs70\b1\bord2\c&HC9AD20&\3c&H4B462C&\4c&H6AABE1&}\h\h\hCafe & Restaurant GOSTO\h\h\h
+Comment: 0,0:15:03.72,0:15:05.72,5-normal,,0,0,0,,{\pos(1225,459)\frz357.3\fax0.05\fs60\b1\bord1\c&HB39E37&\3c&H37352A&}Cafe & Restaurant GOSTO
+Comment: 0,0:15:03.72,0:15:05.72,5-normal,,0,0,0,,{\pos(451,463)\frz5.421\fax-0.1\fs60\b1\bord4\c&H205790&\3c&H2D4775&}Cafe {\c&H3F768F&\3c&H486271&}& {\c&H205790&\3c&H2D4775&}Restaurant {\c&H3F768F&\3c&H486271&}GOSTO
+Comment: 0,0:15:03.72,0:15:05.72,5-normal,,0,0,0,,{\pos(451,463)\frz5.421\fax-0.1\fs60\b1\bord1\c&H3E4F2A&\3c&H213132&}Cafe & Restaurant GOSTO
+Dialogue: 0,0:16:05.19,0:16:08.65,5-normal,,0,0,0,,{\fad(420,0)\bord4\fs95\shad0\c&HD4A0FB&\3c&H7304AF&\frz16.99\pos(804.8,342.8)\b1}Hmph...
+Dialogue: 0,0:16:16.20,0:16:21.16,5-normal,,0,0,0,,{\fad(600,0)\bord3\fs70\shad0\c&H9D4109&\3c&HBFFAFB&\frz345.8\b1\pos(1392,714.667)}Friends from\Ncheerleading squad
+Dialogue: 0,0:16:38.06,0:16:40.31,5-normal,,0,0,0,,{\frz355.7\fs80\b1\bord0\c&H444444&\pos(972,323)}Designated School Recommendation Application Form
+Dialogue: 0,0:16:38.06,0:16:40.31,5-normal,,0,0,0,,{\frz355.7\fs65\b1\bord0\c&H444444&\pos(343.571,527.857)}Year
+Dialogue: 0,0:16:38.06,0:16:40.31,5-normal,,0,0,0,,{\frz355.7\fs65\b1\bord0\c&H444444&\pos(470,539)}Class
+Dialogue: 0,0:16:38.06,0:16:40.31,5-normal,,0,0,0,,{\frz355.7\fs65\b1\bord0\c&H444444&\pos(619.429,553)}Name
+Dialogue: 0,0:16:38.06,0:16:40.31,5-normal,,0,0,0,,{\frz354.9\fs65\b1\bord3\c&H444444&\3c&HF1F5F0&\pos(513,760.333)}University. Junior College. Vocational School
+Dialogue: 0,0:16:38.06,0:16:40.31,5-normal,,0,0,0,,{\frz354.9\fs65\b1\bord3\c&H444444&\3c&HF1F5F0&\pos(1038,811.667)}Faculty
+Dialogue: 0,0:16:38.06,0:16:40.31,5-normal,,0,0,0,,{\frz354.9\fs65\b1\bord3\c&H444444&\3c&HF1F5F0&\pos(1419.6,842)}Major
+Dialogue: 0,0:17:16.76,0:17:18.97,5-normal,,0,0,0,,{\fad(360,0)\bord3\fs80\shad0\pos(938,763)\c&H449726&\3c&HD7F9DA&\b1}School environment committee meeting
+Dialogue: 0,0:17:23.02,0:17:25.48,5-normal,,0,0,0,,{\pos(937,800)\fs75\b1\bord3\c&H4D8A4A&\3c&HC5F9D4&\fad(630,0)}An awkward conversation
+Dialogue: 0,0:17:37.28,0:17:39.45,5-normal,,0,0,0,,{\pos(790,850)\fs85\b1\bord4\c&H890F6A&\3c&HF8F8F8&\fad(600,559)}A moment to remember his name
+Dialogue: 0,0:18:14.57,0:18:18.28,5-normal,,0,0,0,,{\fad(270,0)\bord4\fs70\shad0\c&HC15916&\3c&HF8F4F1&\pos(343,585)\b1}Honda's personal impression
+Dialogue: 0,0:18:14.90,0:18:18.28,5-normal,,0,0,0,,{\pos(149,52)\fs80\b1\bord4\c&HA4F7FC&\3c&HC1581B&\fad(300,0)}Stiff
+Dialogue: 0,0:18:37.80,0:18:42.05,5-normal,,0,0,0,,{\bord3\fs75\shad0\c&HF0F1F5&\3c&H37239C&\frz11.37\pos(626,151)\b1}Disciplinary committee
+Dialogue: 0,0:19:15.96,0:19:18.22,5-normal,,0,0,0,,{\move(222,416,171,314,28,2239)\frz21.92\fs100\b1\bord5\c&HE48EC8&\3c&H87264A&}Gloom...
+Dialogue: 0,0:19:20.72,0:19:23.22,5-normal,,0,0,0,,{\frz355.7\fs80\b1\bord0\c&H444444&\pos(972,323)}Designated School Recommendation Application Form
+Dialogue: 0,0:19:20.72,0:19:23.22,5-normal,,0,0,0,,{\frz355.7\fs65\b1\bord0\c&H444444&\pos(343.571,527.857)}Year
+Dialogue: 0,0:19:20.72,0:19:23.22,5-normal,,0,0,0,,{\frz355.7\fs65\b1\bord0\c&H444444&\pos(470,539)}Class
+Dialogue: 0,0:19:20.72,0:19:23.22,5-normal,,0,0,0,,{\frz355.7\fs65\b1\bord0\c&H444444&\pos(619.429,553)}Name
+Dialogue: 0,0:19:20.72,0:19:23.22,5-normal,,0,0,0,,{\frz354.9\fs65\b1\bord3\c&H444444&\3c&HF1F5F0&\pos(513,760.333)}University. Junior College. Vocational School
+Dialogue: 0,0:19:20.72,0:19:23.22,5-normal,,0,0,0,,{\frz354.9\fs65\b1\bord3\c&H444444&\3c&HF1F5F0&\pos(1038,811.667)}Faculty
+Dialogue: 0,0:19:20.72,0:19:23.22,5-normal,,0,0,0,,{\frz354.9\fs65\b1\bord3\c&H444444&\3c&HF1F5F0&\pos(1419.6,842)}Major
+Dialogue: 0,0:19:20.72,0:19:23.22,5-normal,,0,0,0,,{\fs80\b1\bord0\c&H5C605B&\pos(911.286,511.571)\frz354.9}Yusuke Tani
+Dialogue: 0,0:19:20.72,0:19:23.22,5-normal,,0,0,0,,{\frz354.6\fs80\b1\bord3\c&H5C605B&\3c&HF1F5F0&\pos(434.2,859.6)}Eisho University
+Dialogue: 0,0:19:20.72,0:19:23.22,5-normal,,0,0,0,,{\pos(1400,968)\frz354.6\fs80\b1\bord3\c&H5C605B&\3c&HF1F5F0&}Education major
+Dialogue: 0,0:19:20.72,0:19:23.22,5-normal,,0,0,0,,{\frz354.6\fs80\b1\bord3\c&H5C605B&\pos(954,924)\3c&HF1F5F0&}Faculty of education
+Dialogue: 0,0:19:47.12,0:19:49.13,5-normal,,0,0,0,,{\frz12.86\fax-0.23\fs100\b1\bord4\c&H6E6C56&\3c&HE5E6E4&\pos(759,376)}\h\h\hTeachers' room\h\h\h
+Dialogue: 0,0:20:05.89,0:20:09.18,5-normal,,0,0,0,,{\fs65\bord3\fad(0,300)\shad0\c&H4E4E4E&\pos(955,145)\3c&HF1F5F0&\b1}Designated School Recommendation Application Form
+Comment: 0,0:20:05.89,0:20:08.90,5-normal,,0,0,0,,{\pos(666,271)\fs30\b1\bord0\c&H969994&}Year
+Comment: 0,0:20:05.89,0:20:08.90,5-normal,,0,0,0,,{\pos(726,271)\fs30\b1\bord0\c&H969994&}Class
+Comment: 0,0:20:05.89,0:20:08.90,5-normal,,0,0,0,,{\pos(796,273)\fs30\b1\bord0\c&H969994&}Name
+Comment: 0,0:20:05.89,0:20:08.90,5-normal,,0,0,0,,{\pos(763,364)\fs25\b1\bord3\c&H969994&\3c&HF1F5F0&}University. Junior College. Vocational School
+Comment: 0,0:20:05.89,0:20:08.90,5-normal,,0,0,0,,{\pos(1026,361)\fs25\b1\bord3\c&H969994&\3c&HF1F5F0&}Faculty
+Comment: 0,0:20:05.89,0:20:08.90,5-normal,,0,0,0,,{\pos(1217,360)\fs25\b1\bord3\c&H969994&\3c&HF1F5F0&}Major
+Dialogue: 0,0:20:13.69,0:20:17.40,5-normal,,0,0,0,,{\pos(1507,79)\frz14.23\fs100\b1\bord4\c&H87008E&\3c&HFFF7FE&\fad(700,0)}Sigh...
+Dialogue: 0,0:20:44.93,0:20:48.47,5-normal,,0,0,0,,{\pos(841,526)\fs100\b1\bord5\c&H790195&\3c&HFCFCFC&}Thump
+Dialogue: 0,0:20:44.93,0:20:48.47,5-normal,,0,0,0,,{\pos(1499,455)\fs100\b1\bord5\c&H790195&\3c&HFCFCFC&}Thump
+Dialogue: 0,0:20:45.76,0:20:48.47,5-normal,,0,0,0,,{\frz21.76\fs85\b1\bord4\c&HB9F9FA&\3c&H920CE9&\fad(567,1)\pos(282.333,109)}What is that...?
+Dialogue: 0,0:20:46.26,0:20:48.48,5-normal,,0,0,0,,{\frz21.76\fs85\b1\bord4\c&H9806F8&\3c&HFFFFFF&\fad(392,1)\pos(318.333,206)}Her laundry detergent?\NHair oil?
+Dialogue: 0,0:20:58.86,0:21:03.40,5-normal,,0,0,0,,{\pos(1514,264)\fs70\b1\bord3\c&H872B61&\3c&HF2DBCE&}Will I pass the private\Nschool interview?
+Dialogue: 0,0:20:58.86,0:21:03.40,5-normal,,0,0,0,,{\pos(1582,781)\fs70\b1\bord3\c&H872B61&\3c&HF2DBCE&}If I don't get\Na tuition waiver,\Ncan I afford\Nfour years of tuition?
+Dialogue: 0,0:20:58.86,0:21:03.40,5-normal,,0,0,0,,{\pos(1116,93)\fs70\b1\bord3\c&H872B61&\3c&HF2DBCE&}What if I don't\Nget picked?
+Dialogue: 0,0:20:58.86,0:21:03.40,5-normal,,0,0,0,,{\pos(340,86)\fs70\b1\bord3\c&H872B61&\3c&HF2DBCE&}Would I have\Nenough time?
+Dialogue: 0,0:20:58.86,0:21:03.40,5-normal,,0,0,0,,{\pos(255,262)\fs70\b1\bord3\c&H872B61&\3c&HF2DBCE&}Exam fees,\Nregular admission...
+Dialogue: 0,0:20:58.86,0:21:03.40,5-normal,,0,0,0,,{\pos(392,592)\fs70\b1\bord3\c&H872B61&\3c&HF2DBCE&}How many schools\Ncan I apply to?
+Dialogue: 0,0:20:58.86,0:21:03.40,5-normal,,0,0,0,,{\pos(226,753)\fs70\b1\bord3\c&H872B61&\3c&HF2DBCE&}Four years of public\Nuniversity tuition
+Dialogue: 0,0:20:58.86,0:21:03.40,5-normal,,0,0,0,,{\pos(291,926)\fs70\b1\bord3\c&H872B61&\3c&HF2DBCE&}What if I fail\Nall of them...
+Dialogue: 0,0:21:03.45,0:21:06.91,5-normal,,0,0,0,,{\pos(1669,128)\fs70\b1\bord3\c&H887A0B&\3c&HDFF5E3&\fad(450,0)}This is\Nmy own choice
+Dialogue: 0,0:21:20.05,0:21:21.92,5-normal,,0,0,0,,{\move(222,416,171,314,28,2239)\frz21.92\fs100\b1\bord5\c&HDF8EC5&\3c&H923859&}Gloom...
+Dialogue: 0,0:21:48.99,0:21:49.20,5-normal,,0,0,0,,{\pos(1023,304)\frz310.4\fs90\b1\bord0\c&H85017D&\fad(99,101)}Punch
+Dialogue: 0,0:21:49.49,0:21:49.70,5-normal,,0,0,0,,{\pos(1023,304)\frz310.4\fs90\b1\bord0\c&H85017D&\fad(99,101)}Punch
+Dialogue: 0,0:21:49.99,0:21:50.20,5-normal,,0,0,0,,{\pos(1023,304)\frz310.4\fs90\b1\bord0\c&H85017D&\fad(99,101)}Punch
+Dialogue: 0,0:21:50.99,0:21:51.20,5-normal,,0,0,0,,{\pos(1023,304)\frz310.4\fs90\b1\bord0\c&H85017D&\fad(99,101)}Punch
+Dialogue: 0,0:21:51.49,0:21:51.70,5-normal,,0,0,0,,{\pos(1023,304)\frz310.4\fs90\b1\bord0\c&H85017D&\fad(99,101)}Punch
+Dialogue: 0,0:22:01.21,0:22:06.47,5-normal,,0,0,0,,{\move(839,129,562,129,27,5240)\frz9.617\fs80\b1\bord4\c&H6E9005&\3c&HA5FCC0&}What's wrong with using\Nthe system that's available?
+Dialogue: 0,0:00:01.52,0:00:03.99,Default,,0,0,0,,Their third year of school had started.
+Dialogue: 0,0:00:03.99,0:00:09.55,Default,,0,0,0,,Each of them raced through\Ntheir final year with no regrets.
+Dialogue: 0,0:00:10.01,0:00:14.44,Default,,0,0,0,,And in the blink of an eye,\Nthe next season had arrived.
+Dialogue: 0,0:01:45.92,0:01:49.52,Default,,0,0,0,,Sis, do we have a bag I can put\Na frisbee and some rackets in?
+Dialogue: 0,0:01:49.52,0:01:50.84,Default Above,,0,0,0,,Huh? You're using those?
+Dialogue: 0,0:01:50.84,0:01:54.08,Default Above,,0,0,0,,I'm going to the big park today,\Nso I thought it'd be fun to bring them.
+Dialogue: 0,0:01:54.08,0:01:54.99,Default Above,,0,0,0,,Oh.
+Dialogue: 0,0:01:54.99,0:01:56.51,Default Above,,0,0,0,,But it's supposed to rain today.
+Dialogue: 0,0:01:56.51,0:01:57.76,Default Above,,0,0,0,,What? For real?
+Dialogue: 0,0:01:57.76,0:01:59.00,Default,,0,0,0,,For real, for real.
+Dialogue: 0,0:01:59.00,0:02:02.12,Default,,0,0,0,,I was planning to play ultimate frisbee\Nwith the tennis club today,
+Dialogue: 0,0:02:02.12,0:02:04.49,Default,,0,0,0,,but we changed it to futsal at an indoor court.
+Dialogue: 0,0:02:04.49,0:02:05.73,Default,,0,0,0,,Go play tennis instead.
+Dialogue: 0,0:02:05.73,0:02:08.91,Default,,0,0,0,,But the weather looks so nice today.
+Dialogue: 0,0:02:10.24,0:02:10.96,Default,,0,0,0,,Ah.
+Dialogue: 0,0:02:10.96,0:02:11.85,Default,,0,0,0,,See?
+Dialogue: 0,0:02:13.71,0:02:14.78,Default,,0,0,0,,Oh, no.
+Dialogue: 0,0:02:14.78,0:02:16.87,Default,,0,0,0,,Are we going to have to cancel?
+Dialogue: 0,0:02:16.87,0:02:19.79,Default,,0,0,0,,It's been a while since we've got\Nto hang out just the two of us.
+Dialogue: 0,0:02:20.21,0:02:23.05,Default,,0,0,0,,I wish we could just change\Nthe destination to somewhere.
+Dialogue: 0,0:02:26.29,0:02:28.54,Default,,0,0,0,,Natsumi-chan, wanna come over to my place?
+Dialogue: 0,0:02:38.29,0:02:40.47,Default,,0,0,0,,I'm sorry, you ended up\Ngetting soaked after all.
+Dialogue: 0,0:02:40.47,0:02:41.56,Default,,0,0,0,,It's all right.
+Dialogue: 0,0:02:41.92,0:02:44.80,Default,,0,0,0,,More than anything,\NI just wanted to see you.
+Dialogue: 0,0:02:44.80,0:02:46.51,Default,,0,0,0,,But still,
+Dialogue: 0,0:02:46.51,0:02:49.19,Default,,0,0,0,,I want to see you anytime I can!
+Dialogue: 0,0:02:51.19,0:02:52.41,Default,,0,0,0,,Me too!
+Dialogue: 0,0:02:52.41,0:02:53.31,Default,,0,0,0,,I see.
+Dialogue: 0,0:02:55.12,0:02:57.00,Default,,0,0,0,,Good job with the cheering squad.
+Dialogue: 0,0:02:57.00,0:02:59.70,Default,,0,0,0,,Man, I felt totally burned out after.
+Dialogue: 0,0:03:09.27,0:03:10.08,Default,,0,0,0,,Oh?
+Dialogue: 0,0:03:15.51,0:03:18.53,Default,,0,0,0,,Is anyone else at home today?
+Dialogue: 0,0:03:19.85,0:03:20.89,Default,,0,0,0,,Huh?!
+Dialogue: 0,0:03:20.89,0:03:21.60,Default,,0,0,0,,Wait...
+Dialogue: 0,0:03:21.60,0:03:24.44,Default,,0,0,0,,That sounded like\NI was asking in a weird way.
+Dialogue: 0,0:03:24.44,0:03:27.09,Default,,0,0,0,,No, maybe I did ask weirdly?
+Dialogue: 0,0:03:27.09,0:03:29.85,Default,,0,0,0,,Huh? What do I do?\NThis is embarrassing!
+Dialogue: 0,0:03:30.34,0:03:31.61,Default,,0,0,0,,You know...
+Dialogue: 0,0:03:31.61,0:03:34.21,Default,,0,0,0,,I forgot to bring anything...
+Dialogue: 0,0:03:34.21,0:03:36.17,Default,,0,0,0,,Oh, I see...
+Dialogue: 0,0:03:38.29,0:03:40.37,Default,,0,0,0,,Welcome, Natsumi-chan!
+Dialogue: 0,0:03:40.37,0:03:42.37,Default,,0,0,0,,She's really here!
+Dialogue: 0,0:03:42.37,0:03:44.20,Default,,0,0,0,,Hm? Has your hair grown?
+Dialogue: 0,0:03:44.20,0:03:45.19,Default,,0,0,0,,Ah, um...
+Dialogue: 0,0:03:45.19,0:03:47.62,Default,,0,0,0,,Don't say that to someone you've never met.
+Dialogue: 0,0:03:47.62,0:03:49.27,Default,,0,0,0,,Did you have lunch already?
+Dialogue: 0,0:03:49.27,0:03:51.32,Default,,0,0,0,,Ah, yes. I did.
+Dialogue: 0,0:03:51.32,0:03:55.00,Default,,0,0,0,,Then I'll bring out\Nmy secret stash of milk manju.
+Dialogue: 0,0:03:55.00,0:03:56.01,Default,,0,0,0,,Huh? What's that?
+Dialogue: 0,0:03:56.01,0:03:58.21,Default,,0,0,0,,Where were you hiding that?!
+Dialogue: 0,0:03:59.29,0:04:01.08,Default,,0,0,0,,All right, look this way.
+Dialogue: 0,0:04:01.08,0:04:02.60,Default,,0,0,0,,Yaay.
+Dialogue: 0,0:04:03.01,0:04:05.27,Default,,0,0,0,,I'll send it to Kasumi-chan.
+Dialogue: 0,0:04:05.73,0:04:07.87,Default,,0,0,0,,She's your older sister, right?
+Dialogue: 0,0:04:07.87,0:04:09.08,Default,,0,0,0,,Yep.
+Dialogue: 0,0:04:10.52,0:04:13.27,Default,,0,0,0,,Your dad would be happy\Nto see this too if he were here.
+Dialogue: 0,0:04:13.77,0:04:16.24,Default,,0,0,0,,I'll send a message into the great beyond.
+Dialogue: 0,0:04:16.24,0:04:17.15,Default,,0,0,0,,Huh?
+Dialogue: 0,0:04:17.15,0:04:19.85,Default,,0,0,0,,Is Kentaro-kun's father...
+Dialogue: 0,0:04:19.85,0:04:20.90,Default,,0,0,0,,That's right.
+Dialogue: 0,0:04:20.90,0:04:21.96,Default,,0,0,0,,He's away on a work assignment.
+Dialogue: 0,0:04:21.96,0:04:23.41,Default,,0,0,0,,Ah...
+Dialogue: 0,0:04:23.41,0:04:26.39,Default,,0,0,0,,Well then, I'm gonna play an escape\Nroom with my club friends.
+Dialogue: 0,0:04:26.39,0:04:28.92,Default,,0,0,0,,It's not even a sport anymore.
+Dialogue: 0,0:04:28.92,0:04:31.13,Default,,0,0,0,,See you later, Natsumi-chan.
+Dialogue: 0,0:04:31.13,0:04:32.75,Default,,0,0,0,,Yes, see you.
+Dialogue: 0,0:04:32.75,0:04:36.11,Default,,0,0,0,,Ken, are you moving to your room?\NWhat about the manju? Don't want any more?
+Dialogue: 0,0:04:36.11,0:04:36.92,Default,,0,0,0,,I'll take them.
+Dialogue: 0,0:04:36.92,0:04:40.72,Default,,0,0,0,,Is your room clean enough\Nto invite someone over?
+Dialogue: 0,0:04:40.72,0:04:42.11,Default,,0,0,0,,I cleaned it up!
+Dialogue: 0,0:04:42.11,0:04:44.53,Default,,0,0,0,,Oh, Natsumi-chan,\Nwhat do you want to drink?
+Dialogue: 0,0:04:44.53,0:04:45.56,Default,,0,0,0,,Ah, um...
+Dialogue: 0,0:04:45.56,0:04:48.32,Default,,0,0,0,,Anything is fine.
+Dialogue: 0,0:04:49.84,0:04:51.01,Default,,0,0,0,,Welcome.
+Dialogue: 0,0:04:54.40,0:04:55.76,Default,,0,0,0,,Wow...
+Dialogue: 0,0:04:56.44,0:04:58.88,Default,,0,0,0,,It's nice having a sofa in your room.
+Dialogue: 0,0:04:58.88,0:05:00.55,Default,,0,0,0,,It's a sofa bed.
+Dialogue: 0,0:05:00.55,0:05:02.84,Default,,0,0,0,,I haven't had it set up like this in ages.
+Dialogue: 0,0:05:04.16,0:05:05.45,Default,,0,0,0,,Sorry, are you tired?
+Dialogue: 0,0:05:05.45,0:05:07.11,Default,,0,0,0,,Not at all. I'm just...
+Dialogue: 0,0:05:07.91,0:05:09.73,Default,,0,0,0,,...kind of shocked.
+Dialogue: 0,0:05:09.73,0:05:10.46,Default,,0,0,0,,Huh?
+Dialogue: 0,0:05:10.46,0:05:13.96,Default,,0,0,0,,You're still the same Kentaro-kun at home.
+Dialogue: 0,0:05:13.96,0:05:16.40,Default,,0,0,0,,Hm? Well, of course I am.
+Dialogue: 0,0:05:16.40,0:05:18.84,Default,,0,0,0,,Yeah, I mean, I know, but...
+Dialogue: 0,0:05:18.84,0:05:21.24,Default,,0,0,0,,There's no difference\Nbetween your "at-home self"
+Dialogue: 0,0:05:21.24,0:05:24.60,Default,,0,0,0,,and your "self when you're\Nwith your school friends."
+Dialogue: 0,0:05:24.95,0:05:26.85,Default,,0,0,0,,Natsumi, you're going out?
+Dialogue: 0,0:05:26.85,0:05:29.60,Default,,0,0,0,,Oh, my, what's with that outfit?
+Dialogue: 0,0:05:29.60,0:05:30.72,Default,,0,0,0,,You really dressed up.
+Dialogue: 0,0:05:30.72,0:05:32.29,Default,,0,0,0,,Who are you going out with?
+Dialogue: 0,0:05:32.29,0:05:34.99,Default,,0,0,0,,My classmate...
+Dialogue: 0,0:05:36.40,0:05:39.45,Default,,0,0,0,,Unlike me, who always\Nhas to choose my words
+Dialogue: 0,0:05:39.45,0:05:42.93,Default,,0,0,0,,because I don't want to be\Nrejected or teased...
+Dialogue: 0,0:05:43.68,0:05:48.12,Default,,0,0,0,,You're true to yourself regardless\Nof whom you're with.
+Dialogue: 0,0:05:50.44,0:05:52.37,Default,,0,0,0,,Wait, hold on.
+Dialogue: 0,0:05:52.37,0:05:57.13,Default,,0,0,0,,But I'm always trying hard\Nto be cool around you.
+Dialogue: 0,0:05:59.93,0:06:02.53,Default,,0,0,0,,Hey, what are you laughing at?
+Dialogue: 0,0:06:06.71,0:06:09.48,Default,,0,0,0,,I printed out the photos\Nfrom the sports festival!
+Dialogue: 0,0:06:09.48,0:06:11.11,Default,,0,0,0,,Oh, seriously?
+Dialogue: 0,0:06:11.73,0:06:13.60,Default,,0,0,0,,Whoa! These are awesome!
+Dialogue: 0,0:06:13.60,0:06:15.77,Default,,0,0,0,,The cheering squad was so cool.
+Dialogue: 0,0:06:15.77,0:06:17.55,Default,,0,0,0,,You should've joined in too.
+Dialogue: 0,0:06:17.55,0:06:19.93,Default,,0,0,0,,No way! I look forward\Nto watching them every year.
+Dialogue: 0,0:06:19.93,0:06:22.48,Default,,0,0,0,,I wouldn't be right if I joined in!
+Dialogue: 0,0:06:22.48,0:06:24.28,Default,,0,0,0,,Huh?
+Dialogue: 0,0:06:24.65,0:06:25.45,Default,,0,0,0,,Oh, this is
+Dialogue: 0,0:06:25.45,0:06:28.03,Default,,0,0,0,,Kawasaki-san leading the athlete's pledge.
+Dialogue: 0,0:06:28.03,0:06:29.71,Default,,0,0,0,,That's our captain.
+Dialogue: 0,0:06:29.71,0:06:33.53,Default,,0,0,0,,This is Gapacho-san who happened\Nto get caught in the background.
+Dialogue: 0,0:06:34.00,0:06:35.54,Default,,0,0,0,,What's he doing?
+Dialogue: 0,0:06:35.54,0:06:38.00,Default,,0,0,0,,And these are photos of the Red Team.
+Dialogue: 0,0:06:38.00,0:06:42.53,Default,,0,0,0,,Satou-san and Azuma-san are in quite a few,\Nso can you give it to them for me?
+Dialogue: 0,0:06:42.53,0:06:45.55,Default,,0,0,0,,Azuma's so funny here.
+Dialogue: 0,0:06:46.09,0:06:49.06,Default,,0,0,0,,Why aren't there more Green Team photos?
+Dialogue: 0,0:06:51.31,0:06:53.39,Default,,0,0,0,,I wanted to watch directly\Nwith my own eyes...
+Dialogue: 0,0:06:53.39,0:06:56.21,Default,,0,0,0,,Oh, I see!
+Dialogue: 0,0:07:09.58,0:07:10.67,Default,,0,0,0,,Got you!
+Dialogue: 0,0:07:12.72,0:07:13.68,Default,,0,0,0,,This okay?
+Dialogue: 0,0:07:14.79,0:07:16.00,Default,,0,0,0,,Yes.
+Dialogue: 0,0:07:17.95,0:07:19.09,Default,,0,0,0,,Huh?
+Dialogue: 0,0:07:19.88,0:07:22.13,Default,,0,0,0,,What do I do? Somehow...
+Dialogue: 0,0:07:24.07,0:07:26.20,Default,,0,0,0,,Natsumi-chan, can I kiss you?
+Dialogue: 0,0:07:26.20,0:07:27.60,Default,,0,0,0,,I'm freaking out...
+Dialogue: 0,0:07:27.60,0:07:28.47,Default,,0,0,0,,Huh?
+Dialogue: 0,0:07:28.47,0:07:30.93,Default,,0,0,0,,My heart's beating way too fast...
+Dialogue: 0,0:07:30.93,0:07:33.27,Default,,0,0,0,,My blood circulation feels all messed up...
+Dialogue: 0,0:07:33.27,0:07:36.52,Default,,0,0,0,,My lower back? My spine? It feels all tingly...
+Dialogue: 0,0:07:36.52,0:07:37.57,Default,,0,0,0,,What?!
+Dialogue: 0,0:07:43.23,0:07:44.49,Default,,0,0,0,,Kiss?!
+Dialogue: 0,0:07:44.49,0:07:47.49,Default,,0,0,0,,Don't repeat it after such a long pause...
+Dialogue: 0,0:07:48.00,0:07:52.13,Default,,0,0,0,,Um, maybe we should wait...\NI might actually die...
+Dialogue: 0,0:07:52.13,0:07:54.04,Default,,0,0,0,,I see.
+Dialogue: 0,0:08:05.92,0:08:07.43,Default,,0,0,0,,Please come again, okay?
+Dialogue: 0,0:08:09.68,0:08:12.12,Default,,0,0,0,,It's so windy!
+Dialogue: 0,0:08:13.71,0:08:15.77,Default,,0,0,0,,Stand over here.
+Dialogue: 0,0:08:16.15,0:08:17.48,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:08:20.20,0:08:24.36,Default,,0,0,0,,I wish I could convey\Nall of these feelings.
+Dialogue: 0,0:08:25.28,0:08:28.21,Default,,0,0,0,,I want him to know how I feel,
+Dialogue: 0,0:08:28.21,0:08:30.95,Default,,0,0,0,,but saying it out loud\Nis too embarrassing.
+Dialogue: 0,0:08:30.95,0:08:32.72,Default,,0,0,0,,I'm full of contradictions.
+Dialogue: 0,0:08:34.44,0:08:35.79,Default,,0,0,0,,Even though I like you...
+Dialogue: 0,0:08:36.27,0:08:36.91,Default,,0,0,0,,Huh?
+Dialogue: 0,0:08:37.49,0:08:38.76,Default,,0,0,0,,Sorry, what did you say?
+Dialogue: 0,0:09:01.64,0:09:02.56,Default,,0,0,0,,Huh?
+Dialogue: 0,0:09:04.11,0:09:09.61,Default,,0,0,0,,I always worry about what people\Nthink of me, and I hesitate all the time...
+Dialogue: 0,0:09:09.99,0:09:12.11,Default,,0,0,0,,But when I'm with Kentaro-kun...
+Dialogue: 0,0:09:12.63,0:09:14.87,Default,,0,0,0,,Even I can't believe
+Dialogue: 0,0:09:15.37,0:09:18.67,Default,,0,0,0,,how selfish and insatiable I am.
+Dialogue: 0,0:09:30.51,0:09:33.51,Default,,0,0,0,,Three hours of study is brutal...
+Dialogue: 0,0:09:33.93,0:09:36.76,Default,,0,0,0,,How about we get something\Nsweet on the way back?
+Dialogue: 0,0:09:37.36,0:09:38.93,Default,,0,0,0,,Everything is so...
+Dialogue: 0,0:09:39.27,0:09:40.77,Default,,0,0,0,,...colorless!
+Dialogue: 0,0:09:40.77,0:09:42.17,Default,,0,0,0,,Colorless?
+Dialogue: 0,0:09:42.17,0:09:45.33,Default,,0,0,0,,Studying for entrance exams\Ntakes up all my time.
+Dialogue: 0,0:09:45.33,0:09:48.77,Default,,0,0,0,,It's totally different from when we were\Ntaking high school entrance exams.
+Dialogue: 0,0:09:48.77,0:09:50.03,Default,,0,0,0,,Of course it is.
+Dialogue: 0,0:09:50.44,0:09:53.84,Default,,0,0,0,,I wonder when the last time\NI hung out with Tani-kun was.
+Dialogue: 0,0:09:53.84,0:09:55.66,Default,,0,0,0,,You can still see him at school, right?
+Dialogue: 0,0:09:55.66,0:09:58.07,Default,,0,0,0,,I know, but I feel like
+Dialogue: 0,0:09:58.07,0:10:02.19,Default,,0,0,0,,maybe I'm the one who's more lonely\Nbecause we can't see each other.
+Dialogue: 0,0:10:02.19,0:10:04.91,Default,,0,0,0,,Maybe it's not really about loneliness.
+Dialogue: 0,0:10:04.91,0:10:07.39,Default,,0,0,0,,He is just focusing harder\Non the entrance exam than you.
+Dialogue: 0,0:10:07.39,0:10:09.67,Default,,0,0,0,,Don't bring logic into this.
+Dialogue: 0,0:10:10.27,0:10:13.18,Default,,0,0,0,,Tani-kun says he wants\Nto go into education.
+Dialogue: 0,0:10:13.18,0:10:15.68,Default,,0,0,0,,Oh, really? Same as me.
+Dialogue: 0,0:10:16.09,0:10:19.40,Default,,0,0,0,,So it makes sense you guys\Nwant to go to university, right?
+Dialogue: 0,0:10:19.40,0:10:22.55,Default,,0,0,0,,He's always wanted to become a teacher,
+Dialogue: 0,0:10:22.55,0:10:28.44,Default,,0,0,0,,and he's known what path he wanted\Nto take ever since our first year.
+Dialogue: 0,0:10:28.44,0:10:29.90,Default,,0,0,0,,It feels like everyone
+Dialogue: 0,0:10:29.90,0:10:32.08,Default,,0,0,0,,actually has a proper goal.
+Dialogue: 0,0:10:32.08,0:10:34.45,Default,,0,0,0,,I envy that.
+Dialogue: 0,0:10:34.81,0:10:37.35,Default,,0,0,0,,It's not just about getting a job vaguely,
+Dialogue: 0,0:10:37.35,0:10:42.65,Default,,0,0,0,,but it's cool that they're working toward\Na goal they set their eyes on way back when.
+Dialogue: 0,0:10:43.33,0:10:44.83,Default,,0,0,0,,Suzuki, you really are hilarious.
+Dialogue: 0,0:10:44.83,0:10:47.08,Default,,0,0,0,,Hey, I'm being completely serious here.
+Dialogue: 0,0:10:48.15,0:10:51.43,Default Above,,0,0,0,,Since you're kind\Nof wishy-washy about everything,
+Dialogue: 0,0:10:51.43,0:10:53.76,Default Above,,0,0,0,,just go see him whenever you can.
+Dialogue: 0,0:10:53.76,0:10:57.19,Default Above,,0,0,0,,You can recharge your battery\Nand then switch back into study mode.
+Dialogue: 0,0:10:57.19,0:10:58.60,Default Above,,0,0,0,,I see.
+Dialogue: 0,0:11:00.23,0:11:03.32,Default,,0,0,0,,I really don't feel like\Ngoing home and studying.
+Dialogue: 0,0:11:03.32,0:11:04.73,Default,,0,0,0,,You're saying that again.
+Dialogue: 0,0:11:04.73,0:11:09.24,Default,,0,0,0,,Whenever I take a little break, I end up\Nscrolling through social media for hours.
+Dialogue: 0,0:11:09.24,0:11:12.16,Default,,0,0,0,,I look up apartment rents\Naround universities,
+Dialogue: 0,0:11:12.16,0:11:15.69,Default,,0,0,0,,or check out what the campuses of universities\Nway above my academic level are like
+Dialogue: 0,0:11:15.69,0:11:17.52,Default,,0,0,0,,even though there's no way I'm getting in.
+Dialogue: 0,0:11:17.52,0:11:19.96,Default,,0,0,0,,Yeah, I totally feel you.
+Dialogue: 0,0:11:19.96,0:11:21.56,Default Above,,0,0,0,,So do I.
+Dialogue: 0,0:11:22.24,0:11:24.13,Default,,0,0,0,,Do you ever do that, Tani-kun?
+Dialogue: 0,0:11:24.13,0:11:25.87,Default,,0,0,0,,No, not really.
+Dialogue: 0,0:11:25.87,0:11:29.13,Default,,0,0,0,,Seriously? How do you become\Nso damn disciplined?
+Dialogue: 0,0:11:29.61,0:11:33.53,Default,,0,0,0,,I just do what I'm supposed\Nto do at the moment.
+Dialogue: 0,0:11:33.53,0:11:35.63,Default,,0,0,0,,That's the hard part!
+Dialogue: 0,0:11:36.09,0:11:37.89,Default,,0,0,0,,Hey, you.
+Dialogue: 0,0:11:37.89,0:11:39.14,Default,,0,0,0,,She's here.
+Dialogue: 0,0:11:42.99,0:11:44.89,Default,,0,0,0,,Do you have cram school today?
+Dialogue: 0,0:11:45.27,0:11:46.24,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:11:46.24,0:11:49.47,Default,,0,0,0,,Then we'll have to say goodbye soon.
+Dialogue: 0,0:11:52.56,0:11:53.92,Default,,0,0,0,,Yuuchimu...
+Dialogue: 0,0:11:53.92,0:11:55.08,Default,,0,0,0,,Chimu...?
+Dialogue: 0,0:11:55.08,0:11:58.66,Default,,0,0,0,,They call summer the most crucial\Nperiod for entrance exam prep,
+Dialogue: 0,0:11:58.66,0:12:02.91,Default,,0,0,0,,and I fully understand that we're gonna\Nbe busy during this time, but...
+Dialogue: 0,0:12:03.31,0:12:06.16,Default,,0,0,0,,But when you hear "summer,"\Ndoesn't it remind you of something?
+Dialogue: 0,0:12:06.61,0:12:07.40,Default,,0,0,0,,Hm?
+Dialogue: 0,0:12:09.92,0:12:11.25,Default,,0,0,0,,Ah!
+Dialogue: 0,0:12:12.17,0:12:15.67,Default,,0,0,0,,Whoa, there are so many people here.
+Dialogue: 0,0:12:15.67,0:12:19.25,Default,,0,0,0,,This is so different\Nfrom the place we went to last year.
+Dialogue: 0,0:12:19.25,0:12:20.39,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:12:23.43,0:12:26.48,Default,,0,0,0,,Wasn't it hard to come here\Nwearing a yukata?
+Dialogue: 0,0:12:26.48,0:12:28.06,Default,,0,0,0,,It was a piece of cake.
+Dialogue: 0,0:12:28.47,0:12:29.84,Default,,0,0,0,,Since we're here anyway,
+Dialogue: 0,0:12:29.84,0:12:33.69,Default,,0,0,0,,I'm gonna recharge myself up and work\Nmy butt off through summer break!
+Dialogue: 0,0:12:34.04,0:12:37.76,Default,,0,0,0,,By the way, how did you do\Non the practice exam the other day?
+Dialogue: 0,0:12:39.20,0:12:41.76,Default,,0,0,0,,It wasn't as bad as I expected,
+Dialogue: 0,0:12:41.76,0:12:43.80,Default,,0,0,0,,but it's not enough\Nto make me feel confident.
+Dialogue: 0,0:12:43.80,0:12:45.52,Default,,0,0,0,,Oh, I see.
+Dialogue: 0,0:12:45.52,0:12:49.03,Default,,0,0,0,,I've got a practice exam at the very\Nbeginning of summer break too.
+Dialogue: 0,0:12:49.03,0:12:51.21,Default,,0,0,0,,I'm scared to face reality.
+Dialogue: 0,0:12:51.21,0:12:54.00,Default,,0,0,0,,But it's important to know\Nyour current level, right?
+Dialogue: 0,0:12:54.00,0:12:55.96,Default,,0,0,0,,Ah, yeah.
+Dialogue: 0,0:12:56.36,0:13:00.55,Default,,0,0,0,,I need to face the reality\Nand take things one step at a time.
+Dialogue: 0,0:13:01.45,0:13:02.67,Default,,0,0,0,,I'll do my best.
+Dialogue: 0,0:13:09.89,0:13:12.73,Default,,0,0,0,,You said you were having trouble\Ndeciding which school to apply to.
+Dialogue: 0,0:13:12.73,0:13:14.04,Default,,0,0,0,,Have you narrowed it down?
+Dialogue: 0,0:13:15.17,0:13:19.61,Default,,0,0,0,,Well, I managed to figure\Nsomething out for now, though.
+Dialogue: 0,0:13:20.00,0:13:23.57,Default,,0,0,0,,You know, unlike you guys,\NI don't have any dreams for the future
+Dialogue: 0,0:13:23.57,0:13:26.12,Default,,0,0,0,,or anything in particular I want to become.
+Dialogue: 0,0:13:26.61,0:13:30.12,Default,,0,0,0,,But I guess it's because\NI've always been like this.
+Dialogue: 0,0:13:30.12,0:13:36.41,Default,,0,0,0,,I want to go to university so I can keep as\Nmany options open for myself as possible.
+Dialogue: 0,0:13:36.85,0:13:39.38,Default,,0,0,0,,Is it okay to think that way?
+Dialogue: 0,0:13:39.72,0:13:43.52,Default,,0,0,0,,But when I look at you, it feels like\Nyou're moving straight along your path
+Dialogue: 0,0:13:43.52,0:13:46.96,Default,,0,0,0,,since you're having a dream.
+Dialogue: 0,0:13:46.96,0:13:48.64,Default,,0,0,0,,That's not necessarily true.
+Dialogue: 0,0:13:49.04,0:13:51.13,Default,,0,0,0,,Whether you have a goal in mind or not,
+Dialogue: 0,0:13:51.13,0:13:53.59,Default,,0,0,0,,going to university isn't the end goal.
+Dialogue: 0,0:13:53.59,0:13:56.85,Default,,0,0,0,,I don't think you need to decide\Neverything right now.
+Dialogue: 0,0:13:57.33,0:13:58.85,Default,,0,0,0,,You think so?
+Dialogue: 0,0:13:58.85,0:14:00.92,Default,,0,0,0,,I hope you're right.
+Dialogue: 0,0:14:01.40,0:14:02.68,Default,,0,0,0,,Thanks.
+Dialogue: 0,0:14:04.89,0:14:06.00,Default,,0,0,0,,A dream...
+Dialogue: 0,0:14:06.83,0:14:09.27,Default,,0,0,0,,Oh, the fireworks are starting!
+Dialogue: 0,0:14:10.01,0:14:13.67,Default,,0,0,0,,My dad is a teacher...
+Dialogue: 0,0:14:13.67,0:14:19.27,Default,,0,0,0,,Ever since I was a little kid, it somehow\Nfelt natural that I wanted to become one too.
+Dialogue: 0,0:14:19.27,0:14:21.17,Default,,0,0,0,,So that's what I chose.
+Dialogue: 0,0:14:22.03,0:14:24.47,Default,,0,0,0,,It's not that I chose this path.
+Dialogue: 0,0:14:24.47,0:14:27.11,Default,,0,0,0,,I just never saw any other path...
+Dialogue: 0,0:14:27.11,0:14:29.91,Default,,0,0,0,,Wow, so pretty!
+Dialogue: 0,0:14:36.19,0:14:37.69,Default,,0,0,0,,Even in just this past year,
+Dialogue: 0,0:14:38.65,0:14:40.97,Default,,0,0,0,,I've constantly been discovering things
+Dialogue: 0,0:14:40.97,0:14:44.32,Default,,0,0,0,,I'd never encountered before\Nand scenery I'd never noticed.
+Dialogue: 0,0:14:47.13,0:14:49.44,Default,,0,0,0,,I don't think I know enough
+Dialogue: 0,0:14:50.17,0:14:52.65,Default,,0,0,0,,to be able to limit myself\Nto a single path anymore.
+Dialogue: 0,0:14:54.89,0:14:56.22,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:14:56.22,0:14:58.71,Default,,0,0,0,,Huh? For what?
+Dialogue: 0,0:14:59.40,0:15:00.61,Default,,0,0,0,,I've started having doubts.
+Dialogue: 0,0:15:00.61,0:15:01.48,Default,,0,0,0,,What?
+Dialogue: 0,0:15:04.59,0:15:07.72,Default,,0,0,0,,I think I'm going to apply for\Nthe designated school recommendation.
+Dialogue: 0,0:15:07.72,0:15:08.56,Default,,0,0,0,,Huh?
+Dialogue: 0,0:15:09.32,0:15:10.27,Default,,0,0,0,,Which one?
+Dialogue: 0,0:15:10.27,0:15:11.35,Default,,0,0,0,,Eisho University.
+Dialogue: 0,0:15:11.35,0:15:12.11,Default,,0,0,0,,What?
+Dialogue: 0,0:15:13.05,0:15:14.31,Default,,0,0,0,,That's pretty far.
+Dialogue: 0,0:15:14.76,0:15:18.11,Default,,0,0,0,,Wait, are your grades even\Ngood enough to get a recommendation?
+Dialogue: 0,0:15:18.11,0:15:21.11,Default,,0,0,0,,I'm all right if it's just\Nmemorization-heavy subjects.
+Dialogue: 0,0:15:21.11,0:15:23.00,Default,,0,0,0,,Oh, wow. Impressive.
+Dialogue: 0,0:15:23.00,0:15:27.29,Default,,0,0,0,,Once you understand math's formula,\Nit's just plug and chug.
+Dialogue: 0,0:15:27.29,0:15:28.53,Default,,0,0,0,,There it is.
+Dialogue: 0,0:15:28.53,0:15:31.12,Default,,0,0,0,,The thing people who are good\Nat science and math always say.
+Dialogue: 0,0:15:31.48,0:15:35.07,Default,,0,0,0,,Didn't you say your first choice\Nwas a public university?
+Dialogue: 0,0:15:35.07,0:15:40.01,Default,,0,0,0,,Yeah, but if I get lucky and qualify for\Na scholarship, tuition will be cheaper.
+Dialogue: 0,0:15:40.01,0:15:41.38,Default,,0,0,0,,To be honest,
+Dialogue: 0,0:15:41.38,0:15:44.95,Default,,0,0,0,,I just want to get this whole\Nstudying-for-exams life over.
+Dialogue: 0,0:15:46.79,0:15:49.32,Default,,0,0,0,,Well, I can't blame you.
+Dialogue: 0,0:15:49.32,0:15:53.09,Default,,0,0,0,,Anyway, I don't want to depend\Non my family for money,
+Dialogue: 0,0:15:53.09,0:15:54.64,Default,,0,0,0,,and I want to get out of this place.
+Dialogue: 0,0:15:55.45,0:15:57.77,Default,,0,0,0,,I see.
+Dialogue: 0,0:15:58.37,0:15:59.40,Default,,0,0,0,,Then...
+Dialogue: 0,0:15:59.40,0:16:04.47,Default,,0,0,0,,I was going to tell you about the community\Ncenter's free study room days,
+Dialogue: 0,0:16:04.47,0:16:06.52,Default,,0,0,0,,but I guess you don't need it.
+Dialogue: 0,0:16:06.52,0:16:08.09,Default,,0,0,0,,Why are you kinda pissed?
+Dialogue: 0,0:16:11.99,0:16:13.91,Default,,0,0,0,,Zuma-chin, are you looking for someone?
+Dialogue: 0,0:16:13.91,0:16:14.91,Default,,0,0,0,,Huh?
+Dialogue: 0,0:16:14.91,0:16:16.55,Default Above,,0,0,0,,What? Why?
+Dialogue: 0,0:16:16.55,0:16:19.26,Default Above,,0,0,0,,You've been looking toward\Nthe entrance for a while,
+Dialogue: 0,0:16:19.26,0:16:21.17,Default Above,,0,0,0,,so I thought you were looking for your bias.
+Dialogue: 0,0:16:21.17,0:16:22.21,Default,,0,0,0,,My what?
+Dialogue: 0,0:16:22.21,0:16:23.16,Default,,0,0,0,,Is that true?
+Dialogue: 0,0:16:23.16,0:16:24.17,Default,,0,0,0,,No way.
+Dialogue: 0,0:16:24.17,0:16:25.41,Default,,0,0,0,,Oh, guess not.
+Dialogue: 0,0:16:25.41,0:16:28.75,Default,,0,0,0,,In our first and second years, there were\Nupperclassmen we'd be crushing on!
+Dialogue: 0,0:16:28.75,0:16:32.43,Default,,0,0,0,,We used to go to the cafeteria\Njust for a chance to see them.
+Dialogue: 0,0:16:32.43,0:16:34.09,Default,,0,0,0,,Wow...
+Dialogue: 0,0:16:34.09,0:16:36.68,Default,,0,0,0,,We never really did stuff like that, right?
+Dialogue: 0,0:16:36.68,0:16:38.06,Default,,0,0,0,,True that.
+Dialogue: 0,0:16:38.95,0:16:40.31,Default,,0,0,0,,Are you going to submit that?
+Dialogue: 0,0:16:40.31,0:16:42.67,Default,,0,0,0,,You're aiming for\Na national public school, right?
+Dialogue: 0,0:16:42.67,0:16:45.17,Default,,0,0,0,,Are you really okay with Eisho University?
+Dialogue: 0,0:16:45.17,0:16:47.68,Default,,0,0,0,,Well, they do have\Nan Education Department.
+Dialogue: 0,0:16:47.68,0:16:50.65,Default,,0,0,0,,The campus is pretty damn far away, though.
+Dialogue: 0,0:16:50.65,0:16:52.21,Default,,0,0,0,,It's not too long of a commute.
+Dialogue: 0,0:16:53.58,0:16:56.37,Default,,0,0,0,,You know what designated school\Nrecommendations are like, right?
+Dialogue: 0,0:16:56.37,0:16:59.29,Default,,0,0,0,,Everyone resents you since you\Ndon't have to study for exams anymore.
+Dialogue: 0,0:16:59.29,0:17:02.23,Default,,0,0,0,,After admission, any problems\Nget reported to our school.
+Dialogue: 0,0:17:02.23,0:17:06.27,Default,,0,0,0,,You also have to maintain\Ngood behavior and all that.
+Dialogue: 0,0:17:06.27,0:17:07.09,Default,,0,0,0,,But...
+Dialogue: 0,0:17:07.49,0:17:09.53,Default,,0,0,0,,You're applying too, aren't you?
+Dialogue: 0,0:17:09.53,0:17:11.59,Default,,0,0,0,,Yeah, I am.
+Dialogue: 0,0:17:13.47,0:17:15.56,Default,,0,0,0,,I guess you're not changing your mind, huh.
+Dialogue: 0,0:17:18.98,0:17:21.17,Default,,0,0,0,,Isn't the teacher taking forever?
+Dialogue: 0,0:17:21.17,0:17:22.27,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:17:25.88,0:17:28.09,Default,,0,0,0,,What should I talk about?
+Dialogue: 0,0:17:28.09,0:17:31.01,Default,,0,0,0,,No, would it be creepy\Nif I tried to talk to her now?
+Dialogue: 0,0:17:31.01,0:17:34.24,Default,,0,0,0,,Taira, are you applying for\Nthe designated school recommendation?
+Dialogue: 0,0:17:34.24,0:17:35.83,Default,,0,0,0,,Yeah, I am.
+Dialogue: 0,0:17:35.83,0:17:37.63,Default Above,,0,0,0,,I mean, you were talking to...
+Dialogue: 0,0:17:39.41,0:17:41.00,Default Above,,0,0,0,,Tani-kun and coming down on him like,
+Dialogue: 0,0:17:41.00,0:17:45.39,Default,,0,0,0,,"Applying designated school\Nrecommendations is a sin."
+Dialogue: 0,0:17:45.39,0:17:48.76,Default,,0,0,0,,I didn't put it like some\Nscene from a literary novel.
+Dialogue: 0,0:17:48.76,0:17:51.95,Default,,0,0,0,,We were aiming for the same university,\Nso I couldn't help being curious.
+Dialogue: 0,0:17:51.95,0:17:55.41,Default,,0,0,0,,Wait, is it Eisho University? You too?
+Dialogue: 0,0:17:55.41,0:17:56.23,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:17:56.23,0:17:57.64,Default,,0,0,0,,Whoa, seriously?
+Dialogue: 0,0:17:57.64,0:17:59.08,Default,,0,0,0,,That makes us rivals.
+Dialogue: 0,0:17:59.08,0:18:00.83,Default,,0,0,0,,Yeah, I guess so.
+Dialogue: 0,0:18:00.83,0:18:02.98,Default,,0,0,0,,But wouldn't that make it\Nyour fault if Tani-kun
+Dialogue: 0,0:18:02.98,0:18:04.75,Default,,0,0,0,,gave up on it because of what you said?
+Dialogue: 0,0:18:04.75,0:18:07.12,Default,,0,0,0,,What you did earlier wasn't cool.
+Dialogue: 0,0:18:07.90,0:18:11.09,Default,,0,0,0,,No, I'm not seriously trying to stop him...
+Dialogue: 0,0:18:11.09,0:18:14.12,Default,,0,0,0,,Besides, he's not the type to change\Nhis mind based on what others say.
+Dialogue: 0,0:18:14.12,0:18:16.43,Default,,0,0,0,,Oh, that's true.
+Dialogue: 0,0:18:16.43,0:18:17.77,Default,,0,0,0,,"True?" Really?
+Dialogue: 0,0:18:18.29,0:18:21.89,Default,,0,0,0,,Oh, sorry. The printer was acting up,\Nso I got held up.
+Dialogue: 0,0:18:23.39,0:18:25.99,Default,,0,0,0,,We spent longer waiting\Nfor him than anything else.
+Dialogue: 0,0:18:25.99,0:18:27.54,Default,,0,0,0,,Yeah. Seriously.
+Dialogue: 0,0:18:27.96,0:18:32.97,Default,,0,0,0,,By the way, Honda-san, you volunteered\Nfast for the student-life committee.
+Dialogue: 0,0:18:32.97,0:18:34.70,Default,,0,0,0,,For the designated school recommendation?
+Dialogue: 0,0:18:34.70,0:18:37.80,Default,,0,0,0,,Huh? No. I just...
+Dialogue: 0,0:18:37.80,0:18:42.06,Default,,0,0,0,,...wanted to wear an armband\Non my school uniform at least once.
+Dialogue: 0,0:18:42.48,0:18:44.95,Default,,0,0,0,,I wanted to join\Nthe school discipline committee,
+Dialogue: 0,0:18:44.95,0:18:46.56,Default,,0,0,0,,but our school doesn't have one.
+Dialogue: 0,0:18:46.56,0:18:49.82,Default,,0,0,0,,She's a weird one for sure...
+Dialogue: 0,0:18:49.82,0:18:51.57,Default,,0,0,0,,What about you, Taira?
+Dialogue: 0,0:18:51.57,0:18:56.07,Default,,0,0,0,,I thought homeroom would never end\Nif no one raised their hand.
+Dialogue: 0,0:18:56.43,0:18:58.44,Default,,0,0,0,,So you sacrificed yourself, huh.
+Dialogue: 0,0:19:00.08,0:19:03.15,Default,,0,0,0,,Hey, I wanna try everything\Non the cafeteria menu.
+Dialogue: 0,0:19:03.15,0:19:04.33,Default,,0,0,0,,Anyone wanna join me?
+Dialogue: 0,0:19:04.33,0:19:06.48,Default,,0,0,0,,That sounds fun. Let's do it!
+Dialogue: 0,0:19:06.48,0:19:08.34,Default,,0,0,0,,Oh, I'm glad someone else is on my level!
+Dialogue: 0,0:19:08.34,0:19:10.15,Default,,0,0,0,,Leave it to me!
+Dialogue: 0,0:19:13.45,0:19:16.13,Default,,0,0,0,,So, what should we eat tomorr—
+Dialogue: 0,0:19:16.13,0:19:17.28,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:19:24.64,0:19:25.52,Default,,0,0,0,,Tani.
+Dialogue: 0,0:19:25.98,0:19:28.23,Default,,0,0,0,,I'm submitting this today.
+Dialogue: 0,0:19:28.59,0:19:30.11,Default,,0,0,0,,About that...
+Dialogue: 0,0:19:30.88,0:19:32.30,Default,,0,0,0,,I've decided not to apply.
+Dialogue: 0,0:19:32.30,0:19:32.98,Default,,0,0,0,,Huh?
+Dialogue: 0,0:19:33.44,0:19:35.92,Default,,0,0,0,,Was it because of what I said?
+Dialogue: 0,0:19:35.92,0:19:37.29,Default,,0,0,0,,It has nothing to do with that.
+Dialogue: 0,0:19:37.29,0:19:38.25,Default,,0,0,0,,It doesn't?
+Dialogue: 0,0:19:39.79,0:19:41.87,Default,,0,0,0,,This is my own choice.
+Dialogue: 0,0:19:42.53,0:19:43.62,Default,,0,0,0,,Oh...
+Dialogue: 0,0:19:44.07,0:19:45.29,Default,,0,0,0,,I see.
+Dialogue: 0,0:19:57.08,0:19:58.08,Default,,0,0,0,,Did you submit yours?
+Dialogue: 0,0:19:58.08,0:20:01.56,Default,,0,0,0,,Yeah. Whatever happens,\Nno hard feelings, okay?
+Dialogue: 0,0:20:01.56,0:20:02.63,Default,,0,0,0,,Ah, okay...
+Dialogue: 0,0:20:05.89,0:20:08.75,Default,,0,0,0,,Why am I suddenly having second thoughts...?
+Dialogue: 0,0:20:08.75,0:20:11.37,Default,,0,0,0,,Come on. If you're going to submit it,\Nhand it over.
+Dialogue: 0,0:20:11.37,0:20:12.33,Default,,0,0,0,,Yes...
+Dialogue: 0,0:20:15.59,0:20:16.72,Default,,0,0,0,,Hm?
+Dialogue: 0,0:20:16.72,0:20:17.40,Default,,0,0,0,,Ah.
+Dialogue: 0,0:20:17.40,0:20:18.56,Default,,0,0,0,,I forgot my phone!
+Dialogue: 0,0:20:18.56,0:20:20.18,Default,,0,0,0,,Sorry, I'm gonna go back to the class.
+Dialogue: 0,0:20:20.18,0:20:21.39,Default,,0,0,0,,Want me to wait?
+Dialogue: 0,0:20:21.39,0:20:23.83,Default,,0,0,0,,It's fine. We're heading in\Ndifferent directions anyway.
+Dialogue: 0,0:20:24.21,0:20:26.37,Default,,0,0,0,,Then see you tomorrow.
+Dialogue: 0,0:20:26.37,0:20:27.51,Default,,0,0,0,,Bye.
+Dialogue: 0,0:20:37.60,0:20:38.36,Default,,0,0,0,,Hm?
+Dialogue: 0,0:20:42.72,0:20:44.93,Default,,0,0,0,,It's the girl from lunch break.
+Dialogue: 0,0:20:44.93,0:20:47.46,Default,,0,0,0,,She smells so good...
+Dialogue: 0,0:20:48.95,0:20:50.85,Default,,0,0,0,,Now that I've submitted it,
+Dialogue: 0,0:20:51.23,0:20:55.40,Default,,0,0,0,,it's tough turning something in and having\Nno idea who they're going to choose...
+Dialogue: 0,0:20:55.40,0:20:58.86,Default,,0,0,0,,But if I get through this,\Nmy future path will basically be decided.
+Dialogue: 0,0:20:58.86,0:21:02.15,Default,,0,0,0,,But, even if I got in...
+Dialogue: 0,0:21:04.17,0:21:06.91,Default,,0,0,0,,There's no point\Ncomparing myself to others, but...
+Dialogue: 0,0:21:09.23,0:21:11.48,Default,,0,0,0,,She was cute.
+Dialogue: 0,0:21:12.61,0:21:15.67,Default,,0,0,0,,Suddenly feeling jealous of other people,
+Dialogue: 0,0:21:16.01,0:21:19.80,Default,,0,0,0,,getting all excited or depressed\Nover the smallest things.
+Dialogue: 0,0:21:19.80,0:21:21.93,Default,,0,0,0,,This is almost like...
+Dialogue: 0,0:21:23.13,0:21:24.48,Default,,0,0,0,,No, no, no!
+Dialogue: 0,0:21:25.81,0:21:27.31,Default,,0,0,0,,Stop thinking about it!
+Dialogue: 0,0:21:27.68,0:21:29.62,Default,,0,0,0,,This isn't like that at all!
+Dialogue: 0,0:21:29.62,0:21:31.47,Default,,0,0,0,,It's definitely not!
+Dialogue: 0,0:21:31.47,0:21:33.44,Default,,0,0,0,,Geez!
+Dialogue: 0,0:21:34.43,0:21:35.79,Default,,0,0,0,,Ah, sorry!
+Dialogue: 0,0:21:40.36,0:21:42.11,Default,,0,0,0,,Oh, it's you, Azuma.
+Dialogue: 0,0:21:47.08,0:21:48.48,Default,,0,0,0,,Hey...
+Dialogue: 0,0:21:48.95,0:21:50.91,Default,,0,0,0,,Don't ram into someone and smile like that!
+Dialogue: 0,0:21:50.91,0:21:51.96,Default,,0,0,0,,I'm sorry!
+Dialogue: 0,0:21:52.53,0:21:54.71,Default,,0,0,0,,I was lost in thought just now.
+Dialogue: 0,0:21:54.71,0:21:56.21,Default,,0,0,0,,Wait, what was I thinking about?
+Dialogue: 0,0:21:56.76,0:21:58.31,Default,,0,0,0,,It's totally one.
+Dialogue: 0,0:22:01.22,0:22:02.73,Default,,0,0,0,,After that,
+Dialogue: 0,0:22:02.73,0:22:06.47,Default,,0,0,0,,Honda ended up winning\Nthe designated recommendation spot.
+Dialogue: 0,0:22:06.47,0:22:09.60,Default,,0,0,0,,I know I just submitted it, but...
+Dialogue: 0,0:22:09.60,0:22:10.48,Default,,0,0,0,,Hm?
+Dialogue: 0,0:22:10.48,0:22:12.63,Default,,0,0,0,,I'm probably going to lose\Nthe selection anyway,
+Dialogue: 0,0:22:12.63,0:22:14.84,Default,,0,0,0,,so tell me when the self-study room is open.
+Dialogue: 0,0:22:14.84,0:22:16.17,Default,,0,0,0,,I guess I've got no choice!
+Dialogue: 0,0:22:16.17,0:22:20.61,Default,,0,0,0,,And the two of them had plenty\Nmore studying ahead of them.

@@ -1,0 +1,433 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:19.79,0:00:23.71,5-normal,,0,0,0,,{\fad(750,900)\blur0\bord4\fs90\shad0\pos(990,174)\c&H372269&\3c&H674FF6&\b1}Dark history
+Dialogue: 0,0:00:45.52,0:00:49.98,5-normal,signs,0,0,0,,{\fad(0,150)\blur0\bord3\fs95\shad0\pos(960,734)\c&H3F40FA&\3c&HF6F6FA&\b1}Death flag
+Dialogue: 0,0:00:52.69,0:00:56.53,5-normal,signs,0,0,0,,{\fad(900,0)\fs95\blur0\bord0\shad0\pos(960,379)\c&H201F1D&\b1}If Yomi kills Sol
+Dialogue: 0,0:01:07.21,0:01:11.05,5-normal,signs,0,0,0,,{\fad(900,0)\fs95\blur0\bord0\shad0\c&H101414&\pos(960,343)\b1}If Yomi fails to kill Sol
+Dialogue: 0,0:01:24.31,0:01:27.31,5-normal,signs,0,0,0,,{\blur0\bord2\fs95\shad0\c&H48CBF1&\3c&HEFF7FF&\move(896,1033.2,308,-190,24,2446)\b1}Aaarrghhh
+Dialogue: 0,0:01:28.23,0:01:33.99,5-normal,signs,0,0,0,,{\blur0\bord4\fs80\shad0\c&HEA4A68&\3c&HEACCCE&\b1\pos(1425.886,402.857)}Aahhh!
+Dialogue: 0,0:03:04.08,0:03:08.41,6-normal,,0,0,0,,{\fs70\fad(450,500)\blur0\bord2.5\shad0\c&HCDA864&\3c&HFFFFFF&\pos(1811,895)\b1}Death Flag 4: {\c&HAECE4C&}No Matter Who Dies, I'll Be the One Suspected Anyway
+Dialogue: 0,0:04:16.23,0:04:17.61,5-normal,signs,0,0,0,,{\blur0\fs70\bord0\shad0\c&H0A0515&\pos(572.571,111.999)\b1}Ugh! I just imagined it!
+Dialogue: 0,0:04:28.12,0:04:37.13,5-normal,signs,0,0,0,,{\blur0\bord3\fs85\shad0\c&H4747FD&\3c&HFFFFFF&\pos(1749.333,247.333)\b1}Argh
+Dialogue: 0,0:05:33.31,0:05:38.15,5-normal,signs,0,0,0,,{\fs65\bord2\shad0\pos(679,144)\3c&H292826&\b1}Thud Thud
+Dialogue: 0,0:05:47.07,0:05:48.45,5-normal,signs,0,0,0,,{\fad(50,180)\blur0\bord3\fs75\shad0\c&H322345&\3c&HFFFFFF&\pos(1640,301.866)\b1}The next day
+Dialogue: 0,0:09:04.06,0:09:04.69,5-normal,,0,0,0,,{\pos(621,131)\fs80\b1\bord0\c&H140F14&}Is that a {\bord3\c&H342EFB&\3c&H0D163A&}crime?!
+Dialogue: 0,0:09:31.84,0:09:35.80,5-normal,,0,0,0,,{\pos(751,727)\frz18.5\fs65\b1\bord3\c&H475676&\3c&HFEFEFE&\fad(600,200)}A nobody
+Dialogue: 0,0:09:35.59,0:09:44.23,5-normal,,0,0,0,,{\blur0\fad(300,0)\bord0\fs80\shad0\c&H8A00EE&\pos(381.777,52.444)\b1}Carrying a foldable chair
+Dialogue: 0,0:09:35.59,0:09:41.22,5-normal,,0,0,0,,{\fad(300,0)\blur0\bord3\fs65\shad0\c&H3F25FF&\3c&HFEFEE1&\pos(976.889,409.778)\b1}Smile
+Dialogue: 0,0:09:35.67,0:09:41.22,5-normal,,0,0,0,,{\pos(723,391)\fs60\b1\bord0\c&H0C010C&\fad(270,0)}Aww
+Dialogue: 0,0:09:41.22,0:09:44.23,5-normal,,0,0,0,,{\fad(0,0)\blur0\bord3\fs65\shad0\c&H3D3058&\3c&HFEFEFE&\pos(1057,380.571)\b1}Serious face
+Dialogue: 0,0:10:18.76,0:10:22.51,5-normal,,0,0,0,,{\frz356.9\bord0\fs75\c&HD567FE&\b1\pos(395,377)}Set off a {\c&HC4ABF6&}magic trap
+Dialogue: 0,0:10:22.76,0:10:24.52,5-normal,,0,0,0,,{\blur0\fs95\bord0\shad0\c&H3A11FF&\frz355.1\pos(302,235)\b1}Set off
+Dialogue: 0,0:11:07.47,0:11:09.64,5-normal,,0,0,0,,{\fs100\b1\bord3\c&HFFDB14&\3c&HD52A08&\frz342\pos(1121.286,249.571)}My leg
+Dialogue: 0,0:11:38.96,0:11:41.72,5-normal,,0,0,0,,{\pos(960,106)\fs85\b1\bord3\c&H7D70FF&\3c&HFFFFFF&}Eek... {\c&HFE946D&}They turned it to dust
+Dialogue: 0,0:13:20.98,0:13:23.94,5-normal,,0,0,0,,{\blur0\fs85\fad(360,0)\bord4\shad0\pos(960,128)\c&H000000&\3c&H2000D0&\b1}The Dark History of the Reincarnated Villainess
+Dialogue: 0,0:13:23.94,0:13:28.70,5-normal,,0,0,0,,{\blur0\bord3\fs80\shad0\c&HAA6F80&\3c&HF9FEFB&\b1\pos(872,554)}Yomi's glove
+Dialogue: 0,0:13:54.52,0:14:03.48,5-normal,signs,0,0,0,,{\blur0\fad(420,0)\bord3\fs80\shad0\c&HFFC140&\3c&H3B3734&\pos(500,747.333)\b1}Gulp...
+Dialogue: 0,0:14:23.21,0:14:27.63,5-normal,,0,0,0,,{\fs85\b1\bord3\c&H9C7EFD&\3c&HDD5253&\pos(1781,340.333)}Fwish
+Dialogue: 0,0:14:27.63,0:14:39.65,5-normal,signs,0,0,0,,{\blur0\bord3\fs80\shad0\c&H524362&\3c&HFFFFFF&\pos(862,278.571)\b1}Support
+Dialogue: 0,0:15:24.69,0:15:31.20,5-normal,signs,0,0,0,,{\blur0\bord3\fs80\shad0\c&H2E204B&\3c&HFFFFFF&\pos(513.333,79.333)\b1}Support 2
+Dialogue: 0,0:15:26.73,0:15:31.20,5-normal,,0,0,0,,{\move(1216,525,1387,114,29,4450)\frz337.2\fs65\b1\bord0\c&H82F674&\fad(478,0)}That's right
+Dialogue: 0,0:16:05.44,0:16:05.98,5-normal,signs,0,0,0,,{\blur0\fad(150,210)\bord3\fs100\shad0\c&HB50E2B&\3c&H390FDF&\pos(808,105)\b1}Bloodlust
+Dialogue: 0,0:16:05.44,0:16:05.98,5-normal,,0,0,0,,{\pos(908,621)\fs85\b1\bord3\c&H06DAFF&\3c&H7EF765&\fad(180,180)}Thud
+Dialogue: 0,0:16:47.11,0:16:50.11,5-normal,,0,0,0,,{\pos(528,143)\fs65\b1\bord0\c&H2D2055&}They risk their lives for the heroine
+Dialogue: 0,0:17:21.39,0:17:26.06,5-normal,signs,0,0,0,,{\fad(50,0)\blur0\bord2.5\fs95\shad0\pos(960,796)\c&H312446&\3c&HF6EBFE&\b1}Group visit to a shrine on a school trip
+Dialogue: 0,0:18:09.35,0:18:14.78,5-normal,signs,0,0,0,,{\blur0\bord3\fs70\shad0\frz13.71\c&H343B55&\3c&HCCE0FD&\pos(372.857,318.286)\b1}All for my own magic powers
+Dialogue: 0,0:18:46.81,0:18:50.02,5-normal,signs,0,0,0,,{\frz25.16\fs65\b1\bord0\c&HD6D3CA&\fad(450,0)\pos(570,239.143)}Sol wouldn't hold back\Nas long as Konoha's involved
+Dialogue: 0,0:19:13.63,0:19:22.55,5-normal,signs,0,0,0,,{\blur0\fad(0,480)\bord3\fs80\shad0\c&H35264D&\3c&HF1EEEF&\pos(424,200)\b1}Dominant hand
+Dialogue: 0,0:19:13.63,0:19:22.55,5-normal,signs,0,0,0,,{\blur0\fad(0,480)\bord3\fs80\shad0\c&H35264D&\3c&HF1EEEF&\frz9.182\b1\pos(1344.8,109.6)}That time\Nshe fell off the roof
+Dialogue: 0,0:19:36.40,0:19:42.66,5-normal,signs,0,0,0,,{\blur0\bord3\fs80\shad0\c&H7B5D37&\pos(464,215)\b1}Sol
+Dialogue: 0,0:19:42.66,0:19:46.49,5-normal,signs,0,0,0,,{\blur0\fad(0,900)\bord0\fs90\shad0\c&H191125&\pos(382,218)\b1}Death
+Dialogue: 0,0:19:42.66,0:19:47.20,5-normal,,0,0,0,,{\pos(541,752)\fs70\b1\bord0\c&HFDC14B&\fad(0,1859)}Waaaaa
+Dialogue: 0,0:19:56.92,0:19:57.42,5-normal,signs,0,0,0,,{\blur0\bord0\fs100\shad0\c&H02060F&\pos(1704,522)\b1}Snap
+Dialogue: 0,0:20:09.39,0:20:15.40,5-normal,signs,0,0,0,,{\blur0\bord0\fs70\shad0\c&H6240FF&\3c&HB5FFFE&\frz27.42\b1\pos(261.634,196.41)}Dash
+Dialogue: 0,0:20:46.18,0:20:46.68,4-normal,,0,0,0,,{\fs65\b1\bord2.5\c&H01CBFA&\3c&H4D42EB&\pos(1502,294.667)}Can
+Dialogue: 0,0:20:46.68,0:20:47.18,6-normal,,0,0,0,,{\fs65\b1\bord2.5\c&H01CBFA&\3c&H4D42EB&\pos(447.857,238.429)}cel
+Dialogue: 0,0:20:47.18,0:20:47.55,4-normal,,0,0,0,,{\fs65\b1\bord2.5\c&H01CBFA&\3c&H4D42EB&\pos(1669,725.333)}it
+Dialogue: 0,0:20:53.94,0:20:56.19,4-normal,,0,0,0,,{\blur0\bord2\fs75\shad0\c&H574DFA&\3c&H320361&\b1\pos(198,359)}Noooo!
+Dialogue: 0,0:21:14.79,0:21:18.54,5-normal,,0,0,0,,{\pos(899,81)\fs90\b1\bord3.5\c&H8DFEFD&\3c&HFF72B0&}Ruffle Ruffle
+Dialogue: 0,0:21:20.92,0:21:25.05,5-normal,,0,0,0,,{\move(1006,-211,1006,101,26,4114)\fs80\b1\bord3\c&HDFB2FF&\3c&HE3FAFF&}Please stop, both of you!
+Dialogue: 0,0:21:36.06,0:21:41.57,5-normal,,0,0,0,,{\pos(899,81)\fad(0,1354)\fs90\b1\bord3.5\c&H8DFEFD&\3c&HFF72B0&}Ruffle Ruffle
+Dialogue: 0,0:21:48.57,0:21:52.33,5-normal,signs,0,0,0,,{\blur0\bord4\fs75\shad0\c&HDD813C&\pos(1680,542)\3c&HE9FFFE&\b1}Calm down...
+Dialogue: 0,0:21:48.57,0:21:52.33,5-normal,signs,0,0,0,,{\blur0\bord1\fs75\shad0\c&HDD7F31&\pos(1680,542)\b1}Calm down...
+Dialogue: 0,0:23:39.89,0:23:54.91,4-normal,signs,0,0,0,,{\pos(131,808)\blur0\fs63\bord2.5\shad0\c&H000000&\3c&HFFFFFF&\b1}Next Time
+Dialogue: 0,0:23:39.89,0:23:54.91,4-normal,signs,0,0,0,,{\pos(131,868)\blur0\fs70\bord2.5\shad0\c&H000000&\3c&HFFFFFF&\b1}Measure the Sick Person's Fever by Touching Their Forehead
+Dialogue: 0,0:00:00.58,0:00:02.07,Default,,0,0,0,,Back in middle school,
+Dialogue: 0,0:00:02.07,0:00:07.32,Default,,0,0,0,,I wrote a story starring a heroine\Nwith my name, "Konoha."
+Dialogue: 0,0:00:07.32,0:00:10.99,Default,,0,0,0,,It was a fantasy adventure\Nabout love and magic.
+Dialogue: 0,0:00:13.07,0:00:16.58,Default,,0,0,0,,But I had an accident\Non my way home from work.
+Dialogue: 0,0:00:17.89,0:00:22.90,Default,,0,0,0,,And was reincarnated into \Nthe story I wrote... 'Dark History.'
+Dialogue: 0,0:00:22.90,0:00:26.23,Default,,0,0,0,,I didn't become the heroine Konoha\NI had wanted to be...
+Dialogue: 0,0:00:26.23,0:00:31.62,Default,,0,0,0,,But I was reincarnated as the villainess\Nwho tries to kill the heroine, Iana Magnolia.
+Dialogue: 0,0:00:36.50,0:00:39.55,Default,,0,0,0,,I'll take care of him for you.
+Dialogue: 0,0:00:39.55,0:00:45.53,Default,,0,0,0,,Unbelievably, Yomi said he would take out Sol,\Nthe highly skilled assassin for Iana's sake.
+Dialogue: 0,0:00:46.28,0:00:50.62,Default,,0,0,0,,In other words, that means a 'death flag'\Nhas just been raised for me.
+Dialogue: 0,0:00:50.62,0:00:52.53,Default,,0,0,0,,Allow me to explain it in simple terms.
+Dialogue: 0,0:00:53.30,0:00:56.54,Default,,0,0,0,,If Yomi kills Sol:
+Dialogue: 0,0:00:56.54,0:00:59.31,Default,,0,0,0,,- Sol! Sol!\N- 1. Konoha will grieve Sol's death
+Dialogue: 0,0:00:59.31,0:01:00.54,Default,,0,0,0,,- Sol! Sol!\N- and start looking for the culprit.
+Dialogue: 0,0:01:00.94,0:01:03.54,Default,,0,0,0,,2. She'll find out Yomi did it for my sake.
+Dialogue: 0,0:01:04.19,0:01:07.05,Default,,0,0,0,,3. I'll be suspected as\Nthe mastermind and executed!
+Dialogue: 0,0:01:08.00,0:01:10.70,Default,,0,0,0,,If Yomi fails to kill Sol:
+Dialogue: 0,0:01:11.05,0:01:14.05,Default,,0,0,0,,1. It will come out that he tried to kill Sol.
+Dialogue: 0,0:01:14.05,0:01:17.06,Default,,0,0,0,,2. I'll be suspected as\Nthe mastermind and executed!
+Dialogue: 0,0:01:17.06,0:01:19.21,Default,,0,0,0,,Either way, I'm finished!
+Dialogue: 0,0:01:19.21,0:01:21.30,Default,,0,0,0,,Talking him out of it\Nwon't be enough!
+Dialogue: 0,0:01:21.30,0:01:24.71,Default,,0,0,0,,No matter how many times I pull them out,\Nthese flags grow back right away!
+Dialogue: 0,0:01:24.71,0:01:26.81,Default,,0,0,0,,Aaarrghhh!
+Dialogue: 0,0:01:28.92,0:01:33.99,Default,,0,0,0,,I have to stop him no matter what!
+Dialogue: 0,0:03:14.97,0:03:17.59,Default,,0,0,0,,Lady Konoha, here's your tea and sweets.
+Dialogue: 0,0:03:17.59,0:03:19.03,Default,,0,0,0,,Thank you, Sol.
+Dialogue: 0,0:03:19.03,0:03:23.24,Default,,0,0,0,,Sol's waiting on my big sister.
+Dialogue: 0,0:03:23.24,0:03:24.23,Default,,0,0,0,,Lady Iana?!
+Dialogue: 0,0:03:24.65,0:03:26.76,Default,,0,0,0,,Yomi doesn't seem to be around...
+Dialogue: 0,0:03:28.31,0:03:31.66,Default,,0,0,0,,I thought I remembered\Neverything in my Dark History...
+Dialogue: 0,0:03:31.66,0:03:35.24,Default,,0,0,0,,But I'm somewhat unconfident\Nabout details unrelated to the story.
+Dialogue: 0,0:03:52.92,0:03:54.80,Default,,0,0,0,,Huh? Wind?
+Dialogue: 0,0:03:57.43,0:03:58.63,Default,,0,0,0,,Sol?!
+Dialogue: 0,0:04:06.68,0:04:08.84,Default,,0,0,0,,Is something the matter, Lady Iana?
+Dialogue: 0,0:04:09.60,0:04:12.11,Default,,0,0,0,,That's my line!
+Dialogue: 0,0:04:12.43,0:04:16.23,Default,,0,0,0,,Is your foot okay? Your knee?\NAny bones sticking out?
+Dialogue: 0,0:04:16.23,0:04:18.45,Default,,0,0,0,,Ugh! I just imagined it!
+Dialogue: 0,0:04:18.45,0:04:20.62,Default,,0,0,0,,Don't be reckless\Njust because you're young!
+Dialogue: 0,0:04:22.96,0:04:27.06,Default,,0,0,0,,Could it be you're worried about me?
+Dialogue: 0,0:04:28.12,0:04:29.82,Default,,0,0,0,,Oh, no...!
+Dialogue: 0,0:04:29.82,0:04:32.53,Default,,0,0,0,,He already suspects me!
+Dialogue: 0,0:04:32.53,0:04:34.85,Default,,0,0,0,,You're too obvious, you villainess.
+Dialogue: 0,0:04:34.85,0:04:36.51,Default,,0,0,0,,What are you scheming?
+Dialogue: 0,0:04:37.88,0:04:39.63,Default,,0,0,0,,I'm fine.
+Dialogue: 0,0:04:40.45,0:04:41.51,Default,,0,0,0,,What about Lady Konoha?!
+Dialogue: 0,0:04:41.51,0:04:44.01,Default,,0,0,0,,Sol! I'll go call someone!
+Dialogue: 0,0:04:46.74,0:04:50.67,Default,,0,0,0,,I sensed a suspicious presence,\Nthough it seems I came too late.
+Dialogue: 0,0:04:50.67,0:04:53.75,Default,,0,0,0,,And he still managed to pull off\Nthat dodge? Wow...
+Dialogue: 0,0:04:53.75,0:04:55.69,Default,,0,0,0,,Could that have been magic?
+Dialogue: 0,0:04:56.28,0:04:59.79,Default,,0,0,0,,Pardon me. It's also possible\Nthat it was a gust of wind.
+Dialogue: 0,0:04:59.79,0:05:01.77,Default,,0,0,0,,Yeah, that's right...
+Dialogue: 0,0:05:01.77,0:05:05.64,Default,,0,0,0,,Besides, there's no one in this estate\Nwho can use magic.
+Dialogue: 0,0:05:05.64,0:05:07.84,Default,,0,0,0,,Yeah, that's right...
+Dialogue: 0,0:05:07.84,0:05:10.04,Default,,0,0,0,,Wait! There is one!
+Dialogue: 0,0:05:10.04,0:05:11.35,Default,,0,0,0,,What is it?
+Dialogue: 0,0:05:11.35,0:05:13.04,Default,,0,0,0,,Ah, no, nothing...
+Dialogue: 0,0:05:13.48,0:05:15.76,Default,,0,0,0,,If the story had gone as planned,
+Dialogue: 0,0:05:15.76,0:05:18.24,Default,,0,0,0,,Konoha would have\Nawakened her magic by now.
+Dialogue: 0,0:05:18.24,0:05:22.53,Default,,0,0,0,,That's why many of the people who become\Nher enemies are also able to use magic.
+Dialogue: 0,0:05:23.42,0:05:28.29,Default,,0,0,0,,Ah, now I remember.\NThat's why Yomi studied abroad...
+Dialogue: 0,0:05:28.29,0:05:30.74,Default,,0,0,0,,...to research magic and poisons.
+Dialogue: 0,0:05:30.74,0:05:33.31,Default,,0,0,0,,That gust was caused by Yomi's magic.
+Dialogue: 0,0:05:33.31,0:05:35.74,Default,,0,0,0,,But don't cast magic at my butler,
+Dialogue: 0,0:05:35.74,0:05:38.32,Default,,0,0,0,,who can dodge even surprise attacks elegantly!
+Dialogue: 0,0:05:38.32,0:05:39.40,Default,,0,0,0,,He'll find out!
+Dialogue: 0,0:05:47.25,0:05:48.42,Default,,0,0,0,,The next day.
+Dialogue: 0,0:05:49.67,0:05:53.68,Default,,0,0,0,,For a change of pace, I'll spend the day\Nin the courtyard with Yomi.
+Dialogue: 0,0:05:53.68,0:05:55.33,Default,,0,0,0,,The roses are so pretty.
+Dialogue: 0,0:05:57.69,0:06:00.01,Default,,0,0,0,,It's my sister and Sir Ginoford.
+Dialogue: 0,0:06:00.01,0:06:01.47,Default,,0,0,0,,You may sleep if you're sleepy.
+Dialogue: 0,0:06:02.04,0:06:04.29,Default,,0,0,0,,You were up late reading\Nlast night, weren't you?
+Dialogue: 0,0:06:06.69,0:06:07.68,Default,,0,0,0,,But...
+Dialogue: 0,0:06:07.68,0:06:10.77,Default,,0,0,0,,Just take a nap.\NI'll be right here watching over you.
+Dialogue: 0,0:06:14.10,0:06:16.47,Default,,0,0,0,,Oh, if it's not Iana and Sir Yomi.
+Dialogue: 0,0:06:16.47,0:06:17.98,Default,,0,0,0,,Are you here to get some sun?
+Dialogue: 0,0:06:19.18,0:06:21.37,Default,,0,0,0,,He's not flustered at all...
+Dialogue: 0,0:06:22.11,0:06:24.36,Default,,0,0,0,,Wait, Sol?! You're here too?!
+Dialogue: 0,0:06:24.36,0:06:26.40,Default,,0,0,0,,I saw nothing.
+Dialogue: 0,0:06:26.40,0:06:27.87,Default,,0,0,0,,Talk about a stealth butler.
+Dialogue: 0,0:06:27.87,0:06:30.24,Default,,0,0,0,,That's my main hero\Nand heroine for you.
+Dialogue: 0,0:06:30.24,0:06:33.21,Default,,0,0,0,,By the way, Sir Ginoford,
+Dialogue: 0,0:06:33.21,0:06:36.37,Default,,0,0,0,,would you like some tea while you're\Nwaiting for Konoha to wake up?
+Dialogue: 0,0:06:36.37,0:06:37.28,Default,,0,0,0,,Yomi!
+Dialogue: 0,0:06:37.28,0:06:41.62,Default,,0,0,0,,I heard you cultivate tea\Nextensively on your land.
+Dialogue: 0,0:06:41.62,0:06:46.39,Default,,0,0,0,,So I brought you some of the finest leaves\Nfrom the Lily Kingdom for you to enjoy.
+Dialogue: 0,0:06:46.77,0:06:49.91,Default,,0,0,0,,The leaves from the Lily Kingdom?\NThese are some unusual blends.
+Dialogue: 0,0:06:49.91,0:06:51.19,Default,,0,0,0,,I'll try some.
+Dialogue: 0,0:06:51.60,0:06:55.24,Default,,0,0,0,,There's a special technique to steeping them,\Nso let me do it for you.
+Dialogue: 0,0:06:55.72,0:06:56.85,Default,,0,0,0,,And for you too.
+Dialogue: 0,0:06:57.19,0:06:58.57,Default,,0,0,0,,No, I'm good.
+Dialogue: 0,0:06:58.57,0:07:00.10,Default,,0,0,0,,No need to hesitate.
+Dialogue: 0,0:07:00.65,0:07:01.43,Default,,0,0,0,,Okay.
+Dialogue: 0,0:07:02.21,0:07:03.61,Default,,0,0,0,,No, you can't!
+Dialogue: 0,0:07:04.03,0:07:06.84,Default,,0,0,0,,Yomi's well-versed in toxicology!
+Dialogue: 0,0:07:10.96,0:07:13.08,Default,,0,0,0,,He's serving them tea...
+Dialogue: 0,0:07:13.08,0:07:15.33,Default,,0,0,0,,It's got to be poisoned!
+Dialogue: 0,0:07:15.33,0:07:16.00,Default,,0,0,0,,Oops! Sorry!
+Dialogue: 0,0:07:16.00,0:07:17.83,Default,,0,0,0,,I tripped on a cat!
+Dialogue: 0,0:07:20.92,0:07:23.60,Default,,0,0,0,,Sorry, Yomi. I was clumsy.
+Dialogue: 0,0:07:23.60,0:07:26.05,Default,,0,0,0,,Heh. It's not a problem.
+Dialogue: 0,0:07:26.49,0:07:29.61,Default,,0,0,0,,Poisoning didn't suit your fancy, I see.\NWhat a pity.
+Dialogue: 0,0:07:29.61,0:07:32.56,Default,,0,0,0,,Hey, can you not meet\Nmy expectations for once?!
+Dialogue: 0,0:07:32.87,0:07:34.61,Default,,0,0,0,,Are you all right, you two?
+Dialogue: 0,0:07:34.61,0:07:37.67,Default,,0,0,0,,I'll tidy this up. Be careful\Nnot to touch the broken pieces.
+Dialogue: 0,0:07:37.67,0:07:39.64,Default,,0,0,0,,Sol! No, that's...!
+Dialogue: 0,0:07:39.64,0:07:41.57,Default,,0,0,0,,This smell...
+Dialogue: 0,0:07:41.57,0:07:43.57,Default,,0,0,0,,Argh, Sol! No need to look!
+Dialogue: 0,0:07:43.57,0:07:46.22,Default,,0,0,0,,I can't let him see the poisoned tea!
+Dialogue: 0,0:07:46.22,0:07:49.97,Default,,0,0,0,,Sol is an assassin. If he looks closely,\Nhe'll figure it out for sure!
+Dialogue: 0,0:07:49.97,0:07:50.83,Default,,0,0,0,,Achoo!
+Dialogue: 0,0:07:51.33,0:07:53.35,Default,,0,0,0,,Konoha, are you cold?
+Dialogue: 0,0:07:53.35,0:07:55.45,Default,,0,0,0,,I'm sorry, Sir Ginoford.
+Dialogue: 0,0:07:55.45,0:08:00.36,Default,,0,0,0,,Come on, we'll clean this up.\NWill you go get my sister a blanket?
+Dialogue: 0,0:08:00.36,0:08:01.03,Default,,0,0,0,,But...
+Dialogue: 0,0:08:01.03,0:08:02.96,Default,,0,0,0,,You'll need to bring some cleaning tools too!
+Dialogue: 0,0:08:02.96,0:08:04.87,Default,,0,0,0,,Okay, let's go, Yomi.\NCome with me.
+Dialogue: 0,0:08:04.87,0:08:06.67,Default,,0,0,0,,Huh? Wait, Iana.
+Dialogue: 0,0:08:06.67,0:08:09.88,Default,,0,0,0,,You'll fall, so let's take it slow. Okay?
+Dialogue: 0,0:08:11.92,0:08:14.43,Default,,0,0,0,,He touches me so gently.
+Dialogue: 0,0:08:15.48,0:08:20.01,Default,,0,0,0,,As the child of a count,\NYomi's received proper education.
+Dialogue: 0,0:08:20.01,0:08:24.69,Default,,0,0,0,,Even if he is a villain,\Nhe's not violent or stupid.
+Dialogue: 0,0:08:27.87,0:08:29.87,Default,,0,0,0,,As a child, Yomi had no confidence...
+Dialogue: 0,0:08:29.87,0:08:34.18,Default,,0,0,0,,...and was bullied by his brothers.
+Dialogue: 0,0:08:35.74,0:08:39.51,Default,,0,0,0,,If he hadn't met the villainess Iana,\Nwho stayed composed
+Dialogue: 0,0:08:39.51,0:08:41.95,Default,,0,0,0,,even while being scorned\Nby those around her...
+Dialogue: 0,0:08:41.95,0:08:43.82,Default,,0,0,0,,If he had never looked up to her...
+Dialogue: 0,0:08:46.47,0:08:50.04,Default,,0,0,0,,He's a decent guy when it comes\Nto anything other than Iana.
+Dialogue: 0,0:08:50.04,0:08:52.68,Default,,0,0,0,,He's got status, looks,\Nand a good personality.
+Dialogue: 0,0:08:53.05,0:08:55.93,Default,,0,0,0,,Why would he fall for someone like me?
+Dialogue: 0,0:08:58.68,0:08:59.64,Default,,0,0,0,,Wait...
+Dialogue: 0,0:09:00.62,0:09:03.12,Default,,0,0,0,,That's because I wrote him that way!
+Dialogue: 0,0:09:03.12,0:09:03.95,Default,,0,0,0,,Is that a crime?!
+Dialogue: 0,0:09:03.95,0:09:04.69,Default,,0,0,0,,Iana?
+Dialogue: 0,0:09:05.95,0:09:08.03,Default,,0,0,0,,To begin with: "The heroine targeted by
+Dialogue: 0,0:09:08.03,0:09:10.45,Default,,0,0,0,,- her handsome childhood-friend-turned-villain."\N- Villains are hot!
+Dialogue: 0,0:09:10.45,0:09:13.36,Default,,0,0,0,,"The heroine who's hurt by having\Nto defeat that childhood friend."
+Dialogue: 0,0:09:13.36,0:09:14.45,Default,,0,0,0,,Yomi...
+Dialogue: 0,0:09:14.81,0:09:18.77,Default,,0,0,0,,"The heroine whose wounded heart is\Nhealed by her handsome companion."
+Dialogue: 0,0:09:19.29,0:09:21.49,Default,,0,0,0,,Konoha, it's not your fault.
+Dialogue: 0,0:09:21.49,0:09:22.46,Default,,0,0,0,,Guys...
+Dialogue: 0,0:09:22.78,0:09:23.86,Default,,0,0,0,,- It's truly wonderful.\N- For the sake of this
+Dialogue: 0,0:09:23.86,0:09:25.16,Default,,0,0,0,,- It's truly wonderful.\N- three-step self-satisfaction,
+Dialogue: 0,0:09:25.16,0:09:27.59,Default,,0,0,0,,Yomi is doomed to die!
+Dialogue: 0,0:09:27.59,0:09:31.51,Default,,0,0,0,,My past self, who came up with such\Na cruel setting, was absolutely despicable!
+Dialogue: 0,0:09:31.84,0:09:35.96,Default Above,,0,0,0,,Well, at the time,\NI did have a lot of frustrations, though.
+Dialogue: 0,0:09:35.96,0:09:38.43,Default,,0,0,0,,That looks heavy. I'll carry half for you.
+Dialogue: 0,0:09:38.43,0:09:41.23,Default,,0,0,0,,Aww, really? Thanks~
+Dialogue: 0,0:09:41.23,0:09:43.03,Default,,0,0,0,,Satou, you can carry four, right?
+Dialogue: 0,0:09:43.03,0:09:44.23,Default,,0,0,0,,Y-Yeah...
+Dialogue: 0,0:09:44.23,0:09:47.46,Default,,0,0,0,,I want the heroine treatment too!
+Dialogue: 0,0:09:47.46,0:09:50.24,Default,,0,0,0,,But still, why didn't I realize it sooner?
+Dialogue: 0,0:09:50.57,0:09:54.15,Default,,0,0,0,,I have no right to be mad at Yomi.
+Dialogue: 0,0:09:54.15,0:09:58.64,Default,,0,0,0,,Yomi, listen to me.\NYou have to stop what you—
+Dialogue: 0,0:10:01.25,0:10:04.95,Default,,0,0,0,,You poor thing.\NYou're trembling...
+Dialogue: 0,0:10:04.95,0:10:07.25,Default,,0,0,0,,That butler scared you, didn't he?
+Dialogue: 0,0:10:10.16,0:10:13.01,Default,,0,0,0,,Heh. But it's all right, Iana.
+Dialogue: 0,0:10:13.34,0:10:18.76,Default,,0,0,0,,Don't worry. The magic trap I set up\Nfor him should be set off by him now.
+Dialogue: 0,0:10:18.76,0:10:22.52,Default,,0,0,0,,Set off a magic trap...?
+Dialogue: 0,0:10:23.53,0:10:24.52,Default,,0,0,0,,Set off?!
+Dialogue: 0,0:10:24.52,0:10:26.52,Default,,0,0,0,,Huh?! What's that sound?!
+Dialogue: 0,0:10:26.52,0:10:29.02,Default,,0,0,0,,Please don't set anything off!
+Dialogue: 0,0:10:30.33,0:10:31.03,Default,,0,0,0,,Iana?
+Dialogue: 0,0:10:31.03,0:10:35.28,Default,,0,0,0,,Yomi's magical strength is probably\Nsomewhere between lower and mid-level.
+Dialogue: 0,0:10:35.28,0:10:37.46,Default,,0,0,0,,I haven't awakened my magic.
+Dialogue: 0,0:10:37.46,0:10:40.63,Default,,0,0,0,,It shouldn't be much of a threat to Konoha\Nwhen she's awakened her magic...
+Dialogue: 0,0:10:40.63,0:10:42.73,Default,,0,0,0,,But right now, Konoha is defenseless.
+Dialogue: 0,0:10:43.29,0:10:46.29,Default,,0,0,0,,I hope Sol and Ginoford can protect her...
+Dialogue: 0,0:10:46.29,0:10:48.79,Default,,0,0,0,,But if they were caught off guard...
+Dialogue: 0,0:10:48.79,0:10:50.30,Default,,0,0,0,,...it'll be bad!
+Dialogue: 0,0:10:50.30,0:10:51.37,Default,,0,0,0,,Lady Konoha!
+Dialogue: 0,0:10:51.89,0:10:52.97,Default,,0,0,0,,Konoha!
+Dialogue: 0,0:10:58.51,0:10:59.93,Default,,0,0,0,,Konoha!
+Dialogue: 0,0:11:02.22,0:11:04.18,Default,,0,0,0,,Konoha!
+Dialogue: 0,0:11:04.96,0:11:06.19,Default,,0,0,0,,Iana!
+Dialogue: 0,0:11:06.74,0:11:07.69,Default,,0,0,0,,Aeugh!
+Dialogue: 0,0:11:07.69,0:11:09.65,Default,,0,0,0,,My leg!
+Dialogue: 0,0:11:10.47,0:11:15.15,Default,,0,0,0,,Yomi, who's clueless and lives for me,\Ncan't possibly be allowed to die.
+Dialogue: 0,0:11:15.64,0:11:18.41,Default,,0,0,0,,This is all my fault.
+Dialogue: 0,0:11:20.66,0:11:23.91,Default,,0,0,0,,I will protect him and crush\Nnot only my own death flags.
+Dialogue: 0,0:11:26.17,0:11:29.00,Default,,0,0,0,,But I will crush Yomi's death flags too!
+Dialogue: 0,0:11:38.97,0:11:41.72,Default,,0,0,0,,Eek... They turned it to dust!
+Dialogue: 0,0:11:41.72,0:11:44.89,Default,,0,0,0,,That took them a second!\NThey're so high-spec!
+Dialogue: 0,0:11:44.89,0:11:45.73,Default,,0,0,0,,Konoha!
+Dialogue: 0,0:11:46.16,0:11:47.23,Default,,0,0,0,,Lady Konoha!
+Dialogue: 0,0:11:47.69,0:11:51.37,Default,,0,0,0,,If he goes up against these two,\NYomi's got no chance!
+Dialogue: 0,0:11:51.37,0:11:53.42,Default,,0,0,0,,Oh, no... Yomi...
+Dialogue: 0,0:11:53.42,0:11:55.19,Default,,0,0,0,,Iana, are you okay?
+Dialogue: 0,0:11:57.53,0:11:58.81,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:12:00.49,0:12:01.51,Default,,0,0,0,,Yo—
+Dialogue: 0,0:12:01.51,0:12:05.13,Default,,0,0,0,,I've sensed something malicious\Naround us lately.
+Dialogue: 0,0:12:06.06,0:12:11.30,Default,,0,0,0,,It's only speculation, but I think this\Nman-eating flower was after me too.
+Dialogue: 0,0:12:11.30,0:12:13.57,Default,,0,0,0,,After you? Who would do that?
+Dialogue: 0,0:12:14.88,0:12:18.15,Default,,0,0,0,,The tea that spilled in the courtyard...
+Dialogue: 0,0:12:19.00,0:12:21.56,Default,,0,0,0,,...smelled similar to a poison I once knew.
+Dialogue: 0,0:12:21.56,0:12:23.37,Default,,0,0,0,,It makes you paralyzed for a moment.
+Dialogue: 0,0:12:24.72,0:12:27.23,Default,,0,0,0,,Sol! No need to look!
+Dialogue: 0,0:12:27.75,0:12:32.19,Default,,0,0,0,,Lady Iana, you've been acting\Nrather strangely lately.
+Dialogue: 0,0:12:33.41,0:12:36.16,Default,,0,0,0,,Do you know anything about\Nwhat's happening here?
+Dialogue: 0,0:12:36.74,0:12:37.60,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:12:38.59,0:12:41.49,Default,,0,0,0,,Eek! He suspects me, after all!
+Dialogue: 0,0:12:44.53,0:12:47.63,Default,,0,0,0,,It was me. I'm the one at fault.
+Dialogue: 0,0:12:49.46,0:12:51.46,Default,,0,0,0,,Iana had nothing to do with it.
+Dialogue: 0,0:12:51.46,0:12:53.96,Default,,0,0,0,,Don't you dare suspect her for a second!
+Dialogue: 0,0:12:56.21,0:12:57.39,Default,,0,0,0,,Yomi?
+Dialogue: 0,0:12:57.39,0:13:01.22,Default,,0,0,0,,Pick it up. Picking up a glove\Nmeans acceptance of a duel.
+Dialogue: 0,0:13:07.50,0:13:11.89,Default,,0,0,0,,Sol Nemophyra...\NI challenge you to a duel!
+Dialogue: 0,0:13:23.95,0:13:25.57,Default,,0,0,0,,Pick it up.
+Dialogue: 0,0:13:25.57,0:13:28.70,Default,,0,0,0,,Picking up a glove means acceptance of a duel.
+Dialogue: 0,0:13:28.70,0:13:32.00,Default,,0,0,0,,Let's stop dancing around each other\Nand settle this once and for all.
+Dialogue: 0,0:13:32.00,0:13:34.96,Default,,0,0,0,,No, you can't!
+Dialogue: 0,0:13:35.41,0:13:36.42,Default,,0,0,0,,Don't pick it up, Sol!
+Dialogue: 0,0:13:36.42,0:13:39.44,Default,,0,0,0,,You're a cold and calculating assassin,\Nso wait and assassinate him!
+Dialogue: 0,0:13:39.44,0:13:40.53,Default,,0,0,0,,Sol.
+Dialogue: 0,0:13:40.97,0:13:46.04,Default,,0,0,0,,I didn't raise you to be\Na hot-tempered man!
+Dialogue: 0,0:13:49.79,0:13:51.56,Default,,0,0,0,,I accept your duel.
+Dialogue: 0,0:13:51.56,0:13:54.48,Default,,0,0,0,,Sol! Why would you pick it up?!
+Dialogue: 0,0:13:54.48,0:13:55.29,Default Above,,0,0,0,,Gulp...
+Dialogue: 0,0:13:55.29,0:13:56.57,Default Above,,0,0,0,,Oh, right...
+Dialogue: 0,0:13:56.57,0:13:59.82,Default Above,,0,0,0,,It's because the man-eating flower\Nput Konoha in danger.
+Dialogue: 0,0:13:59.82,0:14:03.49,Default Above,,0,0,0,,He may not show it on his face,\Nbut he must be really mad.
+Dialogue: 0,0:14:03.49,0:14:06.47,Default,,0,0,0,,Anyway, this is my story.
+Dialogue: 0,0:14:06.47,0:14:09.93,Default,,0,0,0,,It's impossible for a villain\Nto defeat the justice.
+Dialogue: 0,0:14:09.93,0:14:11.00,Default,,0,0,0,,I have to stop him!
+Dialogue: 0,0:14:11.00,0:14:12.10,Default,,0,0,0,,Yomi!
+Dialogue: 0,0:14:12.10,0:14:13.41,Default,,0,0,0,,Stop!
+Dialogue: 0,0:14:14.85,0:14:17.43,Default,,0,0,0,,There must be some kind of a mistake.
+Dialogue: 0,0:14:18.53,0:14:22.68,Default,,0,0,0,,You mustn't hurt each other\Nwithout talking things out!
+Dialogue: 0,0:14:23.13,0:14:25.78,Default,,0,0,0,,Ah! Konoha! She can fix this!
+Dialogue: 0,0:14:25.78,0:14:27.64,Default,,0,0,0,,They can't say no to her heroine power!
+Dialogue: 0,0:14:27.64,0:14:30.17,Default,,0,0,0,,Her voice has a special weight!
+Dialogue: 0,0:14:30.17,0:14:33.42,Default,,0,0,0,,Y-Yeah! That's dangerous!
+Dialogue: 0,0:14:33.42,0:14:36.11,Default,,0,0,0,,Big sister Konoha is right!
+Dialogue: 0,0:14:36.11,0:14:37.85,Default,,0,0,0,,Stop fighting!
+Dialogue: 0,0:14:37.85,0:14:39.65,Default,,0,0,0,,Let's talk about this!
+Dialogue: 0,0:14:40.33,0:14:41.87,Default,,0,0,0,,What use will talking be?
+Dialogue: 0,0:14:42.40,0:14:44.30,Default,,0,0,0,,It's far too late for that.
+Dialogue: 0,0:14:44.30,0:14:45.16,Default,,0,0,0,,Huh?
+Dialogue: 0,0:14:48.52,0:14:50.66,Default,,0,0,0,,If you try to get in the way, Konoha...
+Dialogue: 0,0:14:53.82,0:14:58.18,Default,,0,0,0,,Shall I throw down my other\Nglove down on you?
+Dialogue: 0,0:14:59.42,0:15:00.38,Default,,0,0,0,,Yomi!
+Dialogue: 0,0:15:03.54,0:15:08.18,Default,,0,0,0,,These duel scenes that have nothing to do\Nwith the main plot are pretty common.
+Dialogue: 0,0:15:08.66,0:15:11.20,Default,,0,0,0,,And they always break out over...
+Dialogue: 0,0:15:11.68,0:15:12.91,Default,,0,0,0,,...the heroine.
+Dialogue: 0,0:15:16.02,0:15:18.29,Default,,0,0,0,,My apologies, Lady Konoha.
+Dialogue: 0,0:15:18.69,0:15:23.52,Default,,0,0,0,,To reject a duel I've already accepted\Nis like insulting the god of war.
+Dialogue: 0,0:15:23.52,0:15:24.70,Default,,0,0,0,,But...
+Dialogue: 0,0:15:24.70,0:15:28.83,Default,,0,0,0,,That's right! Konoha already said it!
+Dialogue: 0,0:15:28.83,0:15:31.81,Default,,0,0,0,,That has nothing to do with it!
+Dialogue: 0,0:15:31.81,0:15:33.20,Default,,0,0,0,,He's right.
+Dialogue: 0,0:15:34.15,0:15:35.62,Default,,0,0,0,,Sir Ginoford!
+Dialogue: 0,0:15:35.62,0:15:38.65,Default,,0,0,0,,In this world, to pick up\Na glove thrown at your feet...
+Dialogue: 0,0:15:38.65,0:15:42.35,Default,,0,0,0,,...is to declare to god your intent\Nto lay down your life.
+Dialogue: 0,0:15:42.35,0:15:43.96,Default,,0,0,0,,You must know of that.
+Dialogue: 0,0:15:44.36,0:15:47.62,Default,,0,0,0,,Argh! Don't quote my story notes like that!
+Dialogue: 0,0:15:47.62,0:15:49.22,Default,,0,0,0,,It's embarrassing!
+Dialogue: 0,0:15:49.22,0:15:51.57,Default,,0,0,0,,That man-eating flower incident...
+Dialogue: 0,0:15:51.57,0:15:55.08,Default,,0,0,0,,Usually, I would demand you\Nexplain about that.
+Dialogue: 0,0:15:55.08,0:15:58.53,Default,,0,0,0,,But since the duel has begun,\NI can do nothing to stop it.
+Dialogue: 0,0:16:00.04,0:16:02.65,Default,,0,0,0,,I doubt Sol will lose, but...
+Dialogue: 0,0:16:03.22,0:16:05.19,Default,,0,0,0,,...on the off chance that he does...
+Dialogue: 0,0:16:06.32,0:16:07.32,Default,,0,0,0,,Crumble...
+Dialogue: 0,0:16:07.32,0:16:10.77,Default,,0,0,0,,Enough talking. Now all that's left\Nis a fight to the death.
+Dialogue: 0,0:16:17.87,0:16:21.44,Default,,0,0,0,,In keeping with the ritual, the duel will be\Nfought using only the dominant hand.
+Dialogue: 0,0:16:21.44,0:16:24.88,Default,,0,0,0,,Sir Yomi, you are ambidextrous,\Nso please choose which hand you will use.
+Dialogue: 0,0:16:25.40,0:16:26.38,Default,,0,0,0,,I'll choose right.
+Dialogue: 0,0:16:30.53,0:16:35.10,Default,,0,0,0,,Sir Yomi will use only his right hand,\Nand Sol will wield his sword with his left hand.
+Dialogue: 0,0:16:35.43,0:16:39.10,Default,,0,0,0,,The winner shall be decided\Nwhen one side surrenders...
+Dialogue: 0,0:16:39.10,0:16:42.61,Default,,0,0,0,,...or falls in battle.
+Dialogue: 0,0:16:43.19,0:16:46.81,Default,,0,0,0,,"Falls in battle"?! Shame on you, past me,\Nfor treating their lives so cheaply!
+Dialogue: 0,0:16:46.81,0:16:50.11,Default,,0,0,0,,Hehehe... They risk their lives for the heroine.
+Dialogue: 0,0:16:50.45,0:16:53.03,Default,,0,0,0,,Now then, both of you, cross your swords.
+Dialogue: 0,0:16:54.37,0:16:56.37,Default,,0,0,0,,The duel... begin!
+Dialogue: 0,0:17:06.55,0:17:09.13,Default,,0,0,0,,Yomi's gonna get killed by Sol!
+Dialogue: 0,0:17:09.86,0:17:10.70,Default,,0,0,0,,Iana.
+Dialogue: 0,0:17:11.05,0:17:13.49,Default,,0,0,0,,Until we learn the true intent\Nbehind this scheme,
+Dialogue: 0,0:17:13.49,0:17:15.56,Default,,0,0,0,,could you please refrain from moving?
+Dialogue: 0,0:17:16.13,0:17:19.37,Default,,0,0,0,,"Scheme"? Sir Ginoford?
+Dialogue: 0,0:17:20.23,0:17:24.28,Default Above,,0,0,0,,Back in middle school,\Nwhenever things just wouldn't go right,
+Dialogue: 0,0:17:24.28,0:17:26.07,Default Above,,0,0,0,,I'd think, "I wish I had magic."
+Dialogue: 0,0:17:26.54,0:17:29.69,Default,,0,0,0,,Actually, I even thought,\N"Maybe I do have magical power,"
+Dialogue: 0,0:17:29.69,0:17:33.57,Default,,0,0,0,,and I often made mysterious\Nwishes to so-called gods.
+Dialogue: 0,0:17:33.99,0:17:35.44,Default,,0,0,0,,What are you gonna wish for?
+Dialogue: 0,0:17:35.44,0:17:36.58,Default,,0,0,0,,It's a secret.
+Dialogue: 0,0:17:38.75,0:17:41.62,Default,,0,0,0,,Please give me a perfect test score.
+Dialogue: 0,0:17:41.62,0:17:44.25,Default,,0,0,0,,I wish he would love me back.
+Dialogue: 0,0:17:44.82,0:17:50.14,Default,,0,0,0,,O gods, grant me fire, water,\Nwind, and earth magic.
+Dialogue: 0,0:17:50.14,0:17:53.02,Default,,0,0,0,,And recover magic!
+Dialogue: 0,0:17:53.02,0:17:57.38,Default,,0,0,0,,I need to be a heroine!\N...According to my research.
+Dialogue: 0,0:17:57.38,0:18:00.90,Default,,0,0,0,,I'd sometimes clench my hands with\Nan almost abnormal amount of force.
+Dialogue: 0,0:18:00.90,0:18:01.75,Default,,0,0,0,,Fire!
+Dialogue: 0,0:18:05.20,0:18:07.27,Default,,0,0,0,,Oh, my hand is getting hot!
+Dialogue: 0,0:18:07.27,0:18:08.78,Default,,0,0,0,,I think...
+Dialogue: 0,0:18:08.78,0:18:10.81,Default,,0,0,0,,And buy promising-looking talismans
+Dialogue: 0,0:18:10.81,0:18:12.27,Default,,0,0,0,,and phone straps...
+Dialogue: 0,0:18:12.27,0:18:14.78,Default,,0,0,0,,But it has no effect. At least, magic-wise!
+Dialogue: 0,0:18:19.02,0:18:22.90,Default,,0,0,0,,I knew that I can't use magic...
+Dialogue: 0,0:18:23.39,0:18:26.25,Default,,0,0,0,,But watching Yomi helpless like that...
+Dialogue: 0,0:18:26.25,0:18:30.09,Default,,0,0,0,,It makes those same feelings\Ncome rushing back.
+Dialogue: 0,0:18:30.78,0:18:32.99,Default,,0,0,0,,If only I had a special power...
+Dialogue: 0,0:18:35.90,0:18:38.26,Default,,0,0,0,,The duel's not over?
+Dialogue: 0,0:18:38.26,0:18:42.83,Default,,0,0,0,,I feel bad for Yomi,\Nbut his skills are no match for Sol's.
+Dialogue: 0,0:18:42.83,0:18:44.82,Default,,0,0,0,,Is Sol holding himself back?
+Dialogue: 0,0:18:44.82,0:18:46.29,Default,,0,0,0,,No, that's impossible.
+Dialogue: 0,0:18:46.29,0:18:49.37,Default,,0,0,0,,Sol wouldn't hold back\Nas long as Konoha's involved.
+Dialogue: 0,0:18:50.03,0:18:52.34,Default,,0,0,0,,Sol is barely holding his own.
+Dialogue: 0,0:18:52.34,0:18:53.53,Default,,0,0,0,,Huh?
+Dialogue: 0,0:18:57.95,0:19:02.08,Default,,0,0,0,,Come to think of it,\Nare his movements kinda awkward?
+Dialogue: 0,0:19:23.28,0:19:26.14,Default,,0,0,0,,Wait! Is that the cause?!
+Dialogue: 0,0:19:27.27,0:19:30.47,Default,,0,0,0,,At this rate, Sol might lose this duel.
+Dialogue: 0,0:19:30.47,0:19:31.65,Default,,0,0,0,,Iana?
+Dialogue: 0,0:19:32.14,0:19:33.25,Default,,0,0,0,,What's wrong, Iana?
+Dialogue: 0,0:19:34.16,0:19:36.41,Default,,0,0,0,,I don't want Yomi to be killed...
+Dialogue: 0,0:19:36.41,0:19:38.75,Default,,0,0,0,,But if that means Sol has to die...
+Dialogue: 0,0:19:39.54,0:19:41.96,Default,,0,0,0,,Iana?
+Dialogue: 0,0:19:41.96,0:19:42.66,Default,,0,0,0,,No...
+Dialogue: 0,0:19:42.66,0:19:47.31,Default,,0,0,0,,If Sol dies, that might just \Nerase my death flag...
+Dialogue: 0,0:19:48.13,0:19:50.42,Default,,0,0,0,,No... It won't.
+Dialogue: 0,0:19:51.52,0:19:55.16,Default,,0,0,0,,After all, right now I am\Nthe villainess Iana Magnolia.
+Dialogue: 0,0:19:55.16,0:19:56.68,Default,,0,0,0,,Iana, I told you don't move...
+Dialogue: 0,0:19:58.22,0:19:59.90,Default,,0,0,0,,Sir Ginoford?
+Dialogue: 0,0:20:01.26,0:20:04.26,Default,,0,0,0,,The death flags love me too much.
+Dialogue: 0,0:20:06.54,0:20:07.39,Default,,0,0,0,,Iana!
+Dialogue: 0,0:20:09.40,0:20:14.27,Default,,0,0,0,,No matter who dies, they're gonna suspect me!
+Dialogue: 0,0:20:15.40,0:20:16.90,Default,,0,0,0,,In that case...
+Dialogue: 0,0:20:18.39,0:20:20.41,Default,,0,0,0,,I'm done thinking!
+Dialogue: 0,0:20:20.83,0:20:22.35,Default,,0,0,0,,Wait a second!
+Dialogue: 0,0:20:27.07,0:20:27.79,Default,,0,0,0,,Wait...
+Dialogue: 0,0:20:29.67,0:20:33.68,Default,,0,0,0,,I stopped them, but what do I do now?!
+Dialogue: 0,0:20:34.47,0:20:38.34,Default,,0,0,0,,Move, Iana. I won't let anyone\Nget away with hurting you!
+Dialogue: 0,0:20:39.79,0:20:43.15,Default,,0,0,0,,I don't want to be here either!
+Dialogue: 0,0:20:43.15,0:20:46.14,Default,,0,0,0,,Just call off the duel already!
+Dialogue: 0,0:20:46.14,0:20:47.86,Default,,0,0,0,,Can-cel-it!
+Dialogue: 0,0:20:50.08,0:20:51.17,Default,,0,0,0,,Iana!
+Dialogue: 0,0:20:51.69,0:20:53.94,Default,,0,0,0,,They're controlling you?!
+Dialogue: 0,0:20:53.94,0:20:55.87,Default,,0,0,0,,I forgot he's like that!
+Dialogue: 0,0:20:58.05,0:21:00.47,Default,,0,0,0,,Step aside, Lady Iana.
+Dialogue: 0,0:21:00.47,0:21:02.80,Default,,0,0,0,,I accepted this duel.
+Dialogue: 0,0:21:02.80,0:21:05.54,Default,,0,0,0,,To intervene would be an act of blasphemy.
+Dialogue: 0,0:21:05.54,0:21:06.89,Default,,0,0,0,,He's too serious!
+Dialogue: 0,0:21:07.46,0:21:09.29,Default,,0,0,0,,But this is dangerous!
+Dialogue: 0,0:21:09.29,0:21:12.06,Default,,0,0,0,,Sir Yomi put Lady Konoha in danger.
+Dialogue: 0,0:21:12.06,0:21:14.79,Default,,0,0,0,,I will not forgive him!
+Dialogue: 0,0:21:14.79,0:21:18.55,Default,,0,0,0,,Geez! If I were Konoha...
+Dialogue: 0,0:21:18.55,0:21:21.57,Default,,0,0,0,,Please stop, both of you!
+Dialogue: 0,0:21:25.06,0:21:26.41,Default,,0,0,0,,Why...
+Dialogue: 0,0:21:26.41,0:21:28.68,Default,,0,0,0,,Does she calm my raging heart?
+Dialogue: 0,0:21:31.06,0:21:32.99,Default,,0,0,0,,- Please stop this.\N- I've always loved stories
+Dialogue: 0,0:21:32.99,0:21:35.22,Default,,0,0,0,,where tears possess miraculous power.
+Dialogue: 0,0:21:36.07,0:21:40.15,Default,,0,0,0,,...I could stop all of this with just one tear!
+Dialogue: 0,0:21:40.15,0:21:42.82,Default,,0,0,0,,Now that this has happened...
+Dialogue: 0,0:21:42.82,0:21:46.75,Default,,0,0,0,,Sol, isn't your hand injured?
+Dialogue: 0,0:21:47.68,0:21:50.42,Default,,0,0,0,,Dueling in such a miserable state...
+Dialogue: 0,0:21:50.42,0:21:52.33,Default,,0,0,0,,...is the real blasphemy here!
+Dialogue: 0,0:22:02.85,0:22:04.36,Default,,0,0,0,,I'm your opponent!
+Dialogue: 0,0:22:06.88,0:22:07.83,Default,,0,0,0,,Yomi!
+Dialogue: 0,0:23:40.63,0:23:42.09,Default Above,,0,0,0,,"Please stop the duel!"
+Dialogue: 0,0:23:42.09,0:23:44.95,Default Above,,0,0,0,,"Duels are illegal!"
+Dialogue: 0,0:23:44.95,0:23:48.88,Default Above,,0,0,0,,But this is the world of the story I wrote,\Nso what am I supposed to do?!
+Dialogue: 0,0:23:48.88,0:23:49.81,Default Above,,0,0,0,,Huh?
+Dialogue: 0,0:23:49.81,0:23:51.12,Default Above,,0,0,0,,What's wrong, Iana?
+Dialogue: 0,0:23:51.12,0:23:52.48,Default Above,,0,0,0,,Lady Iana! Do you have a fever!
+Dialogue: 0,0:23:52.48,0:23:55.52,Default Above,,0,0,0,,Ah! The embarrassing story is showing!

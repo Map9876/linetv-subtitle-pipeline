@@ -1,0 +1,394 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:12.99,0:00:16.49,tanda-5,signs,0,0,0,,{\bord3\fs80\shad0\pos(960,892)\3c&H363846&\c&HF7F7FB&\b1}Ibu Kota Kerajaan Altoire
+Dialogue: 0,0:00:54.53,0:00:56.82,tanda-6,signs,0,0,0,,{\bord2\fs70\shad0\pos(1795,42)}Pintu Panggung: Yang Tidak Berkepentingan Dilarang Masuk
+Dialogue: 0,0:01:51.42,0:01:54.55,tanda-5,signs,0,0,0,,{\bord3\fad(200,0)\fs90\shad0\c&H0D00CD&\3c&HFFFFFF&\pos(960,122)}Nia Liston: {\c&H000000&}The Merciless Maiden
+Dialogue: 0,0:04:47.09,0:04:52.77,5-normal,,0,0,0,,{\pos(960,300)\fs75\b1\bord3\c&H191C2C&\3c&HB5BEC9&\fad(1183,0)}Episode 2
+Dialogue: 0,0:04:47.09,0:04:52.77,5-normal,,0,0,0,,{\pos(960,365)\fs90\b1\bord3\c&H191C2C&\3c&HB5BEC9&\fad(1183,0)}Bekerja di Ibu Kota
+Dialogue: 0,0:14:03.03,0:14:07.03,tanda-5,signs,0,0,0,,{\fad(850,0)\bord3\fs70\shad0\c&H0D00CD&\3c&HFFFFFF&\pos(1560,710)}Nia Liston: {\c&H000000&}The Merciless Maiden
+Dialogue: 0,0:14:07.03,0:14:09.53,tanda-5,signs,0,0,0,,{\bord3\fs70\shad0\c&H0D00CD&\3c&HFFFFFF&\pos(356,342)}Nia Liston: {\c&H000000&}The Merciless Maiden
+Dialogue: 0,0:14:07.03,0:14:09.53,tanda-5,signs,0,0,0,,{\bord3\fs80\shad0\pos(960,892)\3c&H44404B&\c&HF7F7FB&\b1}Alun-Alun Istana Kerajaan
+Dialogue: 0,0:21:23.84,0:21:28.85,tanda-5,signs,0,0,0,,{\fad(1200,0)\bord3\fs80\shad0\pos(970,892)\3c&H44404B&\c&HF7F7FB&\b1}Pertunjukan Perdana
+Dialogue: 0,0:23:55.87,0:24:00.12,5-normal,,0,0,0,,{\pos(960,300)\fs75\b1\bord3\c&H14152A&\3c&H97A8C5&\fad(510,0)}Selanjutnya
+Dialogue: 0,0:23:55.87,0:24:00.12,5-normal,,0,0,0,,{\pos(960,365)\fs90\b1\bord3\c&H14152A&\3c&H97A8C5&\fad(510,0)}Setelah Tirai Panggung Diturunkan
+Dialogue: 10,0:00:22.64,0:00:23.76,dialog,,0,0,0,,Nona!
+Dialogue: 10,0:00:23.80,0:00:26.10,dialog,,0,0,0,,Ikuti saya terus supaya tidak terpisah, ya.
+Dialogue: 10,0:00:26.51,0:00:28.19,dialog,,0,0,0,,Ibu kota memang luar biasa.
+Dialogue: 10,0:00:28.23,0:00:29.51,dialog,,0,0,0,,Kota yang sangat besar.
+Dialogue: 10,0:00:30.59,0:00:31.97,dialog,,0,0,0,,Agar tidak tersesat,
+Dialogue: 10,0:00:32.02,0:00:34.25,dialog,,0,0,0,,Anda boleh memegang tangan saya.
+Dialogue: 10,0:00:34.43,0:00:37.52,dialog,,0,0,0,,Kedua tanganmu penuh barang, 'kan?
+Dialogue: 10,0:00:38.06,0:00:39.69,dialog,,0,0,0,,Kalau begitu, pegang lengan baju saya saja.
+Dialogue: 10,0:00:39.74,0:00:41.25,dialog,,0,0,0,,Tidak usah, terima kasih.
+Dialogue: 10,0:00:41.74,0:00:42.88,dialog,,0,0,0,,Ayo, cepat jalan.
+Dialogue: 10,0:00:42.93,0:00:44.89,dialog,,0,0,0,,Nona...!
+Dialogue: 10,0:00:44.93,0:00:47.64,dialog,,0,0,0,,Saya merasa kesepian!
+Dialogue: 10,0:00:57.00,0:00:58.15,dialog,,0,0,0,,Di sini tempatnya.
+Dialogue: 10,0:00:59.02,0:01:01.40,dialog,,0,0,0,,Nona, akhirnya kita sampai.
+Dialogue: 10,0:01:11.06,0:01:12.34,dialog,,0,0,0,,Kau tidak apa-apa?
+Dialogue: 10,0:01:23.04,0:01:25.23,dialog,,0,0,0,,Dasar, langsung pergi begitu saja.
+Dialogue: 10,0:01:27.98,0:01:29.01,dialog,,0,0,0,,Yang tadi itu...
+Dialogue: 10,0:03:12.97,0:03:14.30,dialog,,0,0,0,,Salam kenal, Nona Nia.
+Dialogue: 10,0:03:16.09,0:03:19.74,dialog,,0,0,0,,Saya Julian Lordheart,\Npemimpin Grup Teater Ice Rose.
+Dialogue: 10,0:03:20.15,0:03:22.43,dialog,,0,0,0,,Saya adiknya, Lucida Lordheart.
+Dialogue: 10,0:03:24.59,0:03:26.27,dialog,,0,0,0,,Senang bertemu dengan kalian.
+Dialogue: 10,0:03:26.74,0:03:27.93,dialog,,0,0,0,,Aku Nia Liston.
+Dialogue: 10,0:03:35.12,0:03:35.99,dialog,,0,0,0,,Kalau begitu,
+Dialogue: 10,0:03:36.20,0:03:38.53,dialog,,0,0,0,,aku bergabung sementara
+Dialogue: 10,0:03:38.58,0:03:41.94,dialog,,0,0,0,,dengan grup teatermu, benar begitu, 'kan?
+Dialogue: 10,0:03:42.28,0:03:43.08,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:03:43.49,0:03:45.83,dialog,,0,0,0,,Saya melihat Anda di Magic Vision
+Dialogue: 10,0:03:46.00,0:03:48.96,dialog,,0,0,0,,dan sangat ingin Anda ikut\Npementasan kami kali ini.
+Dialogue: 10,0:03:49.72,0:03:50.87,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:03:52.97,0:03:54.34,dialog,,0,0,0,,Pertama-tama,
+Dialogue: 10,0:03:57.49,0:04:00.90,dialog,,0,0,0,,jangan bicara terlalu formal padaku.
+Dialogue: 10,0:04:02.46,0:04:03.59,dialog,,0,0,0,,Tapi...
+Dialogue: 10,0:04:05.53,0:04:09.22,dialog,,0,0,0,,Aku ke sini hanya sebagai aktris yang disewa.
+Dialogue: 10,0:04:10.02,0:04:12.71,dialog,,0,0,0,,Selama di sini,\Naku bukan putri keluarga Liston,
+Dialogue: 10,0:04:13.33,0:04:17.23,dialog,,0,0,0,,anggap aku cuma Nia yang bekerja\Ndi bawah pimpinanmu.
+Dialogue: 10,0:04:19.43,0:04:20.85,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:04:21.27,0:04:23.08,dialog,,0,0,0,,Mohon kerja samanya, Nia.
+Dialogue: 10,0:04:23.57,0:04:25.14,dialog,,0,0,0,,Mohon bantuannya juga.
+Dialogue: 10,0:04:30.20,0:04:32.76,dialog,,0,0,0,,Kau memang seperti yang kuduga.
+Dialogue: 10,0:04:33.42,0:04:34.93,dialog,,0,0,0,,Karena itu, ada yang ingin kukatakan.
+Dialogue: 10,0:04:35.23,0:04:36.54,dialog,,0,0,0,,Begitu, ya.
+Dialogue: 10,0:04:36.80,0:04:39.33,dialog,,0,0,0,,Ternyata ada alasan khusus kau memanggilku.
+Dialogue: 10,0:04:41.37,0:04:42.38,dialog,,0,0,0,,Sebenarnya...
+Dialogue: 10,0:04:53.61,0:04:55.08,dialog,,0,0,0,,Kau terlambat, anak baru!
+Dialogue: 10,0:04:58.18,0:04:59.68,dialog,,0,0,0,,K-Kau...
+Dialogue: 10,0:05:02.13,0:05:03.12,dialog,,0,0,0,,Anak yang waktu itu...
+Dialogue: 10,0:05:04.48,0:05:05.68,dialog,,0,0,0,,Aku Nia Liston.
+Dialogue: 10,0:05:06.18,0:05:07.69,dialog,,0,0,0,,Mohon kerja samanya.
+Dialogue: 10,0:05:08.26,0:05:09.68,dialog,,0,0,0,,Anak ini yang berikutnya?
+Dialogue: 10,0:05:09.73,0:05:11.79,dialog,,0,0,0,,Apa kali ini akan baik-baik saja?
+Dialogue: 10,0:05:13.18,0:05:16.11,dialog,,0,0,0,,A-Aku tidak peduli\Nkau putri bangsawan atau bukan,
+Dialogue: 10,0:05:16.42,0:05:18.50,dialog,,0,0,0,,saat ini kau cuma anak baru!
+Dialogue: 10,0:05:19.74,0:05:23.04,dialog,,0,0,0,,Anak baru harusnya datang lebih awal\Ndan membersihkan ruangan!
+Dialogue: 10,0:05:23.08,0:05:25.27,dialog,,0,0,0,,Bersihkan seluruh ruang latihan ini!
+Dialogue: 10,0:05:27.68,0:05:28.81,dialog,,0,0,0,,Akan kuusahakan.
+Dialogue: 10,0:05:29.81,0:05:30.75,dialog,,0,0,0,,Ampun, deh.
+Dialogue: 10,0:05:30.95,0:05:32.95,dialog,,0,0,0,,Makanya aku benci amatir!
+Dialogue: 10,0:05:40.74,0:05:41.54,dialog,,0,0,0,,Sebenarnya
+Dialogue: 10,0:05:41.79,0:05:43.94,dialog,,0,0,0,,untuk pementasan "Wanita yang Jatuh Cinta",
+Dialogue: 10,0:05:44.50,0:05:46.58,dialog,,0,0,0,,kami menunjuk anak baru\Nsebagai pemeran utama.
+Dialogue: 10,0:05:47.12,0:05:48.74,dialog,,0,0,0,,Pemeran utama?
+Dialogue: 10,0:05:48.93,0:05:51.43,dialog,,0,0,0,,Peran janda yang membuang anaknya, 'kan?
+Dialogue: 10,0:05:51.57,0:05:52.32,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:05:52.50,0:05:53.87,dialog,,0,0,0,,Sekarang dia memang belum terkenal,
+Dialogue: 10,0:05:54.04,0:05:56.75,dialog,,0,0,0,,tapi dia akan jadi aktris utama kami.
+Dialogue: 10,0:05:57.42,0:05:59.87,dialog,,0,0,0,,Dia berbakat dan berani.
+Dialogue: 10,0:06:00.20,0:06:02.11,dialog,,0,0,0,,Semangatnya juga meluap-luap.
+Dialogue: 10,0:06:02.37,0:06:03.72,dialog,,0,0,0,,Hanya saja, ada masalah.
+Dialogue: 10,0:06:04.42,0:06:06.37,dialog,,0,0,0,,Semangatnya yang berlebihan
+Dialogue: 10,0:06:06.42,0:06:08.07,dialog,,0,0,0,,membuatnya terlalu menekan lawan mainnya, ya?
+Dialogue: 10,0:06:08.47,0:06:09.17,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:06:09.60,0:06:12.93,dialog,,0,0,0,,Karena itu, banyak pemeran tokoh anak\Nyang beradu akting dengannya
+Dialogue: 10,0:06:13.10,0:06:15.48,dialog,,0,0,0,,sudah mengundurkan diri.
+Dialogue: 10,0:06:15.68,0:06:19.36,dialog,,0,0,0,,Jadi, kalian mencari anak\Nbermental kuat dari luar.
+Dialogue: 10,0:06:20.80,0:06:21.57,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:06:21.62,0:06:24.42,dialog,,0,0,0,,Saat memikirkan itu, aku teringat padamu.
+Dialogue: 10,0:06:24.66,0:06:28.25,dialog,,0,0,0,,Kau selalu tenang di Magic Vision,
+Dialogue: 10,0:06:28.30,0:06:30.75,dialog,,0,0,0,,jadi kupikir kau akan sanggup\Nberadu akting dengannya.
+Dialogue: 10,0:06:31.06,0:06:31.91,dialog,,0,0,0,,Lagi pula,
+Dialogue: 10,0:06:32.07,0:06:34.82,dialog,,0,0,0,,popularitasmu di ibu kota sedang naik pesat.
+Dialogue: 10,0:06:35.62,0:06:39.38,dialog,,0,0,0,,Maksudmu, sebagai lawan main aktris\Nyang terlalu bersemangat ini,
+Dialogue: 10,0:06:39.77,0:06:43.83,dialog,,0,0,0,,kau mau memanfaatkanku\Ndemi menaikkan popularitasnya?
+Dialogue: 10,0:06:44.68,0:06:45.49,dialog,,0,0,0,,Nia,
+Dialogue: 10,0:06:45.92,0:06:49.38,dialog,,0,0,0,,apa kau mau membantu siasat licik\Norang dewasa ini?
+Dialogue: 10,0:06:52.62,0:06:54.12,dialog,,0,0,0,,Terserah kalian saja.
+Dialogue: 10,0:06:54.98,0:06:57.62,dialog,,0,0,0,,Aku cuma akan melakukan pekerjaanku.
+Dialogue: 10,0:07:00.18,0:07:01.27,dialog,,0,0,0,,Kalau ini berhasil,
+Dialogue: 10,0:07:01.31,0:07:04.35,dialog,,0,0,0,,popularitasku di ibu kota\Nakan makin meningkat.
+Dialogue: 10,0:07:04.95,0:07:08.80,dialog,,0,0,0,,Dengan begitu,\Naku bisa membantu penyebaran Magic Vision.
+Dialogue: 10,0:07:10.35,0:07:11.69,dialog,,0,0,0,,Seperti dugaanku...
+Dialogue: 10,0:07:11.74,0:07:12.61,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:07:12.93,0:07:14.57,dialog,,0,0,0,,Kau anak yang sesuai harapanku.
+Dialogue: 10,0:07:32.56,0:07:35.31,dialog,,0,0,0,,Pagi-pagi begini, kau sedang apa?
+Dialogue: 10,0:07:36.42,0:07:37.94,dialog,,0,0,0,,Aku baru saja membersihkan ruangan.
+Dialogue: 10,0:07:42.93,0:07:44.87,dialog,,0,0,0,,Kau melakukan ini sendirian?
+Dialogue: 10,0:07:45.10,0:07:47.81,dialog,,0,0,0,,Ya, ini kan tugas anak baru.
+Dialogue: 10,0:07:50.01,0:07:51.32,dialog,,0,0,0,,Itu sih, memang sudah seharusnya!
+Dialogue: 10,0:08:01.17,0:08:02.72,dialog,,0,0,0,,Namaku Sharro White.
+Dialogue: 10,0:08:04.54,0:08:06.82,dialog,,0,0,0,,Mohon kerja samanya, Sharro.
+Dialogue: 10,0:08:10.47,0:08:11.97,dialog,,0,0,0,,- Selamat pagi!\N- Selamat pagi!
+Dialogue: 10,0:08:12.02,0:08:13.17,dialog,,0,0,0,,Selamat pagi!
+Dialogue: 10,0:08:13.22,0:08:14.88,dialog,,0,0,0,,Mari kita mulai!
+Dialogue: 10,0:08:18.13,0:08:20.16,dialog,,0,0,0,,Ayo kita latihan baca naskah, amatir!
+Dialogue: 10,0:08:21.06,0:08:22.12,dialog,,0,0,0,,Mohon bantuannya.
+Dialogue: 10,0:08:22.74,0:08:24.05,dialog,,0,0,0,,Kau sudah membacanya?
+Dialogue: 10,0:08:24.10,0:08:25.74,dialog,,0,0,0,,Ya, sudah berkali-kali.
+Dialogue: 10,0:08:26.24,0:08:27.81,dialog,,0,0,0,,Meski aku masih amatir,
+Dialogue: 10,0:08:27.99,0:08:30.29,dialog,,0,0,0,,aku akan berusaha sepenuh hati.
+Dialogue: 10,0:08:31.45,0:08:32.50,dialog,,0,0,0,,Kuingatkan, ya.
+Dialogue: 10,0:08:32.82,0:08:36.25,dialog,,0,0,0,,Akting bukan sekadar menghafal\Nlalu mengucapkan dialog!
+Dialogue: 10,0:08:36.45,0:08:39.07,dialog,,0,0,0,,Akting lahir dari interaksi\Ndengan lawan main!
+Dialogue: 10,0:08:39.67,0:08:40.75,dialog,,0,0,0,,Aku mengerti.
+Dialogue: 10,0:08:41.80,0:08:42.78,dialog,,0,0,0,,Ampun, deh.
+Dialogue: 10,0:08:42.96,0:08:44.37,dialog,,0,0,0,,Dasar amatir.
+Dialogue: 10,0:09:14.74,0:09:15.90,dialog,,0,0,0,,Hei.
+Dialogue: 10,0:09:16.26,0:09:17.87,dialog,,0,0,0,,Apa-apaan yang tadi itu?
+Dialogue: 10,0:09:18.03,0:09:21.28,dialog,,0,0,0,,Aku kan tidak salah mengucapkan dialog.
+Dialogue: 10,0:09:23.01,0:09:27.01,dialog,,0,0,0,,Kenapa aku harus mengajari\Namatir seperti ini?
+Dialogue: 10,0:09:28.59,0:09:30.76,dialog,,0,0,0,,Ini bukan cuma soal salah dialog!
+Dialogue: 10,0:09:31.17,0:09:34.17,dialog,,0,0,0,,Aku ini ibu yang membuangmu!
+Dialogue: 10,0:09:34.66,0:09:39.50,dialog,,0,0,0,,Aneh kalau kau bisa bicara selancar itu\Ndi depan ibu yang telah membuangmu!
+Dialogue: 10,0:09:39.51,0:09:40.94,dialog,,0,0,0,,Benar juga.
+Dialogue: 10,0:09:42.79,0:09:44.90,dialog,,0,0,0,,Beraktinglah dengan perasaan!
+Dialogue: 10,0:09:45.44,0:09:47.64,dialog,,0,0,0,,Berakting dengan perasaan...
+Dialogue: 10,0:09:49.46,0:09:52.08,dialog,,0,0,0,,Semua orang di sini serius.
+Dialogue: 10,0:09:52.35,0:09:54.63,dialog,,0,0,0,,Aku tidak mau ada amatir\Nyang menghambat kami!
+Dialogue: 10,0:09:57.25,0:09:59.88,dialog,,0,0,0,,Permisi, bisa minggir sebentar?
+Dialogue: 10,0:10:10.17,0:10:11.72,dialog,,0,0,0,,Rasanya nostalgia sekali.
+Dialogue: 10,0:10:12.34,0:10:14.30,dialog,,0,0,0,,Membersihkan tempat latihan
+Dialogue: 10,0:10:14.35,0:10:16.48,dialog,,0,0,0,,adalah bentuk hormat dalam bela diri.
+Dialogue: 10,0:10:16.72,0:10:18.72,dialog,,0,0,0,,Teater pun sama saja.
+Dialogue: 10,0:10:24.64,0:10:25.80,dialog,,0,0,0,,Nona.
+Dialogue: 10,0:10:26.29,0:10:27.07,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:10:27.12,0:10:30.23,dialog,,0,0,0,,Bagaimana kalau kita bunuh dia?
+Dialogue: 10,0:10:31.77,0:10:32.99,dialog,,0,0,0,,Hentikan.
+Dialogue: 10,0:10:33.38,0:10:36.49,dialog,,0,0,0,,Dan kembalikan properti itu.
+Dialogue: 10,0:10:36.65,0:10:41.05,dialog,,0,0,0,,Wanita itu seenaknya mengomeli Anda.
+Dialogue: 10,0:10:41.70,0:10:43.10,dialog,,0,0,0,,Ah!
+Dialogue: 10,0:10:43.58,0:10:46.00,dialog,,0,0,0,,Kesal sekali!
+Dialogue: 10,0:10:46.83,0:10:48.22,dialog,,0,0,0,,Jangan dihiraukan.
+Dialogue: 10,0:10:48.26,0:10:50.99,dialog,,0,0,0,,Setidaknya, biar saya bantu bersih-bersih.
+Dialogue: 10,0:10:51.25,0:10:52.79,dialog,,0,0,0,,Ini tugasku.
+Dialogue: 10,0:10:53.97,0:10:56.05,dialog,,0,0,0,,Nona!
+Dialogue: 10,0:10:56.59,0:10:59.17,dialog,,0,0,0,,Saya kesepian!
+Dialogue: 10,0:10:59.22,0:11:00.80,dialog,,0,0,0,,Kau ekspresif banget.
+Dialogue: 10,0:11:00.97,0:11:03.65,dialog,,0,0,0,,Malah kau yang lebih cocok jadi aktris.
+Dialogue: 10,0:11:04.66,0:11:08.22,dialog,,0,0,0,,Tunggu saya, Nona!
+Dialogue: 10,0:11:16.65,0:11:18.48,dialog,,0,0,0,,"Tunggu, Ibu!"
+Dialogue: 10,0:11:18.85,0:11:21.97,dialog,,0,0,0,,"Tunggu, Ibu! Kenapa bicara begitu?"
+Dialogue: 10,0:11:28.29,0:11:29.12,dialog,,0,0,0,,Selamat pagi, semuanya!
+Dialogue: 10,0:11:29.17,0:11:30.16,dialog,,0,0,0,,- Selamat pagi!\N- Pagi!
+Dialogue: 10,0:11:30.21,0:11:31.95,dialog,,0,0,0,,Ayo, kita mulai latihan hari ini!
+Dialogue: 10,0:11:32.24,0:11:33.63,dialog,,0,0,0,,Mulai dari peregangan dulu!
+Dialogue: 10,0:11:33.67,0:11:34.53,dialog,,0,0,0,,Baik!
+Dialogue: 10,0:11:38.32,0:11:39.68,dialog,,0,0,0,,Mau kubantu dorong?
+Dialogue: 10,0:11:39.73,0:11:41.13,dialog,,0,0,0,,Tidak perlu!
+Dialogue: 10,0:11:41.80,0:11:45.34,dialog,,0,0,0,,Lagian, kenapa kau bisa selentur itu?
+Dialogue: 10,0:11:46.10,0:11:48.72,dialog,,0,0,0,,Kelenturan penting untuk bela diri.
+Dialogue: 10,0:11:48.94,0:11:50.37,dialog,,0,0,0,,Sini, jangan malu-malu.
+Dialogue: 10,0:11:50.42,0:11:52.24,dialog,,0,0,0,,Tunggu... jangan sentuh aku!
+Dialogue: 10,0:11:52.29,0:11:53.39,dialog,,0,0,0,,A-Aduh, sakit!
+Dialogue: 10,0:11:53.44,0:11:54.05,dialog,,0,0,0,,Sakit! Sakit!
+Dialogue: 10,0:11:54.10,0:11:56.27,dialog,,0,0,0,,- Kaku sekali, ya.\N- Sakit! Sakit! Jangan! Sakit!
+Dialogue: 10,0:11:56.32,0:11:58.45,dialog,,0,0,0,,- Kaku banget.\N- Kubilang sakit, tahu!
+Dialogue: 10,0:12:01.53,0:12:02.59,dialog,,0,0,0,,Dasar...
+Dialogue: 10,0:12:02.63,0:12:04.83,dialog,,0,0,0,,Ayo kita baca dialog lagi.
+Dialogue: 10,0:12:05.15,0:12:06.51,dialog,,0,0,0,,Hari ini, kau tidak mengucapkannya?
+Dialogue: 10,0:12:06.55,0:12:07.97,dialog,,0,0,0,,Hah? Mengucapkan apa?
+Dialogue: 10,0:12:09.12,0:12:12.87,dialog,,0,0,0,,"Kenapa aku harus mengajari amatir?"
+Dialogue: 10,0:12:13.92,0:12:16.03,dialog,,0,0,0,,Dasar... kau tidak ada manis-manisnya.
+Dialogue: 10,0:12:16.08,0:12:18.79,dialog,,0,0,0,,Oh, kau sudah mulai santai, ya.
+Dialogue: 10,0:12:19.30,0:12:21.22,dialog,,0,0,0,,Ayo kita mulai, Nia.
+Dialogue: 10,0:12:22.17,0:12:22.94,dialog,,0,0,0,,Baik.
+Dialogue: 10,0:12:24.10,0:12:25.72,dialog,,0,0,0,,Tunggu, Ibu!
+Dialogue: 10,0:12:25.95,0:12:27.51,dialog,,0,0,0,,Lepaskan, Sachute.
+Dialogue: 10,0:12:27.84,0:12:30.37,dialog,,0,0,0,,Aku bukan ibumu lagi.
+Dialogue: 10,0:13:08.34,0:13:09.97,dialog,,0,0,0,,Sudah lumayan bagus,
+Dialogue: 10,0:13:10.16,0:13:12.57,dialog,,0,0,0,,tapi dialog ini berisi kesedihan mendalam...
+Dialogue: 10,0:13:12.62,0:13:13.64,dialog,,0,0,0,,Nona.
+Dialogue: 10,0:13:14.29,0:13:15.23,dialog,,0,0,0,,Sudah waktunya.
+Dialogue: 10,0:13:16.24,0:13:17.10,dialog,,0,0,0,,Kau mau pergi?
+Dialogue: 10,0:13:17.27,0:13:18.24,dialog,,0,0,0,,Syuting, 'kan?
+Dialogue: 10,0:13:18.49,0:13:21.15,dialog,,0,0,0,,Ya, "Kunjungan Profesi" seperti biasa,
+Dialogue: 10,0:13:21.32,0:13:23.30,dialog,,0,0,0,,dan ada satu hal lagi.
+Dialogue: 10,0:13:23.75,0:13:24.52,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:13:24.75,0:13:26.70,dialog,,0,0,0,,Kalau sebentar, tidak masalah.
+Dialogue: 10,0:13:27.22,0:13:28.17,dialog,,0,0,0,,Pimpinan!
+Dialogue: 10,0:13:28.65,0:13:32.28,dialog,,0,0,0,,Promosi pementasan kita\Nbisa masuk ke Magic Vision!
+Dialogue: 10,0:13:33.01,0:13:33.97,dialog,,0,0,0,,Benarkah?
+Dialogue: 10,0:13:35.53,0:13:36.96,dialog,,0,0,0,,Sharro, pergilah!
+Dialogue: 10,0:13:37.92,0:13:38.88,dialog,,0,0,0,,Eh, tunggu dulu!
+Dialogue: 10,0:13:38.93,0:13:40.96,dialog,,0,0,0,,Siapkan kostum dan riasannya!
+Dialogue: 10,0:13:41.00,0:13:41.87,dialog,,0,0,0,,Baik!
+Dialogue: 10,0:13:42.25,0:13:45.95,dialog,,0,0,0,,Aku mau syuting acaraku,\Njadi aku berangkat dulu.
+Dialogue: 10,0:13:46.31,0:13:47.80,dialog,,0,0,0,,Nanti kau menyusul, ya.
+Dialogue: 10,0:13:47.85,0:13:49.42,dialog,,0,0,0,,E-Eh?
+Dialogue: 10,0:13:49.78,0:13:53.14,dialog,,0,0,0,,Aku belum pernah tampil di Magic Vision.
+Dialogue: 10,0:13:53.30,0:13:55.22,dialog,,0,0,0,,Kenapa ragu?
+Dialogue: 10,0:13:55.53,0:13:57.82,dialog,,0,0,0,,Ini pementasan pertamamu\Nsebagai pemeran utama.
+Dialogue: 10,0:13:58.32,0:14:00.25,dialog,,0,0,0,,Kau pasti ingin ini sukses, 'kan?
+Dialogue: 10,0:14:02.00,0:14:05.15,dialog - atas,,0,0,0,,Kalau begitu, tidak ada alasan menolak.
+Dialogue: 10,0:14:08.39,0:14:09.53,dialog - atas,,0,0,0,,Nah, sekian dulu.
+Dialogue: 10,0:14:10.03,0:14:13.94,dialog,,0,0,0,,Sampai jumpa\Ndi "Kunjungan Profesi Nia Liston" berikutnya!
+Dialogue: 10,0:14:14.12,0:14:15.14,dialog,,0,0,0,,Cut!
+Dialogue: 10,0:14:16.21,0:14:18.79,dialog,,0,0,0,,Bagus sekali, Nia! Hebat!
+Dialogue: 10,0:14:18.96,0:14:20.77,dialog,,0,0,0,,Setelah ini kita akan pindah lokasi,
+Dialogue: 10,0:14:20.82,0:14:22.25,dialog,,0,0,0,,jadi tunggu sebentar, ya.
+Dialogue: 10,0:14:22.29,0:14:23.17,dialog,,0,0,0,,Baik.
+Dialogue: 10,0:14:23.34,0:14:24.96,dialog,,0,0,0,,Silakan, Nia.
+Dialogue: 10,0:14:25.62,0:14:28.00,dialog,,0,0,0,,Nona, bisa bicara sebentar?
+Dialogue: 10,0:14:29.00,0:14:29.98,dialog,,0,0,0,,Ada apa?
+Dialogue: 10,0:14:31.91,0:14:34.66,dialog,,0,0,0,,Sharro White diganggu preman.
+Dialogue: 10,0:14:35.56,0:14:37.57,dialog,,0,0,0,,- Saat kucari karena dia lama,\N- Lebih bagus di depan teater, 'kan?
+Dialogue: 10,0:14:37.62,0:14:38.54,dialog,,0,0,0,,- dia di gang belakang teater.\N- Lebih bagus di depan teater, 'kan?
+Dialogue: 10,0:14:38.59,0:14:39.58,dialog,,0,0,0,,- dia di gang belakang teater.\N- Dimengerti.
+Dialogue: 10,0:14:39.62,0:14:41.19,dialog,,0,0,0,,Kau tidak menolongnya?
+Dialogue: 10,0:14:42.42,0:14:45.57,dialog,,0,0,0,,Saya ini pelayan sekaligus pengawal Anda.
+Dialogue: 10,0:14:46.26,0:14:47.90,dialog,,0,0,0,,Menurutku itu sudah benar.
+Dialogue: 10,0:14:48.03,0:14:50.48,dialog,,0,0,0,,Kau cuma setia pada tugasmu
+Dialogue: 10,0:14:50.52,0:14:52.96,dialog,,0,0,0,,dan lebih mengutamakanku daripada Sharro.
+Dialogue: 10,0:14:53.23,0:14:56.16,dialog,,0,0,0,,Tapi kalau ada perintah...
+Dialogue: 10,0:14:56.33,0:14:57.97,dialog,,0,0,0,,Kalau disuruh menolong, saya akan...
+Dialogue: 10,0:14:58.01,0:15:00.34,dialog,,0,0,0,,Cepat panggil penjaga atau milisi!
+Dialogue: 10,0:15:00.50,0:15:01.47,dialog,,0,0,0,,Saya menger...
+Dialogue: 10,0:15:01.77,0:15:02.50,dialog,,0,0,0,,Eh?
+Dialogue: 10,0:15:03.80,0:15:04.58,dialog,,0,0,0,,Panggil bantuan?
+Dialogue: 10,0:15:04.84,0:15:07.23,dialog,,0,0,0,,Calon aktris utama sedang dalam bahaya!
+Dialogue: 10,0:15:07.27,0:15:08.10,dialog,,0,0,0,,Cepat!
+Dialogue: 10,0:15:12.42,0:15:13.37,dialog,,0,0,0,,Nona.
+Dialogue: 10,0:15:14.04,0:15:15.30,dialog,,0,0,0,,Anda tidak akan pergi, 'kan?
+Dialogue: 10,0:15:15.95,0:15:17.01,dialog,,0,0,0,,Maksudmu apa?
+Dialogue: 10,0:15:17.54,0:15:20.73,dialog,,0,0,0,,Anda tidak akan pergi\Nmenolong wanita itu, 'kan?
+Dialogue: 10,0:15:20.90,0:15:21.87,dialog,,0,0,0,,Jangan bilang,
+Dialogue: 10,0:15:21.92,0:15:25.56,dialog,,0,0,0,,"Ada orang yang bisa dipukuli, asyik banget!"
+Dialogue: 10,0:15:25.61,0:15:27.29,dialog,,0,0,0,,Anda tidak berpikir begitu, 'kan?
+Dialogue: 10,0:15:28.87,0:15:30.29,dialog,,0,0,0,,Mana mungkin aku berpikir begitu!
+Dialogue: 10,0:15:30.34,0:15:31.97,dialog,,0,0,0,,Cepat pergi sana!
+Dialogue: 10,0:15:32.01,0:15:33.62,dialog,,0,0,0,,Cepat, buruan!
+Dialogue: 10,0:15:36.45,0:15:37.87,dialog,,0,0,0,,Bagus, dia sudah pergi.
+Dialogue: 10,0:15:40.10,0:15:41.70,dialog,,0,0,0,,Cepat!
+Dialogue: 10,0:15:44.41,0:15:46.86,dialog,,0,0,0,,Kali ini dia benaran pergi, 'kan?
+Dialogue: 10,0:15:50.61,0:15:52.50,dialog,,0,0,0,,Wah, hebat sekali!
+Dialogue: 10,0:15:52.86,0:15:54.09,dialog,,0,0,0,,Sejak jadi Nia,
+Dialogue: 10,0:15:54.13,0:15:57.64,dialog,,0,0,0,,ini pertama kalinya aku sangat bersemangat!
+Dialogue: 10,0:15:58.24,0:16:00.68,dialog,,0,0,0,,Lo? Nia ke mana?
+Dialogue: 10,0:16:00.69,0:16:01.51,dialog,,0,0,0,,Entahlah.
+Dialogue: 10,0:16:03.22,0:16:05.25,dialog,,0,0,0,,Apa-apaan, sih? Lepaskan!
+Dialogue: 10,0:16:13.38,0:16:16.37,dialog,,0,0,0,,Kau menggoda kami dengan baju itu, 'kan?
+Dialogue: 10,0:16:16.41,0:16:19.78,dialog,,0,0,0,,Biar kami temani bermain, Nona Manis.
+Dialogue: 10,0:16:21.36,0:16:22.62,dialog,,0,0,0,,Pe-Permisi...
+Dialogue: 10,0:16:22.66,0:16:23.47,dialog,,0,0,0,,Hah?
+Dialogue: 10,0:16:24.99,0:16:27.33,dialog,,0,0,0,,Apa aku... boleh ikut gabung?
+Dialogue: 10,0:16:27.88,0:16:29.67,dialog,,0,0,0,,Siapa bocah ini?
+Dialogue: 10,0:16:29.95,0:16:30.96,dialog,,0,0,0,,Nia?
+Dialogue: 10,0:16:31.01,0:16:33.51,dialog,,0,0,0,,Jangan mendekat! Cepat panggil bantuan!
+Dialogue: 10,0:16:33.55,0:16:34.55,dialog,,0,0,0,,Waduh.
+Dialogue: 10,0:16:36.62,0:16:38.25,dialog,,0,0,0,,Berkat bocah bodoh ini,
+Dialogue: 10,0:16:38.30,0:16:39.90,dialog,,0,0,0,,urusan kita jadi makin mudah.
+Dialogue: 10,0:16:39.95,0:16:41.23,dialog,,0,0,0,,Paham, 'kan?
+Dialogue: 10,0:16:41.40,0:16:42.89,dialog,,0,0,0,,Kalau kau melawan,
+Dialogue: 10,0:16:42.94,0:16:44.93,dialog,,0,0,0,,kupatahkan tangan bocah ini!
+Dialogue: 10,0:16:44.98,0:16:46.34,dialog,,0,0,0,,He-Hentikan!
+Dialogue: 10,0:16:47.13,0:16:47.89,dialog,,0,0,0,,Hei.
+Dialogue: 10,0:16:48.07,0:16:48.76,dialog,,0,0,0,,Hah?
+Dialogue: 10,0:16:49.17,0:16:52.82,dialog,,0,0,0,,Ini berarti kalian sudah melibatkanku, 'kan?
+Dialogue: 10,0:16:53.62,0:16:55.33,dialog,,0,0,0,,Berarti ini pembelaan diri, 'kan?
+Dialogue: 10,0:16:55.70,0:16:56.53,dialog,,0,0,0,,Hah?
+Dialogue: 10,0:16:56.58,0:16:57.75,dialog,,0,0,0,,Yakin, nih?
+Dialogue: 10,0:16:57.90,0:17:00.02,dialog,,0,0,0,,Kalau tidak menggenggamku lebih kuat,
+Dialogue: 10,0:17:00.33,0:17:01.58,dialog,,0,0,0,,bisa kupatahkan tanganmu, lo.
+Dialogue: 10,0:17:11.47,0:17:14.53,dialog,,0,0,0,,Aku lebih suka lawan yang lebih kuat.
+Dialogue: 10,0:17:15.78,0:17:18.43,dialog,,0,0,0,,Tapi, jumlah kalian lumayanlah.
+Dialogue: 10,0:17:18.74,0:17:21.23,dialog,,0,0,0,,Kalian boleh pakai pisau, kok.
+Dialogue: 10,0:17:21.28,0:17:22.80,dialog,,0,0,0,,Keluarkan saja.
+Dialogue: 10,0:17:22.85,0:17:25.66,dialog,,0,0,0,,Siapa bocah ini?!
+Dialogue: 10,0:17:25.71,0:17:27.37,dialog,,0,0,0,,Beraninya meremehkan kami!
+Dialogue: 10,0:17:27.42,0:17:28.49,dialog,,0,0,0,,Majulah!
+Dialogue: 10,0:17:29.38,0:17:30.66,dialog,,0,0,0,,Mampus kau!
+Dialogue: 10,0:17:33.27,0:17:35.36,dialog,,0,0,0,,Rasakan ini!
+Dialogue: 10,0:17:51.14,0:17:52.45,dialog,,0,0,0,,Bo-Bocah ini!
+Dialogue: 10,0:17:52.70,0:17:54.01,dialog,,0,0,0,,Mau kubunuh, ya?!
+Dialogue: 10,0:17:54.05,0:17:55.61,dialog,,0,0,0,,Nia, lari!
+Dialogue: 10,0:17:56.78,0:17:58.24,dialog,,0,0,0,,Oh, akhirnya pakai pisau?
+Dialogue: 10,0:17:58.28,0:17:59.30,dialog,,0,0,0,,Mantap, nih.
+Dialogue: 10,0:17:59.74,0:18:00.80,dialog,,0,0,0,,Sialan kau!
+Dialogue: 10,0:18:00.84,0:18:02.05,dialog,,0,0,0,,Nia!
+Dialogue: 10,0:18:03.30,0:18:04.40,dialog,,0,0,0,,Mati kau!
+Dialogue: 10,0:18:15.61,0:18:17.46,dialog,,0,0,0,,Eh? Sudah selesai?
+Dialogue: 10,0:18:18.43,0:18:19.95,dialog,,0,0,0,,Apa-apaan...?
+Dialogue: 10,0:18:20.45,0:18:23.59,dialog,,0,0,0,,Siapa sebenarnya bocah ini?!
+Dialogue: 10,0:18:25.10,0:18:26.24,dialog,,0,0,0,,Membosankan sekali.
+Dialogue: 10,0:18:26.29,0:18:29.04,dialog,,0,0,0,,Kau pikir kami ini siapa?!
+Dialogue: 10,0:18:29.08,0:18:30.85,dialog,,0,0,0,,Apa kau tidak lihat lambang ini?!
+Dialogue: 10,0:18:31.63,0:18:32.88,dialog,,0,0,0,,Lambang?
+Dialogue: 10,0:18:33.54,0:18:36.29,dialog,,0,0,0,,Jangan-jangan, kalian mafia?
+Dialogue: 10,0:18:36.51,0:18:38.13,dialog,,0,0,0,,Kalau begitu, kalian punya kawanan, 'kan?
+Dialogue: 10,0:18:38.18,0:18:39.60,dialog,,0,0,0,,Mereka pasti kuat, 'kan?
+Dialogue: 10,0:18:39.65,0:18:41.58,dialog,,0,0,0,,Mengandalkan jumlah juga boleh.\NAda seratus orang?
+Dialogue: 10,0:18:41.63,0:18:42.74,dialog,,0,0,0,,Atau lebih banyak daripada itu?
+Dialogue: 10,0:18:43.73,0:18:45.31,dialog,,0,0,0,,Ah, aku tidak berniat menghancurkan kalian,
+Dialogue: 10,0:18:45.35,0:18:46.66,dialog,,0,0,0,,tenang saja.
+Dialogue: 10,0:18:47.25,0:18:48.53,dialog,,0,0,0,,Jadi
+Dialogue: 10,0:18:48.57,0:18:51.19,dialog,,0,0,0,,kumpulkan orang-orang yang lebih kuat, ya?
+Dialogue: 10,0:18:51.54,0:18:53.52,dialog,,0,0,0,,Siapa kau sebenarnya?!
+Dialogue: 10,0:18:53.56,0:18:54.70,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:18:54.88,0:18:57.63,dialog,,0,0,0,,Malam hari, dua minggu lagi,\Naku akan mendatangi kalian.
+Dialogue: 10,0:18:57.68,0:18:59.57,dialog,,0,0,0,,Bersiaplah dengan baik, ya.
+Dialogue: 10,0:18:59.74,0:19:01.25,dialog,,0,0,0,,Mengerti? Janji, ya?
+Dialogue: 10,0:19:02.14,0:19:03.20,dialog,,0,0,0,,Kalau kalian melanggar...
+Dialogue: 10,0:19:04.85,0:19:05.97,dialog,,0,0,0,,Aku akan marah.
+Dialogue: 10,0:19:13.44,0:19:15.23,dialog,,0,0,0,,Sharro, ayo pergi.
+Dialogue: 10,0:19:16.10,0:19:17.00,dialog,,0,0,0,,Sharro?
+Dialogue: 10,0:19:17.43,0:19:18.59,dialog,,0,0,0,,I-Iya.
+Dialogue: 10,0:19:29.81,0:19:32.61,dialog,,0,0,0,,Pementasan Grup Teater Ice Rose\N"Wanita yang Jatuh Cinta".
+Dialogue: 10,0:19:32.91,0:19:35.11,dialog,,0,0,0,,Kami tunggu kedatangan Anda di teater!
+Dialogue: 10,0:19:35.54,0:19:37.60,dialog,,0,0,0,,Cut! Oke!
+Dialogue: 10,0:19:37.86,0:19:39.82,dialog,,0,0,0,,Sempurna, Nia!
+Dialogue: 10,0:19:39.99,0:19:42.38,dialog,,0,0,0,,Terima kasih, Tuan Bendelio.
+Dialogue: 10,0:19:42.96,0:19:44.11,dialog,,0,0,0,,Sharro juga.
+Dialogue: 10,0:19:44.34,0:19:46.60,dialog,,0,0,0,,Aku pasti akan menonton pementasannya.
+Dialogue: 10,0:19:46.99,0:19:48.40,dialog,,0,0,0,,Ba-Baik!
+Dialogue: 10,0:19:51.94,0:19:54.85,dialog,,0,0,0,,Hei, yang tadi itu apa-apaan?
+Dialogue: 10,0:19:55.75,0:19:56.90,dialog,,0,0,0,,Maksudmu?
+Dialogue: 10,0:19:57.14,0:19:59.07,dialog,,0,0,0,,Aku cuma datang menolongmu.
+Dialogue: 10,0:19:59.11,0:20:00.26,dialog,,0,0,0,,Bohong banget.
+Dialogue: 10,0:20:00.61,0:20:03.00,dialog,,0,0,0,,Kau terlihat senang sekali menyiksa mereka!
+Dialogue: 10,0:20:03.35,0:20:05.63,dialog,,0,0,0,,Kau cuma ingin menghajar orang, 'kan?
+Dialogue: 10,0:20:05.81,0:20:07.23,dialog,,0,0,0,,Jahat sekali tuduhanmu.
+Dialogue: 10,0:20:07.28,0:20:11.33,dialog,,0,0,0,,Padahal aku langsung bergegas\Nke sana demi menolongmu.
+Dialogue: 10,0:20:11.34,0:20:12.65,dialog,,0,0,0,,Dilihat dari mana pun,
+Dialogue: 10,0:20:12.70,0:20:15.63,dialog,,0,0,0,,keselamatanku itu urusan belakangan.
+Dialogue: 10,0:20:18.25,0:20:20.93,dialog,,0,0,0,,Sudahlah, ayo kembali ke tempat latihan.
+Dialogue: 10,0:20:21.38,0:20:23.25,dialog,,0,0,0,,Waktu kita sampai hari pementasan\Ntinggal sedikit.
+Dialogue: 10,0:20:24.45,0:20:25.81,dialog,,0,0,0,,He-Hei...
+Dialogue: 10,0:20:28.42,0:20:31.08,dialog,,0,0,0,,Bagaimanapun juga, aku harus berterima kasih.
+Dialogue: 10,0:20:34.31,0:20:35.32,dialog,,0,0,0,,Terima kasih.
+Dialogue: 10,0:20:42.75,0:20:46.26,dialog,,0,0,0,,Keinginan memukuli preman\Ndan menolong Sharro,
+Dialogue: 10,0:20:46.60,0:20:49.42,dialog,,0,0,0,,sejujurnya sama besarnya, sih.
+Dialogue: 10,0:21:24.83,0:21:26.22,dialog - atas,,0,0,0,,Jadi tidak sabar!
+Dialogue: 10,0:21:26.26,0:21:27.11,dialog - atas,,0,0,0,,Iya, nih!
+Dialogue: 10,0:21:27.49,0:21:29.10,dialog - atas,,0,0,0,,Ini pementasan anak baru itu, 'kan?
+Dialogue: 10,0:21:29.15,0:21:31.90,dialog,,0,0,0,,- Pementasan "Wanita yang Jatuh Cinta"!\N- Ya, benar.
+Dialogue: 10,0:21:32.21,0:21:34.33,dialog,,0,0,0,,Kami tunggu kedatangan Anda di teater!
+Dialogue: 10,0:21:37.09,0:21:37.85,dialog,,0,0,0,,Semuanya!
+Dialogue: 10,0:21:38.46,0:21:40.43,dialog,,0,0,0,,Tiket untuk area berdiri pun sudah habis\Nsejak hari pertama!
+Dialogue: 10,0:21:40.88,0:21:43.00,dialog,,0,0,0,,Efek Magic Vision luar biasa!
+Dialogue: 10,0:21:43.50,0:21:45.36,dialog,,0,0,0,,Baiklah, saatnya pementasan!
+Dialogue: 10,0:21:45.53,0:21:46.77,dialog,,0,0,0,,Ayo tunjukkan semangat kalian!
+Dialogue: 10,0:21:46.82,0:21:47.82,dialog,,0,0,0,,Baik!
+Dialogue: 10,0:21:51.20,0:21:52.36,dialog,,0,0,0,,Luar biasa...
+Dialogue: 10,0:21:52.53,0:21:53.83,dialog,,0,0,0,,Kursinya penuh!
+Dialogue: 10,0:21:54.07,0:21:55.57,dialog,,0,0,0,,Kau gugup?
+Dialogue: 10,0:21:56.09,0:21:57.25,dialog,,0,0,0,,Aku tidak apa-apa.
+Dialogue: 10,0:21:57.42,0:21:58.74,dialog,,0,0,0,,Selama bersamamu...
+Dialogue: 10,0:22:00.58,0:22:01.90,dialog,,0,0,0,,Mari kita berikan yang terbaik!
+Dialogue: 10,0:22:01.95,0:22:03.61,dialog,,0,0,0,,Meski aku masih amatir,
+Dialogue: 10,0:22:03.81,0:22:06.18,dialog,,0,0,0,,aku akan berusaha sepenuh hati.
+Dialogue: 10,0:22:06.36,0:22:07.53,dialog,,0,0,0,,Serahkan padaku.
+Dialogue: 10,0:22:11.25,0:22:14.55,dialog,,0,0,0,,Aku akan membimbing si amatir ini\Nsampai akhir.
+Dialogue: 10,0:22:15.38,0:22:16.34,dialog,,0,0,0,,Ayo!
+Dialogue: 10,0:23:56.11,0:23:59.21,dialog,,0,0,0,,Selanjutnya,\N"Setelah Tirai Panggung Diturunkan".

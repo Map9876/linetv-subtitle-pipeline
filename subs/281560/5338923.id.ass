@@ -1,0 +1,391 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:42.43,0:00:44.94,5-normal,,0,0,0,,{\bord3\fs80\b1\c&H030008&\3c&HC2C2C2&\fad(210,480)\pos(988.429,717.571)}Kiba Nanoka
+Dialogue: 0,0:00:56.95,0:00:59.58,5-normal,,0,0,0,,{\pos(506,689)\bord3\fs80\b1\c&H030008&\3c&HC6C6C6&\fad(210,480)}Mao
+Dialogue: 0,0:01:07.83,0:01:09.96,5-normal,,0,0,0,,{\bord3\fs80\b1\c&H030008&\3c&HC2C2C2&\fad(210,480)\pos(646,729.333)}Otoya
+Dialogue: 0,0:04:07.05,0:04:11.02,5-normal,,0,0,0,,{\pos(960,66)\fs100\b1\bord0\c&HECE7E8&\fad(1435,0)}Kenangan Hari Itu
+Dialogue: 0,0:05:22.80,0:05:25.05,6-normal,,0,0,0,,{\frz0\fs70\b1\bord0\c&HFBFCFF&\pos(899.629,408.79)}Jumat, 15 Agustus
+Comment: 0,0:02:49.87,0:02:53.42,tanda-5,signs,0,0,0,,{\blur1\fs100\bord0\shad0\c&H3D1BEA&\3c&H302FE4&\pos(1090,148)}Mao
+Dialogue: 0,0:05:41.32,0:05:43.82,5-normal,,0,0,0,,{\pos(240,742)\bord3\fs80\b1\c&H030008&\3c&HCCCCCC&\fad(210,480)}Haruka
+Dialogue: 0,0:05:41.32,0:05:43.82,5-normal,,0,0,0,,{\pos(843,837)\bord3\fs80\b1\c&H030008&\3c&HCCCCCC&\fad(210,480)}Hitomi
+Dialogue: 0,0:05:41.32,0:05:43.82,5-normal,,0,0,0,,{\bord3\fs80\b1\c&H030008&\3c&HCCCCCC&\fad(210,480)\pos(1573,740)}Nakagawa Yui
+Dialogue: 0,0:05:49.03,0:05:51.20,5-normal,,0,0,0,,{\bord3\fs80\b1\c&H030008&\3c&HB9B5B3&\fad(210,0)\pos(570.4,836.8)}Uozumi Funa
+Dialogue: 0,0:06:04.13,0:06:07.05,5-normal,,0,0,0,,{\bord3\fs80\b1\c&H030008&\3c&HCCCCCC&\fad(210,480)\pos(1030.4,836.2)}Kakek Nanoka
+Dialogue: 0,0:06:32.62,0:06:35.12,tanda-5,signs,0,0,0,,{\pos(318,118)\bord0\fs85\shad0\frz12.22}Nakagawa Yui
+Dialogue: 0,0:06:32.62,0:06:33.45,tanda-4,signs,0,0,0,,{\fad(0,300)\bord3\shad0\fs75\c&H989797&\frz12.3\3c&HFAFAFA&\pos(465.143,589.143)}Kau sudah pulang dari rumah sakit?
+Dialogue: 0,0:06:32.62,0:06:33.45,tanda-4,signs,0,0,0,,{\fad(0,300)\bord3\shad0\fs75\c&H989797&\3c&HFAFAFA&\pos(551.371,1015.486)\frz12}Kau dari pertunjukan kembang api?
+Dialogue: 0,0:08:33.11,0:08:35.87,5-normal,,0,0,0,,{\move(125,357,949,154,28,2739)\frz19.17\fax-0.33\fs80\b1\bord2\shad2\c&HA39DAD&\3c&H352A3B&\4c&H352A3B&}\h\h\hJalan Perbelanjaan Kelima\h\h\h
+Dialogue: 0,0:09:59.41,0:10:01.83,5-normal,,0,0,0,,{\pos(965,751)\bord3\fs80\b1\c&H030008&\3c&HE4E4E4&\fad(210,0)}Shiraha
+Dialogue: 0,0:10:04.29,0:10:06.79,4-normal,,0,0,0,,{\frz13.12\fs65\b1\bord3\c&HADA8AC&\3c&HF9F9F9&\pos(651,639.857)}Karena kau khawatir,
+Dialogue: 0,0:10:04.29,0:10:06.79,4-normal,,0,0,0,,{\frz13.22\fs65\b1\bord3\c&HADA8AC&\3c&HF9F9F9&\pos(694.667,802)}aku beri tahu saja
+Dialogue: 0,0:10:04.29,0:10:06.79,tanda-5,signs,0,0,0,,{\bord0\fs65\shad0\pos(520.06,237.273)\frz12.82\c&HF7F7F9&}Nakagawa Yui
+Dialogue: 0,0:10:04.29,0:10:06.79,tanda-4,signs,0,0,0,,{\frz13.22\fs65\b1\bord3\c&HADA8AC&\3c&HF9F9F9&\pos(607.847,475.53)}Nanoka mungkin sudah pulang
+Comment: 0,0:13:24.09,0:13:26.97,tanda-5,signs,0,0,0,,{\blur1\fs100\bord0\shad0\c&H3D1BEA&\3c&H302FE4&\pos(1090,148)}Mao
+Dialogue: 0,0:14:44.53,0:14:47.11,tanda-5,signs,0,0,0,,{\pos(1017,747)\bord3\fs80\b1\c&H030008&\3c&HCCCCCC&\fad(210,480)}Byoki
+Dialogue: 0,0:24:49.00,0:24:50.51,tanda-5,signs,0,0,0,,{\pos(1000,126)\fs100\b1\bord0}Selanjutnya
+Dialogue: 10,0:00:27.65,0:00:28.73,dialog,,0,0,0,,Vampir?
+Dialogue: 10,0:00:29.11,0:00:29.98,dialog,,0,0,0,,Benar.
+Dialogue: 10,0:00:30.15,0:00:33.15,dialog,,0,0,0,,Tampaknya beberapa orang\Ndiserang di dekat sini.
+Dialogue: 10,0:00:33.45,0:00:35.11,dialog,,0,0,0,,Kudengar
+Dialogue: 10,0:00:35.32,0:00:37.87,dialog,,0,0,0,,mereka memakai jubah hitam\Nseperti jubah biarawati Barat.
+Dialogue: 10,0:00:39.49,0:00:40.95,dialog,,0,0,0,,Tunggu aku!
+Dialogue: 10,0:00:42.70,0:00:46.58,dialog - atas,,0,0,0,,Hei, apa kota ini kembali normal karena…
+Dialogue: 10,0:00:46.75,0:00:50.30,dialog,,0,0,0,,Ayakashi Kutu penghalang Byoki\Nsudah dimusnahkan
+Dialogue: 10,0:00:50.42,0:00:52.13,dialog,,0,0,0,,dan gereja itu menghilang?
+Dialogue: 10,0:00:52.59,0:00:54.59,dialog,,0,0,0,,Ya, mungkin itu alasannya.
+Dialogue: 10,0:00:55.09,0:00:56.72,dialog,,0,0,0,,Dia tampak kelelahan.
+Dialogue: 10,0:00:57.34,0:00:59.43,dialog - atas,,0,0,0,,Penghalang Byoki melingkupi kota ini
+Dialogue: 10,0:00:59.51,0:01:01.56,dialog - atas,,0,0,0,,dalam tabir tipis energi yokai.
+Dialogue: 10,0:01:02.47,0:01:06.77,dialog,,0,0,0,,Kota aslinya pasti tersembunyi\Ndi balik tabir itu.
+Dialogue: 10,0:01:07.15,0:01:07.98,dialog - atas,,0,0,0,,Apa itu artinya
+Dialogue: 10,0:01:08.06,0:01:09.40,dialog - atas,,0,0,0,,Byoki itu mungkin masih
+Dialogue: 10,0:01:09.90,0:01:13.03,dialog - atas,,0,0,0,,bersembunyi di bawah batu kunci itu?
+Dialogue: 10,0:01:14.65,0:01:17.11,dialog,,0,0,0,,Tentang batu kunci itu…
+Dialogue: 10,0:01:17.82,0:01:18.78,dialog,,0,0,0,,Batu kunci itu akan
+Dialogue: 10,0:01:19.83,0:01:20.74,dialog,,0,0,0,,segera menghilang.
+Dialogue: 10,0:01:21.03,0:01:21.91,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:01:22.95,0:01:23.87,dialog,,0,0,0,,Nanoka.
+Dialogue: 10,0:01:24.12,0:01:25.79,dialog,,0,0,0,,Bagaimana kau tahu?
+Dialogue: 10,0:01:26.12,0:01:27.04,dialog,,0,0,0,,Tidak lama lagi,
+Dialogue: 10,0:01:27.54,0:01:29.75,dialog,,0,0,0,,pada tanggal 1 September, akan ada
+Dialogue: 10,0:01:30.13,0:01:31.88,dialog,,0,0,0,,gempa bumi besar.
+Dialogue: 10,0:01:33.26,0:01:34.76,dialog,,0,0,0,,Gempa Besar Kanto.
+Dialogue: 10,0:01:35.72,0:01:37.38,dialog,,0,0,0,,Area ini akan hancur.
+Dialogue: 10,0:01:38.18,0:01:39.14,dialog,,0,0,0,,Lalu
+Dialogue: 10,0:01:39.93,0:01:44.27,dialog,,0,0,0,,menurut catatan sejarah, batu kunci itu\Nmenghilang sejak hari itu.
+Dialogue: 10,0:01:44.98,0:01:46.23,dialog,,0,0,0,,Selain itu,
+Dialogue: 10,0:01:46.31,0:01:47.60,dialog,,0,0,0,,ada kucing besar…
+Dialogue: 10,0:01:50.56,0:01:52.82,dialog,,0,0,0,,Ada kesaksian bahwa orang-orang melihat
+Dialogue: 10,0:01:53.61,0:01:56.32,dialog,,0,0,0,,kucing besar menatap\Nkota yang terbakar dari langit.
+Dialogue: 10,0:01:57.49,0:01:59.20,dialog,,0,0,0,,Mungkin saja
+Dialogue: 10,0:01:59.91,0:02:01.28,dialog,,0,0,0,,itu Byoki.
+Dialogue: 10,0:02:02.70,0:02:04.24,dialog,,0,0,0,,Terlalu berbahaya untuk tetap di sini.
+Dialogue: 10,0:02:04.66,0:02:06.91,dialog,,0,0,0,,Jadi, kau harus meninggalkan kota\Nuntuk sementara.
+Dialogue: 10,0:02:07.58,0:02:09.54,dialog,,0,0,0,,Ini akan menjadi gempa bumi yang dahsyat.
+Dialogue: 10,0:02:10.33,0:02:11.84,dialog,,0,0,0,,Aku ke sini untuk memberitahumu itu.
+Dialogue: 10,0:02:12.13,0:02:15.63,dialog,,0,0,0,,Bagaimana kau bisa tahu masa depan?
+Dialogue: 10,0:02:18.88,0:02:20.89,dialog,,0,0,0,,Aku tahu ini sulit dipercaya,
+Dialogue: 10,0:02:21.72,0:02:22.64,dialog,,0,0,0,,tapi aku datang…
+Dialogue: 10,0:02:24.18,0:02:26.18,dialog,,0,0,0,,dari 100 tahun di masa depan.
+Dialogue: 10,0:02:31.10,0:02:32.36,dialog,,0,0,0,,- Tidak mungkin.\N- Tidak mungkin.
+Dialogue: 10,0:02:32.86,0:02:33.73,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:02:33.94,0:02:35.32,dialog,,0,0,0,,Kalian harus percaya padaku!
+Dialogue: 10,0:04:11.58,0:04:13.46,dialog,,0,0,0,,Ayolah! Aku berkata jujur!
+Dialogue: 10,0:04:14.29,0:04:16.00,dialog,,0,0,0,,Aku datang dari 100 tahun di masa depan.
+Dialogue: 10,0:04:16.08,0:04:20.34,dialog,,0,0,0,,Tepatnya 96 tahun.
+Dialogue: 10,0:04:20.92,0:04:23.18,dialog,,0,0,0,,Gerbang di jalan itu\Nterhubung ke masa depan.
+Dialogue: 10,0:04:25.76,0:04:27.76,dialog,,0,0,0,,Setelah penghalang Byoki itu hilang,
+Dialogue: 10,0:04:28.22,0:04:30.72,dialog,,0,0,0,,bisakah aku pulang lewat sana\Nseperti sebelumnya?
+Dialogue: 10,0:04:32.14,0:04:33.14,dialog,,0,0,0,,Maaf, Mao.
+Dialogue: 10,0:04:33.64,0:04:34.48,dialog,,0,0,0,,Ada apa?
+Dialogue: 10,0:04:36.06,0:04:38.36,dialog,,0,0,0,,Aku akan pulang sekarang.
+Dialogue: 10,0:04:39.32,0:04:41.07,dialog,,0,0,0,,Pastikan kau pergi dari sini, mengerti?
+Dialogue: 10,0:04:41.90,0:04:42.82,dialog,,0,0,0,,Nanoka…
+Dialogue: 10,0:04:48.37,0:04:49.74,dialog,,0,0,0,,Apa ini akan berhasil?
+Dialogue: 10,0:04:50.04,0:04:53.66,dialog,,0,0,0,,Lagi pula, aku terpaksa bermalam\Ndi sisi ini.
+Dialogue: 10,0:04:58.84,0:05:00.00,dialog,,0,0,0,,Wah.
+Dialogue: 10,0:05:02.80,0:05:04.09,dialog,,0,0,0,,Wah!
+Dialogue: 10,0:05:05.63,0:05:06.72,dialog,,0,0,0,,Luar biasa!
+Dialogue: 10,0:05:09.26,0:05:10.14,dialog,,0,0,0,,Hah?
+Dialogue: 10,0:05:11.43,0:05:12.98,dialog,,0,0,0,,Aku berhasil kembali.
+Dialogue: 10,0:05:13.89,0:05:16.98,dialog,,0,0,0,,Namun, jika ada kembang api…
+Dialogue: 10,0:05:17.94,0:05:18.86,dialog,,0,0,0,,Tidak mungkin!
+Dialogue: 10,0:05:20.48,0:05:21.94,dialog,,0,0,0,,Itu artinya sudah musim panas?
+Dialogue: 10,0:05:23.44,0:05:25.03,dialog,,0,0,0,,15 Agustus…
+Dialogue: 10,0:05:25.57,0:05:27.11,dialog,,0,0,0,,Satu bulan berlalu?
+Dialogue: 10,0:05:29.03,0:05:31.87,dialog,,0,0,0,,Maafkan aku, Kakek!\NAku akan pulang sekarang!
+Dialogue: 10,0:05:33.37,0:05:34.54,dialog,,0,0,0,,Cantik sekali!
+Dialogue: 10,0:05:36.67,0:05:38.17,dialog,,0,0,0,,Bukankah itu Nanoka?
+Dialogue: 10,0:05:38.46,0:05:40.25,dialog,,0,0,0,,- Apa?\N- Di mana?
+Dialogue: 10,0:05:40.59,0:05:41.42,dialog - atas,,0,0,0,,Oh…
+Dialogue: 10,0:05:41.50,0:05:42.59,dialog - atas,,0,0,0,,Kau benar.
+Dialogue: 10,0:05:42.67,0:05:44.92,dialog - atas,,0,0,0,,Itu memang mirip dengannya, tapi…
+Dialogue: 10,0:05:46.59,0:05:48.14,dialog,,0,0,0,,Aku pulang, Kakek!
+Dialogue: 10,0:05:51.56,0:05:52.81,dialog,,0,0,0,,Uozumi.
+Dialogue: 10,0:05:53.68,0:05:55.39,dialog,,0,0,0,,Nona Nanoka.
+Dialogue: 10,0:05:55.81,0:05:58.65,dialog,,0,0,0,,Senang melihatmu. Selamat datang.
+Dialogue: 10,0:05:59.15,0:06:01.57,dialog,,0,0,0,,Kenapa gelap sekali di dalam?
+Dialogue: 10,0:06:02.19,0:06:04.99,dialog - atas,,0,0,0,,Kakekmu sedang beristirahat.
+Dialogue: 10,0:06:08.07,0:06:09.11,dialog,,0,0,0,,Kakek.
+Dialogue: 10,0:06:14.12,0:06:15.08,dialog,,0,0,0,,Ada…
+Dialogue: 10,0:06:16.12,0:06:17.21,dialog,,0,0,0,,yang tak beres.
+Dialogue: 10,0:06:22.63,0:06:25.21,dialog,,0,0,0,,500 pesan belum dibaca…
+Dialogue: 10,0:06:26.26,0:06:30.01,dialog,,0,0,0,,Aku sudah menghilang selama sebulan.
+Dialogue: 10,0:06:35.81,0:06:37.89,dialog,,0,0,0,,Tampaknya, aku di rumah sakit lagi.
+Dialogue: 10,0:06:42.40,0:06:43.44,dialog,,0,0,0,,Nanoka.
+Dialogue: 10,0:06:45.82,0:06:46.82,dialog,,0,0,0,,Kakek…
+Dialogue: 10,0:06:48.82,0:06:50.99,dialog,,0,0,0,,Syukurlah. Kau dari mana saja?
+Dialogue: 10,0:06:52.78,0:06:54.37,dialog,,0,0,0,,Maafkan aku, Kakek.
+Dialogue: 10,0:06:55.12,0:06:57.75,dialog,,0,0,0,,Aku sangat khawatir.
+Dialogue: 10,0:06:58.46,0:06:59.62,dialog,,0,0,0,,Khawatir?
+Dialogue: 10,0:07:00.25,0:07:03.04,dialog,,0,0,0,,Namun, dia bahkan tidak mengajukan\Nlaporan orang hilang ke polisi?
+Dialogue: 10,0:07:04.50,0:07:05.46,dialog,,0,0,0,,Silakan.
+Dialogue: 10,0:07:06.05,0:07:08.88,dialog,,0,0,0,,Nona Nanoka, smoothie-mu.
+Dialogue: 10,0:07:09.30,0:07:11.30,dialog,,0,0,0,,Terima kasih.
+Dialogue: 10,0:07:12.43,0:07:15.06,dialog,,0,0,0,,Smoothie ini juga mencurigakan.
+Dialogue: 10,0:07:16.18,0:07:17.64,dialog,,0,0,0,,Minumlah, Nanoka.
+Dialogue: 10,0:07:18.02,0:07:19.27,dialog,,0,0,0,,Itu baik untukmu.
+Dialogue: 10,0:07:24.44,0:07:26.28,dialog,,0,0,0,,Ada yang aneh.
+Dialogue: 10,0:07:28.24,0:07:31.61,dialog,,0,0,0,,Aku merasa mual setiap kali meminumnya.
+Dialogue: 10,0:07:33.28,0:07:35.37,dialog,,0,0,0,,Aku lelah.
+Dialogue: 10,0:07:35.99,0:07:38.08,dialog,,0,0,0,,Aku tidak punya tenaga.
+Dialogue: 10,0:07:39.00,0:07:40.83,dialog,,0,0,0,,Minumlah saat kekuatanmu tak berfungsi
+Dialogue: 10,0:07:40.91,0:07:41.92,dialog,,0,0,0,,dan kau dalam masalah.
+Dialogue: 10,0:07:42.42,0:07:43.29,dialog,,0,0,0,,Benar!
+Dialogue: 10,0:07:44.08,0:07:45.92,dialog,,0,0,0,,Obat yang Mao berikan beberapa waktu lalu…
+Dialogue: 10,0:07:46.30,0:07:48.59,dialog,,0,0,0,,Kurasa masih ada di sini.
+Dialogue: 10,0:07:50.34,0:07:51.34,dialog,,0,0,0,,Ini penawar.
+Dialogue: 10,0:07:52.51,0:07:53.39,dialog,,0,0,0,,Aku menemukannya!
+Dialogue: 10,0:07:55.76,0:07:56.68,dialog,,0,0,0,,Ini dia.
+Dialogue: 10,0:08:09.99,0:08:11.36,dialog,,0,0,0,,Kiba Nanoka.
+Dialogue: 10,0:08:11.99,0:08:13.24,dialog,,0,0,0,,Kemasi barang-barangmu.
+Dialogue: 10,0:08:13.78,0:08:14.74,dialog,,0,0,0,,Guru?
+Dialogue: 10,0:08:16.45,0:08:18.08,dialog,,0,0,0,,Ibu? Kenapa ada di sini?
+Dialogue: 10,0:08:18.41,0:08:19.41,dialog,,0,0,0,,Nanoka.
+Dialogue: 10,0:08:19.62,0:08:22.00,dialog,,0,0,0,,Kakek tidak sehat.
+Dialogue: 10,0:08:23.12,0:08:24.33,dialog,,0,0,0,,Aku ingat sekarang!
+Dialogue: 10,0:08:24.79,0:08:25.67,dialog,,0,0,0,,Hari itu…
+Dialogue: 10,0:08:28.42,0:08:31.72,dialog,,0,0,0,,Kakek sudah lama keluar masuk rumah sakit.
+Dialogue: 10,0:08:31.84,0:08:33.88,dialog,,0,0,0,,Ibu bilang dia mungkin\Ntidak akan selamat kali ini.
+Dialogue: 10,0:08:34.68,0:08:35.84,dialog,,0,0,0,,Aku dalam perjalanan ke rumah sakit
+Dialogue: 10,0:08:35.93,0:08:38.51,dialog,,0,0,0,,bersama Ibu dan Ayah.
+Dialogue: 10,0:08:39.18,0:08:42.35,dialog,,0,0,0,,Saat itulah kami terjebak\Ndalam kecelakaan lubang runtuhan.
+Dialogue: 10,0:08:42.81,0:08:44.65,dialog,,0,0,0,,Ibu dan Ayah tewas
+Dialogue: 10,0:08:45.40,0:08:48.82,dialog,,0,0,0,,dan aku tinggal bersama Kakek sejak itu.
+Dialogue: 10,0:08:55.99,0:08:57.82,dialog,,0,0,0,,Semua akan baik-baik saja, Nanoka.
+Dialogue: 10,0:08:58.45,0:09:00.04,dialog,,0,0,0,,Kakek akan bersamamu
+Dialogue: 10,0:09:01.37,0:09:02.96,dialog,,0,0,0,,selalu.
+Dialogue: 10,0:09:05.75,0:09:06.71,dialog,,0,0,0,,Kakek…
+Dialogue: 10,0:09:13.88,0:09:15.97,dialog,,0,0,0,,Ada masalah, Nanoka?
+Dialogue: 10,0:09:17.26,0:09:19.22,dialog,,0,0,0,,Tidak. Aku baik-baik saja.
+Dialogue: 10,0:09:19.93,0:09:22.06,dialog,,0,0,0,,Jika kau mau camilan,
+Dialogue: 10,0:09:22.18,0:09:24.98,dialog,,0,0,0,,kurasa Uozumi meninggalkan sesuatu\Ndi kulkas.
+Dialogue: 10,0:09:25.35,0:09:26.56,dialog,,0,0,0,,Baiklah!
+Dialogue: 10,0:09:28.65,0:09:32.19,dialog,,0,0,0,,Hari itu, Kakek dalam kondisi kritis.
+Dialogue: 10,0:09:33.90,0:09:36.24,dialog,,0,0,0,,Ini tidak masuk akal. Apa yang terjadi?
+Dialogue: 10,0:09:36.74,0:09:39.24,dialog,,0,0,0,,Saat Ibu dan Ayah meninggal\Ndalam kecelakaan lubang runtuhan,
+Dialogue: 10,0:09:39.74,0:09:41.70,dialog,,0,0,0,,Kakek sedang sekarat.
+Dialogue: 10,0:09:42.49,0:09:44.45,dialog,,0,0,0,,Kenapa aku baru ingat sekarang?
+Dialogue: 10,0:09:45.29,0:09:47.79,dialog,,0,0,0,,Selain itu, obat yang Mao berikan…
+Dialogue: 10,0:09:50.63,0:09:51.63,dialog,,0,0,0,,Ini penawar.
+Dialogue: 10,0:09:52.21,0:09:53.71,dialog,,0,0,0,,Untuk racun?
+Dialogue: 10,0:09:54.34,0:09:56.84,dialog,,0,0,0,,Katakan, Mao! Katakan!
+Dialogue: 10,0:10:05.18,0:10:06.19,dialog,,0,0,0,,Nanoka kembali?
+Dialogue: 10,0:10:07.27,0:10:10.11,dialog,,0,0,0,,Apa dia ada di rumah?
+Dialogue: 10,0:10:10.81,0:10:11.73,dialog,,0,0,0,,Aku ingin bertemu dengannya.
+Dialogue: 10,0:10:14.78,0:10:17.61,dialog,,0,0,0,,Namun, kami tidak berpacaran,
+Dialogue: 10,0:10:17.70,0:10:19.91,dialog,,0,0,0,,jadi jika aku tiba-tiba muncul,\Napa dia akan takut?
+Dialogue: 10,0:10:19.99,0:10:20.95,dialog,,0,0,0,,Mungkin aku harus…
+Dialogue: 10,0:10:28.21,0:10:29.33,dialog,,0,0,0,,Nanoka!
+Dialogue: 10,0:10:33.09,0:10:35.26,dialog,,0,0,0,,Apa? Dia sudah pergi.
+Dialogue: 10,0:10:38.63,0:10:39.64,dialog,,0,0,0,,Bantu aku.
+Dialogue: 10,0:10:40.18,0:10:41.76,dialog,,0,0,0,,Cepat. Kita akan basah kuyup!
+Dialogue: 10,0:10:41.89,0:10:43.22,dialog,,0,0,0,,Hujan lagi.
+Dialogue: 10,0:10:43.68,0:10:45.27,dialog,,0,0,0,,Sangat tidak terduga.
+Dialogue: 10,0:10:47.89,0:10:48.81,dialog,,0,0,0,,Mao!
+Dialogue: 10,0:10:54.23,0:10:55.15,dialog,,0,0,0,,Dia tidak ada di sini.
+Dialogue: 10,0:10:57.24,0:10:58.49,dialog,,0,0,0,,Pada tanggal 1 September,
+Dialogue: 10,0:10:58.57,0:11:00.28,dialog,,0,0,0,,akan ada gempa bumi besar.
+Dialogue: 10,0:11:01.03,0:11:03.24,dialog,,0,0,0,,Jadi, kau harus meninggalkan kota\Nuntuk sementara.
+Dialogue: 10,0:11:04.24,0:11:05.41,dialog,,0,0,0,,Begitu rupanya.
+Dialogue: 10,0:11:07.45,0:11:08.66,dialog,,0,0,0,,Dia pasti sudah pergi.
+Dialogue: 10,0:11:10.25,0:11:11.38,dialog,,0,0,0,,Aku harus bagaimana?
+Dialogue: 10,0:11:12.63,0:11:13.92,dialog,,0,0,0,,Aku merasa sangat kesepian.
+Dialogue: 10,0:11:21.72,0:11:22.64,dialog,,0,0,0,,Nanoka.
+Dialogue: 10,0:11:23.18,0:11:24.10,dialog,,0,0,0,,Hah?
+Dialogue: 10,0:11:25.06,0:11:26.22,dialog,,0,0,0,,Kau kembali?
+Dialogue: 10,0:11:27.60,0:11:28.48,dialog,,0,0,0,,Mao.
+Dialogue: 10,0:11:30.52,0:11:32.48,dialog,,0,0,0,,Senang bertemu denganmu lagi, Nona Nanoka.
+Dialogue: 10,0:11:33.90,0:11:35.02,dialog,,0,0,0,,Kalian tidak pergi?
+Dialogue: 10,0:11:35.44,0:11:36.36,dialog,,0,0,0,,Kenapa tidak?
+Dialogue: 10,0:11:36.86,0:11:37.82,dialog,,0,0,0,,Ini dia.
+Dialogue: 10,0:11:39.07,0:11:42.91,dialog,,0,0,0,,Tepat setelah kau kembali,\NTuan Mao langsung tertidur
+Dialogue: 10,0:11:43.24,0:11:44.41,dialog,,0,0,0,,selama sekitar 10 hari.
+Dialogue: 10,0:11:44.66,0:11:45.58,dialog,,0,0,0,,Sepuluh hari?
+Dialogue: 10,0:11:45.91,0:11:48.91,dialog,,0,0,0,,Begitu dia tidur,\Ntidak ada yang akan membangunkannya.
+Dialogue: 10,0:11:50.87,0:11:52.79,dialog,,0,0,0,,Berkat itu, aku merasa lebih baik.
+Dialogue: 10,0:11:53.21,0:11:57.00,dialog,,0,0,0,,Dan entah benar atau tidak,
+Dialogue: 10,0:11:57.55,0:12:00.76,dialog,,0,0,0,,jika gempa besar terjadi\Ndan batu kunci itu menghilang,
+Dialogue: 10,0:12:01.68,0:12:05.01,dialog,,0,0,0,,itu adalah kesempatan sekali seumur hidup\Nuntuk menghadapi Byoki.
+Dialogue: 10,0:12:05.80,0:12:07.93,dialog,,0,0,0,,Jadi, aku tidak bisa\Nmeninggalkan tempat ini.
+Dialogue: 10,0:12:08.52,0:12:09.56,dialog,,0,0,0,,Namun…
+Dialogue: 10,0:12:12.56,0:12:15.65,dialog,,0,0,0,,Kami mengawasi batu kunci itu setiap hari,
+Dialogue: 10,0:12:16.02,0:12:17.27,dialog,,0,0,0,,tapi tidak ada yang berubah.
+Dialogue: 10,0:12:17.86,0:12:18.90,dialog,,0,0,0,,Begitu rupanya.
+Dialogue: 10,0:12:20.24,0:12:22.70,dialog,,0,0,0,,Yang lebih penting,\Nbagaimana denganmu, Nanoka?
+Dialogue: 10,0:12:23.16,0:12:24.11,dialog,,0,0,0,,Kenapa kau kembali?
+Dialogue: 10,0:12:26.20,0:12:28.08,dialog,,0,0,0,,Begini, aku…
+Dialogue: 10,0:12:28.83,0:12:29.70,dialog,,0,0,0,,Begini…
+Dialogue: 10,0:12:31.08,0:12:32.00,dialog,,0,0,0,,Ada apa?
+Dialogue: 10,0:12:33.08,0:12:34.00,dialog,,0,0,0,,Astaga.
+Dialogue: 10,0:12:34.33,0:12:37.25,dialog,,0,0,0,,Melihat wajah Mao saja\Nmembuatku merasa sangat lega.
+Dialogue: 10,0:12:44.47,0:12:45.47,dialog,,0,0,0,,Apa ini gempa bumi?
+Dialogue: 10,0:13:13.87,0:13:14.87,dialog,,0,0,0,,Nanoka!
+Dialogue: 10,0:13:19.25,0:13:20.17,dialog,,0,0,0,,Hari ini?
+Dialogue: 10,0:13:20.59,0:13:21.76,dialog,,0,0,0,,Hari ini?
+Dialogue: 10,0:13:27.68,0:13:28.72,dialog,,0,0,0,,Kau baik-baik saja?
+Dialogue: 10,0:13:28.85,0:13:30.06,dialog,,0,0,0,,Padamkan apinya!
+Dialogue: 10,0:13:35.77,0:13:36.94,dialog,,0,0,0,,Otoya, kau baik-baik saja?
+Dialogue: 10,0:13:37.35,0:13:38.98,dialog,,0,0,0,,Ya, aku baik-baik saja.
+Dialogue: 10,0:13:39.77,0:13:41.73,dialog,,0,0,0,,Aku melindungi guci kodoku dengan nyawaku.
+Dialogue: 10,0:13:42.19,0:13:43.07,dialog,,0,0,0,,Bagus.
+Dialogue: 10,0:13:43.90,0:13:45.53,dialog,,0,0,0,,Gempa bumi benar-benar terjadi.
+Dialogue: 10,0:13:46.36,0:13:47.53,dialog,,0,0,0,,Itu artinya…
+Dialogue: 10,0:13:48.32,0:13:49.28,dialog,,0,0,0,,Batu kuncinya!
+Dialogue: 10,0:13:50.12,0:13:51.45,dialog,,0,0,0,,Hei! Tunggu!
+Dialogue: 10,0:13:57.75,0:13:59.17,dialog,,0,0,0,,Apa itu?
+Dialogue: 10,0:14:07.09,0:14:08.01,dialog,,0,0,0,,Ayakashi!
+Dialogue: 10,0:14:11.26,0:14:12.31,dialog,,0,0,0,,Makhluk apa itu?
+Dialogue: 10,0:14:12.56,0:14:13.64,dialog,,0,0,0,,Apa gempa bumi…
+Dialogue: 10,0:14:17.48,0:14:19.19,dialog,,0,0,0,,Tubuhku panas sekali.
+Dialogue: 10,0:14:19.86,0:14:20.77,dialog,,0,0,0,,Nona Nanoka?
+Dialogue: 10,0:14:29.41,0:14:30.95,dialog,,0,0,0,,Mata kucing?
+Dialogue: 10,0:14:41.13,0:14:42.04,dialog,,0,0,0,,Mao.
+Dialogue: 10,0:14:43.09,0:14:44.13,dialog,,0,0,0,,Byoki!
+Dialogue: 10,0:14:44.84,0:14:47.84,dialog - atas,,0,0,0,,Kembalikan tubuhku!
+Dialogue: 10,0:14:52.39,0:14:53.72,dialog,,0,0,0,,Kembalikan tubuhnya?
+Dialogue: 10,0:15:04.07,0:15:04.98,dialog,,0,0,0,,Ini keras!
+Dialogue: 10,0:15:15.37,0:15:16.58,dialog,,0,0,0,,- Mao!\N- Tuan Mao!
+Dialogue: 10,0:15:20.50,0:15:21.42,dialog,,0,0,0,,Itu hanya kepala?
+Dialogue: 10,0:15:21.96,0:15:23.04,dialog,,0,0,0,,Mao.
+Dialogue: 10,0:15:23.54,0:15:25.34,dialog,,0,0,0,,Berikan tubuhmu.
+Dialogue: 10,0:15:26.92,0:15:28.97,dialog,,0,0,0,,Pada hari itu, 900 tahun lalu…
+Dialogue: 10,0:15:30.43,0:15:31.64,dialog,,0,0,0,,Mao.
+Dialogue: 10,0:15:32.22,0:15:34.56,dialog,,0,0,0,,Berikan tubuhmu.
+Dialogue: 10,0:15:35.26,0:15:39.27,dialog,,0,0,0,,Serahkan nyawamu padaku.
+Dialogue: 10,0:15:40.27,0:15:41.90,dialog,,0,0,0,,Aku hampir mati
+Dialogue: 10,0:15:42.40,0:15:45.36,dialog,,0,0,0,,dan Byoki terluka parah,\Nhampir tidak bisa bertahan.
+Dialogue: 10,0:15:45.98,0:15:48.28,dialog,,0,0,0,,Jika menawarkan tubuhmu kepadaku,
+Dialogue: 10,0:15:48.74,0:15:50.70,dialog,,0,0,0,,kau akan terus hidup.
+Dialogue: 10,0:15:50.95,0:15:52.70,dialog,,0,0,0,,Jadilah wadahku,
+Dialogue: 10,0:15:52.99,0:15:55.08,dialog,,0,0,0,,dan hiduplah di dalam diriku.
+Dialogue: 10,0:15:57.37,0:15:58.33,dialog,,0,0,0,,Byoki!
+Dialogue: 10,0:15:58.83,0:16:01.00,dialog,,0,0,0,,Setidaknya, biar kau ikut bersamaku!
+Dialogue: 10,0:16:03.96,0:16:07.50,dialog,,0,0,0,,Setelah aku memenggal kepalanya,\NByoki ini menghilang.
+Dialogue: 10,0:16:35.07,0:16:36.37,dialog,,0,0,0,,Sana.
+Dialogue: 10,0:16:37.33,0:16:38.33,dialog,,0,0,0,,Mao.
+Dialogue: 10,0:16:38.87,0:16:41.91,dialog,,0,0,0,,Kau wadah yang hanya muncul\Nseribu tahun sekali.
+Dialogue: 10,0:16:42.71,0:16:46.75,dialog,,0,0,0,,Berikan tubuhmu dan menyatulah denganku.
+Dialogue: 10,0:16:47.00,0:16:47.92,dialog,,0,0,0,,Mustahil!
+Dialogue: 10,0:16:51.22,0:16:53.55,dialog,,0,0,0,,Wadah yang hanya muncul\Nseribu tahun sekali?
+Dialogue: 10,0:16:54.13,0:16:55.93,dialog,,0,0,0,,Aku tidak yakin.
+Dialogue: 10,0:16:56.22,0:16:59.68,dialog,,0,0,0,,Mungkin itu artinya\Nmereka benar-benar serasi.
+Dialogue: 10,0:17:01.98,0:17:04.39,dialog,,0,0,0,,Aku terus mencarimu
+Dialogue: 10,0:17:04.90,0:17:06.73,dialog,,0,0,0,,untuk mengakhiri hidupmu
+Dialogue: 10,0:17:07.02,0:17:08.65,dialog,,0,0,0,,dan memutus kutukanmu selamanya.
+Dialogue: 10,0:17:09.27,0:17:10.73,dialog,,0,0,0,,Kutukan, katamu?
+Dialogue: 10,0:17:11.99,0:17:15.49,dialog,,0,0,0,,Mao, mungkinkah kau tidak tahu
+Dialogue: 10,0:17:16.24,0:17:20.29,dialog,,0,0,0,,apa yang sebenarnya terjadi saat itu?
+Dialogue: 10,0:17:21.08,0:17:22.04,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:17:23.16,0:17:26.04,dialog,,0,0,0,,Kau tidak tahu siapa yang membunuh gurumu,
+Dialogue: 10,0:17:26.17,0:17:29.59,dialog,,0,0,0,,membakar Ruang Pusaka,
+Dialogue: 10,0:17:30.13,0:17:33.13,dialog,,0,0,0,,dan memanahmu?
+Dialogue: 10,0:17:34.63,0:17:36.39,dialog,,0,0,0,,Kita berdua dijebak.
+Dialogue: 10,0:17:36.84,0:17:39.01,dialog,,0,0,0,,Kau dan aku.
+Dialogue: 10,0:17:43.31,0:17:44.85,dialog,,0,0,0,,Apa maksudmu?
+Dialogue: 10,0:17:52.82,0:17:53.99,dialog,,0,0,0,,- Mao!\N- Tuan Mao!
+Dialogue: 10,0:17:56.95,0:17:58.20,dialog,,0,0,0,,Kau yang di sana, Gadis Muda.
+Dialogue: 10,0:17:58.87,0:18:00.70,dialog,,0,0,0,,Siapa kau?
+Dialogue: 10,0:18:03.12,0:18:04.16,dialog,,0,0,0,,Dia berbicara denganku?
+Dialogue: 10,0:18:04.71,0:18:05.71,dialog,,0,0,0,,Bagaimana bisa?
+Dialogue: 10,0:18:06.37,0:18:08.46,dialog,,0,0,0,,Bagaimana bisa kau, seperti Mao,
+Dialogue: 10,0:18:08.67,0:18:11.38,dialog,,0,0,0,,juga memiliki darah Byoki?
+Dialogue: 10,0:18:12.67,0:18:17.84,dialog,,0,0,0,,Kau juga pantas menjadi wadahku.
+Dialogue: 10,0:18:19.68,0:18:21.93,dialog,,0,0,0,,Apa? Apa maksudmu?
+Dialogue: 10,0:18:24.06,0:18:25.60,dialog,,0,0,0,,Mungkinkah saat itu
+Dialogue: 10,0:18:26.56,0:18:27.48,dialog,,0,0,0,,aku bertemu
+Dialogue: 10,0:18:28.27,0:18:30.31,dialog,,0,0,0,,Byoki?
+Dialogue: 10,0:18:31.02,0:18:33.65,dialog,,0,0,0,,Hei, kau mengutukku hari itu?
+Dialogue: 10,0:18:34.28,0:18:35.24,dialog,,0,0,0,,Kenapa?
+Dialogue: 10,0:18:35.69,0:18:37.07,dialog,,0,0,0,,Aku tidak tahu.
+Dialogue: 10,0:18:37.49,0:18:40.62,dialog,,0,0,0,,Aku sudah terlelap selama ratusan tahun.
+Dialogue: 10,0:18:40.95,0:18:41.91,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:18:41.99,0:18:44.20,dialog,,0,0,0,,Ratusan tahun? Jangan pura-pura bodoh!
+Dialogue: 10,0:18:45.58,0:18:47.96,dialog,,0,0,0,,Kalau begitu, jelaskan bagaimana tubuhku\Nbisa menjadi seperti ini!
+Dialogue: 10,0:19:04.26,0:19:05.22,dialog,,0,0,0,,Mao.
+Dialogue: 10,0:19:24.83,0:19:25.83,dialog,,0,0,0,,Itu…
+Dialogue: 10,0:19:27.54,0:19:30.33,dialog,,0,0,0,,monster yang kulihat hari itu!
+Dialogue: 10,0:19:39.84,0:19:40.80,dialog,,0,0,0,,Apa itu
+Dialogue: 10,0:19:41.26,0:19:42.39,dialog,,0,0,0,,benar-benar Mao?
+Dialogue: 10,0:19:42.80,0:19:46.10,dialog,,0,0,0,,Ya. Meski dia jarang berwujud seperti itu.
+Dialogue: 10,0:19:47.18,0:19:48.14,dialog,,0,0,0,,Dia seperti
+Dialogue: 10,0:19:48.56,0:19:49.56,dialog,,0,0,0,,binatang buas.
+Dialogue: 10,0:19:50.44,0:19:53.19,dialog,,0,0,0,,Tampaknya itu tubuh Byoki.
+Dialogue: 10,0:19:54.06,0:19:56.48,dialog,,0,0,0,,Ketujuh ekor adalah buktinya.
+Dialogue: 10,0:19:57.07,0:19:59.11,dialog,,0,0,0,,Saat dia akan dijadikan wadah Byoki,
+Dialogue: 10,0:19:59.40,0:20:01.41,dialog,,0,0,0,,dia memenggal kepalanya\Nkarena terbawa suasana
+Dialogue: 10,0:20:01.82,0:20:04.20,dialog,,0,0,0,,tapi tubuh mereka akhirnya menyatu.
+Dialogue: 10,0:20:05.16,0:20:07.49,dialog,,0,0,0,,Itu sebabnya Byoki\Nmenginginkan tubuhnya kembali.
+Dialogue: 10,0:20:10.71,0:20:12.33,dialog,,0,0,0,,Percuma saja, Mao.
+Dialogue: 10,0:20:12.92,0:20:15.17,dialog,,0,0,0,,Walau kau melukaiku,
+Dialogue: 10,0:20:15.46,0:20:18.92,dialog,,0,0,0,,selama aku bersatu dengan tubuhmu,
+Dialogue: 10,0:20:19.46,0:20:21.13,dialog,,0,0,0,,aku tidak akan mati!
+Dialogue: 10,0:20:33.85,0:20:34.94,dialog,,0,0,0,,Bodoh.
+Dialogue: 10,0:20:35.44,0:20:37.90,dialog,,0,0,0,,Walau kita bertarung,
+Dialogue: 10,0:20:38.28,0:20:40.49,dialog,,0,0,0,,itu tidak menyelesaikan apa pun.
+Dialogue: 10,0:20:44.41,0:20:45.37,dialog,,0,0,0,,Dia kabur!
+Dialogue: 10,0:20:45.95,0:20:47.91,dialog,,0,0,0,,Apa maksudnya\N"tidak menyelesaikan apa pun"?
+Dialogue: 10,0:20:50.62,0:20:52.33,dialog,,0,0,0,,Nona Nanoka, di sini berbahaya.
+Dialogue: 10,0:20:52.62,0:20:53.71,dialog,,0,0,0,,Ayo pergi dari sini.
+Dialogue: 10,0:20:53.92,0:20:54.88,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:20:59.88,0:21:01.05,dialog,,0,0,0,,Astaga.
+Dialogue: 10,0:21:01.72,0:21:03.84,dialog,,0,0,0,,Seluruh kota terbakar.
+Dialogue: 10,0:21:05.64,0:21:07.35,dialog,,0,0,0,,Ayah… Ibu…
+Dialogue: 10,0:21:08.39,0:21:09.43,dialog,,0,0,0,,Itu seorang anak.
+Dialogue: 10,0:21:09.97,0:21:11.56,dialog,,0,0,0,,Mungkin dia ditinggalkan.
+Dialogue: 10,0:21:18.44,0:21:19.44,dialog,,0,0,0,,Itu
+Dialogue: 10,0:21:19.69,0:21:20.61,dialog,,0,0,0,,aku?
+Dialogue: 10,0:21:21.28,0:21:22.61,dialog,,0,0,0,,Delapan tahun lalu, hari itu,
+Dialogue: 10,0:21:23.11,0:21:26.91,dialog,,0,0,0,,aku ditarik oleh kekuatan yang dahsyat
+Dialogue: 10,0:21:27.24,0:21:28.62,dialog,,0,0,0,,dan berada di sini?
+Dialogue: 10,0:21:30.29,0:21:31.75,dialog,,0,0,0,,Apa yang harus kulakukan?
+Dialogue: 10,0:21:32.29,0:21:34.92,dialog,,0,0,0,,Jika kita tidak membantunya, dia akan mati.
+Dialogue: 10,0:21:39.96,0:21:40.84,dialog,,0,0,0,,Lari!
+Dialogue: 10,0:21:49.35,0:21:52.31,dialog,,0,0,0,,Aku ingat sekarang.\NAku mendengar suara setelah ini.
+Dialogue: 10,0:21:52.98,0:21:55.35,dialog,,0,0,0,,Aku sudah menunggu 900 tahun.
+Dialogue: 10,0:21:55.77,0:21:57.65,dialog,,0,0,0,,Aku bisa menunggu sedikit lebih lama.
+Dialogue: 10,0:21:58.69,0:21:59.61,dialog,,0,0,0,,Mao.
+Dialogue: 10,0:21:59.90,0:22:02.28,dialog,,0,0,0,,Siapkan wadah baru
+Dialogue: 10,0:22:02.40,0:22:05.20,dialog,,0,0,0,,sebelum hidupmu berakhir.
+Dialogue: 10,0:22:07.24,0:22:08.53,dialog,,0,0,0,,Wadah baru?
+Dialogue: 10,0:22:18.00,0:22:20.04,dialog,,0,0,0,,Mao! Kau mengenaliku?
+Dialogue: 10,0:22:28.30,0:22:30.30,dialog,,0,0,0,,Yang itu sama.
+Dialogue: 10,0:22:30.80,0:22:31.76,dialog,,0,0,0,,Aku harus membantunya!
+Dialogue: 10,0:22:33.39,0:22:34.77,dialog,,0,0,0,,Gadis itu adalah aku!
+Dialogue: 10,0:22:50.78,0:22:51.70,dialog,,0,0,0,,Mao!
+Dialogue: 10,0:23:03.55,0:23:05.80,dialog,,0,0,0,,Ada yang melesat keluar.
+Dialogue: 10,0:23:16.73,0:23:17.68,dialog,,0,0,0,,Mao.
+Dialogue: 10,0:24:49.11,0:24:50.36,dialog,,0,0,0,,Kau mungkin akan menjadi
+Dialogue: 10,0:24:50.57,0:24:52.78,dialog,,0,0,0,,wadah Byoki.
+Dialogue: 10,0:24:53.74,0:24:54.91,dialog,,0,0,0,,Ini batu pelindung.
+Dialogue: 10,0:24:55.45,0:24:58.12,dialog,,0,0,0,,Ini akan melindungimu seperti penghalang.
+Dialogue: 10,0:24:58.24,0:24:59.87,dialog,,0,0,0,,Di reruntuhan bekas ibu kota yang terbakar,
+Dialogue: 10,0:25:00.00,0:25:02.75,dialog,,0,0,0,,masih ada mayat yang belum ditemukan.
+Dialogue: 10,0:25:02.92,0:25:04.42,dialog,,0,0,0,,Ada kisah
+Dialogue: 10,0:25:04.63,0:25:07.09,dialog,,0,0,0,,kepala terbakar yang terbang di malam hari.
+Dialogue: 10,0:25:07.17,0:25:08.17,dialog,,0,0,0,,Jika kau takut,
+Dialogue: 10,0:25:08.46,0:25:09.38,dialog,,0,0,0,,tetaplah di sini
+Dialogue: 10,0:25:10.05,0:25:11.05,dialog,,0,0,0,,bersamaku.
+Dialogue: 10,0:25:12.05,0:25:13.93,dialog,,0,0,0,,Kakak seperguruanku? Tidak mungkin!
+Dialogue: 10,0:25:14.64,0:25:16.93,dialog,,0,0,0,,Selanjutnya, "Wadah Baru".

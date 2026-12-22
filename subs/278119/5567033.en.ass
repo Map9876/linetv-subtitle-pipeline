@@ -1,0 +1,403 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,90,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,90,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.02,0:00:04.85,5-normal,,0,0,0,,{\move(1024,1087,1010,188,25,1818)\fs50\b1\bord4\c&HEBB56B&\3c&HFCF8F5&}Takao Fudo Shopping {\c&HA58BEE&}Street Carnival
+Dialogue: 0,0:00:04.85,0:00:07.11,5-normal,,0,0,0,,{\pos(985.6,888)\frz8.199\fax-0.24\fs50\b1\bord5\c&HE15857&\3c&HEBF8FC&}Collaboration {\c&H56C2F9&}between {\c&H35A640&}Dango Yamasei {\c&HCF61A1&}and {\c&H796BF7&}Narukozaka Factory
+Dialogue: 0,0:02:36.68,0:02:41.89,6-normal,,0,0,0,,{\pos(1766.4,754.2)\fs50\b1\bord7\c&HF7F7F7&\3c&HFFFFFF&\fad(2896,476)}Carnival Celebration!\NNarukozaka! Preparation Arc
+Dialogue: 0,0:02:36.68,0:02:41.89,6-normal,,0,0,0,,{\pos(1766.4,754.2)\fs50\b1\bord4\c&HF7F7F7&\3c&H272929&\fad(2896,476)}Carnival Celebration!\NNarukozaka! Preparation Arc
+Dialogue: 0,0:02:50.86,0:02:53.86,5-normal,,0,0,0,,{\pos(960,641)\fs50\b1\bord4\shad3\c&HA97141&\3c&HF9F1F7&\4c&H5D7987&}Takao {\c&HA26199&}Fudo {\c&H966F72&}Shopping {\c&HC4A646&}Street {\c&H796DDC&}Carnival
+Dialogue: 0,0:04:45.85,0:04:47.35,5-normal,,0,0,0,,{\pos(301,692)\b1\bord10\c&H211D11&\3c&H252A5C&\fad(311,0)}(Wel{\c&H191197&}come)\N{\c&H211D11&}Well {\c&H191197&}Comm
+Dialogue: 0,0:04:45.85,0:04:47.35,5-normal,,0,0,0,,{\pos(301,692)\b1\bord7\c&H211D11&\3c&HDEF7F9&\fad(311,0)}(Wel{\c&H191197&}come)\N{\c&H211D11&}Well {\c&H191197&}Comm
+Dialogue: 0,0:05:02.11,0:05:04.24,5-normal,,0,0,0,,{\pos(946,312)\fs80\b1\bord9\c&H2A25BB&\3c&H2A25BB&\fad(275,0)}Selling {\c&H465B2E&}Dango
+Dialogue: 0,0:05:02.11,0:05:04.24,5-normal,,0,0,0,,{\pos(946,312)\fs80\b1\bord6\c&H402980&\3c&HDDF6F6&\fad(275,0)}Selling {\c&H465B2E&}Dango
+Dialogue: 0,0:05:04.33,0:05:06.86,5-normal,,0,0,0,,{\pos(946,312)\fs80\b1\bord14\c&HD8CB79&\3c&HD8CB79&\fad(275,0)}Chinese Cold Noodles
+Dialogue: 0,0:05:04.33,0:05:06.86,5-normal,,0,0,0,,{\pos(946,312)\fs80\b1\bord9\c&H683B96&\3c&H683B96&\fad(275,0)}Chinese Cold Noodles
+Dialogue: 0,0:05:04.33,0:05:06.86,5-normal,,0,0,0,,{\pos(946,312)\fs80\b1\bord6\c&H6526F2&\3c&HDDF6F6&\fad(275,0)}Chinese {\c&HE1CC76&}Cold {\c&H996FF4&}Noodles
+Dialogue: 0,0:05:06.95,0:05:09.45,5-normal,,0,0,0,,{\pos(1394,280)\fs80\b1\bord14\c&H44B647&\3c&H44B647&\fad(274,0)}Cow Milking
+Dialogue: 0,0:05:06.95,0:05:09.45,5-normal,,0,0,0,,{\pos(1394,280)\fs80\b1\bord9\c&H683B96&\3c&H683B96&\fad(274,0)}Cow Milking
+Dialogue: 0,0:05:06.95,0:05:09.45,5-normal,,0,0,0,,{\pos(1394,280)\fs80\b1\bord6\c&HDD5554&\3c&HE4F6F6&\fad(274,0)}Cow {\c&H6356F2&}Milking
+Dialogue: 0,0:05:09.54,0:05:11.75,5-normal,,0,0,0,,{\pos(1148,138)\fs50\b1\bord7\c&H4D88DE&\3c&H4D88DE&}Collaboration {\c&H56C2F9&}between {\c&H35A640&}Dango Yamasei {\c&HCF61A1&}and {\c&H796BF7&}Narukozaka Factory
+Dialogue: 0,0:05:09.54,0:05:11.75,5-normal,,0,0,0,,{\pos(1148,138)\fs50\b1\bord5\c&HE15857&\3c&HEBF8FC&}Collaboration {\c&H56C2F9&}between {\c&H35A640&}Dango Yamasei {\c&HCF61A1&}and {\c&H796BF7&}Narukozaka Factory
+Dialogue: 0,0:06:36.79,0:06:43.30,5-normal,,0,0,0,,{\pos(960,814.4)\b1\blur4}There Are Various Theories
+Dialogue: 0,0:09:41.97,0:09:45.44,5-normal,,0,0,0,,{\move(1059,387,1059,-9,28,3448)\frz353.2\fax0.13\fs40\b1\bord4\c&HEBB56B&\3c&HFCF6F2&}Takao Fudo Shopping {\c&HA58BEE&}Street Carnival
+Dialogue: 0,0:09:43.69,0:09:48.90,6-normal,,0,0,0,,{\pos(1766.4,754.2)\fs50\b1\bord7\c&HF7F7F7&\3c&HFFFFFF&\fad(2896,476)}Carnival Celebration!\NNarukozaka! The Day
+Dialogue: 0,0:09:43.69,0:09:48.90,6-normal,,0,0,0,,{\pos(1766.4,754.2)\fs50\b1\bord4\c&HF7F7F7&\3c&H272929&\fad(2896,476)}Carnival Celebration!\NNarukozaka! The Day
+Dialogue: 0,0:11:29.54,0:11:32.04,5-normal,,0,0,0,,{\pos(968,449.6)\fs25\b1\bord3\c&H76EFEE&\3c&H3C3331&\fad(274,0)}Showdown!!\NActress Aptitude Assessment
+Dialogue: 0,0:20:33.63,0:20:35.05,6-normal,,0,0,0,,{\move(672,244.8,675.2,1016,19,1395)\b1\bord4\c&HCC67A0&\3c&HA4E4F7&}Touka Shimoochiai, \N{\c&H9394FB&}Special Performance
+Dialogue: 0,0:00:05.64,0:00:07.11,Default,,0,0,0,,Welcome!
+Dialogue: 0,0:00:07.72,0:00:09.84,Default,,0,0,0,,We have delicious dango here.
+Dialogue: 0,0:00:10.37,0:00:13.52,Default,,0,0,0,,These delicious dango are\Nthe products of a collaboration...
+Dialogue: 0,0:00:13.52,0:00:15.62,Default,,0,0,0,,...between Dango Yamasei\Nand Narukozaka Factory!
+Dialogue: 0,0:00:22.73,0:00:24.46,Default,,0,0,0,,At some time in the future,
+Dialogue: 0,0:00:25.08,0:00:29.12,Default,,0,0,0,,the humanity has to flee the Earth,
+Dialogue: 0,0:00:29.12,0:00:32.05,Default,,0,0,0,,due to attacks\Nfrom the mechanical lifeform Vice.
+Dialogue: 0,0:00:32.80,0:00:36.24,Default,,0,0,0,,Humans use the spacecraft Shard to escape,
+Dialogue: 0,0:00:36.24,0:00:41.06,Default,,0,0,0,,and develop a weapon called\NAlice Gear to fight against Vice.
+Dialogue: 0,0:00:41.36,0:00:45.72,Default,,0,0,0,,The women who can operate\Nthis weapon are called Actresses.
+Dialogue: 0,0:00:45.72,0:00:50.18,Default,,0,0,0,,The private enterprises recognized by AEGiS,\Nwho is against Vice,
+Dialogue: 0,0:00:50.18,0:00:53.25,Default,,0,0,0,,can carry out operations to subdue Vice.
+Dialogue: 0,0:00:53.25,0:00:57.80,Default,,0,0,0,,This is a story about\Na group of girls wearing Alice Gear
+Dialogue: 0,0:00:57.80,0:01:02.12,Default,,0,0,0,,to save the humanity\Nwandering endlessly in space.
+Dialogue: 0,0:02:42.59,0:02:44.66,Default,,0,0,0,,Miss Kaoruko, your tea.
+Dialogue: 0,0:02:44.66,0:02:45.62,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:02:45.98,0:02:46.85,Default,,0,0,0,,Umm...
+Dialogue: 0,0:02:48.04,0:02:49.92,Default,,0,0,0,,What is with this flyer?
+Dialogue: 0,0:02:50.85,0:02:53.86,Default,,0,0,0,,It's from the president of the shopping street.
+Dialogue: 0,0:02:54.32,0:02:56.21,Default,,0,0,0,,Please let us participate\Nin this carnival.
+Dialogue: 0,0:02:56.58,0:02:58.70,Default,,0,0,0,,I know what you're thinking,
+Dialogue: 0,0:02:58.70,0:03:02.44,Default,,0,0,0,,but no one will be available to lead\Nthe team on that day, including me.
+Dialogue: 0,0:03:03.36,0:03:07.12,Default,,0,0,0,,But if we can take this opportunity\Nto build good relationship with the locals,
+Dialogue: 0,0:03:07.12,0:03:10.53,Default,,0,0,0,,we can build a positive image\Nfor Narukozaka Factory, right?
+Dialogue: 0,0:03:10.88,0:03:12.70,Default,,0,0,0,,I can help!
+Dialogue: 0,0:03:12.70,0:03:14.26,Default,,0,0,0,,I agree!
+Dialogue: 0,0:03:14.96,0:03:19.73,Default,,0,0,0,,Does that mean we'll have\Nless free time, then?
+Dialogue: 0,0:03:22.62,0:03:25.64,Default,,0,0,0,,But if everyone says so...
+Dialogue: 0,0:03:26.00,0:03:27.75,Default,,0,0,0,,I just can't say no to you.
+Dialogue: 0,0:03:28.22,0:03:30.91,Default,,0,0,0,,Yumi, please lead the team.
+Dialogue: 0,0:03:34.78,0:03:37.36,Default,,0,0,0,,What do we need to do?
+Dialogue: 0,0:03:38.42,0:03:40.36,Default,,0,0,0,,Why do I have to lead the team?
+Dialogue: 0,0:03:42.79,0:03:43.87,Default,,0,0,0,,This is yummy!
+Dialogue: 0,0:03:44.52,0:03:45.77,Default,,0,0,0,,Where did you buy this?
+Dialogue: 0,0:03:46.24,0:03:48.37,Default,,0,0,0,,The Dango Yamasei\Nin front of the station, right?
+Dialogue: 0,0:03:48.97,0:03:52.04,Default,,0,0,0,,Recently, it seems that the owner\Nhas to temporarily close the business,
+Dialogue: 0,0:03:52.04,0:03:54.38,Default,,0,0,0,,as her waist is hurting.
+Dialogue: 0,0:03:54.84,0:03:56.88,Default,,0,0,0,,She sells delicious dango,\Nthough. What a pity.
+Dialogue: 0,0:03:56.88,0:04:00.01,Default,,0,0,0,,Moreover, she doesn't seem to\Nwant to continue the business anymore.
+Dialogue: 0,0:04:00.01,0:04:02.44,Default,,0,0,0,,Why won't she?! It's such a waste!
+Dialogue: 0,0:04:02.44,0:04:05.84,Default,,0,0,0,,It seems that there are\Nfewer customers recently.
+Dialogue: 0,0:04:06.19,0:04:07.83,Default,,0,0,0,,That's too bad.
+Dialogue: 0,0:04:08.18,0:04:11.15,Default,,0,0,0,,Dango can indeed\Nbe bought anywhere.
+Dialogue: 0,0:04:11.52,0:04:14.60,Default,,0,0,0,,I usually go to convenience\Nstores to buy them.
+Dialogue: 0,0:04:15.04,0:04:18.41,Default,,0,0,0,,It would be great if she could make\Ndango that is different from others.
+Dialogue: 0,0:04:19.32,0:04:20.61,Default,,0,0,0,,This is it.
+Dialogue: 0,0:04:20.91,0:04:22.28,Default,,0,0,0,,Which is it?
+Dialogue: 0,0:04:22.28,0:04:26.46,Default,,0,0,0,,We can collaborate with her\Nfor this carnival to launch a joint brand.
+Dialogue: 0,0:04:26.46,0:04:30.76,Default,,0,0,0,,This promotes both Narukozaka\NFactory and Dango Yamasei.
+Dialogue: 0,0:04:30.76,0:04:32.94,Default,,0,0,0,,There will definitely be\Nmany customers coming.
+Dialogue: 0,0:04:32.94,0:04:35.52,Default,,0,0,0,,We can take this opportunity\Nto launch new products!
+Dialogue: 0,0:04:39.79,0:04:41.18,Default,,0,0,0,,I've finished drawing!
+Dialogue: 0,0:04:44.76,0:04:45.85,Default,,0,0,0,,Let me see.
+Dialogue: 0,0:04:47.68,0:04:50.66,Default,,0,0,0,,Well comm...?
+Dialogue: 0,0:04:50.66,0:04:52.35,Default,,0,0,0,,It means "Welcome".
+Dialogue: 0,0:04:52.81,0:04:55.44,Default,,0,0,0,,These words might be\Nconfusing to customers.
+Dialogue: 0,0:04:56.32,0:04:58.82,Default,,0,0,0,,I think it's a good one., though?
+Dialogue: 0,0:04:58.82,0:05:00.11,Default,,0,0,0,,We've got to make a new one.
+Dialogue: 0,0:05:02.48,0:05:03.52,Default,,0,0,0,,Done!
+Dialogue: 0,0:05:03.52,0:05:04.24,Default,,0,0,0,,Reject.
+Dialogue: 0,0:05:04.50,0:05:05.54,Default,,0,0,0,,How about this?
+Dialogue: 0,0:05:05.54,0:05:06.86,Default,,0,0,0,,We're not selling cold noodles!
+Dialogue: 0,0:05:07.30,0:05:08.34,Default,,0,0,0,,How about this?
+Dialogue: 0,0:05:08.34,0:05:09.45,Default,,0,0,0,,What does this mean?!
+Dialogue: 0,0:05:09.94,0:05:11.74,Default,,0,0,0,,How about this?
+Dialogue: 0,0:05:15.75,0:05:18.00,Default,,0,0,0,,All right, let's put it up.
+Dialogue: 0,0:05:22.27,0:05:24.01,Default,,0,0,0,,Like this?
+Dialogue: 0,0:05:24.49,0:05:26.20,Default,,0,0,0,,A bit higher.
+Dialogue: 0,0:05:27.18,0:05:28.52,Default,,0,0,0,,Too high.
+Dialogue: 0,0:05:28.52,0:05:31.22,Default,,0,0,0,,- A little more to the right.\N- Yotsuyu's thighs feel even softer...
+Dialogue: 0,0:05:31.22,0:05:32.95,Default,,0,0,0,,- All right. That's it.\N- ...than I thought they'd be!
+Dialogue: 0,0:05:32.95,0:05:35.00,Default,,0,0,0,,But they also seem like\Nthey've been trained!
+Dialogue: 0,0:05:35.00,0:05:37.52,Default,,0,0,0,,This extreme sense of balance...
+Dialogue: 0,0:05:37.52,0:05:41.52,Default,,0,0,0,,Being sandwiched like this,\NI feel like I'm about to ascend to heaven!
+Dialogue: 0,0:05:41.96,0:05:43.37,Default,,0,0,0,,Done.
+Dialogue: 0,0:05:52.74,0:05:55.50,Default,,0,0,0,,G-Great...
+Dialogue: 0,0:06:03.82,0:06:05.17,Default,,0,0,0,,You're awake?
+Dialogue: 0,0:06:05.17,0:06:07.23,Default,,0,0,0,,You fainted just now.
+Dialogue: 0,0:06:07.23,0:06:09.04,Default,,0,0,0,,I carried you back.
+Dialogue: 0,0:06:09.04,0:06:10.90,Default,,0,0,0,,I didn't expect you to be so light.
+Dialogue: 0,0:06:11.99,0:06:14.20,Default,,0,0,0,,Yotsuyu carried me back?
+Dialogue: 0,0:06:14.20,0:06:16.38,Default,,0,0,0,,I missed this rare opportunity\Nbecause I fainted!
+Dialogue: 0,0:06:16.38,0:06:17.94,Default,,0,0,0,,What a fool I am...
+Dialogue: 0,0:06:17.94,0:06:21.30,Default,,0,0,0,,- Okay, let's make the dango.\N- Fool...
+Dialogue: 0,0:06:21.30,0:06:23.68,Default,,0,0,0,,- Nodoka, you may take a rest first.\N- Fool...
+Dialogue: 0,0:06:24.10,0:06:26.94,Default,,0,0,0,,Well, how should we make dango?
+Dialogue: 0,0:06:27.64,0:06:31.88,Default,,0,0,0,,According to the folklorist\NKunio Yanagita,
+Dialogue: 0,0:06:32.28,0:06:36.32,Default,,0,0,0,,dango is a type of offering\Nmade to the gods.
+Dialogue: 0,0:06:37.30,0:06:40.64,Default Above,,0,0,0,,The process of making dango involves...
+Dialogue: 0,0:06:40.64,0:06:43.29,Default Above,,0,0,0,,...kneading rice flour with water.
+Dialogue: 0,0:06:43.75,0:06:45.44,Default,,0,0,0,,During the Heian period...
+Dialogue: 0,0:06:50.93,0:06:54.50,Default,,0,0,0,,I have the recipe for dango.\NLet's try making it first.
+Dialogue: 0,0:06:55.73,0:06:56.89,Default,,0,0,0,,Done.
+Dialogue: 0,0:06:57.46,0:06:59.51,Default,,0,0,0,,Let's have a taste.
+Dialogue: 0,0:07:03.67,0:07:04.65,Default,,0,0,0,,It's delicious.
+Dialogue: 0,0:07:06.62,0:07:09.82,Default,,0,0,0,,Although what we made is not comparable to\NGranny Yamasei's dango,
+Dialogue: 0,0:07:09.82,0:07:12.16,Default,,0,0,0,,the taste of this dango\Nis already good enough to sell.
+Dialogue: 0,0:07:12.53,0:07:15.08,Default,,0,0,0,,This is because granny's recipe\Nis very easy to understand.
+Dialogue: 0,0:07:15.43,0:07:17.70,Default,,0,0,0,,We have to make dango\Nthat is not inferior to others.
+Dialogue: 0,0:07:18.34,0:07:19.31,Default,,0,0,0,,Yes.
+Dialogue: 0,0:07:24.20,0:07:25.16,Default,,0,0,0,,All done!
+Dialogue: 0,0:07:25.16,0:07:25.88,Default,,0,0,0,,Done.
+Dialogue: 0,0:07:26.36,0:07:28.32,Default,,0,0,0,,Look at mine too.
+Dialogue: 0,0:07:31.90,0:07:33.72,Default,,0,0,0,,Those cannot be called dango, I think.
+Dialogue: 0,0:07:33.72,0:07:34.81,Default,,0,0,0,,Those are monsters...
+Dialogue: 0,0:07:34.81,0:07:36.51,Default,,0,0,0,,I don't think you can sell these...
+Dialogue: 0,0:07:36.92,0:07:38.66,Default,,0,0,0,,Is that so?
+Dialogue: 0,0:07:38.66,0:07:40.63,Default,,0,0,0,,But it looks yummy.
+Dialogue: 0,0:07:40.63,0:07:42.35,Default,,0,0,0,,Can I have a try?
+Dialogue: 0,0:07:42.35,0:07:43.54,Default,,0,0,0,,Sure.
+Dialogue: 0,0:07:48.58,0:07:50.78,Default,,0,0,0,,It's yummy.
+Dialogue: 0,0:07:56.24,0:07:58.16,Default,,0,0,0,,Let's die together.
+Dialogue: 0,0:08:02.06,0:08:03.60,Default,,0,0,0,,This is yummy.
+Dialogue: 0,0:08:09.92,0:08:11.17,Default,,0,0,0,,Indeed.
+Dialogue: 0,0:08:13.22,0:08:16.68,Default,,0,0,0,,But Nodoka, can't you\Nmake it into a round shape?
+Dialogue: 0,0:08:17.05,0:08:19.68,Default,,0,0,0,,Round dango? Okay.
+Dialogue: 0,0:08:20.08,0:08:21.89,Default,,0,0,0,,I'm done.
+Dialogue: 0,0:08:22.57,0:08:23.39,Default,,0,0,0,,But why?
+Dialogue: 0,0:08:28.38,0:08:29.90,Default,,0,0,0,,It's still yummy.
+Dialogue: 0,0:08:37.20,0:08:38.41,Default,,0,0,0,,Indeed.
+Dialogue: 0,0:08:38.41,0:08:40.50,Default,,0,0,0,,Then you can just make\Nwhatever shape you want.
+Dialogue: 0,0:08:40.84,0:08:41.58,Default,,0,0,0,,Okay.
+Dialogue: 0,0:08:41.86,0:08:43.16,Default,,0,0,0,,I'm done!
+Dialogue: 0,0:08:43.94,0:08:44.62,Default,,0,0,0,,Yummy!
+Dialogue: 0,0:08:45.84,0:08:46.66,Default,,0,0,0,,Delicious...
+Dialogue: 0,0:08:46.66,0:08:48.13,Default,,0,0,0,,This taste is addictive.
+Dialogue: 0,0:08:48.60,0:08:49.63,Default,,0,0,0,,I'm done.
+Dialogue: 0,0:08:50.10,0:08:51.13,Default,,0,0,0,,It's yummy.
+Dialogue: 0,0:08:51.66,0:08:53.22,Default,,0,0,0,,I will just have one more.
+Dialogue: 0,0:08:53.22,0:08:54.63,Default,,0,0,0,,Me too.
+Dialogue: 0,0:08:54.94,0:08:56.14,Default,,0,0,0,,I'm done!
+Dialogue: 0,0:08:56.67,0:08:57.64,Default,,0,0,0,,It's too delicious!
+Dialogue: 0,0:08:57.94,0:09:00.51,Default,,0,0,0,,I will just have one more...\Nno, two more...
+Dialogue: 0,0:09:00.98,0:09:02.94,Default,,0,0,0,,I feel like I am addicted to dango.
+Dialogue: 0,0:09:02.94,0:09:04.15,Default,,0,0,0,,Please dive in.
+Dialogue: 0,0:09:04.15,0:09:05.40,Default,,0,0,0,,Delicious!
+Dialogue: 0,0:09:05.40,0:09:07.94,Default,,0,0,0,,Yummy.
+Dialogue: 0,0:09:07.94,0:09:10.45,Default,,0,0,0,,One more!
+Dialogue: 0,0:09:10.45,0:09:13.02,Default,,0,0,0,,Delicious!
+Dialogue: 0,0:09:13.02,0:09:14.45,Default,,0,0,0,,Yummy!
+Dialogue: 0,0:09:14.45,0:09:16.45,Default,,0,0,0,,Delicious!
+Dialogue: 0,0:09:16.45,0:09:17.70,Default,,0,0,0,,It's too yummy!
+Dialogue: 0,0:09:17.70,0:09:18.70,Default,,0,0,0,,Delicious!
+Dialogue: 0,0:09:18.70,0:09:20.20,Default,,0,0,0,,Yummy!
+Dialogue: 0,0:09:20.20,0:09:23.20,Default,,0,0,0,,- Delicious!\N- Yummy!
+Dialogue: 0,0:09:23.80,0:09:26.46,Default,,0,0,0,,Everyone, how's the dango going...
+Dialogue: 0,0:09:26.80,0:09:28.76,Default,,0,0,0,,Delicious...
+Dialogue: 0,0:09:28.76,0:09:31.22,Default,,0,0,0,,It's too yummy...
+Dialogue: 0,0:09:31.22,0:09:32.90,Default,,0,0,0,,Delicious...
+Dialogue: 0,0:09:32.90,0:09:34.28,Default,,0,0,0,,It's too yummy...
+Dialogue: 0,0:09:34.28,0:09:36.14,Default,,0,0,0,,What happened here?
+Dialogue: 0,0:09:36.14,0:09:41.97,Default,,0,0,0,,In this way, we won't have any\Nproblems for tomorrow's carnival!
+Dialogue: 0,0:09:58.39,0:10:01.74,Default,,0,0,0,,I didn't expect that I could\Nhave free drink here. It's really great.
+Dialogue: 0,0:10:02.06,0:10:04.66,Default,,0,0,0,,Yumi, that's for sale.
+Dialogue: 0,0:10:04.66,0:10:06.18,Default,,0,0,0,,You have to pay for that.
+Dialogue: 0,0:10:06.18,0:10:09.25,Default,,0,0,0,,Alright. I got it.
+Dialogue: 0,0:10:09.66,0:10:14.96,Default,,0,0,0,,It's almost noon. But there are\Nstill fewer customers. What should we do?
+Dialogue: 0,0:10:16.60,0:10:18.42,Default,,0,0,0,,It's strange.
+Dialogue: 0,0:10:19.47,0:10:21.97,Default,,0,0,0,,The dango I made is so cute.
+Dialogue: 0,0:10:22.34,0:10:24.47,Default,,0,0,0,,Good grief.
+Dialogue: 0,0:10:26.70,0:10:29.32,Default,,0,0,0,,Hi there, please look over here.
+Dialogue: 0,0:10:29.32,0:10:31.36,Default,,0,0,0,,I will give you some discounts.
+Dialogue: 0,0:10:40.10,0:10:42.82,Default,,0,0,0,,I don't think there'll be anyone\Ncoming to buy dango for now.
+Dialogue: 0,0:10:42.82,0:10:45.32,Default,,0,0,0,,You guys can take a break.
+Dialogue: 0,0:10:45.32,0:10:46.52,Default,,0,0,0,,But...
+Dialogue: 0,0:10:46.52,0:10:48.24,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:10:48.24,0:10:50.68,Default,,0,0,0,,You can rely on me once in a while.
+Dialogue: 0,0:10:50.68,0:10:53.84,Default,,0,0,0,,Don't drink up the products, okay?
+Dialogue: 0,0:10:53.84,0:10:56.65,Default,,0,0,0,,All right, you guys go rest now.
+Dialogue: 0,0:10:57.01,0:10:58.76,Default,,0,0,0,,Then we'll leave it to you.
+Dialogue: 0,0:11:03.88,0:11:05.80,Default,,0,0,0,,Then...
+Dialogue: 0,0:11:18.03,0:11:20.70,Default,,0,0,0,,This exhibition hall is so huge.
+Dialogue: 0,0:11:20.70,0:11:22.22,Default,,0,0,0,,Let's go take a look.
+Dialogue: 0,0:11:22.22,0:11:23.53,Default,,0,0,0,,Okay.
+Dialogue: 0,0:11:32.66,0:11:34.90,Default,,0,0,0,,Welcome to the Actress\NAptitude Assessment.
+Dialogue: 0,0:11:34.90,0:11:36.67,Default,,0,0,0,,Let's welcome the Narukozaka team.
+Dialogue: 0,0:11:36.98,0:11:38.30,Default,,0,0,0,,Serina?
+Dialogue: 0,0:11:38.30,0:11:40.67,Default,,0,0,0,,Your opponents are them.
+Dialogue: 0,0:11:41.86,0:11:43.68,Default,,0,0,0,,The Model team.
+Dialogue: 0,0:11:44.65,0:11:47.36,Default,,0,0,0,,We're just here for an interview.
+Dialogue: 0,0:11:47.36,0:11:48.86,Default,,0,0,0,,What's with this?
+Dialogue: 0,0:11:48.86,0:11:50.06,Default,,0,0,0,,How would I know?
+Dialogue: 0,0:11:50.65,0:11:53.58,Default,,0,0,0,,The aptitude assessment this time\Nfollows a three-game, two-win rule.
+Dialogue: 0,0:11:53.58,0:11:56.33,Default,,0,0,0,,Various venues are used\Nto measure the intelligence,
+Dialogue: 0,0:11:56.33,0:11:59.07,Default,,0,0,0,,physical strength, spirit\Nand luck of each team.
+Dialogue: 0,0:12:00.17,0:12:02.48,Default,,0,0,0,,It seems like fun.\NLet's give it a try.
+Dialogue: 0,0:12:02.48,0:12:03.07,Default,,0,0,0,,Okay.
+Dialogue: 0,0:12:03.58,0:12:06.33,Default,,0,0,0,,First of all, this is the first level.
+Dialogue: 0,0:12:09.50,0:12:12.41,Default,,0,0,0,,The winner will be the\Nperson who touches...
+Dialogue: 0,0:12:12.41,0:12:15.25,Default,,0,0,0,,...most of the balls within the time\Nlimit and scores the most.
+Dialogue: 0,0:12:15.98,0:12:17.73,Default,,0,0,0,,We have Henmi Eriko\Nhere with us today.
+Dialogue: 0,0:12:17.73,0:12:20.87,Default,,0,0,0,,The director of Onariya's Comprehensive\NTechnology Development Department,
+Dialogue: 0,0:12:20.87,0:12:23.26,Default,,0,0,0,,Beyond Science Development Department,
+Dialogue: 0,0:12:23.26,0:12:26.94,Default,,0,0,0,,and Quantum Application\NLaboratory for Verification.
+Dialogue: 0,0:12:26.94,0:12:29.20,Default,,0,0,0,,She will be our commentator today.
+Dialogue: 0,0:12:29.20,0:12:30.22,Default,,0,0,0,,Now that's a long title.
+Dialogue: 0,0:12:30.60,0:12:35.36,Default,,0,0,0,,The main purpose of this first level\Nis to test the Actress's motor skills,
+Dialogue: 0,0:12:35.36,0:12:39.11,Default,,0,0,0,,dynamic vision and\Ninstant judgment ability.
+Dialogue: 0,0:12:39.68,0:12:43.24,Default,,0,0,0,,So from both teams,\Nplease select one contestant.
+Dialogue: 0,0:12:43.56,0:12:45.30,Default,,0,0,0,,I'll go first.
+Dialogue: 0,0:12:45.30,0:12:46.95,Default,,0,0,0,,Okay. I have faith in you.
+Dialogue: 0,0:12:47.27,0:12:49.64,Default,,0,0,0,,Tsugumi, you go first.
+Dialogue: 0,0:12:50.50,0:12:53.21,Default,,0,0,0,,But I think you're more an expert on this.
+Dialogue: 0,0:12:55.99,0:12:58.46,Default,,0,0,0,,On your marks.
+Dialogue: 0,0:12:58.79,0:13:00.24,Default,,0,0,0,,Ready.
+Dialogue: 0,0:13:00.24,0:13:01.46,Default,,0,0,0,,- Start.\N- Go.
+Dialogue: 0,0:13:10.14,0:13:13.38,Default,,0,0,0,,Narukozaka team is scoring smoothly.
+Dialogue: 0,0:13:13.38,0:13:16.52,Default,,0,0,0,,It seems they can expect a good result.
+Dialogue: 0,0:13:19.60,0:13:23.62,Default,,0,0,0,,Amazing! My passion for model making\Nhas been ignited.
+Dialogue: 0,0:13:23.62,0:13:26.85,Default,,0,0,0,,Don't daydream.\NYou need to focus and compete.
+Dialogue: 0,0:13:29.93,0:13:33.48,Default,,0,0,0,,Awesome. This will make\Nthe score difference even greater.
+Dialogue: 0,0:13:33.82,0:13:38.03,Default,,0,0,0,,But if the Model team continues\Nto score high in the next rounds,
+Dialogue: 0,0:13:38.03,0:13:39.71,Default,,0,0,0,,they still can turn the tables now.
+Dialogue: 0,0:13:45.24,0:13:48.22,Default,,0,0,0,,I want to get the highest score.
+Dialogue: 0,0:14:08.36,0:14:10.41,Default,,0,0,0,,The winning team is Narukozaka.
+Dialogue: 0,0:14:10.41,0:14:12.79,Default,,0,0,0,,Tsugumi Sonokata!
+Dialogue: 0,0:14:13.40,0:14:15.54,Default,,0,0,0,,Here comes the second level.
+Dialogue: 0,0:14:18.43,0:14:21.14,Default,,0,0,0,,The second level is a quiz competition.
+Dialogue: 0,0:14:21.68,0:14:24.88,Default,,0,0,0,,Rich knowledge not only\Nenhances the level of tactics,
+Dialogue: 0,0:14:24.88,0:14:28.06,Default,,0,0,0,,but also allows you to\Ninstantly grasp Vice's weaknesses.
+Dialogue: 0,0:14:28.06,0:14:30.27,Default,,0,0,0,,Knowledge is an important ability.
+Dialogue: 0,0:14:30.27,0:14:32.45,Default,,0,0,0,,So, the first question.
+Dialogue: 0,0:14:33.69,0:14:36.05,Default,,0,0,0,,Among aquatic organisms,
+Dialogue: 0,0:14:36.05,0:14:40.81,Default,,0,0,0,,there is a type that floats\Nin the water and is called neuston.
+Dialogue: 0,0:14:40.81,0:14:45.33,Default,,0,0,0,,Among them, those that grow along with\Nthe water flow are called zooplankton...
+Dialogue: 0,0:14:46.42,0:14:48.19,Default,,0,0,0,,What is four multiplied by three equal to?
+Dialogue: 0,0:14:50.69,0:14:51.76,Default,,0,0,0,,12.
+Dialogue: 0,0:14:51.76,0:14:52.68,Default,,0,0,0,,Correct.
+Dialogue: 0,0:14:52.68,0:14:53.56,Default,,0,0,0,,Great!
+Dialogue: 0,0:14:54.59,0:14:56.28,Default,,0,0,0,,The second question.
+Dialogue: 0,0:14:57.15,0:14:59.10,Default,,0,0,0,,The body color of a green sea turtle
+Dialogue: 0,0:14:59.10,0:15:01.06,Default,,0,0,0,,is sometimes not green.
+Dialogue: 0,0:15:01.06,0:15:02.85,Default,,0,0,0,,So why is it called a green sea turtle?
+Dialogue: 0,0:15:03.50,0:15:05.44,Default,,0,0,0,,The answer is that its\Nbody fat is green.
+Dialogue: 0,0:15:05.44,0:15:07.34,Default,,0,0,0,,However, considering the first question,
+Dialogue: 0,0:15:07.73,0:15:10.84,Default,,0,0,0,,this one's a trap question,\Nand the real one isn't presented yet.
+Dialogue: 0,0:15:15.38,0:15:16.60,Default,,0,0,0,,Both teams ran out of time!
+Dialogue: 0,0:15:19.42,0:15:22.34,Default,,0,0,0,,As the altitude increases by 1,000\Nmetres, the temperature will?
+Dialogue: 0,0:15:22.34,0:15:23.65,Default,,0,0,0,,It'll decrease by six degrees!
+Dialogue: 0,0:15:23.65,0:15:24.24,Default,,0,0,0,,Correct.
+Dialogue: 0,0:15:24.24,0:15:26.78,Default,,0,0,0,,What does Orange Pekoe\Nmean in the types of black tea?
+Dialogue: 0,0:15:26.78,0:15:29.38,Default,,0,0,0,,Orange Pekoe refers to\Nthe second leaf from the new bud.
+Dialogue: 0,0:15:29.38,0:15:29.99,Default,,0,0,0,,Correct.
+Dialogue: 0,0:15:30.46,0:15:31.78,Default,,0,0,0,,Abendrot.
+Dialogue: 0,0:15:31.78,0:15:32.86,Default,,0,0,0,,Wrong.
+Dialogue: 0,0:15:32.86,0:15:34.14,Default,,0,0,0,,It's Morgenrot.
+Dialogue: 0,0:15:34.14,0:15:34.66,Default,,0,0,0,,Correct.
+Dialogue: 0,0:15:35.66,0:15:37.66,Default,,0,0,0,,Here comes the last question.
+Dialogue: 0,0:15:38.10,0:15:42.67,Default,,0,0,0,,Based on the previous question,\Nthis one may be related to the ocean.
+Dialogue: 0,0:15:43.02,0:15:45.44,Default,,0,0,0,,The next question could be a trap.
+Dialogue: 0,0:15:45.44,0:15:47.22,Default,,0,0,0,,As long as I can see through it...
+Dialogue: 0,0:15:47.58,0:15:48.56,Default,,0,0,0,,I can win...
+Dialogue: 0,0:15:49.14,0:15:51.31,Default,,0,0,0,,If there is abnormal\Nproliferation of plankton,
+Dialogue: 0,0:15:51.31,0:15:53.43,Default,,0,0,0,,it will turn the sea area red.
+Dialogue: 0,0:15:53.78,0:15:57.43,Default,,0,0,0,,The answer is red tide. Should I\Nanswer directly? Or is it a trap?
+Dialogue: 0,0:15:57.88,0:16:01.69,Default,,0,0,0,,Making us think it's red tide\Nwhen it's actually another red thing...
+Dialogue: 0,0:16:02.01,0:16:04.94,Default,,0,0,0,,No, maybe if I think more,\Nthe answer really is red tide.
+Dialogue: 0,0:16:04.94,0:16:08.90,Default,,0,0,0,,If I think even more and more, perhaps it\Ncould be a completely different answer.
+Dialogue: 0,0:16:09.14,0:16:10.91,Default,,0,0,0,,And if I think more and\Nmore and more...
+Dialogue: 0,0:16:10.91,0:16:15.53,Default,,0,0,0,,Think more and more\Nand more and more...
+Dialogue: 0,0:16:15.53,0:16:17.54,Default,,0,0,0,,It's red tide.
+Dialogue: 0,0:16:24.26,0:16:25.13,Default,,0,0,0,,I win.
+Dialogue: 0,0:16:25.39,0:16:27.89,Default,,0,0,0,,Sure, it's a red tide,\Nbut which question is this?
+Dialogue: 0,0:16:28.36,0:16:29.83,Default,,0,0,0,,401st question.
+Dialogue: 0,0:16:29.83,0:16:30.63,Default,,0,0,0,,Correct.
+Dialogue: 0,0:16:30.91,0:16:34.64,Default,,0,0,0,,Model team wins with\Na score of 201 to 200.
+Dialogue: 0,0:16:34.98,0:16:37.94,Default,,0,0,0,,It was truly an exciting match.
+Dialogue: 0,0:16:42.12,0:16:43.38,Default,,0,0,0,,This is...
+Dialogue: 0,0:16:45.73,0:16:46.98,Default,,0,0,0,,Empty cans?
+Dialogue: 0,0:16:46.98,0:16:49.27,Default,,0,0,0,,Oh, you're awake?
+Dialogue: 0,0:16:50.86,0:16:52.03,Default,,0,0,0,,Want some, Fumika?
+Dialogue: 0,0:16:52.24,0:16:54.70,Default,,0,0,0,,This dango is so delicious.
+Dialogue: 0,0:16:56.02,0:16:58.73,Default,,0,0,0,,How could you drink up\Nall the products?
+Dialogue: 0,0:16:58.73,0:17:01.04,Default,,0,0,0,,Well...
+Dialogue: 0,0:17:01.04,0:17:02.68,Default,,0,0,0,,I accidentally drank too much.
+Dialogue: 0,0:17:02.68,0:17:04.82,Default,,0,0,0,,This is no longer just an accident!
+Dialogue: 0,0:17:06.51,0:17:07.88,Default,,0,0,0,,What's with these?
+Dialogue: 0,0:17:08.34,0:17:10.89,Default,,0,0,0,,You have to pay for all these!
+Dialogue: 0,0:17:10.89,0:17:14.36,Default,,0,0,0,,Look. If I can sell all the dango,\Nthen it's settled.
+Dialogue: 0,0:17:16.13,0:17:19.70,Default,,0,0,0,,The products that decreased\Nwere all eaten by you!
+Dialogue: 0,0:17:20.23,0:17:23.04,Default,,0,0,0,,We also have no customers,\Nwhat do we do now?!
+Dialogue: 0,0:17:23.04,0:17:25.86,Default,,0,0,0,,Leave it to me.
+Dialogue: 0,0:17:26.98,0:17:29.90,Default,,0,0,0,,Okay, next is the final level.
+Dialogue: 0,0:17:32.32,0:17:35.80,Default,,0,0,0,,Based on previous technology,\Nour company created...
+Dialogue: 0,0:17:35.80,0:17:37.68,Default,,0,0,0,,...this three-dimensional Twister.
+Dialogue: 0,0:17:37.68,0:17:39.85,Default,,0,0,0,,This thing can test flexibility,
+Dialogue: 0,0:17:39.85,0:17:43.58,Default,,0,0,0,,explosive power,\Njudgment and teamwork.
+Dialogue: 0,0:17:44.25,0:17:47.12,Default,,0,0,0,,Yotsuyu, sorry, I just lost...
+Dialogue: 0,0:17:47.12,0:17:49.00,Default,,0,0,0,,The game is about to begin now.
+Dialogue: 0,0:17:49.00,0:17:50.30,Default,,0,0,0,,Let's win this one.
+Dialogue: 0,0:17:50.70,0:17:51.59,Default,,0,0,0,,Okay.
+Dialogue: 0,0:17:52.56,0:17:55.80,Default,,0,0,0,,What is the difference between this\Nand a regular Twister game?
+Dialogue: 0,0:17:55.80,0:17:58.38,Default,,0,0,0,,The score is presented with\Nboth colours and numbers,
+Dialogue: 0,0:17:58.38,0:18:00.36,Default,,0,0,0,,and not just on the feet.
+Dialogue: 0,0:18:00.36,0:18:02.68,Default,,0,0,0,,Targets will appear in all directions.
+Dialogue: 0,0:18:03.09,0:18:04.55,Default,,0,0,0,,I see.
+Dialogue: 0,0:18:04.55,0:18:06.44,Default,,0,0,0,,Let's start the game.
+Dialogue: 0,0:18:08.60,0:18:10.90,Default,,0,0,0,,Next, touch the red number three\Nwith your left hand.
+Dialogue: 0,0:18:10.90,0:18:13.42,Default,,0,0,0,,I can't touch it!
+Dialogue: 0,0:18:13.42,0:18:15.46,Default,,0,0,0,,Tsugumi, up there.
+Dialogue: 0,0:18:20.80,0:18:22.90,Default,,0,0,0,,Nodoka, touch the red number three.
+Dialogue: 0,0:18:22.90,0:18:24.18,Default,,0,0,0,,Okay.
+Dialogue: 0,0:18:26.02,0:18:29.54,Default,,0,0,0,,I am being clamped under the armpit\Nof Yotsuyu, which is really great.
+Dialogue: 0,0:18:29.84,0:18:32.18,Default,,0,0,0,,Your right hand needs to\Ntouch the blue number five.
+Dialogue: 0,0:18:32.18,0:18:33.55,Default,,0,0,0,,Easy.
+Dialogue: 0,0:18:35.63,0:18:37.62,Default,,0,0,0,,Nodoka, are you feeling sick?
+Dialogue: 0,0:18:37.62,0:18:38.88,Default,,0,0,0,,(No problem!)\NNa poblam!
+Dialogue: 0,0:18:39.73,0:18:41.64,Default,,0,0,0,,No way... my nosebleed is coming out.
+Dialogue: 0,0:18:41.64,0:18:45.14,Default,,0,0,0,,But if I have a nosebleed,\Nit will dirty Yotsuyu's clothes.
+Dialogue: 0,0:18:45.14,0:18:47.58,Default,,0,0,0,,But her body is really soft.
+Dialogue: 0,0:18:47.86,0:18:50.30,Default,,0,0,0,,Okay, now it's the special number.
+Dialogue: 0,0:18:50.65,0:18:53.68,Default,,0,0,0,,The first pattern to appear\Nafter all patterns disappear.
+Dialogue: 0,0:18:53.68,0:18:56.17,Default,,0,0,0,,The team that presses on that\Npattern first wil win.
+Dialogue: 0,0:19:02.32,0:19:03.32,Default,,0,0,0,,Tsugumi.
+Dialogue: 0,0:19:03.32,0:19:03.87,Default,,0,0,0,,Okay.
+Dialogue: 0,0:19:04.57,0:19:05.46,Default,,0,0,0,,Nodoka.
+Dialogue: 0,0:19:05.46,0:19:06.78,Default,,0,0,0,,Just a little longer...
+Dialogue: 0,0:19:06.78,0:19:07.58,Default,,0,0,0,,Yes.
+Dialogue: 0,0:19:20.50,0:19:21.53,Default,,0,0,0,,The winning team is...
+Dialogue: 0,0:19:21.90,0:19:23.26,Default,,0,0,0,,The Model team.
+Dialogue: 0,0:19:29.02,0:19:31.56,Default,,0,0,0,,Takao Fudo Shopping Street Carnival.
+Dialogue: 0,0:19:31.56,0:19:34.12,Default,,0,0,0,,The winner of Actress\NAptitude Assessment...
+Dialogue: 0,0:19:35.32,0:19:37.56,Default,,0,0,0,,...is the Model team.
+Dialogue: 0,0:19:39.73,0:19:45.41,Default,,0,0,0,,The actresses from both teams\Ngave us a wonderful showdown.
+Dialogue: 0,0:19:48.68,0:19:50.08,Default,,0,0,0,,I'm sorry...
+Dialogue: 0,0:19:50.08,0:19:52.50,Default,,0,0,0,,It's all because of me that we lost.
+Dialogue: 0,0:19:53.06,0:19:55.29,Default,,0,0,0,,Let's come back for revenge next year.
+Dialogue: 0,0:19:56.48,0:19:58.68,Default,,0,0,0,,But you two did great.
+Dialogue: 0,0:20:00.38,0:20:01.26,Default,,0,0,0,,Director Henmi.
+Dialogue: 0,0:20:01.69,0:20:04.50,Default,,0,0,0,,Although there are still many areas\Nwhere you are not proficient,
+Dialogue: 0,0:20:04.50,0:20:06.32,Default,,0,0,0,,I have high hopes for you.
+Dialogue: 0,0:20:06.65,0:20:10.12,Default,,0,0,0,,With more training, you will\Ndefinitely become a great actress.
+Dialogue: 0,0:20:11.80,0:20:13.82,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:20:14.59,0:20:18.09,Default,,0,0,0,,So don't be discouraged\Nand keep working hard.
+Dialogue: 0,0:20:20.70,0:20:22.24,Default,,0,0,0,,Yes.
+Dialogue: 0,0:20:22.92,0:20:23.65,Default,,0,0,0,,Bye.
+Dialogue: 0,0:20:26.64,0:20:28.32,Default,,0,0,0,,All right, let's go back.
+Dialogue: 0,0:20:33.63,0:20:36.67,Default,,0,0,0,,Did everyone eat the dango?
+Dialogue: 0,0:20:38.67,0:20:41.36,Default,,0,0,0,,Louder.
+Dialogue: 0,0:20:42.90,0:20:46.18,Default,,0,0,0,,Everyone, please stand behind the line.
+Dialogue: 0,0:20:46.50,0:20:47.90,Default,,0,0,0,,Don't push or shove each other.
+Dialogue: 0,0:20:47.90,0:20:50.18,Default,,0,0,0,,No pushing here either.
+Dialogue: 0,0:20:51.94,0:20:54.22,Default,,0,0,0,,How long do we have to wait?
+Dialogue: 0,0:20:54.90,0:20:56.38,Default,,0,0,0,,Give me my dango quickly.
+Dialogue: 0,0:20:56.38,0:20:58.40,Default,,0,0,0,,Yes, please wait a moment.
+Dialogue: 0,0:20:58.40,0:21:00.93,Default,,0,0,0,,Are my ten sticks ready yet?
+Dialogue: 0,0:21:00.93,0:21:02.22,Default,,0,0,0,,Yes.
+Dialogue: 0,0:21:02.22,0:21:06.91,Default,,0,0,0,,Why am I the only one who suffers?
+Dialogue: 0,0:22:37.76,0:22:40.42,Default,,0,0,0,,After removing the limiter,\Nthe emission value began to rise,
+Dialogue: 0,0:22:40.42,0:22:42.96,Default,,0,0,0,,approaching dangerous territory.
+Dialogue: 0,0:22:43.26,0:22:44.69,Default,,0,0,0,,Vice appeared.
+Dialogue: 0,0:23:11.40,0:23:13.12,Default,,0,0,0,,This... this is...
+Dialogue: 0,0:23:18.80,0:23:20.64,Default,,0,0,0,,Human experimentation.
+Dialogue: 0,0:23:25.20,0:23:27.05,Default,,0,0,0,,Dear Captain,
+Dialogue: 0,0:23:27.34,0:23:30.60,Default,,0,0,0,,the charm of the mountain lies in\Nits overwhelming presence,
+Dialogue: 0,0:23:30.60,0:23:32.40,Default,,0,0,0,,and the sense of achievement,
+Dialogue: 0,0:23:32.40,0:23:34.52,Default,,0,0,0,,that comes from taking one step at a time,
+Dialogue: 0,0:23:34.52,0:23:38.94,Default,,0,0,0,,to reach the beautiful view at the summit.
+Dialogue: 0,0:23:38.94,0:23:42.16,Default,,0,0,0,,Yes, even though the mountain is something\Neveryone has to look up to,
+Dialogue: 0,0:23:42.16,0:23:45.59,Default,,0,0,0,,it still warmly welcomes me with a smile.
+Dialogue: 0,0:23:45.59,0:23:47.44,Default,,0,0,0,,The mountain is just like Yotsuyu.

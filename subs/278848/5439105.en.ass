@@ -1,0 +1,365 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: tanda-5,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+Style: tanda-4,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,0,0,80,1
+Style: tanda-6,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,6,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:46.89,0:02:50.81,5-normal,,0,0,0,,{\pos(960,134)\fs100\b1\bord6\c&H453741&\3c&H1B1D15&\fad(941,0)}Dr. STONE Season 4
+Dialogue: 0,0:02:46.89,0:02:50.81,5-normal,,0,0,0,,{\pos(960,134)\fs100\b1\bord2\c&H066CF1&\3c&HCED6DA&\fad(941,0)}Dr. STONE Season 4
+Dialogue: 0,0:07:25.80,0:07:28.96,tanda-4,signs,0,0,0,,{\fad(0,0)\bord3\fs80\shad0\pos(130,445)\c&HF4FFFC&\3c&H0A2A1F&}Olive oil obtained
+Dialogue: 0,0:11:18.11,0:11:19.28,tanda-6,signs,0,0,0,,{\bord4\fad(0,150)\fs80\shad0\pos(1820,654)\c&H000000&\3c&HF2F2F2&}Niobium Iron:\N10,000 Dragos
+Dialogue: 0,0:11:19.32,0:11:20.82,tanda-6,signs,0,0,0,,{\bord4\fad(300,120)\fs80\shad0\pos(1819,645)\c&H000000&\3c&HF2F2F2&}Molybdenum Iron:\N5,000 Dragos
+Dialogue: 0,0:11:20.95,0:11:22.28,tanda-6,signs,0,0,0,,{\fad(120,120)\bord4\fs80\shad0\c&H000000&\3c&HF2F2F2&\pos(1738,652)}Nickel Iron:\N1,000 Dragos
+Dialogue: 0,0:11:22.28,0:11:23.95,tanda-6,signs,0,0,0,,{\fad(300,300)\bord4\fs80\shad0\c&H000000&\3c&HF2F2F2&\pos(1819,588)}Chrome Iron:\N500 Dragos
+Dialogue: 0,0:11:24.78,0:11:27.08,tanda-4,signs,0,0,0,,{\fad(0,0)\bord3\fs75\shad0\c&HF8FDFC&\3c&H12151B&\pos(1362,345.714)}Coins obtained
+Comment: 0,0:11:18.12,0:11:19.16,5-normal,,0,0,0,,{\pos(1569,646)\fs70\b1\bord4\c&H000000&\3c&HFFFFFF&}Niobium Iron:\N10,000 Dragos
+Comment: 0,0:11:19.58,0:11:20.66,5-normal,,0,0,0,,{\pos(1560,642)\fs70\b1\bord4\c&H000000&\3c&HFFFFFF&}Molybdenum Iron:\N5,000 Dragos
+Comment: 0,0:11:21.08,0:11:22.16,5-normal,,0,0,0,,{\pos(1488,650)\fs70\b1\bord4\c&H000000&\3c&HFFFFFF&}Nickel Iron:\N1,000 Dragos
+Comment: 0,0:11:22.58,0:11:23.66,5-normal,,0,0,0,,{\pos(1569,580)\fs70\b1\bord4\c&H000000&\3c&HFFFFFF&}Chrome Iron:\N500 Dragos
+Comment: 0,0:11:23.66,0:11:27.08,5-normal,,0,0,0,,{\pos(1748,832)\fs40\b1\c&H000000&\3c&HFFFFFF&\fad(941,1)}Niobium Iron: \N10,000 Dragos
+Comment: 0,0:11:23.66,0:11:27.08,5-normal,,0,0,0,,{\pos(1388,347)\fs40\b1\c&H000000&\3c&HFFFFFF&\fad(941,1)}Molybdenum Iron: \N5,000 Dragos
+Comment: 0,0:11:23.66,0:11:27.08,5-normal,,0,0,0,,{\pos(717,833)\fs40\b1\c&H000000&\3c&HFFFFFF&\fad(941,1)}Nickel Iron: \N1,000 Dragos
+Comment: 0,0:11:23.66,0:11:27.08,5-normal,,0,0,0,,{\pos(523,350)\fs40\b1\c&H000000&\3c&HFFFFFF&\fad(941,1)}Chrome Iron: \N500 Dragos
+Dialogue: 0,0:12:44.99,0:12:49.99,5-normal,,0,0,0,,{\fs80\b1\bord4.5\c&H453741&\3c&H313231&\pos(493,728)}Dr. STONE Season 4
+Dialogue: 0,0:12:44.99,0:12:49.99,5-normal,,0,0,0,,{\fs80\bord1.5\b1\c&H066CF1&\3c&HCED6DA&\pos(493,728)}Dr. STONE Season 4
+Dialogue: 0,0:13:00.63,0:13:02.84,tanda-4,signs,0,0,0,,{\fad(0,0)\bord3\fs75\shad0\c&HF8FDFC&\3c&H000000&\pos(1312.8,847.2)}Fluorite obtained
+Dialogue: 0,0:19:52.62,0:19:56.55,tanda-5,signs,0,0,0,,{\bord4\fs85\shad0\pos(534,70)\c&H000000&\3c&HFAF8F8&}Those who already guessed
+Dialogue: 0,0:19:56.55,0:19:58.88,tanda-5,signs,0,0,0,,{\bord4\fs85\shad0\c&H000000&\3c&HF9F9F9&\pos(1491.333,377.333)}Those who are confused
+Dialogue: 0,0:19:59.13,0:20:01.01,tanda-5,signs,0,0,0,,{\bord5\fs80\shad0\c&H0F1225&\3c&HF9F9FA&\move(1352,342,1352,-62,26,1861)}Dynamite
+Dialogue: 0,0:20:00.01,0:20:01.51,tanda-4,signs,0,0,0,,{\bord5\fs80\shad0\c&H0F1225&\3c&HF9F9FA&\move(1360,445,1360,-65,22,1482)}Wireless control fins
+Dialogue: 0,0:20:00.88,0:20:02.55,tanda-5,signs,0,0,0,,{\bord5\fs80\shad0\c&H0F1225&\3c&HF9F9FA&\move(1685.8,580,1685.8,-90,28,1655)}Fuel
+Dialogue: 0,0:20:01.76,0:20:04.39,tanda-4,signs,0,0,0,,{\bord5\fad(700,0)\fs80\shad0\c&H0F1225&\3c&HF9F9FA&\pos(137,352.444)}Xeno's jet engine
+Dialogue: 0,0:20:02.76,0:20:04.39,tanda-5,signs,0,0,0,,{\bord5\fs80\shad0\c&H0F1225&\3c&HF9F9FA&\pos(1592.8,563.6)}Superalloy
+Dialogue: 0,0:23:52.03,0:23:54.99,5-normal,,0,0,0,,{\fs80\b1\shad3\c&H5A4944&\3c&HFFFFFD&\4c&HF0DDCA&\fad(450,0)\move(274,239,250,229)}Next Episode
+Dialogue: 0,0:23:52.03,0:23:54.99,5-normal,,0,0,0,,{\fad(450,0)\fs100\b1\shad3\c&H5A4944&\3c&HFFFFFD&\4c&HF0DDCA&\move(960,836,960,844)}The Universe Is Written\Nin the Language of Mathematics
+Dialogue: 0,0:23:54.99,0:24:00.00,5-normal,,0,0,0,,{\pos(960,165)\fs55\b1\bord0\c&HD2D2D2&}This work is purely fictional.
+Dialogue: 0,0:23:54.99,0:24:00.00,5-normal,,0,0,0,,{\pos(960,215)\fs55\b1\bord0\c&HD2D2D2&}The animals, plants, substances, manufacturing methods that appear actually exist.
+Dialogue: 0,0:23:54.99,0:24:00.00,5-normal,,0,0,0,,{\pos(960,265)\fs55\b1\bord0\c&HD2D2D2&}Do not take or manufacture them at your discretion, as it may be extremely dangerous.
+Dialogue: 0,0:23:54.99,0:24:00.00,5-normal,,0,0,0,,{\pos(960,315)\fs55\b1\bord0\c&HD2D2D2&}Do not take or manufacture them at your discretion, as it may be extremely dangerous or be a violation of the law,
+Dialogue: 0,0:23:54.99,0:24:00.00,5-normal,,0,0,0,,{\pos(960,365)\fs55\b1\bord0\c&HD2D2D2&}do not attempt to imitate rashly.
+Dialogue: 0,0:00:00.57,0:00:01.73,Default,,0,0,0,,Oh, no!
+Dialogue: 0,0:00:02.23,0:00:05.24,Default,,0,0,0,,Why-Man sent us a message!
+Dialogue: 0,0:00:08.07,0:00:09.19,Default,,0,0,0,,D,
+Dialogue: 0,0:00:09.86,0:00:11.24,Default,,0,0,0,,O.
+Dialogue: 0,0:00:11.91,0:00:12.99,Default,,0,0,0,,Y,
+Dialogue: 0,0:00:13.51,0:00:14.52,Default,,0,0,0,,O,
+Dialogue: 0,0:00:15.08,0:00:15.75,Default,,0,0,0,,U.
+Dialogue: 0,0:00:22.46,0:00:24.25,Default,,0,0,0,,Do you wanna die?
+Dialogue: 0,0:00:24.84,0:00:26.34,Default,,0,0,0,,Do you wanna die?
+Dialogue: 0,0:00:27.30,0:00:28.84,Default,,0,0,0,,Do you wanna die?
+Dialogue: 0,0:00:29.47,0:00:31.43,Default,,0,0,0,,Do you wanna die?
+Dialogue: 0,0:00:31.89,0:00:34.01,Default,,0,0,0,,Do you wanna die?
+Dialogue: 0,0:00:37.39,0:00:38.54,Default,,0,0,0,,Oh, my!
+Dialogue: 0,0:00:39.85,0:00:43.11,Default,,0,0,0,,The enemy initiated contact with us.
+Dialogue: 0,0:00:43.11,0:00:44.27,Default,,0,0,0,,Interesting.
+Dialogue: 0,0:00:44.27,0:00:47.28,Default,,0,0,0,,Francois, let's reply in every language.
+Dialogue: 0,0:00:47.28,0:00:48.82,Default,,0,0,0,,Wait, wait.
+Dialogue: 0,0:00:48.82,0:00:51.45,Default,,0,0,0,,Calm down.\NDon't provoke him.
+Dialogue: 0,0:00:52.24,0:00:54.01,Default,,0,0,0,,Let's say...
+Dialogue: 0,0:00:57.17,0:00:58.18,Default,,0,0,0,,In the end,
+Dialogue: 0,0:00:58.58,0:01:01.67,Default,,0,0,0,,he ignored us no matter what we said.
+Dialogue: 0,0:01:02.07,0:01:05.38,Default,,0,0,0,,He also stopped sending messages.
+Dialogue: 0,0:01:05.92,0:01:09.01,Default,,0,0,0,,But it did leave us something.
+Dialogue: 0,0:01:09.51,0:01:11.76,Default,,0,0,0,,I came to the realization
+Dialogue: 0,0:01:11.76,0:01:15.10,Default,,0,0,0,,that Why-Man harbors\Nsome kind of intent.
+Dialogue: 0,0:01:15.10,0:01:19.18,Default,,0,0,0,,He doesn't intend to respond,\Nyet he sends warnings.
+Dialogue: 0,0:01:19.18,0:01:21.64,Default,,0,0,0,,How condescending.
+Dialogue: 0,0:01:21.64,0:01:25.90,Default,,0,0,0,,This means he's in no rush\Nto use the petrification device.
+Dialogue: 0,0:01:25.90,0:01:28.23,Default,,0,0,0,,At least, not immediately.
+Dialogue: 0,0:01:29.78,0:01:36.20,Default,,0,0,0,,In other words, we need to strike\Nbefore Why-Man loses patience, right?
+Dialogue: 0,0:01:36.66,0:01:38.58,Default,,0,0,0,,Pinpoint the moon
+Dialogue: 0,0:01:38.58,0:01:40.59,Default,,0,0,0,,and charge right in.
+Dialogue: 0,0:01:41.62,0:01:42.96,Default,,0,0,0,,Oh no, wait.
+Dialogue: 0,0:01:42.96,0:01:45.29,Default,,0,0,0,,You mean we'll land on the moon?
+Dialogue: 0,0:01:45.29,0:01:48.88,Default,,0,0,0,,You didn't mean\Njust orbiting it in a spaceship,
+Dialogue: 0,0:01:48.88,0:01:51.76,Default,,0,0,0,,but actually landing on the moon?
+Dialogue: 0,0:01:51.76,0:01:54.18,Default,,0,0,0,,There'd be no point otherwise.
+Dialogue: 0,0:01:54.18,0:01:57.22,Default,,0,0,0,,How else would you greet Why-Man?
+Dialogue: 0,0:01:58.01,0:02:02.73,Default,,0,0,0,,What we do next is\Nto traverse this Stone World,
+Dialogue: 0,0:02:03.21,0:02:04.48,Default,,0,0,0,,and make a rocket engine,
+Dialogue: 0,0:02:04.48,0:02:06.02,Default,,0,0,0,,a spaceship,
+Dialogue: 0,0:02:06.02,0:02:07.69,Default,,0,0,0,,and space suits.
+Dialogue: 0,0:02:08.65,0:02:12.86,Default,,0,0,0,,The three sacred items\Nfor landing on the moon!
+Dialogue: 0,0:02:13.70,0:02:16.12,Default,,0,0,0,,Our destination is Spain.
+Dialogue: 0,0:02:16.12,0:02:19.33,Default,,0,0,0,,We go to Barcelona to get fluorite.
+Dialogue: 0,0:02:19.33,0:02:21.08,Default,,0,0,0,,Fluorite?
+Dialogue: 0,0:02:21.08,0:02:25.29,Default,,0,0,0,,With fluorite, we can make\Nthe spaceship and space suits.
+Dialogue: 0,0:02:27.13,0:02:28.21,Default,,0,0,0,,Alright, let's go!
+Dialogue: 0,0:02:28.96,0:02:31.44,Default,,0,0,0,,To the starting point\Nin the Age of Discovery,
+Dialogue: 0,0:02:32.01,0:02:33.51,Default,,0,0,0,,the Mediterranean Sea!
+Dialogue: 0,0:04:10.90,0:04:12.00,Default,,0,0,0,,Fluorite.
+Dialogue: 0,0:04:12.65,0:04:15.23,Default,,0,0,0,,A mineral that glows when heated.
+Dialogue: 0,0:04:15.23,0:04:18.74,Default,,0,0,0,,It's the foundational material\Nfor space suits and spaceships.
+Dialogue: 0,0:04:18.74,0:04:20.16,Default,,0,0,0,,I want it!
+Dialogue: 0,0:04:20.16,0:04:21.41,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:04:21.41,0:04:26.75,Default,,0,0,0,,This is a material I've dreamed about\Nin the Stone World.
+Dialogue: 0,0:04:26.75,0:04:28.25,Default,,0,0,0,,Seriously?
+Dialogue: 0,0:04:29.46,0:04:31.33,Default,,0,0,0,,Our target is the Mediterranean Sea.
+Dialogue: 0,0:04:32.00,0:04:34.84,Default,,0,0,0,,Once we get there,\Nwhat we can finally obtain
+Dialogue: 0,0:04:34.84,0:04:36.46,Default,,0,0,0,,is...
+Dialogue: 0,0:04:38.26,0:04:40.34,Default,,0,0,0,,Olive oil!
+Dialogue: 0,0:04:43.85,0:04:45.52,Default,,0,0,0,,What about the fluorite?!
+Dialogue: 0,0:04:46.68,0:04:48.77,Default,,0,0,0,,I crave both.
+Dialogue: 0,0:04:48.77,0:04:50.98,Default,,0,0,0,,Craving equals justice.
+Dialogue: 0,0:04:51.52,0:04:56.53,Default,,0,0,0,,We'll sail this New Perseus around\Nthe world, gather all the materials,
+Dialogue: 0,0:04:57.03,0:04:59.28,Default,,0,0,0,,cross the Atlantic Ocean,
+Dialogue: 0,0:04:59.28,0:05:03.49,Default,,0,0,0,,and arrive in Barcelona,\Nthe passionate Spain!
+Dialogue: 0,0:05:04.41,0:05:08.37,Default,,0,0,0,,There are so many places.\NI've lost track of how far it is.
+Dialogue: 0,0:05:09.16,0:05:11.71,Default,,0,0,0,,The distances between\Nthese places are vast.
+Dialogue: 0,0:05:33.94,0:05:36.32,Default,,0,0,0,,We actually arrived in just a week.
+Dialogue: 0,0:05:36.32,0:05:38.57,Default,,0,0,0,,The New Perseus is amazing.
+Dialogue: 0,0:05:39.07,0:05:40.86,Default,,0,0,0,,No time for sentiments.
+Dialogue: 0,0:05:40.86,0:05:43.24,Default,,0,0,0,,We need to start harvesting\Nolives immediately.
+Dialogue: 0,0:05:43.24,0:05:45.41,Default,,0,0,0,,Chelsea, do you know\Nwhere they are?
+Dialogue: 0,0:05:45.41,0:05:46.20,Default,,0,0,0,,Yes, sir!
+Dialogue: 0,0:05:46.66,0:05:48.33,Default,,0,0,0,,The destination is...
+Dialogue: 0,0:05:48.33,0:05:51.00,Default,,0,0,0,,Is it okay to be so relaxed?
+Dialogue: 0,0:05:51.00,0:05:53.75,Default,,0,0,0,,We need to set up a camp anyway.
+Dialogue: 0,0:05:53.75,0:05:56.17,Default,,0,0,0,,A camp with food, clothing,\Nand shelter is covered.
+Dialogue: 0,0:05:56.17,0:06:01.17,Default,,0,0,0,,We might as well enjoy a tour of Spain.
+Dialogue: 0,0:06:02.01,0:06:05.26,Default,,0,0,0,,This is the barren Stone World!
+Dialogue: 0,0:06:05.67,0:06:07.10,Default,,0,0,0,,Alright, done.
+Dialogue: 0,0:06:08.22,0:06:11.52,Default,,0,0,0,,Then let's head out to find olives.
+Dialogue: 0,0:06:15.73,0:06:21.27,Default,,0,0,0,,Just let the world's greediest man,\NMaster Ryusui, show his stuff.
+Dialogue: 0,0:06:41.96,0:06:45.72,Default,,0,0,0,,Mash the olives into a paste,\Nand extract the juice with a centrifuge.
+Dialogue: 0,0:06:46.17,0:06:48.30,Default,,0,0,0,,Here it is.\NCooking is science.
+Dialogue: 0,0:06:48.93,0:06:50.30,Default,,0,0,0,,A centrifuge is...
+Dialogue: 0,0:06:50.30,0:06:52.02,Default,,0,0,0,,Centrifuge?
+Dialogue: 0,0:06:52.02,0:06:54.02,Default,,0,0,0,,Oh, I see.
+Dialogue: 0,0:06:54.02,0:06:56.73,Default,,0,0,0,,It's just a spinny machine.
+Dialogue: 0,0:06:56.73,0:06:57.44,Default,,0,0,0,,Done.
+Dialogue: 0,0:06:57.44,0:06:58.36,Default,,0,0,0,,So fast.
+Dialogue: 0,0:06:58.36,0:07:02.57,Default,,0,0,0,,Kaseki can make this level\Nof craftwork instantly now.
+Dialogue: 0,0:07:04.90,0:07:08.54,Default,,0,0,0,,I've always wanted this.
+Dialogue: 0,0:07:08.54,0:07:12.95,Default,,0,0,0,,This will expand our culinary options.
+Dialogue: 0,0:07:21.30,0:07:25.63,Default,,0,0,0,,This is a Spanish garlic stew\Nwith extra virgin olive oil added.
+Dialogue: 0,0:07:31.89,0:07:37.40,Default,,0,0,0,,And this dish is Easygoing Fisherman's\NMediterranean Pasta.
+Dialogue: 0,0:07:37.40,0:07:41.19,Default,,0,0,0,,Stringing a few nouns together\Nsounds impressive.
+Dialogue: 0,0:07:44.24,0:07:47.11,Default,,0,0,0,,Ah, this nostalgic olive oil aroma.
+Dialogue: 0,0:07:48.45,0:07:50.74,Default,,0,0,0,,It's feeling more and more Spanish.
+Dialogue: 0,0:07:50.74,0:07:53.91,Default,,0,0,0,,To experience the local culture,\Nwe shall start at the dinner table.
+Dialogue: 0,0:07:53.91,0:07:57.54,Default,,0,0,0,,Our village team has\Nnever had cuisine like this.
+Dialogue: 0,0:07:57.54,0:08:00.42,Default,,0,0,0,,Oh crap, this is delicious!
+Dialogue: 0,0:08:10.47,0:08:11.80,Default,,0,0,0,,Gracias!
+Dialogue: 0,0:08:21.02,0:08:23.65,Default,,0,0,0,,There's plenty.\NAsk if you want more.
+Dialogue: 0,0:08:23.65,0:08:24.90,Default,,0,0,0,,Oh, my.
+Dialogue: 0,0:08:24.90,0:08:27.49,Default,,0,0,0,,Francois, do you even speak Spanish?
+Dialogue: 0,0:08:27.49,0:08:32.17,Default,,0,0,0,,I learned from a revived\Nindividual in South America.
+Dialogue: 0,0:08:32.17,0:08:34.16,Default,,0,0,0,,Though I'm not fluent yet,
+Dialogue: 0,0:08:34.16,0:08:39.17,Default,,0,0,0,,to earn the trust of foreign guests,\None must start by respecting their culture.
+Dialogue: 0,0:08:40.62,0:08:42.29,Default,,0,0,0,,Well said.
+Dialogue: 0,0:08:42.29,0:08:43.79,Default,,0,0,0,,Francois is amazing!
+Dialogue: 0,0:08:44.17,0:08:45.44,Default,,0,0,0,,You flatter me.
+Dialogue: 0,0:08:48.17,0:08:50.18,Default,,0,0,0,,So delicious!
+Dialogue: 0,0:08:50.18,0:08:52.34,Default,,0,0,0,,He seems really happy.
+Dialogue: 0,0:08:52.73,0:08:54.18,Default,,0,0,0,,Gracias.
+Dialogue: 0,0:08:54.18,0:08:55.97,Default,,0,0,0,,Gracias?
+Dialogue: 0,0:08:55.97,0:08:57.56,Default,,0,0,0,,Someone said that earlier.
+Dialogue: 0,0:08:57.56,0:08:59.27,Default,,0,0,0,,What does it mean?
+Dialogue: 0,0:08:59.27,0:09:01.56,Default,,0,0,0,,It means "thank you."
+Dialogue: 0,0:09:02.73,0:09:04.19,Default,,0,0,0,,Gracias.
+Dialogue: 0,0:09:04.19,0:09:06.03,Default,,0,0,0,,Gracias, got it.
+Dialogue: 0,0:09:12.41,0:09:15.70,Default,,0,0,0,,I've learned quite a bit of Japanese too.
+Dialogue: 0,0:09:15.70,0:09:19.58,Default,,0,0,0,,Oh, crap! Go for broke!
+Dialogue: 0,0:09:20.12,0:09:21.71,Default,,0,0,0,,That's incredible!
+Dialogue: 0,0:09:21.71,0:09:24.67,Default,,0,0,0,,That's a mix of several\Npeople's catchphrases.
+Dialogue: 0,0:09:30.05,0:09:34.97,Default,,0,0,0,,After reviving so many people,\Nit's urgent to secure food ingredients.
+Dialogue: 0,0:09:45.61,0:09:49.99,Default,,0,0,0,,While eating, I crave snacks or sweets.
+Dialogue: 0,0:09:49.99,0:09:51.49,Default,,0,0,0,,I know.
+Dialogue: 0,0:09:55.95,0:09:56.91,Default,,0,0,0,,Oh, crap!
+Dialogue: 0,0:09:56.91,0:09:59.00,Default,,0,0,0,,Why are they chasing us?!
+Dialogue: 0,0:09:59.00,0:10:01.83,Default,,0,0,0,,Chrome, you're the Exploration King.
+Dialogue: 0,0:10:01.83,0:10:04.25,Default,,0,0,0,,You must be used to\Nbeing chased by wild beasts,
+Dialogue: 0,0:10:04.25,0:10:06.34,Default,,0,0,0,,which makes you the perfect bait!
+Dialogue: 0,0:10:06.34,0:10:08.55,Default,,0,0,0,,Oh, crap!
+Dialogue: 0,0:10:08.97,0:10:09.92,Default,,0,0,0,,A wild...
+Dialogue: 0,0:10:09.92,0:10:10.92,Default,,0,0,0,,Bison!
+Dialogue: 0,0:10:11.97,0:10:13.09,Default,,0,0,0,,Interesting.
+Dialogue: 0,0:10:13.09,0:10:15.93,Default,,0,0,0,,A bison, and we're in Spain...
+Dialogue: 0,0:10:33.57,0:10:36.62,Default,,0,0,0,,Ryusui, how do you know bullfighting?
+Dialogue: 0,0:10:37.28,0:10:38.54,Default,,0,0,0,,Just a coincidence.
+Dialogue: 0,0:10:38.54,0:10:41.00,Default,,0,0,0,,Thanks to my nerves of steel\Nand training as a pro gamer.
+Dialogue: 0,0:10:41.00,0:10:44.02,Default,,0,0,0,,Your nerve is definitely off the charts.
+Dialogue: 0,0:10:51.21,0:10:53.55,Default,,0,0,0,,With milk and olive oil,
+Dialogue: 0,0:10:53.55,0:10:55.93,Default,,0,0,0,,we can make that famous Spanish dessert.
+Dialogue: 0,0:11:07.19,0:11:09.94,Default,,0,0,0,,The secret ingredient,\Nsweet potato starch,
+Dialogue: 0,0:11:09.94,0:11:12.02,Default,,0,0,0,,keeps it chewy even when cold.
+Dialogue: 0,0:11:14.82,0:11:16.61,Default,,0,0,0,,This is for payment...
+Dialogue: 0,0:11:16.99,0:11:18.12,Default,,0,0,0,,Coins.
+Dialogue: 0,0:11:18.12,0:11:21.24,Default Above,,0,0,0,,Because we have various superalloys.
+Dialogue: 0,0:11:21.24,0:11:24.87,Default Above,,0,0,0,,The rare metals guarantee\Nthe currency's value.
+Dialogue: 0,0:11:29.84,0:11:33.38,Default,,0,0,0,,Young guys, you are truly good people.
+Dialogue: 0,0:11:33.38,0:11:38.00,Default,,0,0,0,,In this new world, you lead so far\Nahead with amazing technology,
+Dialogue: 0,0:11:38.00,0:11:40.18,Default,,0,0,0,,yet you don't seek to rule over others.
+Dialogue: 0,0:11:40.18,0:11:45.39,Default,,0,0,0,,Instead, you're rebuilding this place.
+Dialogue: 0,0:11:46.85,0:11:48.29,Default,,0,0,0,,No need for thanks.
+Dialogue: 0,0:11:48.29,0:11:50.77,Default,,0,0,0,,I'm not doing this for you,
+Dialogue: 0,0:11:51.15,0:11:54.19,Default,,0,0,0,,but because my greed demands\Nthat I have it all.
+Dialogue: 0,0:11:54.19,0:11:55.70,Default,,0,0,0,,I thought as much.
+Dialogue: 0,0:11:56.70,0:12:00.91,Default,,0,0,0,,We must continue\Nreviving people worldwide.
+Dialogue: 0,0:12:00.91,0:12:03.99,Default,,0,0,0,,We can't stay here to rule.
+Dialogue: 0,0:12:04.62,0:12:07.37,Default,,0,0,0,,All working people are specialists.
+Dialogue: 0,0:12:07.37,0:12:10.00,Default,,0,0,0,,Specialists deserve compensation.
+Dialogue: 0,0:12:10.46,0:12:13.50,Default,,0,0,0,,That's the Ryusui Group's way.
+Dialogue: 0,0:12:13.50,0:12:18.29,Default,,0,0,0,,And I get to control the standard\Ncurrency of the new world.
+Dialogue: 0,0:12:18.29,0:12:21.64,Default,,0,0,0,,Looks like he's scheming again.
+Dialogue: 0,0:12:22.51,0:12:23.72,Default,,0,0,0,,Sounds good!
+Dialogue: 0,0:12:23.72,0:12:26.60,Default,,0,0,0,,Let us work as well!
+Dialogue: 0,0:12:27.98,0:12:29.35,Default,,0,0,0,,As you wish!
+Dialogue: 0,0:12:29.35,0:12:31.11,Default,,0,0,0,,There's plenty of work for all of you.
+Dialogue: 0,0:12:31.11,0:12:32.48,Default,,0,0,0,,Namely, collecting materials.
+Dialogue: 0,0:12:35.15,0:12:36.99,Default,,0,0,0,,I want fluorite.
+Dialogue: 0,0:12:36.99,0:12:39.57,Default,,0,0,0,,We're back on the main quest.
+Dialogue: 0,0:12:39.57,0:12:41.32,Default,,0,0,0,,You really do want everything.
+Dialogue: 0,0:12:41.32,0:12:44.43,Default,,0,0,0,,The greediest man's desires\Nare too strong.
+Dialogue: 0,0:12:51.46,0:12:55.34,Default,,0,0,0,,Fluorite has been mined out in Japan.
+Dialogue: 0,0:12:55.71,0:12:57.73,Default,,0,0,0,,But in Barcelona,
+Dialogue: 0,0:12:57.73,0:13:00.63,Default,,0,0,0,,it can be found in abundance\Nnear the coast.
+Dialogue: 0,0:13:08.02,0:13:11.40,Default,,0,0,0,,This stone is clear and shiny.
+Dialogue: 0,0:13:11.40,0:13:12.23,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:13:12.56,0:13:14.90,Default,,0,0,0,,It even glows after being heated.
+Dialogue: 0,0:13:14.90,0:13:17.99,Default,,0,0,0,,That's why it's called fluorite.
+Dialogue: 0,0:13:21.61,0:13:23.49,Default,,0,0,0,,Are these glasses?
+Dialogue: 0,0:13:23.49,0:13:26.12,Default,,0,0,0,,These are lenses ground from fluorite.
+Dialogue: 0,0:13:26.12,0:13:29.75,Default,,0,0,0,,Compared to glass, the refractive\Nindex and scattering rate...
+Dialogue: 0,0:13:29.75,0:13:34.08,Default,,0,0,0,,Simply put, it's a professional,\Nultra-high-performance lens.
+Dialogue: 0,0:13:34.08,0:13:38.73,Default,,0,0,0,,As a huge leap forward,\Nthis is a fluorite telescope.
+Dialogue: 0,0:13:43.35,0:13:44.72,Default,,0,0,0,,This is amazing!
+Dialogue: 0,0:13:44.72,0:13:47.26,Default,,0,0,0,,I think I can faintly see\Ncraters on the moon's surface.
+Dialogue: 0,0:13:48.43,0:13:50.48,Default,,0,0,0,,If we had a super-sized one of these,
+Dialogue: 0,0:13:50.48,0:13:53.23,Default,,0,0,0,,we'd probably be able to find\Nthe Why-Man on the moon.
+Dialogue: 0,0:13:54.48,0:13:57.36,Default,,0,0,0,,We can't find fluorite crystals that big.
+Dialogue: 0,0:13:57.36,0:14:00.65,Default,,0,0,0,,Artificial manufacturing\Nwould take even longer.
+Dialogue: 0,0:14:00.65,0:14:06.41,Default,,0,0,0,,Once we see the Why-Man's location,\Nwe'll zoom over there with this!
+Dialogue: 0,0:14:07.03,0:14:08.49,Default,,0,0,0,,A rocket?
+Dialogue: 0,0:14:09.16,0:14:11.46,Default,,0,0,0,,But it seems...
+Dialogue: 0,0:14:12.00,0:14:13.75,Default,,0,0,0,,It's tiny! So funny.
+Dialogue: 0,0:14:14.12,0:14:17.38,Default,,0,0,0,,Only I could fit inside.
+Dialogue: 0,0:14:17.38,0:14:19.59,Default,,0,0,0,,Haven't you realized you've grown up too?
+Dialogue: 0,0:14:19.59,0:14:21.72,Default,,0,0,0,,Oh, right.
+Dialogue: 0,0:14:21.72,0:14:24.18,Default,,0,0,0,,This is a scale model of the rocket.
+Dialogue: 0,0:14:24.18,0:14:27.43,Default,,0,0,0,,We're preparing to install\NMaster Xeno's prototype rocket engine
+Dialogue: 0,0:14:27.43,0:14:30.06,Default,,0,0,0,,and have a launch test.
+Dialogue: 0,0:14:30.44,0:14:32.56,Default,,0,0,0,,It feels amazing.
+Dialogue: 0,0:14:32.56,0:14:36.02,Default,,0,0,0,,Even though it's a scaled-down version,\NI feel like the real thing
+Dialogue: 0,0:14:36.02,0:14:41.19,Default,,0,0,0,,will bring us in Stone World\None step closer to reaching the moon.
+Dialogue: 0,0:14:42.61,0:14:44.40,Default,,0,0,0,,To reach the moon,
+Dialogue: 0,0:14:44.40,0:14:47.83,Default,,0,0,0,,we need super-precise\Norbital calculations.
+Dialogue: 0,0:14:48.20,0:14:50.58,Default,,0,0,0,,That means building our next city.
+Dialogue: 0,0:14:50.58,0:14:51.58,Default,,0,0,0,,Our destination is...
+Dialogue: 0,0:14:53.66,0:14:56.13,Default,,0,0,0,,...the Country of Mathematics, India.
+Dialogue: 0,0:14:56.13,0:14:58.04,Default,,0,0,0,,Country of Mathematics?
+Dialogue: 0,0:14:58.04,0:14:59.00,Default,,0,0,0,,Exactly.
+Dialogue: 0,0:14:59.00,0:15:03.26,Default,,0,0,0,,India is incredibly advanced\Nin mathematics.
+Dialogue: 0,0:15:03.72,0:15:07.97,Default,,0,0,0,,"Indians are good at math"\Nis a world-famous saying.
+Dialogue: 0,0:15:09.81,0:15:12.14,Default,,0,0,0,,That exceptional mathematical ability
+Dialogue: 0,0:15:12.14,0:15:16.31,Default,,0,0,0,,is essential for our highly\Naccurate orbital calculations.
+Dialogue: 0,0:15:17.23,0:15:20.23,Default,,0,0,0,,I see. So we're going to India.
+Dialogue: 0,0:15:21.40,0:15:27.07,Default,,0,0,0,,To get to India from Spain,\Nhow do we get there by ship?
+Dialogue: 0,0:15:27.53,0:15:31.24,Default,,0,0,0,,We'd have to go all the way\Naround the Cape of Good Hope.
+Dialogue: 0,0:15:31.24,0:15:32.24,Default,,0,0,0,,That's so far!
+Dialogue: 0,0:15:32.24,0:15:33.70,Default,,0,0,0,,Oh, no...
+Dialogue: 0,0:15:33.70,0:15:36.92,Default,,0,0,0,,And then, our most important ship,
+Dialogue: 0,0:15:36.92,0:15:40.21,Default,,0,0,0,,the New Perseus, has a problem.
+Dialogue: 0,0:15:41.44,0:15:43.84,Default,,0,0,0,,The fuel is running out\Nfaster than expected.
+Dialogue: 0,0:15:44.55,0:15:48.18,Default,,0,0,0,,We probably can't make it around\Nthe Cape of Good Hope to India.
+Dialogue: 0,0:15:49.68,0:15:50.80,Default,,0,0,0,,Don't mind it.
+Dialogue: 0,0:15:50.80,0:15:55.00,Default,,0,0,0,,If science could solve everything\Nin one go, that'd be weird.
+Dialogue: 0,0:15:55.83,0:15:57.27,Default,,0,0,0,,Then let's just make more fuel.
+Dialogue: 0,0:15:57.27,0:15:58.90,Default,,0,0,0,,We can make gas fuel from food scraps.
+Dialogue: 0,0:15:59.29,0:16:00.61,Default,,0,0,0,,Right.
+Dialogue: 0,0:16:00.61,0:16:03.44,Default,,0,0,0,,That's why we installed\Nthe equipment on the ship.
+Dialogue: 0,0:16:04.48,0:16:09.11,Default,,0,0,0,,But until we've produced enough\Nadditional fuel, we'll have to stay here
+Dialogue: 0,0:16:09.62,0:16:11.99,Default,,0,0,0,,for months, maybe even a year.
+Dialogue: 0,0:16:15.29,0:16:16.50,Default,,0,0,0,,Look here!
+Dialogue: 0,0:16:16.50,0:16:18.75,Default,,0,0,0,,Aren't the seas here connected?!
+Dialogue: 0,0:16:19.25,0:16:22.38,Default,,0,0,0,,If we just cut through\Nthis narrow strip of land...
+Dialogue: 0,0:16:22.83,0:16:27.00,Default,,0,0,0,,That would make a super sketchy shortcut!
+Dialogue: 0,0:16:27.93,0:16:30.39,Default,,0,0,0,,That's the Suez Canal.
+Dialogue: 0,0:16:30.39,0:16:35.06,Default,,0,0,0,,A man-made waterway shortcut\Nconnecting the seas.
+Dialogue: 0,0:16:35.06,0:16:38.69,Default,,0,0,0,,Hey, isn't there something similar before?
+Dialogue: 0,0:16:38.69,0:16:40.10,Default,,0,0,0,,Something called Banana?
+Dialogue: 0,0:16:40.10,0:16:42.11,Default,,0,0,0,,It was the Panama Canal.
+Dialogue: 0,0:16:42.11,0:16:47.19,Default,,0,0,0,,Because it's been neglected for 3,700 years,\Nit's almost completely silted up.
+Dialogue: 0,0:16:47.95,0:16:50.86,Default,,0,0,0,,I wonder how the Suez Canal is now.
+Dialogue: 0,0:16:51.28,0:16:54.45,Default,,0,0,0,,The sea levels at both ends are similar,
+Dialogue: 0,0:16:54.45,0:16:57.33,Default,,0,0,0,,so our chances of passing might\Nbe higher than Panama Canal's.
+Dialogue: 0,0:16:58.41,0:17:00.96,Default,,0,0,0,,Then let's break through\Nthat Su-whatever waterway!
+Dialogue: 0,0:17:00.96,0:17:03.71,Default,,0,0,0,,So we could save a whole year!
+Dialogue: 0,0:17:03.71,0:17:06.59,Default,,0,0,0,,There she is!\NKohaku loves the direct approach.
+Dialogue: 0,0:17:06.59,0:17:10.18,Default,,0,0,0,,We gave up on the Panama Canal last time,
+Dialogue: 0,0:17:10.88,0:17:14.60,Default,,0,0,0,,so let's redeem ourselves with this canal.
+Dialogue: 0,0:17:15.68,0:17:17.60,Default,,0,0,0,,I don't want to wait either.
+Dialogue: 0,0:17:17.60,0:17:19.77,Default,,0,0,0,,I strongly agree with this plan.
+Dialogue: 0,0:17:20.27,0:17:22.94,Default,,0,0,0,,But as the leader, I can't approve.
+Dialogue: 0,0:17:23.52,0:17:28.57,Default,,0,0,0,,Without charts, it's like sailing blind into\Na waterway that might be blocked.
+Dialogue: 0,0:17:28.57,0:17:31.95,Default,,0,0,0,,If it's a dead end,\Neven turning back could be a problem.
+Dialogue: 0,0:17:31.95,0:17:33.12,Default,,0,0,0,,Am I wrong?
+Dialogue: 0,0:17:33.57,0:17:36.83,Default,,0,0,0,,It would be great\Nif we could check beforehand.
+Dialogue: 0,0:17:36.83,0:17:40.29,Default,,0,0,0,,Well, Chelsea is the world's\Nnumber one geographer.
+Dialogue: 0,0:17:40.29,0:17:42.21,Default,,0,0,0,,You're making me blush.
+Dialogue: 0,0:17:43.17,0:17:48.26,Default,,0,0,0,,Then let Chelsea look from super far away\Nwith the super sketchy telescope.
+Dialogue: 0,0:18:21.12,0:18:23.08,Default,,0,0,0,,Perfect!
+Dialogue: 0,0:18:23.62,0:18:27.46,Default,,0,0,0,,I can easily draw a chart\Nof the Suez Canal as it is now.
+Dialogue: 0,0:18:27.46,0:18:28.38,Default,,0,0,0,,Easy peasy.
+Dialogue: 0,0:18:29.84,0:18:31.34,Default,,0,0,0,,How does it look?
+Dialogue: 0,0:18:31.34,0:18:35.26,Default,,0,0,0,,Can we get through\Nthat Su-whatever waterway?
+Dialogue: 0,0:18:37.53,0:18:39.68,Default,,0,0,0,,Let me draw...
+Dialogue: 0,0:18:42.64,0:18:45.19,Default,,0,0,0,,Okay, confirmed.\NIt's blocked.
+Dialogue: 0,0:18:46.31,0:18:49.44,Default,,0,0,0,,We are really unlucky.
+Dialogue: 0,0:18:51.74,0:18:53.45,Default,,0,0,0,,Wait a second, this is interesting...
+Dialogue: 0,0:18:53.95,0:18:57.45,Default,,0,0,0,,The middle part is definitely blocked,
+Dialogue: 0,0:18:58.03,0:19:00.20,Default,,0,0,0,,but the waterway itself\Nis still connected.
+Dialogue: 0,0:19:00.20,0:19:02.79,Default,,0,0,0,,Driftwood formed a dam\Nthat blocks the canal?
+Dialogue: 0,0:19:03.29,0:19:06.76,Default,,0,0,0,,Has the climate changed\Nover these 3,700 years?
+Dialogue: 0,0:19:08.00,0:19:10.95,Default,,0,0,0,,The trees must have grown rapidly\Nin a short period of time.
+Dialogue: 0,0:19:10.95,0:19:13.12,Default,,0,0,0,,That kind of explosive growth\Ncouldn't last long.
+Dialogue: 0,0:19:13.12,0:19:15.51,Default,,0,0,0,,They collapsed\Nand were piled up here by the currents.
+Dialogue: 0,0:19:16.13,0:19:18.49,Default,,0,0,0,,Then let's smash through it!
+Dialogue: 0,0:19:19.05,0:19:21.10,Default,,0,0,0,,It's 20 kilometers away...
+Dialogue: 0,0:19:22.27,0:19:25.31,Default,,0,0,0,,It seems dangerous to destroy it.
+Dialogue: 0,0:19:25.31,0:19:27.10,Default,,0,0,0,,Our only option is to blast it.
+Dialogue: 0,0:19:27.96,0:19:31.69,Default,,0,0,0,,We must secure the waterway first.\NOtherwise, we can't sail into the canal
+Dialogue: 0,0:19:31.69,0:19:34.49,Default,,0,0,0,,since it could be hard to turn back.
+Dialogue: 0,0:19:36.61,0:19:44.37,Default,,0,0,0,,In other words, we need to break the wall\Ninside the canal from 20 kilometers away.
+Dialogue: 0,0:19:44.73,0:19:45.96,Default,,0,0,0,,How is that...
+Dialogue: 0,0:19:45.96,0:19:47.42,Default,,0,0,0,,...even possible?
+Dialogue: 0,0:19:52.63,0:19:56.55,Default,,0,0,0,,You can't be serious...
+Dialogue: 0,0:19:58.89,0:20:04.39,Default,,0,0,0,,The scaled-down rocket model\Nhas been used.
+Dialogue: 0,0:20:04.89,0:20:07.85,Default,,0,0,0,,Science is power.
+Dialogue: 0,0:20:09.15,0:20:13.32,Default,,0,0,0,,Take your rocket and ballistic missile,\Nfor example.
+Dialogue: 0,0:20:13.32,0:20:16.92,Default,,0,0,0,,You know they're essentially\Nthe same thing.
+Dialogue: 0,0:20:19.78,0:20:25.20,Default,,0,0,0,,This is the first model I finally\Ncompleted with Master Xeno.
+Dialogue: 0,0:20:25.87,0:20:27.04,Default,,0,0,0,,Fire!
+Dialogue: 0,0:20:49.52,0:20:51.90,Default,,0,0,0,,Go!
+Dialogue: 0,0:20:56.65,0:20:58.90,Default,,0,0,0,,We'll harness the power of science
+Dialogue: 0,0:20:59.78,0:21:02.66,Default,,0,0,0,,to pave our way to the future.
+Dialogue: 0,0:21:15.34,0:21:16.84,Default,,0,0,0,,Okay!
+Dialogue: 0,0:21:27.77,0:21:31.81,Default,,0,0,0,,Clear! The Suez Canal is breached!
+Dialogue: 0,0:21:32.44,0:21:33.36,Default,,0,0,0,,Oh, crap!
+Dialogue: 0,0:21:33.36,0:21:35.82,Default,,0,0,0,,This is a super shortcut!
+Dialogue: 0,0:21:37.65,0:21:40.28,Default,,0,0,0,,Now we can head straight to India.
+Dialogue: 0,0:21:40.75,0:21:45.24,Default,,0,0,0,,What are we going to India to get this time?
+Dialogue: 0,0:21:46.33,0:21:48.33,Default,,0,0,0,,Kohaku, you've asked\Nan excellent question.
+Dialogue: 0,0:21:48.87,0:21:53.71,Default,,0,0,0,,This rocket missile, combined\Nwith India's mathematical prowess...
+Dialogue: 0,0:21:53.71,0:21:58.63,Default,,0,0,0,,...will finally let us storm\NWhy-Man's stronghold.
+Dialogue: 0,0:22:01.01,0:22:05.22,Default,,0,0,0,,We are going to acquire the essential\Npersonnel needed for the spaceship,
+Dialogue: 0,0:22:05.22,0:22:07.43,Default,,0,0,0,,the final piece of the puzzle.
+Dialogue: 0,0:22:08.01,0:22:10.06,Default,,0,0,0,,Humanity's strongest...
+Dialogue: 0,0:22:10.98,0:22:13.40,Default,,0,0,0,,...mathematical genius!

@@ -1,0 +1,425 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:23.37,0:00:26.88,5-normal,,0,0,0,,{\pos(260,750)\bord3\fs80\b1\c&H030008&\3c&HE1E1E1&\fad(210,480)}Otoya
+Dialogue: 0,0:00:23.37,0:00:26.88,5-normal,,0,0,0,,{\pos(1608,784)\bord3\fs80\b1\c&H030008&\3c&HE1E1E1&\fad(210,480)}Nanoka Kiba
+Dialogue: 0,0:00:40.22,0:00:42.68,5-normal,,0,0,0,,{\bord3\fs80\b1\c&H030008&\3c&HE1E1E1&\fad(210,0)\pos(613.333,785)}Hyakka
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(296,27)\fs80\b1\bord4\c&HECFBFC&\3c&H1F2426&\fad(900,1020)}Wood
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(296,245)\fs80\b1\bord4\c&HECFBFC&\3c&H1A2122&\fad(900,1020)}Fire
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(296,457)\fs80\b1\bord4\c&HECFBFC&\3c&H1E2424&\fad(900,1020)}Earth
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(296,671)\fs80\b1\bord4\c&HECFBFC&\3c&H0F1112&\fad(900,1020)}Metal
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(296,888)\fs80\b1\bord4\c&HECFBFC&\3c&H0F1112&\fad(900,1020)}Water
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(659,27)\fs80\b1\bord4\c&H2E3438&\3c&HDBE8EB&\fad(510,1020)}Scaled
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(659,252)\fs80\b1\bord4\c&H171D24&\3c&HCEE5EA&\fad(510,1020)}Feathered
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(659,458)\fs80\b1\bord4\c&H0A1217&\3c&HC8E7EA&\fad(510,1020)}Naked
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(659,673)\fs80\b1\bord4\c&H1A272A&\3c&HCBE9EC&\fad(510,1020)}Furred
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(659,884)\fs80\b1\bord4\c&H172D32&\3c&HCFE9ED&\fad(510,1020)}Shelled
+Dialogue: 0,0:01:00.58,0:01:04.54,5-normal,,0,0,0,,{\pos(792,40)\fs80\b1\bord4\c&H24282F&\3c&HF0F9F8&\fad(1023,977)}Wood
+Dialogue: 0,0:01:00.58,0:01:04.54,5-normal,,0,0,0,,{\pos(1176,327)\fs80\b1\bord4\c&H24282F&\3c&HF0F9F8&\fad(1023,977)}Fire
+Dialogue: 0,0:01:00.58,0:01:04.54,5-normal,,0,0,0,,{\pos(1050,790)\fs80\b1\bord4\c&H24282F&\3c&HF0F9F8&\fad(1023,977)}Earth
+Dialogue: 0,0:01:00.58,0:01:04.54,5-normal,,0,0,0,,{\pos(550,775)\fs80\b1\bord4\c&H2E2C2B&\3c&HF0F9F8&\fad(1023,977)}Metal
+Dialogue: 0,0:01:00.58,0:01:04.54,5-normal,,0,0,0,,{\pos(398,318)\fs80\b1\bord4\c&H2F2F2D&\3c&HF0F9F8&\fad(1023,977)}Water
+Dialogue: 0,0:01:00.58,0:01:04.54,5-normal,,0,0,0,,{\pos(729,572)\fs70\b1\bord4\c&H24282F&\3c&HF0F9F8&\fad(1023,977)}Overcomes
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(1058,43)\fs80\b1\bord0\c&H1A2123&\fad(510,1020)}Fish, Reptiles
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(1093,264)\fs80\b1\bord0\c&H1A2123&\fad(510,1020)}Birds, Flying Insects
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(940,481)\fs80\b1\bord0\c&H1A2123&\fad(510,1020)}Humans
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(902,692)\fs80\b1\bord0\c&H1A2123&\fad(510,1020)}Beasts
+Dialogue: 0,0:00:57.32,0:01:01.58,5-normal,,0,0,0,,{\pos(1204,905)\fs80\b1\bord0\c&H1A2123&\fad(510,1020)}Turtles, Crustaceans, Mollusks
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(994,70)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Rat
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(1140,108)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Ox
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(1240,206)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Tiger
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(1275,359)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Rabbit
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(1242,488)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Dragon
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(1129,601)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Snake
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(993,636)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Horse
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(850,600)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Goat
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(740,488)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Monkey
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(702,355)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Rooster
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(740,214)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Dog
+Dialogue: 0,0:08:01.71,0:08:07.80,5-normal,,0,0,0,,{\pos(846,95)\fs70\b1\bord4\c&H00256B&\3c&H6EE4F2&}Pig
+Dialogue: 0,0:02:43.01,0:02:47.02,5-normal,,0,0,0,,{\pos(990,105)\fad(1235,0)\fs100\blur0\bord0\shad0\c&HF1EEEE&\3c&HFFFFFF&\b1}Maogui
+Dialogue: 0,0:02:47.27,0:02:50.77,5-normal,,0,0,0,,{\pos(985,725)\bord3\fs80\b1\c&H030008&\3c&HDFDFDF&\fad(210,480)}Mao
+Dialogue: 0,0:03:45.07,0:03:48.33,5-normal,,0,0,0,,{\fs80\bord2.5\b1\c&H3D43F2&\3c&H1C2581&\pos(435,65)\frz26.71}Efficient
+Dialogue: 0,0:03:51.83,0:03:52.96,5-normal,,0,0,0,,{\frz0\fs80\bord2.5\b1\c&H4E2FEF&\3c&H381D70&\pos(1463.4,114.2)}Efficient
+Dialogue: 0,0:04:01.80,0:04:03.80,5-normal,,0,0,0,,{\frz0\fs80\bord2.5\b1\c&H5026E8&\3c&H381D70&\pos(1457,467.8)}Efficient
+Dialogue: 0,0:06:54.01,0:06:56.10,5-normal,,0,0,0,,{\pos(391,784)\bord3\fs80\b1\c&H030008&\3c&HFCFCFC&\fad(210,0)}Shiraha
+Dialogue: 0,0:07:04.90,0:07:08.40,5-normal,,0,0,0,,{\pos(960,760)\bord3\fs80\b1\c&H030008&\3c&HDFDFDF&\fad(210,480)}Yui Nakagawa
+Dialogue: 0,0:07:08.74,0:07:09.87,5-normal,,0,0,0,,{\pos(1469,358)\fs100\b1\bord4\c&HFBEF70&\3c&H392F3D&\fad(400,0)}Staring
+Dialogue: 0,0:07:10.40,0:07:13.37,5-normal,,0,0,0,,{\pos(341,122)\fs85\b1\bord3\c&H3B3C4E&\3c&HF3F9FD&\fad(1572,1)}You can depend on me,\Nyou know
+Dialogue: 0,0:07:13.91,0:07:16.29,5-normal,,0,0,0,,{\pos(1435,70)\fs95\b1\bord0\c&H282A3F&\fad(800,0)}Okay...
+Dialogue: 0,0:07:25.29,0:07:26.43,5-normal,,0,0,0,,{\frz18.67\fs70\b1\bord0\c&H847874&\pos(575.714,337.143)}Roots of Onmyodo
+Dialogue: 0,0:07:25.29,0:07:26.42,5-normal,,0,0,0,,{\fs85\b1\bord0\c&H847874&\pos(194.143,509.571)\frz20.13}Onmyodo
+Dialogue: 0,0:07:29.80,0:07:36.43,5-normal,,0,0,0,,{\pos(307,80)\fs70\b1\bord0\c&HDBE1E5&}Mutual\NSupport
+Dialogue: 0,0:07:29.80,0:07:36.43,5-normal,,0,0,0,,{\pos(307,505)\fs70\b1\bord0\c&HDBE1E5&}Mutual\NOvercoming
+Dialogue: 0,0:07:29.80,0:07:36.43,5-normal,,0,0,0,,{\pos(1587,125)\fs80\b1\bord0\c&HDBE1E5&}Five Elements Theory
+Dialogue: 0,0:07:29.80,0:07:36.43,5-normal,,0,0,0,,{\pos(948,97)\fs80\b1\bord0\c&HEDF3F5&}Wood
+Dialogue: 0,0:07:29.80,0:07:36.43,5-normal,,0,0,0,,{\pos(1463,465)\fs80\b1\bord0\c&HEDF3F5&}Fire
+Dialogue: 0,0:07:29.80,0:07:36.43,5-normal,,0,0,0,,{\pos(1375,802)\fs80\b1\bord0\c&HEDF3F5&}Earth
+Dialogue: 0,0:07:29.80,0:07:36.43,5-normal,,0,0,0,,{\pos(527,783)\fs80\b1\bord0\c&HEDF3F5&}Metal
+Dialogue: 0,0:07:29.80,0:07:36.43,5-normal,,0,0,0,,{\pos(553,323)\fs80\b1\bord0\c&HEDF3F5&}Water
+Dialogue: 0,0:10:24.27,0:10:27.02,5-normal,,0,0,0,,{\pos(892,725)\bord3\fs80\b1\c&H030008&\3c&HECECEC&\fad(210,480)}Haimaru
+Dialogue: 0,0:10:29.14,0:10:32.61,5-normal,,0,0,0,,{\pos(401,800)\bord3\fs80\b1\c&H030008&\3c&HECECEC&\fad(210,480)}Master of the Goko Clan
+Dialogue: 0,0:10:29.14,0:10:32.61,5-normal,,0,0,0,,{\pos(932,800)\bord3\fs80\b1\c&H030008&\3c&HECECEC&\fad(210,480)}Sana
+Dialogue: 0,0:10:36.94,0:10:40.45,5-normal,,0,0,0,,{\pos(1512,669)\bord3\fs80\b1\c&H030008&\3c&HD4D4D4&\fad(210,480)}Hakubi
+Dialogue: 0,0:11:46.01,0:11:49.14,5-normal,,0,0,0,,{\pos(535,741)\frz355.9\fs100\b1\bord0\c&HEDEBF0&}Milk Hall
+Dialogue: 0,0:11:49.18,0:11:52.69,5-normal,,0,0,0,,{\pos(955,771)\bord3\fs80\b1\c&H030008&\3c&HECECEC&\fad(210,480)}Tenko
+Dialogue: 0,0:13:53.72,0:13:57.23,5-normal,,0,0,0,,{\bord3\fs80\b1\c&H030008&\3c&HCECECE&\fad(210,480)\pos(1503.2,759)}Sengoku-Dayu
+Dialogue: 0,0:14:01.23,0:14:04.57,5-normal,,0,0,0,,{\pos(965,762)\bord3\fs80\b1\c&H030008&\3c&HD4D4D4&\fad(210,0)}Daigo
+Dialogue: 0,0:20:43.63,0:20:47.14,5-normal,,0,0,0,,{\pos(963,750)\bord3\fs80\b1\c&H030008&\3c&HD4D4D4&\fad(210,480)}Dr. Domon
+Dialogue: 0,0:25:14.03,0:25:15.53,5-normal,,0,0,0,,{\pos(1020,126)\fs100\b1\bord0}Next Time
+Dialogue: 0,0:00:23.92,0:00:27.17,Default Above,,0,0,0,,Seems a lot happened while I was gone.
+Dialogue: 0,0:00:27.72,0:00:30.56,Default,,0,0,0,,Master Hakubi reversed\NMaster Mao's transformation,
+Dialogue: 0,0:00:30.56,0:00:32.18,Default,,0,0,0,,and we were in grave danger.
+Dialogue: 0,0:00:32.93,0:00:36.18,Default,,0,0,0,,We managed to break the Water seal\Nthat bound Master Hyakka,
+Dialogue: 0,0:00:36.18,0:00:38.94,Default,,0,0,0,,and he was able to drive\NMaster Hakubi away.
+Dialogue: 0,0:00:38.94,0:00:41.60,Default Above,,0,0,0,,Nice job, Hyakka.
+Dialogue: 0,0:00:41.60,0:00:42.69,Default Above,,0,0,0,,Show some more respect!
+Dialogue: 0,0:00:43.77,0:00:48.95,Default,,0,0,0,,So does that mean you broke\Nthe Water seal, Otoya?
+Dialogue: 0,0:00:48.95,0:00:54.22,Default,,0,0,0,,Yes. I'm a shikigami created\Nfrom a human doll.
+Dialogue: 0,0:00:55.49,0:00:58.25,Default,,0,0,0,,Humans belong to the Earth element.
+Dialogue: 0,0:00:58.25,0:01:00.79,Default,,0,0,0,,Earth overcomes Water, so...
+Dialogue: 0,0:01:00.79,0:01:03.84,Default,,0,0,0,,Even though I'm just a shikigami,
+Dialogue: 0,0:01:04.42,0:01:05.92,Default,,0,0,0,,I thought I could do it.
+Dialogue: 0,0:01:05.92,0:01:08.55,Default,,0,0,0,,That's amazing, Otoya!
+Dialogue: 0,0:01:08.55,0:01:12.05,Default,,0,0,0,,Hey! Why don't you praise my skills?!
+Dialogue: 0,0:02:52.69,0:02:54.40,Default,,0,0,0,,What should I do?
+Dialogue: 0,0:02:54.40,0:02:59.70,Default,,0,0,0,,I came to tell him that Byouki\Ncame and talked to me.
+Dialogue: 0,0:03:00.37,0:03:01.70,Default,,0,0,0,,And also...
+Dialogue: 0,0:03:01.70,0:03:06.50,Default,,0,0,0,,To tell him how Lady Sana\Nspewed black curses from her mouth.
+Dialogue: 0,0:03:07.46,0:03:10.13,Default,,0,0,0,,It's kind of hard to even bring it up...
+Dialogue: 0,0:03:10.71,0:03:12.59,Default,,0,0,0,,I feel like I'd be talking badly about her.
+Dialogue: 0,0:03:14.63,0:03:18.14,Default,,0,0,0,,Dr. Mao! Please treat him!
+Dialogue: 0,0:03:18.14,0:03:19.55,Default,,0,0,0,,What's the matter?
+Dialogue: 0,0:03:20.56,0:03:23.27,Default,,0,0,0,,Hey, Mao! You've got an emergency patient!
+Dialogue: 0,0:03:23.27,0:03:25.81,Default,,0,0,0,,Master Hyakka!\NDon't wake him up.
+Dialogue: 0,0:03:28.31,0:03:30.86,Default,,0,0,0,,You have a hairline fracture.
+Dialogue: 0,0:03:30.86,0:03:33.07,Default,,0,0,0,,This is something I can treat by myself.
+Dialogue: 0,0:03:33.07,0:03:34.07,Default,,0,0,0,,There.
+Dialogue: 0,0:03:34.99,0:03:36.13,Default,,0,0,0,,Please take care.
+Dialogue: 0,0:03:37.82,0:03:39.15,Default,,0,0,0,,Are you open?
+Dialogue: 0,0:03:39.15,0:03:41.86,Default,,0,0,0,,Thank goodness!\NYou were closed yesterday.
+Dialogue: 0,0:03:41.86,0:03:44.08,Default,,0,0,0,,I've broken out all over my face.
+Dialogue: 0,0:03:45.08,0:03:47.02,Default,,0,0,0,,I have no appetite.
+Dialogue: 0,0:03:47.02,0:03:48.75,Default,,0,0,0,,I'll give you some medicine.
+Dialogue: 0,0:03:48.75,0:03:49.33,Default,,0,0,0,,Here.
+Dialogue: 0,0:03:49.33,0:03:51.84,Default,,0,0,0,,My neck feels so stiff...
+Dialogue: 0,0:03:51.84,0:03:54.17,Default,,0,0,0,,One here, here and here... And here!
+Dialogue: 0,0:04:01.80,0:04:03.68,Default,,0,0,0,,It's a stye.
+Dialogue: 0,0:04:04.39,0:04:05.57,Default,,0,0,0,,You're good to go.
+Dialogue: 0,0:04:07.19,0:04:08.69,Default,,0,0,0,,Business is booming.
+Dialogue: 0,0:04:08.69,0:04:09.94,Default,,0,0,0,,Let me help, Otoya.
+Dialogue: 0,0:04:09.94,0:04:11.86,Default,,0,0,0,,I appreciate it, Miss Nanoka.
+Dialogue: 0,0:04:11.86,0:04:14.44,Default,,0,0,0,,Can you help that patient\Nwaiting over there?
+Dialogue: 0,0:04:14.44,0:04:17.57,Default,,0,0,0,,I have a splitting headache.
+Dialogue: 0,0:04:17.57,0:04:19.45,Default,,0,0,0,,This is a heck of a way to start!
+Dialogue: 0,0:04:19.45,0:04:21.45,Default,,0,0,0,,I just have to pull it out, right?
+Dialogue: 0,0:04:21.45,0:04:23.33,Default,,0,0,0,,Pardon me.
+Dialogue: 0,0:04:24.11,0:04:25.24,Default,,0,0,0,,It's really stuck!
+Dialogue: 0,0:04:25.24,0:04:27.41,Default,,0,0,0,,- You're hurting me!\N- You suck at this.
+Dialogue: 0,0:04:27.41,0:04:27.98,Default,,0,0,0,,Move.
+Dialogue: 0,0:04:27.98,0:04:28.83,Default,,0,0,0,,Hey!
+Dialogue: 0,0:04:29.33,0:04:30.30,Default,,0,0,0,,Ouch!
+Dialogue: 0,0:04:30.83,0:04:32.46,Default,,0,0,0,,One... Two...
+Dialogue: 0,0:04:33.42,0:04:34.84,Default,,0,0,0,,It's out!
+Dialogue: 0,0:04:37.84,0:04:39.47,Default,,0,0,0,,He dodged it!
+Dialogue: 0,0:04:39.47,0:04:40.94,Default,,0,0,0,,Mao! Are you alright?
+Dialogue: 0,0:04:40.94,0:04:43.10,Default,,0,0,0,,Isn't he awake?
+Dialogue: 0,0:04:43.10,0:04:44.51,Default,,0,0,0,,He's sound asleep.
+Dialogue: 0,0:04:44.51,0:04:45.35,Default,,0,0,0,,No way.
+Dialogue: 0,0:04:45.35,0:04:48.23,Default,,0,0,0,,How long are you gonna\Nkeep sleeping, dammit?!
+Dialogue: 0,0:04:49.44,0:04:50.77,Default,,0,0,0,,Shut up.
+Dialogue: 0,0:04:55.86,0:04:57.28,Default,,0,0,0,,What spell was that?!
+Dialogue: 0,0:04:57.28,0:04:58.95,Default,,0,0,0,,That was probably a barrier.
+Dialogue: 0,0:05:02.45,0:05:04.28,Default,,0,0,0,,He's in a deep sleep.
+Dialogue: 0,0:05:04.28,0:05:05.54,Default,,0,0,0,,You gotta be kidding.
+Dialogue: 0,0:05:06.08,0:05:07.62,Default,,0,0,0,,Is he always like this?
+Dialogue: 0,0:05:07.62,0:05:11.21,Default,,0,0,0,,Well, I've never\Nforced him to wake up.
+Dialogue: 0,0:05:11.92,0:05:13.83,Default,,0,0,0,,He must be exhausted.
+Dialogue: 0,0:05:14.75,0:05:19.52,Default,,0,0,0,,Maybe sleep is the only time\Nwhen he is at peace.
+Dialogue: 0,0:05:19.52,0:05:23.01,Default,,0,0,0,,I feel sorry for him.
+Dialogue: 0,0:05:24.72,0:05:25.72,Default,,0,0,0,,Okay, then!
+Dialogue: 0,0:05:25.72,0:05:27.89,Default,,0,0,0,,Let's keep working!
+Dialogue: 0,0:05:27.89,0:05:29.98,Default,,0,0,0,,We only have a few patients to go!
+Dialogue: 0,0:05:29.98,0:05:31.73,Default,,0,0,0,,Miss Nanoka, you're so kind.
+Dialogue: 0,0:05:31.73,0:05:33.27,Default,,0,0,0,,Damn it...
+Dialogue: 0,0:05:33.73,0:05:35.73,Default,,0,0,0,,Dr. Mao!
+Dialogue: 0,0:05:36.65,0:05:39.65,Default,,0,0,0,,- We shared a hotpot...\N- Then we started getting stomach pains!
+Dialogue: 0,0:05:40.58,0:05:42.15,Default,,0,0,0,,A big group...
+Dialogue: 0,0:05:42.15,0:05:44.78,Default,,0,0,0,,Hey! No puking on the floor!
+Dialogue: 0,0:05:44.78,0:05:46.80,Default,,0,0,0,,Where's the bucket?
+Dialogue: 0,0:05:58.50,0:05:59.67,Default,,0,0,0,,That was a good sleep.
+Dialogue: 0,0:05:59.67,0:06:01.34,Default,,0,0,0,,Oh, good morning.
+Dialogue: 0,0:06:01.88,0:06:02.90,Default,,0,0,0,,Morning.
+Dialogue: 0,0:06:09.97,0:06:11.60,Default,,0,0,0,,Huh?
+Dialogue: 0,0:06:15.73,0:06:20.42,Default,,0,0,0,,I never got the chance to tell\NMao about Lady Sana.
+Dialogue: 0,0:06:20.42,0:06:21.74,Default,,0,0,0,,And...
+Dialogue: 0,0:06:21.74,0:06:27.37,Default,,0,0,0,,Is it true that cats exist outside\Nthe realm of Onmyodo?
+Dialogue: 0,0:06:27.37,0:06:28.95,Default,,0,0,0,,Wait, what're you talking about?
+Dialogue: 0,0:06:28.95,0:06:31.70,Default,,0,0,0,,Yeah. That bastard Hakubi mentioned it.
+Dialogue: 0,0:06:31.70,0:06:35.75,Default,,0,0,0,,He said that cats don't belong\Nto any of the Five Elements.
+Dialogue: 0,0:06:35.75,0:06:38.25,Default,,0,0,0,,In fact, while Master Mao\Nwas transformed,
+Dialogue: 0,0:06:38.25,0:06:41.84,Default,,0,0,0,,Master Hakubi's Onmyo spells\Ndid not affect him.
+Dialogue: 0,0:06:41.84,0:06:44.38,Default,,0,0,0,,Outside the realm of Onmyodo...
+Dialogue: 0,0:06:44.38,0:06:47.80,Default,,0,0,0,,Are cats such special creatures?
+Dialogue: 0,0:06:47.80,0:06:48.85,Default,,0,0,0,,I'll look into it.
+Dialogue: 0,0:06:49.70,0:06:53.46,Default,,0,0,0,,The connection between\NOnmyodo and cats...
+Dialogue: 0,0:06:57.61,0:07:01.12,Default,,0,0,0,,This isn't getting anywhere...
+Dialogue: 0,0:07:01.12,0:07:04.11,Default,,0,0,0,,Nanoka, what've you been\Nlooking at all morning?
+Dialogue: 0,0:07:04.11,0:07:04.86,Default,,0,0,0,,Huh?
+Dialogue: 0,0:07:04.86,0:07:08.76,Default Above,,0,0,0,,Shiraha's been watching you all morning.
+Dialogue: 0,0:07:08.76,0:07:09.87,Default Above,,0,0,0,,Huh?
+Dialogue: 0,0:07:09.87,0:07:13.37,Default,,0,0,0,,You can depend on me, you know.
+Dialogue: 0,0:07:13.92,0:07:14.98,Default,,0,0,0,,Okay...
+Dialogue: 0,0:07:17.52,0:07:18.29,Default,,0,0,0,,To begin with,
+Dialogue: 0,0:07:18.29,0:07:22.55,Default,,0,0,0,,Onmyodo has its roots in ancient\NChinese natural philosophy.
+Dialogue: 0,0:07:22.55,0:07:24.70,Default,,0,0,0,,It's based on the idea that\Neverything exists
+Dialogue: 0,0:07:24.70,0:07:27.80,Default,,0,0,0,,through the harmony\Nof two opposing forces.
+Dialogue: 0,0:07:27.80,0:07:29.14,Default,,0,0,0,,That's the Yin-Yang Philosophy.
+Dialogue: 0,0:07:29.14,0:07:32.82,Default,,0,0,0,,There's also the idea that\Neverything is made up
+Dialogue: 0,0:07:32.82,0:07:35.12,Default,,0,0,0,,of five basic elements\Nthat influence one another.
+Dialogue: 0,0:07:35.12,0:07:36.44,Default,,0,0,0,,The Five Elements Philosophy.
+Dialogue: 0,0:07:36.44,0:07:39.31,Default,,0,0,0,,Onmyodo is a fusion\Nof those two philosophies.
+Dialogue: 0,0:07:39.31,0:07:43.44,Default,,0,0,0,,And cats originally came from Egypt.
+Dialogue: 0,0:07:43.44,0:07:47.25,Default,,0,0,0,,When the Yin-Yang Five Elements Theory\Nwas first developed,
+Dialogue: 0,0:07:47.25,0:07:49.16,Default,,0,0,0,,cats apparently hadn't reached China.
+Dialogue: 0,0:07:49.16,0:07:50.07,Default,,0,0,0,,What?!
+Dialogue: 0,0:07:50.07,0:07:51.53,Default,,0,0,0,,But, uh...
+Dialogue: 0,0:07:51.53,0:07:55.08,Default,,0,0,0,,The Chinese zodiac is part of\Nthe Five Elements Theory, isn't it?
+Dialogue: 0,0:07:55.08,0:07:55.96,Default,,0,0,0,,Yes.
+Dialogue: 0,0:07:55.96,0:08:00.43,Default,,0,0,0,,I always wondered why there isn't\Na cat in the Chinese zodiac.
+Dialogue: 0,0:08:00.43,0:08:01.71,Default,,0,0,0,,So I looked into it...
+Dialogue: 0,0:08:01.71,0:08:04.08,Default,,0,0,0,,Apparently, the cat was tricked by the rat,
+Dialogue: 0,0:08:04.08,0:08:07.80,Default,,0,0,0,,and it missed the day the animals\Nwere chosen for the zodiac.
+Dialogue: 0,0:08:07.80,0:08:10.29,Default,,0,0,0,,That's what I read.
+Dialogue: 0,0:08:10.29,0:08:13.07,Default,,0,0,0,,So that's why there's no cat\Nin the zodiac?
+Dialogue: 0,0:08:14.47,0:08:18.27,Default,,0,0,0,,Well, that story exists only in Japan.
+Dialogue: 0,0:08:18.27,0:08:19.90,Default,,0,0,0,,Maybe it was added later.
+Dialogue: 0,0:08:19.90,0:08:21.81,Default,,0,0,0,,He's got an answer for everything!
+Dialogue: 0,0:08:22.69,0:08:29.53,Default,,0,0,0,,Wait, does that mean that cats were never\Nincorporated into the Onmyodo system?
+Dialogue: 0,0:08:30.02,0:08:34.45,Default,,0,0,0,,Cats didn't arrive in Japan\Nuntil after the Asuka period.
+Dialogue: 0,0:08:34.45,0:08:39.79,Default,,0,0,0,,They came with the introduction of Buddhism\Nto protect the valuable scriptures from rats.
+Dialogue: 0,0:08:40.92,0:08:42.37,Default,,0,0,0,,By the Heian period,
+Dialogue: 0,0:08:42.37,0:08:47.09,Default,,0,0,0,,records show that cats were being kept\Nin the Imperial Court as prized pets.
+Dialogue: 0,0:08:48.84,0:08:53.97,Default,,0,0,0,,So that means the Goko Clan must have\Nbeen a pretty prestigious family.
+Dialogue: 0,0:08:54.70,0:08:56.22,Default,,0,0,0,,Oh, and I found this.
+Dialogue: 0,0:08:56.22,0:08:59.39,Default,,0,0,0,,I don't know if it's related\Nto Onmyodo, but...
+Dialogue: 0,0:08:59.39,0:09:04.98,Default,,0,0,0,,Back during the Sui dynasty, when Japan\Nwas sending envoys to China,
+Dialogue: 0,0:09:04.98,0:09:06.98,Default,,0,0,0,,Maogui was very popular over there.
+Dialogue: 0,0:09:06.98,0:09:11.24,Default,,0,0,0,,It was a curse used to control cat kodoku.
+Dialogue: 0,0:09:13.20,0:09:16.74,Default,,0,0,0,,What does Maogui\Ntranslate to in Japanese?
+Dialogue: 0,0:09:16.74,0:09:19.75,Default,,0,0,0,,Cat Demon or 'Byouki.'
+Dialogue: 0,0:09:19.75,0:09:21.87,Default,,0,0,0,,It's on the internet?!
+Dialogue: 0,0:09:22.46,0:09:26.21,Default,,0,0,0,,"A Byouki possesses people,\Ndevours their internal organs,
+Dialogue: 0,0:09:26.21,0:09:28.88,Default,,0,0,0,,and steals the wealth\Nof those it kills."
+Dialogue: 0,0:09:28.88,0:09:31.18,Default,,0,0,0,,"As a result, its master\Ngradually becomes wealthy."
+Dialogue: 0,0:09:31.93,0:09:34.18,Default,,0,0,0,,It's a type of kodoku, similar to Enmi.
+Dialogue: 0,0:09:34.68,0:09:38.35,Default,,0,0,0,,The Sui emperor banned\Nthe use of Maogui.
+Dialogue: 0,0:09:38.35,0:09:43.31,Default,,0,0,0,,Clans that were found to be using Maogui\Nwere imprisoned for four generations.
+Dialogue: 0,0:09:43.31,0:09:46.93,Default,,0,0,0,,Even so, people never stopped using them.
+Dialogue: 0,0:09:46.93,0:09:49.82,Default,,0,0,0,,If that's the case,
+Dialogue: 0,0:09:49.82,0:09:52.72,Default,,0,0,0,,then Byouki was a perfect fit\Nfor the Goko Clan,
+Dialogue: 0,0:09:52.72,0:09:55.70,Default,,0,0,0,,since they were the guardians of\Nthe secret arts of Jugondo.
+Dialogue: 0,0:09:55.70,0:10:01.89,Default,,0,0,0,,But the Goko Clan came to an end\Nbecause they couldn't control Byouki?
+Dialogue: 0,0:10:04.63,0:10:07.09,Default,,0,0,0,,There were onmyoji who disliked cats.
+Dialogue: 0,0:10:07.09,0:10:11.22,Default,,0,0,0,,The more traditional clans\Ntended to avoid them.
+Dialogue: 0,0:10:11.22,0:10:14.59,Default,,0,0,0,,But that man Hakubi...
+Dialogue: 0,0:10:14.59,0:10:18.22,Default,,0,0,0,,For all appearances,\Nhe was actually quite idealistic.
+Dialogue: 0,0:10:18.22,0:10:24.23,Default,,0,0,0,,Master had told me that Maogui\Nhad existed since ancient times.
+Dialogue: 0,0:10:25.02,0:10:27.02,Default Above,,0,0,0,,He never told me the reason
+Dialogue: 0,0:10:27.02,0:10:28.99,Default Above,,0,0,0,,why the cat Haimaru was brought
+Dialogue: 0,0:10:28.99,0:10:31.50,Default Above,,0,0,0,,into the compound,
+Dialogue: 0,0:10:31.50,0:10:32.99,Default Above,,0,0,0,,but I suspected he ultimately
+Dialogue: 0,0:10:32.99,0:10:36.49,Default Above,,0,0,0,,intended to control Haimaru as a Byouki.
+Dialogue: 0,0:10:36.49,0:10:41.16,Default Above,,0,0,0,,Apparently, Master Hakubi\Ncame to the same conclusion.
+Dialogue: 0,0:10:41.16,0:10:42.62,Default,,0,0,0,,Yes.
+Dialogue: 0,0:10:42.62,0:10:45.50,Default,,0,0,0,,But what has always bothered me is...
+Dialogue: 0,0:10:46.25,0:10:50.13,Default,,0,0,0,,When did Haimaru become a Byouki?
+Dialogue: 0,0:10:50.13,0:10:55.13,Default,,0,0,0,,But didn't you already tell me?
+Dialogue: 0,0:10:55.13,0:10:58.39,Default,,0,0,0,,That Mokuzu, one of the servants\Nat the compound,
+Dialogue: 0,0:10:58.39,0:11:02.02,Default,,0,0,0,,threw Haimaru into the kodoku pit.
+Dialogue: 0,0:11:02.54,0:11:07.36,Default,,0,0,0,,That's what Mokuzu said,\Nand that's likely what he believed.
+Dialogue: 0,0:11:07.36,0:11:09.77,Default,,0,0,0,,But no matter how I look at it,\Nit doesn't add up.
+Dialogue: 0,0:11:11.49,0:11:15.15,Default,,0,0,0,,Haimaru wouldn't let anyone but\NLady Sana and me even get near him,
+Dialogue: 0,0:11:15.15,0:11:18.78,Default,,0,0,0,,yet he never tried to escape\Nwhen Mokuzu took him away.
+Dialogue: 0,0:11:19.28,0:11:24.16,Default,,0,0,0,,And then he killed and devoured wild\Ndogs and boar inside the kodoku pit.
+Dialogue: 0,0:11:24.83,0:11:28.21,Default,,0,0,0,,Is an ordinary cat capable of such things?
+Dialogue: 0,0:11:28.72,0:11:31.46,Default,,0,0,0,,So you mean...
+Dialogue: 0,0:11:32.34,0:11:36.97,Default,,0,0,0,,Haimaru may have already been\Na Byouki long before then.
+Dialogue: 0,0:11:36.97,0:11:38.97,Default,,0,0,0,,That's what I believe.
+Dialogue: 0,0:11:46.69,0:11:49.15,Default Above,,0,0,0,,A well-respected doctor?
+Dialogue: 0,0:11:49.15,0:11:53.40,Default Above,,0,0,0,,Yes. At first everyone was delighted.
+Dialogue: 0,0:11:53.40,0:11:57.28,Default,,0,0,0,,They said he'd treat even\Nthe most serious injuries for free.
+Dialogue: 0,0:11:57.28,0:11:58.41,Default,,0,0,0,,Like Mao?
+Dialogue: 0,0:11:58.41,0:12:00.91,Default,,0,0,0,,Please continue, Tenko.
+Dialogue: 0,0:12:02.03,0:12:06.93,Default,,0,0,0,,The people whose wounds had healed\Nwent missing several months later.
+Dialogue: 0,0:12:06.93,0:12:10.58,Default,,0,0,0,,Most of them were men\Nin the prime of their lives,
+Dialogue: 0,0:12:10.58,0:12:13.92,Default,,0,0,0,,so some thought they had\Nsimply chosen to disappear.
+Dialogue: 0,0:12:14.42,0:12:19.18,Default,,0,0,0,,But the other day, a person who had\Nbeen treated by that doctor...
+Dialogue: 0,0:12:22.26,0:12:27.81,Default,,0,0,0,,That's the man who was pinned under\Nlumber and almost lost his arm.
+Dialogue: 0,0:12:27.81,0:12:32.82,Default,,0,0,0,,It hasn't even been ten days,\Nbut he's already up and about.
+Dialogue: 0,0:12:36.59,0:12:38.45,Default,,0,0,0,,He suddenly collapsed.
+Dialogue: 0,0:12:38.45,0:12:44.24,Default,,0,0,0,,And all that was left were his clothes\Nand tools, and a pile of dirt.
+Dialogue: 0,0:12:44.24,0:12:48.39,Default,,0,0,0,,What?! You mean\Nhis body turned into dirt?
+Dialogue: 0,0:12:51.96,0:12:54.21,Default,,0,0,0,,If you're looking for Dr. Domon, he moved.
+Dialogue: 0,0:12:54.21,0:12:56.21,Default,,0,0,0,,This morning, without notice.
+Dialogue: 0,0:12:56.21,0:13:00.05,Default,,0,0,0,,Do you know what treatment\Nhe used on his patients?
+Dialogue: 0,0:13:00.05,0:13:03.47,Default,,0,0,0,,Yes. It was some kind of poultice.
+Dialogue: 0,0:13:03.47,0:13:06.27,Default,,0,0,0,,He was always grinding something up.
+Dialogue: 0,0:13:06.27,0:13:08.89,Default,,0,0,0,,Whenever someone with\Nan injury was brought in,
+Dialogue: 0,0:13:08.89,0:13:11.57,Default,,0,0,0,,he'd pack the wound\Nwith the medicine.
+Dialogue: 0,0:13:11.57,0:13:15.27,Default,,0,0,0,,A few days later, the wound\Nwould be completely healed.
+Dialogue: 0,0:13:15.27,0:13:18.03,Default,,0,0,0,,It was like magic.
+Dialogue: 0,0:13:18.03,0:13:22.50,Default,,0,0,0,,Was that medicine\Nmade of dirt by any chance?
+Dialogue: 0,0:13:23.78,0:13:25.03,Default,,0,0,0,,Dirt?
+Dialogue: 0,0:13:32.42,0:13:36.92,Default,,0,0,0,,This guy hated Sengoku-Dayu so much\Nthat he tried to curse him to death.
+Dialogue: 0,0:13:36.92,0:13:38.17,Default,,0,0,0,,There!
+Dialogue: 0,0:13:38.67,0:13:41.18,Default,,0,0,0,,So he summoned a demon god...
+Dialogue: 0,0:13:41.76,0:13:45.41,Default,,0,0,0,,But the poor guy got\Nripped apart instead.
+Dialogue: 0,0:13:53.69,0:13:55.69,Default Above,,0,0,0,,You're back.
+Dialogue: 0,0:13:55.69,0:13:59.19,Default Above,,0,0,0,,You disposed of the body as I instructed?
+Dialogue: 0,0:13:59.19,0:14:01.78,Default Above,,0,0,0,,Yes, Master Sengoku-Dayu.
+Dialogue: 0,0:14:02.29,0:14:04.57,Default Above,,0,0,0,,Mao! You're so big now!
+Dialogue: 0,0:14:05.24,0:14:07.95,Default,,0,0,0,,Daigo...
+Dialogue: 0,0:14:09.12,0:14:12.58,Default,,0,0,0,,I lived at a home for foundlings.
+Dialogue: 0,0:14:13.21,0:14:16.46,Default,,0,0,0,,Just as the name suggests, it was\Na home for abandoned children.
+Dialogue: 0,0:14:16.96,0:14:19.51,Default,,0,0,0,,Children who had been kidnapped,
+Dialogue: 0,0:14:19.51,0:14:24.47,Default,,0,0,0,,sold to traffickers,\Nor orphaned lived there as well.
+Dialogue: 0,0:14:24.47,0:14:26.93,Default,,0,0,0,,A home for foundlings?
+Dialogue: 0,0:14:29.47,0:14:34.10,Default,,0,0,0,,I lived there from\Nas early as I can remember.
+Dialogue: 0,0:14:34.10,0:14:38.23,Default,,0,0,0,,So to be honest, I don't even know\Nwho I am or where I came from.
+Dialogue: 0,0:14:38.23,0:14:42.24,Default,,0,0,0,,Uh... I don't even know what to say.
+Dialogue: 0,0:14:44.20,0:14:47.74,Default,,0,0,0,,When we were six or seven years old,\Nwe were taken out
+Dialogue: 0,0:14:47.74,0:14:50.41,Default,,0,0,0,,to an open field\Nin the middle of the night.
+Dialogue: 0,0:14:52.91,0:14:55.37,Default,,0,0,0,,We were asked,\N"Can you see them or not?"
+Dialogue: 0,0:15:13.89,0:15:15.27,Default,,0,0,0,,I can see them.
+Dialogue: 0,0:15:19.52,0:15:20.65,Default,,0,0,0,,Starting the next day,
+Dialogue: 0,0:15:20.65,0:15:25.78,Default,,0,0,0,,I was given slightly nicer clothes\Nand a little bit more to eat.
+Dialogue: 0,0:15:26.29,0:15:30.20,Default,,0,0,0,,Those who answered that they couldn't see\Nanything were sold off somewhere.
+Dialogue: 0,0:15:31.62,0:15:34.37,Default,,0,0,0,,The master of the house, Sengoku-Dayu,
+Dialogue: 0,0:15:34.37,0:15:36.54,Default,,0,0,0,,knew all sorts of mysterious spells.
+Dialogue: 0,0:15:36.54,0:15:41.92,Default,,0,0,0,,Every day, he taught me how to write\Ncursed talismans and form hand seals.
+Dialogue: 0,0:15:42.63,0:15:46.55,Default,,0,0,0,,Daigo had been training\Nfor several years before me.
+Dialogue: 0,0:15:50.26,0:15:51.60,Default,,0,0,0,,Watch me.
+Dialogue: 0,0:16:00.23,0:16:01.38,Default,,0,0,0,,Hey, Mao.
+Dialogue: 0,0:16:02.67,0:16:04.48,Default,,0,0,0,,Ever hear of the Goko Clan?
+Dialogue: 0,0:16:05.28,0:16:06.24,Default,,0,0,0,,No.
+Dialogue: 0,0:16:06.90,0:16:09.46,Default,,0,0,0,,They say if you're chosen\Nto join the Goko Clan,
+Dialogue: 0,0:16:09.46,0:16:12.87,Default,,0,0,0,,they'll teach you\Neven more amazing spells.
+Dialogue: 0,0:16:12.87,0:16:15.95,Default,,0,0,0,,Then I'll get to help shape the world\Nfrom behind the scenes.
+Dialogue: 0,0:16:15.95,0:16:21.13,Default,,0,0,0,,It's a magnificent compound and I'll live\Na life far better than I can here.
+Dialogue: 0,0:16:22.13,0:16:24.50,Default,,0,0,0,,It'll be like paradise.
+Dialogue: 0,0:16:26.72,0:16:28.76,Default,,0,0,0,,I'll train as hard as I can.
+Dialogue: 0,0:16:28.76,0:16:30.94,Default,,0,0,0,,One day, I'll make it into the Goko Clan.
+Dialogue: 0,0:16:32.39,0:16:34.22,Default,,0,0,0,,True to his word,
+Dialogue: 0,0:16:34.22,0:16:38.08,Default,,0,0,0,,some years later, Daigo was chosen\Nto join the Goko Clan.
+Dialogue: 0,0:16:41.52,0:16:44.61,Default,,0,0,0,,So the home for foundlings\Nwhere you were raised
+Dialogue: 0,0:16:44.61,0:16:46.53,Default,,0,0,0,,was basically a farm team\Nfor the Goko Clan?
+Dialogue: 0,0:16:47.38,0:16:49.03,Default,,0,0,0,,Far... What?
+Dialogue: 0,0:16:49.03,0:16:51.82,Default,,0,0,0,,Oh, sorry. I mean like the minors.
+Dialogue: 0,0:16:52.45,0:16:53.28,Default,,0,0,0,,Right.
+Dialogue: 0,0:16:53.76,0:16:56.54,Default,,0,0,0,,He didn't get it,\Nbut he just went along with it.
+Dialogue: 0,0:16:57.25,0:17:00.83,Default,,0,0,0,,Then, a few years later,\Nafter he had undergone training,
+Dialogue: 0,0:17:00.83,0:17:02.79,Default,,0,0,0,,Daigo returned for me.
+Dialogue: 0,0:17:03.46,0:17:06.98,Default,,0,0,0,,I told the Master about you.
+Dialogue: 0,0:17:06.98,0:17:08.38,Default,,0,0,0,,He said...
+Dialogue: 0,0:17:08.38,0:17:12.76,Default,,0,0,0,,Yes, I remember that boy.
+Dialogue: 0,0:17:12.76,0:17:16.27,Default,,0,0,0,,Several years ago,\Nduring the White Bone Cave ritual...
+Dialogue: 0,0:17:16.27,0:17:20.58,Default,,0,0,0,,He was the boy who made it out \Nof the natural maze with ease.
+Dialogue: 0,0:17:21.58,0:17:23.15,Default,,0,0,0,,Ah, it's you.
+Dialogue: 0,0:17:23.15,0:17:25.86,Default,,0,0,0,,The boy from the home for foundlings.
+Dialogue: 0,0:17:28.40,0:17:29.57,Default,,0,0,0,,Daigo.
+Dialogue: 0,0:17:30.11,0:17:34.12,Default,,0,0,0,,Who's that? Is he new?
+Dialogue: 0,0:17:34.12,0:17:36.16,Default,,0,0,0,,Yes, Lady Sana.
+Dialogue: 0,0:17:36.16,0:17:38.32,Default,,0,0,0,,He's like a little brother to me.
+Dialogue: 0,0:17:48.88,0:17:50.13,Default,,0,0,0,,Oh, my.
+Dialogue: 0,0:17:50.13,0:17:55.89,Default,,0,0,0,,What? Haimaru has never\Nbeen that friendly with me.
+Dialogue: 0,0:17:57.89,0:17:59.42,Default,,0,0,0,,Surprised?
+Dialogue: 0,0:18:00.52,0:18:02.89,Default,,0,0,0,,This creature is called a cat.
+Dialogue: 0,0:18:02.89,0:18:06.11,Default,,0,0,0,,I've never seen one before.
+Dialogue: 0,0:18:06.11,0:18:09.90,Default,,0,0,0,,I was assigned to serve\Nas Master's attendant.
+Dialogue: 0,0:18:10.65,0:18:13.78,Default,,0,0,0,,I accompanied Master\Nas he traveled between
+Dialogue: 0,0:18:14.30,0:18:16.66,Default,,0,0,0,,the training grounds for\Neach of the Five Elements.
+Dialogue: 0,0:18:18.29,0:18:21.66,Default,,0,0,0,,I watched the sorcerers train,\Nincluding Daigo and the Earth sorcerers.
+Dialogue: 0,0:18:21.66,0:18:25.17,Default,,0,0,0,,Who'll test their skills\Nagainst my shikigami?
+Dialogue: 0,0:18:26.00,0:18:27.01,Default,,0,0,0,,I will.
+Dialogue: 0,0:18:27.67,0:18:29.73,Default,,0,0,0,,You're out of your league, Daigo.
+Dialogue: 0,0:18:29.73,0:18:32.38,Default,,0,0,0,,You're a nobody from\Nthe home for foundlings!
+Dialogue: 0,0:18:59.74,0:19:01.81,Default,,0,0,0,,D-Damn you!
+Dialogue: 0,0:19:04.33,0:19:06.63,Default,,0,0,0,,It isn't just the strength\Nof his elemental energy.
+Dialogue: 0,0:19:06.63,0:19:10.25,Default,,0,0,0,,Daigo has cultivated\Ntruly exceptional Earth energy.
+Dialogue: 0,0:19:10.25,0:19:12.21,Default,,0,0,0,,You should all learn from his example.
+Dialogue: 0,0:19:12.21,0:19:13.46,Default,,0,0,0,,Yes, Master!
+Dialogue: 0,0:19:19.01,0:19:20.21,Default,,0,0,0,,Daigo...
+Dialogue: 0,0:19:21.60,0:19:24.88,Default,,0,0,0,,Daigo should have been living his dream.
+Dialogue: 0,0:19:25.56,0:19:28.62,Default,,0,0,0,,He'd been recognized for his talent\Nby the Goko Clan he'd long admired.
+Dialogue: 0,0:19:29.15,0:19:30.30,Default,,0,0,0,,And yet...
+Dialogue: 0,0:19:36.78,0:19:41.95,Default,,0,0,0,,Are you saying that Daigo\Nmight be Dr. Domon?
+Dialogue: 0,0:19:41.95,0:19:48.04,Default,,0,0,0,,No. Many Earth sorcerers knew how\Nto treat people using Earth medicine.
+Dialogue: 0,0:19:49.29,0:19:50.29,Default,,0,0,0,,Otoya.
+Dialogue: 0,0:19:51.42,0:19:52.30,Default,,0,0,0,,Here, sir.
+Dialogue: 0,0:19:52.30,0:19:54.30,Default,,0,0,0,,What is that, Otoya?
+Dialogue: 0,0:19:54.30,0:19:55.17,Default,,0,0,0,,It's soil.
+Dialogue: 0,0:19:56.05,0:19:59.55,Default,,0,0,0,,I collected this from the site where \Nthe man who turned into dirt collapsed.
+Dialogue: 0,0:20:09.44,0:20:14.28,Default,,0,0,0,,If that man named Domon still has \Nthe same Earth medicine in his possession,
+Dialogue: 0,0:20:14.28,0:20:17.32,Default,,0,0,0,,the butterfly talismans\Nshould let us know.
+Dialogue: 0,0:20:19.07,0:20:20.41,Default,,0,0,0,,That's so handy.
+Dialogue: 0,0:20:22.69,0:20:25.95,Default,,0,0,0,,Did I select the wrong soil?
+Dialogue: 0,0:20:25.95,0:20:29.96,Default,,0,0,0,,I prepared it exactly as\Nthat person told me to, but...
+Dialogue: 0,0:20:34.62,0:20:37.47,Default,,0,0,0,,Dr. Domon! My son fell from a tree!
+Dialogue: 0,0:20:40.05,0:20:42.24,Default,,0,0,0,,I promise to pay you later.
+Dialogue: 0,0:20:42.24,0:20:43.22,Default,,0,0,0,,Oh.
+Dialogue: 0,0:20:43.22,0:20:45.50,Default Above,,0,0,0,,You don't have to pay me.
+Dialogue: 0,0:20:45.50,0:20:47.35,Default Above,,0,0,0,,Let's have a look.
+Dialogue: 0,0:20:48.52,0:20:50.60,Default,,0,0,0,,The bone doesn't appear to be broken.
+Dialogue: 0,0:20:50.60,0:20:53.82,Default,,0,0,0,,But the abrasion is severe\Nand he's bleeding.
+Dialogue: 0,0:20:55.04,0:20:57.15,Default,,0,0,0,,I'll apply some medicine.
+Dialogue: 0,0:21:00.07,0:21:02.22,Default,,0,0,0,,He'll be fine tomorrow.
+Dialogue: 0,0:21:04.37,0:21:06.12,Default,,0,0,0,,Wow, Shobo!
+Dialogue: 0,0:21:06.12,0:21:08.12,Default,,0,0,0,,You can run already?
+Dialogue: 0,0:21:08.64,0:21:11.63,Default,,0,0,0,,Dr. Domon fixed me up.
+Dialogue: 0,0:21:20.10,0:21:21.18,Default,,0,0,0,,Huh?
+Dialogue: 0,0:21:21.97,0:21:23.63,Default,,0,0,0,,I can't move my leg.
+Dialogue: 0,0:21:24.18,0:21:25.68,Default,,0,0,0,,Hurry up, Shobo!
+Dialogue: 0,0:21:25.68,0:21:27.42,Default,,0,0,0,,Wait...
+Dialogue: 0,0:21:30.39,0:21:31.46,Default,,0,0,0,,Let me see.
+Dialogue: 0,0:21:40.05,0:21:41.07,Default,,0,0,0,,This is...
+Dialogue: 0,0:21:41.07,0:21:43.32,Default,,0,0,0,,The soil is eating his flesh.
+Dialogue: 0,0:21:46.03,0:21:47.49,Default,,0,0,0,,The cursed talisman!
+Dialogue: 0,0:21:48.54,0:21:49.68,Default,,0,0,0,,Otoya.
+Dialogue: 0,0:21:49.68,0:21:51.54,Default,,0,0,0,,Yes, Master Mao.
+Dialogue: 0,0:22:00.80,0:22:02.91,Default,,0,0,0,,It's festering with miasmatic poison!
+Dialogue: 0,0:22:07.81,0:22:09.17,Default,,0,0,0,,It's going to be alright.
+Dialogue: 0,0:22:15.22,0:22:17.82,Default,,0,0,0,,He's going to be alright...
+Dialogue: 0,0:22:28.95,0:22:31.71,Default,,0,0,0,,I managed to remove\Nthe miasmatic poison, but...
+Dialogue: 0,0:22:31.71,0:22:35.71,Default,,0,0,0,,This Earth medicine\Nwas prepared by an amateur.
+Dialogue: 0,0:22:37.04,0:22:39.71,Default,,0,0,0,,This isn't the work of an onmyoji.
+Dialogue: 0,0:22:42.34,0:22:44.47,Default,,0,0,0,,What's the matter, Yae?
+Dialogue: 0,0:22:44.47,0:22:46.37,Default,,0,0,0,,Are you feeling ill?
+Dialogue: 0,0:22:46.37,0:22:48.26,Default,,0,0,0,,Oh, I need to hurry...
+Dialogue: 0,0:22:50.77,0:22:53.02,Default,,0,0,0,,Dr. Domon, I presume?
+Dialogue: 0,0:22:57.77,0:22:59.52,Default,,0,0,0,,He's an old man.
+Dialogue: 0,0:23:00.03,0:23:04.03,Default,,0,0,0,,There was never anyone like him\Namong the Earth sorcerers.
+Dialogue: 0,0:23:04.03,0:23:06.28,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:24:37.62,0:24:40.58,Default,,0,0,0,,Your treatment using soil...
+Dialogue: 0,0:24:41.21,0:24:44.75,Default,,0,0,0,,Wasn't it originally taught to you\Nby someone else?
+Dialogue: 0,0:24:45.30,0:24:47.97,Default,,0,0,0,,You know something about this?
+Dialogue: 0,0:24:48.93,0:24:50.19,Default,,0,0,0,,About that person...
+Dialogue: 0,0:24:50.76,0:24:52.39,Default,,0,0,0,,That person?
+Dialogue: 0,0:24:53.74,0:24:55.52,Default,,0,0,0,,What do you know?
+Dialogue: 0,0:25:14.03,0:25:17.16,Default,,0,0,0,,Next time: "Natsuno."
