@@ -1,0 +1,455 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.44,5-normal,,0,0,0,,{\fs85\bord3\fad(450,480)\c&HCFCED1&\b1\3c&H1D1D1D&\pos(960,840)}Canarre Castle
+Dialogue: 0,0:02:04.31,0:02:09.98,5-normal,,0,0,0,,{\fs65\bord5\c&H222341&\3c&H2DCEEC&\b1\pos(1523.8,285)}As a Reincarnated Aristocrat,
+Dialogue: 0,0:02:04.31,0:02:09.98,5-normal,,0,0,0,,{\fs65\bord3\c&H222341&\3c&HE8F5F5&\b1\pos(1523.8,285)}As a Reincarnated Aristocrat,
+Dialogue: 0,0:02:04.31,0:02:09.98,4-normal,,0,0,0,,{\fs75\bord3\c&HFCFBF7&\3c&HDFB454&\b1\pos(1253.8,350)}I'll Use My Appraisal Skill
+Dialogue: 0,0:02:04.31,0:02:09.98,4-normal,,0,0,0,,{\fs70\bord3\c&HFCFBF7&\3c&HDFB454&\b1\pos(1253.8,415)}to Rise in the World {\c&H161A43&\3c&HFCFBF7&}S{\c&H12BEE7&}3
+Dialogue: 0,0:02:10.48,0:02:13.73,6-normal,,0,0,0,,{\fad(450,480)\fs70\shad\b1\bord2.5\c&HCDCCCF&\3c&H282828&\pos(1825,917)\4c&H595A58&}Episode 31: Rescue Ars
+Dialogue: 0,0:08:03.75,0:08:07.17,5-normal,,0,0,0,,{\fs80\bord3\fad(450,480)\c&HCECFD3&\b1\3c&H1D1D1D&\pos(519.429,871.429)}Zat Infiltrates
+Comment: 0,0:10:36.63,0:10:40.02,6-normal,,0,0,0,,{\fs80\bord2\c&H222341&\3c&HE8F5F5&\b1\pos(1848.667,662.668)}As a Reincarnated Aristocrat,
+Comment: 0,0:10:36.63,0:10:40.02,6-normal,,0,0,0,,{\fs80\bord3\c&HF9FBF6&\3c&HABA668&\b1\pos(1838.667,720.001)} I'll Use My Appraisal Skill
+Comment: 0,0:10:36.63,0:10:40.02,6-normal,,0,0,0,,{\fs80\bord3\c&HF9FBF6&\3c&H5D8F74&\b1\pos(1834,783.334)}to Rise in the World S3
+Comment: 0,0:10:40.26,0:10:43.68,4-normal,,0,0,0,,{\fs80\bord2\c&H222341&\3c&HE8F5F5&\b1\pos(92,646.666)}As a Reincarnated Aristocrat,
+Comment: 0,0:10:40.26,0:10:43.68,4-normal,,0,0,0,,{\fs80\bord3\c&HF9FBF6&\3c&HABA668&\b1\pos(90,718.666)} I'll Use My Appraisal Skill
+Comment: 0,0:10:40.26,0:10:43.68,4-normal,,0,0,0,,{\fs80\bord3\c&HF9FBF6&\3c&H5D8F74&\b1\pos(94,784.666)}to Rise in the World S3
+Dialogue: 0,0:10:44.20,0:10:47.62,5-normal,,0,0,0,,{\fs80\bord3\fad(450,480)\c&HCECFD3&\b1\3c&H1D1D1D&\pos(519.429,871.429)}Rikuya Fujimiya
+Dialogue: 0,0:11:32.58,0:11:34.96,5-normal,,0,0,0,,{\fs85\bord3\fad(450,480)\c&HCFCED1&\b1\3c&H1D1D1D&\pos(960,840)}Ten Years Ago, Yohkoku
+Dialogue: 0,0:18:22.95,0:18:26.37,5-normal,,0,0,0,,{\fs80\bord3\fad(450,480)\c&HCECFD3&\b1\3c&H1D1D1D&\pos(525,871.429)}Buigo's Inquisition
+Dialogue: 0,0:18:45.47,0:18:51.10,5-normal,,0,0,0,,{\fs85\bord3\c&HADB020&\b1\3c&HF8FF64&\pos(199.334,350.666)}Command
+Dialogue: 0,0:18:45.47,0:18:51.10,5-normal,,0,0,0,,{\fs85\bord3\c&HADB020&\b1\3c&HF8FF64&\pos(397.6,707.999)}Ambition
+Dialogue: 0,0:18:45.47,0:18:51.10,5-normal,,0,0,0,,{\fs85\bord3\c&HADB020&\b1\3c&HF8FF64&\pos(575.333,297.2)}Prowess
+Dialogue: 0,0:18:45.47,0:18:51.10,5-normal,,0,0,0,,{\fs85\bord3\c&HADB020&\b1\3c&HF8FF64&\pos(1200.134,309.867)}Intellect
+Dialogue: 0,0:18:45.47,0:18:51.10,5-normal,,0,0,0,,{\fs85\bord3\c&HADB020&\b1\3c&HF8FF64&\pos(1420.4,57.599)}Diplomacy
+Dialogue: 0,0:18:45.47,0:18:46.73,5-normal,,0,0,0,,{\fs80\bord3\c&H1E93E5&\b1\3c&H50DEF3&\pos(1500,488)}Seitz Soldiers.
+Dialogue: 0,0:18:46.73,0:18:48.52,5-normal,,0,0,0,,{\fs80\bord3\c&H1E93E5&\b1\3c&H50DEF3&\pos(1500,488)}After Their Defeat\Nat Coumeire River,
+Dialogue: 0,0:18:48.52,0:18:51.10,5-normal,,0,0,0,,{\fs80\bord3\c&H1E93E5&\b1\3c&H50DEF3&\pos(1500,488)}he led his men and\Nformed a bandit group.
+Dialogue: 0,0:18:45.47,0:18:51.10,5-normal,,0,0,0,,{\fs80\bord3\c&HB9C05A&\b1\3c&HF6FF74&\pos(1470,653.999)}Fighter A, Cavalier C, Archer B
+Dialogue: 0,0:18:45.47,0:18:51.10,5-normal,,0,0,0,,{\fs80\bord3\c&HB9C05A&\b1\3c&HF6FF74&\pos(1470,805.999)}Mage D, Engineer C, Armorer D
+Dialogue: 0,0:18:45.47,0:18:51.10,5-normal,,0,0,0,,{\fs80\bord3\c&HB9C05A&\b1\3c&HF6FF74&\pos(1470,966.666)}Mariner C, Pilot C, Tactician C
+Dialogue: 0,0:23:37.64,0:23:40.02,6-normal,,0,0,0,,{\fs75\b1\bord2.5\c&HD0CDD0&\3c&H1B1F19&\fad(450,0)\pos(1822,463.6)}Next Episode: What a King Needs
+Dialogue: 0,0:00:03.63,0:00:07.99,dialogue,,0,0,0,,We now execute the plan\Nto rescue Lord Ars.
+Dialogue: 0,0:00:07.99,0:00:09.86,dialogue,,0,0,0,,We cannot fail.
+Dialogue: 0,0:00:10.30,0:00:13.12,dialogue,,0,0,0,,Every last enemy must be eliminated.
+Dialogue: 0,0:00:13.57,0:00:15.59,dialogue,,0,0,0,,But who will take command?
+Dialogue: 0,0:00:15.59,0:00:18.27,dialogue,,0,0,0,,Rosell is at the port\Nhandling diplomatic affairs.
+Dialogue: 0,0:00:18.27,0:00:20.45,dialogue,,0,0,0,,Summoning Mireille from Lamberg
+Dialogue: 0,0:00:20.45,0:00:22.03,dialogue,,0,0,0,,will take too long.
+Dialogue: 0,0:00:22.03,0:00:24.31,dialogue,,0,0,0,,In that case,
+Dialogue: 0,0:00:24.31,0:00:26.17,dialogue,,0,0,0,,I'll have to go myself!
+Dialogue: 0,0:00:26.17,0:00:28.11,dialogue,,0,0,0,,- Absolutely not!\N- Please calm down.
+Dialogue: 0,0:00:28.11,0:00:30.08,dialogue,,0,0,0,,Miss Charlotte, let go of me.
+Dialogue: 0,0:00:30.08,0:00:32.14,dialogue,,0,0,0,,What could you possibly do there?
+Dialogue: 0,0:00:32.52,0:00:36.52,dialogue,,0,0,0,,Can you leave this mission to me?
+Dialogue: 0,0:00:37.28,0:00:38.81,dialogue,,0,0,0,,Mr. Tomas?
+Dialogue: 0,0:02:11.02,0:02:13.49,dialogue,,0,0,0,,{\pos(730,1015)}I heard Lady Mireille
+Dialogue: 0,0:02:13.49,0:02:14.70,dialogue,,0,0,0,,{\pos(844,1013)}tried to recruit you.
+Dialogue: 0,0:02:15.09,0:02:18.28,dialogue,,0,0,0,,Is that why you're here?
+Dialogue: 0,0:02:19.51,0:02:23.25,dialogue,,0,0,0,,I haven't decided to become a vassal yet.
+Dialogue: 0,0:02:23.25,0:02:25.01,dialogue,,0,0,0,,But since you were having a dispute,
+Dialogue: 0,0:02:25.01,0:02:26.37,dialogue,,0,0,0,,I can help…
+Dialogue: 0,0:02:27.77,0:02:30.71,dialogue,,0,0,0,,Thank you, Mr. Tomas.
+Dialogue: 0,0:02:31.27,0:02:32.81,dialogue,,0,0,0,,I told you that I haven't decided.
+Dialogue: 0,0:02:32.81,0:02:35.41,dialogue,,0,0,0,,I don't know how to thank you enough.
+Dialogue: 0,0:02:35.41,0:02:38.35,dialogue,,0,0,0,,I never expected you, a former enemy,\Nwould be willing to help.
+Dialogue: 0,0:02:39.67,0:02:43.53,dialogue,,0,0,0,,I just think your husband\Nhas a brighter future than Lord Curran.
+Dialogue: 0,0:02:43.53,0:02:46.52,dialogue,,0,0,0,,Since I've promised to help,\NI will bring him back.
+Dialogue: 0,0:02:47.01,0:02:48.01,dialogue,,0,0,0,,Mhm.
+Dialogue: 0,0:02:48.56,0:02:50.25,dialogue,,0,0,0,,Mr. Braham, Mr. Zat.
+Dialogue: 0,0:02:50.25,0:02:52.06,dialogue,,0,0,0,,I wish you victory.
+Dialogue: 0,0:02:52.06,0:02:54.50,dialogue,,0,0,0,,Please save Lord Ars.
+Dialogue: 0,0:02:54.50,0:02:57.70,dialogue,,0,0,0,,Yeah, I'll get it done.
+Dialogue: 0,0:02:58.24,0:03:00.74,dialogue,,0,0,0,,Make sure you do.
+Dialogue: 0,0:03:03.34,0:03:05.96,dialogue,,0,0,0,,Alright. So, what's our approach?
+Dialogue: 0,0:03:06.35,0:03:08.01,dialogue,,0,0,0,,That's easy.
+Dialogue: 0,0:03:08.01,0:03:09.81,dialogue,,0,0,0,,They're just some bandit group.
+Dialogue: 0,0:03:09.81,0:03:11.85,dialogue,,0,0,0,,Our Canarre Army is much stronger.
+Dialogue: 0,0:03:11.85,0:03:13.92,dialogue,,0,0,0,,We just have to take them all down.
+Dialogue: 0,0:03:14.32,0:03:18.14,dialogue,,0,0,0,,They might not engage us directly.
+Dialogue: 0,0:03:18.14,0:03:20.90,dialogue,,0,0,0,,If we charge in with a large force,\Nthey will just run away.
+Dialogue: 0,0:03:20.90,0:03:22.97,dialogue,,0,0,0,,If that happens,\Nwhat will become of the hostage?
+Dialogue: 0,0:03:24.54,0:03:26.47,dialogue,,0,0,0,,Hostages slow them down. They're a burden.
+Dialogue: 0,0:03:26.47,0:03:27.69,dialogue,,0,0,0,,So they would kill them?
+Dialogue: 0,0:03:27.69,0:03:28.83,dialogue,,0,0,0,,Exactly.
+Dialogue: 0,0:03:28.83,0:03:30.98,dialogue,,0,0,0,,And the Lady would kill you as well.
+Dialogue: 0,0:03:31.82,0:03:33.19,dialogue,,0,0,0,,The Lady?
+Dialogue: 0,0:03:37.50,0:03:39.11,dialogue,,0,0,0,,By the way, who on earth are you?
+Dialogue: 0,0:03:39.11,0:03:41.10,dialogue,,0,0,0,,You just jumped into our conversation.
+Dialogue: 0,0:03:41.10,0:03:44.39,dialogue,,0,0,0,,The Canarre elite squad\Nis the strongest in Missian.
+Dialogue: 0,0:03:44.40,0:03:46.31,dialogue,,0,0,0,,We can handle it on our own.
+Dialogue: 0,0:03:46.31,0:03:47.43,dialogue,,0,0,0,,Hey, brat.
+Dialogue: 0,0:03:47.43,0:03:48.83,dialogue,,0,0,0,,B-Brat?
+Dialogue: 0,0:03:49.25,0:03:52.21,dialogue,,0,0,0,,You just claimed\Nyou're the strongest in Missian,
+Dialogue: 0,0:03:52.21,0:03:56.57,dialogue,,0,0,0,,but military strategy isn't just\Ncharging forward with a spear.
+Dialogue: 0,0:03:56.57,0:04:00.43,dialogue,,0,0,0,,First, you need to know your enemy.
+Dialogue: 0,0:04:03.51,0:04:06.03,dialogue,,0,0,0,,This is where they were attacked?
+Dialogue: 0,0:04:06.03,0:04:08.85,dialogue,,0,0,0,,I don't sense anyone around at all.
+Dialogue: 0,0:04:14.15,0:04:15.82,dialogue,,0,0,0,,It must have been a while.
+Dialogue: 0,0:04:16.65,0:04:17.65,dialogue,,0,0,0,,Look at this.
+Dialogue: 0,0:04:18.91,0:04:20.11,dialogue,,0,0,0,,What do you think?
+Dialogue: 0,0:04:20.39,0:04:20.68,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:04:21.26,0:04:23.78,dialogue,,0,0,0,,Just a regular campfire trace\Nand a bucket, right?
+Dialogue: 0,0:04:24.71,0:04:28.37,dialogue,,0,0,0,,This bucket is made of steel.
+Dialogue: 0,0:04:28.38,0:04:31.18,dialogue,,0,0,0,,In Missian, most buckets are wooden.
+Dialogue: 0,0:04:31.19,0:04:34.21,dialogue,,0,0,0,,Metal buckets are rare to begin with,
+Dialogue: 0,0:04:34.21,0:04:36.55,dialogue,,0,0,0,,let alone one made of steel.
+Dialogue: 0,0:04:36.55,0:04:37.95,dialogue,,0,0,0,,This is a very valuable item.
+Dialogue: 0,0:04:37.96,0:04:40.01,dialogue,,0,0,0,,True. You don't see those around here.
+Dialogue: 0,0:04:40.42,0:04:43.64,dialogue,,0,0,0,,Even if the Canarre Army found this place,
+Dialogue: 0,0:04:43.64,0:04:46.27,dialogue,,0,0,0,,would the bandits just\Nabandon something of this value?
+Dialogue: 0,0:04:47.12,0:04:50.12,dialogue,,0,0,0,,Huh. So they were in a hurry, right?
+Dialogue: 0,0:04:50.12,0:04:52.02,dialogue,,0,0,0,,But so what?
+Dialogue: 0,0:04:53.88,0:04:57.56,dialogue,,0,0,0,,You really don't think through, do you?
+Dialogue: 0,0:04:57.56,0:05:00.19,dialogue,,0,0,0,,I'll need to teach you a lesson.
+Dialogue: 0,0:05:00.19,0:05:01.41,dialogue,,0,0,0,,Teach me a lesson?
+Dialogue: 0,0:05:02.33,0:05:03.56,dialogue,,0,0,0,,Let's go.
+Dialogue: 0,0:05:03.56,0:05:05.33,dialogue,,0,0,0,,Hey, wait!
+Dialogue: 0,0:05:06.89,0:05:09.12,dialogue,,0,0,0,,What do you mean by that?
+Dialogue: 0,0:05:09.70,0:05:12.89,dialogue,,0,0,0,,Do you know what's needed to make steel?
+Dialogue: 0,0:05:12.89,0:05:15.25,dialogue,,0,0,0,,Well…
+Dialogue: 0,0:05:19.96,0:05:21.09,dialogue,,0,0,0,,Is that it?
+Dialogue: 0,0:05:25.83,0:05:27.74,dialogue,,0,0,0,,We're being watched.
+Dialogue: 0,0:05:27.74,0:05:29.22,dialogue,,0,0,0,,You have great eyesight.
+Dialogue: 0,0:05:31.15,0:05:32.39,dialogue,,0,0,0,,Just as I thought.
+Dialogue: 0,0:05:33.10,0:05:34.52,dialogue,,0,0,0,,Look at their uniforms.
+Dialogue: 0,0:05:36.04,0:05:37.49,dialogue,,0,0,0,,They're covered in soot,
+Dialogue: 0,0:05:37.49,0:05:39.40,dialogue,,0,0,0,,but those are\Nindeed Seitz Army's uniforms.
+Dialogue: 0,0:05:40.47,0:05:43.49,dialogue,,0,0,0,,My gut feeling at the campsite was right.
+Dialogue: 0,0:05:44.10,0:05:47.53,dialogue,,0,0,0,,Why do you think a bandit group\Nis wearing Seitz Army's uniforms?
+Dialogue: 0,0:05:47.96,0:05:49.62,dialogue,,0,0,0,,Because they stole them?
+Dialogue: 0,0:05:50.37,0:05:54.56,dialogue,,0,0,0,,Would they go all the way to a neighboring Duchy\Njust to steal uniforms off soldiers?
+Dialogue: 0,0:05:54.56,0:05:56.38,dialogue,,0,0,0,,I wouldn't think so.
+Dialogue: 0,0:05:57.97,0:05:58.97,dialogue,,0,0,0,,Good point.
+Dialogue: 0,0:05:59.48,0:06:02.20,dialogue,,0,0,0,,Steel is a specialty of Seitz,
+Dialogue: 0,0:06:02.20,0:06:05.43,dialogue,,0,0,0,,highly compatible\Nwith the manastones mined there.
+Dialogue: 0,0:06:06.09,0:06:07.63,dialogue,,0,0,0,,Steel
+Dialogue: 0,0:06:07.63,0:06:11.43,dialogue,,0,0,0,,is the material of the bucket\Nat the attack site.
+Dialogue: 0,0:06:11.87,0:06:15.42,dialogue,,0,0,0,,So, could they actually be Seitz's soldiers?
+Dialogue: 0,0:06:15.42,0:06:18.55,dialogue,,0,0,0,,That would explain\Nwhy they have steel and those uniforms.
+Dialogue: 0,0:06:18.56,0:06:19.48,dialogue,,0,0,0,,- You are right.\N- Right.
+Dialogue: 0,0:06:19.48,0:06:21.52,dialogue,,0,0,0,,Defeated soldiers\Ndidn't return to their units,
+Dialogue: 0,0:06:21.52,0:06:22.70,dialogue,,0,0,0,,but instead became bandits,
+Dialogue: 0,0:06:22.70,0:06:24.52,dialogue,,0,0,0,,which is not uncommon.
+Dialogue: 0,0:06:24.52,0:06:26.34,dialogue,,0,0,0,,I was actually right?
+Dialogue: 0,0:06:26.34,0:06:27.42,dialogue,,0,0,0,,Hey, old man,
+Dialogue: 0,0:06:27.42,0:06:29.28,dialogue,,0,0,0,,you deduced all that
+Dialogue: 0,0:06:29.28,0:06:30.87,dialogue,,0,0,0,,just from one steel bucket?
+Dialogue: 0,0:06:31.22,0:06:32.61,dialogue,,0,0,0,,Of course.
+Dialogue: 0,0:06:32.61,0:06:33.99,dialogue,,0,0,0,,But the problem is,
+Dialogue: 0,0:06:33.99,0:06:35.39,dialogue,,0,0,0,,if we barge in there,
+Dialogue: 0,0:06:35.39,0:06:38.42,dialogue,,0,0,0,,they'll set fires and flee.
+Dialogue: 0,0:06:39.47,0:06:40.47,dialogue,,0,0,0,,So what should we do?
+Dialogue: 0,0:06:40.47,0:06:44.01,dialogue,,0,0,0,,How do we safely rescue Ars Louvent?
+Dialogue: 0,0:06:44.01,0:06:47.52,dialogue,,0,0,0,,In a way, Canarre's survival\Nis in your hands.
+Dialogue: 0,0:06:48.14,0:06:49.60,dialogue,,0,0,0,,Use your head.
+Dialogue: 0,0:06:51.34,0:06:52.77,dialogue,,0,0,0,,Use my head?
+Dialogue: 0,0:06:53.72,0:06:57.96,dialogue,,0,0,0,,I heard the bandit group's numbers\Nare growing fast.
+Dialogue: 0,0:06:57.96,0:07:01.19,dialogue,,0,0,0,,That means their numbers are larger\Nthan when they first formed.
+Dialogue: 0,0:07:01.19,0:07:02.74,dialogue,,0,0,0,,Could new soldiers from Seitz
+Dialogue: 0,0:07:02.74,0:07:05.56,dialogue,,0,0,0,,be coming all the way to Missian?
+Dialogue: 0,0:07:05.56,0:07:09.28,dialogue,,0,0,0,,No. Someone is slipping bandits\Ninto their ranks.
+Dialogue: 0,0:07:10.51,0:07:14.89,dialogue,,0,0,0,,How about we disguise ourselves as bandits\Nand infiltrate their group?
+Dialogue: 0,0:07:14.89,0:07:16.46,dialogue,,0,0,0,,Since their numbers are still growing,
+Dialogue: 0,0:07:16.47,0:07:17.75,dialogue,,0,0,0,,we can slip in without being noticed.
+Dialogue: 0,0:07:18.38,0:07:21.43,dialogue,,0,0,0,,Now that's what I call using your head.
+Dialogue: 0,0:07:21.43,0:07:23.42,dialogue,,0,0,0,,Remember it well, brat.
+Dialogue: 0,0:07:24.58,0:07:27.72,dialogue,,0,0,0,,Awesome! I really am amazing!
+Dialogue: 0,0:07:27.72,0:07:29.37,dialogue,,0,0,0,,Idiot! Keep your voice down.
+Dialogue: 0,0:07:29.37,0:07:31.01,dialogue,,0,0,0,,The enemy will hear us.
+Dialogue: 0,0:07:31.97,0:07:34.60,dialogue,,0,0,0,,- Braham actually used his head.\N- Does this mean I can be a tactician now?
+Dialogue: 0,0:07:34.60,0:07:35.99,dialogue,,0,0,0,,That's not nearly enough.
+Dialogue: 0,0:07:35.99,0:07:38.08,dialogue,,0,0,0,,- If we follow this man,\N- I can't be?
+Dialogue: 0,0:07:38.08,0:07:41.42,dialogue,,0,0,0,,- we might become even stronger.\N- No.
+Dialogue: 0,0:07:41.71,0:07:44.50,dialogue,,0,0,0,,The next issue is\Nwho will be the one to infiltrate.
+Dialogue: 0,0:07:44.50,0:07:46.49,dialogue,,0,0,0,,We need someone smart.
+Dialogue: 0,0:07:46.82,0:07:47.82,dialogue,,0,0,0,,Then I'll do it.
+Dialogue: 0,0:07:47.82,0:07:50.31,dialogue,,0,0,0,,Captain, you're not cut out\Nfor this mission.
+Dialogue: 0,0:07:50.32,0:07:51.58,dialogue,,0,0,0,,Why not?
+Dialogue: 0,0:07:52.08,0:07:53.92,dialogue,,0,0,0,,Because whatever they ask you,
+Dialogue: 0,0:07:53.92,0:07:55.49,dialogue,,0,0,0,,you'll just answer honestly.
+Dialogue: 0,0:07:55.92,0:07:56.79,dialogue,,0,0,0,,Oh, yeah.
+Dialogue: 0,0:07:57.05,0:08:00.13,dialogue,,0,0,0,,Looks like it has to be me.
+Dialogue: 0,0:08:00.49,0:08:02.97,dialogue,,0,0,0,,We're counting on you, Zat.
+Dialogue: 0,0:08:02.97,0:08:03.74,dialogue,,0,0,0,,Shut up!
+Dialogue: 0,0:08:06.93,0:08:07.32,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:08:08.04,0:08:09.04,dialogue,,0,0,0,,Is it an enemy?
+Dialogue: 0,0:08:09.37,0:08:14.81,dialogue,,0,0,0,,I don't know.
+Dialogue: 0,0:08:14.81,0:08:16.14,dialogue,,0,0,0,,It's just one person.
+Dialogue: 0,0:08:18.36,0:08:19.76,dialogue,,0,0,0,,Who are you?
+Dialogue: 0,0:08:19.76,0:08:21.98,dialogue,,0,0,0,,Do you know where you are?
+Dialogue: 0,0:08:22.31,0:08:23.22,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:08:23.22,0:08:26.23,dialogue,,0,0,0,,I'm Rubius, from the Duchy of Paradille.
+Dialogue: 0,0:08:26.23,0:08:27.23,dialogue,,0,0,0,,Don't lie to us.
+Dialogue: 0,0:08:27.23,0:08:29.88,dialogue,,0,0,0,,You're a soldier from Missian, aren't you?
+Dialogue: 0,0:08:29.88,0:08:31.52,dialogue,,0,0,0,,Do you want to die?
+Dialogue: 0,0:08:31.52,0:08:35.28,dialogue,,0,0,0,,Is it a problem if I'm from Paradille?
+Dialogue: 0,0:08:35.80,0:08:40.37,dialogue,,0,0,0,,No, that's definitely Paradille's accent.
+Dialogue: 0,0:08:41.64,0:08:43.89,dialogue,,0,0,0,,I'm looking for work.
+Dialogue: 0,0:08:43.89,0:08:46.21,dialogue,,0,0,0,,Can I join your bandit group?
+Dialogue: 0,0:08:48.12,0:08:49.35,dialogue,,0,0,0,,Unfortunately,
+Dialogue: 0,0:08:49.35,0:08:52.11,dialogue,,0,0,0,,we're already overflowing with men,\Nso you can't.
+Dialogue: 0,0:08:52.11,0:08:54.72,dialogue,,0,0,0,,But don't be in a hurry to leave.
+Dialogue: 0,0:08:55.71,0:08:57.39,dialogue,,0,0,0,,Leave that bag behind.
+Dialogue: 0,0:08:57.39,0:08:59.89,dialogue,,0,0,0,,Hey, even if you have enough people,
+Dialogue: 0,0:08:59.89,0:09:02.52,dialogue,,0,0,0,,you still need skilled fighters, right?
+Dialogue: 0,0:09:03.47,0:09:05.35,dialogue,,0,0,0,,Of course we do.
+Dialogue: 0,0:09:05.35,0:09:09.07,dialogue,,0,0,0,,But that's none of your concern.
+Dialogue: 0,0:09:14.94,0:09:16.94,dialogue,,0,0,0,,Charging right at me is quite dangerous.
+Dialogue: 0,0:09:16.94,0:09:20.04,dialogue,,0,0,0,,I'm quite well-known in Paradille.
+Dialogue: 0,0:09:20.81,0:09:23.85,dialogue,,0,0,0,,That bandit leader in Missian named Georg
+Dialogue: 0,0:09:23.85,0:09:26.29,dialogue,,0,0,0,,and I used to drink together\Nall the time ten years ago.
+Dialogue: 0,0:09:26.66,0:09:28.79,dialogue,,0,0,0,,You knew Lord Georg?
+Dialogue: 0,0:09:28.79,0:09:30.40,dialogue,,0,0,0,,That's strange.
+Dialogue: 0,0:09:30.41,0:09:33.03,dialogue,,0,0,0,,I served under Georg,
+Dialogue: 0,0:09:33.03,0:09:34.80,dialogue,,0,0,0,,but I've never heard your name.
+Dialogue: 0,0:09:36.16,0:09:39.64,dialogue,,0,0,0,,By the way, Georg is in this castle.
+Dialogue: 0,0:09:39.64,0:09:40.93,dialogue,,0,0,0,,Want me to go ask him?
+Dialogue: 0,0:09:42.82,0:09:47.07,dialogue,,0,0,0,,Sure. I just want\Nto have a drink with him.
+Dialogue: 0,0:09:48.39,0:09:50.38,dialogue,,0,0,0,,Seems like it's true.
+Dialogue: 0,0:09:50.38,0:09:53.40,dialogue,,0,0,0,,Alright. I'll take you to the boss.
+Dialogue: 0,0:09:54.56,0:09:56.24,dialogue,,0,0,0,,Sorry for being suspicious.
+Dialogue: 0,0:09:56.24,0:09:57.49,dialogue,,0,0,0,,There are too many imposters
+Dialogue: 0,0:09:57.49,0:10:00.25,dialogue,,0,0,0,,who use someone else's name.
+Dialogue: 0,0:10:00.25,0:10:01.66,dialogue,,0,0,0,,Thanks for helping out.
+Dialogue: 0,0:10:03.66,0:10:07.60,dialogue,,0,0,0,,Actually, Georg is dead.
+Dialogue: 0,0:10:07.60,0:10:09.88,dialogue,,0,0,0,,What I said earlier was just a test.
+Dialogue: 0,0:10:10.23,0:10:13.63,dialogue,,0,0,0,,What a pity.\NI'll have to toast in his memory tonight.
+Dialogue: 0,0:10:14.53,0:10:15.89,dialogue,,0,0,0,,Of course he's dead.
+Dialogue: 0,0:10:16.65,0:10:19.16,dialogue,,0,0,0,,Georg was someone I killed
+Dialogue: 0,0:10:19.16,0:10:20.97,dialogue,,0,0,0,,during a mercenary group's mission.
+Dialogue: 0,0:10:22.80,0:10:26.69,dialogue,,0,0,0,,The infiltration succeeded. Now move out.
+Dialogue: 0,0:10:27.40,0:10:29.92,dialogue,,0,0,0,,Braham, Mr. Tomas,
+Dialogue: 0,0:10:29.92,0:10:31.44,dialogue,,0,0,0,,the rest is up to you.
+Dialogue: 0,0:10:46.35,0:10:49.29,dialogue,,0,0,0,,{\pos(1394,991)}Mr. Rikuya, can't you sleep?
+Dialogue: 0,0:10:51.23,0:10:54.63,dialogue,,0,0,0,,I'm sorry you got caught up\Nin this Canarre's mess.
+Dialogue: 0,0:10:55.58,0:10:57.22,dialogue,,0,0,0,,I can imagine your uneasiness,
+Dialogue: 0,0:10:57.22,0:10:59.66,dialogue,,0,0,0,,but someone will come to rescue us.
+Dialogue: 0,0:10:59.67,0:11:02.43,dialogue,,0,0,0,,Just in case,\Nplease conserve your strength.
+Dialogue: 0,0:11:02.88,0:11:05.81,dialogue,,0,0,0,,I was captured because of my carelessness.
+Dialogue: 0,0:11:05.81,0:11:09.32,dialogue,,0,0,0,,But at this rate,\Nmy sword will be sold off.
+Dialogue: 0,0:11:09.33,0:11:11.77,dialogue,,0,0,0,,That's what worries me.
+Dialogue: 0,0:11:12.84,0:11:16.19,dialogue,,0,0,0,,You cherish that sword a lot, don't you?
+Dialogue: 0,0:11:16.19,0:11:18.32,dialogue,,0,0,0,,I know it's a family heirloom.
+Dialogue: 0,0:11:19.57,0:11:23.50,dialogue,,0,0,0,,I wasn't originally meant\Nto become a King.
+Dialogue: 0,0:11:24.21,0:11:25.66,dialogue,,0,0,0,,What do you mean?
+Dialogue: 0,0:11:26.19,0:11:28.67,dialogue,,0,0,0,,Can I tell you about my past?
+Dialogue: 0,0:11:29.32,0:11:31.14,dialogue,,0,0,0,,About my origins,
+Dialogue: 0,0:11:31.15,0:11:32.23,dialogue,,0,0,0,,{\an8}and what exactly happened to Yohkoku.
+Dialogue: 0,0:11:32.23,0:11:34.59,dialogue,,0,0,0,,{\an8}and what exactly happened to Yohkoku.
+Dialogue: 0,0:11:35.40,0:11:39.13,dialogue,,0,0,0,,The Fujimiya family has been royalty\Nsince Yohkoku's founding.
+Dialogue: 0,0:11:39.13,0:11:43.30,dialogue,,0,0,0,,I'm the fifth son born to\Nthe 13th head of the family and his lawful wife.
+Dialogue: 0,0:11:43.30,0:11:46.98,dialogue,,0,0,0,,I was far back in the line of succession.
+Dialogue: 0,0:11:48.17,0:11:49.35,dialogue,,0,0,0,,Because of that…
+Dialogue: 0,0:11:51.92,0:11:53.44,dialogue,,0,0,0,,Maika, Takao.
+Dialogue: 0,0:11:55.48,0:11:57.85,dialogue,,0,0,0,,Unlike our older brothers,
+Dialogue: 0,0:11:57.85,0:11:59.42,dialogue,,0,0,0,,we grew up free.
+Dialogue: 0,0:11:59.42,0:12:02.99,dialogue,,0,0,0,,We often snuck out into town\Nwhen our nanny wasn't looking.
+Dialogue: 0,0:12:03.67,0:12:06.16,dialogue,,0,0,0,,Maika, Takao, and I are siblings\Nfrom different mothers,
+Dialogue: 0,0:12:06.16,0:12:07.57,dialogue,,0,0,0,,but we're close in age.
+Dialogue: 0,0:12:07.57,0:12:10.54,dialogue,,0,0,0,,We always played with the kids in town.
+Dialogue: 0,0:12:11.14,0:12:14.80,dialogue,,0,0,0,,Whenever we played until sunset…
+Dialogue: 0,0:12:15.86,0:12:17.22,dialogue,,0,0,0,,Oh, you kids.
+Dialogue: 0,0:12:17.22,0:12:20.05,dialogue,,0,0,0,,Mother would always come to pick us up.
+Dialogue: 0,0:12:20.49,0:12:25.14,dialogue,,0,0,0,,Oh my goodness,\Nwho led you out of the castle?
+Dialogue: 0,0:12:26.65,0:12:28.96,dialogue,,0,0,0,,W-We invited him.
+Dialogue: 0,0:12:28.96,0:12:31.70,dialogue,,0,0,0,,No, I brought you all out.
+Dialogue: 0,0:12:31.70,0:12:33.43,dialogue,,0,0,0,,- No.\N- I suggested it first.
+Dialogue: 0,0:12:33.43,0:12:36.36,dialogue,,0,0,0,,- It was us.\N- I was the one who first suggested it.
+Dialogue: 0,0:12:37.23,0:12:38.65,dialogue,,0,0,0,,Let's go back.
+Dialogue: 0,0:12:43.52,0:12:45.33,dialogue,,0,0,0,,Oh, this…
+Dialogue: 0,0:12:46.18,0:12:48.83,dialogue,,0,0,0,,A hair ornament I made from flowers\NI picked in the castle.
+Dialogue: 0,0:12:49.49,0:12:51.87,dialogue,,0,0,0,,I want to give it to you, Mother.
+Dialogue: 0,0:12:52.28,0:12:54.38,dialogue,,0,0,0,,You sweet boy.
+Dialogue: 0,0:13:00.12,0:13:02.19,dialogue,,0,0,0,,It looks wonderful on you, Mother.
+Dialogue: 0,0:13:02.95,0:13:05.14,dialogue,,0,0,0,,Thank you, Rikuya.
+Dialogue: 0,0:13:05.66,0:13:08.85,dialogue,,0,0,0,,I deeply loved my mother and my siblings,
+Dialogue: 0,0:13:08.85,0:13:11.60,dialogue,,0,0,0,,and also Yohkoku.
+Dialogue: 0,0:13:13.11,0:13:15.11,dialogue,,0,0,0,,As we grew older,
+Dialogue: 0,0:13:15.88,0:13:20.65,dialogue,,0,0,0,,Father arranged for our education,\Nso we could support our older brothers.
+Dialogue: 0,0:13:22.39,0:13:25.41,dialogue,,0,0,0,,Maika was smart, suited\Nto be a tactician or civil official.
+Dialogue: 0,0:13:25.92,0:13:28.91,dialogue,,0,0,0,,Takao was strong,\Nsuited to be a military commander.
+Dialogue: 0,0:13:31.13,0:13:34.39,dialogue,,0,0,0,,I didn't have any outstanding talents,
+Dialogue: 0,0:13:34.39,0:13:36.54,dialogue,,0,0,0,,but I still worked hard to improve myself.
+Dialogue: 0,0:13:38.98,0:13:40.34,dialogue,,0,0,0,,Is something burning?
+Dialogue: 0,0:13:41.63,0:13:42.63,dialogue,,0,0,0,,Brother!
+Dialogue: 0,0:13:50.59,0:13:52.00,dialogue,,0,0,0,,Brother…
+Dialogue: 0,0:13:52.00,0:13:53.31,dialogue,,0,0,0,,Lord Rikuya.
+Dialogue: 0,0:13:53.31,0:13:55.61,dialogue,,0,0,0,,It's an enemy attack. Run away!
+Dialogue: 0,0:13:56.09,0:13:57.98,dialogue,,0,0,0,,Please, run away!
+Dialogue: 0,0:14:02.02,0:14:04.07,dialogue,,0,0,0,,Father! Mother!
+Dialogue: 0,0:14:07.31,0:14:08.31,dialogue,,0,0,0,,Brother!
+Dialogue: 0,0:14:10.83,0:14:13.36,dialogue,,0,0,0,,Rikuya… Is that you?
+Dialogue: 0,0:14:13.36,0:14:14.59,dialogue,,0,0,0,,Brother!
+Dialogue: 0,0:14:14.59,0:14:16.54,dialogue,,0,0,0,,Go now.
+Dialogue: 0,0:14:16.54,0:14:18.96,dialogue,,0,0,0,,Don't speak. I'll heal you right away.
+Dialogue: 0,0:14:20.30,0:14:23.80,dialogue,,0,0,0,,You must protect Father.
+Dialogue: 0,0:14:24.98,0:14:25.98,dialogue,,0,0,0,,Brother…
+Dialogue: 0,0:14:28.61,0:14:29.76,dialogue,,0,0,0,,Brother!
+Dialogue: 0,0:14:30.41,0:14:32.02,dialogue,,0,0,0,,Brother!
+Dialogue: 0,0:14:33.34,0:14:34.85,dialogue,,0,0,0,,Why?
+Dialogue: 0,0:14:35.40,0:14:37.52,dialogue,,0,0,0,,Why is everyone being killed?
+Dialogue: 0,0:14:37.88,0:14:39.15,dialogue,,0,0,0,,Father!
+Dialogue: 0,0:14:46.19,0:14:47.53,dialogue,,0,0,0,,Rikuya…
+Dialogue: 0,0:14:50.26,0:14:51.22,dialogue,,0,0,0,,Father!
+Dialogue: 0,0:14:51.22,0:14:54.00,dialogue,,0,0,0,,The vassals betrayed us.
+Dialogue: 0,0:14:54.00,0:14:55.66,dialogue,,0,0,0,,They want to usurp the throne.
+Dialogue: 0,0:14:56.07,0:14:57.47,dialogue,,0,0,0,,Usurp…
+Dialogue: 0,0:14:57.47,0:14:58.53,dialogue,,0,0,0,,Mother…
+Dialogue: 0,0:14:58.53,0:15:00.38,dialogue,,0,0,0,,Is Mother alright?
+Dialogue: 0,0:15:00.39,0:15:04.01,dialogue,,0,0,0,,No, they took her away.
+Dialogue: 0,0:15:06.21,0:15:07.21,dialogue,,0,0,0,,Rikuya.
+Dialogue: 0,0:15:07.79,0:15:09.39,dialogue,,0,0,0,,Take this and run.
+Dialogue: 0,0:15:10.05,0:15:11.47,dialogue,,0,0,0,,This sword
+Dialogue: 0,0:15:11.47,0:15:12.95,dialogue,,0,0,0,,is supposed to be held\Nby the head of the family, right?
+Dialogue: 0,0:15:12.95,0:15:13.95,dialogue,,0,0,0,,Right.
+Dialogue: 0,0:15:15.29,0:15:17.60,dialogue,,0,0,0,,From now on, you are the King.
+Dialogue: 0,0:15:17.61,0:15:22.45,dialogue,,0,0,0,,You must take this sword\Nand reclaim Yohkoku.
+Dialogue: 0,0:15:22.45,0:15:23.95,dialogue,,0,0,0,,You want me to become the head of the family?
+Dialogue: 0,0:15:23.95,0:15:24.95,dialogue,,0,0,0,,What are you saying?
+Dialogue: 0,0:15:24.95,0:15:27.11,dialogue,,0,0,0,,They're in this room! Kill them all!
+Dialogue: 0,0:15:27.71,0:15:29.62,dialogue,,0,0,0,,Young masters, this way!
+Dialogue: 0,0:15:35.28,0:15:37.12,dialogue,,0,0,0,,We'll hold them off.
+Dialogue: 0,0:15:37.13,0:15:38.13,dialogue,,0,0,0,,Run away!
+Dialogue: 0,0:15:39.15,0:15:41.67,dialogue,,0,0,0,,I leave this nation in your hands.
+Dialogue: 0,0:15:46.35,0:15:48.39,dialogue,,0,0,0,,Due to the vassals' rebellion,
+Dialogue: 0,0:15:48.39,0:15:51.22,dialogue,,0,0,0,,the Fujimiya family lost its sovereignty.
+Dialogue: 0,0:15:51.22,0:15:54.43,dialogue,,0,0,0,,Only Maika, Takao,\Nand I managed to escape.
+Dialogue: 0,0:16:02.12,0:16:04.25,dialogue,,0,0,0,,Brother, it's hopeless.
+Dialogue: 0,0:16:04.25,0:16:06.05,dialogue,,0,0,0,,Let's leave this nation.
+Dialogue: 0,0:16:06.05,0:16:09.52,dialogue,,0,0,0,,Those people have seized\Nthe core of power.
+Dialogue: 0,0:16:09.52,0:16:10.74,dialogue,,0,0,0,,What about Mother?
+Dialogue: 0,0:16:11.32,0:16:14.33,dialogue,,0,0,0,,She was forced\Nto become the usurper's wife.
+Dialogue: 0,0:16:14.97,0:16:16.80,dialogue,,0,0,0,,But it's only in name.
+Dialogue: 0,0:16:16.81,0:16:18.67,dialogue,,0,0,0,,She's essentially under house arrest.
+Dialogue: 0,0:16:22.76,0:16:24.21,dialogue,,0,0,0,,I will definitely…
+Dialogue: 0,0:16:25.13,0:16:27.46,dialogue,,0,0,0,,I will definitely save you.
+Dialogue: 0,0:16:29.46,0:16:30.84,dialogue,,0,0,0,,Mother…
+Dialogue: 0,0:16:34.72,0:16:38.17,dialogue,,0,0,0,,After that, as I told you before,
+Dialogue: 0,0:16:38.17,0:16:40.42,dialogue,,0,0,0,,we wandered from country to country,
+Dialogue: 0,0:16:40.42,0:16:42.13,dialogue,,0,0,0,,seeking help from powerful people.
+Dialogue: 0,0:16:44.19,0:16:48.01,dialogue,,0,0,0,,I'm not as smart as Maika,
+Dialogue: 0,0:16:48.01,0:16:50.43,dialogue,,0,0,0,,nor as strong as Takao.
+Dialogue: 0,0:16:50.43,0:16:53.22,dialogue,,0,0,0,,Even so, as the heir to the throne,
+Dialogue: 0,0:16:53.22,0:16:55.52,dialogue,,0,0,0,,I must take back my nation.
+Dialogue: 0,0:16:55.52,0:16:59.21,dialogue,,0,0,0,,As a lord, I can somewhat\Nunderstand how you feel.
+Dialogue: 0,0:17:00.70,0:17:01.70,dialogue,,0,0,0,,Lord Ars,
+Dialogue: 0,0:17:02.65,0:17:05.63,dialogue,,0,0,0,,have you ever thought about your origin?
+Dialogue: 0,0:17:06.39,0:17:08.22,dialogue,,0,0,0,,We were born as aristocrats,
+Dialogue: 0,0:17:08.22,0:17:10.17,dialogue,,0,0,0,,destined to inherit the family legacy.
+Dialogue: 0,0:17:10.18,0:17:12.84,dialogue,,0,0,0,,But why must we inherit it?
+Dialogue: 0,0:17:13.74,0:17:16.93,dialogue,,0,0,0,,Because we carry royal lineage?
+Dialogue: 0,0:17:18.95,0:17:22.98,dialogue,,0,0,0,,I think such things\Nare utterly meaningless.
+Dialogue: 0,0:17:22.98,0:17:26.61,dialogue,,0,0,0,,At least on the outside,\Nwe're no different from anyone else.
+Dialogue: 0,0:17:27.24,0:17:31.82,dialogue,,0,0,0,,In other words, I'm just a young man\Nof shallow talent and learning.
+Dialogue: 0,0:17:32.39,0:17:36.80,dialogue,,0,0,0,,Can someone like me who is so ordinary
+Dialogue: 0,0:17:36.80,0:17:40.62,dialogue,,0,0,0,,really shoulder an entire nation?
+Dialogue: 0,0:17:42.52,0:17:44.92,dialogue,,0,0,0,,That's why that sword is all I have left.
+Dialogue: 0,0:17:45.78,0:17:48.78,dialogue,,0,0,0,,The only thing that proves\NI am the heir to the throne
+Dialogue: 0,0:17:48.78,0:17:50.51,dialogue,,0,0,0,,is that blade which once slew a dragon.
+Dialogue: 0,0:17:50.51,0:17:52.01,dialogue,,0,0,0,,The Ryuzetsuto.
+Dialogue: 0,0:17:52.90,0:17:55.27,dialogue,,0,0,0,,It's only when I'm holding that sword
+Dialogue: 0,0:17:55.28,0:17:57.64,dialogue,,0,0,0,,that I feel like I am special.
+Dialogue: 0,0:17:59.33,0:18:04.85,dialogue,,0,0,0,,What else is there to prove I am a King?
+Dialogue: 0,0:18:04.86,0:18:07.98,dialogue,,0,0,0,,Mr. Rikuya, I must respectfully disagree.
+Dialogue: 0,0:18:11.14,0:18:13.44,dialogue,,0,0,0,,Boss! What brings you here?
+Dialogue: 0,0:18:13.44,0:18:15.64,dialogue,,0,0,0,,The boy, the one from Marca,
+Dialogue: 0,0:18:15.64,0:18:17.58,dialogue,,0,0,0,,and the long-haired kiddo over there,
+Dialogue: 0,0:18:18.13,0:18:20.54,dialogue,,0,0,0,,I'm gonna take you guys somewhere nice.
+Dialogue: 0,0:18:29.46,0:18:33.05,dialogue,,0,0,0,,There's nothing I hate more than liars.
+Dialogue: 0,0:18:33.55,0:18:37.03,dialogue,,0,0,0,,All I want is to have a heart-to-heart\Nwith them,
+Dialogue: 0,0:18:37.03,0:18:40.07,dialogue,,0,0,0,,but for some reason,\Nthey all spin these lies that upset me.
+Dialogue: 0,0:18:40.07,0:18:44.27,dialogue,,0,0,0,,So far, I've punished quite a few liars.
+Dialogue: 0,0:18:46.41,0:18:48.09,dialogue,,0,0,0,,{\pos(598,977)}This man…
+Dialogue: 0,0:18:48.09,0:18:51.08,dialogue,,0,0,0,,{\pos(536,967)}This is quite a fine sword.
+Dialogue: 0,0:18:51.57,0:18:54.88,dialogue,,0,0,0,,My underlings weren't suspicious at all,
+Dialogue: 0,0:18:54.88,0:18:58.24,dialogue,,0,0,0,,but why would a traveler\Nhave something of this quality?
+Dialogue: 0,0:18:59.63,0:19:02.40,dialogue,,0,0,0,,That's a family heirloom.
+Dialogue: 0,0:19:02.41,0:19:04.50,dialogue,,0,0,0,,My father passed it down to me.
+Dialogue: 0,0:19:08.56,0:19:11.27,dialogue,,0,0,0,,You're no traveler, right?
+Dialogue: 0,0:19:11.27,0:19:13.55,dialogue,,0,0,0,,He's not lying.
+Dialogue: 0,0:19:15.29,0:19:17.76,dialogue,,0,0,0,,Why are you doing this?
+Dialogue: 0,0:19:17.76,0:19:19.64,dialogue,,0,0,0,,You used to be\Na soldier from Seitz, right?
+Dialogue: 0,0:19:20.75,0:19:23.27,dialogue,,0,0,0,,Oh, you could tell?
+Dialogue: 0,0:19:23.27,0:19:27.09,dialogue,,0,0,0,,You have fooled my men\Nby disguising yourself as a merchant,
+Dialogue: 0,0:19:27.09,0:19:30.69,dialogue,,0,0,0,,but I saw your face during that war.
+Dialogue: 0,0:19:30.69,0:19:33.26,dialogue,,0,0,0,,Ars Louvent.
+Dialogue: 0,0:19:33.26,0:19:35.99,dialogue,,0,0,0,,And you too, Rietz Muses.
+Dialogue: 0,0:19:36.87,0:19:40.91,dialogue,,0,0,0,,You gave me this scar\Nat the Battle of Coumeire River.
+Dialogue: 0,0:19:40.91,0:19:43.16,dialogue,,0,0,0,,Thanks for that.
+Dialogue: 0,0:19:44.52,0:19:48.23,dialogue,,0,0,0,,After our defeat,\NI led my men into banditry,
+Dialogue: 0,0:19:48.24,0:19:50.08,dialogue,,0,0,0,,but life has been a blast.
+Dialogue: 0,0:19:50.08,0:19:53.01,dialogue,,0,0,0,,We make more than we did as soldiers,
+Dialogue: 0,0:19:53.01,0:19:54.63,dialogue,,0,0,0,,and more importantly,
+Dialogue: 0,0:19:55.25,0:19:58.57,dialogue,,0,0,0,,I hold someone's life in my hands
+Dialogue: 0,0:19:58.58,0:20:00.55,dialogue,,0,0,0,,who even Lord Borots couldn't defeat.
+Dialogue: 0,0:20:01.52,0:20:03.60,dialogue,,0,0,0,,Lay a hand on Lord Ars,
+Dialogue: 0,0:20:03.99,0:20:07.73,dialogue,,0,0,0,,and you'll be dead the next second.
+Dialogue: 0,0:20:09.12,0:20:11.77,dialogue,,0,0,0,,That reminds me of old times\Non the battlefield.
+Dialogue: 0,0:20:12.36,0:20:14.18,dialogue,,0,0,0,,I won't kill you.
+Dialogue: 0,0:20:14.18,0:20:17.12,dialogue,,0,0,0,,Killing you won't fetch a good price.
+Dialogue: 0,0:20:17.12,0:20:18.97,dialogue,,0,0,0,,But for lying to me,
+Dialogue: 0,0:20:18.97,0:20:21.32,dialogue,,0,0,0,,and for this scar,
+Dialogue: 0,0:20:21.33,0:20:22.93,dialogue,,0,0,0,,I'm going to make you pay right here.
+Dialogue: 0,0:20:22.93,0:20:23.93,dialogue,,0,0,0,,Mr. Rietz!
+Dialogue: 0,0:20:24.95,0:20:26.19,dialogue,,0,0,0,,Hey, what's wrong?
+Dialogue: 0,0:20:26.19,0:20:28.79,dialogue,,0,0,0,,You've lost your momentum\Non the battlefield.
+Dialogue: 0,0:20:31.95,0:20:34.17,dialogue,,0,0,0,,Not even a single grunt?
+Dialogue: 0,0:20:35.18,0:20:36.42,dialogue,,0,0,0,,Did you get used to being whipped
+Dialogue: 0,0:20:36.42,0:20:38.80,dialogue,,0,0,0,,when you were a slave?
+Dialogue: 0,0:20:42.69,0:20:44.01,dialogue,,0,0,0,,Stop it!
+Dialogue: 0,0:20:44.93,0:20:47.00,dialogue,,0,0,0,,We did lie.
+Dialogue: 0,0:20:47.00,0:20:49.36,dialogue,,0,0,0,,If someone must be punished for that,
+Dialogue: 0,0:20:49.36,0:20:51.52,dialogue,,0,0,0,,then I should take it as his master.
+Dialogue: 0,0:20:52.08,0:20:53.63,dialogue,,0,0,0,,Lord Ars, no way!
+Dialogue: 0,0:20:53.63,0:20:55.78,dialogue,,0,0,0,,How admirable.
+Dialogue: 0,0:20:59.03,0:21:00.27,dialogue,,0,0,0,,Lord Ars!
+Dialogue: 0,0:21:00.27,0:21:01.98,dialogue,,0,0,0,,How's that, Lord Aristocrat?
+Dialogue: 0,0:21:01.98,0:21:03.91,dialogue,,0,0,0,,Your first time being whipped?
+Dialogue: 0,0:21:04.88,0:21:06.62,dialogue,,0,0,0,,Stop it!
+Dialogue: 0,0:21:07.77,0:21:09.51,dialogue,,0,0,0,,No matter how tough you act,
+Dialogue: 0,0:21:09.52,0:21:10.68,dialogue,,0,0,0,,in front of this whip,
+Dialogue: 0,0:21:10.68,0:21:13.00,dialogue,,0,0,0,,you'll speak the truth.
+Dialogue: 0,0:21:15.10,0:21:16.55,dialogue,,0,0,0,,Say it.
+Dialogue: 0,0:21:17.38,0:21:20.42,dialogue,,0,0,0,,Let him take the whipping in your place.
+Dialogue: 0,0:21:21.66,0:21:23.50,dialogue,,0,0,0,,Yeah! Let me take his place.
+Dialogue: 0,0:21:23.50,0:21:24.97,dialogue,,0,0,0,,Whip me all you want.
+Dialogue: 0,0:21:28.84,0:21:30.69,dialogue,,0,0,0,,Why do you protect him?
+Dialogue: 0,0:21:31.22,0:21:35.27,dialogue,,0,0,0,,I can't do without Mr. Rietz.
+Dialogue: 0,0:21:35.96,0:21:38.03,dialogue,,0,0,0,,The reason I can be a lord
+Dialogue: 0,0:21:38.92,0:21:41.53,dialogue,,0,0,0,,is because people believe in me.
+Dialogue: 0,0:21:41.53,0:21:42.66,dialogue,,0,0,0,,So…
+Dialogue: 0,0:21:43.24,0:21:45.53,dialogue,,0,0,0,,I won't let you hurt my vassal.
+Dialogue: 0,0:23:26.16,0:23:28.12,dialogue,,0,0,0,,So even you can use your head, Captain.
+Dialogue: 0,0:23:28.12,0:23:29.73,dialogue,,0,0,0,,See? I am amazing, right?
+Dialogue: 0,0:23:29.73,0:23:31.40,dialogue,,0,0,0,,I was being sarcastic.
+Dialogue: 0,0:23:31.40,0:23:32.49,dialogue,,0,0,0,,Sarcastic?
+Dialogue: 0,0:23:32.49,0:23:34.19,dialogue,,0,0,0,,Is that some kind of food?
+Dialogue: 0,0:23:34.19,0:23:36.85,dialogue,,0,0,0,,Go get educated all over again.
+Dialogue: 0,0:23:36.85,0:23:37.85,dialogue,,0,0,0,,Next Episode,
+Dialogue: 0,0:23:37.85,0:23:40.05,dialogue,,0,0,0,,What a King Needs

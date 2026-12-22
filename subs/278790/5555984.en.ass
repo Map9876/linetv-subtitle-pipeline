@@ -1,0 +1,531 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:27.42,0:00:32.42,5-normal,,0,0,0,,{\fs70\bord3\c&HF794B0&\3c&HD66D8B&\b0\pos(396.667,225.333)}Fuzzy
+Dialogue: 0,0:02:33.46,0:02:37.97,6-normal,,0,0,0,,{\fad(723,0)\bord3\fs65\c&H010101&\b1\pos(1811,913)\3c&HFFFFFF&}XXX's Story After Visiting the Bar
+Dialogue: 0,0:02:55.48,0:02:59.49,5-normal,,0,0,0,,{\fs80\bord3\pos(190,828)\c&H7EF6A7&\3c&H08963A&\b1}Excited
+Dialogue: 0,0:02:55.48,0:02:59.49,5-normal,,0,0,0,,{\fs80\bord3\c&H7EF6A7&\3c&H08963A&\pos(936,714)\b1}Excited
+Dialogue: 0,0:03:08.16,0:03:08.75,5-normal,,0,0,0,,{\fs70\fad(75,100)\bord4\shad4\c&HEA9B9F&\3c&HB75D5E&\b1\4c&HA5A27B&\move(899.56,128.89,922.56,101.89,28,570)}Stretch out
+Dialogue: 0,0:03:17.42,0:03:23.64,5-normal,,0,0,0,,{\fad(300,500)\fs65\bord0\c&H261D45&\b1\frz349.6\pos(1113.4,91.467)}Awkward
+Dialogue: 0,0:03:49.45,0:03:54.96,5-normal,,0,0,0,,{\fs80\bord3\c&H187AF2&\3c&H0A3DC2&\pos(1120,313)\b1}Super excited
+Dialogue: 0,0:03:49.45,0:03:54.96,5-normal,,0,0,0,,{\fs75\bord3\c&H187AF2&\3c&H0A3DC2&\pos(188,124)\b1}Super excited
+Dialogue: 0,0:04:14.56,0:04:19.11,5-normal,,0,0,0,,{\fs65\bord0\frz\c&HAA445A&\pos(584.8,64.4)\b1}Guwa!
+Dialogue: 0,0:04:32.41,0:04:35.12,4-normal,,0,0,0,,{\fs65\fad(300,0)\bord2\c&HE3E580&\3c&HDD945A&\b0\pos(1550.666,368)}Forcibly
+Dialogue: 0,0:07:05.90,0:07:08.15,5-normal,,0,0,0,,{\shad4\fax0.2\bord3\fs70\c&H499094&\b1\3c&H9EA7AB&\move(1054.34,1322,1058.34,418,25,2236)\4c&H423A29&\frx0\fry0\frz347.2}\h\h\hShopping District\h\h\h
+Dialogue: 0,0:08:52.51,0:08:53.76,4-normal,,0,0,0,,{\fs80\fad(300,0)\bord2\c&H8AD5F2&\3c&H354183&\b1\pos(533.429,158.857)\frz303.7}She's so cute
+Dialogue: 0,0:08:59.26,0:09:10.27,5-normal,,0,0,0,,{\fs75\bord3\c&HB7A072&\3c&H91703F&\move(1472,344,1526,582,29,10998)\b1\frz18.47}Confused
+Dialogue: 0,0:10:39.49,0:10:41.49,5-normal,,0,0,0,,{\fs70\fax-0.3\bord0\c&HE6BDB7&\b1\frz7.661\pos(712.8,322.8)}\h\h\hMen's Clothing-themed Bar\h\h\h
+Dialogue: 0,0:10:51.92,0:10:54.30,5-normal,,0,0,0,,{\fs70\fax-0.3\bord0\c&HE6BDB7&\b1\frz7.661\pos(712.8,322.8)}\h\h\hMen's Clothing-themed Bar\h\h\h
+Dialogue: 0,0:14:19.37,0:14:24.38,4-normal,,0,0,0,,{\fs75\bord0\c&HD3AA8A&\pos(1168,342)\b0}Scream
+Dialogue: 0,0:14:36.14,0:14:38.64,5-normal,,0,0,0,,{\fs85\bord0\fad(150,0)\c&H2020A0&\b1\pos(1492,332)\frz330.7}Cute (Moe)
+Dialogue: 0,0:17:27.31,0:17:43.58,5-normal,,0,0,0,,{\fs65\bord0\c&HCABA93&\3c&H0D1E45&\b1\pos(1298,292)}Whisper
+Dialogue: 0,0:17:38.95,0:17:43.58,5-normal,,0,0,0,,{\fs70\bord2\c&H58D2EE&\3c&H23499B&\b1\pos(832,84)}Eek
+Dialogue: 0,0:17:47.50,0:17:49.08,5-normal,,0,0,0,,{\fs85\fad(450,0)\bord3\c&H72196B&\3c&HC29BA7&\pos(1168,158)\b1}Shiver
+Dialogue: 0,0:19:17.42,0:19:26.93,5-normal,,0,0,0,,{\fs70\bord3\frz8.66\c&H272322&\3c&HFFFFFF&\pos(1690,746)\b1}The Playboy Type
+Dialogue: 0,0:19:21.43,0:19:26.93,5-normal,,0,0,0,,{\fs70\bord3\c&H272322&\3c&HFFFFFF&\pos(1282,40)\b1}The Big Brother Type
+Dialogue: 0,0:19:24.93,0:19:26.93,5-normal,,0,0,0,,{\fs75\bord0\c&H171717&\3c&HFFFFFF&\pos(326,221)\b1}The Prince
+Dialogue: 0,0:19:27.68,0:19:29.43,5-normal,,0,0,0,,{\fs70\bord3\c&H171717&\3c&HFFFFFF&\b1\move(924.857,870.571,770,780.571,28,1738)}The Lazy Type
+Dialogue: 0,0:19:29.43,0:19:33.19,5-normal,,0,0,0,,{\fad(646,0)\bord3\fs70\c&HB03A3E&\b1\frz13.04\3c&HF2F2F4&\pos(820,997.32)}Perverted
+Dialogue: 0,0:19:29.43,0:19:33.19,5-normal,,0,0,0,,{\fad(646,0)\bord3\fs70\c&H0F1F56&\b1\3c&HF2F2F4&\frz22.86\pos(1182.67,876.66)}Middle-school Syndrome
+Dialogue: 0,0:19:29.43,0:19:33.19,5-normal,,0,0,0,,{\fad(646,0)\bord3\fs70\c&H1713CC&\b1\3c&HF2F2F4&\pos(1527.33,695.33)\frz36.65}Lovestruck
+Comment: 0,0:20:17.00,0:20:23.42,5-normal,,0,0,0,,{\fs75\bord0\c&H1603B5&\frz23.9\pos(1140,434)}Lovestruck
+Comment: 0,0:21:36.43,0:21:38.17,5-normal,,0,0,0,,{\fs75\bord3\pos(346,726)\c&HE0495C&\3c&HFFFFFF&}Perverted
+Dialogue: 0,0:21:44.95,0:21:49.95,4-normal,,0,0,0,,{\fs65\bord3\c&H413C40&\3c&HFFFFFF&\frz353.7\pos(1168,374)}Kohaku: Are you free to meet up today?
+Dialogue: 0,0:23:27.59,0:23:28.59,4-normal,,0,0,0,,{\fs120\bord0\c&H0F1113&\b1\frz8.239\move(300,708,258,708,24,984)}Emergency Help
+Dialogue: 0,0:23:36.97,0:23:39.98,5-normal,,0,0,0,,{\shad4\bord0\fs100\c&H9369F4&\b1\pos(960,300)\4c&HD9CBFB&}The Story of Visiting {\c&HE0CC51&}a Pub
+Dialogue: 0,0:00:00.45,0:00:02.79,dialogue,,0,0,0,,One day, three young men
+Dialogue: 0,0:00:02.87,0:00:06.29,dialogue,,0,0,0,,arrived at a mixer venue\Nwith hopes and dreams.
+Dialogue: 0,0:00:06.84,0:00:07.75,dialogue,,0,0,0,,However,
+Dialogue: 0,0:00:07.84,0:00:09.30,dialogue,,0,0,0,,sitting there
+Dialogue: 0,0:00:09.46,0:00:11.67,dialogue,,0,0,0,,were three handsome women\Ndressed in men's attire.
+Dialogue: 0,0:00:12.22,0:00:14.89,dialogue,,0,0,0,,Fortunately, the six of them\Ngot along surprisingly well
+Dialogue: 0,0:00:14.97,0:00:16.97,dialogue,,0,0,0,,and had a fun time.
+Dialogue: 0,0:00:17.39,0:00:18.22,dialogue,,0,0,0,,The next day,
+Dialogue: 0,0:00:18.31,0:00:19.89,dialogue,,0,0,0,,one of the young men encountered
+Dialogue: 0,0:00:19.97,0:00:22.06,dialogue,,0,0,0,,the male-dressing woman\Nagain at the school
+Dialogue: 0,0:00:22.27,0:00:24.77,dialogue,,0,0,0,,and was shocked to discover\Nthat she was the Prince.
+Dialogue: 0,0:00:25.27,0:00:27.36,dialogue,,0,0,0,,Ms. Fuji asked you out?
+Dialogue: 0,0:00:27.98,0:00:32.19,dialogue,,0,0,0,,She wants me to be her model.
+Dialogue: 0,0:00:32.44,0:00:33.78,dialogue,,0,0,0,,Is that okay?
+Dialogue: 0,0:00:33.86,0:00:35.82,dialogue,,0,0,0,,What if you get caught up\Nin something weird
+Dialogue: 0,0:00:35.91,0:00:36.91,dialogue,,0,0,0,,or get cheated?
+Dialogue: 0,0:00:36.99,0:00:38.62,dialogue,,0,0,0,,I have a bad feeling about this.
+Dialogue: 0,0:00:40.41,0:00:41.50,dialogue,,0,0,0,,Come to think of it,
+Dialogue: 0,0:00:41.75,0:00:43.33,dialogue,,0,0,0,,Fuji told me something today.
+Dialogue: 0,0:00:43.41,0:00:45.33,dialogue,,0,0,0,,I'd be out for a bit during break time.
+Dialogue: 0,0:00:45.42,0:00:46.58,dialogue,,0,0,0,,Suo.
+Dialogue: 0,0:00:47.88,0:00:50.21,dialogue,,0,0,0,,She's probably here to see Asagi.
+Dialogue: 0,0:00:50.30,0:00:51.63,dialogue,,0,0,0,,That means...
+Dialogue: 0,0:00:55.76,0:00:57.14,dialogue,,0,0,0,,Sorry to keep you waiting.
+Dialogue: 0,0:00:57.55,0:00:58.60,dialogue,,0,0,0,,Hello.
+Dialogue: 0,0:00:59.05,0:01:01.60,dialogue,,0,0,0,,So this is how it's going to be.
+Dialogue: 0,0:02:38.36,0:02:39.99,dialogue,,0,0,0,,Sorry to call you out so suddenly.
+Dialogue: 0,0:02:40.07,0:02:42.41,dialogue,,0,0,0,,No, it's fine.
+Dialogue: 0,0:02:42.87,0:02:45.29,dialogue,,0,0,0,,Is it okay for us to follow him like this?
+Dialogue: 0,0:02:45.49,0:02:47.58,dialogue,,0,0,0,,It's Asagi.
+Dialogue: 0,0:02:47.66,0:02:50.08,dialogue,,0,0,0,,He's the type\Nto get scammed when he's old.
+Dialogue: 0,0:02:50.17,0:02:51.71,dialogue,,0,0,0,,We have to keep an eye on him.
+Dialogue: 0,0:02:51.79,0:02:53.46,dialogue,,0,0,0,,However, from here,
+Dialogue: 0,0:02:53.54,0:02:55.21,dialogue,,0,0,0,,I can't hear what they're saying.
+Dialogue: 0,0:02:55.75,0:02:57.34,dialogue,,0,0,0,,What are we shooting today?
+Dialogue: 0,0:02:57.42,0:02:58.72,dialogue,,0,0,0,,Just tell me.
+Dialogue: 0,0:03:00.68,0:03:02.22,dialogue,,0,0,0,,Well then, Asagi.
+Dialogue: 0,0:03:02.51,0:03:03.39,dialogue,,0,0,0,,Your hand.
+Dialogue: 0,0:03:07.77,0:03:08.93,dialogue,,0,0,0,,My hand.
+Dialogue: 0,0:03:11.65,0:03:13.36,dialogue,,0,0,0,,Why are you taking photos of my hand?
+Dialogue: 0,0:03:13.94,0:03:16.90,dialogue,,0,0,0,,At first, I used\Nmy own hand as a reference,
+Dialogue: 0,0:03:17.65,0:03:19.19,dialogue,,0,0,0,,but something feels off.
+Dialogue: 0,0:03:19.53,0:03:22.78,dialogue,,0,0,0,,It's like putting\Na woman's hand on a man's body.
+Dialogue: 0,0:03:24.87,0:03:25.99,dialogue,,0,0,0,,Speaking of which,
+Dialogue: 0,0:03:26.08,0:03:28.29,dialogue,,0,0,0,,why did you take this kind of photo?
+Dialogue: 0,0:03:28.37,0:03:29.29,dialogue,,0,0,0,,What?
+Dialogue: 0,0:03:29.66,0:03:30.66,dialogue,,0,0,0,,To draw manga.
+Dialogue: 0,0:03:30.75,0:03:31.79,dialogue,,0,0,0,,Manga?
+Dialogue: 0,0:03:31.87,0:03:33.00,dialogue,,0,0,0,,So you're a manga artist.
+Dialogue: 0,0:03:33.08,0:03:34.29,dialogue,,0,0,0,,No, it's just a hobby.
+Dialogue: 0,0:03:34.38,0:03:35.88,dialogue,,0,0,0,,What kind of manga do you draw?
+Dialogue: 0,0:03:37.05,0:03:40.09,dialogue,,0,0,0,,Love stories in battle manga.
+Dialogue: 0,0:03:40.34,0:03:43.30,dialogue,,0,0,0,,- In other words, doujinshi.\N- That's amazing!
+Dialogue: 0,0:03:43.89,0:03:46.39,dialogue,,0,0,0,,These photos serve\Nas reference materials for my artwork.
+Dialogue: 0,0:03:46.97,0:03:49.98,dialogue,,0,0,0,,Does that mean my hand\Nwill be in the manga?
+Dialogue: 0,0:03:50.06,0:03:50.98,dialogue,,0,0,0,,Hey...
+Dialogue: 0,0:03:51.06,0:03:52.60,dialogue,,0,0,0,,If it's a battle manga,
+Dialogue: 0,0:03:52.69,0:03:54.81,dialogue,,0,0,0,,don't you need a pose\Nthat looks more impressive?
+Dialogue: 0,0:03:54.98,0:03:56.40,dialogue,,0,0,0,,Like they're really fighting.
+Dialogue: 0,0:04:00.36,0:04:01.40,dialogue,,0,0,0,,That's true.
+Dialogue: 0,0:04:01.78,0:04:04.11,dialogue,,0,0,0,,How about holding something like this?
+Dialogue: 0,0:04:06.83,0:04:08.62,dialogue,,0,0,0,,Why don't we tie it up?
+Dialogue: 0,0:04:08.70,0:04:11.04,dialogue,,0,0,0,,It's starting to look like that.
+Dialogue: 0,0:04:11.12,0:04:12.54,dialogue,,0,0,0,,Act like it hurts.
+Dialogue: 0,0:04:12.62,0:04:14.00,dialogue,,0,0,0,,Act like it hurts?
+Dialogue: 0,0:04:15.67,0:04:17.29,dialogue,,0,0,0,,What are they doing?
+Dialogue: 0,0:04:17.38,0:04:18.38,dialogue,,0,0,0,,Who knows?
+Dialogue: 0,0:04:19.00,0:04:21.42,dialogue,,0,0,0,,What other poses are there?
+Dialogue: 0,0:04:24.05,0:04:25.09,dialogue,,0,0,0,,Well...
+Dialogue: 0,0:04:27.14,0:04:29.06,dialogue,,0,0,0,,Ms. Fuji, can you untie me?
+Dialogue: 0,0:04:29.35,0:04:30.27,dialogue,,0,0,0,,What?
+Dialogue: 0,0:04:32.35,0:04:35.06,dialogue,,0,0,0,,Goodness...
+Dialogue: 0,0:04:36.23,0:04:37.73,dialogue,,0,0,0,,Ms. Fuji?
+Dialogue: 0,0:04:39.86,0:04:41.07,dialogue,,0,0,0,,The title is
+Dialogue: 0,0:04:41.49,0:04:42.90,dialogue,,0,0,0,,"Overthrow".
+Dialogue: 0,0:04:43.86,0:04:45.32,dialogue,,0,0,0,,That's so cool!
+Dialogue: 0,0:04:45.66,0:04:46.70,dialogue,,0,0,0,,Excuse me.
+Dialogue: 0,0:04:48.41,0:04:49.79,dialogue,,0,0,0,,It's Ms. Kohaku.
+Dialogue: 0,0:04:49.87,0:04:50.87,dialogue,,0,0,0,,Why are you here?
+Dialogue: 0,0:04:50.95,0:04:52.58,dialogue,,0,0,0,,We were just getting started.
+Dialogue: 0,0:04:52.66,0:04:55.62,dialogue,,0,0,0,,What do you think\Nyou're doing here in public?
+Dialogue: 0,0:04:56.67,0:04:58.42,dialogue,,0,0,0,,Ms. Fuji didn't come back,
+Dialogue: 0,0:04:58.50,0:05:00.75,dialogue,,0,0,0,,so I asked Ms. Suo\Nand she said you were here.
+Dialogue: 0,0:05:00.84,0:05:02.17,dialogue,,0,0,0,,In the end,
+Dialogue: 0,0:05:02.67,0:05:04.80,dialogue,,0,0,0,,what are the four of you doing here?
+Dialogue: 0,0:05:05.55,0:05:06.72,dialogue,,0,0,0,,You guys are here too.
+Dialogue: 0,0:05:06.80,0:05:08.68,dialogue,,0,0,0,,I thought Asagi was in real trouble.
+Dialogue: 0,0:05:08.76,0:05:10.10,dialogue,,0,0,0,,You scared us.
+Dialogue: 0,0:05:11.72,0:05:12.56,dialogue,,0,0,0,,Well,
+Dialogue: 0,0:05:12.64,0:05:14.77,dialogue,,0,0,0,,if you don't like\Nthis kind of intimate filming,
+Dialogue: 0,0:05:14.85,0:05:16.27,dialogue,,0,0,0,,you can just reject her.
+Dialogue: 0,0:05:16.35,0:05:17.40,dialogue,,0,0,0,,What?
+Dialogue: 0,0:05:17.48,0:05:19.65,dialogue,,0,0,0,,I was indeed surprised\Nwhen she approached me.
+Dialogue: 0,0:05:19.73,0:05:21.40,dialogue,,0,0,0,,But Ms. Fuji smelled really good.
+Dialogue: 0,0:05:21.65,0:05:22.90,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:05:23.32,0:05:24.15,dialogue,,0,0,0,,Anyway,
+Dialogue: 0,0:05:24.24,0:05:25.99,dialogue,,0,0,0,,Ms. Fuji, it's time for you to go home.
+Dialogue: 0,0:05:26.07,0:05:27.07,dialogue,,0,0,0,,What?
+Dialogue: 0,0:05:27.16,0:05:28.57,dialogue,,0,0,0,,Ms. Fuji.
+Dialogue: 0,0:05:28.66,0:05:29.70,dialogue,,0,0,0,,Ms. Fuji.
+Dialogue: 0,0:05:30.87,0:05:33.70,dialogue,,0,0,0,,If you need a model next time,\Nremember to call me.
+Dialogue: 0,0:05:34.79,0:05:36.21,dialogue,,0,0,0,,I must repay you then.
+Dialogue: 0,0:05:36.54,0:05:37.75,dialogue,,0,0,0,,What do you want?
+Dialogue: 0,0:05:38.25,0:05:40.59,dialogue,,0,0,0,,I don't need a reward.
+Dialogue: 0,0:05:41.25,0:05:43.92,dialogue,,0,0,0,,I want to read your manga.
+Dialogue: 0,0:05:45.97,0:05:47.97,dialogue,,0,0,0,,Sure, but it's R18.
+Dialogue: 0,0:05:48.05,0:05:49.30,dialogue,,0,0,0,,Absolutely not.
+Dialogue: 0,0:05:51.85,0:05:55.77,dialogue,,0,0,0,,In the end, I didn't get\Nto read Ms. Fuji's manga.
+Dialogue: 0,0:05:55.85,0:05:57.56,dialogue,,0,0,0,,I'm her model after all.
+Dialogue: 0,0:05:57.64,0:06:00.52,dialogue,,0,0,0,,You've been tricked, haven't you?
+Dialogue: 0,0:06:01.02,0:06:02.36,dialogue,,0,0,0,,Don't you find it strange?
+Dialogue: 0,0:06:03.44,0:06:04.53,dialogue,,0,0,0,,What's strange?
+Dialogue: 0,0:06:04.74,0:06:08.16,dialogue,,0,0,0,,Tokiwa and Asagi started\Nflirting with girls after the mixer.
+Dialogue: 0,0:06:08.24,0:06:10.12,dialogue,,0,0,0,,Why didn't anything happen to me?
+Dialogue: 0,0:06:10.20,0:06:11.99,dialogue,,0,0,0,,I didn't flirt with any girls.
+Dialogue: 0,0:06:12.08,0:06:13.79,dialogue,,0,0,0,,I haven't forgotten that
+Dialogue: 0,0:06:13.87,0:06:16.04,dialogue,,0,0,0,,you held hands with Ms. Suo, you traitor.
+Dialogue: 0,0:06:16.25,0:06:17.21,dialogue,,0,0,0,,Based on the order,
+Dialogue: 0,0:06:17.29,0:06:19.08,dialogue,,0,0,0,,Kohaku and I should be next.
+Dialogue: 0,0:06:19.46,0:06:20.67,dialogue,,0,0,0,,However, nothing happened.
+Dialogue: 0,0:06:20.75,0:06:22.54,dialogue,,0,0,0,,Why is that so?
+Dialogue: 0,0:06:22.63,0:06:24.17,dialogue,,0,0,0,,Tell me, Asagi!
+Dialogue: 0,0:06:24.25,0:06:25.30,dialogue,,0,0,0,,What?
+Dialogue: 0,0:06:28.47,0:06:29.93,dialogue,,0,0,0,,Maybe she hates you?
+Dialogue: 0,0:06:32.35,0:06:33.22,dialogue,,0,0,0,,Hey.
+Dialogue: 0,0:06:33.31,0:06:34.68,dialogue,,0,0,0,,Why did you say that?
+Dialogue: 0,0:06:34.77,0:06:36.02,dialogue,,0,0,0,,Did I say something wrong?
+Dialogue: 0,0:06:36.10,0:06:37.89,dialogue,,0,0,0,,I'm sorry, Hagi.
+Dialogue: 0,0:06:38.52,0:06:39.90,dialogue,,0,0,0,,Indeed, when we met last time,
+Dialogue: 0,0:06:40.35,0:06:41.90,dialogue,,0,0,0,,we didn't even look at each other,
+Dialogue: 0,0:06:41.98,0:06:43.36,dialogue,,0,0,0,,let alone talk.
+Dialogue: 0,0:06:43.73,0:06:46.40,dialogue,,0,0,0,,Is she not interested in me?
+Dialogue: 0,0:06:48.86,0:06:50.61,dialogue,,0,0,0,,Well, I...
+Dialogue: 0,0:06:52.57,0:06:54.28,dialogue,,0,0,0,,I like petite and cute girls
+Dialogue: 0,0:06:54.37,0:06:57.41,dialogue,,0,0,0,,more than cool girls!
+Dialogue: 0,0:07:00.04,0:07:01.38,dialogue,,0,0,0,,Well...
+Dialogue: 0,0:07:02.67,0:07:04.38,dialogue,,0,0,0,,Thank you for your patronage.
+Dialogue: 0,0:07:11.34,0:07:12.34,dialogue,,0,0,0,,Hello.
+Dialogue: 0,0:07:12.80,0:07:14.30,dialogue,,0,0,0,,What kind of curse are we under?
+Dialogue: 0,0:07:14.39,0:07:16.31,dialogue,,0,0,0,,I only meet you\Nwhen you're in men's attire.
+Dialogue: 0,0:07:16.39,0:07:17.22,dialogue,,0,0,0,,What?
+Dialogue: 0,0:07:17.56,0:07:19.48,dialogue,,0,0,0,,A customer left something behind,
+Dialogue: 0,0:07:19.56,0:07:20.77,dialogue,,0,0,0,,so I brought it here.
+Dialogue: 0,0:07:20.85,0:07:22.10,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:07:22.19,0:07:24.23,dialogue,,0,0,0,,I need to get back to the shop.
+Dialogue: 0,0:07:24.86,0:07:25.94,dialogue,,0,0,0,,Please excuse me.
+Dialogue: 0,0:07:26.02,0:07:27.90,dialogue,,0,0,0,,Hey, wait.
+Dialogue: 0,0:07:30.32,0:07:32.91,dialogue,,0,0,0,,- Why is it raining all of a sudden?\N- Kohaku, come here.
+Dialogue: 0,0:07:32.99,0:07:33.82,dialogue,,0,0,0,,You'll get wet.
+Dialogue: 0,0:07:46.09,0:07:47.63,dialogue,,0,0,0,,It's probably just a thunderstorm.
+Dialogue: 0,0:07:47.71,0:07:49.84,dialogue,,0,0,0,,I don't feel anything romantic at all.
+Dialogue: 0,0:07:50.34,0:07:53.51,dialogue,,0,0,0,,Taking shelter from the rain together\Nshould be the most romantic scene,
+Dialogue: 0,0:07:53.59,0:07:56.10,dialogue,,0,0,0,,but here I am next to a handsome guy.
+Dialogue: 0,0:07:56.97,0:07:59.89,dialogue,,0,0,0,,The ladies passing by\Nare clearly only interested in Kohaku.
+Dialogue: 0,0:08:00.77,0:08:03.98,dialogue,,0,0,0,,If only Kohaku was dressed as a girl now.
+Dialogue: 0,0:08:04.06,0:08:06.19,dialogue,,0,0,0,,She looked really cute in the photo.
+Dialogue: 0,0:08:06.27,0:08:08.48,dialogue,,0,0,0,,If we became friends,\Nwould she dress up for me?
+Dialogue: 0,0:08:11.57,0:08:14.16,dialogue,,0,0,0,,Kohaku, you're soaking wet.
+Dialogue: 0,0:08:14.24,0:08:15.62,dialogue,,0,0,0,,Your clothes are all soaked.
+Dialogue: 0,0:08:15.74,0:08:16.70,dialogue,,0,0,0,,What?
+Dialogue: 0,0:08:17.99,0:08:19.20,dialogue,,0,0,0,,- Catch it.\N- What?
+Dialogue: 0,0:08:19.29,0:08:21.50,dialogue,,0,0,0,,I'm not excited at all.
+Dialogue: 0,0:08:21.58,0:08:23.37,dialogue,,0,0,0,,I just think it's an eyesore.
+Dialogue: 0,0:08:23.46,0:08:25.00,dialogue,,0,0,0,,Anyway, use it to cover yourself.
+Dialogue: 0,0:08:25.08,0:08:27.92,dialogue,,0,0,0,,But your clothes will get wet.
+Dialogue: 0,0:08:28.00,0:08:29.55,dialogue,,0,0,0,,That's not the point.
+Dialogue: 0,0:08:29.63,0:08:31.63,dialogue,,0,0,0,,It's not good for a girl to catch a cold.
+Dialogue: 0,0:08:31.76,0:08:34.09,dialogue,,0,0,0,,Well then, I won't hold back.
+Dialogue: 0,0:08:34.59,0:08:36.09,dialogue,,0,0,0,,Please put it on.
+Dialogue: 0,0:08:38.06,0:08:40.43,dialogue,,0,0,0,,Kohaku is wearing men's clothes now.
+Dialogue: 0,0:08:40.52,0:08:42.27,dialogue,,0,0,0,,Why do I feel so shy?
+Dialogue: 0,0:08:42.35,0:08:43.39,dialogue,,0,0,0,,She looks like a man.
+Dialogue: 0,0:08:43.48,0:08:45.27,dialogue,,0,0,0,,There's nothing to be embarrassed about.
+Dialogue: 0,0:08:53.15,0:08:54.82,dialogue,,0,0,0,,What? She's so cute.
+Dialogue: 0,0:08:54.91,0:08:58.20,dialogue,,0,0,0,,No, it's weird\Nto call a handsome guy cute.
+Dialogue: 0,0:08:59.16,0:09:00.58,dialogue,,0,0,0,,I'm a guy after all.
+Dialogue: 0,0:09:00.66,0:09:02.58,dialogue,,0,0,0,,Kohaku is still a girl despite her attire.
+Dialogue: 0,0:09:02.66,0:09:03.50,dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:09:03.58,0:09:06.12,dialogue,,0,0,0,,My heart flutters because she's a girl,
+Dialogue: 0,0:09:06.21,0:09:08.29,dialogue,,0,0,0,,not because I'm attracted\Nto handsome guys.
+Dialogue: 0,0:09:09.25,0:09:10.21,dialogue,,0,0,0,,Mr. Hagi?
+Dialogue: 0,0:09:11.88,0:09:13.34,dialogue,,0,0,0,,You there.
+Dialogue: 0,0:09:13.84,0:09:15.93,dialogue,,0,0,0,,If you don't mind,\Nyou can use this umbrella.
+Dialogue: 0,0:09:16.43,0:09:18.47,dialogue,,0,0,0,,But there's only one.
+Dialogue: 0,0:09:19.68,0:09:21.01,dialogue,,0,0,0,,I'm sorry.
+Dialogue: 0,0:09:21.10,0:09:22.68,dialogue,,0,0,0,,Thank you so much.
+Dialogue: 0,0:09:25.19,0:09:27.02,dialogue,,0,0,0,,Mr. Hagi, are you going to the station?
+Dialogue: 0,0:09:27.40,0:09:28.61,dialogue,,0,0,0,,- I'll walk you there.\N- What?
+Dialogue: 0,0:09:28.69,0:09:30.32,dialogue,,0,0,0,,No, I'll walk you there.
+Dialogue: 0,0:09:30.40,0:09:32.11,dialogue,,0,0,0,,- But...\N- It's okay.
+Dialogue: 0,0:09:36.15,0:09:39.32,dialogue,,0,0,0,,This must be what they call\Nwalking together under an umbrella.
+Dialogue: 0,0:09:40.16,0:09:42.12,dialogue,,0,0,0,,Damn it. I brushed against her shoulder.
+Dialogue: 0,0:09:42.20,0:09:43.20,dialogue,,0,0,0,,She's so skinny.
+Dialogue: 0,0:09:43.79,0:09:45.21,dialogue,,0,0,0,,He's a handsome dude.
+Dialogue: 0,0:09:45.29,0:09:47.21,dialogue,,0,0,0,,I can't fall for him.
+Dialogue: 0,0:09:47.71,0:09:48.92,dialogue,,0,0,0,,This is our shop.
+Dialogue: 0,0:09:49.00,0:09:50.00,dialogue,,0,0,0,,It's so close.
+Dialogue: 0,0:09:52.46,0:09:54.38,dialogue,,0,0,0,,Thank you for walking me back.
+Dialogue: 0,0:09:54.46,0:09:56.38,dialogue,,0,0,0,,This distance is nothing.
+Dialogue: 0,0:09:56.47,0:09:57.89,dialogue,,0,0,0,,Do you want to come in?
+Dialogue: 0,0:09:57.97,0:10:00.30,dialogue,,0,0,0,,What? No, it's way too challenging.
+Dialogue: 0,0:10:00.39,0:10:01.39,dialogue,,0,0,0,,I'll come next time.
+Dialogue: 0,0:10:01.47,0:10:03.31,dialogue,,0,0,0,,- Goodbye then.\N- Okay.
+Dialogue: 0,0:10:04.77,0:10:05.89,dialogue,,0,0,0,,Well,
+Dialogue: 0,0:10:06.14,0:10:08.23,dialogue,,0,0,0,,when should I return the jacket to you?
+Dialogue: 0,0:10:28.75,0:10:30.04,dialogue,,0,0,0,,Tokiwa!
+Dialogue: 0,0:10:30.25,0:10:31.63,dialogue,,0,0,0,,What's wrong?
+Dialogue: 0,0:10:31.75,0:10:35.51,dialogue,,0,0,0,,My heart is out of control!
+Dialogue: 0,0:10:35.59,0:10:37.38,dialogue,,0,0,0,,I accidentally left the jacket with her.
+Dialogue: 0,0:10:37.47,0:10:38.93,dialogue,,0,0,0,,What are you talking about?
+Dialogue: 0,0:10:41.51,0:10:43.18,dialogue,,0,0,0,,This belongs to a guy.
+Dialogue: 0,0:10:43.26,0:10:44.10,dialogue,,0,0,0,,Whose is it?
+Dialogue: 0,0:10:44.18,0:10:45.68,dialogue,,0,0,0,,Whose is it?
+Dialogue: 0,0:10:45.97,0:10:47.89,dialogue,,0,0,0,,Please get back to work.
+Dialogue: 0,0:10:54.44,0:10:56.32,dialogue,,0,0,0,,Come on, Tokiwa.
+Dialogue: 0,0:10:56.57,0:10:58.20,dialogue,,0,0,0,,Hold it properly.
+Dialogue: 0,0:10:59.70,0:11:01.74,dialogue,,0,0,0,,You'll fail if you shake it.
+Dialogue: 0,0:11:02.57,0:11:05.12,dialogue,,0,0,0,,I'll guide you well.
+Dialogue: 0,0:11:05.20,0:11:08.71,dialogue,,0,0,0,,How did it end up like this?
+Dialogue: 0,0:11:11.67,0:11:13.59,dialogue,,0,0,0,,You want us to come to your shop?
+Dialogue: 0,0:11:14.46,0:11:16.88,dialogue,,0,0,0,,We welcome male customers too.
+Dialogue: 0,0:11:17.09,0:11:19.22,dialogue,,0,0,0,,Why did you say that all of a sudden?
+Dialogue: 0,0:11:20.84,0:11:22.09,dialogue,,0,0,0,,I was hoping that
+Dialogue: 0,0:11:22.18,0:11:25.06,dialogue,,0,0,0,,you would ask me\Nif you could come to the shop,
+Dialogue: 0,0:11:25.14,0:11:27.43,dialogue,,0,0,0,,but you don't seem\Nto have that intention at all.
+Dialogue: 0,0:11:28.10,0:11:29.94,dialogue,,0,0,0,,Tokiwa, I want to go.
+Dialogue: 0,0:11:30.02,0:11:31.02,dialogue,,0,0,0,,Let's go together.
+Dialogue: 0,0:11:31.10,0:11:33.98,dialogue,,0,0,0,,- All right, if it's just for once.\N- Walking back silently.
+Dialogue: 0,0:11:34.06,0:11:35.52,dialogue,,0,0,0,,Very good. It's a deal then.
+Dialogue: 0,0:11:36.11,0:11:37.40,dialogue,,0,0,0,,Even so,
+Dialogue: 0,0:11:37.86,0:11:39.65,dialogue,,0,0,0,,I still can't bring myself to go in.
+Dialogue: 0,0:11:41.11,0:11:42.91,dialogue,,0,0,0,,The whole shop is sparkling.
+Dialogue: 0,0:11:42.99,0:11:46.08,dialogue,,0,0,0,,Can we really go in?
+Dialogue: 0,0:11:46.16,0:11:47.08,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:11:48.12,0:11:49.58,dialogue,,0,0,0,,Suo.
+Dialogue: 0,0:11:49.83,0:11:52.79,dialogue,,0,0,0,,You wouldn't come in,\Nso I came out to see what you were up to.
+Dialogue: 0,0:11:52.88,0:11:53.96,dialogue,,0,0,0,,Where is Hagi?
+Dialogue: 0,0:11:54.04,0:11:55.34,dialogue,,0,0,0,,Him?
+Dialogue: 0,0:11:55.67,0:11:58.01,dialogue,,0,0,0,,If I see Kohaku now,
+Dialogue: 0,0:11:58.09,0:12:00.55,dialogue,,0,0,0,,I won't be in a good mood.
+Dialogue: 0,0:12:00.63,0:12:02.89,dialogue,,0,0,0,,It might open some strange door.
+Dialogue: 0,0:12:02.97,0:12:04.93,dialogue,,0,0,0,,But I'm not sure if I should do that.
+Dialogue: 0,0:12:05.14,0:12:06.18,dialogue,,0,0,0,,That's what he said.
+Dialogue: 0,0:12:07.43,0:12:09.02,dialogue,,0,0,0,,Anyway, let's go in.
+Dialogue: 0,0:12:11.23,0:12:13.94,dialogue,,0,0,0,,Welcome to Rose,\Nthe men's clothing-themed bar.
+Dialogue: 0,0:12:14.73,0:12:16.52,dialogue,,0,0,0,,- Welcome.\N- Welcome.
+Dialogue: 0,0:12:18.07,0:12:19.07,dialogue,,0,0,0,,Wait a minute.
+Dialogue: 0,0:12:19.15,0:12:20.99,dialogue,,0,0,0,,We don't do that here.
+Dialogue: 0,0:12:21.53,0:12:23.07,dialogue,,0,0,0,,- It's full of handsome guys.\N- Hello!
+Dialogue: 0,0:12:23.16,0:12:24.66,dialogue,,0,0,0,,What is this place?
+Dialogue: 0,0:12:24.95,0:12:26.95,dialogue,,0,0,0,,Don't be scared.
+Dialogue: 0,0:12:27.53,0:12:28.79,dialogue,,0,0,0,,Here's some water.
+Dialogue: 0,0:12:28.87,0:12:29.95,dialogue,,0,0,0,,Here's our menu.
+Dialogue: 0,0:12:30.04,0:12:31.41,dialogue,,0,0,0,,What would you like to drink?
+Dialogue: 0,0:12:31.50,0:12:33.83,dialogue,,0,0,0,,I recommend our special cocktail.
+Dialogue: 0,0:12:33.92,0:12:35.17,dialogue,,0,0,0,,I'll have that.
+Dialogue: 0,0:12:35.25,0:12:36.29,dialogue,,0,0,0,,Okay.
+Dialogue: 0,0:12:37.04,0:12:38.21,dialogue,,0,0,0,,Fuji.
+Dialogue: 0,0:12:44.30,0:12:45.97,dialogue,,0,0,0,,He's so cool.
+Dialogue: 0,0:12:55.65,0:12:56.61,dialogue,,0,0,0,,Here you go.
+Dialogue: 0,0:12:57.56,0:12:59.27,dialogue,,0,0,0,,It's so pretty.
+Dialogue: 0,0:12:59.36,0:13:00.69,dialogue,,0,0,0,,What color is this?
+Dialogue: 0,0:13:01.36,0:13:02.57,dialogue,,0,0,0,,It's my CP color.
+Dialogue: 0,0:13:02.65,0:13:04.20,dialogue,,0,0,0,,Your CP color?
+Dialogue: 0,0:13:04.32,0:13:06.66,dialogue,,0,0,0,,The top is the attacker,\Nthe bottom is the receiver.
+Dialogue: 0,0:13:08.24,0:13:10.16,dialogue,,0,0,0,,Somehow, when I see them interact,
+Dialogue: 0,0:13:10.24,0:13:11.54,dialogue,,0,0,0,,I feel calm.
+Dialogue: 0,0:13:11.62,0:13:13.71,dialogue,,0,0,0,,They're the same as usual.
+Dialogue: 0,0:13:14.67,0:13:17.00,dialogue,,0,0,0,,But how should I put it?
+Dialogue: 0,0:13:17.08,0:13:20.21,dialogue,,0,0,0,,It's so different from the maid café.
+Dialogue: 0,0:13:20.59,0:13:22.01,dialogue,,0,0,0,,Maid café?
+Dialogue: 0,0:13:22.34,0:13:23.30,dialogue,,0,0,0,,What?
+Dialogue: 0,0:13:23.51,0:13:24.88,dialogue,,0,0,0,,Have you been there?
+Dialogue: 0,0:13:25.22,0:13:26.89,dialogue,,0,0,0,,Hagi invited me to go before,
+Dialogue: 0,0:13:26.97,0:13:28.51,dialogue,,0,0,0,,but I've only been there once.
+Dialogue: 0,0:13:30.14,0:13:31.64,dialogue,,0,0,0,,We ordered omurice.
+Dialogue: 0,0:13:32.77,0:13:33.89,dialogue,,0,0,0,,After that,
+Dialogue: 0,0:13:33.98,0:13:35.39,dialogue,,0,0,0,,we went straight home.
+Dialogue: 0,0:13:38.15,0:13:39.52,dialogue,,0,0,0,,Suo?
+Dialogue: 0,0:13:39.61,0:13:41.98,dialogue,,0,0,0,,Why don't you try our omurice too?
+Dialogue: 0,0:13:42.94,0:13:44.07,dialogue,,0,0,0,,One omurice, please.
+Dialogue: 0,0:13:44.15,0:13:45.15,dialogue,,0,0,0,,Here you go.
+Dialogue: 0,0:13:45.24,0:13:46.20,dialogue,,0,0,0,,That was fast.
+Dialogue: 0,0:13:46.61,0:13:48.49,dialogue,,0,0,0,,Here, take the ketchup.
+Dialogue: 0,0:13:48.57,0:13:50.41,dialogue,,0,0,0,,What? Me?
+Dialogue: 0,0:13:51.33,0:13:52.70,dialogue,,0,0,0,,Here we go.
+Dialogue: 0,0:13:58.63,0:14:00.29,dialogue,,0,0,0,,Don't you think you're too close?
+Dialogue: 0,0:14:00.38,0:14:01.80,dialogue,,0,0,0,,Squeeze the ketchup together.
+Dialogue: 0,0:14:01.88,0:14:03.59,dialogue,,0,0,0,,That's our specialty.
+Dialogue: 0,0:14:03.67,0:14:06.01,dialogue,,0,0,0,,Wait.
+Dialogue: 0,0:14:06.76,0:14:08.18,dialogue,,0,0,0,,Come on, Tokiwa.
+Dialogue: 0,0:14:08.26,0:14:09.80,dialogue,,0,0,0,,Hold it properly.
+Dialogue: 0,0:14:10.14,0:14:11.89,dialogue,,0,0,0,,You'll fail if you shake it.
+Dialogue: 0,0:14:14.47,0:14:17.10,dialogue,,0,0,0,,I'll guide you well.
+Dialogue: 0,0:14:24.74,0:14:25.78,dialogue,,0,0,0,,Are you okay?
+Dialogue: 0,0:14:25.86,0:14:28.82,dialogue,,0,0,0,,I don't remember what happened\Nafter I got the ketchup.
+Dialogue: 0,0:14:29.07,0:14:31.20,dialogue,,0,0,0,,Suo, you're so aggressive today.
+Dialogue: 0,0:14:31.28,0:14:32.28,dialogue,,0,0,0,,Am I?
+Dialogue: 0,0:14:32.37,0:14:34.12,dialogue,,0,0,0,,But your writing is good.
+Dialogue: 0,0:14:34.45,0:14:35.41,dialogue,,0,0,0,,Look.
+Dialogue: 0,0:14:39.17,0:14:40.58,dialogue,,0,0,0,,Suo.
+Dialogue: 0,0:14:40.83,0:14:41.88,dialogue,,0,0,0,,What's this?
+Dialogue: 0,0:14:45.55,0:14:47.80,dialogue,,0,0,0,,Moe moe kyun.
+Dialogue: 0,0:14:48.88,0:14:50.47,dialogue,,0,0,0,,Between me and the maid,
+Dialogue: 0,0:14:50.55,0:14:52.30,dialogue,,0,0,0,,who excites you more?
+Dialogue: 0,0:14:54.06,0:14:57.52,dialogue,,0,0,0,,Suo.
+Dialogue: 0,0:14:59.02,0:15:01.27,dialogue,,0,0,0,,I think she cares a lot about that.
+Dialogue: 0,0:15:01.36,0:15:02.40,dialogue,,0,0,0,,Why?
+Dialogue: 0,0:15:02.69,0:15:04.32,dialogue,,0,0,0,,It's delicious.
+Dialogue: 0,0:15:04.40,0:15:05.61,dialogue,,0,0,0,,I'll have another one.
+Dialogue: 0,0:15:05.86,0:15:07.19,dialogue,,0,0,0,,Thank you.
+Dialogue: 0,0:15:08.15,0:15:09.28,dialogue,,0,0,0,,Welcome.
+Dialogue: 0,0:15:11.74,0:15:13.66,dialogue,,0,0,0,,There are more people now.
+Dialogue: 0,0:15:13.74,0:15:17.37,dialogue,,0,0,0,,We should go home now.
+Dialogue: 0,0:15:17.45,0:15:20.00,dialogue,,0,0,0,,So...
+Dialogue: 0,0:15:20.58,0:15:23.84,dialogue,,0,0,0,,I can't eat if you keep staring at me.
+Dialogue: 0,0:15:25.17,0:15:27.30,dialogue,,0,0,0,,You haven't touched your spoon.
+Dialogue: 0,0:15:27.38,0:15:28.63,dialogue,,0,0,0,,Do you want me to feed you?
+Dialogue: 0,0:15:28.97,0:15:30.80,dialogue,,0,0,0,,I can feed myself.
+Dialogue: 0,0:15:30.88,0:15:32.68,dialogue,,0,0,0,,I want a bite.
+Dialogue: 0,0:15:33.39,0:15:35.14,dialogue,,0,0,0,,You feed yourself too.
+Dialogue: 0,0:15:36.68,0:15:37.56,dialogue,,0,0,0,,Ms. Suo
+Dialogue: 0,0:15:37.64,0:15:39.48,dialogue,,0,0,0,,Table 2 is asking for you.
+Dialogue: 0,0:15:40.69,0:15:42.10,dialogue,,0,0,0,,Please wait a moment.
+Dialogue: 0,0:15:44.73,0:15:46.61,dialogue,,0,0,0,,Hi, sorry to keep you waiting.
+Dialogue: 0,0:15:46.69,0:15:50.20,dialogue,,0,0,0,,Suo is really popular.
+Dialogue: 0,0:15:50.74,0:15:53.32,dialogue,,0,0,0,,She probably doesn't have time\Nfor someone like me.
+Dialogue: 0,0:15:54.78,0:15:56.08,dialogue,,0,0,0,,Hey.
+Dialogue: 0,0:15:56.16,0:15:58.66,dialogue,,0,0,0,,Kohaku, join us for a chat.
+Dialogue: 0,0:16:01.00,0:16:02.08,dialogue,,0,0,0,,What did you say?
+Dialogue: 0,0:16:02.17,0:16:03.25,dialogue,,0,0,0,,Hey?
+Dialogue: 0,0:16:03.33,0:16:05.67,dialogue,,0,0,0,,Well, let's chat.
+Dialogue: 0,0:16:07.05,0:16:08.59,dialogue,,0,0,0,,Chat?
+Dialogue: 0,0:16:08.67,0:16:09.67,dialogue,,0,0,0,,Sure.
+Dialogue: 0,0:16:10.55,0:16:13.39,dialogue,,0,0,0,,Entertain me then.
+Dialogue: 0,0:16:14.64,0:16:16.18,dialogue,,0,0,0,,Ms. Kohaku.
+Dialogue: 0,0:16:17.68,0:16:20.10,dialogue,,0,0,0,,Hey, your glass is empty.
+Dialogue: 0,0:16:21.52,0:16:22.77,dialogue,,0,0,0,,What can I do with you?
+Dialogue: 0,0:16:22.85,0:16:24.27,dialogue,,0,0,0,,You'll have the same, right?
+Dialogue: 0,0:16:24.35,0:16:25.44,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:16:26.86,0:16:28.48,dialogue,,0,0,0,,Be good and wait for me.
+Dialogue: 0,0:16:29.03,0:16:29.99,dialogue,,0,0,0,,What?
+Dialogue: 0,0:16:30.28,0:16:31.28,dialogue,,0,0,0,,What?
+Dialogue: 0,0:16:32.07,0:16:33.07,dialogue,,0,0,0,,Ms. Fuji.
+Dialogue: 0,0:16:33.16,0:16:35.78,dialogue,,0,0,0,,Two more cocktails, please.
+Dialogue: 0,0:16:36.16,0:16:37.20,dialogue,,0,0,0,,45 points.
+Dialogue: 0,0:16:37.28,0:16:38.20,dialogue,,0,0,0,,What?
+Dialogue: 0,0:16:38.29,0:16:39.24,dialogue,,0,0,0,,Why?
+Dialogue: 0,0:16:39.33,0:16:40.95,dialogue,,0,0,0,,I'm already acting like a bossy CEO.
+Dialogue: 0,0:16:41.33,0:16:42.41,dialogue,,0,0,0,,A bossy CEO
+Dialogue: 0,0:16:42.50,0:16:44.25,dialogue,,0,0,0,,won't touch the head
+Dialogue: 0,0:16:44.33,0:16:45.63,dialogue,,0,0,0,,of a man he just met.
+Dialogue: 0,0:16:47.67,0:16:48.71,dialogue,,0,0,0,,By the way,
+Dialogue: 0,0:16:48.80,0:16:52.38,dialogue,,0,0,0,,why am I the only one\Nwith a bossy CEO character?
+Dialogue: 0,0:16:52.47,0:16:54.72,dialogue,,0,0,0,,We have one too.
+Dialogue: 0,0:16:55.18,0:16:59.18,dialogue,,0,0,0,,Suo is the prince and I'm the lazy type.
+Dialogue: 0,0:16:59.26,0:17:02.23,dialogue,,0,0,0,,You're just acting as you are.
+Dialogue: 0,0:17:02.73,0:17:04.60,dialogue,,0,0,0,,There's also the playful type
+Dialogue: 0,0:17:04.69,0:17:06.19,dialogue,,0,0,0,,and the big brother type.
+Dialogue: 0,0:17:06.65,0:17:10.11,dialogue,,0,0,0,,But I'm not familiar\Nwith a bossy CEO character.
+Dialogue: 0,0:17:10.82,0:17:14.11,dialogue,,0,0,0,,Bossy CEOs are knowledgeable.
+Dialogue: 0,0:17:14.74,0:17:16.87,dialogue,,0,0,0,,At first glance, he's an arrogant jerk,
+Dialogue: 0,0:17:16.95,0:17:20.62,dialogue,,0,0,0,,but sometimes he's clumsy\Nand kind to people he's close to.
+Dialogue: 0,0:17:21.33,0:17:23.50,dialogue,,0,0,0,,That's how you make\Npeople develop feelings.
+Dialogue: 0,0:17:23.58,0:17:27.21,dialogue,,0,0,0,,That's your favorite manga, right?
+Dialogue: 0,0:17:27.33,0:17:29.55,dialogue,,0,0,0,,Be more arrogant.
+Dialogue: 0,0:17:29.63,0:17:31.21,dialogue,,0,0,0,,Don't be gentle to others so easily.
+Dialogue: 0,0:17:31.30,0:17:33.22,dialogue,,0,0,0,,What happened to Kohaku?
+Dialogue: 0,0:17:33.30,0:17:34.80,dialogue,,0,0,0,,Was she always like this?
+Dialogue: 0,0:17:34.88,0:17:38.68,dialogue,,0,0,0,,She's different from usual.\NShe's making my heart flutter.
+Dialogue: 0,0:17:38.76,0:17:41.39,dialogue,,0,0,0,,I thought she was angry for a moment.
+Dialogue: 0,0:17:41.47,0:17:43.73,dialogue,,0,0,0,,She even patted my head.
+Dialogue: 0,0:17:43.81,0:17:45.73,dialogue,,0,0,0,,It's been a while since someone patted me.
+Dialogue: 0,0:17:45.81,0:17:47.10,dialogue,,0,0,0,,It's kind of embarrassing.
+Dialogue: 0,0:17:49.44,0:17:50.90,dialogue,,0,0,0,,What was that hostility just now?
+Dialogue: 0,0:17:50.98,0:17:52.03,dialogue,,0,0,0,,Come on.
+Dialogue: 0,0:17:53.28,0:17:54.61,dialogue,,0,0,0,,By the way,
+Dialogue: 0,0:17:54.70,0:17:56.53,dialogue,,0,0,0,,when is Mr. Hagi coming?
+Dialogue: 0,0:17:57.66,0:18:00.33,dialogue,,0,0,0,,Hagi said he didn't want to come today.
+Dialogue: 0,0:18:00.62,0:18:03.04,dialogue,,0,0,0,,What? Mr. Hagi isn't coming?
+Dialogue: 0,0:18:03.12,0:18:04.54,dialogue,,0,0,0,,- You're too noisy.\N- It hurts.
+Dialogue: 0,0:18:04.87,0:18:05.79,dialogue,,0,0,0,,In that case,
+Dialogue: 0,0:18:05.87,0:18:08.83,dialogue,,0,0,0,,when can I return the jacket\NI borrowed the other day to him?
+Dialogue: 0,0:18:08.92,0:18:10.50,dialogue,,0,0,0,,Ms. Kohaku?
+Dialogue: 0,0:18:14.26,0:18:15.51,dialogue,,0,0,0,,Bossy CEO.
+Dialogue: 0,0:18:16.76,0:18:17.68,dialogue,,0,0,0,,Is she angry?
+Dialogue: 0,0:18:17.76,0:18:19.68,dialogue,,0,0,0,,She is angry, but why?
+Dialogue: 0,0:18:20.14,0:18:24.47,dialogue,,0,0,0,,How dare you lend me\Nyour stuff and run away?
+Dialogue: 0,0:18:25.35,0:18:27.39,dialogue,,0,0,0,,You've got some nerve.
+Dialogue: 0,0:18:27.77,0:18:28.73,dialogue,,0,0,0,,- What?\N- What?
+Dialogue: 0,0:18:29.77,0:18:31.48,dialogue,,0,0,0,,Tell Hagi
+Dialogue: 0,0:18:31.86,0:18:34.78,dialogue,,0,0,0,,that I'll pay him back what I owe him.
+Dialogue: 0,0:18:34.86,0:18:36.49,dialogue,,0,0,0,,Tell him to remember that.
+Dialogue: 0,0:18:48.46,0:18:52.29,dialogue,,0,0,0,,What did Hagi do to Kohaku?
+Dialogue: 0,0:18:52.38,0:18:54.63,dialogue,,0,0,0,,She's really angry.
+Dialogue: 0,0:18:55.67,0:18:57.63,dialogue,,0,0,0,,- Thank you very much.\N- Thank you very much.
+Dialogue: 0,0:19:00.68,0:19:04.18,dialogue,,0,0,0,,I think it's too much\Nfor me to play a bossy CEO.
+Dialogue: 0,0:19:06.43,0:19:07.73,dialogue,,0,0,0,,Do you think so?
+Dialogue: 0,0:19:07.81,0:19:11.02,dialogue,,0,0,0,,You were quite popular\Nwith the customers just now.
+Dialogue: 0,0:19:11.10,0:19:13.40,dialogue,,0,0,0,,That's true, but I don't know
+Dialogue: 0,0:19:13.48,0:19:15.03,dialogue,,0,0,0,,what's the right thing to do.
+Dialogue: 0,0:19:15.11,0:19:16.40,dialogue,,0,0,0,,It's difficult.
+Dialogue: 0,0:19:16.57,0:19:19.15,dialogue,,0,0,0,,Would you like to try a different role?
+Dialogue: 0,0:19:19.24,0:19:20.16,dialogue,,0,0,0,,Can I?
+Dialogue: 0,0:19:20.24,0:19:22.41,dialogue,,0,0,0,,Since you're so dedicated,
+Dialogue: 0,0:19:22.49,0:19:24.20,dialogue,,0,0,0,,you should be able to handle any role.
+Dialogue: 0,0:19:24.28,0:19:26.87,dialogue,,0,0,0,,Fuji, is there anything else we need?
+Dialogue: 0,0:19:30.04,0:19:31.89,dialogue,,0,0,0,,{\an8}This is all that's left.
+Dialogue: 0,0:19:33.50,0:19:35.38,dialogue,,0,0,0,,They're all abnormal characters.
+Dialogue: 0,0:19:35.46,0:19:37.88,dialogue,,0,0,0,,Don't you have any like the others?
+Dialogue: 0,0:19:37.97,0:19:39.22,dialogue,,0,0,0,,Normal settings are boring,
+Dialogue: 0,0:19:39.30,0:19:40.38,dialogue,,0,0,0,,so I threw them away.
+Dialogue: 0,0:19:40.47,0:19:41.64,dialogue,,0,0,0,,You threw them away?
+Dialogue: 0,0:19:45.72,0:19:46.68,dialogue,,0,0,0,,So?
+Dialogue: 0,0:19:46.77,0:19:48.27,dialogue,,0,0,0,,The perverted one aside,
+Dialogue: 0,0:19:48.35,0:19:50.77,dialogue,,0,0,0,,how do I act like someone\Nwith middle-school syndrome?
+Dialogue: 0,0:19:50.85,0:19:53.40,dialogue,,0,0,0,,Well, a teen with grandiose delusions.
+Dialogue: 0,0:19:54.48,0:19:57.90,dialogue,,0,0,0,,Ms. Fuji, are you all right?
+Dialogue: 0,0:19:58.36,0:20:01.70,dialogue,,0,0,0,,My right eye hurts.
+Dialogue: 0,0:20:02.41,0:20:04.49,dialogue,,0,0,0,,Does your eye hurt?
+Dialogue: 0,0:20:04.58,0:20:05.62,dialogue,,0,0,0,,Yes. Veto.
+Dialogue: 0,0:20:06.12,0:20:09.96,dialogue,,0,0,0,,I'm hurt that\Nyou didn't see through my joke.
+Dialogue: 0,0:20:10.04,0:20:12.58,dialogue,,0,0,0,,- This is too difficult for you, Kohaku.\N- Don't cry.
+Dialogue: 0,0:20:12.67,0:20:14.79,dialogue,,0,0,0,,What?
+Dialogue: 0,0:20:15.84,0:20:16.92,dialogue,,0,0,0,,If that's the case,
+Dialogue: 0,0:20:17.00,0:20:18.59,dialogue,,0,0,0,,all that's left is lovestruck.
+Dialogue: 0,0:20:18.67,0:20:20.38,dialogue,,0,0,0,,This is bad too.
+Dialogue: 0,0:20:20.47,0:20:23.30,dialogue,,0,0,0,,Suo tried it before.
+Dialogue: 0,0:20:24.05,0:20:25.30,dialogue,,0,0,0,,Me?
+Dialogue: 0,0:20:27.35,0:20:29.27,dialogue,,0,0,0,,Were you looking at someone else?
+Dialogue: 0,0:20:29.64,0:20:32.69,dialogue,,0,0,0,,You promised to only look at me.
+Dialogue: 0,0:20:33.31,0:20:34.90,dialogue,,0,0,0,,I'm so sad.
+Dialogue: 0,0:20:37.07,0:20:40.15,dialogue,,0,0,0,,Should I lock you up at home?
+Dialogue: 0,0:20:40.78,0:20:41.82,dialogue,,0,0,0,,Should I?
+Dialogue: 0,0:20:43.86,0:20:45.41,dialogue,,0,0,0,,Please lock me up!
+Dialogue: 0,0:20:45.49,0:20:46.53,dialogue,,0,0,0,,Me too!
+Dialogue: 0,0:20:46.62,0:20:47.53,dialogue,,0,0,0,,Me too!
+Dialogue: 0,0:20:47.62,0:20:48.83,dialogue,,0,0,0,,- Me too!\N- What?
+Dialogue: 0,0:20:48.91,0:20:51.41,dialogue,,0,0,0,,There were so many people\Nwho wanted to be locked up,
+Dialogue: 0,0:20:51.50,0:20:52.50,dialogue,,0,0,0,,so it was discarded.
+Dialogue: 0,0:20:52.58,0:20:54.00,dialogue,,0,0,0,,That did happen.
+Dialogue: 0,0:20:54.08,0:20:55.17,dialogue,,0,0,0,,What?
+Dialogue: 0,0:20:55.25,0:20:56.21,dialogue,,0,0,0,,Kohaku.
+Dialogue: 0,0:20:56.29,0:20:57.29,dialogue,,0,0,0,,Yes?
+Dialogue: 0,0:20:58.67,0:21:00.21,dialogue,,0,0,0,,What is this? Manga?
+Dialogue: 0,0:21:00.76,0:21:02.88,dialogue,,0,0,0,,I brought all the manga with bossy CEOs.
+Dialogue: 0,0:21:03.38,0:21:05.14,dialogue,,0,0,0,,You can use it as a reference.
+Dialogue: 0,0:21:05.68,0:21:06.97,dialogue,,0,0,0,,You shouldn't have.
+Dialogue: 0,0:21:07.05,0:21:09.39,dialogue,,0,0,0,,Thank you for bringing them.
+Dialogue: 0,0:21:10.85,0:21:12.43,dialogue,,0,0,0,,I'm sure if it were you,
+Dialogue: 0,0:21:12.52,0:21:15.27,dialogue,,0,0,0,,you'd surely be a bossy CEO.
+Dialogue: 0,0:21:15.35,0:21:16.90,dialogue,,0,0,0,,Ms. Fuji.
+Dialogue: 0,0:21:18.44,0:21:19.82,dialogue,,0,0,0,,You're right.
+Dialogue: 0,0:21:19.90,0:21:22.19,dialogue,,0,0,0,,I'll try a little harder.
+Dialogue: 0,0:21:22.69,0:21:24.78,dialogue,,0,0,0,,I'm sure you'll be fine.
+Dialogue: 0,0:21:25.16,0:21:26.62,dialogue,,0,0,0,,Just relax and enjoy the role.
+Dialogue: 0,0:21:26.70,0:21:27.82,dialogue,,0,0,0,,Okay.
+Dialogue: 0,0:21:28.12,0:21:30.70,dialogue,,0,0,0,,Ms. Fuji, I'm borrowing these manga.
+Dialogue: 0,0:21:31.54,0:21:32.66,dialogue,,0,0,0,,However,
+Dialogue: 0,0:21:32.75,0:21:34.92,dialogue,,0,0,0,,if it doesn't work out,
+Dialogue: 0,0:21:35.96,0:21:38.17,dialogue,,0,0,0,,let's try this next time.
+Dialogue: 0,0:21:38.25,0:21:40.09,dialogue,,0,0,0,,I'll work hard to become a bossy CEO.
+Dialogue: 0,0:21:50.14,0:21:51.06,dialogue,,0,0,0,,What?
+Dialogue: 0,0:23:25.23,0:23:26.44,dialogue,,0,0,0,,Hey, what should we do?
+Dialogue: 0,0:23:26.53,0:23:27.60,dialogue,,0,0,0,,I heard it's not good to go to a pub on a date.
+Dialogue: 0,0:23:27.60,0:23:28.53,dialogue,,0,0,0,,I heard it's not good to go to a pub on a date.
+Dialogue: 0,0:23:28.61,0:23:29.86,dialogue,,0,0,0,,- Why?\N- I don't know,
+Dialogue: 0,0:23:29.95,0:23:31.66,dialogue,,0,0,0,,but this magazine says so.
+Dialogue: 0,0:23:31.74,0:23:33.66,dialogue,,0,0,0,,Why not? Pubs are fun.
+Dialogue: 0,0:23:33.74,0:23:34.91,dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:23:34.99,0:23:38.79,dialogue,,0,0,0,,Next episode, The Story of Visiting a Pub.

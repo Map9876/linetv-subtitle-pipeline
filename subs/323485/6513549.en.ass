@@ -1,0 +1,442 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:18.37,0:00:20.75,5-normal,,0,0,0,,{\pos(948,148)\fs100\b1\bord6\c&H060303&\3c&H18FEFF&\fad(900,0)}Reincarnated as a {\c&H823EDD&}Sword {\c&H060303&}Season {\c&HCBA3F0&}2
+Dialogue: 0,0:01:30.52,0:01:34.49,4-normal,,0,0,0,,{\an4\bord4\fs80\b1\c&H000000&\3c&HC8C8C8&\fad(420,450)\pos(864.874,750)}Episode {\c&HF1A1F9&}10{\c&H000000&}:\NAll {\c&H483674&}Because of {\c&H000000&}the Princess's Words
+Dialogue: 0,0:11:52.90,0:11:53.85,5-normal,,0,0,0,,{\fs70\fad(300,0)\bord3\3c&HF4E2DD&\c&HFFFCFB&\b1\pos(1555,320)}Smugly
+Dialogue: 0,0:12:04.95,0:12:06.16,5-normal,,0,0,0,,{\fs80\fad(240,0)\bord4\3c&H6540B6&\c&H7862EA&\b1\pos(1710.874,960.934)}Smugly
+Dialogue: 0,0:12:05.32,0:12:06.16,5-normal,,0,0,0,,{\fs80\fad(240,0)\bord4\3c&H6940B9&\c&H7862EA&\b1\pos(280.474,155)}Smugly
+Dialogue: 0,0:23:33.93,0:23:39.93,5-normal,,0,0,0,,{\pos(965,358)\fs75\b1\bord0\c&HDEDEDE&}Next Episode
+Dialogue: 0,0:23:33.93,0:23:39.93,5-normal,,0,0,0,,{\pos(965,728)\fs100\b1\bord0\c&HDEDEDE&}Teacher's Weakness Is the Sword
+Dialogue: 0,0:01:31.30,0:01:32.42,dialogue,,0,0,0,,{\pos(448,983)}It's on fire!
+Dialogue: 0,0:01:32.50,0:01:34.38,dialogue,,0,0,0,,{\pos(448,983)}My house is…
+Dialogue: 0,0:01:37.01,0:01:38.59,dialogue,,0,0,0,,Sorry I'm late.
+Dialogue: 0,0:01:39.76,0:01:41.93,dialogue,,0,0,0,,But it's all right now.
+Dialogue: 0,0:01:44.81,0:01:45.81,dialogue,,0,0,0,,Fran!
+Dialogue: 0,0:01:50.69,0:01:52.48,dialogue,,0,0,0,,- Water Creator!\N- Water Creator!
+Dialogue: 0,0:01:53.98,0:01:55.61,dialogue,,0,0,0,,Water Magic?
+Dialogue: 0,0:01:55.69,0:01:57.49,dialogue,,0,0,0,,The fire is out…
+Dialogue: 0,0:02:01.41,0:02:02.41,dialogue,,0,0,0,,You brat!
+Dialogue: 0,0:02:02.49,0:02:04.20,dialogue,,0,0,0,,How dare you do that to Admiral Dwight!
+Dialogue: 0,0:02:04.29,0:02:05.58,dialogue,,0,0,0,,You damn rebel!
+Dialogue: 0,0:02:06.21,0:02:08.21,dialogue,,0,0,0,,How dare you set fire to our homes!
+Dialogue: 0,0:02:08.29,0:02:10.17,dialogue,,0,0,0,,How dare you put a child through that!
+Dialogue: 0,0:02:10.25,0:02:12.34,dialogue,,0,0,0,,Even a little girl like her\Nshowed some guts.
+Dialogue: 0,0:02:12.42,0:02:14.67,dialogue,,0,0,0,,If we don't stand up now,\Nwe're not worthy of the Seedrun bloodline!
+Dialogue: 0,0:02:16.26,0:02:17.47,dialogue,,0,0,0,,You bastards!
+Dialogue: 0,0:02:17.55,0:02:19.51,dialogue,,0,0,0,,Are you trying to defy King Suarez?
+Dialogue: 0,0:02:19.80,0:02:21.22,dialogue,,0,0,0,,Little girls.
+Dialogue: 0,0:02:21.68,0:02:24.60,dialogue,,0,0,0,,I'm sorry I didn't save you sooner.
+Dialogue: 0,0:02:25.02,0:02:27.10,dialogue,,0,0,0,,And thank you.
+Dialogue: 0,0:02:27.43,0:02:29.39,dialogue,,0,0,0,,That was truly satisfying.
+Dialogue: 0,0:02:30.48,0:02:32.06,dialogue,,0,0,0,,Satisfying?
+Dialogue: 0,0:02:32.15,0:02:33.94,dialogue,,0,0,0,,I'll kill you, old hag!
+Dialogue: 0,0:02:38.78,0:02:39.86,dialogue,,0,0,0,,Miriam.
+Dialogue: 0,0:02:40.16,0:02:42.62,dialogue,,0,0,0,,- Lady Miriam…\N- It's Miriam!
+Dialogue: 0,0:02:43.45,0:02:46.20,dialogue,,0,0,0,,Everyone, I know you had to endure so much
+Dialogue: 0,0:02:47.00,0:02:48.25,dialogue,,0,0,0,,just to keep us hidden.
+Dialogue: 0,0:02:49.21,0:02:50.42,dialogue,,0,0,0,,I'm so sorry.
+Dialogue: 0,0:02:50.87,0:02:52.71,dialogue,,0,0,0,,Lady Miriam.
+Dialogue: 0,0:02:52.79,0:02:54.80,dialogue,,0,0,0,,She's truly beloved.
+Dialogue: 0,0:02:54.88,0:02:58.59,dialogue,,0,0,0,,No wonder that pig couldn't buy them off\Nno matter how much he offered.
+Dialogue: 0,0:02:59.84,0:03:01.59,dialogue,,0,0,0,,Hey, back off!
+Dialogue: 0,0:03:01.68,0:03:02.89,dialogue,,0,0,0,,- Don't come any closer!\N- Kill them!
+Dialogue: 0,0:03:03.89,0:03:04.72,dialogue,,0,0,0,,Ma'am.
+Dialogue: 0,0:03:04.81,0:03:06.81,dialogue,,0,0,0,,Please take her somewhere safe.
+Dialogue: 0,0:03:07.31,0:03:08.56,dialogue,,0,0,0,,Leave it to me.
+Dialogue: 0,0:03:09.56,0:03:12.48,dialogue,,0,0,0,,Civilians fighting against\Nheavily armed soldiers…
+Dialogue: 0,0:03:12.56,0:03:13.90,dialogue,,0,0,0,,That should be impossible.
+Dialogue: 0,0:03:15.90,0:03:16.73,dialogue,,0,0,0,,Wait.
+Dialogue: 0,0:03:17.86,0:03:18.86,dialogue,,0,0,0,,What?
+Dialogue: 0,0:03:19.90,0:03:21.20,dialogue,,0,0,0,,They're all so strong.
+Dialogue: 0,0:03:21.28,0:03:22.41,dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:03:22.49,0:03:26.08,dialogue,,0,0,0,,The people of Seedrun\Nare all descendants of pirates.
+Dialogue: 0,0:03:26.70,0:03:27.91,dialogue,,0,0,0,,He went that way!
+Dialogue: 0,0:03:29.20,0:03:30.91,dialogue,,0,0,0,,Wait…
+Dialogue: 0,0:03:31.71,0:03:33.50,dialogue,,0,0,0,,How dare you do such a thing.
+Dialogue: 0,0:03:33.58,0:03:34.96,dialogue,,0,0,0,,I know you.
+Dialogue: 0,0:03:35.04,0:03:37.09,dialogue,,0,0,0,,This guy has a younger sister, right?
+Dialogue: 0,0:03:37.17,0:03:39.38,dialogue,,0,0,0,,I'll make you suffer\Njust like that child did earlier.
+Dialogue: 0,0:03:39.46,0:03:41.22,dialogue,,0,0,0,,Stop!
+Dialogue: 0,0:03:43.55,0:03:46.05,dialogue,,0,0,0,,A guy like you doesn't deserve\Nto be called a Seedrunian.
+Dialogue: 0,0:03:46.14,0:03:49.06,dialogue,,0,0,0,,Cripple his limbs\Nand throw him into the sea!
+Dialogue: 0,0:03:49.14,0:03:50.39,dialogue,,0,0,0,,- Yes!\N- Yes!
+Dialogue: 0,0:03:50.48,0:03:52.56,dialogue,,0,0,0,,Stop!
+Dialogue: 0,0:03:52.64,0:03:53.90,dialogue,,0,0,0,,Please wait!
+Dialogue: 0,0:03:57.94,0:03:59.78,dialogue,,0,0,0,,Lady Sellimea…
+Dialogue: 0,0:03:59.86,0:04:01.07,dialogue,,0,0,0,,Sister.
+Dialogue: 0,0:04:02.28,0:04:03.91,dialogue,,0,0,0,,If you continue doing this,
+Dialogue: 0,0:04:03.99,0:04:07.28,dialogue,,0,0,0,,you're no better than Suarez.
+Dialogue: 0,0:04:09.20,0:04:11.21,dialogue,,0,0,0,,We are different from them.
+Dialogue: 0,0:04:12.50,0:04:13.62,dialogue,,0,0,0,,Let's act with integrity…
+Dialogue: 0,0:04:13.71,0:04:17.75,dialogue,,0,0,0,,so that we can hold our heads high\Nwhen we speak to our children.
+Dialogue: 0,0:04:22.59,0:04:23.55,dialogue,,0,0,0,,Everyone.
+Dialogue: 0,0:04:23.97,0:04:27.80,dialogue,,0,0,0,,From this moment on, to free the innocent
+Dialogue: 0,0:04:28.31,0:04:31.02,dialogue,,0,0,0,,and reclaim what was stolen from us,
+Dialogue: 0,0:04:31.64,0:04:33.48,dialogue,,0,0,0,,I'm going to take back the throne.
+Dialogue: 0,0:04:33.81,0:04:35.19,dialogue,,0,0,0,,Take back the throne…
+Dialogue: 0,0:04:35.60,0:04:37.19,dialogue,,0,0,0,,Lady Sellimea?
+Dialogue: 0,0:04:37.98,0:04:40.11,dialogue,,0,0,0,,Proud descendants of pirates,
+Dialogue: 0,0:04:40.61,0:04:41.99,dialogue,,0,0,0,,people of Seedrun,
+Dialogue: 0,0:04:44.11,0:04:47.41,dialogue,,0,0,0,,I ask for your help.
+Dialogue: 0,0:04:49.54,0:04:54.46,dialogue,,0,0,0,,Help me bring smiles back\Nto everyone's faces!
+Dialogue: 0,0:04:56.54,0:05:00.09,dialogue,,0,0,0,,If it weren't for\NLady Sellimea's kindness,
+Dialogue: 0,0:05:00.17,0:05:02.21,dialogue,,0,0,0,,I wouldn't even be alive today.
+Dialogue: 0,0:05:02.30,0:05:05.80,dialogue,,0,0,0,,Everyone here has been helped\Nby Lady Sellimea.
+Dialogue: 0,0:05:05.88,0:05:09.18,dialogue,,0,0,0,,Come on. Let's take back our country!
+Dialogue: 0,0:05:09.60,0:05:12.68,dialogue,,0,0,0,,We'll make Lady Sellimea our Queen!
+Dialogue: 0,0:05:13.18,0:05:14.06,dialogue,,0,0,0,,Incredible.
+Dialogue: 0,0:05:14.14,0:05:15.98,dialogue,,0,0,0,,Everyone has become an ally.
+Dialogue: 0,0:05:16.06,0:05:17.90,dialogue,,0,0,0,,As expected of my sister.
+Dialogue: 0,0:05:17.98,0:05:20.90,dialogue,,0,0,0,,With the help of the people\Nfrom the slums,
+Dialogue: 0,0:05:20.98,0:05:22.48,dialogue,,0,0,0,,our numbers have grown instantly.
+Dialogue: 0,0:05:22.94,0:05:26.20,dialogue,,0,0,0,,I'd love to see the country\NSellimea and the others build.
+Dialogue: 0,0:05:27.70,0:05:28.99,dialogue,,0,0,0,,Me too.
+Dialogue: 0,0:05:46.72,0:05:52.01,dialogue,,0,0,0,,Including the slum residents,\NSellimea's forces now number 2,000.
+Dialogue: 0,0:05:53.06,0:05:54.93,dialogue,,0,0,0,,As they approach the palace,
+Dialogue: 0,0:05:55.14,0:05:56.89,dialogue,,0,0,0,,their numbers continue to grow.
+Dialogue: 0,0:05:57.19,0:05:59.81,dialogue,,0,0,0,,They've surged to over 3,000.
+Dialogue: 0,0:06:03.07,0:06:04.44,dialogue,,0,0,0,,King Suarez.
+Dialogue: 0,0:06:05.11,0:06:07.36,dialogue,,0,0,0,,About 3,000 residents\Nhave risen up in arms.
+Dialogue: 0,0:06:07.99,0:06:10.41,dialogue,,0,0,0,,They've begun marching\Ntoward the detached palace
+Dialogue: 0,0:06:10.49,0:06:12.08,dialogue,,0,0,0,,with Sellimea's faction.
+Dialogue: 0,0:06:13.24,0:06:15.25,dialogue,,0,0,0,,That's more than I expected.
+Dialogue: 0,0:06:15.70,0:06:18.29,dialogue,,0,0,0,,It doesn't matter.\NHow is the palace defense?
+Dialogue: 0,0:06:18.87,0:06:20.29,dialogue,,0,0,0,,It's secure.
+Dialogue: 0,0:06:20.79,0:06:21.92,dialogue,,0,0,0,,We've also set an ambush.
+Dialogue: 0,0:06:22.00,0:06:24.76,dialogue,,0,0,0,,We're ready to wipe them all out.
+Dialogue: 0,0:06:25.76,0:06:28.93,dialogue,,0,0,0,,They fed us false information\Nabout an attack on the palace,
+Dialogue: 0,0:06:29.01,0:06:31.05,dialogue,,0,0,0,,so we'd spread our troops there
+Dialogue: 0,0:06:31.14,0:06:32.51,dialogue,,0,0,0,,before they attack the royal palace
+Dialogue: 0,0:06:33.51,0:06:35.52,dialogue,,0,0,0,,and take my head?
+Dialogue: 0,0:06:36.35,0:06:38.06,dialogue,,0,0,0,,That's a decent strategy.
+Dialogue: 0,0:06:38.60,0:06:39.48,dialogue,,0,0,0,,However,
+Dialogue: 0,0:06:39.56,0:06:42.52,dialogue,,0,0,0,,that only works if the information\Nhasn't been leaked to us.
+Dialogue: 0,0:06:44.07,0:06:45.57,dialogue,,0,0,0,,I've already deployed the main forces
+Dialogue: 0,0:06:45.65,0:06:50.32,dialogue,,0,0,0,,led by the Dragon Tooth Knights\Nto defend the royal palace.
+Dialogue: 0,0:06:51.28,0:06:52.57,dialogue,,0,0,0,,Sellimea.
+Dialogue: 0,0:06:52.66,0:06:54.79,dialogue,,0,0,0,,Come to the palace\Nwith that smug look on your face.
+Dialogue: 0,0:06:55.41,0:06:59.37,dialogue,,0,0,0,,I'll slaughter you\Nand those foolish commoners.
+Dialogue: 0,0:07:02.33,0:07:04.84,dialogue,,0,0,0,,What's going on?
+Dialogue: 0,0:07:05.21,0:07:07.84,dialogue,,0,0,0,,Isn't the enemy heading\Nfor the royal palace?
+Dialogue: 0,0:07:08.05,0:07:11.55,dialogue,,0,0,0,,We didn't have the army turn around.
+Dialogue: 0,0:07:11.64,0:07:13.55,dialogue,,0,0,0,,Instead, we stormed\Nthe detached palace in one fell swoop.
+Dialogue: 0,0:07:31.41,0:07:34.41,dialogue,,0,0,0,,Sister, the detached palace\Nhas been secured.
+Dialogue: 0,0:07:34.49,0:07:36.24,dialogue,,0,0,0,,Everything is going according to plan.
+Dialogue: 0,0:07:37.16,0:07:38.75,dialogue,,0,0,0,,Lady Miriam.
+Dialogue: 0,0:07:39.45,0:07:41.58,dialogue,,0,0,0,,What exactly is going on?
+Dialogue: 0,0:07:42.00,0:07:43.63,dialogue,,0,0,0,,Wasn't the original plan to feign\Nan attack on the detached palace
+Dialogue: 0,0:07:43.71,0:07:46.13,dialogue,,0,0,0,,and actually strike the royal palace?
+Dialogue: 0,0:07:46.21,0:07:49.05,dialogue,,0,0,0,,I didn't expect our numbers\Nto grow this much.
+Dialogue: 0,0:07:49.76,0:07:52.01,dialogue,,0,0,0,,We couldn't relay the plan to everyone,
+Dialogue: 0,0:07:52.09,0:07:54.01,dialogue,,0,0,0,,so we just stormed the detached palace.
+Dialogue: 0,0:07:54.43,0:07:57.18,dialogue,,0,0,0,,How can you be so reckless?
+Dialogue: 0,0:07:57.68,0:07:59.77,dialogue,,0,0,0,,Why are you so upset?
+Dialogue: 0,0:08:01.19,0:08:02.14,dialogue,,0,0,0,,No…
+Dialogue: 0,0:08:02.56,0:08:04.61,dialogue,,0,0,0,,This is a good thing for you too, right?
+Dialogue: 0,0:08:04.86,0:08:09.15,dialogue,,0,0,0,,After all, we were able to rescue\Nthe Phyllius royals first.
+Dialogue: 0,0:08:09.48,0:08:11.86,dialogue,,0,0,0,,Well, that's true.
+Dialogue: 0,0:08:12.32,0:08:14.53,dialogue,,0,0,0,,We were able to save Fult and Satya.
+Dialogue: 0,0:08:14.62,0:08:15.87,dialogue,,0,0,0,,Are you not happy about that?
+Dialogue: 0,0:08:16.62,0:08:18.54,dialogue,,0,0,0,,What are you saying, Fran?
+Dialogue: 0,0:08:19.20,0:08:21.12,dialogue,,0,0,0,,I just thought\Ntaking the royal palace first
+Dialogue: 0,0:08:21.21,0:08:24.12,dialogue,,0,0,0,,would have been a safer way\Nto rescue the prince and princess.
+Dialogue: 0,0:08:24.21,0:08:25.25,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:08:25.54,0:08:26.75,dialogue,,0,0,0,,Let's go then.
+Dialogue: 0,0:08:26.84,0:08:30.26,dialogue,,0,0,0,,Lord Salut, please lead the way.
+Dialogue: 0,0:08:30.46,0:08:31.72,dialogue,,0,0,0,,With all this commotion,
+Dialogue: 0,0:08:31.80,0:08:34.18,dialogue,,0,0,0,,the prince and princess probably\Ndon't know what's happening.
+Dialogue: 0,0:08:34.26,0:08:35.93,dialogue,,0,0,0,,They'll be on high alert.
+Dialogue: 0,0:08:36.35,0:08:38.76,dialogue,,0,0,0,,If you lead the way, since they know you,
+Dialogue: 0,0:08:38.85,0:08:40.31,dialogue,,0,0,0,,it should go more smoothly.
+Dialogue: 0,0:08:41.68,0:08:42.68,dialogue,,0,0,0,,Understood.
+Dialogue: 0,0:08:50.61,0:08:51.82,dialogue,,0,0,0,,This is the room.
+Dialogue: 0,0:08:53.36,0:08:56.95,dialogue,,0,0,0,,I've returned, Prince and Princess.
+Dialogue: 0,0:08:57.03,0:08:58.08,dialogue,,0,0,0,,Salut!
+Dialogue: 0,0:08:58.16,0:09:00.12,dialogue,,0,0,0,,Where have you been?
+Dialogue: 0,0:09:00.20,0:09:01.41,dialogue,,0,0,0,,Ms. Fran.
+Dialogue: 0,0:09:01.83,0:09:03.75,dialogue,,0,0,0,,Sorry I'm late.
+Dialogue: 0,0:09:04.00,0:09:05.92,dialogue,,0,0,0,,Watch out. There's…
+Dialogue: 0,0:09:07.13,0:09:08.42,dialogue,,0,0,0,,How laughable.
+Dialogue: 0,0:09:08.63,0:09:12.21,dialogue,,0,0,0,,They attacked the detached palace\Nwithout even knowing we were here.
+Dialogue: 0,0:09:12.30,0:09:14.01,dialogue,,0,0,0,,A truly powerful warrior
+Dialogue: 0,0:09:14.09,0:09:15.88,dialogue,,0,0,0,,should be able to sense\Nthe presence of other strong foes.
+Dialogue: 0,0:09:16.39,0:09:19.30,dialogue,,0,0,0,,Since you felt nothing, you are weaklings.
+Dialogue: 0,0:09:19.39,0:09:22.14,dialogue,,0,0,0,,Remember our name before you die.
+Dialogue: 0,0:09:22.31,0:09:24.10,dialogue,,0,0,0,,We surpass the Dragon Tooth Knights.
+Dialogue: 0,0:09:24.18,0:09:26.52,dialogue,,0,0,0,,We're the strongest unit\Nin Seedrun's history,
+Dialogue: 0,0:09:26.60,0:09:28.19,dialogue,,0,0,0,,the Dragon Tail Knights!
+Dialogue: 0,0:09:29.40,0:09:31.15,dialogue,,0,0,0,,They seem to be saying something.
+Dialogue: 0,0:09:32.15,0:09:34.15,dialogue,,0,0,0,,I don't feel anything from them.
+Dialogue: 0,0:09:34.70,0:09:37.32,dialogue,,0,0,0,,Those guys are a disgrace\Nto the royal guards.
+Dialogue: 0,0:09:37.41,0:09:41.12,dialogue,,0,0,0,,They're just a showpiece unit\Nmade up of noble brats with connections.
+Dialogue: 0,0:09:41.54,0:09:42.66,dialogue,,0,0,0,,- Fran.\N- Ms. Fran.
+Dialogue: 0,0:09:42.74,0:09:44.54,dialogue,,0,0,0,,Are you okay? Are you hurt?
+Dialogue: 0,0:09:44.91,0:09:45.83,dialogue,,0,0,0,,We're fine.
+Dialogue: 0,0:09:45.91,0:09:48.21,dialogue,,0,0,0,,Fran, you've saved us once again.
+Dialogue: 0,0:09:48.50,0:09:49.54,dialogue,,0,0,0,,Thank you.
+Dialogue: 0,0:09:50.46,0:09:53.05,dialogue,,0,0,0,,It's because I'm your bodyguard.
+Dialogue: 0,0:09:53.38,0:09:56.38,dialogue,,0,0,0,,Fran, let's wrap up this operation.
+Dialogue: 0,0:09:57.68,0:10:00.30,dialogue,,0,0,0,,It's time for the traitor to show himself.
+Dialogue: 0,0:10:00.55,0:10:01.85,dialogue,,0,0,0,,The traitor?
+Dialogue: 0,0:10:03.89,0:10:05.10,dialogue,,0,0,0,,Wind Arrow.
+Dialogue: 0,0:10:09.94,0:10:10.98,dialogue,,0,0,0,,Telekinesis?
+Dialogue: 0,0:10:11.06,0:10:13.48,dialogue,,0,0,0,,Fran, why so suddenly?
+Dialogue: 0,0:10:14.44,0:10:15.74,dialogue,,0,0,0,,This is…
+Dialogue: 0,0:10:16.24,0:10:19.11,dialogue,,0,0,0,,I suspect it's a magic item\Nfor long-distance communication.
+Dialogue: 0,0:10:19.20,0:10:21.70,dialogue,,0,0,0,,Is this how you leaked information?
+Dialogue: 0,0:10:22.24,0:10:24.95,dialogue,,0,0,0,,Is this how you leaked\Nour movements to Suarez?
+Dialogue: 0,0:10:27.62,0:10:29.83,dialogue,,0,0,0,,You brat…
+Dialogue: 0,0:10:29.92,0:10:32.71,dialogue,,0,0,0,,You seem quite angry, Lord Salut.
+Dialogue: 0,0:10:33.09,0:10:36.67,dialogue,,0,0,0,,No, I should call you "traitor."
+Dialogue: 0,0:10:37.63,0:10:39.47,dialogue,,0,0,0,,Why are you saying this all of a sudden?
+Dialogue: 0,0:10:39.89,0:10:42.01,dialogue,,0,0,0,,Are you still trying\Nto talk your way out of this?
+Dialogue: 0,0:10:42.10,0:10:46.60,dialogue,,0,0,0,,Your words are an insult\Nto the Kingdom of Phyllius.
+Dialogue: 0,0:10:48.14,0:10:50.81,dialogue,,0,0,0,,You use the name\Nof the country you betrayed as a shield.
+Dialogue: 0,0:10:50.90,0:10:52.56,dialogue,,0,0,0,,You really are shameless.
+Dialogue: 0,0:10:53.19,0:10:54.15,dialogue,,0,0,0,,Back then,
+Dialogue: 0,0:10:54.23,0:10:58.15,dialogue,,0,0,0,,from the moment I learned there was\Na traitor in Sellimea's camp,
+Dialogue: 0,0:10:58.40,0:10:59.91,dialogue,,0,0,0,,I've been using the Law of Lies
+Dialogue: 0,0:10:59.99,0:11:03.20,dialogue,,0,0,0,,- to verify everyone's words.\N- How did the information leak?
+Dialogue: 0,0:11:03.28,0:11:06.20,dialogue,,0,0,0,,Could it be that Lord Sellid has betrayed us?
+Dialogue: 0,0:11:06.29,0:11:10.79,dialogue,,0,0,0,,Then I discovered that\NValuza and Salut were lying.
+Dialogue: 0,0:11:11.38,0:11:15.21,dialogue,,0,0,0,,Everything Salut said after that\Nwas also a lie.
+Dialogue: 0,0:11:15.80,0:11:17.67,dialogue,,0,0,0,,I could have exposed you right then,
+Dialogue: 0,0:11:18.01,0:11:22.09,dialogue,,0,0,0,,but I thought I'd play along\Nand use it to my advantage.
+Dialogue: 0,0:11:23.64,0:11:25.14,dialogue,,0,0,0,,The traitor is…
+Dialogue: 0,0:11:25.56,0:11:26.85,dialogue,,0,0,0,,Salut.
+Dialogue: 0,0:11:29.52,0:11:31.60,dialogue,,0,0,0,,Give me a break, Fran.
+Dialogue: 0,0:11:31.69,0:11:35.52,dialogue,,0,0,0,,I borrowed that magic item just now\Non my way out of the palace.
+Dialogue: 0,0:11:35.86,0:11:37.99,dialogue,,0,0,0,,I thought it might come in handy.
+Dialogue: 0,0:11:38.90,0:11:43.07,dialogue,,0,0,0,,Then why did the soldiers\Ngather at the royal palace
+Dialogue: 0,0:11:43.66,0:11:46.29,dialogue,,0,0,0,,even though we leaked word\Nthat we'd attack the detached palace?
+Dialogue: 0,0:11:46.87,0:11:49.96,dialogue,,0,0,0,,Well, how should I know?
+Dialogue: 0,0:11:50.04,0:11:52.88,dialogue,,0,0,0,,We gave you false information.
+Dialogue: 0,0:11:54.08,0:11:55.17,dialogue,,0,0,0,,What?
+Dialogue: 0,0:11:55.54,0:11:59.63,dialogue,,0,0,0,,A fake attack on the detached palace,\Nwhile our real target is the royal palace.
+Dialogue: 0,0:11:59.88,0:12:02.26,dialogue,,0,0,0,,Only Sellimea, Miriam, myself,
+Dialogue: 0,0:12:02.34,0:12:04.93,dialogue,,0,0,0,,and Salut knew about it.
+Dialogue: 0,0:12:05.01,0:12:06.10,dialogue,,0,0,0,,knew about it.
+Dialogue: 0,0:12:06.18,0:12:07.76,dialogue,,0,0,0,,What?
+Dialogue: 0,0:12:07.85,0:12:08.81,dialogue,,0,0,0,,Your Highness.
+Dialogue: 0,0:12:08.89,0:12:11.81,dialogue,,0,0,0,,There seems to be a misunderstanding.
+Dialogue: 0,0:12:11.89,0:12:15.36,dialogue,,0,0,0,,Sellid is actually the spy\Nfrom the Kingdom of Raydoss.
+Dialogue: 0,0:12:15.61,0:12:17.48,dialogue,,0,0,0,,Sellid betrayed us?
+Dialogue: 0,0:12:18.82,0:12:20.36,dialogue,,0,0,0,,Yes, that's right.
+Dialogue: 0,0:12:20.44,0:12:21.95,dialogue,,0,0,0,,That's impossible.
+Dialogue: 0,0:12:24.07,0:12:25.66,dialogue,,0,0,0,,What do you mean by that?
+Dialogue: 0,0:12:26.03,0:12:30.41,dialogue,,0,0,0,,Because Sellid is a demon host\Nunder the protection of the royal family.
+Dialogue: 0,0:12:31.16,0:12:32.37,dialogue,,0,0,0,,If he were to betray us,
+Dialogue: 0,0:12:32.46,0:12:36.38,dialogue,,0,0,0,,the demon of Divine Sword\Nwould notify all the royals.
+Dialogue: 0,0:12:37.00,0:12:38.96,dialogue,,0,0,0,,The demon of Divine Sword?
+Dialogue: 0,0:12:39.34,0:12:41.80,dialogue,,0,0,0,,I don't know anything about demons,
+Dialogue: 0,0:12:42.17,0:12:45.39,dialogue,,0,0,0,,but maybe it's because he's dead\Nthat the demon disappeared too.
+Dialogue: 0,0:12:46.14,0:12:47.80,dialogue,,0,0,0,,Sellid is dead?
+Dialogue: 0,0:12:48.06,0:12:48.89,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:12:48.97,0:12:51.60,dialogue,,0,0,0,,He was killed by that man named Valuza.
+Dialogue: 0,0:12:52.10,0:12:54.94,dialogue,,0,0,0,,You're quite the storyteller, Salut.
+Dialogue: 0,0:12:55.73,0:12:57.36,dialogue,,0,0,0,,Who died?
+Dialogue: 0,0:12:58.23,0:12:59.78,dialogue,,0,0,0,,And who betrayed whom?
+Dialogue: 0,0:13:04.86,0:13:06.03,dialogue,,0,0,0,,- Sellid.\N- Sellid.
+Dialogue: 0,0:13:13.66,0:13:16.00,dialogue,,0,0,0,,You said you left Raydoss.
+Dialogue: 0,0:13:16.08,0:13:17.92,dialogue,,0,0,0,,Was that a lie too?
+Dialogue: 0,0:13:18.50,0:13:20.50,dialogue,,0,0,0,,You traitor!
+Dialogue: 0,0:13:23.17,0:13:24.26,dialogue,,0,0,0,,Salut!
+Dialogue: 0,0:13:24.63,0:13:26.34,dialogue,,0,0,0,,Satya, no!
+Dialogue: 0,0:13:27.59,0:13:28.68,dialogue,,0,0,0,,This has to be a lie.
+Dialogue: 0,0:13:28.76,0:13:30.68,dialogue,,0,0,0,,There must be a reason, right?
+Dialogue: 0,0:13:33.27,0:13:35.77,dialogue,,0,0,0,,No. Get away from him.
+Dialogue: 0,0:13:37.65,0:13:39.11,dialogue,,0,0,0,,Dark Blind.
+Dialogue: 0,0:13:47.16,0:13:48.32,dialogue,,0,0,0,,Don't move.
+Dialogue: 0,0:13:48.49,0:13:49.49,dialogue,,0,0,0,,- Satya!\N- Satya!
+Dialogue: 0,0:13:50.03,0:13:51.08,dialogue,,0,0,0,,Fran.
+Dialogue: 0,0:13:51.16,0:13:54.75,dialogue,,0,0,0,,I remember dark attributes\Ndon't work on you, right?
+Dialogue: 0,0:13:57.08,0:13:59.21,dialogue,,0,0,0,,Inherent Skill, Dark Aura.
+Dialogue: 0,0:13:59.29,0:14:00.67,dialogue,,0,0,0,,In exchange for my life force,
+Dialogue: 0,0:14:00.75,0:14:03.55,dialogue,,0,0,0,,all my abilities are greatly enhanced.
+Dialogue: 0,0:14:04.01,0:14:06.76,dialogue,,0,0,0,,If you move, Satya gets hurt.
+Dialogue: 0,0:14:07.13,0:14:08.30,dialogue,,0,0,0,,Salut.
+Dialogue: 0,0:14:08.39,0:14:10.55,dialogue,,0,0,0,,Hey, old man.
+Dialogue: 0,0:14:13.02,0:14:15.18,dialogue,,0,0,0,,You called me a traitor, didn't you?
+Dialogue: 0,0:14:15.64,0:14:17.06,dialogue,,0,0,0,,Don't make me laugh.
+Dialogue: 0,0:14:17.69,0:14:20.48,dialogue,,0,0,0,,I haven't betrayed my country once.
+Dialogue: 0,0:14:21.11,0:14:25.44,dialogue,,0,0,0,,Because my heart has always\Nbelonged to the Kingdom of Raydoss.
+Dialogue: 0,0:14:25.99,0:14:27.20,dialogue,,0,0,0,,Raydoss?
+Dialogue: 0,0:14:27.61,0:14:28.91,dialogue,,0,0,0,,For the sake of my homeland,
+Dialogue: 0,0:14:28.99,0:14:31.62,dialogue,,0,0,0,,I've been undercover in Phyllius\Nfor over ten years,
+Dialogue: 0,0:14:31.70,0:14:34.49,dialogue,,0,0,0,,waiting for the chance\Nto steal Divine Sword.
+Dialogue: 0,0:14:35.08,0:14:36.00,dialogue,,0,0,0,,I'm going to…
+Dialogue: 0,0:14:36.33,0:14:37.46,dialogue,,0,0,0,,Damn it.
+Dialogue: 0,0:14:37.79,0:14:39.96,dialogue,,0,0,0,,Were you behind\Nthe kidnapping in Dars too?
+Dialogue: 0,0:14:40.79,0:14:45.26,dialogue,,0,0,0,,Fran, you've been\Na constant thorn in my side.
+Dialogue: 0,0:14:46.59,0:14:47.93,dialogue,,0,0,0,,But it doesn't matter anymore.
+Dialogue: 0,0:14:48.01,0:14:49.51,dialogue,,0,0,0,,With Lord Garudi's help,
+Dialogue: 0,0:14:49.59,0:14:54.18,dialogue,,0,0,0,,the prince and others will be sent\Nto the Kingdom of Raydoss as slaves.
+Dialogue: 0,0:14:54.56,0:14:57.68,dialogue,,0,0,0,,Salut, you really…
+Dialogue: 0,0:14:58.81,0:15:01.44,dialogue,,0,0,0,,We can't make a move like this.
+Dialogue: 0,0:15:02.61,0:15:05.86,dialogue,,0,0,0,,Take the pledge and collar out of the bag.
+Dialogue: 0,0:15:06.19,0:15:07.03,dialogue,,0,0,0,,Good.
+Dialogue: 0,0:15:07.11,0:15:09.28,dialogue,,0,0,0,,Now, would you be so kind\Nas to put on the collar
+Dialogue: 0,0:15:09.36,0:15:11.37,dialogue,,0,0,0,,and sign the pledge?
+Dialogue: 0,0:15:12.28,0:15:13.91,dialogue,,0,0,0,,Hurry up and sign it.
+Dialogue: 0,0:15:13.99,0:15:17.12,dialogue,,0,0,0,,Or I'll gouge out your sister's eyes\Nand force-feed them to you, brat!
+Dialogue: 0,0:15:17.41,0:15:18.91,dialogue,,0,0,0,,Brother…
+Dialogue: 0,0:15:19.46,0:15:20.75,dialogue,,0,0,0,,This should do it, right?
+Dialogue: 0,0:15:20.83,0:15:22.42,dialogue,,0,0,0,,Now let Satya go.
+Dialogue: 0,0:15:23.84,0:15:25.50,dialogue,,0,0,0,,I don't think so.
+Dialogue: 0,0:15:25.59,0:15:28.88,dialogue,,0,0,0,,I've gained immense power\Nfor this very purpose.
+Dialogue: 0,0:15:28.97,0:15:30.76,dialogue,,0,0,0,,Could he be…
+Dialogue: 0,0:15:30.84,0:15:32.18,dialogue,,0,0,0,,Hey, Fult!
+Dialogue: 0,0:15:32.26,0:15:34.85,dialogue,,0,0,0,,Use Divine Sword Diabolos\Nto control the demons.
+Dialogue: 0,0:15:34.93,0:15:37.35,dialogue,,0,0,0,,Kill everyone except me and Satya.
+Dialogue: 0,0:15:38.06,0:15:39.85,dialogue,,0,0,0,,I don't know what's about to happen,
+Dialogue: 0,0:15:39.94,0:15:41.56,dialogue,,0,0,0,,but stay alert, Fran.
+Dialogue: 0,0:15:42.81,0:15:44.48,dialogue,,0,0,0,,Where is Divine Sword?
+Dialogue: 0,0:15:44.94,0:15:48.03,dialogue,,0,0,0,,Can he control demons even without it?
+Dialogue: 0,0:15:48.74,0:15:50.40,dialogue,,0,0,0,,Fran, if a demon appears,
+Dialogue: 0,0:15:50.49,0:15:52.74,dialogue,,0,0,0,,strike first with maximum firepower.
+Dialogue: 0,0:15:53.20,0:15:54.16,dialogue,,0,0,0,,Understood.
+Dialogue: 0,0:15:55.41,0:15:57.12,dialogue,,0,0,0,,Where will it come from?
+Dialogue: 0,0:15:57.29,0:15:58.16,dialogue,,0,0,0,,Hey!
+Dialogue: 0,0:15:58.25,0:15:59.33,dialogue,,0,0,0,,Hurry up and do it!
+Dialogue: 0,0:16:01.29,0:16:02.96,dialogue,,0,0,0,,Satya, that's enough.
+Dialogue: 0,0:16:03.04,0:16:05.67,dialogue,,0,0,0,,There's no need to show\Nthis man any more mercy.
+Dialogue: 0,0:16:05.75,0:16:06.63,dialogue,,0,0,0,,What?
+Dialogue: 0,0:16:08.05,0:16:10.63,dialogue,,0,0,0,,I see. What a shame.
+Dialogue: 0,0:16:11.01,0:16:12.18,dialogue,,0,0,0,,Why?
+Dialogue: 0,0:16:12.26,0:16:14.43,dialogue,,0,0,0,,The slave contract has\Nalready been established.
+Dialogue: 0,0:16:14.51,0:16:15.97,dialogue,,0,0,0,,It's just as you said.
+Dialogue: 0,0:16:16.26,0:16:19.77,dialogue,,0,0,0,,We, the Phyllius royal family,\Nare protected by Divine Sword.
+Dialogue: 0,0:16:20.31,0:16:23.52,dialogue,,0,0,0,,It automatically guards\Nagainst harm to the royal family
+Dialogue: 0,0:16:23.60,0:16:26.23,dialogue,,0,0,0,,and eliminates the culprit.
+Dialogue: 0,0:16:27.40,0:16:29.03,dialogue,,0,0,0,,When we were kidnapped in Dars,
+Dialogue: 0,0:16:29.11,0:16:31.07,dialogue,,0,0,0,,the other children were captured too.
+Dialogue: 0,0:16:31.15,0:16:33.11,dialogue,,0,0,0,,That's why we couldn't act recklessly.
+Dialogue: 0,0:16:33.99,0:16:34.99,dialogue,,0,0,0,,What?
+Dialogue: 0,0:16:35.41,0:16:37.87,dialogue,,0,0,0,,This is the protection of Divine Sword.
+Dialogue: 0,0:16:38.95,0:16:42.00,dialogue,,0,0,0,,I thought it only controlled demons!
+Dialogue: 0,0:16:42.08,0:16:43.21,dialogue,,0,0,0,,Salut.
+Dialogue: 0,0:16:46.21,0:16:48.46,dialogue,,0,0,0,,For the sin of betraying Phyllius,
+Dialogue: 0,0:16:49.05,0:16:51.80,dialogue,,0,0,0,,you shall pay with your life.
+Dialogue: 0,0:16:52.17,0:16:53.93,dialogue,,0,0,0,,Damn it!
+Dialogue: 0,0:16:54.01,0:16:55.55,dialogue,,0,0,0,,Satya!
+Dialogue: 0,0:17:01.14,0:17:02.48,dialogue,,0,0,0,,Satya?
+Dialogue: 0,0:17:13.95,0:17:15.49,dialogue,,0,0,0,,A demon.
+Dialogue: 0,0:17:17.91,0:17:19.66,dialogue,,0,0,0,,Fran!
+Dialogue: 0,0:17:28.21,0:17:30.42,dialogue,,0,0,0,,Damn it.
+Dialogue: 0,0:17:31.05,0:17:32.97,dialogue,,0,0,0,,You're the one who's damned.
+Dialogue: 0,0:17:33.05,0:17:34.97,dialogue,,0,0,0,,Apologize to those two properly.
+Dialogue: 0,0:17:35.76,0:17:37.26,dialogue,,0,0,0,,Is it over now?
+Dialogue: 0,0:17:37.64,0:17:39.30,dialogue,,0,0,0,,For the rescue mission, yes.
+Dialogue: 0,0:17:39.76,0:17:41.60,dialogue,,0,0,0,,Satya, are you all right?
+Dialogue: 0,0:17:42.18,0:17:44.81,dialogue,,0,0,0,,Fran, thank you.
+Dialogue: 0,0:17:45.39,0:17:46.52,dialogue,,0,0,0,,I'm fine.
+Dialogue: 0,0:17:48.27,0:17:49.44,dialogue,,0,0,0,,Really?
+Dialogue: 0,0:17:50.73,0:17:56.49,dialogue,,0,0,0,,I'm sorry. Actually, I'm not.
+Dialogue: 0,0:17:57.07,0:17:59.28,dialogue,,0,0,0,,After all, she was almost killed
+Dialogue: 0,0:17:59.37,0:18:02.95,dialogue,,0,0,0,,by someone she'd trusted\Nas her guard for years.
+Dialogue: 0,0:18:04.37,0:18:05.66,dialogue,,0,0,0,,Thank you.
+Dialogue: 0,0:18:07.62,0:18:09.88,dialogue,,0,0,0,,Sellid, I'll leave Satya to you.
+Dialogue: 0,0:18:10.21,0:18:11.25,dialogue,,0,0,0,,Lady Fran.
+Dialogue: 0,0:18:11.50,0:18:14.59,dialogue,,0,0,0,,I'm truly grateful for all your help,
+Dialogue: 0,0:18:15.17,0:18:17.26,dialogue,,0,0,0,,now and in the past.
+Dialogue: 0,0:18:19.30,0:18:22.06,dialogue,,0,0,0,,Sellid was probably so aggressive
+Dialogue: 0,0:18:22.14,0:18:24.77,dialogue,,0,0,0,,to protect the dignity of the royal family
+Dialogue: 0,0:18:24.85,0:18:28.06,dialogue,,0,0,0,,in place of the gentle Fult and Satya.
+Dialogue: 0,0:18:28.77,0:18:30.23,dialogue,,0,0,0,,All right, Salut.
+Dialogue: 0,0:18:31.15,0:18:32.77,dialogue,,0,0,0,,I have many things to ask you.
+Dialogue: 0,0:18:33.57,0:18:35.69,dialogue,,0,0,0,,Out of respect for our time together,
+Dialogue: 0,0:18:35.94,0:18:38.78,dialogue,,0,0,0,,if you answer honestly, I won't kill you.
+Dialogue: 0,0:18:39.82,0:18:40.78,dialogue,,0,0,0,,Just kill me.
+Dialogue: 0,0:18:42.24,0:18:43.24,dialogue,,0,0,0,,Is that so?
+Dialogue: 0,0:18:45.25,0:18:46.58,dialogue,,0,0,0,,Pain Amplification.
+Dialogue: 0,0:18:48.96,0:18:50.08,dialogue,,0,0,0,,Do it.
+Dialogue: 0,0:18:54.88,0:18:56.42,dialogue,,0,0,0,,Don't look.
+Dialogue: 0,0:18:58.80,0:19:01.76,dialogue,,0,0,0,,Salut confessed everything in an instant.
+Dialogue: 0,0:19:01.85,0:19:03.14,dialogue,,0,0,0,,He became very obedient.
+Dialogue: 0,0:19:03.81,0:19:08.06,dialogue,,0,0,0,,I can feel the deep darkness\Nbehind this country's long history.
+Dialogue: 0,0:19:09.56,0:19:11.19,dialogue,,0,0,0,,Are you all right, Fult?
+Dialogue: 0,0:19:12.11,0:19:13.15,dialogue,,0,0,0,,I'm fine.
+Dialogue: 0,0:19:13.65,0:19:15.53,dialogue,,0,0,0,,I'm the prince of Phyllius.
+Dialogue: 0,0:19:16.28,0:19:18.70,dialogue,,0,0,0,,I can't let something like this\Nget the better of me.
+Dialogue: 0,0:19:19.45,0:19:20.45,dialogue,,0,0,0,,Hang in there.
+Dialogue: 0,0:19:21.20,0:19:22.20,dialogue,,0,0,0,,Thank you.
+Dialogue: 0,0:19:22.45,0:19:24.33,dialogue,,0,0,0,,Fult is still just a child.
+Dialogue: 0,0:19:24.41,0:19:28.21,dialogue,,0,0,0,,He must have many feelings\Nabout Salut's betrayal.
+Dialogue: 0,0:19:28.71,0:19:30.42,dialogue,,0,0,0,,Fran, Lord Fult.
+Dialogue: 0,0:19:30.50,0:19:32.17,dialogue,,0,0,0,,What should our next move be?
+Dialogue: 0,0:19:32.25,0:19:33.71,dialogue,,0,0,0,,I'd like to hear your opinions.
+Dialogue: 0,0:19:34.46,0:19:35.50,dialogue,,0,0,0,,Teacher.
+Dialogue: 0,0:19:35.59,0:19:37.42,dialogue,,0,0,0,,We managed to rescue the two of them,
+Dialogue: 0,0:19:37.51,0:19:39.38,dialogue,,0,0,0,,but we can't just stop here.
+Dialogue: 0,0:19:40.76,0:19:43.80,dialogue,,0,0,0,,I want to help Sellimea and Miriam.
+Dialogue: 0,0:19:45.35,0:19:49.81,dialogue,,0,0,0,,So I take it you want\Nto overthrow King Suarez?
+Dialogue: 0,0:19:51.23,0:19:52.52,dialogue,,0,0,0,,Of course.
+Dialogue: 0,0:19:52.90,0:19:54.82,dialogue,,0,0,0,,We'll help as well.
+Dialogue: 0,0:19:54.90,0:19:56.94,dialogue,,0,0,0,,We want to repay you for saving us.
+Dialogue: 0,0:19:57.23,0:19:58.40,dialogue,,0,0,0,,I'm very grateful.
+Dialogue: 0,0:19:58.82,0:20:02.87,dialogue,,0,0,0,,With your power to control demons,\Nit will be like giving wings to a tiger.
+Dialogue: 0,0:20:03.37,0:20:05.95,dialogue,,0,0,0,,It's hard to say this\Nwhen you're expecting so much from us,
+Dialogue: 0,0:20:06.58,0:20:08.45,dialogue,,0,0,0,,but this power has its limits.
+Dialogue: 0,0:20:08.91,0:20:11.46,dialogue,,0,0,0,,We can't use it frequently.
+Dialogue: 0,0:20:11.54,0:20:13.50,dialogue,,0,0,0,,With our abilities alone,
+Dialogue: 0,0:20:13.58,0:20:16.50,dialogue,,0,0,0,,it might be difficult\Nto take the king's head.
+Dialogue: 0,0:20:16.88,0:20:20.09,dialogue,,0,0,0,,But I promise\Nwe'll assist as much as we can.
+Dialogue: 0,0:20:21.26,0:20:22.55,dialogue,,0,0,0,,Thank you.
+Dialogue: 0,0:20:24.60,0:20:26.10,dialogue,,0,0,0,,However,
+Dialogue: 0,0:20:26.18,0:20:27.43,dialogue,,0,0,0,,because of the fake operation,
+Dialogue: 0,0:20:27.51,0:20:31.10,dialogue,,0,0,0,,the palace's defenses\Nmust be impenetrable by now.
+Dialogue: 0,0:20:34.48,0:20:36.52,dialogue,,0,0,0,,Salut's magic item!
+Dialogue: 0,0:20:36.61,0:20:38.11,dialogue,,0,0,0,,Nice, Urushi!
+Dialogue: 0,0:20:40.65,0:20:42.20,dialogue,,0,0,0,,I'm terribly sorry.
+Dialogue: 0,0:20:42.70,0:20:44.95,dialogue,,0,0,0,,It seems their forces\Nhave increased too much.
+Dialogue: 0,0:20:45.03,0:20:47.49,dialogue,,0,0,0,,Before Sellimea's plan could spread,
+Dialogue: 0,0:20:47.58,0:20:50.33,dialogue,,0,0,0,,they charged straight\Ninto the detached palace.
+Dialogue: 0,0:20:50.58,0:20:54.46,dialogue,,0,0,0,,To change the plan\Nfor such a ridiculous reason…
+Dialogue: 0,0:20:55.04,0:20:57.50,dialogue,,0,0,0,,Are they nothing more than pirates?
+Dialogue: 0,0:20:58.59,0:20:59.96,dialogue,,0,0,0,,A mere ragtag bunch.
+Dialogue: 0,0:21:00.34,0:21:03.68,dialogue,,0,0,0,,They plan to use this momentum\Nto attack the military port,
+Dialogue: 0,0:21:03.76,0:21:05.84,dialogue,,0,0,0,,steal ships, and escape.
+Dialogue: 0,0:21:05.93,0:21:07.18,dialogue,,0,0,0,,What?
+Dialogue: 0,0:21:07.64,0:21:09.14,dialogue,,0,0,0,,Is that true?
+Dialogue: 0,0:21:09.64,0:21:12.89,dialogue,,0,0,0,,They say they'll burn all the ships\Nexcept for the ones they use to escape.
+Dialogue: 0,0:21:13.27,0:21:15.02,dialogue,,0,0,0,,Sellimea and the others\Nwill also board the ships
+Dialogue: 0,0:21:15.10,0:21:17.40,dialogue,,0,0,0,,and seek aid from abroad.
+Dialogue: 0,0:21:17.81,0:21:19.69,dialogue,,0,0,0,,That would be quite a problem.
+Dialogue: 0,0:21:19.78,0:21:21.94,dialogue,,0,0,0,,I must report this to King Suarez.
+Dialogue: 0,0:21:22.99,0:21:26.53,dialogue,,0,0,0,,Hopefully, this will make the soldiers\Nhead for the military port.
+Dialogue: 0,0:21:27.20,0:21:28.83,dialogue,,0,0,0,,To them, the port
+Dialogue: 0,0:21:28.91,0:21:31.50,dialogue,,0,0,0,,is the most vital stronghold\Nfor maintaining national power.
+Dialogue: 0,0:21:32.41,0:21:34.96,dialogue,,0,0,0,,If they don't mobilize the palace forces,
+Dialogue: 0,0:21:35.04,0:21:36.96,dialogue,,0,0,0,,then we'll just take over the port.
+Dialogue: 0,0:21:37.67,0:21:38.96,dialogue,,0,0,0,,Either way,
+Dialogue: 0,0:21:39.04,0:21:41.55,dialogue,,0,0,0,,Suarez's military strength\Nwill be weakened.
+Dialogue: 0,0:21:45.93,0:21:47.89,dialogue,,0,0,0,,Now, let's set out.
+Dialogue: 0,0:21:48.76,0:21:51.89,dialogue,,0,0,0,,To reclaim truth and justice!
+Dialogue: 0,0:21:59.69,0:22:00.90,dialogue,,0,0,0,,All right.
+Dialogue: 0,0:22:01.40,0:22:03.07,dialogue,,0,0,0,,Come on.

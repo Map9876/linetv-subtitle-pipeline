@@ -1,0 +1,404 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 定位用777,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,10,10,10,1
+Style: tuong dong,Noto Sans,120,&H004B8C81,&H000000FF,&H0041685B,&H00000000,-1,0,0,0,100,100,0,0,1,4,2,2,10,120,10,1
+Style: 对白字,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:22:05.92,0:22:09.93,5-normal,,0,0,0,,{\fs80\fscy100\fad(0,0)\blur0\bord2\b1\c&H343232&\3c&HF2EFF4&\pos(960,245)}Episode 1
+Dialogue: 0,0:22:05.92,0:22:09.93,5-normal,,0,0,0,,{\fs80\fscy100\fad(0,0)\blur4\bord0\b1\c&H2C2E31&\3c&HF2EFF4&\pos(968,255)}Episode 1
+Dialogue: 1,0:22:05.92,0:22:09.93,5-normal,,0,0,0,,{\fs120\fscy100\fad(0,0)\blur0\bord2\b1\c&H343232&\3c&HF2EFF4&\pos(960,685)}Eksorsis Terhebat
+Dialogue: 0,0:22:05.92,0:22:09.93,5-normal,,0,0,0,,{\fs120\fscy100\fad(0,0)\blur4\bord0\b1\c&H2C2E31&\3c&HF2EFF4&\pos(968,695)}Eksorsis Terhebat
+Dialogue: 0,0:22:28.11,0:22:39.29,5-normal,,0,0,0,,{\fs100\fscy100\fad(180,300)\blur2\bord3\b1\c&H1D1E20&\3c&HF2EFF4&\pos(960,130)}Saikyou {\fs100\fscy100\fad(0,0)\blur2\bord3\b1\c&H6E00D0&\3c&HF2EFF4&\pos(960,130)}Onmyouji {\fs100\fscy100\fad(0,0)\blur2\bord3\b1\c&H1D1E20&\3c&HF2EFF4&\pos(960,130)}no {\fs100\fscy100\fad(0,0)\blur2\bord3\b1\c&H6E00D0&\3c&HF2EFF4&\pos(960,130)}I{\fs100\fscy100\fad(0,0)\blur2\bord3\b1\c&H1D1E20&\3c&HF2EFF4&\pos(960,130)}sekai {\fs100\fscy100\fad(0,0)\blur2\bord3\b1\c&H6E00D0&\3c&HF2EFF4&\pos(960,130)}Ten{\fs100\fscy100\fad(0,0)\blur2\bord3\b1\c&H1D1E20&\3c&HF2EFF4&\pos(960,130)}seiki
+Dialogue: 10,0:00:23.41,0:00:27.01,dialogue,,0,0,0,,Sejak kecil,\Naku selalu mendambakan kekuatan.
+Dialogue: 10,0:00:27.01,0:00:31.17,dialogue,,0,0,0,,Karena kupikir asalkan ada kekuatan,\Naku tak akan pernah kehilangan apa pun.
+Dialogue: 10,0:00:31.88,0:00:34.98,dialogue,,0,0,0,,Aku pasti akan bisa hidup bahagia.
+Dialogue: 10,0:01:00.82,0:01:03.41,dialogue,,0,0,0,,Aku berhasil mendapatkan kekuatan\Nsesuai keinginan.
+Dialogue: 10,0:01:03.41,0:01:05.69,dialogue,,0,0,0,,Sehingga bisa menaklukkan\Nroh jahat yang kuat.
+Dialogue: 10,0:01:05.69,0:01:08.29,dialogue,,0,0,0,,Aku benar-benar telah mencapai\Ngelar paling hebat.
+Dialogue: 10,0:01:16.74,0:01:19.78,dialogue,,0,0,0,,Namun, di malam yang tragis itu...
+Dialogue: 10,0:01:24.93,0:01:26.46,dialogue,,0,0,0,,Inilah...
+Dialogue: 10,0:01:26.46,0:01:30.28,dialogue,,0,0,0,,akhir dari orang yang disebut-sebut\Nsebagai orang paling hebat dalam sejarah.
+Dialogue: 10,0:01:31.05,0:01:34.05,dialogue,,0,0,0,,Murid-muridku yang disekap,
+Dialogue: 10,0:01:34.05,0:01:37.78,dialogue,,0,0,0,,diriku yang telah menjadikan\Nkekaisaran sebagai musuhku.
+Dialogue: 10,0:01:38.00,0:01:41.97,dialogue,,0,0,0,,Itu semua karena aku\Nterlalu mendambakan kekuatan.
+Dialogue: 10,0:01:43.36,0:01:46.80,dialogue,,0,0,0,,Karena itulah, aku kehilangan segalanya.
+Dialogue: 10,0:01:47.94,0:01:51.42,dialogue,,0,0,0,,Dengar, ini semua bukan salahmu.
+Dialogue: 10,0:01:51.42,0:01:54.81,dialogue,,0,0,0,,Kekaisaran juga yang melakukan\Nhal buruk seperti ini.
+Dialogue: 10,0:01:54.81,0:01:57.65,dialogue,,0,0,0,,Sampai aku harus meninggalkan muridku,
+Dialogue: 10,0:01:57.65,0:02:00.76,dialogue,,0,0,0,,yang kurang adalah kelicikannya saja.
+Dialogue: 10,0:02:00.76,0:02:04.04,dialogue,,0,0,0,,Selanjutnya aku pasti berhasil.
+Dialogue: 10,0:02:05.57,0:02:08.90,dialogue,,0,0,0,,Aku akan mencoba sekali lagi dari awal.
+Dialogue: 10,0:02:09.65,0:02:11.85,dialogue,,0,0,0,,Kali ini aku tak akan gagal.
+Dialogue: 10,0:02:12.34,0:02:14.61,dialogue,,0,0,0,,Di kehidupan berikutnya,\Naku pasti akan...
+Dialogue: 10,0:02:18.86,0:02:24.95,dialogue,,0,0,0,,Wahai roh Api, Air, Tanah,\NAngin, Cahaya, dan Kegelapan.
+Dialogue: 10,0:02:25.56,0:02:28.25,dialogue,,0,0,0,,Aku memohon atas nama Blaze Lamprogue.
+Dialogue: 10,0:02:28.25,0:02:30.12,dialogue,,0,0,0,,Tunjukkanlah kepadaku
+Dialogue: 10,0:02:31.00,0:02:33.54,dialogue,,0,0,0,,kekuatan yang dimiliki orang ini.
+Dialogue: 10,0:02:39.39,0:02:40.57,dialogue,,0,0,0,,Apa ini?
+Dialogue: 10,0:02:40.57,0:02:43.78,dialogue,,0,0,0,,Memangnya bisa seperti ini, ya?
+Dialogue: 10,0:02:43.78,0:02:45.68,dialogue,,0,0,0,,Lihat dia, Kak Ruft!
+Dialogue: 10,0:02:45.96,0:02:48.52,dialogue,,0,0,0,,Batu elemen yang mana pun\Nsama sekali tak menyala!
+Dialogue: 10,0:02:48.78,0:02:51.86,dialogue,,0,0,0,,Benar begitu, bukan, Ayahanda?
+Dialogue: 10,0:02:51.86,0:02:53.13,dialogue,,0,0,0,,Benar.
+Dialogue: 10,0:02:53.13,0:02:55.15,dialogue,,0,0,0,,Ritualnya sudah berakhir.
+Dialogue: 10,0:02:55.81,0:02:58.32,dialogue,,0,0,0,,Seika sama sekali tak punya tenaga sihir.
+Dialogue: 10,0:02:59.05,0:03:01.49,dialogue,,0,0,0,,Memang sangat memalukan, ya.
+Dialogue: 10,0:03:01.78,0:03:06.96,dialogue,,0,0,0,,Ini dunia yang terdapat sihir, tempat manusia\Ndan klan iblis saling bermusuhan.
+Dialogue: 10,0:03:06.96,0:03:09.20,dialogue,,0,0,0,,Aku bereinkarnasi\Nmenjadi Seika Lamprogue,
+Dialogue: 10,0:03:09.20,0:03:12.29,dialogue,,0,0,0,,meski sepertinya aku anak\Ndari salah satu selir.
+Dialogue: 10,0:03:12.29,0:03:16.73,dialogue,,0,0,0,,Aku anak ketiga\Ndari keluarga penyihir ternama
+Dialogue: 10,0:03:17.48,0:03:20.68,dialogue,,0,0,0,,di Kekaisaran Urdwight\Nyaitu keluarga Lamprouge.
+Dialogue: 10,0:03:21.01,0:03:23.85,dialogue,,0,0,0,,Sebagai manusia tanpa tenaga sihir.
+Dialogue: 10,0:03:24.28,0:03:26.01,dialogue,,0,0,0,,Namun, tak masalah.
+Dialogue: 10,0:03:26.01,0:03:28.48,dialogue,,0,0,0,,Pada tubuh ini,\Nsebagai ganti tenaga sihir,
+Dialogue: 10,0:03:29.32,0:03:31.98,dialogue,,0,0,0,,tenaga gaibnya meluap-luap.
+Dialogue: 10,0:03:39.65,0:03:41.69,dialogue,,0,0,0,,Karena kertas adalah barang berharga,
+Dialogue: 10,0:03:41.69,0:03:43.96,dialogue,,0,0,0,,jadi, aku harus mencobanya\Ndengan ini saja.
+Dialogue: 10,0:03:46.38,0:03:48.66,dialogue,,0,0,0,,Om pancharika vidi sowaka.
+Dialogue: 10,0:03:54.38,0:03:55.42,dialogue,,0,0,0,,Berhasil.
+Dialogue: 10,0:03:55.84,0:03:57.96,dialogue,,0,0,0,,Shikigami dari daun selesai dibuat.
+Dialogue: 10,0:04:04.01,0:04:06.02,dialogue,,0,0,0,,Hei! Kau sedang apa?
+Dialogue: 10,0:04:09.56,0:04:12.69,dialogue,,0,0,0,,Katakan sesuatu! Dasar anak buangan!
+Dialogue: 10,0:04:14.08,0:04:16.06,dialogue,,0,0,0,,Hentikan itu, Kak Gray.
+Dialogue: 10,0:04:16.06,0:04:18.57,dialogue,,0,0,0,,Maksudmu, "Tolong hentikan!" bukan?
+Dialogue: 10,0:04:18.86,0:04:21.11,dialogue,,0,0,0,,Cara bicaramu itu tidak baik.
+Dialogue: 10,0:04:21.11,0:04:22.93,dialogue,,0,0,0,,Dasar anak buangan!
+Dialogue: 10,0:04:24.74,0:04:26.20,dialogue,,0,0,0,,Apa-apaan burung-burung ini?!
+Dialogue: 10,0:04:27.50,0:04:28.74,dialogue,,0,0,0,,Hentikan!
+Dialogue: 10,0:04:29.24,0:04:31.54,dialogue,,0,0,0,,Aku berlebihan melawan\Nanak kecil seperti dia, ya?
+Dialogue: 10,0:04:31.54,0:04:34.10,dialogue,,0,0,0,,Kenapa burung gagak itu\Ntiba-tiba menyerang?
+Dialogue: 10,0:04:34.10,0:04:35.54,dialogue,,0,0,0,,Gray, kau terluka?
+Dialogue: 10,0:04:35.54,0:04:38.46,dialogue,,0,0,0,,Sakit. Sakit...
+Dialogue: 10,0:04:38.98,0:04:41.00,dialogue,,0,0,0,,Kalau Seika tak apa-apa?
+Dialogue: 10,0:04:41.00,0:04:42.13,dialogue,,0,0,0,,Ya.
+Dialogue: 10,0:04:42.13,0:04:44.05,dialogue,,0,0,0,,Begitu, ya.
+Dialogue: 10,0:04:46.85,0:04:48.45,dialogue,,0,0,0,,Mustahil dia tak curiga.
+Dialogue: 10,0:04:48.45,0:04:51.20,dialogue,,0,0,0,,Dia mengira ada yang aneh\Nkarena aku tak ikut diserang.
+Dialogue: 10,0:04:51.20,0:04:54.35,dialogue,,0,0,0,,Yah, yang penting aku sudah berhasil\Nmelepaskan shikigami.
+Dialogue: 10,0:04:54.90,0:04:58.08,dialogue,,0,0,0,,Dengan begini mencari info\Nakan makin mudah.
+Dialogue: 10,0:05:02.21,0:05:04.37,dialogue,,0,0,0,,Kini aku berumur tujuh tahun.
+Dialogue: 10,0:05:04.37,0:05:08.34,dialogue,,0,0,0,,Namun, karena aku anak dari selir,\Njadinya tak ada perayaan bagiku.
+Dialogue: 10,0:05:08.34,0:05:11.56,dialogue,,0,0,0,,Jarang juga ada orang\Nyang ingin berinteraksi denganku.
+Dialogue: 10,0:05:12.64,0:05:15.16,dialogue,,0,0,0,,Sejak saat itu, banyak hal yang terjadi.
+Dialogue: 10,0:05:15.46,0:05:17.08,dialogue,,0,0,0,,Negeri ini sangatlah tangguh.
+Dialogue: 10,0:05:17.58,0:05:20.40,dialogue,,0,0,0,,Rasanya seperti daerah barat\Ndi kehidupanku sebelumnya.
+Dialogue: 10,0:05:20.40,0:05:22.13,dialogue,,0,0,0,,Peradabannya sudah melebihi itu.
+Dialogue: 10,0:05:22.13,0:05:23.42,dialogue,,0,0,0,,Di sini sangat damai,
+Dialogue: 10,0:05:23.66,0:05:25.22,dialogue,,0,0,0,,dan juga makmur.
+Dialogue: 10,0:05:38.38,0:05:39.44,dialogue,,0,0,0,,Apa?
+Dialogue: 10,0:05:42.50,0:05:43.23,dialogue,,0,0,0,,Ya.
+Dialogue: 10,0:05:44.50,0:05:45.70,dialogue,,0,0,0,,Efa?
+Dialogue: 10,0:05:45.70,0:05:48.66,dialogue,,0,0,0,,Seika. Anu, ini...
+Dialogue: 10,0:05:48.66,0:05:50.91,dialogue,,0,0,0,,Kutemukan di ladang tanaman.
+Dialogue: 10,0:05:50.91,0:05:53.12,dialogue,,0,0,0,,Terima kasih, Efa.
+Dialogue: 10,0:05:53.12,0:05:55.33,dialogue,,0,0,0,,Lagi-lagi ulah Gray, ya.
+Dialogue: 10,0:05:55.33,0:05:57.85,dialogue,,0,0,0,,Namun, kau hebat bisa menemukan ini.
+Dialogue: 10,0:05:57.85,0:06:01.49,dialogue,,0,0,0,,Tidak, itu hanya kebetulan.
+Dialogue: 10,0:06:01.49,0:06:03.05,dialogue,,0,0,0,,Hei! Budak!
+Dialogue: 10,0:06:03.71,0:06:05.09,dialogue,,0,0,0,,Tuan Gray.
+Dialogue: 10,0:06:05.09,0:06:06.84,dialogue,,0,0,0,,Kenapa bermalas-malasan di sini?
+Dialogue: 10,0:06:07.61,0:06:09.44,dialogue,,0,0,0,,Tolong maafkan saya.
+Dialogue: 10,0:06:10.72,0:06:14.35,dialogue,,0,0,0,,Seika, lagi-lagi kau\Nbermain rumput di luar, ya?
+Dialogue: 10,0:06:14.35,0:06:16.77,dialogue,,0,0,0,,Menjadi manusia\Ntanpa tenaga sihir enak, ya.
+Dialogue: 10,0:06:16.77,0:06:19.82,dialogue,,0,0,0,,Soalnya tak perlu belajar soal sihir.
+Dialogue: 10,0:06:20.44,0:06:23.61,dialogue,,0,0,0,,Aku akan masuk akademi sihir!
+Dialogue: 10,0:06:23.61,0:06:26.11,dialogue,,0,0,0,,Jadi, aku sangat sibuk, tidak sepertimu.
+Dialogue: 10,0:06:26.11,0:06:29.26,dialogue,,0,0,0,,Terlebih, aku masuk\Nke sekolah penyihir berkelas
+Dialogue: 10,0:06:29.26,0:06:31.32,dialogue,,0,0,0,,yang menghasilkan\Nberbagai penyihir kekaisaran.
+Dialogue: 10,0:06:31.74,0:06:34.94,dialogue,,0,0,0,,Akademi Sihir Kekaisaran, Rodnaire!
+Dialogue: 10,0:06:36.05,0:06:38.75,dialogue,,0,0,0,,Akademi Sihir Rodnaire?
+Dialogue: 10,0:06:39.05,0:06:41.50,dialogue,,0,0,0,,Asal tahu saja, itu mustahil buatmu!
+Dialogue: 10,0:06:41.73,0:06:44.80,dialogue,,0,0,0,,- Tujuanmu ke depannya nanti akan...\N- Kau sedang apa?
+Dialogue: 10,0:06:47.56,0:06:48.67,dialogue,,0,0,0,,Gray.
+Dialogue: 10,0:06:48.67,0:06:51.72,dialogue,,0,0,0,,Sudah kubilang,\Naku akan melihat sihirmu hari ini, 'kan?
+Dialogue: 10,0:06:51.72,0:06:52.78,dialogue,,0,0,0,,Ayo cepat berangkat.
+Dialogue: 10,0:06:52.78,0:06:53.93,dialogue,,0,0,0,,Baik!
+Dialogue: 10,0:06:56.21,0:06:57.45,dialogue,,0,0,0,,Ayahanda.
+Dialogue: 10,0:06:58.77,0:07:02.31,dialogue,,0,0,0,,Maukah Ayahanda membawaku ikut?
+Dialogue: 10,0:07:07.77,0:07:10.98,dialogue,,0,0,0,,Muncullah wahai sang hijau!\NRoh yang memenuhi udara.
+Dialogue: 10,0:07:11.73,0:07:14.45,dialogue,,0,0,0,,Berkumpullah dan jadikan amukanmu\Nmenjadi bilah!
+Dialogue: 10,0:07:14.78,0:07:16.24,dialogue,,0,0,0,,Wind Edge!
+Dialogue: 10,0:07:19.94,0:07:22.16,dialogue,,0,0,0,,Bagus. Selanjutnya, Gray.
+Dialogue: 10,0:07:22.16,0:07:23.24,dialogue,,0,0,0,,Cobalah.
+Dialogue: 10,0:07:23.24,0:07:24.34,dialogue,,0,0,0,,Baik!
+Dialogue: 10,0:07:24.34,0:07:26.18,dialogue,,0,0,0,,Merah yang membara!
+Dialogue: 10,0:07:26.18,0:07:28.68,dialogue,,0,0,0,,Wahai roh yang membawa sulfur\Ndan panas yang membara!
+Dialogue: 10,0:07:28.68,0:07:31.13,dialogue,,0,0,0,,Mengaumlah dan jadikan amukanmu\Nmenjadi bola api!
+Dialogue: 10,0:07:31.53,0:07:33.22,dialogue,,0,0,0,,Fireball!
+Dialogue: 10,0:07:35.18,0:07:36.38,dialogue,,0,0,0,,Bagus.
+Dialogue: 10,0:07:37.44,0:07:40.10,dialogue,,0,0,0,,Karena Ayahanda sudah repot-repot\Ndatang untuk melihatnya...
+Dialogue: 10,0:07:40.10,0:07:43.23,dialogue,,0,0,0,,Seika, kau juga cobalah.
+Dialogue: 10,0:07:44.90,0:07:46.81,dialogue,,0,0,0,,Tak usah sungkan-sungkan.
+Dialogue: 10,0:07:46.81,0:07:48.60,dialogue,,0,0,0,,Sudahlah hentikan, Gray.
+Dialogue: 10,0:07:48.60,0:07:51.70,dialogue,,0,0,0,,Baiklah. Biar kucoba.
+Dialogue: 10,0:07:52.26,0:07:53.94,dialogue,,0,0,0,,Aku sudah membulatkan tekad
+Dialogue: 10,0:07:53.94,0:07:56.66,dialogue,,0,0,0,,untuk tak menjadi orang kuat\Nyang terus mendambakan kekuatan.
+Dialogue: 10,0:07:56.96,0:08:01.78,dialogue,,0,0,0,,Maka dari itu, sebenarnya aku tak mau\Nmemperlihatkan kekuatan gaibku sekarang.
+Dialogue: 10,0:08:01.78,0:08:02.58,dialogue,,0,0,0,,Akan tetapi...
+Dialogue: 10,0:08:02.89,0:08:05.17,dialogue,,0,0,0,,Ayo tunjukkan kemampuanmu.
+Dialogue: 10,0:08:05.36,0:08:09.09,dialogue,,0,0,0,,Kenyataannya, yang lemah\Nakan selalu kecolongan.
+Dialogue: 10,0:08:10.97,0:08:12.72,dialogue,,0,0,0,,Api dan tanah yang kupanggil.
+Dialogue: 10,0:08:12.72,0:08:17.60,dialogue,,0,0,0,,Muncullah sebagai gumpalan fosfor\Nyang kupanggil, dan nyalakanlah api.
+Dialogue: 10,0:08:17.60,0:08:20.06,dialogue,,0,0,0,,Om agni boomi sowaka.
+Dialogue: 10,0:08:20.06,0:08:21.81,dialogue,,0,0,0,,Fireball!
+Dialogue: 10,0:08:22.23,0:08:23.31,dialogue,,0,0,0,,Arwah api.
+Dialogue: 10,0:08:23.48,0:08:24.31,dialogue,,0,0,0,,Jurus Api Iblis!
+Dialogue: 10,0:08:30.07,0:08:31.62,dialogue,,0,0,0,,Fireball berwarna biru!
+Dialogue: 10,0:08:31.62,0:08:32.65,dialogue,,0,0,0,,Tanpa rapalan sihir?!
+Dialogue: 10,0:08:33.12,0:08:35.28,dialogue,,0,0,0,,Terlebih, apa-apaan\Nkekuatan penghancur itu?!
+Dialogue: 10,0:08:39.08,0:08:41.98,dialogue,,0,0,0,,Apakah mungkin tenaga sihirku yang besar\Ntersisa di tongkat itu?
+Dialogue: 10,0:08:41.98,0:08:43.81,dialogue,,0,0,0,,Mana ada seperti itu.
+Dialogue: 10,0:08:43.81,0:08:46.25,dialogue,,0,0,0,,Pernah ada juga orang\Nyang tak punya tenaga sihir saat lahir,
+Dialogue: 10,0:08:46.25,0:08:48.41,dialogue,,0,0,0,,tapi bisa menggunakan sihir.
+Dialogue: 10,0:08:48.42,0:08:53.14,dialogue,,0,0,0,,Apinya bisa berubah warna tergantung\Ndengan kekuatan dari tenaga sihirnya.
+Dialogue: 10,0:08:54.93,0:08:58.14,dialogue,,0,0,0,,Ayahanda, aku juga mau belajar sihir.
+Dialogue: 10,0:09:00.52,0:09:01.60,dialogue,,0,0,0,,Tidak boleh.
+Dialogue: 10,0:09:01.60,0:09:02.93,dialogue,,0,0,0,,Kenapa?
+Dialogue: 10,0:09:02.93,0:09:07.61,dialogue,,0,0,0,,Tak pernah ada contoh seorang penyihir\Nyang sukses dari kalangan tanpa tenaga sihir.
+Dialogue: 10,0:09:07.61,0:09:09.60,dialogue,,0,0,0,,Belajar pun tak ada artinya.
+Dialogue: 10,0:09:10.57,0:09:12.03,dialogue,,0,0,0,,Hanya saja...
+Dialogue: 10,0:09:12.03,0:09:14.65,dialogue,,0,0,0,,Mulai tahun ini, seperti kakak-kakakmu,
+Dialogue: 10,0:09:14.65,0:09:17.28,dialogue,,0,0,0,,aku sudah memikirkan\Nuntuk memberimu pengajar privat.
+Dialogue: 10,0:09:17.28,0:09:19.48,dialogue,,0,0,0,,Fokuslah terhadap hal tersebut.
+Dialogue: 10,0:09:19.48,0:09:21.79,dialogue,,0,0,0,,Baiklah, Ayahanda.
+Dialogue: 10,0:09:22.42,0:09:24.37,dialogue,,0,0,0,,Jangan sombong dulu!
+Dialogue: 10,0:09:24.37,0:09:26.00,dialogue,,0,0,0,,Dasar manusia tanpa tenaga sihir!
+Dialogue: 10,0:09:27.69,0:09:29.50,dialogue,,0,0,0,,Sudah kuduga tak akan berhasil.
+Dialogue: 10,0:09:30.21,0:09:34.30,dialogue,,0,0,0,,Yah, pertama-tama aku harus\Nmempelajari tentang dunia ini.
+Dialogue: 10,0:10:00.20,0:10:02.42,dialogue,,0,0,0,,Bulan dan hari terus silih berganti.
+Dialogue: 10,0:10:02.42,0:10:04.42,dialogue,,0,0,0,,Kini aku berusia 11 tahun.
+Dialogue: 10,0:10:06.09,0:10:07.41,dialogue,,0,0,0,,Selesai.
+Dialogue: 10,0:10:08.00,0:10:12.73,dialogue,,0,0,0,,Di dunia sebelumnya, aku sudah mengalahkan\Nberbagai macam roh jahat dan menyegelnya.
+Dialogue: 10,0:10:12.73,0:10:15.05,dialogue,,0,0,0,,Bahkan menggunakan mereka\Nsebagai alat perangku.
+Dialogue: 10,0:10:15.92,0:10:18.57,dialogue,,0,0,0,,Menyegel adalah\Nmengirimkan sesuatu ke fase lain.
+Dialogue: 10,0:10:18.57,0:10:21.64,dialogue,,0,0,0,,Fase lain itu sama halnya\Ndengan dunia lain.
+Dialogue: 10,0:10:21.64,0:10:24.41,dialogue,,0,0,0,,Maka dari itu,\Nasalkan aku bisa membuat gerbangnya...
+Dialogue: 10,0:10:24.41,0:10:26.78,dialogue,,0,0,0,,Sejujurnya aku tak tahu\Nhasilnya akan bagaimana.
+Dialogue: 10,0:10:26.78,0:10:31.11,dialogue,,0,0,0,,Makanya kuputuskan roh jahat yang\Npertama kupanggil adalah roh paling penurut.
+Dialogue: 10,0:10:31.11,0:10:33.26,dialogue,,0,0,0,,Om chatur das das.
+Dialogue: 10,0:10:33.26,0:10:34.98,dialogue,,0,0,0,,Trini nav nav.
+Dialogue: 10,0:10:34.98,0:10:37.14,dialogue,,0,0,0,,Ekam elviati sakar sowaka.
+Dialogue: 10,0:10:37.14,0:10:38.56,dialogue,,0,0,0,,Datanglah!
+Dialogue: 10,0:10:38.56,0:10:40.52,dialogue,,0,0,0,,Kudakitsune!
+Dialogue: 10,0:10:58.20,0:10:59.50,dialogue,,0,0,0,,Apakah berhasil?
+Dialogue: 10,0:10:59.50,0:11:02.55,dialogue,,0,0,0,,- Namun, rasanya ada yang berbeda.\N- Tuan Haruyoshi!
+Dialogue: 10,0:11:02.55,0:11:05.21,dialogue,,0,0,0,,Tuan Haruyoshi! Tuan Haruyoshi!
+Dialogue: 10,0:11:05.21,0:11:07.14,dialogue,,0,0,0,,Akhirnya aku bisa melihat wajahmu lagi!
+Dialogue: 10,0:11:07.14,0:11:10.12,dialogue,,0,0,0,,- Yuki sangat bahagia!\N- Hentikan, Bodoh! Menjauhlah!
+Dialogue: 10,0:11:10.12,0:11:13.77,dialogue,,0,0,0,,Di dunia sebelumnya, dia seharusnya\Nberpenampilan seperti gadis dewasa.
+Dialogue: 10,0:11:14.44,0:11:16.24,dialogue,,0,0,0,,Kau Yuki, 'kan?
+Dialogue: 10,0:11:16.24,0:11:19.66,dialogue,,0,0,0,,Ya, Tuan Haruyoshi.\NIni aku, Yuki.
+Dialogue: 10,0:11:20.29,0:11:22.74,dialogue,,0,0,0,,Kau terlihat menjadi lebih muda.
+Dialogue: 10,0:11:22.74,0:11:24.54,dialogue,,0,0,0,,Ah, benar juga.
+Dialogue: 10,0:11:24.54,0:11:27.37,dialogue,,0,0,0,,Mungkin karena tenaga gaib\NTuan Haruyoshi yang sekarang berbeda.
+Dialogue: 10,0:11:27.65,0:11:30.40,dialogue,,0,0,0,,Atau mungkin, karena pengaruh dunia ini?
+Dialogue: 10,0:11:30.40,0:11:32.81,dialogue,,0,0,0,,Keduanya adalah hal yang sangat mungkin.
+Dialogue: 10,0:11:32.81,0:11:36.01,dialogue,,0,0,0,,Yah, yang penting\Naku sudah bisa memanggilmu.
+Dialogue: 10,0:11:36.01,0:11:37.80,dialogue,,0,0,0,,Lama tak jumpa, Yuki.
+Dialogue: 10,0:11:37.80,0:11:38.94,dialogue,,0,0,0,,Ya!
+Dialogue: 10,0:11:38.94,0:11:42.58,dialogue,,0,0,0,,Setelah dipanggil, Yuki siap sedia\Nmelakukan apa saja yang diperintahkan!
+Dialogue: 10,0:11:42.58,0:11:45.22,dialogue,,0,0,0,,Jadi, apa perintah Tuan kepada Yuki?
+Dialogue: 10,0:11:45.22,0:11:47.21,dialogue,,0,0,0,,Ah, tidak. Tidak ada apa-apa.
+Dialogue: 10,0:11:47.78,0:11:49.98,dialogue,,0,0,0,,Soalnya aku hanya\Nmelakukan percobaan saja.
+Dialogue: 10,0:11:49.98,0:11:53.80,dialogue,,0,0,0,,Lagi pula, jangan sampai ada\Nyang melihat sosokmu itu.
+Dialogue: 10,0:11:53.80,0:11:54.81,dialogue,,0,0,0,,Apa?!
+Dialogue: 10,0:11:58.33,0:12:02.07,dialogue,,0,0,0,,Aku tak mau dikembalikan ke sana.\NBiarkan aku bersembunyi seperti ini saja!
+Dialogue: 10,0:12:02.61,0:12:04.18,dialogue,,0,0,0,,Ya sudah, tak apa.
+Dialogue: 10,0:12:05.02,0:12:07.99,dialogue,,0,0,0,,Satu lagi, kini ini aku bukan Haruyoshi lagi,\Nmelainkan Seika.
+Dialogue: 10,0:12:08.32,0:12:11.22,dialogue,,0,0,0,,Meski begitu,\Nhebat juga kau bisa mengenaliku.
+Dialogue: 10,0:12:11.22,0:12:13.32,dialogue,,0,0,0,,Baik, Tuan Seika.
+Dialogue: 10,0:12:13.32,0:12:16.92,dialogue,,0,0,0,,Omong-omong,\NTuan Seika sangat mengecil, ya?
+Dialogue: 10,0:12:17.38,0:12:19.41,dialogue,,0,0,0,,Kau baru menyadarinya sekarang?
+Dialogue: 10,0:12:21.97,0:12:23.98,dialogue,,0,0,0,,Hei, Budak!
+Dialogue: 10,0:12:23.98,0:12:27.18,dialogue,,0,0,0,,Kau tahu sudah berbuat apa?
+Dialogue: 10,0:12:27.18,0:12:29.49,dialogue,,0,0,0,,Bajuku jadi basah!
+Dialogue: 10,0:12:30.00,0:12:32.02,dialogue,,0,0,0,,Tolong maafkan saya!
+Dialogue: 10,0:12:32.02,0:12:37.04,dialogue,,0,0,0,,Sepertinya kau tak mengetahui kedudukanmu\Nkarena Ayahanda selalu baik padamu, ya!
+Dialogue: 10,0:12:37.04,0:12:37.86,dialogue,,0,0,0,,Ya.
+Dialogue: 10,0:12:38.42,0:12:40.32,dialogue,,0,0,0,,Tolong maafkan saya!
+Dialogue: 10,0:12:40.77,0:12:43.36,dialogue,,0,0,0,,Hanya saja... Apa, ya?
+Dialogue: 10,0:12:43.36,0:12:47.04,dialogue,,0,0,0,,Aku juga tak bermaksud\Nmenyudutkanmu seperti itu.
+Dialogue: 10,0:12:48.20,0:12:49.66,dialogue,,0,0,0,,Oh, ya.
+Dialogue: 10,0:12:49.66,0:12:52.01,dialogue,,0,0,0,,Malam ini, datanglah ke kamarku.
+Dialogue: 10,0:12:53.22,0:12:58.01,dialogue,,0,0,0,,Aku akan mengajarimu\Ntentang kedudukanmu sebagai budak.
+Dialogue: 10,0:12:58.63,0:13:00.33,dialogue,,0,0,0,,Si Gray itu.
+Dialogue: 10,0:13:00.33,0:13:02.54,dialogue,,0,0,0,,Sudah mencapai umur yang seperti itu, ya.
+Dialogue: 10,0:13:04.04,0:13:06.64,dialogue,,0,0,0,,Kalau mau ceramah, cepatlah selesaikan.
+Dialogue: 10,0:13:06.64,0:13:09.73,dialogue,,0,0,0,,Aku ada urusan dengan Efa.
+Dialogue: 10,0:13:09.73,0:13:11.31,dialogue,,0,0,0,,Seika.
+Dialogue: 10,0:13:11.73,0:13:13.23,dialogue,,0,0,0,,Apa-apaan...
+Dialogue: 10,0:13:13.23,0:13:14.62,dialogue,,0,0,0,,cara bicaramu itu?!
+Dialogue: 10,0:13:21.69,0:13:23.28,dialogue,,0,0,0,,Akan kuingat ini.
+Dialogue: 10,0:13:23.28,0:13:25.03,dialogue,,0,0,0,,Dasar anak buangan!
+Dialogue: 10,0:13:26.13,0:13:28.24,dialogue,,0,0,0,,Terima kasih, Seika.
+Dialogue: 10,0:13:28.24,0:13:29.50,dialogue,,0,0,0,,Tak usah dipikirkan.
+Dialogue: 10,0:13:29.50,0:13:31.95,dialogue,,0,0,0,,Kau tak perlu mendatangi tempat Gray.
+Dialogue: 10,0:13:31.95,0:13:33.45,dialogue,,0,0,0,,Oh, ya.
+Dialogue: 10,0:13:33.45,0:13:36.76,dialogue,,0,0,0,,Bisakah kau ikut denganku sebentar?
+Dialogue: 10,0:13:38.72,0:13:40.29,dialogue,,0,0,0,,Roh jahat?
+Dialogue: 10,0:13:40.29,0:13:42.33,dialogue,,0,0,0,,Bukan, ternyata monster, ya?
+Dialogue: 10,0:13:42.33,0:13:45.22,dialogue,,0,0,0,,Mungkin ini adalah anak Carbuncle.
+Dialogue: 10,0:13:45.59,0:13:49.26,dialogue,,0,0,0,,Kupikir dia pasti diserang\Noleh burung hantu atau burung gagak.
+Dialogue: 10,0:13:49.26,0:13:52.64,dialogue,,0,0,0,,Anak ini bisa diselamatkan atau tidak, ya?
+Dialogue: 10,0:13:53.56,0:13:57.06,dialogue,,0,0,0,,Yah, aku tak begitu yakin,\Ntapi akan kucoba.
+Dialogue: 10,0:13:57.06,0:14:00.02,dialogue,,0,0,0,,Namun, aku tak bisa fokus\Njika dilihat orang lain.
+Dialogue: 10,0:14:00.02,0:14:01.23,dialogue,,0,0,0,,Jadi, tolong lihatlah ke sana.
+Dialogue: 10,0:14:01.23,0:14:03.01,dialogue,,0,0,0,,Apa? Oh, baik.
+Dialogue: 10,0:14:08.52,0:14:10.66,dialogue,,0,0,0,,Om heli sutanang tarang.
+Dialogue: 10,0:14:10.66,0:14:12.66,dialogue,,0,0,0,,Toraha nyunan dasha sowaka.
+Dialogue: 10,0:14:15.54,0:14:16.69,dialogue,,0,0,0,,Sudah selesai.
+Dialogue: 10,0:14:19.71,0:14:21.63,dialogue,,0,0,0,,Luar biasa!
+Dialogue: 10,0:14:23.20,0:14:25.38,dialogue,,0,0,0,,Kau bisa menggunakan sihir penyembuh, ya!
+Dialogue: 10,0:14:26.33,0:14:28.18,dialogue,,0,0,0,,Yah, begitulah.
+Dialogue: 10,0:14:29.04,0:14:31.80,dialogue,,0,0,0,,Seika benar-benar hebat, ya.
+Dialogue: 10,0:14:31.80,0:14:34.28,dialogue,,0,0,0,,Padahal katanya\Nkau tak punya tenaga sihir.
+Dialogue: 10,0:14:34.28,0:14:38.35,dialogue,,0,0,0,,Namun, yang barusan kau bisa menggunakan sihir\Nsetingkat Tuan Ruft dan Tuan Gray.
+Dialogue: 10,0:14:38.35,0:14:40.72,dialogue,,0,0,0,,Efa juga sebenarnya spesial, 'kan?
+Dialogue: 10,0:14:41.76,0:14:45.15,dialogue,,0,0,0,,Apa kau bisa melihat sesuatu\Nyang orang biasa tak bisa lihat?
+Dialogue: 10,0:14:48.11,0:14:50.80,dialogue,,0,0,0,,Soal apa, ya?
+Dialogue: 10,0:14:52.68,0:14:54.06,dialogue,,0,0,0,,Sebenarnya aku sudah berkali-kali
+Dialogue: 10,0:14:54.07,0:14:56.91,dialogue,,0,0,0,,melihat Efa dengan menggunakan mata\Ndari binatang roh yang kugunakan.
+Dialogue: 10,0:14:57.30,0:14:59.28,dialogue,,0,0,0,,Seika juga bisa melihat mereka?
+Dialogue: 10,0:14:59.28,0:15:00.54,dialogue,,0,0,0,,Hanya arwah saja.
+Dialogue: 10,0:15:00.54,0:15:04.05,dialogue,,0,0,0,,Namun, kau bisa melihat lebih dari itu.
+Dialogue: 10,0:15:04.53,0:15:06.71,dialogue,,0,0,0,,Apa yang sebenarnya bisa kau lihat?
+Dialogue: 10,0:15:08.20,0:15:11.20,dialogue,,0,0,0,,Ternyata Seika memang hebat.
+Dialogue: 10,0:15:11.20,0:15:13.39,dialogue,,0,0,0,,Bisa tahu sampai sejauh itu.
+Dialogue: 10,0:15:13.97,0:15:15.69,dialogue,,0,0,0,,Sebenarnya ibuku yang sudah meninggal
+Dialogue: 10,0:15:15.69,0:15:19.23,dialogue,,0,0,0,,bilang untuk tidak memberitahukannya\Nkepada siapa pun.
+Dialogue: 10,0:15:19.64,0:15:21.53,dialogue,,0,0,0,,Ini adalah roh.
+Dialogue: 10,0:15:21.53,0:15:26.60,dialogue,,0,0,0,,Aku juga bisa menemukan barang Seika\Nyang hilang berkat mereka ini.
+Dialogue: 10,0:15:26.60,0:15:29.57,dialogue,,0,0,0,,Karena mereka ini biasanya berkumpul\Ndekat dengan tenaga sihir.
+Dialogue: 10,0:15:29.57,0:15:34.50,dialogue,,0,0,0,,Namun, jika pada barang milik Seika,\Nia agak berbeda.
+Dialogue: 10,0:15:34.50,0:15:35.49,dialogue,,0,0,0,,Berbeda?
+Dialogue: 10,0:15:35.49,0:15:39.66,dialogue,,0,0,0,,Padahal pada barang milik Seika,\Nmereka berkumpul dengan sangat aneh.
+Dialogue: 10,0:15:39.93,0:15:42.58,dialogue,,0,0,0,,Namun, pada Seika-nya sendiri\Nsama sekali tak ada.
+Dialogue: 10,0:15:42.97,0:15:45.54,dialogue,,0,0,0,,Malah aku merasa mereka menjauhimu.
+Dialogue: 10,0:15:45.54,0:15:47.18,dialogue,,0,0,0,,Kenapa, ya?
+Dialogue: 10,0:15:47.18,0:15:49.28,dialogue,,0,0,0,,Yah, tak usah terlalu dipikirkan.
+Dialogue: 10,0:15:49.28,0:15:50.34,dialogue,,0,0,0,,Dibandingkan itu...
+Dialogue: 10,0:15:50.34,0:15:53.60,dialogue,,0,0,0,,Hei, apa roh-roh itu menurutimu?
+Dialogue: 10,0:15:53.60,0:15:56.51,dialogue,,0,0,0,,Eng, pernah sekali saja.
+Dialogue: 10,0:16:00.98,0:16:02.46,dialogue,,0,0,0,,Hentikan!
+Dialogue: 10,0:16:02.46,0:16:05.98,dialogue,,0,0,0,,Setelahnya, mereka semua kabur.
+Dialogue: 10,0:16:07.90,0:16:09.99,dialogue,,0,0,0,,Maaf soal waktu itu, ya.
+Dialogue: 10,0:16:09.99,0:16:12.00,dialogue,,0,0,0,,Mereka menuruti ucapannya.
+Dialogue: 10,0:16:12.00,0:16:13.91,dialogue,,0,0,0,,Ini adalah komponen penting.
+Dialogue: 10,0:16:14.73,0:16:15.87,dialogue,,0,0,0,,Mirip seperti hantu rubah
+Dialogue: 10,0:16:15.87,0:16:19.41,dialogue,,0,0,0,,yang bisa mengendalikan bola arwah\Ndi kehidupanku sebelumnya.
+Dialogue: 10,0:16:19.41,0:16:23.13,dialogue,,0,0,0,,Aku pernah menjalani penelitian karena\Nmengira praktisi sihir bisa melakukannya.
+Dialogue: 10,0:16:23.13,0:16:24.86,dialogue,,0,0,0,,Namun, ternyata aku tak bisa.
+Dialogue: 10,0:16:24.86,0:16:26.00,dialogue,,0,0,0,,Maka dari itu,
+Dialogue: 10,0:16:26.00,0:16:29.05,dialogue,,0,0,0,,aku berharap bisa menemui seseorang\Ndengan bakat seperti itu kelak.
+Dialogue: 10,0:16:29.05,0:16:32.28,dialogue,,0,0,0,,Siapa sangka bisa terwujud secepat ini.
+Dialogue: 10,0:16:32.28,0:16:34.00,dialogue,,0,0,0,,Hei, Efa.
+Dialogue: 10,0:16:34.00,0:16:35.22,dialogue,,0,0,0,,Ya?
+Dialogue: 10,0:16:35.66,0:16:38.18,dialogue,,0,0,0,,Apa kau tak ingin bisa\Nmenggunakan sihir?
+Dialogue: 10,0:16:38.18,0:16:41.40,dialogue,,0,0,0,,Kalau bisa, aku akan sangat senang.
+Dialogue: 10,0:16:41.40,0:16:44.80,dialogue,,0,0,0,,Namun, aku tak punya tenaga sihir sebesar itu\Nuntuk bisa menggunakan sihir.
+Dialogue: 10,0:16:44.80,0:16:47.11,dialogue,,0,0,0,,Tidak, kau tidak perlu tenaga sihir.
+Dialogue: 10,0:16:47.48,0:16:49.27,dialogue,,0,0,0,,Datanglah, bola arwah!
+Dialogue: 10,0:16:51.73,0:16:53.41,dialogue,,0,0,0,,Apa ini?
+Dialogue: 10,0:16:53.41,0:16:55.98,dialogue,,0,0,0,,Ini mungkin seperti roh saja.
+Dialogue: 10,0:16:55.98,0:16:58.93,dialogue,,0,0,0,,Ia tak akan melukaimu, jadi, tenang saja.
+Dialogue: 10,0:16:58.93,0:16:59.79,dialogue,,0,0,0,,Baik.
+Dialogue: 10,0:16:59.79,0:17:02.28,dialogue,,0,0,0,,Kalau begitu, coba kau padamkan ia.
+Dialogue: 10,0:17:03.60,0:17:06.21,dialogue,,0,0,0,,Sama seperti kau meminta pada roh angin.
+Dialogue: 10,0:17:07.00,0:17:09.88,dialogue,,0,0,0,,Baiklah, akan kucoba.
+Dialogue: 10,0:17:11.30,0:17:14.22,dialogue,,0,0,0,,Padamlah. Kumohon.
+Dialogue: 10,0:17:15.63,0:17:18.30,dialogue,,0,0,0,,Bisakah kau padam?
+Dialogue: 10,0:17:19.72,0:17:24.48,dialogue,,0,0,0,,Eng, kumohon dengan sangat.
+Dialogue: 10,0:17:24.48,0:17:26.25,dialogue,,0,0,0,,Sudah, padamlah!
+Dialogue: 10,0:17:27.90,0:17:29.40,dialogue,,0,0,0,,Ia padam!
+Dialogue: 10,0:17:29.40,0:17:30.60,dialogue,,0,0,0,,Bagus juga.
+Dialogue: 10,0:17:31.10,0:17:32.82,dialogue,,0,0,0,,Anak ini punya bakat.
+Dialogue: 10,0:17:33.25,0:17:35.09,dialogue,,0,0,0,,Meskipun masih kurang kuat.
+Dialogue: 10,0:17:35.09,0:17:37.34,dialogue,,0,0,0,,Asalkan bisa menjadi rekanku,\Nitu sudah cukup.
+Dialogue: 10,0:17:37.34,0:17:38.99,dialogue,,0,0,0,,Aku sangat beruntung.
+Dialogue: 10,0:17:39.73,0:17:42.16,dialogue,,0,0,0,,Mari kita berlatih secara reguler\Nmulai saat ini.
+Dialogue: 10,0:17:43.56,0:17:44.34,dialogue,,0,0,0,,Baik!
+Dialogue: 10,0:18:09.14,0:18:11.52,dialogue,,0,0,0,,Hari ini, aku genap 12 tahun.
+Dialogue: 10,0:18:12.01,0:18:14.24,dialogue,,0,0,0,,Meski ini hari ulang tahunku,
+Dialogue: 10,0:18:14.24,0:18:19.02,dialogue,,0,0,0,,tapi tak ada makanan mewah yang disajikan\Nseperti saudara-saudaraku.
+Dialogue: 10,0:18:19.02,0:18:21.58,dialogue,,0,0,0,,Hadiah pun tentu tak ada.
+Dialogue: 10,0:18:22.01,0:18:25.50,dialogue,,0,0,0,,Bahkan orang yang dipanggil ayah sekalipun\Ntak ada di tempat ini.
+Dialogue: 10,0:18:27.34,0:18:30.61,dialogue,,0,0,0,,Bukan hanya tahun ini.\NSelama ini pun begitu.
+Dialogue: 10,0:18:31.56,0:18:34.60,dialogue,,0,0,0,,Yah, meski aku tak peduli\Ndengan hal begitu.
+Dialogue: 10,0:18:34.60,0:18:35.97,dialogue,,0,0,0,,Hei, Seika!
+Dialogue: 10,0:18:36.88,0:18:39.30,dialogue,,0,0,0,,Kami akan melatihmu!
+Dialogue: 10,0:18:39.85,0:18:41.49,dialogue,,0,0,0,,Kenapa tiba-tiba begitu?
+Dialogue: 10,0:18:41.49,0:18:44.72,dialogue,,0,0,0,,Anak dari selir sepertimu\Ntak mungkin menjadi penerus keluarga.
+Dialogue: 10,0:18:44.72,0:18:48.62,dialogue,,0,0,0,,Untuk meneliti sihir, sebagai manusia\Ntanpa tenaga sihir tak akan bisa berlanjut.
+Dialogue: 10,0:18:48.62,0:18:51.97,dialogue,,0,0,0,,Kalau begitu, sudah tak ada pilihan\Nselain masuk militer, bukan?
+Dialogue: 10,0:18:52.44,0:18:55.86,dialogue,,0,0,0,,Makanya aku bilang kami akan melatihmu.
+Dialogue: 10,0:18:56.30,0:18:58.24,dialogue,,0,0,0,,Berterimakasihlah!
+Dialogue: 10,0:18:58.24,0:19:01.44,dialogue,,0,0,0,,Gray. Cara bicaramu tidak sopan.
+Dialogue: 10,0:19:01.44,0:19:04.53,dialogue,,0,0,0,,Karena kami berlatih pedang\Ndari letnan komando,
+Dialogue: 10,0:19:04.53,0:19:06.04,dialogue,,0,0,0,,jadi, kurasa kami bisa mengajarimu.
+Dialogue: 10,0:19:06.04,0:19:09.21,dialogue,,0,0,0,,Tentu saja itu pun kalau Seika mau.
+Dialogue: 10,0:19:09.54,0:19:10.96,dialogue,,0,0,0,,Tuan Ruft!
+Dialogue: 10,0:19:10.96,0:19:13.36,dialogue,,0,0,0,,Kenapa? Ada apa?
+Dialogue: 10,0:19:14.09,0:19:17.13,dialogue,,0,0,0,,Muncul monster besar\Ndi dekat daerah perkotaan!
+Dialogue: 10,0:19:17.53,0:19:18.59,dialogue,,0,0,0,,Apa?!
+Dialogue: 10,0:19:19.08,0:19:22.89,dialogue,,0,0,0,,Tuan tanah setempat sudah berhasil\Nmengusirnya dengan sihir api, tapi...
+Dialogue: 10,0:19:22.89,0:19:24.38,dialogue,,0,0,0,,Ia sepertinya kabur ke arah hutan.
+Dialogue: 10,0:19:24.38,0:19:27.77,dialogue,,0,0,0,,Jika ia kabur ke arah pegunungan,\Nada kemungkinan ia akan datang kemari!
+Dialogue: 10,0:19:27.77,0:19:29.06,dialogue,,0,0,0,,Apa?!
+Dialogue: 10,0:19:30.19,0:19:32.10,dialogue,,0,0,0,,Ia datang, Kak Ruft.
+Dialogue: 10,0:19:32.10,0:19:33.37,dialogue,,0,0,0,,Seika?
+Dialogue: 10,0:19:44.57,0:19:46.41,dialogue,,0,0,0,,Elder Newt!
+Dialogue: 10,0:19:50.78,0:19:52.37,dialogue,,0,0,0,,Tutup semua jendela!
+Dialogue: 10,0:19:52.37,0:19:53.93,dialogue,,0,0,0,,Suruh semuanya pindah ke dalam rumah!
+Dialogue: 10,0:19:53.93,0:19:54.96,dialogue,,0,0,0,,- Baik!\N- Cepat!
+Dialogue: 10,0:19:55.14,0:19:56.63,dialogue,,0,0,0,,Seika, ikut denganku!
+Dialogue: 10,0:19:56.93,0:19:58.00,dialogue,,0,0,0,,Seika?!
+Dialogue: 10,0:20:18.78,0:20:19.78,dialogue,,0,0,0,,Efa!
+Dialogue: 10,0:20:28.81,0:20:30.25,dialogue,,0,0,0,,Apa itu tadi?
+Dialogue: 10,0:20:30.58,0:20:32.61,dialogue,,0,0,0,,Bola arwahnya melindungi Efa.
+Dialogue: 10,0:20:32.61,0:20:36.04,dialogue,,0,0,0,,Tidak, kurasa bola arwah\Ntak punya kesadaran seperti itu.
+Dialogue: 10,0:20:36.46,0:20:37.92,dialogue,,0,0,0,,Kalau begitu, yang barusan...
+Dialogue: 10,0:20:38.24,0:20:40.51,dialogue,,0,0,0,,adalah hasil dari kemampuan Efa sendiri.
+Dialogue: 10,0:20:41.25,0:20:42.42,dialogue,,0,0,0,,Bagus juga.
+Dialogue: 10,0:20:43.12,0:20:43.86,dialogue,,0,0,0,,Hei.
+Dialogue: 10,0:20:46.72,0:20:48.18,dialogue,,0,0,0,,Kemari.
+Dialogue: 10,0:20:57.21,0:20:57.90,dialogue,,0,0,0,,Seika!
+Dialogue: 10,0:21:01.37,0:21:03.28,dialogue,,0,0,0,,Fase Kayu Api Tanah.
+Dialogue: 10,0:21:03.28,0:21:05.37,dialogue,,0,0,0,,Jurus Api Iblis Racun!
+Dialogue: 10,0:21:21.51,0:21:24.17,dialogue,,0,0,0,,Pengusiran selesai.
+Dialogue: 10,0:21:24.17,0:21:25.84,dialogue,,0,0,0,,Piretrum.
+Dialogue: 10,0:21:25.84,0:21:30.05,dialogue,,0,0,0,,Racun yang tak berbahaya untuk manusia,\Ntapi sangat efektif pada hewan amfibi.
+Dialogue: 10,0:21:30.05,0:21:33.10,dialogue,,0,0,0,,Bercampur dengan api,\Nsangat efektif pada Salamander.
+Dialogue: 10,0:21:33.10,0:21:35.02,dialogue,,0,0,0,,Seika...
+Dialogue: 10,0:21:35.36,0:21:38.69,dialogue,,0,0,0,,Dia berhasil mengalahkannya\Ndalam satu serangan?
+Dialogue: 10,0:21:38.69,0:21:41.66,dialogue,,0,0,0,,Monster seperti itu,\Ndia kalahkan dalam satu serangan.
+Dialogue: 10,0:21:41.66,0:21:44.11,dialogue,,0,0,0,,Hebatnya, Tuan Seika.
+Dialogue: 10,0:21:44.11,0:21:47.04,dialogue,,0,0,0,,Tuan Seika berhasil\Nmengalahkan Elder Newt!
+Dialogue: 10,0:21:47.04,0:21:47.86,dialogue,,0,0,0,,Kuat!
+Dialogue: 10,0:21:57.69,0:22:00.59,dialogue,,0,0,0,,Bagus, perubahan yang sesuai keinginanku.
+Dialogue: 10,0:22:02.00,0:22:05.92,dialogue,,0,0,0,,Di kehidupan berikutnya pun,\Nhidup dengan licik.
+Dialogue: 10,0:22:07.25,0:22:09.93,dialogue,,0,0,0,,Aku pasti akan menjadi bahagia.

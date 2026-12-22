@@ -1,0 +1,426 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:18.83,0:00:24.29,4-normal,,0,0,0,,{\fs70\bord3\b1\3c&H804230&\c&HFFFFFF&\pos(154,160)}Wild Ox, {\3c&H9C6156&}Edible: Very Delicious. A giant, aggressive horned ox monster. Attacks with\Nmassive horns matching its size. Perfectly marbled, tender, and delicious meat.\NStays tender cooked. Great for steaks or roasts. Excellent stewed shank, tendon,\Nand tail. Its tough hide and horns make great armor and weapon materials.
+Dialogue: 0,0:02:13.11,0:02:17.95,4-normal,,0,0,0,,{\pos(114,895)\fs70\b1\bord3\shad3\c&HFFFFFF&\3c&H146E96&\4c&H185263&\fad(479,0)}Episode 5: You Guys! Let's Have a Dungeon Meat Festival
+Dialogue: 0,0:23:35.01,0:23:40.02,5-normal,,0,0,0,,{\pos(960,425)\fs65\b1\bord3\c&H748CEE&\3c&HFFFFFF&}Episode 6
+Dialogue: 0,0:23:35.01,0:23:40.02,5-normal,,0,0,0,,{\pos(960,630)\fs70\b1\bord3\c&H748CEE&\3c&HFFFFFF&}I Love Conger Eel, but I Also Love Freshwater Eel
+Dialogue: 0,0:00:01.21,0:00:05.50,dialogue,,0,0,0,,A dungeon is like another world\Nisolated from reality.
+Dialogue: 0,0:00:05.50,0:00:07.45,dialogue,,0,0,0,,The rules of the real world
+Dialogue: 0,0:00:07.45,0:00:09.32,dialogue,,0,0,0,,don't apply here at all.
+Dialogue: 0,0:00:09.90,0:00:10.82,dialogue,,0,0,0,,So,
+Dialogue: 0,0:00:10.82,0:00:14.33,dialogue,,0,0,0,,it's not that strange\Nto see a grassland in a dungeon…
+Dialogue: 0,0:00:14.62,0:00:16.17,dialogue,,0,0,0,,No, it's still strange.
+Dialogue: 0,0:00:16.17,0:00:19.26,dialogue,,0,0,0,,Why is there a grassland inside a cave?
+Dialogue: 0,0:00:19.26,0:00:21.51,dialogue,,0,0,0,,And this bull is way too huge.
+Dialogue: 0,0:00:21.51,0:00:24.26,dialogue,,0,0,0,,Wild Ox, to be precise.
+Dialogue: 0,0:00:24.58,0:00:25.41,dialogue,,0,0,0,,A bull.
+Dialogue: 0,0:00:25.41,0:00:27.93,dialogue,,0,0,0,,I can take it down in a flash.
+Dialogue: 0,0:00:27.93,0:00:28.93,dialogue,,0,0,0,,Swoosh.
+Dialogue: 0,0:00:28.93,0:00:31.43,dialogue,,0,0,0,,Oh, is that so?
+Dialogue: 0,0:00:35.93,0:00:37.12,dialogue,,0,0,0,,It's taken down.
+Dialogue: 0,0:00:37.12,0:00:38.31,dialogue,,0,0,0,,That's great.
+Dialogue: 0,0:00:38.74,0:00:42.06,dialogue,,0,0,0,,Anything really can happen in a dungeon.
+Dialogue: 0,0:02:14.99,0:02:17.92,dialogue,,0,0,0,,{\an8}Wild Ox's rump and T-bone.
+Dialogue: 0,0:02:18.15,0:02:20.68,dialogue,,0,0,0,,The ratio of lean meat\Nto marbling is perfect.
+Dialogue: 0,0:02:20.68,0:02:23.62,dialogue,,0,0,0,,This is basically just beef.
+Dialogue: 0,0:02:24.17,0:02:25.29,dialogue,,0,0,0,,Hey…
+Dialogue: 0,0:02:25.29,0:02:27.44,dialogue,,0,0,0,,Is that meat mine? Is it?
+Dialogue: 0,0:02:27.44,0:02:28.92,dialogue,,0,0,0,,It's for everyone.
+Dialogue: 0,0:02:28.92,0:02:30.15,dialogue,,0,0,0,,Let me prepare this first.
+Dialogue: 0,0:02:30.15,0:02:32.88,dialogue,,0,0,0,,We'll get to eat some delicious meat soon,\Nso wait here like a good boy.
+Dialogue: 0,0:02:33.40,0:02:35.73,dialogue,,0,0,0,,I am a good boy, and I can wait.
+Dialogue: 0,0:02:35.73,0:02:36.50,dialogue,,0,0,0,,Oh, dear.
+Dialogue: 0,0:02:36.51,0:02:39.75,dialogue,,0,0,0,,Thank goodness the dropped items\Nturn directly into blocks of meat.
+Dialogue: 0,0:02:39.75,0:02:41.43,dialogue,,0,0,0,,That really is a huge help.
+Dialogue: 0,0:02:41.43,0:02:45.10,dialogue,,0,0,0,,If it were a whole carcass lying there, even\NI wouldn't have the confidence in dismemberment.
+Dialogue: 0,0:02:45.44,0:02:46.84,dialogue,,0,0,0,,If it's just dismemberment,
+Dialogue: 0,0:02:46.84,0:02:48.31,dialogue,,0,0,0,,I can help out.
+Dialogue: 0,0:02:48.31,0:02:48.75,dialogue,,0,0,0,,What?
+Dialogue: 0,0:02:49.19,0:02:51.48,dialogue,,0,0,0,,If it's just dismemberment, I can help.
+Dialogue: 0,0:02:52.81,0:02:56.35,dialogue,,0,0,0,,Who on earth said that one would\Nget bored of beauty after three days?
+Dialogue: 0,0:02:56.35,0:02:59.91,dialogue,,0,0,0,,They have obviously never been\Nwinked at by a handsome elf.
+Dialogue: 0,0:03:01.04,0:03:02.04,dialogue,,0,0,0,,The water is boiling.
+Dialogue: 0,0:03:05.92,0:03:08.56,dialogue,,0,0,0,,But can you really help\Nwith the dismemberment?
+Dialogue: 0,0:03:08.56,0:03:10.54,dialogue,,0,0,0,,Where did you learn\Nthat kind of skill anyway?
+Dialogue: 0,0:03:10.55,0:03:13.47,dialogue,,0,0,0,,We elves are also known\Nas the guardians of the forest.
+Dialogue: 0,0:03:13.47,0:03:16.43,dialogue,,0,0,0,,Hunting is an indispensable skill\Nin our daily lives.
+Dialogue: 0,0:03:16.43,0:03:17.51,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:03:17.78,0:03:20.47,dialogue,,0,0,0,,Wait, but if you can do that,
+Dialogue: 0,0:03:20.47,0:03:22.57,dialogue,,0,0,0,,shouldn't you be able\Nto do some cooking as well?
+Dialogue: 0,0:03:22.58,0:03:23.58,dialogue,,0,0,0,,Forget about it.
+Dialogue: 0,0:03:23.58,0:03:27.69,dialogue,,0,0,0,,The elf before you\Ncan make burnt raw meat.
+Dialogue: 0,0:03:27.69,0:03:29.38,dialogue,,0,0,0,,Burnt but raw?
+Dialogue: 0,0:03:29.38,0:03:32.04,dialogue,,0,0,0,,What kind of contradiction is that?
+Dialogue: 0,0:03:32.29,0:03:33.97,dialogue,,0,0,0,,Ed and Aria,
+Dialogue: 0,0:03:33.97,0:03:35.76,dialogue,,0,0,0,,and even the cool-looking Ville over there
+Dialogue: 0,0:03:35.76,0:03:38.99,dialogue,,0,0,0,,have all made burnt raw meat before.
+Dialogue: 0,0:03:40.51,0:03:42.16,dialogue,,0,0,0,,Even if it's raw meat,
+Dialogue: 0,0:03:42.16,0:03:43.80,dialogue,,0,0,0,,I can eat it.
+Dialogue: 0,0:03:43.80,0:03:45.11,dialogue,,0,0,0,,For Gomamiso,
+Dialogue: 0,0:03:45.12,0:03:48.25,dialogue,,0,0,0,,it can still eat the rest\Nafter the burnt parts are cut off.
+Dialogue: 0,0:03:48.25,0:03:50.08,dialogue,,0,0,0,,Rin, what are you talking about?
+Dialogue: 0,0:03:50.85,0:03:52.60,dialogue,,0,0,0,,We also cut off the burnt parts
+Dialogue: 0,0:03:52.60,0:03:54.21,dialogue,,0,0,0,,and ate what was left.
+Dialogue: 0,0:03:55.20,0:03:57.38,dialogue,,0,0,0,,You ate raw meat?
+Dialogue: 0,0:03:57.83,0:03:59.24,dialogue,,0,0,0,,What kind of meat was it?
+Dialogue: 0,0:03:59.25,0:04:01.48,dialogue,,0,0,0,,If it's the wrong type,\Neating it raw could be deadly.
+Dialogue: 0,0:04:01.48,0:04:03.47,dialogue,,0,0,0,,I… I got it. I'll be more careful.
+Dialogue: 0,0:04:03.48,0:04:05.77,dialogue,,0,0,0,,Anyway, we have Rin with us now.
+Dialogue: 0,0:04:05.78,0:04:06.45,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:04:06.45,0:04:08.79,dialogue,,0,0,0,,We can eat the dishes you make\Nwith peace of mind.
+Dialogue: 0,0:04:09.94,0:04:14.25,dialogue,,0,0,0,,This party's history with food\Nis way worse than I ever imagined.
+Dialogue: 0,0:04:14.25,0:04:15.44,dialogue,,0,0,0,,We're back.
+Dialogue: 0,0:04:16.77,0:04:18.32,dialogue,,0,0,0,,Welcome back.
+Dialogue: 0,0:04:18.32,0:04:20.32,dialogue,,0,0,0,,Thanks for your scouting.
+Dialogue: 0,0:04:20.33,0:04:22.03,dialogue,,0,0,0,,Whoa, there is a lot of stuff.
+Dialogue: 0,0:04:22.88,0:04:25.22,dialogue,,0,0,0,,Since we haven't been\Non a date for so long,
+Dialogue: 0,0:04:25.22,0:04:26.22,dialogue,,0,0,0,,we got a little carried away having fun
+Dialogue: 0,0:04:26.22,0:04:28.25,dialogue,,0,0,0,,and lost track of time.
+Dialogue: 0,0:04:28.71,0:04:30.29,dialogue,,0,0,0,,It was a very fruitful haul.
+Dialogue: 0,0:04:30.63,0:04:33.13,dialogue,,0,0,0,,There are a lot of tasty things here.
+Dialogue: 0,0:04:33.13,0:04:34.42,dialogue,,0,0,0,,We hit the jackpot.
+Dialogue: 0,0:04:41.81,0:04:45.81,dialogue,,0,0,0,,Don't sneak a bite, or Rin will get mad.
+Dialogue: 0,0:04:47.49,0:04:50.43,dialogue,,0,0,0,,Doesn't that mean\Nyou ran into a lot of monsters?
+Dialogue: 0,0:04:50.43,0:04:52.16,dialogue,,0,0,0,,Are you guys hurt?
+Dialogue: 0,0:04:52.16,0:04:53.88,dialogue,,0,0,0,,Not a scratch on us.
+Dialogue: 0,0:04:53.88,0:04:56.44,dialogue,,0,0,0,,Thanks for your concern, Rin.
+Dialogue: 0,0:04:57.00,0:04:58.11,dialogue,,0,0,0,,That's good to hear.
+Dialogue: 0,0:04:58.42,0:04:59.63,dialogue,,0,0,0,,But, Ville,
+Dialogue: 0,0:04:59.63,0:05:01.84,dialogue,,0,0,0,,the monsters appearing on this floor
+Dialogue: 0,0:05:01.84,0:05:04.12,dialogue,,0,0,0,,are also just like that Fire Bear.
+Dialogue: 0,0:05:16.14,0:05:18.05,dialogue,,0,0,0,,All bluffing?
+Dialogue: 0,0:05:18.40,0:05:22.47,dialogue,,0,0,0,,Otherwise, the two of us alone\Nwouldn't have been able to take down so many.
+Dialogue: 0,0:05:22.96,0:05:23.96,dialogue,,0,0,0,,That's a good point.
+Dialogue: 0,0:05:24.44,0:05:28.10,dialogue,,0,0,0,,These monsters are abnormally weak.\NIt's hard not to be concerned about it.
+Dialogue: 0,0:05:28.47,0:05:30.77,dialogue,,0,0,0,,I hope we can find out the cause.
+Dialogue: 0,0:05:39.29,0:05:41.82,dialogue,,0,0,0,,Anyway, this place is really spacious.
+Dialogue: 0,0:05:42.32,0:05:44.62,dialogue,,0,0,0,,It's hard to imagine we're inside a cave.
+Dialogue: 0,0:05:45.05,0:05:48.83,dialogue,,0,0,0,,It's probably not actually this big.
+Dialogue: 0,0:05:48.83,0:05:49.33,dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:05:49.78,0:05:54.46,dialogue,,0,0,0,,It's likely an illusion spell\Nand space magic being cast.
+Dialogue: 0,0:05:54.72,0:05:57.17,dialogue,,0,0,0,,You mean all of this is an illusion?
+Dialogue: 0,0:05:57.17,0:05:58.87,dialogue,,0,0,0,,But we can touch it,
+Dialogue: 0,0:05:58.87,0:06:01.05,dialogue,,0,0,0,,and it's really convincing.
+Dialogue: 0,0:06:01.05,0:06:06.58,dialogue,,0,0,0,,Someone probably materialized\Nthe surrounding area with an illusion spell,
+Dialogue: 0,0:06:06.58,0:06:09.78,dialogue,,0,0,0,,and then used space magic to turn this place\Ninto an infinite loop corridor…
+Dialogue: 0,0:06:09.78,0:06:11.14,dialogue,,0,0,0,,Something like that.
+Dialogue: 0,0:06:12.16,0:06:13.54,dialogue,,0,0,0,,In other words, this place
+Dialogue: 0,0:06:13.54,0:06:16.60,dialogue,,0,0,0,,might have been the size\Nof a single sheet of paper,
+Dialogue: 0,0:06:16.60,0:06:18.77,dialogue,,0,0,0,,but someone connected\Nthe front and back ends
+Dialogue: 0,0:06:18.77,0:06:20.96,dialogue,,0,0,0,,to make it like a ring or a sphere.
+Dialogue: 0,0:06:20.96,0:06:22.40,dialogue,,0,0,0,,That's the gist of it.
+Dialogue: 0,0:06:23.50,0:06:24.50,dialogue,,0,0,0,,So,
+Dialogue: 0,0:06:24.50,0:06:25.97,dialogue,,0,0,0,,no matter where we go,
+Dialogue: 0,0:06:25.97,0:06:29.10,dialogue,,0,0,0,,we'll end up back where we started?
+Dialogue: 0,0:06:29.10,0:06:32.55,dialogue,,0,0,0,,We have Aria, so we won't get lost.
+Dialogue: 0,0:06:32.55,0:06:35.22,dialogue,,0,0,0,,But for someone here for the first time,\Nit might be quite tricky.
+Dialogue: 0,0:06:35.50,0:06:38.14,dialogue,,0,0,0,,Aria, are there any places\Nwhere mana gathering exists?
+Dialogue: 0,0:06:39.45,0:06:41.19,dialogue,,0,0,0,,There are a few spots.
+Dialogue: 0,0:06:41.19,0:06:43.88,dialogue,,0,0,0,,If we destroy them all,\Nthe spell should be lifted.
+Dialogue: 0,0:06:47.53,0:06:49.37,dialogue,,0,0,0,,If we take them out one by one,
+Dialogue: 0,0:06:49.37,0:06:52.73,dialogue,,0,0,0,,we'll find the stairs to the next floor?
+Dialogue: 0,0:06:52.73,0:06:54.35,dialogue,,0,0,0,,This feels just like an RPG.
+Dialogue: 0,0:06:56.96,0:06:58.81,dialogue,,0,0,0,,There's mana gathering over there.
+Dialogue: 0,0:06:58.82,0:06:59.50,dialogue,,0,0,0,,Rin.
+Dialogue: 0,0:06:59.50,0:07:01.34,dialogue,,0,0,0,,Have your skill ready
+Dialogue: 0,0:07:01.34,0:07:03.19,dialogue,,0,0,0,,so you can take shelter\Nif something happens.
+Dialogue: 0,0:07:03.19,0:07:05.07,dialogue,,0,0,0,,Got it. Miso.
+Dialogue: 0,0:07:08.00,0:07:09.37,dialogue,,0,0,0,,Heck, run!
+Dialogue: 0,0:07:11.87,0:07:12.87,dialogue,,0,0,0,,Darn it!
+Dialogue: 0,0:07:17.40,0:07:19.07,dialogue,,0,0,0,,It's magical automatons.
+Dialogue: 0,0:07:19.07,0:07:21.55,dialogue,,0,0,0,,The troublesome ones.
+Dialogue: 0,0:07:21.55,0:07:23.13,dialogue,,0,0,0,,Ro… robots?
+Dialogue: 0,0:07:27.89,0:07:30.38,dialogue,,0,0,0,,That… that was a close call.
+Dialogue: 0,0:07:30.38,0:07:31.89,dialogue,,0,0,0,,What was that just now?
+Dialogue: 0,0:07:31.89,0:07:34.29,dialogue,,0,0,0,,If I had been hit,\NI'd probably be dead by now.
+Dialogue: 0,0:07:34.29,0:07:36.01,dialogue,,0,0,0,,Gomamiso, are you okay?
+Dialogue: 0,0:07:36.01,0:07:36.74,dialogue,,0,0,0,,Are you hurt?
+Dialogue: 0,0:07:36.75,0:07:38.26,dialogue,,0,0,0,,N… no.
+Dialogue: 0,0:07:38.26,0:07:41.38,dialogue,,0,0,0,,I'm strong, I'm not scared of them at all.
+Dialogue: 0,0:07:41.38,0:07:44.53,dialogue,,0,0,0,,Is that so? You're amazing, Miso.
+Dialogue: 0,0:07:46.52,0:07:47.65,dialogue,,0,0,0,,Darn you.
+Dialogue: 0,0:07:48.05,0:07:51.12,dialogue,,0,0,0,,How dare you attack our chef!
+Dialogue: 0,0:07:51.12,0:07:53.08,dialogue,,0,0,0,,I'll make you regret this.
+Dialogue: 0,0:07:53.08,0:07:55.16,dialogue,,0,0,0,,Atone with your death.
+Dialogue: 0,0:08:01.44,0:08:03.85,dialogue,,0,0,0,,Ville, you deal with the white one.
+Dialogue: 0,0:08:03.86,0:08:05.88,dialogue,,0,0,0,,Their joints seem to be their weak points.
+Dialogue: 0,0:08:06.23,0:08:07.36,dialogue,,0,0,0,,Ed, Aria,
+Dialogue: 0,0:08:07.36,0:08:08.96,dialogue,,0,0,0,,trap the red one with your threads,
+Dialogue: 0,0:08:08.96,0:08:10.15,dialogue,,0,0,0,,and then attack it with lightning magic.
+Dialogue: 0,0:08:10.15,0:08:12.78,dialogue,,0,0,0,,Anyone who tramples\Non our hopes for a good meal
+Dialogue: 0,0:08:12.78,0:08:14.22,dialogue,,0,0,0,,must pay the price.
+Dialogue: 0,0:08:14.58,0:08:15.35,dialogue,,0,0,0,,- That's right.\N- Yeah.
+Dialogue: 0,0:08:25.48,0:08:28.04,dialogue,,0,0,0,,Mr. Ville is swinging his sword\Nwith one hand,
+Dialogue: 0,0:08:28.04,0:08:29.78,dialogue,,0,0,0,,but that's a two-handed sword, right?
+Dialogue: 0,0:08:30.42,0:08:32.05,dialogue,,0,0,0,,As for Ms. Aria,
+Dialogue: 0,0:08:32.05,0:08:34.28,dialogue,,0,0,0,,that's not just a web,\Nit's a full-on cocoon.
+Dialogue: 0,0:08:43.88,0:08:46.76,dialogue,,0,0,0,,Mr. Ed seems to have launched\Nan ultra-high-voltage attack.
+Dialogue: 0,0:08:46.76,0:08:52.26,dialogue,,0,0,0,,Has he received training\Nas a certified high-voltage electrical worker?
+Dialogue: 0,0:08:53.09,0:08:55.10,dialogue,,0,0,0,,Mr. Senon is still smiling,
+Dialogue: 0,0:08:55.10,0:08:56.64,dialogue,,0,0,0,,but he's radiating\Na pale blue aura of rage.
+Dialogue: 0,0:08:56.64,0:08:58.14,dialogue,,0,0,0,,Or is that my imagination?
+Dialogue: 0,0:09:00.54,0:09:01.54,dialogue,,0,0,0,,To sum it up,
+Dialogue: 0,0:09:01.54,0:09:03.73,dialogue,,0,0,0,,messing with someone's food supply\Nis a recipe for disaster.
+Dialogue: 0,0:09:08.73,0:09:10.57,dialogue,,0,0,0,,Rin, are you hurt?
+Dialogue: 0,0:09:10.57,0:09:13.70,dialogue,,0,0,0,,I'm fine. I got inside just in time.
+Dialogue: 0,0:09:14.05,0:09:15.54,dialogue,,0,0,0,,You must have been scared.
+Dialogue: 0,0:09:15.54,0:09:16.47,dialogue,,0,0,0,,It was okay.
+Dialogue: 0,0:09:16.47,0:09:18.11,dialogue,,0,0,0,,It's just that they popped out of nowhere\Nand attacked me,
+Dialogue: 0,0:09:18.11,0:09:20.10,dialogue,,0,0,0,,so I was a bit startled.
+Dialogue: 0,0:09:20.10,0:09:22.42,dialogue,,0,0,0,,A handsome guy helped me out of the van.
+Dialogue: 0,0:09:23.88,0:09:26.13,dialogue,,0,0,0,,I'm so happy.
+Dialogue: 0,0:09:26.48,0:09:28.67,dialogue,,0,0,0,,Rin, are you okay?
+Dialogue: 0,0:09:30.41,0:09:33.44,dialogue,,0,0,0,,Sorry, I didn't search carefully enough.
+Dialogue: 0,0:09:33.44,0:09:34.89,dialogue,,0,0,0,,I'm fine. I'm not hurt.
+Dialogue: 0,0:09:35.80,0:09:37.21,dialogue,,0,0,0,,Alright, Aria,
+Dialogue: 0,0:09:37.21,0:09:38.67,dialogue,,0,0,0,,you're going to squish Rin.
+Dialogue: 0,0:09:38.67,0:09:40.43,dialogue,,0,0,0,,You should let her go.
+Dialogue: 0,0:09:40.81,0:09:43.87,dialogue,,0,0,0,,Rin, I underestimated this dungeon.
+Dialogue: 0,0:09:43.87,0:09:46.06,dialogue,,0,0,0,,I'm sorry for startling you.
+Dialogue: 0,0:09:47.38,0:09:48.38,dialogue,,0,0,0,,It's fine.
+Dialogue: 0,0:09:48.38,0:09:50.94,dialogue,,0,0,0,,I'm not hurt anyway.
+Dialogue: 0,0:09:50.94,0:09:53.11,dialogue,,0,0,0,,Everyone is safe, that's all that matters.
+Dialogue: 0,0:09:53.59,0:09:54.81,dialogue,,0,0,0,,I should be thanking you guys
+Dialogue: 0,0:09:54.81,0:09:59.45,dialogue,,0,0,0,,for taking good care of me\Nwhile trying to clear the dungeon.
+Dialogue: 0,0:10:01.87,0:10:04.54,dialogue,,0,0,0,,How should I lift their mood?
+Dialogue: 0,0:10:05.99,0:10:08.67,dialogue,,0,0,0,,Um, the mana gathering is dealt with,
+Dialogue: 0,0:10:08.67,0:10:11.03,dialogue,,0,0,0,,so this area should be safe now, right?
+Dialogue: 0,0:10:11.03,0:10:13.13,dialogue,,0,0,0,,How about we have lunch?
+Dialogue: 0,0:10:13.13,0:10:15.06,dialogue,,0,0,0,,I'll cook up a feast
+Dialogue: 0,0:10:15.06,0:10:16.89,dialogue,,0,0,0,,to help you guys replenish your energy.
+Dialogue: 0,0:10:16.89,0:10:18.43,dialogue,,0,0,0,,L… lunch?
+Dialogue: 0,0:10:21.57,0:10:24.14,dialogue,,0,0,0,,As expected, gluttons can't resist\Nthe temptation of food.
+Dialogue: 0,0:10:24.14,0:10:26.31,dialogue,,0,0,0,,As the Food Demon, I win again.
+Dialogue: 0,0:10:28.02,0:10:31.97,dialogue,,0,0,0,,Steak and roast beef\Nmade from Wild Ox's T-bone.
+Dialogue: 0,0:10:31.97,0:10:33.82,dialogue,,0,0,0,,Today is a beef festival.
+Dialogue: 0,0:10:36.12,0:10:39.32,dialogue,,0,0,0,,I thank this world\Nfor the food on my table.
+Dialogue: 0,0:10:39.33,0:10:41.29,dialogue,,0,0,0,,Let's dig in!
+Dialogue: 0,0:10:44.97,0:10:46.52,dialogue,,0,0,0,,It's so tender.
+Dialogue: 0,0:10:46.52,0:10:49.10,dialogue,,0,0,0,,It's cooked perfectly.
+Dialogue: 0,0:10:49.10,0:10:50.72,dialogue,,0,0,0,,The outside is crispy,
+Dialogue: 0,0:10:50.72,0:10:52.70,dialogue,,0,0,0,,but the inside is still incredibly tender.
+Dialogue: 0,0:10:52.70,0:10:56.30,dialogue,,0,0,0,,I thought the tenderloin steak\Nwould always get tough when grilled,
+Dialogue: 0,0:10:56.30,0:10:58.80,dialogue,,0,0,0,,but you made it so juicy and tender.
+Dialogue: 0,0:10:59.46,0:11:01.87,dialogue,,0,0,0,,The aroma of butter\Nhas soaked into the meat.
+Dialogue: 0,0:11:02.91,0:11:04.64,dialogue,,0,0,0,,The sirloin steak is also amazing.
+Dialogue: 0,0:11:04.64,0:11:07.10,dialogue,,0,0,0,,The sweet fat is melting\Nright on my tongue.
+Dialogue: 0,0:11:14.02,0:11:15.36,dialogue,,0,0,0,,Aria always says
+Dialogue: 0,0:11:15.36,0:11:18.16,dialogue,,0,0,0,,"if you open your mouth while eating,
+Dialogue: 0,0:11:18.17,0:11:19.96,dialogue,,0,0,0,,the aroma will get out."
+Dialogue: 0,0:11:19.96,0:11:21.94,dialogue,,0,0,0,,So, she rarely talks while eating.
+Dialogue: 0,0:11:21.94,0:11:23.18,dialogue,,0,0,0,,Didn't she also say
+Dialogue: 0,0:11:23.18,0:11:27.04,dialogue,,0,0,0,,that she doesn't want someone to snatch\Nall the food when she's chatting?
+Dialogue: 0,0:11:27.04,0:11:29.02,dialogue,,0,0,0,,I think she also said,\N"if you have time to chat,
+Dialogue: 0,0:11:29.02,0:11:31.04,dialogue,,0,0,0,,you might as well eat more."
+Dialogue: 0,0:11:31.05,0:11:32.59,dialogue,,0,0,0,,Right?
+Dialogue: 0,0:11:33.11,0:11:35.21,dialogue,,0,0,0,,I did not!
+Dialogue: 0,0:11:39.36,0:11:42.36,dialogue,,0,0,0,,I love both Rin and the dishes she makes.
+Dialogue: 0,0:11:42.36,0:11:43.81,dialogue,,0,0,0,,Thank you for joining us.
+Dialogue: 0,0:11:44.66,0:11:48.69,dialogue,,0,0,0,,I'm also very happy\Nto be a part of your party.
+Dialogue: 0,0:11:51.45,0:11:53.73,dialogue,,0,0,0,,The roast beef is also really good.
+Dialogue: 0,0:11:54.26,0:11:56.19,dialogue,,0,0,0,,It's so tender and juicy.
+Dialogue: 0,0:11:58.71,0:12:01.18,dialogue,,0,0,0,,This sensation of biting into\Nmultiple thin layers of meat
+Dialogue: 0,0:12:01.18,0:12:02.30,dialogue,,0,0,0,,is truly irresistible.
+Dialogue: 0,0:12:02.62,0:12:03.37,dialogue,,0,0,0,,As for me,
+Dialogue: 0,0:12:03.37,0:12:05.72,dialogue,,0,0,0,,I prefer to roll up\Nthe thicker slices of meat,
+Dialogue: 0,0:12:05.72,0:12:08.64,dialogue,,0,0,0,,make it even thicker\Nand eat it in one bite.
+Dialogue: 0,0:12:08.64,0:12:09.96,dialogue,,0,0,0,,That sounds good too.
+Dialogue: 0,0:12:17.91,0:12:19.93,dialogue,,0,0,0,,Alright, the last one.
+Dialogue: 0,0:12:24.75,0:12:27.47,dialogue,,0,0,0,,The surrounding scenery has changed.
+Dialogue: 0,0:12:27.47,0:12:28.98,dialogue,,0,0,0,,It's all patchy now.
+Dialogue: 0,0:12:28.98,0:12:31.00,dialogue,,0,0,0,,It's probably because we've cleared\Nmost of the mana gatherings,
+Dialogue: 0,0:12:31.00,0:12:33.48,dialogue,,0,0,0,,the illusion is about to collapse.
+Dialogue: 0,0:12:34.22,0:12:35.36,dialogue,,0,0,0,,It's over there.
+Dialogue: 0,0:12:40.19,0:12:42.70,dialogue,,0,0,0,,Down to the last one already?
+Dialogue: 0,0:12:43.62,0:12:46.12,dialogue,,0,0,0,,Our party really is strong.
+Dialogue: 0,0:12:49.62,0:12:52.04,dialogue,,0,0,0,,I'm getting sleepy.
+Dialogue: 0,0:12:52.04,0:12:54.63,dialogue,,0,0,0,,Miso, you're way too relaxed.
+Dialogue: 0,0:12:55.19,0:12:56.38,dialogue,,0,0,0,,Aria.
+Dialogue: 0,0:12:56.38,0:12:59.89,dialogue,,0,0,0,,How far is the last mana gathering?
+Dialogue: 0,0:12:59.89,0:13:01.98,dialogue,,0,0,0,,About an hour of walking.
+Dialogue: 0,0:13:01.98,0:13:04.94,dialogue,,0,0,0,,Provided that we don't get lost.
+Dialogue: 0,0:13:04.94,0:13:07.72,dialogue,,0,0,0,,We've mostly figured out\Nthe rules of this place,
+Dialogue: 0,0:13:07.72,0:13:09.89,dialogue,,0,0,0,,but things like forced teleportation\Nare really tricky.
+Dialogue: 0,0:13:10.28,0:13:12.97,dialogue,,0,0,0,,You mean we might get teleported
+Dialogue: 0,0:13:12.97,0:13:15.94,dialogue,,0,0,0,,without realizing it?
+Dialogue: 0,0:13:15.94,0:13:18.13,dialogue,,0,0,0,,Yeah, these kinds of traps\Nare a real pain.
+Dialogue: 0,0:13:18.13,0:13:19.23,dialogue,,0,0,0,,If this were a game,
+Dialogue: 0,0:13:19.23,0:13:23.41,dialogue,,0,0,0,,we'd get ambushed at this moment.
+Dialogue: 0,0:13:24.63,0:13:26.74,dialogue,,0,0,0,,It reminds me of my previous trauma\Nfrom playing games.
+Dialogue: 0,0:13:27.10,0:13:28.71,dialogue,,0,0,0,,Rin, are you okay?
+Dialogue: 0,0:13:28.71,0:13:30.96,dialogue,,0,0,0,,You look a little pale.
+Dialogue: 0,0:13:32.07,0:13:33.13,dialogue,,0,0,0,,I'm fine.
+Dialogue: 0,0:13:33.13,0:13:35.65,dialogue,,0,0,0,,I just remembered something unpleasant.
+Dialogue: 0,0:13:35.65,0:13:37.70,dialogue,,0,0,0,,We've already got a lead.
+Dialogue: 0,0:13:37.71,0:13:38.91,dialogue,,0,0,0,,Don't worry.
+Dialogue: 0,0:13:38.91,0:13:39.91,dialogue,,0,0,0,,That's right…
+Dialogue: 0,0:13:39.91,0:13:42.69,dialogue,,0,0,0,,It doesn't seem like\Nany strong monsters will show up either.
+Dialogue: 0,0:13:42.69,0:13:43.81,dialogue,,0,0,0,,That said,
+Dialogue: 0,0:13:43.81,0:13:45.78,dialogue,,0,0,0,,being too careless can get you killed.
+Dialogue: 0,0:13:45.78,0:13:49.02,dialogue,,0,0,0,,Let's carefully check for traps,\Nand move forward step by step.
+Dialogue: 0,0:13:49.02,0:13:49.40,dialogue,,0,0,0,,Hmm.
+Dialogue: 0,0:13:49.65,0:13:50.65,dialogue,,0,0,0,,Let's keep going.
+Dialogue: 0,0:13:52.26,0:13:55.23,dialogue,,0,0,0,,Their consideration\Nis making me feel really guilty.
+Dialogue: 0,0:13:55.23,0:13:58.32,dialogue,,0,0,0,,Sorry, I'm just overthinking things.
+Dialogue: 0,0:13:59.60,0:14:01.99,dialogue,,0,0,0,,The only thing I can do
+Dialogue: 0,0:14:02.49,0:14:06.37,dialogue,,0,0,0,,is to turn every monster\Nwe encounter into a delicious meal.
+Dialogue: 0,0:14:08.03,0:14:10.66,dialogue,,0,0,0,,Goblin Soldiers and a Goblin Mage.
+Dialogue: 0,0:14:11.10,0:14:14.23,dialogue,,0,0,0,,A new fantasy race after coming this far?
+Dialogue: 0,0:14:14.23,0:14:17.03,dialogue,,0,0,0,,I said I'd turn every monster\Ninto a delicious meal,
+Dialogue: 0,0:14:17.04,0:14:18.75,dialogue,,0,0,0,,but these ones are just…
+Dialogue: 0,0:14:19.54,0:14:21.76,dialogue,,0,0,0,,No, they're probably not edible, right?
+Dialogue: 0,0:14:22.56,0:14:25.13,dialogue,,0,0,0,,Prepare to die!
+Dialogue: 0,0:14:28.61,0:14:30.18,dialogue,,0,0,0,,Get out of the way!
+Dialogue: 0,0:14:30.18,0:14:32.35,dialogue,,0,0,0,,Can you please not get in our way?
+Dialogue: 0,0:14:51.69,0:14:53.96,dialogue,,0,0,0,,Is this the last mana gathering?
+Dialogue: 0,0:15:03.71,0:15:04.89,dialogue,,0,0,0,,It's so spacious.
+Dialogue: 0,0:15:04.89,0:15:07.64,dialogue,,0,0,0,,There's nothing here at all.
+Dialogue: 0,0:15:07.64,0:15:09.82,dialogue,,0,0,0,,It returned to normal\Nonce the illusion disappeared.
+Dialogue: 0,0:15:09.82,0:15:11.02,dialogue,,0,0,0,,For a space this big,
+Dialogue: 0,0:15:11.02,0:15:14.43,dialogue,,0,0,0,,even just walking around it\Nwould take quite a while.
+Dialogue: 0,0:15:14.43,0:15:16.75,dialogue,,0,0,0,,We don't need to take a break yet,
+Dialogue: 0,0:15:16.75,0:15:18.90,dialogue,,0,0,0,,but we have been walking\Nfor quite a while.
+Dialogue: 0,0:15:25.21,0:15:26.92,dialogue,,0,0,0,,The first floor looks like a cave.
+Dialogue: 0,0:15:26.92,0:15:28.18,dialogue,,0,0,0,,The second floor, rather than a grassland,
+Dialogue: 0,0:15:28.18,0:15:29.91,dialogue,,0,0,0,,is actually more like an indoor space.
+Dialogue: 0,0:15:30.29,0:15:32.62,dialogue,,0,0,0,,What will the next floor look like?
+Dialogue: 0,0:15:32.62,0:15:33.99,dialogue,,0,0,0,,I don't know either.
+Dialogue: 0,0:15:33.99,0:15:35.33,dialogue,,0,0,0,,To be honest,
+Dialogue: 0,0:15:35.33,0:15:39.31,dialogue,,0,0,0,,a dungeon where the environment\Nrandomly changes on each floor is pretty rare.
+Dialogue: 0,0:15:39.31,0:15:40.96,dialogue,,0,0,0,,So, I can't say for sure.
+Dialogue: 0,0:15:42.44,0:15:45.19,dialogue,,0,0,0,,This dungeon really is weird.
+Dialogue: 0,0:15:45.19,0:15:47.66,dialogue,,0,0,0,,The traps are incredibly tricky,
+Dialogue: 0,0:15:47.66,0:15:50.14,dialogue,,0,0,0,,yet the monsters aren't that strong.
+Dialogue: 0,0:15:50.61,0:15:52.24,dialogue,,0,0,0,,Does this mean
+Dialogue: 0,0:15:52.24,0:15:54.43,dialogue,,0,0,0,,this dungeon has no intent to kill?
+Dialogue: 0,0:15:57.11,0:15:58.54,dialogue,,0,0,0,,Miso, what's wrong?
+Dialogue: 0,0:15:58.54,0:16:00.31,dialogue,,0,0,0,,It's cold.
+Dialogue: 0,0:16:00.31,0:16:01.56,dialogue,,0,0,0,,Is it?
+Dialogue: 0,0:16:08.95,0:16:10.62,dialogue,,0,0,0,,Stay alert. We're heading down.
+Dialogue: 0,0:16:10.62,0:16:11.62,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:16:25.15,0:16:26.51,dialogue,,0,0,0,,It's pure white snow.
+Dialogue: 0,0:16:28.86,0:16:30.47,dialogue,,0,0,0,,There's a building over there.
+Dialogue: 0,0:16:35.89,0:16:37.12,dialogue,,0,0,0,,There really is.
+Dialogue: 0,0:16:37.12,0:16:38.68,dialogue,,0,0,0,,Should we go check it out?
+Dialogue: 0,0:16:38.69,0:16:39.69,dialogue,,0,0,0,,It's so cold.
+Dialogue: 0,0:16:40.29,0:16:43.02,dialogue,,0,0,0,,But your body is super warm.
+Dialogue: 0,0:16:43.40,0:16:44.94,dialogue,,0,0,0,,The higher your body temperature is,
+Dialogue: 0,0:16:44.94,0:16:47.15,dialogue,,0,0,0,,the colder the wind feels.
+Dialogue: 0,0:16:47.81,0:16:49.04,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:16:49.04,0:16:51.99,dialogue,,0,0,0,,No wonder cats love curling up in kotatsu.
+Dialogue: 0,0:16:52.68,0:16:53.68,dialogue,,0,0,0,,Aria?
+Dialogue: 0,0:16:54.21,0:16:55.21,dialogue,,0,0,0,,Aria.
+Dialogue: 0,0:16:55.21,0:16:56.70,dialogue,,0,0,0,,Aria, are you okay?
+Dialogue: 0,0:16:57.89,0:16:59.21,dialogue,,0,0,0,,I'm cold.
+Dialogue: 0,0:17:00.14,0:17:02.21,dialogue,,0,0,0,,Let's take a rest inside Mo.
+Dialogue: 0,0:17:09.15,0:17:11.34,dialogue,,0,0,0,,Ms. Aria, let me touch your hands.
+Dialogue: 0,0:17:17.03,0:17:18.14,dialogue,,0,0,0,,What's wrong with her hands?
+Dialogue: 0,0:17:18.14,0:17:19.35,dialogue,,0,0,0,,They're frozen like ice.
+Dialogue: 0,0:17:22.54,0:17:24.98,dialogue,,0,0,0,,Rin, your hands are so warm.
+Dialogue: 0,0:17:25.54,0:17:29.13,dialogue,,0,0,0,,My body temperature\Nis high all year round.
+Dialogue: 0,0:17:29.14,0:17:33.45,dialogue,,0,0,0,,Hands as warm as mine\Naren't suitable for making pies or scones.
+Dialogue: 0,0:17:34.33,0:17:35.22,dialogue,,0,0,0,,But,
+Dialogue: 0,0:17:35.22,0:17:37.71,dialogue,,0,0,0,,being gently massaged like this
+Dialogue: 0,0:17:37.72,0:17:39.25,dialogue,,0,0,0,,is very relaxing.
+Dialogue: 0,0:17:43.81,0:17:45.74,dialogue,,0,0,0,,Thank you, Rin.
+Dialogue: 0,0:17:45.74,0:17:47.65,dialogue,,0,0,0,,Aria has always been sensitive\Nto the cold,
+Dialogue: 0,0:17:47.65,0:17:49.55,dialogue,,0,0,0,,but I didn't think it would be this bad.
+Dialogue: 0,0:17:49.55,0:17:50.44,dialogue,,0,0,0,,It's okay.
+Dialogue: 0,0:17:50.45,0:17:52.46,dialogue,,0,0,0,,It's great that the acupuncture skills\NI learned before
+Dialogue: 0,0:17:52.46,0:17:53.72,dialogue,,0,0,0,,are coming in handy.
+Dialogue: 0,0:17:54.36,0:17:57.86,dialogue,,0,0,0,,Still, the situation feels a bit unusual.
+Dialogue: 0,0:17:57.86,0:18:00.19,dialogue,,0,0,0,,I might be jumping to conclusions,
+Dialogue: 0,0:18:00.19,0:18:03.08,dialogue,,0,0,0,,but I've heard that insects\Nare very sensitive to the cold.
+Dialogue: 0,0:18:03.08,0:18:05.98,dialogue,,0,0,0,,Is that why Spider-Woman\Nis so afraid of the cold?
+Dialogue: 0,0:18:07.34,0:18:09.94,dialogue,,0,0,0,,The snow doesn't look like\Nit's going to stop.
+Dialogue: 0,0:18:09.94,0:18:11.93,dialogue,,0,0,0,,Let's just observe the situation for now.
+Dialogue: 0,0:18:13.53,0:18:15.42,dialogue,,0,0,0,,Well then, everyone,
+Dialogue: 0,0:18:15.42,0:18:17.62,dialogue,,0,0,0,,could I have a moment of your time?
+Dialogue: 0,0:18:17.99,0:18:20.54,dialogue,,0,0,0,,Let's make some heating tools.
+Dialogue: 0,0:18:21.59,0:18:22.48,dialogue,,0,0,0,,What is this?
+Dialogue: 0,0:18:22.48,0:18:23.75,dialogue,,0,0,0,,This is black mugwort.
+Dialogue: 0,0:18:24.01,0:18:26.52,dialogue,,0,0,0,,I picked it in the forest a while ago.
+Dialogue: 0,0:18:26.52,0:18:29.04,dialogue,,0,0,0,,I was thinking\NI could use it to make moxa.
+Dialogue: 0,0:18:29.56,0:18:32.59,dialogue,,0,0,0,,And what is moxa?
+Dialogue: 0,0:18:32.59,0:18:36.26,dialogue,,0,0,0,,It's a medical supply\Nthat can warm up the body.
+Dialogue: 0,0:18:36.26,0:18:38.72,dialogue,,0,0,0,,It's also a commonly used material\Nin acupuncture.
+Dialogue: 0,0:18:40.12,0:18:44.27,dialogue,,0,0,0,,I've never heard that name\Nin the elf village or in town.
+Dialogue: 0,0:18:44.58,0:18:47.52,dialogue,,0,0,0,,Even the long-lived Mr. Senon\Ndoesn't know about it?
+Dialogue: 0,0:18:48.89,0:18:52.28,dialogue,,0,0,0,,It seems moxa doesn't exist in this world.
+Dialogue: 0,0:18:53.67,0:18:55.71,dialogue,,0,0,0,,Moxa is made from these fluffy hairs,
+Dialogue: 0,0:18:55.71,0:18:58.07,dialogue,,0,0,0,,specifically the downy parts.
+Dialogue: 0,0:18:58.28,0:18:59.45,dialogue,,0,0,0,,Only the downy parts?
+Dialogue: 0,0:18:59.45,0:19:00.39,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:19:00.39,0:19:01.16,dialogue,,0,0,0,,But an amateur's work
+Dialogue: 0,0:19:01.16,0:19:04.16,dialogue,,0,0,0,,definitely won't be as refined\Nas what they sell in stores.
+Dialogue: 0,0:19:04.84,0:19:06.15,dialogue,,0,0,0,,An unknown medical supply.
+Dialogue: 0,0:19:06.15,0:19:07.98,dialogue,,0,0,0,,How fascinating.
+Dialogue: 0,0:19:07.98,0:19:10.79,dialogue,,0,0,0,,Could you all help me make it?
+Dialogue: 0,0:19:10.79,0:19:13.63,dialogue,,0,0,0,,We might be able to make\Na hot compress pack.
+Dialogue: 0,0:19:16.78,0:19:18.85,dialogue,,0,0,0,,First, grind the leaves.
+Dialogue: 0,0:19:19.57,0:19:22.43,dialogue,,0,0,0,,Next, pour it into a sieve to filter.
+Dialogue: 0,0:19:23.18,0:19:24.85,dialogue,,0,0,0,,Pick out the debris.
+Dialogue: 0,0:19:26.29,0:19:27.94,dialogue,,0,0,0,,Then pour it onto a cloth,
+Dialogue: 0,0:19:29.17,0:19:30.57,dialogue,,0,0,0,,and it's done.
+Dialogue: 0,0:19:32.23,0:19:34.27,dialogue,,0,0,0,,So this is moxa?
+Dialogue: 0,0:19:34.27,0:19:36.30,dialogue,,0,0,0,,That whole pile of black mugwort
+Dialogue: 0,0:19:36.30,0:19:37.82,dialogue,,0,0,0,,only yielded this one tiny ball.
+Dialogue: 0,0:19:38.42,0:19:41.16,dialogue,,0,0,0,,The cost-effectiveness of making it by hand\Nis really not that high.
+Dialogue: 0,0:19:42.06,0:19:44.62,dialogue,,0,0,0,,Next, mix in some rock salt, orange peel,
+Dialogue: 0,0:19:45.20,0:19:47.29,dialogue,,0,0,0,,and some wild herbs.
+Dialogue: 0,0:19:47.29,0:19:49.08,dialogue,,0,0,0,,Heat it up in the microwave.
+Dialogue: 0,0:19:52.86,0:19:54.88,dialogue,,0,0,0,,It's so hot…
+Dialogue: 0,0:19:55.26,0:19:57.84,dialogue,,0,0,0,,Then wrap it in a thick cloth.
+Dialogue: 0,0:19:58.55,0:19:59.80,dialogue,,0,0,0,,This should be done.
+Dialogue: 0,0:20:00.50,0:20:03.14,dialogue,,0,0,0,,It's more effective\Nwhen placed on specific acupuncture points.
+Dialogue: 0,0:20:05.42,0:20:08.68,dialogue,,0,0,0,,This is so warm, and it smells so good.
+Dialogue: 0,0:20:08.68,0:20:10.23,dialogue,,0,0,0,,It feels great.
+Dialogue: 0,0:20:13.26,0:20:15.23,dialogue,,0,0,0,,I'm revived.
+Dialogue: 0,0:20:18.05,0:20:19.48,dialogue,,0,0,0,,Thank goodness.
+Dialogue: 0,0:20:19.48,0:20:21.41,dialogue,,0,0,0,,Aria.
+Dialogue: 0,0:20:21.41,0:20:24.25,dialogue,,0,0,0,,Ed, you're being dramatic.
+Dialogue: 0,0:20:24.25,0:20:26.33,dialogue,,0,0,0,,I can't help it.
+Dialogue: 0,0:20:27.23,0:20:28.10,dialogue,,0,0,0,,- Well then.\N- Thank goodness.
+Dialogue: 0,0:20:28.10,0:20:30.04,dialogue,,0,0,0,,- Before we head out, I'll prepare one more thing.\N- This is really great.
+Dialogue: 0,0:20:30.95,0:20:33.00,dialogue,,0,0,0,,This is hot caramel milk.
+Dialogue: 0,0:20:34.90,0:20:36.59,dialogue,,0,0,0,,It looks so delicious.
+Dialogue: 0,0:20:36.59,0:20:38.52,dialogue,,0,0,0,,Let's warm up our bodies\Nfrom the inside out
+Dialogue: 0,0:20:38.52,0:20:40.05,dialogue,,0,0,0,,and conquer the cold.
+Dialogue: 0,0:20:40.82,0:20:41.33,dialogue,,0,0,0,,Hmm.
+Dialogue: 0,0:20:48.82,0:20:50.06,dialogue,,0,0,0,,Everything is covered\Nin a blanket of white.
+Dialogue: 0,0:20:50.75,0:20:52.10,dialogue,,0,0,0,,Be careful not to get separated.
+Dialogue: 0,0:20:52.73,0:20:53.86,dialogue,,0,0,0,,Got it.
+Dialogue: 0,0:21:16.68,0:21:17.75,dialogue,,0,0,0,,This place is…
+Dialogue: 0,0:21:17.75,0:21:19.30,dialogue,,0,0,0,,What is this building?
+Dialogue: 0,0:21:24.20,0:21:25.85,dialogue,,0,0,0,,It's probably a shrine.
+Dialogue: 0,0:21:25.85,0:21:28.87,dialogue,,0,0,0,,It looks magnificent,
+Dialogue: 0,0:21:28.87,0:21:30.12,dialogue,,0,0,0,,but a building like this in the snow
+Dialogue: 0,0:21:30.12,0:21:31.67,dialogue,,0,0,0,,feels a bit creepy.
+Dialogue: 0,0:21:31.67,0:21:34.52,dialogue,,0,0,0,,It looks suspicious at first glance.
+Dialogue: 0,0:21:36.48,0:21:38.03,dialogue,,0,0,0,,Be careful when we go inside.

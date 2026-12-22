@@ -3,69 +3,64 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>番剧库 · 首播时间</title>
+<title>番剧库</title>
 <style>
 *{box-sizing:border-box}
-body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#fff;color:#111;margin:0;padding:20px}
-h1{font-size:28px;margin:0 0 8px}
-.sub{color:#555;font-size:15px;margin-bottom:14px}
-.bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
-input,select{padding:9px 12px;border:1px solid #ccc;border-radius:8px;font-size:16px}
-input{flex:1;min-width:200px}
-.stat{font-size:16px;color:#222;margin-bottom:10px;font-weight:500}
-.langbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
-.monthbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
-.mbtn{padding:6px 16px;border:1px solid #ccc;border-radius:16px;background:#fff;cursor:pointer;font-size:15px;user-select:none}
-.mbtn.on{background:#06c;color:#fff;border-color:#06c}
-.langbtn{display:inline-flex;align-items:center;gap:5px;padding:6px 12px;border:1px solid #ccc;border-radius:16px;background:#fff;cursor:pointer;font-size:15px;user-select:none}
-.langbtn.on{background:#06c;color:#fff;border-color:#06c}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#fff;color:#111;margin:0;padding:10px 12px}
+h1{font-size:18px;margin:0;display:inline-block;vertical-align:middle}
+.sub{color:#666;font-size:12px;display:inline-block;margin-left:8px}
+.top{display:flex;align-items:center;gap:8px;margin-bottom:6px;flex-wrap:wrap}
+.bar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px;align-items:center}
+input,select{padding:4px 8px;border:1px solid #ccc;border-radius:6px;font-size:13px}
+input{flex:1;min-width:140px}
+.mbtn,.langbtn{padding:3px 9px;border:1px solid #ccc;border-radius:12px;background:#fff;cursor:pointer;font-size:12px;user-select:none;display:inline-flex;align-items:center;gap:3px}
+.mbtn.on,.langbtn.on{background:#06c;color:#fff;border-color:#06c}
 .langbtn.on svg{fill:#fff}
-.langbtn svg{width:14px;height:14px;fill:#666}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
-.card{border:1px solid #e5e5e5;border-radius:10px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
-.card img{width:100%;height:220px;object-fit:cover;display:block;background:#f5f5f5}
-.card .b{padding:10px 12px;display:flex;flex-direction:column;gap:5px}
-.card .t{font-size:15px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;word-break:break-word}
-.card .d{font-size:14px;color:#555;display:flex;align-items:center;gap:5px}
-.card .m{font-size:13px;color:#777;word-break:break-all}
-.card svg{width:14px;height:14px;fill:#888;flex-shrink:0}
-.tag{display:inline-block;font-size:12px;padding:2px 6px;border-radius:4px;margin-right:5px}
+.langbtn svg{width:11px;height:11px;fill:#666}
+.stat{font-size:12px;color:#444;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.card{border:1px solid #e5e5e5;border-radius:8px;overflow:hidden;background:#fff;display:flex;flex-direction:column;position:relative}
+.card img{width:100%;height:170px;object-fit:cover;display:block;background:#f5f5f5}
+.card .b{padding:6px 8px;display:flex;flex-direction:column;gap:2px}
+.card .t{font-size:13px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:break-word}
+.card .d{font-size:11px;color:#777;display:flex;align-items:center;gap:3px}
+.card svg{width:11px;height:11px;fill:#888;flex-shrink:0}
+.tag{display:inline-block;font-size:10px;padding:1px 4px;border-radius:3px;margin-right:3px}
 .tag.bg{background:#e8f0fe;color:#1a73e8}
 .tag.cn{background:#fce8e6;color:#d93025}
-.tag.up{background:#e6f4ea;color:#137333}
 a{color:#06c;text-decoration:none}
-.year{font-size:22px;font-weight:700;margin:26px 0 12px;border-bottom:2px solid #eee;padding-bottom:6px;scroll-margin-top:20px}
-.langicons{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}
-.li{display:inline-flex;align-items:center;gap:3px;font-size:12px;padding:2px 6px;border-radius:4px;background:#eef3ff;color:#3355aa}
-.li svg{width:11px;height:11px;fill:#3355aa}
-#side{position:fixed;right:6px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:5px;z-index:99;max-height:80vh;overflow-y:auto;padding:8px 4px;background:rgba(255,255,255,.94);border-radius:10px;border:1px solid #eee;box-shadow:0 2px 8px rgba(0,0,0,.06)}
-#side a{font-size:13px;color:#555;padding:3px 8px;border-radius:6px;white-space:nowrap;text-align:center;cursor:pointer}
+.year{font-size:16px;font-weight:700;margin:14px 0 6px;border-bottom:2px solid #eee;padding-bottom:3px;scroll-margin-top:10px}
+.subbtn{position:absolute;top:4px;right:4px;background:rgba(0,0,0,.7);color:#fff;font-size:10px;padding:2px 6px;border-radius:4px;cursor:pointer}
+.subbtn:hover{background:#06c}
+.subpanel{display:none;position:absolute;inset:0;background:rgba(255,255,255,.98);padding:6px;overflow-y:auto;font-size:11px;z-index:5}
+.subpanel.on{display:block}
+.subpanel .row{display:flex;justify-content:space-between;padding:2px 0;border-bottom:1px solid #eee}
+.subpanel .row a{color:#06c}
+.subpanel .close{position:absolute;top:4px;right:6px;cursor:pointer;font-size:14px;color:#999}
+#side{position:fixed;right:4px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:3px;z-index:99;max-height:70vh;overflow-y:auto;padding:5px 3px;background:rgba(255,255,255,.94);border-radius:8px;border:1px solid #eee}
+#side a{font-size:11px;color:#555;padding:2px 6px;border-radius:4px;white-space:nowrap;cursor:pointer}
 #side a:hover{background:#06c;color:#fff}
-@media(max-width:760px){#side{display:none}}
+@media(max-width:760px){#side{display:none}.grid{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}}
 </style>
 </head>
 <body>
-<h1>番剧库 · 首播时间</h1>
-<div class="sub">数据来源：B-Global + B站（官方番剧与投稿） · <span id="total"></span> 部 · 更新 <span id="updated"></span></div>
+<div class="top">
+  <h1>番剧库</h1>
+  <span class="sub"><span id="total"></span> 部 · <span id="updated"></span></span>
+</div>
 <div class="bar">
-  <input id="q" placeholder="搜索标题 / 原名 / bgm id">
-  <select id="source"><option value="">全部来源</option><option value="bilibili">B站（官方+投稿）</option><option value="bglobal">B-Global</option></select>
+  <input id="q" placeholder="搜索标题/原名/bgm">
+  <select id="source"><option value="">全部来源</option><option value="bilibili">B站</option><option value="bglobal">B-Global</option></select>
   <select id="year"><option value="">全部年份</option></select>
+  <span class="mbtn on" data-m="">全部</span><span class="mbtn" data-m="1">1月</span><span class="mbtn" data-m="4">4月</span><span class="mbtn" data-m="7">7月</span><span class="mbtn" data-m="10">10月</span>
+  <span id="langbar" style="display:inline-flex;gap:4px;flex-wrap:wrap"></span>
 </div>
-<div class="monthbar" id="monthbar">
-  <span class="mbtn on" data-m="">全部</span>
-  <span class="mbtn" data-m="1">1月</span>
-  <span class="mbtn" data-m="4">4月</span>
-  <span class="mbtn" data-m="7">7月</span>
-  <span class="mbtn" data-m="10">10月</span>
-</div>
-<div class="langbar" id="langbar"></div>
 <div class="stat" id="stat"></div>
 <div id="list"></div>
 <div id="side"></div>
 <script>
 const MONTHS={Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12};
-const ICON_CAL='<svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zM5 8V6h14v2H5z"/></svg>';
+const ICON_CAL='<svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10z"/></svg>';
 const ICON_LANG='<svg viewBox="0 0 24 24"><path d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg>';
 function parseDate(p){p=(p||'').trim();let m=p.match(/^(\d{4})-(\d{2})/);if(m)return{year:+m[1],month:+m[2]};m=p.match(/^([A-Z][a-z]{2})\s+\d+,\s*(\d{4})/);if(m)return{year:+m[2],month:MONTHS[m[1]]};return{year:null,month:null};}
 const LANGS=[["中文","中"],["中文（繁體）","繁"],["English","英"],["日本語","日"],["ภาษาไทย","泰"],["Bahasa Melayu","马"],["Bahasa Indonesia","印尼"],["Tiếng Việt","越"],["العربية","阿"],["Português","葡"],["Español","西"]];
@@ -73,10 +68,10 @@ let DATA=[],activeLangs=new Set(),activeMonth='';
 fetch('./data.json').then(r=>r.json()).then(d=>{
   DATA=d.items;document.getElementById('total').textContent=d.total;document.getElementById('updated').textContent=d.updated;
   const years=[...new Set(DATA.map(x=>parseDate(x.pub_time).year).filter(Boolean))].sort((a,b)=>b-a);
-  const ys=document.getElementById('year');years.forEach(y=>ys.insertAdjacentHTML('beforeend',`<option value="${y}">${y} 年</option>`));
+  const ys=document.getElementById('year');years.forEach(y=>ys.insertAdjacentHTML('beforeend',`<option value="${y}">${y}</option>`));
   renderLangBar();render();
 });
-function renderLangBar(){const bar=document.getElementById('langbar');bar.innerHTML='';LANGS.forEach(([name,icon])=>{const b=document.createElement('span');b.className='langbtn';b.innerHTML=ICON_LANG+`<span>${icon} ${name}</span>`;b.onclick=()=>{if(activeLangs.has(name)){activeLangs.delete(name);b.classList.remove('on');}else{activeLangs.add(name);b.classList.add('on');}render();};bar.appendChild(b);});}
+function renderLangBar(){const bar=document.getElementById('langbar');bar.innerHTML='';LANGS.forEach(([name,icon])=>{const b=document.createElement('span');b.className='langbtn';b.innerHTML=ICON_LANG+icon;b.title=name;b.onclick=()=>{if(activeLangs.has(name)){activeLangs.delete(name);b.classList.remove('on');}else{activeLangs.add(name);b.classList.add('on');}render();};bar.appendChild(b);});}
 function render(){
   const q=document.getElementById('q').value.toLowerCase().trim(),src=document.getElementById('source').value,yr=document.getElementById('year').value,mo=activeMonth;
   let items=DATA.filter(x=>{
@@ -96,14 +91,17 @@ function render(){
     html+=`<div class="year" id="y-${y}">${y} 年 (${groups[y].length})</div><div class="grid">`;
     groups[y].forEach(x=>{
       const cover=x.cover_file?`covers/${x.cover_file}`:(x.cover_url||'');
-      const date=x.pub_time||'未定';
-      const isBg=x.source==='bglobal',isUp=x.source==='bili_up';
-      const tag=isBg?'<span class="tag bg">B-Global</span>':'<span class="tag cn">B站</span>';
+      const isBg=x.source==='bglobal';
+      const tag=isBg?'<span class="tag bg">BG</span>':'<span class="tag cn">B站</span>';
       const link=isBg?`https://www.bilibili.tv/en/play/${x.season_id}`:`https://www.bilibili.com/bangumi/play/ss${x.season_id}`;
-      const follow=(x.follow&&x.follow>0)?` · ${(x.follow/10000).toFixed(1)}万追番`:'';
-      const prog=(x.current_ep!=null&&x.total_ep2)?` · ${x.current_ep}/${x.total_ep2}`:'';
-      const langIcons=(x.langs||[]).map(l=>{const ic=LANGS.find(z=>z[0]===l);return ic?`<span class="li">${ICON_LANG}${ic[1]}</span>`:''}).join('');
-      html+=`<div class="card">${cover?`<img src="${cover}" loading="lazy" onerror="this.style.display='none'">`:''}<div class="b"><div class="t"><a href="${link}" target="_blank">${x.title||''}</a></div><div class="d">${ICON_CAL}<span>${date}${prog}</span></div><div class="m">${tag}${x.origin_name||''}${follow}</div><div class="langicons">${langIcons}</div></div></div>`;
+      const hasSub=(x.subs||[]).length>0;
+      html+=`<div class="card">${cover?`<img src="${cover}" loading="lazy" onerror="this.style.display='none'">`:''}
+        ${hasSub?`<span class="subbtn" onclick="toggleSub(this,${x.season_id})">字幕 ${x.subs.length}</span>`:''}
+        <div class="b"><div class="t"><a href="${link}" target="_blank">${x.title||''}</a></div>
+        <div class="d">${ICON_CAL}${(x.pub_time||'').slice(0,10)}</div>
+        <div style="font-size:10px;color:#999">${tag}${x.origin_name||''}</div></div>
+        ${hasSub?`<div class="subpanel" id="sp-${x.season_id}"><span class="close" onclick="toggleSub(null,${x.season_id})">×</span><div style="font-weight:600;margin-bottom:4px">${x.title}</div>${x.subs.map(s=>`<div class="row"><span>EP${s.ep} ${s.lang}</span><a href="${s.file}" download>下载</a></div>`).join('')}</div>`:''}
+      </div>`;
     });
     html+='</div>';
   });
@@ -111,7 +109,9 @@ function render(){
   const side=document.getElementById('side');side.innerHTML=sideHtml;
   side.querySelectorAll('a').forEach(a=>{a.onclick=()=>{const el=document.getElementById('y-'+a.dataset.y);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});};});
 }
-document.getElementById('q').oninput=render;document.getElementById('source').onchange=render;document.getElementById('year').onchange=render;document.querySelectorAll('.mbtn').forEach(b=>{b.onclick=()=>{document.querySelectorAll('.mbtn').forEach(x=>x.classList.remove('on'));b.classList.add('on');activeMonth=b.dataset.m;render();};});
+function toggleSub(el,sid){const p=document.getElementById('sp-'+sid);if(p)p.classList.toggle('on');}
+document.getElementById('q').oninput=render;document.getElementById('source').onchange=render;document.getElementById('year').onchange=render;
+document.querySelectorAll('.mbtn').forEach(b=>{b.onclick=()=>{document.querySelectorAll('.mbtn').forEach(x=>x.classList.remove('on'));b.classList.add('on');activeMonth=b.dataset.m;render();};});
 </script>
 </body>
 </html>

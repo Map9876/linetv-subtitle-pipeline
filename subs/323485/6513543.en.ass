@@ -1,0 +1,386 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:28.46,0:02:30.75,5-normal,,0,0,0,,{\pos(948,148)\fs100\b1\bord6\c&H060303&\3c&H18FEFF&\fad(900,0)}Reincarnated as a {\c&H823EDD&}Sword {\c&H060303&}Season {\c&HCBA3F0&}2
+Dialogue: 0,0:03:58.25,0:04:02.76,4-normal,,0,0,0,,{\an4\bord4\pos(97,750)\fs80\b1\c&H000000&\3c&HD3D3D3&\fad(210,270)}Episode {\c&HF3A2FB&\3c&HCEC5CB&}4{\c&H000000&}:\NThe King of the Undead Falls into {\c&H8769B0&\3c&HCEC5CB&}Despair
+Dialogue: 0,0:12:21.84,0:12:27.01,5-normal,,0,0,0,,{\fad(450,360)\fs80\bord0\3c&HB3C8D7&\c&H377BA5&\b1\pos(382.875,133.866)}Lich
+Dialogue: 0,0:12:21.84,0:12:27.01,4-normal,,0,0,0,,{\fs65\fad(450,360)\bord3\3c&HC5DAE6&\c&H377BA5&\b1\pos(224.33,560.472)}Race: Magic Beast, Undead\NStatus: Archwraith
+Dialogue: 0,0:12:21.84,0:12:30.89,4-normal,,0,0,0,,{\fs65\an1\fad(450,0)\bord3\3c&HC5DAE6&\c&H377BA5&\b1\pos(1418.589,267.295)}HP:  4863\NMana:   7467\NStrength:  934\NAgility:  666
+Comment: 0,0:12:21.84,0:12:30.89,4-normal,,0,0,0,,{\fs75\bord2.5\3c&HB2CAD9&\c&H6186A0&\b0\pos(1392.875,327.866)}Mana:   7467
+Comment: 0,0:12:21.84,0:12:30.89,4-normal,,0,0,0,,{\fs75\bord2.5\3c&HB2CAD9&\c&H6186A0&\b0\pos(1336.875,401.866)}Strength:  934
+Comment: 0,0:12:21.84,0:12:30.89,4-normal,,0,0,0,,{\fs75\bord2.5\3c&HB2CAD9&\c&H6186A0&\b0\pos(1388.875,465.866)}Agility:  666
+Dialogue: 0,0:12:26.64,0:12:30.89,4-normal,,0,0,0,,{\fs65\fad(450,0)\bord3\3c&HC5DAE6&\c&H377BA5&\b1\pos(207.675,160.266)}Skills: Chant Shortening 10,\NWind Magic 7\NSpace-Time Magic 7
+Comment: 0,0:12:26.64,0:12:30.89,5-normal,,0,0,0,,{\fs65\bord3\3c&HAECEE2&\c&H54799C&\b0\pos(1524,698)}Extra Skill: Principle of Impurity 8
+Dialogue: 0,0:12:26.64,0:12:30.89,6-normal,,0,0,0,,{\fs65\an3\fad(450,0)\bord3\3c&HC5DAE6&\c&H377BA5&\b1\pos(1400,593.334)}Special Skill: Resentment Absorption,\NResentment Conversion, Camouflage Appraisal\NExtra Skill: Principle of Impurity 8\NTitles: Great Sinner, Dungeon Master, Avenger\NEquipment: Robe of Grudge
+Comment: 0,0:12:26.64,0:12:30.89,5-normal,,0,0,0,,{\fs65\bord3\3c&HAECEE2&\c&H54799C&\b0\pos(1462,778)}Titles: Great Sinner, Dungeon Master, Avenger
+Comment: 0,0:12:26.64,0:12:30.89,5-normal,,0,0,0,,{\fs65\bord3\3c&HAECEE2&\c&H54799C&\b0\pos(1486,894)}Equipment: Robe of Grudge
+Dialogue: 0,0:18:27.83,0:18:29.08,5-normal,,0,0,0,,{\fad(0,360)\fs80\bord0\3c&HB3C8D7&\c&H377BA5&\b1\pos(382.875,133.866)}Lich
+Dialogue: 0,0:18:27.83,0:18:29.08,4-normal,,0,0,0,,{\fs65\fad(0,360)\bord3\3c&HC5DAE6&\c&H377BA5&\b1\pos(224.33,560.472)}Race: Magic Beast, Undead\NStatus: Archwraith
+Dialogue: 0,0:18:27.83,0:18:30.79,4-normal,,0,0,0,,{\fs65\an1\fad(0,0)\bord3\3c&HC5DAE6&\c&H377BA5&\b1\pos(1418.589,267.295)}HP:  4863\NMana:   7467\NStrength:  934\NAgility:  666
+Comment: 0,0:18:27.83,0:18:30.79,4-normal,,0,0,0,,{\fs75\bord2.5\3c&HB2CAD9&\c&H6186A0&\b0\pos(1392.875,327.866)}Mana:   7467
+Comment: 0,0:18:27.83,0:18:30.79,4-normal,,0,0,0,,{\fs75\bord2.5\3c&HB2CAD9&\c&H6186A0&\b0\pos(1336.875,401.866)}Strength:  934
+Comment: 0,0:18:27.83,0:18:30.79,4-normal,,0,0,0,,{\fs75\bord2.5\3c&HB2CAD9&\c&H6186A0&\b0\pos(1388.875,465.866)}Agility:  666
+Dialogue: 0,0:18:28.67,0:18:30.79,4-normal,,0,0,0,,{\fs65\fad(450,0)\bord3\3c&HC5DAE6&\c&H377BA5&\b1\pos(207.675,160.266)}Skills: Chant Shortening 10,\NWind Magic 7\NSpace-Time Magic 7
+Dialogue: 0,0:18:28.67,0:18:30.79,4-normal,,0,0,0,,{\fs65\an3\fad(450,0)\bord3\3c&HC5DAE6&\c&H377BA5&\b1\pos(1400,593.334)}Special Skill: Resentment Absorption,\NResentment Conversion, Camouflage Appraisal\NExtra Skill: Principle of Impurity 8\NTitles: Great Sinner, Dungeon Master, Avenger\NEquipment: Robe of Grudge
+Comment: 0,0:18:28.67,0:18:30.79,5-normal,,0,0,0,,{\fs65\bord3\3c&HAECEE2&\c&H54799C&\b0\pos(1524,698)}Extra Skill: Principle of Impurity 8
+Comment: 0,0:18:28.67,0:18:30.79,5-normal,,0,0,0,,{\fs65\bord3\3c&HAECEE2&\c&H54799C&\b0\pos(1462,778)}Titles: Great Sinner, Dungeon Master, Avenger
+Comment: 0,0:18:28.67,0:18:30.79,5-normal,,0,0,0,,{\fs65\bord3\3c&HAECEE2&\c&H54799C&\b0\pos(1486,894)}Equipment: Robe of Grudge
+Dialogue: 0,0:18:30.79,0:18:32.29,5-normal,,0,0,0,,{\fs100\bord0\3c&HAECEE2&\c&H3A87BF&\b1\frz354.4\pos(880.286,307.429)}Space-Time Magic 7
+Dialogue: 0,0:18:32.29,0:18:33.80,5-normal,,0,0,0,,{\fs100\bord0\3c&HAECEE2&\c&H3A87BF&\b1\pos(966,328)\frz3.741}Nullify Seal
+Dialogue: 0,0:23:33.97,0:23:39.98,5-normal,,0,0,0,,{\pos(965,358)\fs75\b1\bord0\c&HDEDEDE&}Next Episode
+Dialogue: 0,0:23:33.97,0:23:39.98,5-normal,,0,0,0,,{\pos(965,728)\fs100\b1\bord0\c&HDEDEDE&}Bid Farewell with a Smile
+Dialogue: 0,0:00:14.59,0:00:15.51,dialogue,,0,0,0,,This is it.
+Dialogue: 0,0:00:29.57,0:00:32.65,dialogue,,0,0,0,,Six Undead on par with Skeleton Knights?
+Dialogue: 0,0:00:33.65,0:00:34.49,dialogue,,0,0,0,,Fran.
+Dialogue: 0,0:00:35.53,0:00:37.66,dialogue,,0,0,0,,I'm going all out from the start!
+Dialogue: 0,0:00:41.33,0:00:43.29,dialogue,,0,0,0,,Leave this to me.
+Dialogue: 0,0:00:46.21,0:00:48.75,dialogue,,0,0,0,,Magic Wand, Hades's Blessing.
+Dialogue: 0,0:00:52.30,0:00:53.51,dialogue,,0,0,0,,Activate.
+Dialogue: 0,0:00:56.64,0:01:03.48,dialogue,,0,0,0,,Rest in peace, souls bound\Nby grudge and malice, beyond salvation.
+Dialogue: 0,0:01:08.90,0:01:10.36,dialogue,,0,0,0,,What terrible singing.
+Dialogue: 0,0:01:11.40,0:01:12.28,dialogue,,0,0,0,,Go!
+Dialogue: 0,0:01:15.49,0:01:16.32,dialogue,,0,0,0,,Jean!
+Dialogue: 0,0:01:16.74,0:01:18.70,dialogue,,0,0,0,,Take down the Dungeon Master.
+Dialogue: 0,0:01:19.53,0:01:22.08,dialogue,,0,0,0,,I've been saving this trump card\Nfor this very moment.
+Dialogue: 0,0:01:22.79,0:01:23.91,dialogue,,0,0,0,,Hades.
+Dialogue: 0,0:01:24.91,0:01:26.50,dialogue,,0,0,0,,Grant him your blessing!
+Dialogue: 0,0:01:39.30,0:01:40.68,dialogue,,0,0,0,,Hey, seriously?
+Dialogue: 0,0:01:42.26,0:01:44.18,dialogue,,0,0,0,,He did that in a single blow?
+Dialogue: 0,0:01:44.43,0:01:46.10,dialogue,,0,0,0,,What incredible power.
+Dialogue: 0,0:01:47.52,0:01:50.31,dialogue,,0,0,0,,It's a wand that can purify the Undead\Nover a massive area
+Dialogue: 0,0:01:50.40,0:01:52.40,dialogue,,0,0,0,,and send them to the afterlife.
+Dialogue: 0,0:01:52.90,0:01:53.94,dialogue,,0,0,0,,Amazing.
+Dialogue: 0,0:01:58.28,0:01:59.99,dialogue,,0,0,0,,How magnificent.
+Dialogue: 0,0:02:00.24,0:02:03.79,dialogue,,0,0,0,,To think my high-ranking subordinates\Nwere wiped out in an instant.
+Dialogue: 0,0:02:04.70,0:02:06.71,dialogue,,0,0,0,,That was an impressive move.
+Dialogue: 0,0:02:07.04,0:02:08.04,dialogue,,0,0,0,,What?
+Dialogue: 0,0:03:41.59,0:03:42.76,dialogue,,0,0,0,,How…
+Dialogue: 0,0:03:43.09,0:03:45.76,dialogue,,0,0,0,,How are you still standing\Ndespite being Undead?
+Dialogue: 0,0:03:48.02,0:03:52.02,dialogue,,0,0,0,,That seemed to be a trump card\Nused at the cost of your life force.
+Dialogue: 0,0:03:52.10,0:03:54.06,dialogue,,0,0,0,,But it's useless against me.
+Dialogue: 0,0:03:54.23,0:03:55.65,dialogue,,0,0,0,,That's impossible.
+Dialogue: 0,0:03:55.94,0:03:56.77,dialogue,,0,0,0,,- Jean!\N- Jean!
+Dialogue: 0,0:03:58.40,0:04:01.40,dialogue,,0,0,0,,{\an8}Your life force is nearly depleted.
+Dialogue: 0,0:04:01.49,0:04:02.90,dialogue,,0,0,0,,{\an8}It's no surprise considering how many Undead
+Dialogue: 0,0:04:02.90,0:04:04.32,dialogue,,0,0,0,,It's no surprise considering how many Undead
+Dialogue: 0,0:04:04.41,0:04:06.12,dialogue,,0,0,0,,you just purged.
+Dialogue: 0,0:04:06.66,0:04:08.20,dialogue,,0,0,0,,Jean, you need to rest.
+Dialogue: 0,0:04:08.29,0:04:09.70,dialogue,,0,0,0,,Greater Heal.
+Dialogue: 0,0:04:11.71,0:04:15.33,dialogue,,0,0,0,,It's not an injury, so healing won't work.
+Dialogue: 0,0:04:16.34,0:04:19.80,dialogue,,0,0,0,,Then at least drink a Stamina Potion.
+Dialogue: 0,0:04:19.88,0:04:21.09,dialogue,,0,0,0,,Sorry.
+Dialogue: 0,0:04:21.47,0:04:22.72,dialogue,,0,0,0,,That guy
+Dialogue: 0,0:04:22.80,0:04:26.05,dialogue,,0,0,0,,is completely unscathed\Nafter such a powerful purification?
+Dialogue: 0,0:04:26.26,0:04:28.06,dialogue,,0,0,0,,If purification doesn't work,
+Dialogue: 0,0:04:29.43,0:04:30.68,dialogue,,0,0,0,,then I'll just cut him down.
+Dialogue: 0,0:04:34.69,0:04:35.69,dialogue,,0,0,0,,Through!
+Dialogue: 0,0:04:38.48,0:04:40.11,dialogue,,0,0,0,,The sword passed right through him.
+Dialogue: 0,0:04:40.19,0:04:41.69,dialogue,,0,0,0,,What on earth is he?
+Dialogue: 0,0:04:43.70,0:04:44.82,dialogue,,0,0,0,,Fire Arrow!
+Dialogue: 0,0:04:49.49,0:04:50.83,dialogue,,0,0,0,,No physical form?
+Dialogue: 0,0:04:55.25,0:04:56.21,dialogue,,0,0,0,,Is he an illusion?
+Dialogue: 0,0:04:56.29,0:04:57.42,dialogue,,0,0,0,,Not yet!
+Dialogue: 0,0:05:07.55,0:05:09.51,dialogue,,0,0,0,,Everything just passed right through him.
+Dialogue: 0,0:05:10.10,0:05:11.18,dialogue,,0,0,0,,Don't talk, Fran.
+Dialogue: 0,0:05:13.02,0:05:15.56,dialogue,,0,0,0,,Did you think close combat\Nwould actually work?
+Dialogue: 0,0:05:15.85,0:05:18.73,dialogue,,0,0,0,,He cut her life force in half\Nwith a single blow?
+Dialogue: 0,0:05:18.81,0:05:19.94,dialogue,,0,0,0,,Greater Heal!
+Dialogue: 0,0:05:20.82,0:05:22.61,dialogue,,0,0,0,,If he can deal physical damage,
+Dialogue: 0,0:05:22.69,0:05:25.53,dialogue,,0,0,0,,that means he's not just an illusion.
+Dialogue: 0,0:05:26.11,0:05:28.87,dialogue,,0,0,0,,An elemental sword should work\Non spiritual bodies too.
+Dialogue: 0,0:05:29.24,0:05:31.16,dialogue,,0,0,0,,But it still went right through him.
+Dialogue: 0,0:05:31.74,0:05:33.75,dialogue,,0,0,0,,Is this some kind of skill?
+Dialogue: 0,0:05:34.16,0:05:37.00,dialogue,,0,0,0,,Jean, do you know what's going on?
+Dialogue: 0,0:05:37.58,0:05:41.55,dialogue,,0,0,0,,Sorry. Soul Eye doesn't work on the Undead.
+Dialogue: 0,0:05:42.09,0:05:43.96,dialogue,,0,0,0,,My Appraisal is useless too.
+Dialogue: 0,0:05:44.34,0:05:45.92,dialogue,,0,0,0,,Damn it. What do we do?
+Dialogue: 0,0:05:48.26,0:05:49.18,dialogue,,0,0,0,,Teacher.
+Dialogue: 0,0:05:50.76,0:05:52.76,dialogue,,0,0,0,,Can you buy me some time?
+Dialogue: 0,0:05:53.18,0:05:55.10,dialogue,,0,0,0,,Do you have a plan?
+Dialogue: 0,0:05:55.43,0:05:56.81,dialogue,,0,0,0,,I'm not sure yet.
+Dialogue: 0,0:05:57.48,0:05:58.77,dialogue,,0,0,0,,But please trust me.
+Dialogue: 0,0:05:59.77,0:06:00.69,dialogue,,0,0,0,,Leave it to us.
+Dialogue: 0,0:06:00.90,0:06:02.15,dialogue,,0,0,0,,All right, Fran.
+Dialogue: 0,0:06:02.23,0:06:05.15,dialogue,,0,0,0,,Move without letting him notice.
+Dialogue: 0,0:06:05.24,0:06:07.70,dialogue,,0,0,0,,Be careful.\NIt might counterattack like that again.
+Dialogue: 0,0:06:07.78,0:06:08.61,dialogue,,0,0,0,,Understood.
+Dialogue: 0,0:06:08.70,0:06:11.91,dialogue,,0,0,0,,Overspec Undead Summoning!
+Dialogue: 0,0:06:15.33,0:06:16.87,dialogue,,0,0,0,,For the sake of my long-held ambition,
+Dialogue: 0,0:06:16.96,0:06:22.34,dialogue,,0,0,0,,let me see if you're worthy of\Nbecoming my immortal pawns.
+Dialogue: 0,0:06:24.00,0:06:25.80,dialogue,,0,0,0,,Urushi, protect Jean.
+Dialogue: 0,0:06:27.26,0:06:29.30,dialogue,,0,0,0,,Now, come at me.
+Dialogue: 0,0:06:29.89,0:06:30.72,dialogue,,0,0,0,,Fran.
+Dialogue: 0,0:06:31.68,0:06:32.72,dialogue,,0,0,0,,Here I go.
+Dialogue: 0,0:06:50.86,0:06:54.12,dialogue,,0,0,0,,Are these Undead\Neven weaker than the last ones?
+Dialogue: 0,0:06:56.54,0:07:00.04,dialogue,,0,0,0,,He's trying to crush our spirits\Nwith sheer numbers.
+Dialogue: 0,0:07:02.25,0:07:03.92,dialogue,,0,0,0,,He's so calm.
+Dialogue: 0,0:07:04.29,0:07:05.46,dialogue,,0,0,0,,That's part of it,
+Dialogue: 0,0:07:06.21,0:07:09.76,dialogue,,0,0,0,,but he likely wants to use us\Nas materials for his Undead.
+Dialogue: 0,0:07:10.09,0:07:14.14,dialogue,,0,0,0,,So he's holding back\Nto keep the corpses intact?
+Dialogue: 0,0:07:15.39,0:07:19.69,dialogue,,0,0,0,,After all, each of you\Nlooks like excellent material.
+Dialogue: 0,0:07:24.36,0:07:25.65,dialogue,,0,0,0,,What's the matter?
+Dialogue: 0,0:07:25.73,0:07:28.07,dialogue,,0,0,0,,Your movements are getting sluggish.
+Dialogue: 0,0:07:28.57,0:07:30.53,dialogue,,0,0,0,,Are you already at your limit?
+Dialogue: 0,0:07:42.46,0:07:44.84,dialogue,,0,0,0,,We've been fighting for an hour.
+Dialogue: 0,0:07:45.25,0:07:47.05,dialogue,,0,0,0,,Jean, aren't you ready yet?
+Dialogue: 0,0:08:02.31,0:08:03.27,dialogue,,0,0,0,,It's useless.
+Dialogue: 0,0:08:03.65,0:08:05.23,dialogue,,0,0,0,,It's completely useless.
+Dialogue: 0,0:08:13.74,0:08:14.74,dialogue,,0,0,0,,How can this be?
+Dialogue: 0,0:08:14.99,0:08:16.53,dialogue,,0,0,0,,Fran, don't let your guard down.
+Dialogue: 0,0:08:22.54,0:08:23.87,dialogue,,0,0,0,,Got you.
+Dialogue: 0,0:08:23.96,0:08:24.79,dialogue,,0,0,0,,Fran!
+Dialogue: 0,0:08:27.84,0:08:29.17,dialogue,,0,0,0,,Fran!
+Dialogue: 0,0:08:30.63,0:08:34.34,dialogue,,0,0,0,,Gosh, I used too much strength\Nwithout thinking.
+Dialogue: 0,0:08:34.80,0:08:38.35,dialogue,,0,0,0,,You bastard. How dare you hit Fran's face!
+Dialogue: 0,0:08:39.47,0:08:41.68,dialogue,,0,0,0,,Heal her properly.
+Dialogue: 0,0:08:42.35,0:08:43.85,dialogue,,0,0,0,,It's not over yet.
+Dialogue: 0,0:08:45.69,0:08:47.73,dialogue,,0,0,0,,Are you still holding out hope?
+Dialogue: 0,0:08:48.40,0:08:50.65,dialogue,,0,0,0,,But when that hope is turned upside down,
+Dialogue: 0,0:08:50.94,0:08:54.36,dialogue,,0,0,0,,I can't wait to see the look on your face.
+Dialogue: 0,0:08:57.37,0:08:59.33,dialogue,,0,0,0,,Damn it. That bastard.
+Dialogue: 0,0:08:59.41,0:09:01.50,dialogue,,0,0,0,,He's totally enjoying this.
+Dialogue: 0,0:09:02.75,0:09:04.67,dialogue,,0,0,0,,Even so, if he goes all out now,
+Dialogue: 0,0:09:04.75,0:09:07.46,dialogue,,0,0,0,,we'll lose without even landing a hit.
+Dialogue: 0,0:09:08.25,0:09:11.00,dialogue,,0,0,0,,We can't win unless we solve his mystery.
+Dialogue: 0,0:09:12.21,0:09:13.88,dialogue,,0,0,0,,What's wrong?
+Dialogue: 0,0:09:13.97,0:09:17.30,dialogue,,0,0,0,,My summoning magic is almost complete.
+Dialogue: 0,0:09:18.10,0:09:21.77,dialogue,,0,0,0,,Overlord, Undead Summoning!
+Dialogue: 0,0:09:23.77,0:09:25.60,dialogue,,0,0,0,,Another High Undead.
+Dialogue: 0,0:09:27.60,0:09:29.90,dialogue,,0,0,0,,Is his mana bottomless?
+Dialogue: 0,0:09:30.40,0:09:31.36,dialogue,,0,0,0,,Not bad.
+Dialogue: 0,0:09:31.82,0:09:33.15,dialogue,,0,0,0,,That's the look.
+Dialogue: 0,0:09:33.24,0:09:36.32,dialogue,,0,0,0,,The look of hope stained with despair.
+Dialogue: 0,0:09:59.09,0:10:00.10,dialogue,,0,0,0,,Fran!
+Dialogue: 0,0:10:02.06,0:10:03.06,dialogue,,0,0,0,,It's happening.
+Dialogue: 0,0:10:07.35,0:10:08.31,dialogue,,0,0,0,,What's going on?
+Dialogue: 0,0:10:08.40,0:10:09.86,dialogue,,0,0,0,,What's this vibration?
+Dialogue: 0,0:10:10.11,0:10:12.11,dialogue,,0,0,0,,Looks like it worked.
+Dialogue: 0,0:10:12.77,0:10:14.23,dialogue,,0,0,0,,Did you do this?
+Dialogue: 0,0:10:14.32,0:10:15.53,dialogue,,0,0,0,,It wasn't me.
+Dialogue: 0,0:10:18.03,0:10:19.53,dialogue,,0,0,0,,What?
+Dialogue: 0,0:10:21.53,0:10:24.12,dialogue,,0,0,0,,He's panicking! Now is our chance!
+Dialogue: 0,0:10:26.75,0:10:28.71,dialogue,,0,0,0,,Could this feeling be…
+Dialogue: 0,0:10:28.79,0:10:30.58,dialogue,,0,0,0,,Impossible!
+Dialogue: 0,0:10:31.08,0:10:33.30,dialogue,,0,0,0,,It was my subordinate.
+Dialogue: 0,0:10:34.30,0:10:36.92,dialogue,,0,0,0,,Stefan destroyed the Grudge Reactor.
+Dialogue: 0,0:10:38.80,0:10:40.01,dialogue,,0,0,0,,Stefan!
+Dialogue: 0,0:10:40.09,0:10:41.55,dialogue,,0,0,0,,Grudge Reactor?
+Dialogue: 0,0:10:41.85,0:10:47.18,dialogue,,0,0,0,,A device that converts\Nthe grudges in this dungeon into mana.
+Dialogue: 0,0:10:47.64,0:10:50.56,dialogue,,0,0,0,,That's the source of his infinite mana.
+Dialogue: 0,0:10:51.06,0:10:52.19,dialogue,,0,0,0,,In other words…
+Dialogue: 0,0:10:52.56,0:10:55.32,dialogue,,0,0,0,,The mana supply from the dungeon\Nhas been cut off!
+Dialogue: 0,0:10:58.24,0:11:01.11,dialogue,,0,0,0,,The Grudge Reactor's mana is disappearing.
+Dialogue: 0,0:11:01.20,0:11:03.37,dialogue,,0,0,0,,I've spent years building it up.
+Dialogue: 0,0:11:03.45,0:11:08.87,dialogue,,0,0,0,,It's the key to defeating\Nthat wretched kingdom!
+Dialogue: 0,0:11:09.37,0:11:12.17,dialogue,,0,0,0,,Did he say revenge on the kingdom?
+Dialogue: 0,0:11:13.00,0:11:14.50,dialogue,,0,0,0,,This is unforgivable.
+Dialogue: 0,0:11:15.42,0:11:16.88,dialogue,,0,0,0,,- I'll never\N- I'll never
+Dialogue: 0,0:11:17.34,0:11:20.09,dialogue,,0,0,0,,- forgive you!\N- forgive you!
+Dialogue: 0,0:11:22.26,0:11:23.76,dialogue,,0,0,0,,What powerful mana.
+Dialogue: 0,0:11:23.85,0:11:25.31,dialogue,,0,0,0,,Hey.
+Dialogue: 0,0:11:25.39,0:11:27.43,dialogue,,0,0,0,,Shouldn't he be getting weaker?
+Dialogue: 0,0:11:27.72,0:11:30.27,dialogue,,0,0,0,,No, he just has limits now.
+Dialogue: 0,0:11:30.64,0:11:34.02,dialogue,,0,0,0,,The fundamental gap in mana\Nhasn't been bridged yet.
+Dialogue: 0,0:11:34.44,0:11:36.90,dialogue,,0,0,0,,Is this his true power?
+Dialogue: 0,0:11:37.57,0:11:40.95,dialogue,,0,0,0,,I will no longer turn you into minions.
+Dialogue: 0,0:11:41.03,0:11:43.57,dialogue,,0,0,0,,I'll make you regret\Never being born into this world.
+Dialogue: 0,0:11:43.66,0:11:45.78,dialogue,,0,0,0,,And then I'll torture you to death.
+Dialogue: 0,0:11:46.20,0:11:50.16,dialogue,,0,0,0,,Don't think you'll find peace in death!
+Dialogue: 0,0:11:51.21,0:11:52.71,dialogue,,0,0,0,,Panic Skill?
+Dialogue: 0,0:11:58.96,0:12:00.42,dialogue,,0,0,0,,Skeleton Cloak…
+Dialogue: 0,0:12:01.55,0:12:03.05,dialogue,,0,0,0,,I'm not afraid of
+Dialogue: 0,0:12:03.64,0:12:04.89,dialogue,,0,0,0,,someone like you!
+Dialogue: 0,0:12:05.80,0:12:07.72,dialogue,,0,0,0,,What's with that look?
+Dialogue: 0,0:12:08.10,0:12:13.65,dialogue,,0,0,0,,Do you still harbor the naive thought\Nthat you can defeat me?
+Dialogue: 0,0:12:14.61,0:12:16.27,dialogue,,0,0,0,,In that case, I shall show you.
+Dialogue: 0,0:12:16.36,0:12:18.82,dialogue,,0,0,0,,Deactivating Camouflage Appraisal.
+Dialogue: 0,0:12:19.23,0:12:20.36,dialogue,,0,0,0,,Appraisal?
+Dialogue: 0,0:12:22.15,0:12:24.32,dialogue,,0,0,0,,What is this?
+Dialogue: 0,0:12:24.41,0:12:26.58,dialogue,,0,0,0,,He's on a whole different level.
+Dialogue: 0,0:12:26.66,0:12:28.45,dialogue,,0,0,0,,If he'd been going all out,
+Dialogue: 0,0:12:28.54,0:12:30.91,dialogue,,0,0,0,,he'd have killed us instantly.
+Dialogue: 0,0:12:31.25,0:12:33.67,dialogue,,0,0,0,,Fran, don't let your guard down\Nfor even a second.
+Dialogue: 0,0:12:38.75,0:12:42.59,dialogue,,0,0,0,,Does my true power fill you with despair?
+Dialogue: 0,0:12:42.67,0:12:45.18,dialogue,,0,0,0,,Your face is full of it.
+Dialogue: 0,0:12:45.76,0:12:48.72,dialogue,,0,0,0,,Overlord, Undead Summoning.
+Dialogue: 0,0:13:01.65,0:13:02.53,dialogue,,0,0,0,,Fran!
+Dialogue: 0,0:13:14.04,0:13:16.04,dialogue,,0,0,0,,Suffer even more!
+Dialogue: 0,0:13:17.46,0:13:18.34,dialogue,,0,0,0,,Fran!
+Dialogue: 0,0:13:19.63,0:13:20.71,dialogue,,0,0,0,,Be crushed!
+Dialogue: 0,0:13:20.80,0:13:25.22,dialogue,,0,0,0,,Earth Magic, Gravity Press!
+Dialogue: 0,0:13:28.89,0:13:29.97,dialogue,,0,0,0,,Fran!
+Dialogue: 0,0:13:32.35,0:13:34.31,dialogue,,0,0,0,,You destroyed the Grudge Reactor.
+Dialogue: 0,0:13:34.56,0:13:37.02,dialogue,,0,0,0,,How could I let you die so easily?
+Dialogue: 0,0:13:41.11,0:13:42.40,dialogue,,0,0,0,,I'll save you for last.
+Dialogue: 0,0:13:42.69,0:13:44.86,dialogue,,0,0,0,,Stand there and wait for me.
+Dialogue: 0,0:13:46.99,0:13:48.28,dialogue,,0,0,0,,Suffer!
+Dialogue: 0,0:13:51.70,0:13:52.58,dialogue,,0,0,0,,Damn it.
+Dialogue: 0,0:13:52.66,0:13:53.91,dialogue,,0,0,0,,Teacher…
+Dialogue: 0,0:13:54.00,0:13:55.12,dialogue,,0,0,0,,Powerless.
+Dialogue: 0,0:13:55.21,0:13:56.92,dialogue,,0,0,0,,Overwhelmingly powerless.
+Dialogue: 0,0:13:57.33,0:14:00.42,dialogue,,0,0,0,,Curse your own powerlessness.
+Dialogue: 0,0:14:00.88,0:14:03.71,dialogue,,0,0,0,,Repent for your heinous sins
+Dialogue: 0,0:14:03.80,0:14:06.47,dialogue,,0,0,0,,as you are crushed to death!
+Dialogue: 0,0:14:15.89,0:14:17.14,dialogue,,0,0,0,,Urushi.
+Dialogue: 0,0:14:17.94,0:14:19.06,dialogue,,0,0,0,,Jean.
+Dialogue: 0,0:14:20.06,0:14:21.32,dialogue,,0,0,0,,Fran.
+Dialogue: 0,0:14:22.23,0:14:24.53,dialogue,,0,0,0,,I'm sorry. I…
+Dialogue: 0,0:14:27.28,0:14:31.53,dialogue,,0,0,0,,I want to put an end\Nto the oppression of the Black Cat Tribe.
+Dialogue: 0,0:14:32.20,0:14:34.95,dialogue,,0,0,0,,No one in the tribe evolves.
+Dialogue: 0,0:14:35.04,0:14:37.41,dialogue,,0,0,0,,That's why I want to evolve.
+Dialogue: 0,0:14:38.17,0:14:41.50,dialogue,,0,0,0,,Teacher, you're a super strong sword!
+Dialogue: 0,0:14:44.09,0:14:45.46,dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:14:45.76,0:14:48.93,dialogue,,0,0,0,,I can't die here before she evolves.
+Dialogue: 0,0:14:50.84,0:14:53.43,dialogue,,0,0,0,,I won't let you lift another finger.
+Dialogue: 0,0:14:53.85,0:14:55.27,dialogue,,0,0,0,,But that's not enough.
+Dialogue: 0,0:14:55.89,0:14:57.31,dialogue,,0,0,0,,My minions.
+Dialogue: 0,0:14:57.39,0:14:59.48,dialogue,,0,0,0,,Tear off their limbs
+Dialogue: 0,0:14:59.56,0:15:00.85,dialogue,,0,0,0,,and skin them alive!
+Dialogue: 0,0:15:00.94,0:15:04.40,dialogue,,0,0,0,,Crush their bones and scatter them\Nall over the ground!
+Dialogue: 0,0:15:05.07,0:15:07.61,dialogue,,0,0,0,,Jean, are you still alive?
+Dialogue: 0,0:15:08.40,0:15:10.91,dialogue,,0,0,0,,I'm barely hanging on.
+Dialogue: 0,0:15:11.37,0:15:12.62,dialogue,,0,0,0,,I have a plan.
+Dialogue: 0,0:15:12.87,0:15:16.08,dialogue,,0,0,0,,Let's land a blow\Non that arrogant bastard.
+Dialogue: 0,0:15:19.33,0:15:20.33,dialogue,,0,0,0,,Can you do it?
+Dialogue: 0,0:15:20.75,0:15:22.08,dialogue,,0,0,0,,Do you even have to ask?
+Dialogue: 0,0:15:22.58,0:15:24.09,dialogue,,0,0,0,,Don't you die on me.
+Dialogue: 0,0:15:26.26,0:15:29.51,dialogue,,0,0,0,,My minions, come to my side.
+Dialogue: 0,0:15:31.64,0:15:33.60,dialogue,,0,0,0,,What is it, Necromancer?
+Dialogue: 0,0:15:34.35,0:15:36.60,dialogue,,0,0,0,,What's with that look in your eyes?
+Dialogue: 0,0:15:36.81,0:15:38.81,dialogue,,0,0,0,,High Undead Summoning!
+Dialogue: 0,0:15:39.02,0:15:40.81,dialogue,,0,0,0,,Come forth, Stefan!
+Dialogue: 0,0:15:45.73,0:15:47.82,dialogue,,0,0,0,,An Undead Devourer?
+Dialogue: 0,0:15:47.90,0:15:48.82,dialogue,,0,0,0,,Master.
+Dialogue: 0,0:15:49.19,0:15:51.32,dialogue,,0,0,0,,Well done, Stefan.
+Dialogue: 0,0:15:51.70,0:15:52.61,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:15:53.07,0:15:55.16,dialogue,,0,0,0,,How did you…
+Dialogue: 0,0:15:56.91,0:15:58.00,dialogue,,0,0,0,,Master.
+Dialogue: 0,0:15:58.58,0:16:00.50,dialogue,,0,0,0,,Fran, I'm glad you held out.
+Dialogue: 0,0:16:00.58,0:16:02.71,dialogue,,0,0,0,,You and Urushi too.
+Dialogue: 0,0:16:04.38,0:16:07.75,dialogue,,0,0,0,,My current master is Lord Jean Du Vix.
+Dialogue: 0,0:16:09.97,0:16:14.76,dialogue,,0,0,0,,My necromancy isn't just for show.
+Dialogue: 0,0:16:15.14,0:16:18.77,dialogue,,0,0,0,,I never thought one of my minions\Nwould be stolen from me.
+Dialogue: 0,0:16:19.27,0:16:20.35,dialogue,,0,0,0,,Master…
+Dialogue: 0,0:16:20.89,0:16:22.35,dialogue,,0,0,0,,We haven't lost yet.
+Dialogue: 0,0:16:23.23,0:16:25.23,dialogue,,0,0,0,,Nothing will change.
+Dialogue: 0,0:16:25.31,0:16:28.19,dialogue,,0,0,0,,Even with one more Undead Devourer,\Nit's the same.
+Dialogue: 0,0:16:32.49,0:16:34.62,dialogue,,0,0,0,,Where did your despair go?
+Dialogue: 0,0:16:36.83,0:16:38.87,dialogue,,0,0,0,,What is despair?
+Dialogue: 0,0:16:39.66,0:16:42.08,dialogue,,0,0,0,,Fran is very strong!
+Dialogue: 0,0:16:48.80,0:16:50.51,dialogue,,0,0,0,,Stefan, thank you.
+Dialogue: 0,0:16:50.84,0:16:51.97,dialogue,,0,0,0,,Ms. Fran.
+Dialogue: 0,0:16:52.30,0:16:54.89,dialogue,,0,0,0,,I'm so glad I teamed up with you.
+Dialogue: 0,0:16:58.31,0:17:01.93,dialogue,,0,0,0,,I'm glad I teamed up with everyone too.
+Dialogue: 0,0:17:06.94,0:17:08.36,dialogue,,0,0,0,,You lot…
+Dialogue: 0,0:17:08.73,0:17:10.73,dialogue,,0,0,0,,What are you laughing at?
+Dialogue: 0,0:17:11.19,0:17:13.57,dialogue,,0,0,0,,Fran, can you follow the plan?
+Dialogue: 0,0:17:14.49,0:17:15.49,dialogue,,0,0,0,,No problem.
+Dialogue: 0,0:17:16.24,0:17:18.95,dialogue,,0,0,0,,Hades's Blessing, activate.
+Dialogue: 0,0:17:19.28,0:17:20.87,dialogue,,0,0,0,,That wand again?
+Dialogue: 0,0:17:20.95,0:17:22.70,dialogue,,0,0,0,,It's useless against me.
+Dialogue: 0,0:17:22.79,0:17:24.41,dialogue,,0,0,0,,Bound by resentment and grudges…
+Dialogue: 0,0:17:24.50,0:17:25.83,dialogue,,0,0,0,,Stefan.
+Dialogue: 0,0:17:25.92,0:17:28.25,dialogue,,0,0,0,,Get behind me before the incantation ends.
+Dialogue: 0,0:17:28.67,0:17:29.59,dialogue,,0,0,0,,Master.
+Dialogue: 0,0:17:31.84,0:17:33.76,dialogue,,0,0,0,,Now, I shall put a stop to this.
+Dialogue: 0,0:17:41.27,0:17:44.06,dialogue,,0,0,0,,Amplify Mana Barrier!
+Dialogue: 0,0:17:46.48,0:17:47.48,dialogue,,0,0,0,,Master.
+Dialogue: 0,0:17:47.90,0:17:50.02,dialogue,,0,0,0,,I'll protect you until it activates.
+Dialogue: 0,0:17:52.65,0:17:56.61,dialogue,,0,0,0,,Rest in peace, lost souls.
+Dialogue: 0,0:18:00.99,0:18:02.45,dialogue,,0,0,0,,A futile effort.
+Dialogue: 0,0:18:02.95,0:18:04.00,dialogue,,0,0,0,,Hades.
+Dialogue: 0,0:18:04.37,0:18:06.12,dialogue,,0,0,0,,Grant him your blessing!
+Dialogue: 0,0:18:08.58,0:18:10.13,dialogue,,0,0,0,,I won't let you escape again.
+Dialogue: 0,0:18:10.34,0:18:12.09,dialogue,,0,0,0,,Skill Taker!
+Dialogue: 0,0:18:14.46,0:18:15.55,dialogue,,0,0,0,,What?
+Dialogue: 0,0:18:16.59,0:18:18.14,dialogue,,0,0,0,,Using Skill Taker,
+Dialogue: 0,0:18:18.22,0:18:20.80,dialogue,,0,0,0,,I've stolen Space-Time Magic 7.
+Dialogue: 0,0:18:25.39,0:18:27.52,dialogue,,0,0,0,,What's going on?
+Dialogue: 0,0:18:28.56,0:18:29.73,dialogue,,0,0,0,,Space-Time Magic,
+Dialogue: 0,0:18:29.81,0:18:31.65,dialogue,,0,0,0,,Dimensional Shift.
+Dialogue: 0,0:18:31.73,0:18:33.69,dialogue,,0,0,0,,It allows one to shift dimensions
+Dialogue: 0,0:18:33.78,0:18:36.53,dialogue,,0,0,0,,for a split second to evade attacks.
+Dialogue: 0,0:18:37.40,0:18:39.82,dialogue,,0,0,0,,In this space\Nwhere teleportation is sealed,
+Dialogue: 0,0:18:40.32,0:18:44.66,dialogue,,0,0,0,,only he could do it\Nbecause of his Nullify Seal skill.
+Dialogue: 0,0:18:45.20,0:18:47.62,dialogue,,0,0,0,,But now that\Nyour Space-Time Magic is gone,
+Dialogue: 0,0:18:47.92,0:18:49.37,dialogue,,0,0,0,,you can no longer shift!
+Dialogue: 0,0:18:49.75,0:18:52.34,dialogue,,0,0,0,,Take everything we've got!
+Dialogue: 0,0:18:57.38,0:19:00.80,dialogue,,0,0,0,,The light is eroding me.
+Dialogue: 0,0:19:01.51,0:19:02.51,dialogue,,0,0,0,,This is impossible.
+Dialogue: 0,0:19:02.89,0:19:04.14,dialogue,,0,0,0,,I'm fading away.
+Dialogue: 0,0:19:04.22,0:19:07.35,dialogue,,0,0,0,,To vanish before my revenge is complete…
+Dialogue: 0,0:19:07.81,0:19:10.65,dialogue,,0,0,0,,How could I…
+Dialogue: 0,0:19:18.28,0:19:19.20,dialogue,,0,0,0,,Master.
+Dialogue: 0,0:19:23.74,0:19:24.74,dialogue,,0,0,0,,It's not over yet!
+Dialogue: 0,0:19:25.62,0:19:26.58,dialogue,,0,0,0,,What?
+Dialogue: 0,0:19:29.87,0:19:32.17,dialogue,,0,0,0,,No way. He survived that?
+Dialogue: 0,0:19:36.30,0:19:37.21,dialogue,,0,0,0,,Screams?
+Dialogue: 0,0:19:37.30,0:19:39.01,dialogue,,0,0,0,,What is this?
+Dialogue: 0,0:19:39.80,0:19:41.97,dialogue,,0,0,0,,Is this resentment?
+Dialogue: 0,0:19:42.89,0:19:43.89,dialogue,,0,0,0,,Master.
+Dialogue: 0,0:19:45.14,0:19:49.23,dialogue,,0,0,0,,The Dungeon Master is absorbing\Nthe resentment of the entire dungeon.
+Dialogue: 0,0:19:49.31,0:19:50.14,dialogue,,0,0,0,,What?
+Dialogue: 0,0:19:50.23,0:19:52.77,dialogue,,0,0,0,,His Principle of Impurity
+Dialogue: 0,0:19:52.86,0:19:55.02,dialogue,,0,0,0,,is a skill that lets him absorb\Nresentment from other Undead
+Dialogue: 0,0:19:55.11,0:19:57.44,dialogue,,0,0,0,,and turn it into his own power.
+Dialogue: 0,0:19:57.86,0:19:59.57,dialogue,,0,0,0,,Released from Grudge Reactor,
+Dialogue: 0,0:19:59.65,0:20:01.95,dialogue,,0,0,0,,a massive surge of resentment\Nwith nowhere to go
+Dialogue: 0,0:20:02.03,0:20:04.03,dialogue,,0,0,0,,is flowing into the Dungeon Master's body.
+Dialogue: 0,0:20:04.78,0:20:07.49,dialogue,,0,0,0,,But it doesn't look like he's recovering.
+Dialogue: 0,0:20:08.00,0:20:11.00,dialogue,,0,0,0,,Tens of thousands of resentments\Nhe can't handle
+Dialogue: 0,0:20:11.08,0:20:12.83,dialogue,,0,0,0,,are rushing into him.
+Dialogue: 0,0:20:15.38,0:20:17.92,dialogue,,0,0,0,,The resentment is so dense\Nit's materializing.
+Dialogue: 0,0:20:18.26,0:20:21.88,dialogue,,0,0,0,,At this rate, we'll all be swallowed\Nby the murky torrent of resentment!
+Dialogue: 0,0:20:25.76,0:20:27.85,dialogue,,0,0,0,,I'll do my best to protect Jean,
+Dialogue: 0,0:20:28.27,0:20:30.02,dialogue,,0,0,0,,but I can't help you two.
+Dialogue: 0,0:20:34.35,0:20:35.77,dialogue,,0,0,0,,Mana Barrier!
+Dialogue: 0,0:20:35.98,0:20:36.98,dialogue,,0,0,0,,Fran!
+Dialogue: 0,0:20:37.52,0:20:39.69,dialogue,,0,0,0,,We'll put up\Na full-scale Mana Barrier too!
+Dialogue: 0,0:20:39.78,0:20:41.15,dialogue,,0,0,0,,I'll add mine to it!
+Dialogue: 0,0:20:41.86,0:20:43.16,dialogue,,0,0,0,,Urushi, hide in the shadows!
+Dialogue: 0,0:20:46.78,0:20:49.08,dialogue,,0,0,0,,Everyone, please stay safe!
+Dialogue: 0,0:20:50.58,0:20:53.00,dialogue,,0,0,0,,Purification magic plus a barrier…
+Dialogue: 0,0:20:56.79,0:20:59.38,dialogue,,0,0,0,,Even through the barrier,\Nthe impact is still so strong.
+Dialogue: 0,0:21:00.34,0:21:02.51,dialogue,,0,0,0,,We just have to hold out\Nuntil it subsides.
+Dialogue: 0,0:21:03.51,0:21:05.89,dialogue,,0,0,0,,But will it ever subside?
+Dialogue: 0,0:21:08.26,0:21:09.81,dialogue,,0,0,0,,Don't lose heart!
+Dialogue: 0,0:21:10.27,0:21:12.77,dialogue,,0,0,0,,Fran, we have to make it back alive.
+Dialogue: 0,0:21:13.85,0:21:16.86,dialogue,,0,0,0,,I want to eat curry with Urushi, Jean,
+Dialogue: 0,0:21:17.73,0:21:19.90,dialogue,,0,0,0,,and Stefan!
+Dialogue: 0,0:21:21.65,0:21:23.32,dialogue,,0,0,0,,Find the exit.
+Dialogue: 0,0:21:26.78,0:21:28.41,dialogue,,0,0,0,,The resentment is gone?
+Dialogue: 0,0:21:33.16,0:21:34.04,dialogue,,0,0,0,,Fran!
+Dialogue: 0,0:21:34.92,0:21:37.17,dialogue,,0,0,0,,The resentment is coming after us.
+Dialogue: 0,0:21:37.54,0:21:39.04,dialogue,,0,0,0,,Shape-Shift!
+Dialogue: 0,0:21:42.63,0:21:43.97,dialogue,,0,0,0,,Teacher.
+Dialogue: 0,0:21:44.76,0:21:47.68,dialogue,,0,0,0,,Damn it. This is bad.
+Dialogue: 0,0:21:48.01,0:21:51.39,dialogue,,0,0,0,,No, there must be a way.
+Dialogue: 0,0:21:52.64,0:21:53.98,dialogue,,0,0,0,,Think.
+Dialogue: 0,0:21:54.06,0:21:55.27,dialogue,,0,0,0,,Find it!
+Dialogue: 0,0:21:57.19,0:21:58.86,dialogue,,0,0,0,,This skill…
+Dialogue: 0,0:21:59.27,0:22:00.94,dialogue,,0,0,0,,I'll have to bet everything on this.

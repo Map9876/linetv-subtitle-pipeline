@@ -1,0 +1,265 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 2048
+PlayResY: 870
+WrapStyle: 2
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: dialog,Noto Sans,90,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: dialog - atas,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,96,96,65,1
+Style: judul main,Noto Sans,100,&H00090604,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,0,0,80,1
+Style: judul ep,Noto Sans,90,&H00FFFFFF,&H000000FF,&H00EAB628,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0,0,80,1
+Style: tanda,Noto Sans,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:20.98,0:00:23.46,tanda,signs,0,0,0,,{\fad(500,750)\an5\fs60\blur0\pos(1030,310)}Adaptasi dari komik bilibili "Tiger Crane", Karya asli: Huang Xiaoda
+Dialogue: 0,0:02:05.50,0:02:15.10,judul main,signs,0,0,0,,{\fad(1500,1500)\fs80\bord0\an5\blur0\pos(1054,194)\c&H000000&}Tiger Crane
+Dialogue: 0,0:02:24.10,0:02:26.42,judul ep,signs,0,0,0,,{\fad(300,500)\fs80\an5\blur0\pos(1040,302)\frx0\fry0}Episode 24
+Dialogue: 0,0:20:29.22,0:20:34.30,tanda,signs,0,0,0,,{\fs65\blur0\bord0\pos(1030,361)}Terima kasih, teman-teman, atas dukungan kalian untuk Huzi
+Dialogue: 0,0:20:35.06,0:20:37.78,tanda,signs,0,0,0,,{\fs60\blur0\bord0\pos(1030,366)}Petualangan
+Dialogue: 0,0:20:38.58,0:20:42.54,tanda,signs,0,0,0,,{\fs60\bord0\pos(1020,366)}masih berlanjut
+Dialogue: 0,0:20:44.90,0:20:54.70,judul main,signs,0,0,0,,{\fad(500,0)\fs80\bord0\an5\blur0\pos(1054,194)\c&H5C9CD1&}Tiger Crane
+Dialogue: 10,0:02:17.96,0:02:19.31,dialog,,0,0,0,,Kangen aku?
+Dialogue: 10,0:02:19.92,0:02:21.03,dialog,,0,0,0,,Klik tombol "Ikuti"
+Dialogue: 10,0:02:21.04,0:02:22.35,dialog,,0,0,0,,untuk bertemu denganku.
+Dialogue: 10,0:02:28.64,0:02:29.15,dialog,,0,0,0,,Dia menang.
+Dialogue: 10,0:02:43.84,0:02:44.99,dialog,,0,0,0,,Kau kalah.
+Dialogue: 10,0:02:55.20,0:02:56.35,dialog,,0,0,0,,Sudah lama
+Dialogue: 10,0:02:57.08,0:03:00.87,dialog,,0,0,0,,tidak semeriah ini.
+Dialogue: 10,0:03:01.96,0:03:04.11,dialog,,0,0,0,,Penjara Pedang.
+Dialogue: 10,0:03:49.72,0:03:50.71,dialog,,0,0,0,,Bajingan gila!
+Dialogue: 10,0:03:58.56,0:04:00.31,dialog,,0,0,0,,Apakah kau bicara padaku?
+Dialogue: 10,0:04:03.28,0:04:05.03,dialog,,0,0,0,,Dalam aturan permainan ini,
+Dialogue: 10,0:04:05.64,0:04:07.91,dialog,,0,0,0,,akan selalu ada orang\Nyang pertama kali keluar.
+Dialogue: 10,0:04:08.56,0:04:11.15,dialog,,0,0,0,,Dia akan menjadi orang yang kalian sebut
+Dialogue: 10,0:04:11.84,0:04:13.43,dialog,,0,0,0,,sebagai
+Dialogue: 10,0:04:13.44,0:04:15.31,dialog,,0,0,0,,bajingan gila.
+Dialogue: 10,0:04:16.28,0:04:19.59,dialog,,0,0,0,,Aku hanya membantu kalian,\Npara pengecut, untuk memecahkan kebuntuan,
+Dialogue: 10,0:04:20.04,0:04:23.63,dialog,,0,0,0,,melakukan hal-hal\Nyang tidak berani kalian lakukan.
+Dialogue: 10,0:04:26.32,0:04:27.99,dialog,,0,0,0,,Ujian tingkat provinsi seperti ini,
+Dialogue: 10,0:04:28.44,0:04:30.59,dialog,,0,0,0,,kenyataan juga sekejam ini.
+Dialogue: 10,0:04:31.16,0:04:32.95,dialog,,0,0,0,,Seseorang membuat aturan,
+Dialogue: 10,0:04:33.76,0:04:36.59,dialog,,0,0,0,,kita harus menekan sifat kita\Ndan mematuhi aturan itu.
+Dialogue: 10,0:04:37.56,0:04:39.79,dialog,,0,0,0,,Kalau tidak, kita akan dihukum.
+Dialogue: 10,0:04:42.20,0:04:45.83,dialog,,0,0,0,,Kita hanyalah alat yang dimanfaatkan\Ndan dipermainkan oleh orang lain,
+Dialogue: 10,0:04:46.44,0:04:49.23,dialog,,0,0,0,,hanya saja kalian, katak dalam tempurung,
+Dialogue: 10,0:04:49.24,0:04:50.95,dialog,,0,0,0,,tidak mengerti.
+Dialogue: 10,0:04:56.64,0:04:57.91,dialog,,0,0,0,,Jadi,
+Dialogue: 10,0:04:57.92,0:05:00.43,dialog,,0,0,0,,lebih baik manfaatkan aturan-aturan ini
+Dialogue: 10,0:05:00.44,0:05:02.43,dialog,,0,0,0,,untuk menghibur diri sendiri,
+Dialogue: 10,0:05:02.44,0:05:04.63,dialog,,0,0,0,,agar hidup lebih menyenangkan.
+Dialogue: 10,0:05:38.52,0:05:39.43,dialog,,0,0,0,,Xiaotong,
+Dialogue: 10,0:05:40.40,0:05:41.55,dialog,,0,0,0,,kita sudah berjanji
+Dialogue: 10,0:05:41.88,0:05:43.75,dialog,,0,0,0,,untuk menyelamatkan Xiaoxuan\Nbersama-sama, 'kan?
+Dialogue: 10,0:05:45.68,0:05:48.03,dialog,,0,0,0,,Kita tidak boleh tumbang di sini.
+Dialogue: 10,0:05:56.36,0:05:57.03,dialog,,0,0,0,,Huzi,
+Dialogue: 10,0:05:57.04,0:05:57.75,dialog,,0,0,0,,apa yang kau lakukan?!
+Dialogue: 10,0:06:10.44,0:06:11.75,dialog,,0,0,0,,Aduh.
+Dialogue: 10,0:06:12.40,0:06:15.27,dialog,,0,0,0,,Kau tidak perlu melakukan ini.
+Dialogue: 10,0:06:21.52,0:06:23.07,dialog,,0,0,0,,Melakukan ini...
+Dialogue: 10,0:06:24.84,0:06:26.19,dialog,,0,0,0,,Aku adalah Eksorsis Iblis Kekaisaran,
+Dialogue: 10,0:06:26.20,0:06:27.63,dialog,,0,0,0,,kapten Tim Ketujuh Biru,
+Dialogue: 10,0:06:27.64,0:06:28.39,dialog,,0,0,0,,Qi Xiaoxuan.
+Dialogue: 10,0:06:29.08,0:06:29.91,dialog,,0,0,0,,Sekarang,
+Dialogue: 10,0:06:29.92,0:06:32.31,dialog,,0,0,0,,aku akan menangkapmu\Ndengan tuduhan mencuri benda suci.
+Dialogue: 10,0:06:33.53,0:06:34.43,dialog - atas,,0,0,0,,Nak,
+Dialogue: 10,0:06:34.44,0:06:36.43,dialog,,0,0,0,,Dari petugas dan pencuri kecil,
+Dialogue: 10,0:06:34.44,0:06:37.74,dialog - atas,,0,0,0,,jika ingin belajar ilmu magis,\Nbergurulah padaku.
+Dialogue: 10,0:06:37.80,0:06:39.15,dialog,,0,0,0,,menjadi saudara seperguruan.
+Dialogue: 10,0:06:41.80,0:06:43.07,dialog,,0,0,0,,Tapi bagiku,
+Dialogue: 10,0:06:43.08,0:06:44.75,dialog,,0,0,0,,sepertinya tidak sesederhana itu.
+Dialogue: 10,0:06:47.24,0:06:48.07,dialog,,0,0,0,,Teman...
+Dialogue: 10,0:06:49.28,0:06:50.99,dialog,,0,0,0,,Apakah kita teman?
+Dialogue: 10,0:06:52.60,0:06:54.39,dialog,,0,0,0,,Dia sudah sering menyelamatkanku,
+Dialogue: 10,0:06:55.12,0:06:57.27,dialog,,0,0,0,,tapi aku tidak punya kesempatan\Nuntuk membalas budi.
+Dialogue: 10,0:06:58.36,0:07:00.47,dialog,,0,0,0,,Ini adalah hubungan\Nyang tidak seimbang, 'kan?
+Dialogue: 10,0:07:10.36,0:07:11.79,dialog,,0,0,0,,Pendeta mata sipit,
+Dialogue: 10,0:07:12.64,0:07:14.83,dialog,,0,0,0,,tentu saja aku punya alasan\Nuntuk mengalahkanmu.
+Dialogue: 10,0:07:16.72,0:07:18.43,dialog,,0,0,0,,Aku hanyalah anak liar,
+Dialogue: 10,0:07:18.96,0:07:22.15,dialog,,0,0,0,,aku tak begitu mengerti aturan omong kosong\Nyang baru saja kau katakan.
+Dialogue: 10,0:07:22.80,0:07:25.03,dialog,,0,0,0,,Aku selalu melakukan
+Dialogue: 10,0:07:25.36,0:07:26.99,dialog,,0,0,0,,apa yang ingin kulakukan\Ndengan caraku sendiri.
+Dialogue: 10,0:07:28.16,0:07:29.63,dialog,,0,0,0,,Ujian tingkat provinsi atau
+Dialogue: 10,0:07:30.16,0:07:31.47,dialog,,0,0,0,,kenyataan,
+Dialogue: 10,0:07:32.12,0:07:33.19,dialog,,0,0,0,,hari ini,
+Dialogue: 10,0:07:34.16,0:07:36.55,dialog,,0,0,0,,siapa pun yang menghalangi jalanku,
+Dialogue: 10,0:07:36.56,0:07:38.99,dialog,,0,0,0,,bahkan jika Raja Langit datang,
+Dialogue: 10,0:07:39.00,0:07:40.19,dialog,,0,0,0,,aku akan
+Dialogue: 10,0:07:40.80,0:07:42.23,dialog,,0,0,0,,kalahkan semuanya!
+Dialogue: 10,0:07:51.64,0:07:54.59,dialog,,0,0,0,,Sepertinya mulai seru lagi.
+Dialogue: 10,0:08:30.48,0:08:32.39,dialog,,0,0,0,,Kekuatan
+Dialogue: 10,0:08:34.72,0:08:35.83,dialog,,0,0,0,,Kṣitigarbha!
+Dialogue: 10,0:10:25.28,0:10:28.15,dialog,,0,0,0,,Aku masih harus bawa anak-anak ini\Nuntuk mengikuti ujian tingkat wilayah.
+Dialogue: 10,0:10:28.80,0:10:30.39,dialog,,0,0,0,,Miaomiao ini
+Dialogue: 10,0:10:30.40,0:10:32.11,dialog,,0,0,0,,bermain sedikit terlalu jauh.
+Dialogue: 10,0:10:33.44,0:10:34.59,dialog,,0,0,0,,Pada akhirnya,
+Dialogue: 10,0:10:34.60,0:10:36.55,dialog,,0,0,0,,aku harus bersusah payah lagi.
+Dialogue: 10,0:10:43.60,0:10:45.31,dialog,,0,0,0,,Hantu!
+Dialogue: 10,0:10:45.32,0:10:46.31,dialog,,0,0,0,,Yang benar saja?
+Dialogue: 10,0:10:46.32,0:10:47.31,dialog,,0,0,0,,Belum waktunya.
+Dialogue: 10,0:10:50.48,0:10:52.95,dialog,,0,0,0,,Sebentar lagi kau akan merasa lebih nyaman.
+Dialogue: 10,0:10:53.64,0:10:54.63,dialog,,0,0,0,,Nyaman apanya?!
+Dialogue: 10,0:10:54.64,0:10:55.75,dialog,,0,0,0,,Sakit sekali!
+Dialogue: 10,0:10:57.00,0:10:57.79,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:10:58.52,0:10:59.91,dialog,,0,0,0,,Aku sudah melakukan semua\Nyang harus kulakukan.
+Dialogue: 10,0:11:00.68,0:11:01.83,dialog,,0,0,0,,Pakai sepatumu
+Dialogue: 10,0:11:03.12,0:11:04.91,dialog,,0,0,0,,dan jaga dirimu baik-baik.
+Dialogue: 10,0:11:11.32,0:11:11.91,dialog,,0,0,0,,Huzi,
+Dialogue: 10,0:11:11.92,0:11:12.43,dialog,,0,0,0,,kau sudah bangun?
+Dialogue: 10,0:11:14.67,0:11:15.24,dialog,,0,0,0,,Apa?
+Dialogue: 10,0:11:15.28,0:11:16.47,dialog,,0,0,0,,Aku lulus ujian seleksi eksorsis iblis!
+Dialogue: 10,0:11:18.52,0:11:19.07,dialog,,0,0,0,,Bodoh,
+Dialogue: 10,0:11:19.32,0:11:20.15,dialog,,0,0,0,,itu ujian tingkat provinsi!
+Dialogue: 10,0:11:20.56,0:11:23.43,dialog,,0,0,0,,Kekuatan spiritualmu belum cukup matang.
+Dialogue: 10,0:11:23.44,0:11:25.07,dialog,,0,0,0,,Saat kau melepaskan\Nkekuatan Kṣitigarbha,
+Dialogue: 10,0:11:25.08,0:11:27.59,dialog,,0,0,0,,kau memengaruhi semua orang di arena.
+Dialogue: 10,0:11:27.60,0:11:29.51,dialog,,0,0,0,,Para juri terpaksa menghentikan ujian.
+Dialogue: 10,0:11:30.04,0:11:31.67,dialog,,0,0,0,,Bagaimana dengan yang lain?
+Dialogue: 10,0:11:31.68,0:11:33.91,dialog,,0,0,0,,Kapten Mo Guzi sudah\Nmenyembuhkan mereka semua.
+Dialogue: 10,0:11:34.84,0:11:35.51,dialog,,0,0,0,,Soal ujian
+Dialogue: 10,0:11:35.88,0:11:36.71,dialog,,0,0,0,,Xiao Yunzi,
+Dialogue: 10,0:11:36.72,0:11:37.43,dialog,,0,0,0,,Zhi Zhang,
+Dialogue: 10,0:11:37.44,0:11:39.11,dialog,,0,0,0,,kau dan Xiaotong resmi lulus.
+Dialogue: 10,0:11:39.76,0:11:42.47,dialog,,0,0,0,,Duo Cao Bersaudara\Ndan wanita berhati merah
+Dialogue: 10,0:11:42.48,0:11:43.27,dialog,,0,0,0,,yang pertama kali tereliminasi.
+Dialogue: 10,0:11:43.76,0:11:44.23,dialog,,0,0,0,,Bagaimana yang lain?
+Dialogue: 10,0:11:44.87,0:11:45.44,dialog,,0,0,0,,Belum ditetapkan.
+Dialogue: 10,0:11:46.00,0:11:48.39,dialog,,0,0,0,,Katanya nanti akan ada kesempatan\Nuntuk mengikuti ujian susulan.
+Dialogue: 10,0:11:49.04,0:11:50.31,dialog,,0,0,0,,Kenapa kau tidak tereliminasi?
+Dialogue: 10,0:11:50.32,0:11:51.11,dialog,,0,0,0,,Mengecewakan sekali.
+Dialogue: 10,0:11:51.96,0:11:52.83,dialog,,0,0,0,,Nak,
+Dialogue: 10,0:11:52.84,0:11:54.31,dialog,,0,0,0,,aku adalah pendukung terbaik.
+Dialogue: 10,0:11:54.32,0:11:55.79,dialog,,0,0,0,,Jangan bicara sembarangan!
+Dialogue: 10,0:12:25.32,0:12:26.47,dialog,,0,0,0,,Reaksimu cepat juga.
+Dialogue: 10,0:12:28.24,0:12:28.79,dialog,,0,0,0,,Terima kasih.
+Dialogue: 10,0:12:29.96,0:12:30.75,dialog,,0,0,0,,Kau pasti punya alasan
+Dialogue: 10,0:12:31.64,0:12:33.11,dialog,,0,0,0,,untuk menyerah\Ndalam ujian tingkat provinsi.
+Dialogue: 10,0:12:34.88,0:12:35.39,dialog,,0,0,0,,Sepertinya
+Dialogue: 10,0:12:35.68,0:12:37.51,dialog,,0,0,0,,kau tidak akan membiarkanku\Npergi dengan mudah.
+Dialogue: 10,0:13:05.52,0:13:06.39,dialog,,0,0,0,,Tadi
+Dialogue: 10,0:13:06.40,0:13:08.55,dialog,,0,0,0,,aku melihatmu tertelan.
+Dialogue: 10,0:13:09.84,0:13:11.11,dialog,,0,0,0,,Kenapa tiba-tiba
+Dialogue: 10,0:13:11.12,0:13:12.47,dialog,,0,0,0,,kau sudah ada di belakangku?
+Dialogue: 10,0:13:13.64,0:13:15.23,dialog,,0,0,0,,Kau juga menggunakan jurus yang sama
+Dialogue: 10,0:13:15.24,0:13:17.19,dialog,,0,0,0,,untuk keluar dari Taman Kucing Hantu, 'kan?
+Dialogue: 10,0:13:22.44,0:13:24.55,dialog,,0,0,0,,Jadi kau punya kemampuan teleportasi.
+Dialogue: 10,0:13:25.96,0:13:26.55,dialog,,0,0,0,,Salah.
+Dialogue: 10,0:13:34.36,0:13:36.71,dialog,,0,0,0,,Tepatnya adalah perpindahan ruang.
+Dialogue: 10,0:13:38.04,0:13:40.23,dialog,,0,0,0,,Senjata magisku bisa\Nmerobek ruang mana pun.
+Dialogue: 10,0:13:41.64,0:13:43.51,dialog,,0,0,0,,Dengan sedikit mengayunkannya di udara,
+Dialogue: 10,0:13:44.84,0:13:47.87,dialog,,0,0,0,,aku bisa dengan mudah\Nmembuat jalan menuju ruang lain
+Dialogue: 10,0:13:48.44,0:13:50.71,dialog,,0,0,0,,dan mengambil apa pun yang kuinginkan.
+Dialogue: 10,0:13:51.24,0:13:52.11,dialog,,0,0,0,,Misalnya
+Dialogue: 10,0:13:54.40,0:13:56.23,dialog,,0,0,0,,jantungmu.
+Dialogue: 10,0:13:57.60,0:13:59.91,dialog,,0,0,0,,Mau melihat isi hatiku?
+Dialogue: 10,0:14:01.32,0:14:02.79,dialog,,0,0,0,,Ayo.
+Dialogue: 10,0:14:10.64,0:14:14.07,dialog,,0,0,0,,Selamat datang\Ndi taman yang kuciptakan, meong.
+Dialogue: 10,0:14:17.16,0:14:18.95,dialog,,0,0,0,,Kau tidak lupa, 'kan?
+Dialogue: 10,0:14:19.80,0:14:22.79,dialog,,0,0,0,,Tidak ada tempat di dunia ini\Nyang bisa memenjarakanku.
+Dialogue: 10,0:14:28.56,0:14:30.99,dialog,,0,0,0,,Senjata magismu bisa merobek ruang,
+Dialogue: 10,0:14:31.00,0:14:33.87,dialog,,0,0,0,,sedangkan milikku kebalikannya.
+Dialogue: 10,0:14:33.88,0:14:36.43,dialog,,0,0,0,,Saat kau merobek ruang,
+Dialogue: 10,0:14:36.44,0:14:40.07,dialog,,0,0,0,,aku sudah membuat ruang\Nyang lebih besar di luar.
+Dialogue: 10,0:14:40.08,0:14:42.79,dialog,,0,0,0,,Inilah Neraka Reinkarnasi Tanpa Akhir
+Dialogue: 10,0:14:42.80,0:14:45.15,dialog,,0,0,0,,dari Taman Kucing Hantu.
+Dialogue: 10,0:15:13.16,0:15:15.91,dialog,,0,0,0,,Kucing Hantu adalah kutukan paling jahat.
+Dialogue: 10,0:15:15.92,0:15:17.47,dialog,,0,0,0,,Setelah terjerat dengannya,
+Dialogue: 10,0:15:17.48,0:15:19.63,dialog,,0,0,0,,jiwamu akan terus-menerus dilahap
+Dialogue: 10,0:15:19.64,0:15:21.63,dialog,,0,0,0,,sampai hancur berkeping-keping.
+Dialogue: 10,0:15:22.52,0:15:25.19,dialog,,0,0,0,,Senjata magismu yang luar biasa itu,
+Dialogue: 10,0:15:25.20,0:15:28.31,dialog,,0,0,0,,pada akhirnya akan menjadi milikku.
+Dialogue: 10,0:15:33.08,0:15:34.31,dialog,,0,0,0,,Karena kau sangat menginginkannya,
+Dialogue: 10,0:15:35.12,0:15:36.43,dialog,,0,0,0,,akan kuberikan padamu.
+Dialogue: 10,0:15:49.04,0:15:50.35,dialog,,0,0,0,,Aku mendapatkannya!
+Dialogue: 10,0:15:50.36,0:15:52.31,dialog,,0,0,0,,Dengan senjata magis ini\Ndan Lonceng Kucing Hantu,
+Dialogue: 10,0:15:52.32,0:15:54.07,dialog,,0,0,0,,aku akan menguasai semua ruang!
+Dialogue: 10,0:16:11.16,0:16:12.99,dialog,,0,0,0,,Kerja bagus!
+Dialogue: 10,0:16:13.00,0:16:16.27,dialog,,0,0,0,,Kau dengan mudah mengalahkan\Nseorang kapten Eksorsis Iblis Kekaisaran.
+Dialogue: 10,0:16:17.40,0:16:20.03,dialog,,0,0,0,,Ximen Miaomiao memang kuat,
+Dialogue: 10,0:16:20.04,0:16:23.31,dialog,,0,0,0,,sayangnya dia tidak tahu siapa lawannya.
+Dialogue: 10,0:16:24.52,0:16:27.71,dialog,,0,0,0,,Itu adalah senjata magis seberat 50.000 kg,
+Dialogue: 10,0:16:27.72,0:16:29.23,dialog,,0,0,0,,Pedang Pemotong Ruang.
+Dialogue: 10,0:16:29.84,0:16:31.95,dialog,,0,0,0,,Mencoba menangkapnya dengan tangan kosong
+Dialogue: 10,0:16:31.96,0:16:33.55,dialog,,0,0,0,,benar-benar bodoh.
+Dialogue: 10,0:16:33.56,0:16:35.27,dialog,,0,0,0,,Kau setuju, 'kan,
+Dialogue: 10,0:16:35.28,0:16:36.71,dialog,,0,0,0,,Xingzi?
+Dialogue: 10,0:16:37.00,0:16:38.63,dialog,,0,0,0,,Ya.
+Dialogue: 10,0:16:39.28,0:16:40.95,dialog,,0,0,0,,Nona Peri.
+Dialogue: 10,0:16:42.64,0:16:45.47,dialog,,0,0,0,,Kau memang hebat.
+Dialogue: 10,0:16:45.48,0:16:47.35,dialog,,0,0,0,,Kekuatanmu, Tuan Xingzi,
+Dialogue: 10,0:16:47.36,0:16:49.31,dialog,,0,0,0,,benar-benar membuka mataku.
+Dialogue: 10,0:16:51.08,0:16:52.07,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:16:52.08,0:16:53.99,dialog,,0,0,0,,Obrolannya cukup sampai di sini.
+Dialogue: 10,0:16:54.56,0:16:56.03,dialog,,0,0,0,,Jangan lupa
+Dialogue: 10,0:16:56.04,0:16:57.43,dialog,,0,0,0,,tujuan kita.
+Dialogue: 10,0:17:22.20,0:17:23.35,dialog,,0,0,0,,Ayah,
+Dialogue: 10,0:17:23.36,0:17:25.19,dialog,,0,0,0,,aku sudah membawa adik pulang.
+Dialogue: 10,0:17:25.20,0:17:28.35,dialog,,0,0,0,,Surat merpati itu sudah menjelaskan\Nsemua yang terjadi.
+Dialogue: 10,0:17:28.88,0:17:31.19,dialog,,0,0,0,,Adik melakukan banyak kesalahan dalam misi.
+Dialogue: 10,0:17:31.64,0:17:32.99,dialog,,0,0,0,,Jika kita melaporkan semuanya,
+Dialogue: 10,0:17:33.00,0:17:34.83,dialog,,0,0,0,,itu akan merusak reputasi keluarga Qi kita.
+Dialogue: 10,0:17:34.84,0:17:36.83,dialog,,0,0,0,,Terutama Yanluo Zhixie,
+Dialogue: 10,0:17:36.84,0:17:38.55,dialog,,0,0,0,,dia pasti akan memanfaatkan kesempatan ini\Nuntuk menyerang kita.
+Dialogue: 10,0:17:41.36,0:17:42.39,dialog,,0,0,0,,Xiaoxuan,
+Dialogue: 10,0:17:43.24,0:17:45.43,dialog,,0,0,0,,apa lagi yang ingin kau katakan?
+Dialogue: 10,0:17:45.89,0:17:48.43,dialog,,0,0,0,,- Ayah...\N- Kau benar-benar mengecewakanku.
+Dialogue: 10,0:17:48.72,0:17:49.31,dialog,,0,0,0,,Aku...
+Dialogue: 10,0:18:09.24,0:18:10.43,dialog,,0,0,0,,Yanran,
+Dialogue: 10,0:18:10.88,0:18:13.19,dialog,,0,0,0,,kau yang urus masalah ini.
+Dialogue: 10,0:18:13.64,0:18:15.95,dialog,,0,0,0,,Aku akan memastikan semuanya\Nberakhir dengan sempurna.
+Dialogue: 10,0:18:20.08,0:18:21.31,dialog,,0,0,0,,Ayah,
+Dialogue: 10,0:18:23.48,0:18:25.03,dialog,,0,0,0,,terlepas dari apakah kau setuju atau tidak,
+Dialogue: 10,0:18:25.48,0:18:27.03,dialog,,0,0,0,,aku harus mengatakan semua yang kupikirkan
+Dialogue: 10,0:18:27.04,0:18:28.99,dialog,,0,0,0,,langsung padamu.
+Dialogue: 10,0:18:32.04,0:18:32.59,dialog,,0,0,0,,Aku
+Dialogue: 10,0:18:34.64,0:18:36.19,dialog,,0,0,0,,tidak akan melarikan diri lagi.
+Dialogue: 10,0:18:41.60,0:18:42.23,dialog,,0,0,0,,Huzi,
+Dialogue: 10,0:18:42.24,0:18:43.47,dialog,,0,0,0,,kenapa kau lesu sekali?
+Dialogue: 10,0:18:44.32,0:18:45.75,dialog,,0,0,0,,Mau apa lagi ini?
+Dialogue: 10,0:18:45.76,0:18:47.55,dialog,,0,0,0,,Kenapa harus bangun pagi-pagi sekali?
+Dialogue: 10,0:18:50.60,0:18:51.67,dialog,,0,0,0,,Kau mau cari masalah lagi?
+Dialogue: 10,0:18:52.68,0:18:53.47,dialog,,0,0,0,,Tidak apa-apa.
+Dialogue: 10,0:18:53.96,0:18:55.91,dialog,,0,0,0,,Orang ini sudah kau hajar habis-habisan.
+Dialogue: 10,0:18:56.32,0:18:58.39,dialog,,0,0,0,,Kurasa dia tidak akan bisa\Nberbuat apa-apa lagi.
+Dialogue: 10,0:18:59.64,0:19:00.23,dialog,,0,0,0,,Baiklah.
+Dialogue: 10,0:19:00.24,0:19:01.63,dialog,,0,0,0,,Kita siap berangkat ke ibu kota.
+Dialogue: 10,0:19:02.04,0:19:03.23,dialog,,0,0,0,,Dibandingkan ujian seleksi,
+Dialogue: 10,0:19:03.24,0:19:04.71,dialog,,0,0,0,,aku lebih tertarik
+Dialogue: 10,0:19:04.72,0:19:06.39,dialog,,0,0,0,,dengan pria-pria tampan di ibu kota.
+Dialogue: 10,0:19:06.40,0:19:07.39,dialog,,0,0,0,,Sudahlah.
+Dialogue: 10,0:19:07.84,0:19:08.47,dialog,,0,0,0,,Ibu kota?
+Dialogue: 10,0:19:10.12,0:19:11.51,dialog,,0,0,0,,Ujian tingkat wilayah selanjutnya
+Dialogue: 10,0:19:11.52,0:19:12.87,dialog,,0,0,0,,akan diadakan di ibu kota.
+Dialogue: 10,0:19:12.88,0:19:13.71,dialog,,0,0,0,,Di sana
+Dialogue: 10,0:19:13.72,0:19:15.51,dialog,,0,0,0,,adalah tempatku untuk\Nmenunjukkan kemampuanku.
+Dialogue: 10,0:19:16.56,0:19:18.07,dialog,,0,0,0,,Bukankah itu berarti kita bisa\Nbertemu dengan Qi Xiaoxuan?
+Dialogue: 10,0:19:20.48,0:19:22.07,dialog,,0,0,0,,Sepertinya usaha kita tidak sia-sia.
+Dialogue: 10,0:19:23.32,0:19:24.27,dialog,,0,0,0,,Ujian tingkat wilayah,
+Dialogue: 10,0:19:25.48,0:19:26.67,dialog,,0,0,0,,kami datang!
+Dialogue: 10,0:19:27.64,0:19:28.43,dialog,,0,0,0,,Keretanya datang!
+Dialogue: 10,0:19:35.08,0:19:36.15,dialog,,0,0,0,,Semuanya,
+Dialogue: 10,0:19:36.16,0:19:37.75,dialog,,0,0,0,,maaf sudah menunggu lama.
+Dialogue: 10,0:19:38.32,0:19:39.79,dialog,,0,0,0,,Kereta lembu?
+Dialogue: 10,0:19:39.80,0:19:42.47,dialog,,0,0,0,,Bukankah Eksorsis Iblis Kekaisaran selalu\Nbepergian dengan kereta kuda yang mewah?
+Dialogue: 10,0:19:43.40,0:19:45.23,dialog,,0,0,0,,Kereta kuda terlalu berguncang.
+Dialogue: 10,0:19:45.24,0:19:47.43,dialog,,0,0,0,,Kapten Mo Guzi mabuk darat.
+Dialogue: 10,0:19:48.16,0:19:49.19,dialog,,0,0,0,,Jadi,
+Dialogue: 10,0:19:49.20,0:19:50.71,dialog,,0,0,0,,kalian harus bersabar.
+Dialogue: 10,0:19:53.44,0:19:54.75,dialog,,0,0,0,,Apa tidak apa-apa?
+Dialogue: 10,0:19:55.40,0:19:56.71,dialog,,0,0,0,,Memang kenapa?
+Dialogue: 10,0:19:56.96,0:19:59.19,dialog,,0,0,0,,Hemat tenaga, hemat biaya perjalanan.
+Dialogue: 10,0:19:59.20,0:20:00.99,dialog,,0,0,0,,Yang kulepaskan itu
+Dialogue: 10,0:20:01.00,0:20:03.35,dialog,,0,0,0,,adalah Kucing Hantu dengan kultivasi\Nhampir lima ratus tahun.
+Dialogue: 10,0:20:04.08,0:20:06.99,dialog,,0,0,0,,Mereka bisa menembus batas dan menjadi\NRaja Iblis kapan saja.
+Dialogue: 10,0:20:07.00,0:20:08.63,dialog,,0,0,0,,Anak Muda,
+Dialogue: 10,0:20:08.96,0:20:11.23,dialog,,0,0,0,,kita harus memberi mereka kesempatan.
+Dialogue: 10,0:20:11.24,0:20:13.39,dialog,,0,0,0,,Biarkan mereka berjuang.
+Dialogue: 10,0:20:15.40,0:20:16.47,dialog,,0,0,0,,Hari ini
+Dialogue: 10,0:20:16.48,0:20:18.59,dialog,,0,0,0,,kau bicara seperti nenek-nenek.
+Dialogue: 10,0:20:18.60,0:20:20.11,dialog,,0,0,0,,Jangan begitu!

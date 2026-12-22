@@ -1,0 +1,348 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:07:04.73,0:07:13.66,5-normal,,0,0,0,,{\pos(960,63)\fs100\b1\bord0\shad4\c&H0E97ED&\4c&HFFFFFF&}Chitose{\c&H000000&\3c&HFFFFFF&} Is in the {\c&HFFB602&}Ramune {\c&H0E97ED&}Bottle
+Dialogue: 0,0:11:57.98,0:11:59.86,4-normal,,0,0,0,,{\fs75\bord0\b1\3c&HFFFFFF&\c&H9B9593&\pos(1230,410)}Echizen
+Dialogue: 0,0:11:57.98,0:11:59.86,4-normal,,0,0,0,,{\fs75\bord0\b1\3c&HFFFFFF&\c&H9B9593&\pos(1230,490)}Fuji
+Dialogue: 0,0:15:08.01,0:15:11.01,5-normal,,0,0,0,,{\move(652,484,-202,484,22,2983)\fs100\b1\bord0\c&H9B8D8C&}Echizen
+Dialogue: 0,0:15:08.01,0:15:11.01,5-normal,,0,0,0,,{\move(652,740,-202,740,22,2983)\fs100\b1\bord0\c&H9B8D8C&}Fuji
+Dialogue: 0,0:23:35.60,0:23:40.02,4-normal,,0,0,0,,{\fad(600,0)\fs75\blur0\bord3\shad0\c&HFEAE38&\3c&HFFFFFF&\b1\pos(1192,723)}Next Episode\NSpread That Passion
+Comment: 0,0:23:35.60,0:23:40.02,5-normal,,0,0,0,,{\pos(1451,1005)\fs70\b1\c&HFFAD3F&\3c&HFFFFFF&\blur2\fad(1200,1)}Spread That Passion
+Dialogue: 0,0:00:00.73,0:00:03.48,Default,,0,0,0,,And just like that,\Nit was the day before the game.
+Dialogue: 0,0:00:13.45,0:00:15.75,Default,,0,0,0,,All right!
+Dialogue: 0,0:00:15.75,0:00:18.96,Default,,0,0,0,,You're finally hitting every single one.
+Dialogue: 0,0:00:19.59,0:00:22.41,Default,,0,0,0,,You're too slow\Nto get into the zone, genius.
+Dialogue: 0,0:00:22.41,0:00:24.71,Default,,0,0,0,,It's because the pitcher\Ngot tired halfway through.
+Dialogue: 0,0:00:24.71,0:00:26.45,Default,,0,0,0,,That's why my rhythm was off.
+Dialogue: 0,0:00:26.92,0:00:27.88,Default,,0,0,0,,Whatever you say.
+Dialogue: 0,0:00:27.88,0:00:29.76,Default,,0,0,0,,I'm not going to thank you.
+Dialogue: 0,0:00:29.76,0:00:31.64,Default,,0,0,0,,Because you had fun too.
+Dialogue: 0,0:00:31.64,0:00:34.43,Default,,0,0,0,,I didn't expect any thanks from the start.
+Dialogue: 0,0:00:34.43,0:00:36.43,Default,,0,0,0,,But if you don't deliver results,
+Dialogue: 0,0:00:36.43,0:00:37.52,Default,,0,0,0,,I'll kill you.
+Dialogue: 0,0:00:37.89,0:00:39.39,Default,,0,0,0,,Sorry, but I'll send them flying.
+Dialogue: 0,0:00:39.39,0:00:40.77,Default,,0,0,0,,I'm a genius, after all.
+Dialogue: 0,0:00:40.77,0:00:43.94,Default,,0,0,0,,You've got guts, talking like that\Nwhile looking so pathetic.
+Dialogue: 0,0:00:53.28,0:00:56.29,Default,,0,0,0,,I'll go buy some drinks.
+Dialogue: 0,0:00:59.79,0:01:02.61,Default,,0,0,0,,Atomu, why did you quit baseball?
+Dialogue: 0,0:01:03.00,0:01:05.71,Default,,0,0,0,,Why are you asking that now?
+Dialogue: 0,0:01:05.71,0:01:08.80,Default,,0,0,0,,I'll go with you to mourn tomorrow.
+Dialogue: 0,0:01:11.01,0:01:12.55,Default,,0,0,0,,The prefectural tournament finals.
+Dialogue: 0,0:01:12.55,0:01:17.18,Default,,0,0,0,,You went three-for-three with one walk,\Ntwo home runs, and five RBIs.
+Dialogue: 0,0:01:18.18,0:01:20.60,Default,,0,0,0,,You remember that walk, right?
+Dialogue: 0,0:01:20.60,0:01:23.02,Default,,0,0,0,,Was it the last at-bat?
+Dialogue: 0,0:01:23.02,0:01:24.48,Default,,0,0,0,,It was an intentional walk.
+Dialogue: 0,0:01:24.98,0:01:27.32,Default,,0,0,0,,If it's the team's strategy,\Nthere's nothing we can do.
+Dialogue: 0,0:01:27.86,0:01:32.61,Default,,0,0,0,,The coach's instructions were,\N"I'll leave it to you."
+Dialogue: 0,0:01:33.05,0:01:35.39,Default,,0,0,0,,I've been playing baseball\Nsince elementary school.
+Dialogue: 0,0:01:35.39,0:01:37.08,Default,,0,0,0,,I'd never been afraid of anything.
+Dialogue: 0,0:01:37.91,0:01:40.58,Default,,0,0,0,,With this right arm, I shut down\Nfamous powerhouse schools
+Dialogue: 0,0:01:40.58,0:01:42.92,Default,,0,0,0,,and made it all the way to the finals.
+Dialogue: 0,0:01:42.92,0:01:44.71,Default,,0,0,0,,But in that game,
+Dialogue: 0,0:01:44.71,0:01:47.55,Default,,0,0,0,,I felt fear for the first time in my life.
+Dialogue: 0,0:01:47.96,0:01:52.30,Default,,0,0,0,,The balls I threw with full confidence\Nwere easily sent into the stands.
+Dialogue: 0,0:01:52.30,0:01:54.80,Default,,0,0,0,,And the same batter hit two of them.
+Dialogue: 0,0:01:55.55,0:01:58.43,Default,,0,0,0,,Bottom of the ninth, two outs,\Nrunner on first, down by one run.
+Dialogue: 0,0:01:58.43,0:02:00.31,Default,,0,0,0,,A home run would mean\Na comeback win.
+Dialogue: 0,0:02:00.31,0:02:02.27,Default,,0,0,0,,An out would mean the game is over.
+Dialogue: 0,0:02:02.77,0:02:05.77,Default,,0,0,0,,In a situation where anyone's hands\Nwould be shaking,
+Dialogue: 0,0:02:05.77,0:02:10.19,Default,,0,0,0,,you walked into the batter's box\Nwith a huge smile on your face.
+Dialogue: 0,0:02:10.61,0:02:12.53,Default,,0,0,0,,The moment I saw that,
+Dialogue: 0,0:02:12.53,0:02:14.55,Default,,0,0,0,,I knew the ball would be hit.
+Dialogue: 0,0:02:15.82,0:02:18.16,Default,,0,0,0,,As a result of running away from you,
+Dialogue: 0,0:02:18.16,0:02:22.83,Default,,0,0,0,,I lost my resolve and easily gave up\Na walk-off hit to the next batter.
+Dialogue: 0,0:02:24.00,0:02:26.38,Default,,0,0,0,,I realized it then.
+Dialogue: 0,0:02:26.38,0:02:29.63,Default,,0,0,0,,If I couldn't enjoy the showdown\Nat a time like that,
+Dialogue: 0,0:02:29.63,0:02:33.34,Default,,0,0,0,,I could never become\Nthe superstar I admired.
+Dialogue: 0,0:02:34.13,0:02:36.68,Default,,0,0,0,,That's why I gave up.
+Dialogue: 0,0:02:37.45,0:02:38.18,Default,,0,0,0,,I see.
+Dialogue: 0,0:02:38.64,0:02:40.14,Default,,0,0,0,,Then let's settle this.
+Dialogue: 0,0:02:40.14,0:02:41.89,Default,,0,0,0,,The match that we couldn't finish back then.
+Dialogue: 0,0:02:48.69,0:02:51.07,Default,,0,0,0,,I can only throw one more pitch.
+Dialogue: 0,0:02:51.07,0:02:53.79,Default,,0,0,0,,And I can only swing the bat\None more time.
+Dialogue: 0,0:02:58.03,0:02:59.20,Default,,0,0,0,,Good grief.
+Dialogue: 0,0:02:59.20,0:03:01.08,Default,,0,0,0,,It's been a good summer.
+Dialogue: 0,0:03:01.08,0:03:04.21,Default,,0,0,0,,Summer is only just beginning.
+Dialogue: 0,0:03:28.77,0:03:29.76,Default,,0,0,0,,See ya.
+Dialogue: 0,0:03:34.99,0:03:37.93,Default,,0,0,0,,A week went by in the blink of an eye.
+Dialogue: 0,0:03:38.39,0:03:40.24,Default,,0,0,0,,Part of me feels that way.
+Dialogue: 0,0:03:40.24,0:03:43.25,Default,,0,0,0,,The other part feels like it's been\Nlong enough to make me cry.
+Dialogue: 0,0:03:43.25,0:03:45.62,Default,,0,0,0,,How are things with you\Nand the girls' basketball team?
+Dialogue: 0,0:03:48.04,0:03:51.13,Default,,0,0,0,,But watching you and Uemura...
+Dialogue: 0,0:03:51.13,0:03:53.50,Default,,0,0,0,,I feel like I'm about to grasp something.
+Dialogue: 0,0:03:53.50,0:03:55.88,Default,,0,0,0,,You really are strong.
+Dialogue: 0,0:03:55.88,0:03:58.21,Default,,0,0,0,,Instead of running away,\Nyou're facing it head-on.
+Dialogue: 0,0:03:59.05,0:04:00.33,Default,,0,0,0,,Dummy.
+Dialogue: 0,0:04:01.18,0:04:02.91,Default,,0,0,0,,This is the passion I got from you
+Dialogue: 0,0:04:03.64,0:04:06.17,Default,,0,0,0,,a year ago, and from you right now.
+Dialogue: 0,0:04:10.44,0:04:11.88,Default,,0,0,0,,What I have here
+Dialogue: 0,0:04:12.48,0:04:14.65,Default,,0,0,0,,is also the passion\Nyou helped me reignite.
+Dialogue: 0,0:04:23.87,0:04:26.88,Default,,0,0,0,,Let's go find the answer\Nthat the me from that day
+Dialogue: 0,0:04:27.33,0:04:30.31,Default,,0,0,0,,and the you from now\Nhaven't been able to find yet.
+Dialogue: 0,0:04:30.75,0:04:32.69,Default,,0,0,0,,Together, okay?
+Dialogue: 0,0:04:34.63,0:04:37.80,Default,,0,0,0,,Chitose, close your eyes.
+Dialogue: 0,0:04:40.72,0:04:43.43,Default,,0,0,0,,I didn't ask why.
+Dialogue: 0,0:04:44.14,0:04:47.81,Default,,0,0,0,,It doesn't matter what lies ahead of me.
+Dialogue: 0,0:04:48.35,0:04:50.23,Default,,0,0,0,,Because Haru scolded me
+Dialogue: 0,0:04:50.23,0:04:51.76,Default,,0,0,0,,and made me cry my heart out,
+Dialogue: 0,0:04:52.31,0:04:55.67,Default,,0,0,0,,I was able to stand on that field again.
+Dialogue: 0,0:04:57.11,0:04:58.24,Default,,0,0,0,,There.
+Dialogue: 0,0:05:03.16,0:05:04.37,Default,,0,0,0,,A wristband?
+Dialogue: 0,0:05:05.45,0:05:08.19,Default,,0,0,0,,I wanted to give you a good luck charm,
+Dialogue: 0,0:05:08.19,0:05:09.83,Default,,0,0,0,,but I couldn't think of anything else.
+Dialogue: 0,0:05:09.83,0:05:12.71,Default,,0,0,0,,I'll keep it in the back pocket\Nof my uniform pants.
+Dialogue: 0,0:05:12.71,0:05:15.71,Default,,0,0,0,,Because you want to feel me all the time?
+Dialogue: 0,0:05:15.71,0:05:18.38,Default,,0,0,0,,It'd feel like I'm getting spanked.
+Dialogue: 0,0:05:19.34,0:05:20.84,Default,,0,0,0,,What did you say?
+Dialogue: 0,0:05:20.84,0:05:22.59,Default,,0,0,0,,Stop right there!
+Dialogue: 0,0:05:22.59,0:05:24.47,Default,,0,0,0,,If you want a pep talk that badly,
+Dialogue: 0,0:05:24.47,0:05:27.47,Default,,0,0,0,,I'll give you one right now!
+Dialogue: 0,0:05:39.82,0:05:43.40,Default,,0,0,0,,Let's make tomorrow\Na day we'll never forget,
+Dialogue: 0,0:05:44.59,0:05:46.74,Default,,0,0,0,,even 10 or 20 years from now.
+Dialogue: 0,0:07:24.05,0:07:27.35,Default,,0,0,0,,The morning air just feels different\Non game day.
+Dialogue: 0,0:07:28.39,0:07:31.89,Default,,0,0,0,,From the moment I open my eyes,\Nmy mind is exceptionally clear.
+Dialogue: 0,0:07:31.89,0:07:34.06,Default,,0,0,0,,My heart is perfectly calm.
+Dialogue: 0,0:07:35.06,0:07:37.48,Default,,0,0,0,,The air I breathe in is slightly chilly,
+Dialogue: 0,0:07:37.48,0:07:40.17,Default,,0,0,0,,slowly seeping\Ninto every corner of my body.
+Dialogue: 0,0:07:41.40,0:07:44.73,Default,,0,0,0,,It's a silence that feels like\Nsummer is about to begin.
+Dialogue: 0,0:07:45.22,0:07:46.84,Default,,0,0,0,,How nostalgic.
+Dialogue: 0,0:07:47.35,0:07:48.99,Default,,0,0,0,,This is the morning of a game.
+Dialogue: 0,0:07:49.45,0:07:52.27,Default,,0,0,0,,Come on, let's get fired up.
+Dialogue: 0,0:07:53.62,0:07:57.42,Default,,0,0,0,,The morning air just feels different\Non game day.
+Dialogue: 0,0:07:57.96,0:08:01.42,Default,,0,0,0,,From the moment I open my eyes,\Nmy whole body is already fired up.
+Dialogue: 0,0:08:01.88,0:08:04.63,Default,,0,0,0,,My heart is burning with passion.
+Dialogue: 0,0:08:06.59,0:08:07.59,Default,,0,0,0,,All right!
+Dialogue: 0,0:08:08.30,0:08:11.72,Default,,0,0,0,,I can see Chitose on the field again.
+Dialogue: 0,0:08:12.23,0:08:14.13,Default,,0,0,0,,I can see the hot-blooded Chitose.
+Dialogue: 0,0:08:14.59,0:08:19.27,Default,,0,0,0,,That man who always\Nreeks of sweat and dirt.
+Dialogue: 0,0:08:20.02,0:08:23.36,Default,,0,0,0,,For special days, how about keeping\Nat least one of these with you?
+Dialogue: 0,0:08:31.24,0:08:34.16,Default,,0,0,0,,Yusuke is focused on\Nnext week's second round.
+Dialogue: 0,0:08:34.16,0:08:35.95,Default,,0,0,0,,He's already started his rehabilitation.
+Dialogue: 0,0:08:37.08,0:08:39.92,Default,,0,0,0,,Chitose, what's your spot\Nin the batting order?
+Dialogue: 0,0:08:40.54,0:08:41.65,Default,,0,0,0,,Third.
+Dialogue: 0,0:08:51.97,0:08:54.18,Default,,0,0,0,,Is it really this spacious?
+Dialogue: 0,0:08:58.35,0:09:01.69,Default,,0,0,0,,Kaito and Mizushino can't make it\Nbecause of their club matches.
+Dialogue: 0,0:09:01.69,0:09:03.94,Default,,0,0,0,,Yamazaki said he has a family matter.
+Dialogue: 0,0:09:03.94,0:09:05.69,Default,,0,0,0,,That's a shame.
+Dialogue: 0,0:09:14.83,0:09:16.69,Default,,0,0,0,,Yuzuki!
+Dialogue: 0,0:09:17.33,0:09:19.50,Default,,0,0,0,,I'll watch from here.
+Dialogue: 0,0:09:22.46,0:09:24.23,Default,,0,0,0,,Why'd you come here?
+Dialogue: 0,0:09:24.23,0:09:27.09,Default,,0,0,0,,I want to watch the game properly.\NI need a commentator.
+Dialogue: 0,0:09:40.43,0:09:44.39,Default,,0,0,0,,Chitose has barely done\Nany fielding practice, right?
+Dialogue: 0,0:09:44.39,0:09:47.98,Default,,0,0,0,,Fielding doesn't rely on feel and luck\Nas much as batting does. So it'll be fine.
+Dialogue: 0,0:09:56.12,0:09:57.54,Default,,0,0,0,,That's...
+Dialogue: 0,0:09:59.12,0:10:01.75,Default,,0,0,0,,Are you underestimating us, Chitose?
+Dialogue: 0,0:10:02.87,0:10:04.92,Default,,0,0,0,,Saku, you're so cool!
+Dialogue: 0,0:10:04.92,0:10:07.80,Default,,0,0,0,,Chitose, you're the best!
+Dialogue: 0,0:10:09.13,0:10:12.05,Default,,0,0,0,,Surprisingly, you shouldn't\Nunderestimate things like this.
+Dialogue: 0,0:10:12.05,0:10:14.72,Default,,0,0,0,,Isn't he just a big, show-off idiot?
+Dialogue: 0,0:10:14.72,0:10:16.01,Default,,0,0,0,,Look closely.
+Dialogue: 0,0:10:16.01,0:10:20.43,Default,,0,0,0,,Those guys who were stiff with nerves\Nsuddenly became full of life.
+Dialogue: 0,0:10:21.35,0:10:22.60,Default,,0,0,0,,You're right.
+Dialogue: 0,0:10:22.60,0:10:23.60,Default,,0,0,0,,That move just now...
+Dialogue: 0,0:10:23.60,0:10:27.48,Default,,0,0,0,,Someone might realize that\NChitose is "that" Chitose.
+Dialogue: 0,0:10:33.53,0:10:36.78,Default,,0,0,0,,Saku, go for it!
+Dialogue: 0,0:10:40.66,0:10:43.16,Default,,0,0,0,,That girl is ignoring me.
+Dialogue: 0,0:10:46.79,0:10:50.21,Default,,0,0,0,,That dress she wore back then\Nreally suited her.
+Dialogue: 0,0:10:50.21,0:10:51.34,Default,,0,0,0,,Hey!
+Dialogue: 0,0:10:51.34,0:10:53.97,Default,,0,0,0,,Saku, you've done it now.
+Dialogue: 0,0:10:53.97,0:10:55.84,Default,,0,0,0,,I'm a superstar, after all.
+Dialogue: 0,0:10:55.84,0:10:57.12,Default,,0,0,0,,That was a little fan service.
+Dialogue: 0,0:10:57.52,0:10:58.72,Default,,0,0,0,,Nice play.
+Dialogue: 0,0:11:00.39,0:11:02.89,Default,,0,0,0,,I see that's just your style.
+Dialogue: 0,0:11:09.15,0:11:11.32,Default,,0,0,0,,Saku, you lead the cheer.
+Dialogue: 0,0:11:12.29,0:11:14.28,Default,,0,0,0,,Isn't that the captain's job?
+Dialogue: 0,0:11:14.28,0:11:15.65,Default,,0,0,0,,Just do it like we always do.
+Dialogue: 0,0:11:21.28,0:11:22.45,Default,,0,0,0,,Pave!
+Dialogue: 0,0:11:22.45,0:11:23.95,Default,,0,0,0,,The way!
+Dialogue: 0,0:11:23.95,0:11:25.50,Default,,0,0,0,,Break down!
+Dialogue: 0,0:11:25.50,0:11:27.12,Default,,0,0,0,,The walls!
+Dialogue: 0,0:11:27.12,0:11:28.75,Default,,0,0,0,,Let's go!
+Dialogue: 0,0:11:29.21,0:11:31.52,Default,,0,0,0,,Fuji High!
+Dialogue: 0,0:11:33.01,0:11:33.97,Default,,0,0,0,,Line up!
+Dialogue: 0,0:11:37.55,0:11:41.64,Default,,0,0,0,,We will now begin the match\Nbetween Echizen High and Fuji High.
+Dialogue: 0,0:11:42.14,0:11:42.93,Default,,0,0,0,,Bow!
+Dialogue: 0,0:11:42.93,0:11:44.60,Default,,0,0,0,,Let's have a good game!
+Dialogue: 0,0:11:50.36,0:11:51.48,Default,,0,0,0,,Play ball!
+Dialogue: 0,0:12:07.54,0:12:10.96,Default,,0,0,0,,Batting third, right fielder, Chitose.
+Dialogue: 0,0:12:11.39,0:12:14.09,Default,,0,0,0,,As expected,\Nit's turning into a pitcher's duel.
+Dialogue: 0,0:12:14.09,0:12:16.26,Default,,0,0,0,,Saku, knock it out!
+Dialogue: 0,0:12:16.26,0:12:18.34,Default,,0,0,0,,Go, Chitose!
+Dialogue: 0,0:12:18.34,0:12:20.30,Default,,0,0,0,,You can do it, Saku!
+Dialogue: 0,0:12:20.30,0:12:22.97,Default,,0,0,0,,Chitose, show us something cool!
+Dialogue: 0,0:12:22.97,0:12:24.26,Default,,0,0,0,,Saku!
+Dialogue: 0,0:12:24.26,0:12:28.23,Default,,0,0,0,,Are you the same Chitose we faced\Nin the junior high school semifinals?
+Dialogue: 0,0:12:29.90,0:12:31.23,Default,,0,0,0,,Please go easy on me.
+Dialogue: 0,0:12:36.65,0:12:38.57,Default,,0,0,0,,He really is that Chitose.
+Dialogue: 0,0:12:38.57,0:12:40.91,Default,,0,0,0,,Even playing high school baseball\Nwith a wooden bat...
+Dialogue: 0,0:12:40.91,0:12:42.37,Default,,0,0,0,,He's as arrogant as ever!
+Dialogue: 0,0:12:43.33,0:12:44.33,Default,,0,0,0,,Ball!
+Dialogue: 0,0:12:44.33,0:12:45.45,Default,,0,0,0,,That's fast.
+Dialogue: 0,0:12:46.83,0:12:47.96,Default,,0,0,0,,I knew it.
+Dialogue: 0,0:12:47.96,0:12:50.71,Default,,0,0,0,,He was just taking it easy\Nagainst the first two batters.
+Dialogue: 0,0:12:51.88,0:12:52.84,Default,,0,0,0,,Strike!
+Dialogue: 0,0:12:53.71,0:12:55.32,Default,,0,0,0,,Strike two!
+Dialogue: 0,0:12:56.84,0:12:57.91,Default,,0,0,0,,Ball!
+Dialogue: 0,0:13:03.10,0:13:05.39,Default,,0,0,0,,It's about time to settle this.
+Dialogue: 0,0:13:05.39,0:13:09.93,Default,,0,0,0,,They want a clean three-up, three-down\Nto show off their strength.
+Dialogue: 0,0:13:10.36,0:13:13.31,Default,,0,0,0,,But the third batter is there\Nto make sure that doesn't happen.
+Dialogue: 0,0:13:21.91,0:13:23.41,Default,,0,0,0,,A fastball even faster than before.
+Dialogue: 0,0:13:23.83,0:13:25.03,Default,,0,0,0,,But I'm sorry.
+Dialogue: 0,0:13:25.03,0:13:28.29,Default,,0,0,0,,After getting used to his pitches,\Nthis is nowhere near enough.
+Dialogue: 0,0:13:28.76,0:13:31.71,Default,,0,0,0,,Besides, this is my favorite pitch to hit.
+Dialogue: 0,0:13:36.67,0:13:38.09,Default,,0,0,0,,It's beautiful.
+Dialogue: 0,0:13:38.84,0:13:41.59,Default,,0,0,0,,Like a moon floating in the midday sky.
+Dialogue: 0,0:13:42.34,0:13:44.34,Default,,0,0,0,,How long will it keep flying?
+Dialogue: 0,0:13:45.18,0:13:47.18,Default,,0,0,0,,How far will it go?
+Dialogue: 0,0:13:49.64,0:13:52.39,Default,,0,0,0,,If it flies that far away...
+Dialogue: 0,0:13:52.77,0:13:53.79,Default,,0,0,0,,I don't want that.
+Dialogue: 0,0:13:57.52,0:14:00.11,Default,,0,0,0,,What am I thinking?
+Dialogue: 0,0:14:00.82,0:14:02.03,Default,,0,0,0,,I can't believe this.
+Dialogue: 0,0:14:02.03,0:14:03.99,Default,,0,0,0,,His first real game in a year.
+Dialogue: 0,0:14:03.99,0:14:06.55,Default,,0,0,0,,He's at a disadvantage\Nwith a wooden bat he's not used to.
+Dialogue: 0,0:14:06.55,0:14:09.13,Default,,0,0,0,,And he's facing the prefecture's top ace.
+Dialogue: 0,0:14:09.13,0:14:11.37,Default,,0,0,0,,I can't believe he hit\Nthat ball out of the park.
+Dialogue: 0,0:14:11.87,0:14:13.54,Default,,0,0,0,,I see.
+Dialogue: 0,0:14:13.54,0:14:14.75,Default,,0,0,0,,So that's how it is.
+Dialogue: 0,0:14:15.67,0:14:17.46,Default,,0,0,0,,I see!
+Dialogue: 0,0:14:29.56,0:14:32.81,Default,,0,0,0,,Honestly, I told you not to do that.
+Dialogue: 0,0:14:32.81,0:14:34.81,Default,,0,0,0,,If you make that face,
+Dialogue: 0,0:14:34.81,0:14:38.19,Default,,0,0,0,,my pounding heart won't calm down.
+Dialogue: 0,0:14:38.19,0:14:41.61,Default,,0,0,0,,I want to run down and hug you right now.
+Dialogue: 0,0:14:43.45,0:14:44.45,Default,,0,0,0,,No.
+Dialogue: 0,0:14:44.45,0:14:46.78,Default,,0,0,0,,I should just confess everything.
+Dialogue: 0,0:14:47.95,0:14:51.58,Default,,0,0,0,,I love you, darling!
+Dialogue: 0,0:14:55.75,0:14:57.46,Default,,0,0,0,,Everyone's looking this way.
+Dialogue: 0,0:14:58.75,0:15:00.30,Default,,0,0,0,,I don't care.
+Dialogue: 0,0:15:00.30,0:15:02.84,Default,,0,0,0,,Because I can't suppress these feelings.
+Dialogue: 0,0:15:03.60,0:15:05.55,Default,,0,0,0,,In that case,\NI'll just charge forward.
+Dialogue: 0,0:15:05.55,0:15:07.19,Default,,0,0,0,,That's more my style!
+Dialogue: 0,0:15:08.51,0:15:09.68,Default,,0,0,0,,Fourth inning.
+Dialogue: 0,0:15:09.68,0:15:12.02,Default,,0,0,0,,Hirano and I created a scoring chance,
+Dialogue: 0,0:15:12.02,0:15:13.85,Default,,0,0,0,,but we couldn't capitalize on it.
+Dialogue: 0,0:15:13.85,0:15:17.69,Default,,0,0,0,,In contrast, Echizen strung together hits\Ndespite having so few chances,
+Dialogue: 0,0:15:17.69,0:15:19.43,Default,,0,0,0,,scoring two runs against us.
+Dialogue: 0,0:15:26.20,0:15:28.13,Default,,0,0,0,,He's breathing pretty hard.
+Dialogue: 0,0:15:28.13,0:15:30.87,Default,,0,0,0,,He's giving up more hittable pitches now.\NIt's about time, isn't it?
+Dialogue: 0,0:15:31.41,0:15:34.41,Default,,0,0,0,,Second batter, catcher, Satozaki.
+Dialogue: 0,0:15:36.58,0:15:38.13,Default,,0,0,0,,This is bad.
+Dialogue: 0,0:15:38.13,0:15:40.54,Default,,0,0,0,,The difference in skill\Nis starting to show.
+Dialogue: 0,0:15:41.30,0:15:43.30,Default,,0,0,0,,If we don't step up our game,
+Dialogue: 0,0:15:43.30,0:15:45.56,Default,,0,0,0,,they could pull ahead in no time.
+Dialogue: 0,0:15:46.59,0:15:47.55,Default,,0,0,0,,Ball!
+Dialogue: 0,0:15:54.18,0:15:56.81,Default,,0,0,0,,Playing this well against Echizen\Nis already pretty good.
+Dialogue: 0,0:15:56.81,0:15:59.31,Default,,0,0,0,,Being down by only one run is impressive.
+Dialogue: 0,0:15:59.99,0:16:02.48,Default,,0,0,0,,Especially with Ezaki injured.
+Dialogue: 0,0:16:03.36,0:16:05.82,Default,,0,0,0,,Isn't this just like a year ago?
+Dialogue: 0,0:16:07.78,0:16:09.74,Default,,0,0,0,,I was on the verge of shouting it out,
+Dialogue: 0,0:16:09.74,0:16:11.51,Default,,0,0,0,,but then I remembered what Haru said.
+Dialogue: 0,0:16:11.95,0:16:16.83,Default,,0,0,0,,Even if I tell them to take it seriously,\Nit won't mean anything.
+Dialogue: 0,0:16:17.54,0:16:18.83,Default,,0,0,0,,That's right.
+Dialogue: 0,0:16:19.88,0:16:21.08,Default,,0,0,0,,Ball!
+Dialogue: 0,0:16:21.08,0:16:22.21,Default,,0,0,0,,Damn it.
+Dialogue: 0,0:16:23.80,0:16:24.80,Default,,0,0,0,,In that case,
+Dialogue: 0,0:16:25.55,0:16:28.68,Default,,0,0,0,,I'll lead by example.
+Dialogue: 0,0:16:30.72,0:16:34.14,Default,,0,0,0,,Hirano, it's not like\Nyou're getting shelled out there!
+Dialogue: 0,0:16:34.14,0:16:35.97,Default,,0,0,0,,Have some confidence\Nand keep pitching!
+Dialogue: 0,0:16:38.48,0:16:41.44,Default,,0,0,0,,Damn it, am I the same\Nas I was a year ago?
+Dialogue: 0,0:16:41.44,0:16:44.32,Default,,0,0,0,,All I can do is cheer from the outfield.
+Dialogue: 0,0:16:46.49,0:16:47.57,Default,,0,0,0,,You won't make it in time.
+Dialogue: 0,0:16:47.57,0:16:48.32,Default,,0,0,0,,Don't throw it!
+Dialogue: 0,0:16:52.57,0:16:53.78,Default,,0,0,0,,Are you kidding me?
+Dialogue: 0,0:16:57.54,0:16:58.68,Default,,0,0,0,,Damn it.
+Dialogue: 0,0:17:00.96,0:17:02.72,Default,,0,0,0,,It's just like back then.
+Dialogue: 0,0:17:03.25,0:17:06.59,Default,,0,0,0,,They've already started accepting defeat.
+Dialogue: 0,0:17:06.59,0:17:10.05,Default,,0,0,0,,If even Hirano, our key player,\Nis in that state, we're finished.
+Dialogue: 0,0:17:10.05,0:17:12.84,Default,,0,0,0,,Once the willpower breaks,\Nthe pitching goes with it.
+Dialogue: 0,0:17:12.84,0:17:15.10,Default,,0,0,0,,But half of that is his fault.
+Dialogue: 0,0:17:15.10,0:17:18.23,Default,,0,0,0,,Chitose is the only one\Nwho can actually hit the ball.
+Dialogue: 0,0:17:18.23,0:17:19.77,Default,,0,0,0,,That's exactly why.
+Dialogue: 0,0:17:19.77,0:17:22.85,Default,,0,0,0,,What do you think those guys\Nfrom Fuji High are thinking right now?
+Dialogue: 0,0:17:23.25,0:17:26.32,Default,,0,0,0,,"It must be nice to have talent."
+Dialogue: 0,0:17:27.15,0:17:29.74,Default,,0,0,0,,"Even after a year off,\Nhe's still better than us."
+Dialogue: 0,0:17:29.74,0:17:31.74,Default,,0,0,0,,"It's just not fair."
+Dialogue: 0,0:17:31.74,0:17:32.78,Default,,0,0,0,,Are you kidding me?
+Dialogue: 0,0:17:32.78,0:17:35.66,Default,,0,0,0,,He's been swinging his bat\Nevery single day since he quit.
+Dialogue: 0,0:17:36.05,0:17:37.87,Default,,0,0,0,,Besides, the reason he can do that
+Dialogue: 0,0:17:37.87,0:17:40.66,Default,,0,0,0,,is that he's been training\Nhis body relentlessly.
+Dialogue: 0,0:17:41.12,0:17:43.08,Default,,0,0,0,,Even during this past week.
+Dialogue: 0,0:17:43.08,0:17:44.67,Default,,0,0,0,,They just can't see it.
+Dialogue: 0,0:17:45.16,0:17:48.63,Default,,0,0,0,,To those who judge opponents\Nbetter than themselves
+Dialogue: 0,0:17:48.63,0:17:50.59,Default,,0,0,0,,solely through the lens of "talent".
+Dialogue: 0,0:17:52.26,0:17:54.68,Default,,0,0,0,,That's because you have talent!
+Dialogue: 0,0:17:54.68,0:17:57.47,Default,,0,0,0,,Because you have talent,\Nyou don't have to hesitate.
+Dialogue: 0,0:17:59.98,0:18:04.07,Default,,0,0,0,,And if you asked them whether\Nanyone could achieve the same thing
+Dialogue: 0,0:18:04.07,0:18:06.44,Default,,0,0,0,,by putting in as much effort as he does,
+Dialogue: 0,0:18:06.44,0:18:08.86,Default,,0,0,0,,they wouldn't be able to simply say yes.
+Dialogue: 0,0:18:09.57,0:18:10.99,Default,,0,0,0,,It's hard to tell, isn't it?
+Dialogue: 0,0:18:11.45,0:18:13.74,Default,,0,0,0,,- Which part is thanks to hard work...\N- Ball!
+Dialogue: 0,0:18:13.74,0:18:16.33,Default,,0,0,0,,...and which part is thanks to talent?
+Dialogue: 0,0:18:19.37,0:18:21.62,Default,,0,0,0,,Chitose, I...
+Dialogue: 0,0:18:21.62,0:18:24.71,Default,,0,0,0,,What can we even do?
+Dialogue: 0,0:18:25.17,0:18:26.21,Default,,0,0,0,,I...
+Dialogue: 0,0:18:26.21,0:18:28.34,Default,,0,0,0,,What can we even do?
+Dialogue: 0,0:18:32.09,0:18:32.88,Default,,0,0,0,,It's so high!
+Dialogue: 0,0:18:33.30,0:18:35.59,Default,,0,0,0,,But it almost went over the fence.
+Dialogue: 0,0:18:35.59,0:18:38.10,Default,,0,0,0,,Giving up a run now would be fatal!
+Dialogue: 0,0:18:38.10,0:18:39.39,Default,,0,0,0,,You cover this.
+Dialogue: 0,0:18:39.39,0:18:40.68,Default,,0,0,0,,I'll go after the ball!
+Dialogue: 0,0:18:41.60,0:18:44.19,Default,,0,0,0,,Run! Run!
+Dialogue: 0,0:18:44.73,0:18:47.15,Default,,0,0,0,,No, we won't make it!
+Dialogue: 0,0:18:53.74,0:18:55.33,Default,,0,0,0,,We can still make it!
+Dialogue: 0,0:19:00.87,0:19:02.20,Default,,0,0,0,,Hirano!
+Dialogue: 0,0:19:15.18,0:19:16.76,Default,,0,0,0,,One more to go!
+Dialogue: 0,0:19:16.76,0:19:18.80,Default,,0,0,0,,Hold them off, even if it kills you!
+Dialogue: 0,0:19:25.06,0:19:26.13,Default,,0,0,0,,Strike!
+Dialogue: 0,0:19:26.13,0:19:27.25,Default,,0,0,0,,Batter out!
+Dialogue: 0,0:19:27.67,0:19:29.48,Default,,0,0,0,,That's enough.
+Dialogue: 0,0:19:29.48,0:19:31.39,Default,,0,0,0,,Let's start over.
+Dialogue: 0,0:19:31.39,0:19:32.19,Default,,0,0,0,,You idiot.
+Dialogue: 0,0:19:46.76,0:19:49.84,Default,,0,0,0,,Coach, you aren't wearing\Ntraining shoes for the game.
+Dialogue: 0,0:19:49.84,0:19:53.63,Default,,0,0,0,,Because I don't want to step onto\Nthe field with a practice mindset.
+Dialogue: 0,0:19:54.71,0:19:55.67,Default,,0,0,0,,Let me see.
+Dialogue: 0,0:20:05.02,0:20:06.94,Default,,0,0,0,,It doesn't look broken,
+Dialogue: 0,0:20:06.94,0:20:08.98,Default,,0,0,0,,but it's likely a fracture\Nor a torn ligament.
+Dialogue: 0,0:20:08.98,0:20:10.23,Default,,0,0,0,,You're coming out.
+Dialogue: 0,0:20:10.23,0:20:11.61,Default,,0,0,0,,Good work out there.
+Dialogue: 0,0:20:11.61,0:20:14.61,Default,,0,0,0,,No way. It's just a jammed finger.
+Dialogue: 0,0:20:14.61,0:20:17.60,Default,,0,0,0,,You might never be able\Nto play baseball again.
+Dialogue: 0,0:20:18.11,0:20:21.99,Default,,0,0,0,,My baseball career ended last summer.
+Dialogue: 0,0:20:23.83,0:20:25.12,Default,,0,0,0,,This...
+Dialogue: 0,0:20:29.21,0:20:30.53,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:20:31.19,0:20:33.00,Default,,0,0,0,,I'm truly sorry.
+Dialogue: 0,0:20:33.00,0:20:35.63,Default,,0,0,0,,Hey, give me a break.
+Dialogue: 0,0:20:36.30,0:20:38.34,Default,,0,0,0,,When I first saw you,
+Dialogue: 0,0:20:38.34,0:20:40.89,Default,,0,0,0,,I thought you were a true genius.
+Dialogue: 0,0:20:40.89,0:20:44.89,Default,,0,0,0,,That's why I wanted to raise you to be someone\Nwho wouldn't be complacent with their talent
+Dialogue: 0,0:20:44.89,0:20:47.77,Default,,0,0,0,,and could pick themselves up\Neven after facing setbacks.
+Dialogue: 0,0:20:48.31,0:20:52.77,Default,,0,0,0,,But you are more sincere\Nabout baseball than anyone else.
+Dialogue: 0,0:20:52.77,0:20:54.00,Default,,0,0,0,,Even when you face a setback,
+Dialogue: 0,0:20:54.00,0:20:57.23,Default,,0,0,0,,you're someone who works hard\Nto overcome it and stand tall again.
+Dialogue: 0,0:20:58.74,0:21:03.03,Default,,0,0,0,,I've always had this prejudice that\Ntalented people would become arrogant.
+Dialogue: 0,0:21:03.03,0:21:05.77,Default,,0,0,0,,I was blinded from the very start.
+Dialogue: 0,0:21:06.50,0:21:09.79,Default,,0,0,0,,I panicked when faced\Nwith such extraordinary talent.
+Dialogue: 0,0:21:10.19,0:21:15.59,Default,,0,0,0,,I should have just let you\Nplay baseball every day.
+Dialogue: 0,0:21:16.13,0:21:18.84,Default,,0,0,0,,But instead, I took that away from you.
+Dialogue: 0,0:21:23.22,0:21:25.75,Default,,0,0,0,,Please, lift your head.
+Dialogue: 0,0:21:30.19,0:21:32.48,Default,,0,0,0,,Someone made me realize it.
+Dialogue: 0,0:21:32.48,0:21:34.73,Default,,0,0,0,,She said I was wrong too.
+Dialogue: 0,0:21:36.65,0:21:40.74,Default,,0,0,0,,So please, let me keep playing.
+Dialogue: 0,0:21:41.11,0:21:46.24,Default,,0,0,0,,I don't want to leave something behind on\Nthis field and walk away again this summer.
+Dialogue: 0,0:21:49.88,0:21:50.92,Default,,0,0,0,,I understand.
+Dialogue: 0,0:23:37.31,0:23:39.56,Default Above,,0,0,0,,Spread That Passion.

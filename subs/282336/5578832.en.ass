@@ -1,0 +1,329 @@
+﻿[Script Info]
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+ScriptType: v4.00+
+Title: Bilibili Subtitle
+WrapStyle: 0
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,75,&H00FFFFFF,&H0000FFF1,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+Style: FLIT - Dialogue,Noto Sans,85,&H00FFFFFF,&H0000FFF1,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: 大标题,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,65,1
+Style: 小标题,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,65,1
+Style: 屏幕-7,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,7,10,10,65,1
+Style: 屏幕-8,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,8,10,10,65,1
+Style: 屏幕-9,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,2,2,9,10,10,65,1
+Style: 对白,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+Style: screen,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,96,96,65,1
+Style: 屏幕,Noto Sans,80,&H00FFFFFF,&H001A1BBC,&H00002208,&H80000000,0,0,0,0,100,100,0,0,1,0,0,7,96,96,65,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:41.81,0:00:44.56,screen,,0,0,0,,{\fad(545,0)\an5\fs100\bord0\shad0\pos(960,245)\c&H080B0D&\b1}Crowned in a Hundred Days
+Dialogue: 0,0:00:46.56,0:00:48.85,5-normal,signs,0,0,0,,{\fad(0,75)\fs100\bord0\shad0\pos(960,254)\c&HFCFBF9&\b1}102 Days
+Dialogue: 0,0:00:50.68,0:00:56.54,5-normal,signs,0,0,0,,{\fad(200,240)\fs80\bord0\shad0\c&HFCFBF9&\pos(892,226)\b1}101 Days
+Dialogue: 0,0:00:57.50,0:01:00.62,screen,,0,0,0,,{\fs60\an1\b1\pos(38.4,196.8)}Dangerous behavior. Do not imitate.
+Comment: 0,0:01:51.43,0:01:52.68,screen,,0,0,0,,{\fs50\b1\c&HF6F7F4&\frz355.6\move(382.4,630.4,388.8,915.2,903,1237)}101 Days
+Dialogue: 0,0:02:16.22,0:02:20.60,5-normal,signs,0,0,0,,{\bord3\fs75\shad0\c&H7379F0&\3c&H7252DB&\move(890,322,890,497,30,4363)\frz12.82\b1}Limited-Time
+Dialogue: 0,0:02:16.22,0:02:20.60,5-normal,signs,0,0,0,,{\bord3\fs85\shad0\c&H716BF0&\3c&H656E78&\move(990,602,990,777,30,4363)\c&H83FFFD&\frz18.64\b1}Prix-Fixe Special
+Comment: 0,0:03:30.89,0:03:39.02,screen,,0,0,0,,{\fs75\b1\c&HDEDBD3&\pos(1331.2,428.8)}101 Days
+Dialogue: 0,0:04:59.39,0:05:00.64,screen,,0,0,0,,{\fs90\an5\bord0\shad0\c&H2F0913&\move(970,344,970,365,27,1235)\b1}Closed
+Dialogue: 0,0:11:20.81,0:11:23.81,screen,,0,0,0,,{\pos(1299.2,377.6)\bord0\b1\c&HF8F8F8&\3c&H877B7A&}Days
+Dialogue: 0,0:00:52.32,0:00:53.04,对白,,0,0,0,,Good.
+Dialogue: 0,0:00:53.33,0:00:54.29,对白,,0,0,0,,Just 101 days left.
+Dialogue: 0,0:00:54.51,0:00:56.37,对白,,0,0,0,,Then Hong will be my bride.
+Dialogue: 0,0:00:56.50,0:00:57.37,对白,,0,0,0,,Wang Xiaoming!
+Dialogue: 0,0:01:01.41,0:01:02.00,对白,,0,0,0,,My dear father-in-law,
+Dialogue: 0,0:01:02.32,0:01:04.16,对白,,0,0,0,,if you practice throwing knives every day,\Nyou'll hurt me one day.
+Dialogue: 0,0:01:04.29,0:01:06.12,对白,,0,0,0,,Then you'll regret missing out on a fine son-in-law.
+Dialogue: 0,0:01:06.12,0:01:06.65,对白,,0,0,0,,That's right!
+Dialogue: 0,0:01:06.87,0:01:07.87,对白,,0,0,0,,You're exactly who I'm trying to hit!
+Dialogue: 0,0:01:08.44,0:01:09.62,对白,,0,0,0,,Quit dreaming about marrying my daughter!
+Dialogue: 0,0:01:09.87,0:01:10.40,对白,,0,0,0,,And again,
+Dialogue: 0,0:01:10.75,0:01:11.79,对白,,0,0,0,,I am not your father-in-law!
+Dialogue: 0,0:01:11.79,0:01:12.62,对白,,0,0,0,,Dad,
+Dialogue: 0,0:01:13.01,0:01:14.91,对白,,0,0,0,,you did something that dangerous\Nand still think you're in the right?
+Dialogue: 0,0:01:15.94,0:01:16.50,对白,,0,0,0,,Sweetheart,
+Dialogue: 0,0:01:16.75,0:01:19.00,对白,,0,0,0,,I'm helping this kid improve his agility stat.
+Dialogue: 0,0:01:19.12,0:01:19.60,对白,,0,0,0,,But
+Dialogue: 0,0:01:19.75,0:01:20.63,对白,,0,0,0,,if my knife hits him,
+Dialogue: 0,0:01:20.63,0:01:22.16,对白,,0,0,0,,he can only blame his slow reflexes.
+Dialogue: 0,0:01:22.20,0:01:23.34,对白,,0,0,0,,I knew it.
+Dialogue: 0,0:01:23.34,0:01:24.48,对白,,0,0,0,,You've always wanted me dead
+Dialogue: 0,0:01:24.71,0:01:26.40,对白,,0,0,0,,so that no one can stop you from chasing my mom.
+Dialogue: 0,0:01:28.40,0:01:29.00,对白,,0,0,0,,Hong,
+Dialogue: 0,0:01:29.62,0:01:31.50,对白,,0,0,0,,I swore when we were little that I'd marry you.
+Dialogue: 0,0:01:32.04,0:01:33.16,对白,,0,0,0,,Now we're both grown up.
+Dialogue: 0,0:01:33.58,0:01:34.90,对白,,0,0,0,,On the day you come of age,
+Dialogue: 0,0:01:35.00,0:01:36.00,对白,,0,0,0,,I'll keep my promise to you.
+Dialogue: 0,0:01:36.04,0:01:37.00,对白,,0,0,0,,Xiaoming's mom,
+Dialogue: 0,0:01:37.16,0:01:39.16,对白,,0,0,0,,it seems the kids really have grown up.
+Dialogue: 0,0:01:39.25,0:01:41.08,对白,,0,0,0,,Let's stop hiding it
+Dialogue: 0,0:01:41.08,0:01:43.37,对白,,0,0,0,,and start planning our wedding.
+Dialogue: 0,0:01:43.37,0:01:45.89,对白,,0,0,0,,Who said you could touch my mom?
+Dialogue: 0,0:01:45.89,0:01:47.84,对白,,0,0,0,,Who said you could go after my daughter?
+Dialogue: 0,0:01:47.84,0:01:48.80,对白,,0,0,0,,That's called devotion,
+Dialogue: 0,0:01:48.80,0:01:51.15,对白,,0,0,0,,to the girl I've loved since childhood!
+Dialogue: 0,0:01:51.15,0:01:52.70,对白,,0,0,0,,I'm devoted to your mom too!
+Dialogue: 0,0:01:53.12,0:01:53.42,对白,,0,0,0,,Fine.
+Dialogue: 0,0:01:53.42,0:01:54.36,对白,,0,0,0,,Then let's make it even.
+Dialogue: 0,0:01:54.36,0:01:55.62,对白,,0,0,0,,Every knife you've thrown at me
+Dialogue: 0,0:01:55.84,0:01:56.98,对白,,0,0,0,,is going right back to you.
+Dialogue: 0,0:01:57.12,0:01:58.37,对白,,0,0,0,,Wang Xiaoming, stop!
+Dialogue: 0,0:01:58.37,0:01:59.11,对白,,0,0,0,,Let him try.
+Dialogue: 0,0:01:59.50,0:02:01.00,对白,,0,0,0,,If he can pull out that kitchen knife,
+Dialogue: 0,0:02:01.25,0:02:02.96,对白,,0,0,0,,I'll accept him as my son-in-law.
+Dialogue: 0,0:02:07.00,0:02:08.16,对白,,0,0,0,,His agility's no good.
+Dialogue: 0,0:02:08.25,0:02:09.50,对白,,0,0,0,,And neither is his strength.
+Dialogue: 0,0:02:09.50,0:02:11.25,对白,,0,0,0,,Kid, you're still too green!
+Dialogue: 0,0:02:11.25,0:02:12.29,对白,,0,0,0,,Are you done?
+Dialogue: 0,0:02:12.80,0:02:14.09,对白,,0,0,0,,Are we opening or not?
+Dialogue: 0,0:02:14.54,0:02:16.52,对白,,0,0,0,,Customers are lined up outside.
+Dialogue: 0,0:02:16.52,0:02:17.31,对白,,0,0,0,,People are really falling
+Dialogue: 0,0:02:17.31,0:02:19.25,对白,,0,0,0,,for this kid's so-called prix-fixe special?
+Dialogue: 0,0:02:19.25,0:02:20.27,对白,,0,0,0,,What do you mean, falling for it?
+Dialogue: 0,0:02:20.62,0:02:22.26,对白,,0,0,0,,This menu is only available
+Dialogue: 0,0:02:22.29,0:02:23.00,对白,,0,0,0,,for a week,
+Dialogue: 0,0:02:23.33,0:02:24.79,对白,,0,0,0,,so of course people are rushing in.
+Dialogue: 0,0:02:24.87,0:02:25.56,对白,,0,0,0,,On top of that,
+Dialogue: 0,0:02:25.62,0:02:27.79,对白,,0,0,0,,it's tied to King Lie's second coronation anniversary,
+Dialogue: 0,0:02:27.87,0:02:30.20,对白,,0,0,0,,which sparks curiosity and makes people want to buy it.
+Dialogue: 0,0:02:30.29,0:02:31.36,对白,,0,0,0,,The three dishes on the menu
+Dialogue: 0,0:02:31.36,0:02:33.40,对白,,0,0,0,,represent three stages of King Lie's rise.
+Dialogue: 0,0:02:33.40,0:02:34.29,对白,,0,0,0,,The sour and spicy appetizer
+Dialogue: 0,0:02:34.29,0:02:36.50,对白,,0,0,0,,represents his oppressed past as a commoner.
+Dialogue: 0,0:02:36.50,0:02:37.78,对白,,0,0,0,,The intensely spicy main course
+Dialogue: 0,0:02:37.78,0:02:39.75,对白,,0,0,0,,symbolizes the fire of his uprising.
+Dialogue: 0,0:02:39.75,0:02:40.65,对白,,0,0,0,,And the final dessert
+Dialogue: 0,0:02:40.65,0:02:43.00,对白,,0,0,0,,celebrates how he overthrew the former king
+Dialogue: 0,0:02:43.00,0:02:44.85,对白,,0,0,0,,and gave us the good life we have now.
+Dialogue: 0,0:02:45.06,0:02:46.26,对白,,0,0,0,,Once we wrap it in a story,
+Dialogue: 0,0:02:46.37,0:02:47.17,对白,,0,0,0,,people's attention
+Dialogue: 0,0:02:47.25,0:02:49.62,对白,,0,0,0,,shifts from the food to the experience.
+Dialogue: 0,0:02:49.66,0:02:51.24,对白,,0,0,0,,This saves us ingredients
+Dialogue: 0,0:02:51.50,0:02:52.50,对白,,0,0,0,,and makes the customers happy.
+Dialogue: 0,0:02:52.50,0:02:53.85,对白,,0,0,0,,And when they leave, they can tell everyone
+Dialogue: 0,0:02:53.85,0:02:55.26,对白,,0,0,0,,what the three dishes mean.
+Dialogue: 0,0:02:55.26,0:02:56.80,对白,,0,0,0,,That's basically free promotion.
+Dialogue: 0,0:02:56.89,0:02:57.94,对白,,0,0,0,,Here's your meal.
+Dialogue: 0,0:02:58.16,0:02:58.81,对白,,0,0,0,,Please enjoy.
+Dialogue: 0,0:02:59.17,0:03:00.84,对白,,0,0,0,,Isn't that a triple win?
+Dialogue: 0,0:03:00.96,0:03:02.95,对白,,0,0,0,,Young as you are, you've got a good head on your shoulders.
+Dialogue: 0,0:03:03.50,0:03:05.49,对白,,0,0,0,,Is there still a table for an old regular today?
+Dialogue: 0,0:03:05.75,0:03:06.58,对白,,0,0,0,,Hello, Granny Witch.
+Dialogue: 0,0:03:07.00,0:03:08.53,对白,,0,0,0,,We keep your usual seat open every day.
+Dialogue: 0,0:03:08.79,0:03:09.89,对白,,0,0,0,,Don't call me Granny.
+Dialogue: 0,0:03:10.00,0:03:11.01,对白,,0,0,0,,You're making me sound old.
+Dialogue: 0,0:03:11.84,0:03:13.20,对白,,0,0,0,,Would you like to try our one-week-only
+Dialogue: 0,0:03:13.20,0:03:14.52,对白,,0,0,0,,King Lie second-anniversary prix fixe?
+Dialogue: 0,0:03:14.75,0:03:16.00,对白,,0,0,0,,Regulars get 5% off.
+Dialogue: 0,0:03:16.00,0:03:18.21,对白,,0,0,0,,Three dishes in one meal? I can't finish that.
+Dialogue: 0,0:03:18.50,0:03:21.64,对白,,0,0,0,,I'll just have my usual Clear Broth.
+Dialogue: 0,0:03:22.48,0:03:23.50,对白,,0,0,0,,That's strange.
+Dialogue: 0,0:03:23.79,0:03:26.12,对白,,0,0,0,,Aren't women supposed to be more prone to impulse buying?
+Dialogue: 0,0:03:26.50,0:03:27.66,对白,,0,0,0,,But when it comes to food,
+Dialogue: 0,0:03:27.75,0:03:29.59,对白,,0,0,0,,the less you spend, the better your figure.
+Dialogue: 0,0:03:31.50,0:03:33.62,对白,,0,0,0,,Maybe I should add a light version next year.
+Dialogue: 0,0:03:34.04,0:03:35.37,对白,,0,0,0,,Forget next year.
+Dialogue: 0,0:03:35.75,0:03:37.04,对白,,0,0,0,,Let's get through this year first.
+Dialogue: 0,0:03:37.91,0:03:38.87,对白,,0,0,0,,Don't push me.
+Dialogue: 0,0:03:39.50,0:03:40.50,对白,,0,0,0,,Please make way.
+Dialogue: 0,0:03:40.62,0:03:41.41,对白,,0,0,0,,Everyone, keep your distance.
+Dialogue: 0,0:03:42.04,0:03:42.66,对白,,0,0,0,,What's going on?
+Dialogue: 0,0:03:42.66,0:03:43.87,对白,,0,0,0,,Who are these people?
+Dialogue: 0,0:03:43.87,0:03:46.01,对白,,0,0,0,,We're all in line. What are you doing?
+Dialogue: 0,0:03:47.50,0:03:48.12,对白,,0,0,0,,Let go.
+Dialogue: 0,0:03:48.54,0:03:49.09,对白,,0,0,0,,Let...
+Dialogue: 0,0:03:49.16,0:03:50.09,对白,,0,0,0,,go...
+Dialogue: 0,0:03:50.62,0:03:52.93,对白,,0,0,0,,Please line up at the back.
+Dialogue: 0,0:03:53.16,0:03:55.18,对白,,0,0,0,,Our special menu runs for a whole week.
+Dialogue: 0,0:03:55.50,0:03:57.52,对白,,0,0,0,,Even if you can't get in today,
+Dialogue: 0,0:03:57.87,0:03:59.25,对白,,0,0,0,,you can come back early tomorrow.
+Dialogue: 0,0:04:00.41,0:04:01.00,对白,,0,0,0,,Sorry.
+Dialogue: 0,0:04:01.75,0:04:03.04,对白,,0,0,0,,We have to head back tonight,
+Dialogue: 0,0:04:03.37,0:04:04.75,对白,,0,0,0,,so my people got a little anxious.
+Dialogue: 0,0:04:05.04,0:04:05.92,对白,,0,0,0,,Please forgive their rudeness.
+Dialogue: 0,0:04:06.20,0:04:06.91,对白,,0,0,0,,Are you...
+Dialogue: 0,0:04:07.25,0:04:08.12,对白,,0,0,0,,King Lie?
+Dialogue: 0,0:04:09.12,0:04:10.13,对白,,0,0,0,,It really is King Lie!
+Dialogue: 0,0:04:10.13,0:04:11.92,对白,,0,0,0,,King Lie himself came to District Nine!
+Dialogue: 0,0:04:12.07,0:04:14.26,对白,,0,0,0,,What an incredible honor!
+Dialogue: 0,0:04:14.75,0:04:16.26,对白,,0,0,0,,Can I shake his hand?
+Dialogue: 0,0:04:16.26,0:04:18.50,对白,,0,0,0,,Make way! I need to say something to him!
+Dialogue: 0,0:04:18.87,0:04:20.00,对白,,0,0,0,,Your Majesty, what an honor
+Dialogue: 0,0:04:20.24,0:04:22.50,对白,,0,0,0,,to have you at our humble little restaurant.
+Dialogue: 0,0:04:22.81,0:04:24.75,对白,,0,0,0,,We just launched a new prix fixe today.
+Dialogue: 0,0:04:25.16,0:04:25.87,对白,,0,0,0,,I was passing by
+Dialogue: 0,0:04:26.60,0:04:28.37,对白,,0,0,0,,and saw this intriguing anniversary prix fixe,
+Dialogue: 0,0:04:28.61,0:04:29.75,对白,,0,0,0,,so I thought I'd come in and try it.
+Dialogue: 0,0:04:29.87,0:04:31.29,对白,,0,0,0,,- Please, come right in. - Your Majesty,
+Dialogue: 0,0:04:31.52,0:04:32.55,对白,,0,0,0,,what brings you here?
+Dialogue: 0,0:04:32.55,0:04:33.13,对白,,0,0,0,,Hello, everyone.
+Dialogue: 0,0:04:33.37,0:04:34.91,对白,,0,0,0,,I'm in District Nine on private business
+Dialogue: 0,0:04:35.29,0:04:36.25,对白,,0,0,0,,and don't want to cause a stir.
+Dialogue: 0,0:04:37.50,0:04:38.96,对白,,0,0,0,,So I'd appreciate it if everyone here
+Dialogue: 0,0:04:39.28,0:04:40.28,对白,,0,0,0,,could keep this a secret.
+Dialogue: 0,0:04:42.62,0:04:43.12,对白,,0,0,0,,Your Majesty,
+Dialogue: 0,0:04:43.12,0:04:45.75,对白,,0,0,0,,these are the three dishes in our anniversary prix fixe.
+Dialogue: 0,0:04:46.16,0:04:48.22,对白,,0,0,0,,Each dish represents a different stage
+Dialogue: 0,0:04:48.22,0:04:49.37,对白,,0,0,0,,of your illustrious history.
+Dialogue: 0,0:04:50.00,0:04:50.91,对白,,0,0,0,,Very nice.
+Dialogue: 0,0:04:51.52,0:04:52.38,对白,,0,0,0,,Stunning.
+Dialogue: 0,0:04:53.75,0:04:56.12,对白,,0,0,0,,Do you mean the dishes?
+Dialogue: 0,0:05:01.66,0:05:02.87,对白,,0,0,0,,It's finally quiet.
+Dialogue: 0,0:05:03.04,0:05:04.62,对白,,0,0,0,,Those peasants were so noisy.
+Dialogue: 0,0:05:09.25,0:05:10.12,对白,,0,0,0,,Why?
+Dialogue: 0,0:05:11.88,0:05:13.64,对白,,0,0,0,,What did we do wrong?
+Dialogue: 0,0:05:13.72,0:05:15.92,对白,,0,0,0,,Using my name for a promotion without my permission
+Dialogue: 0,0:05:15.92,0:05:17.20,对白,,0,0,0,,is a capital offense.
+Dialogue: 0,0:05:17.73,0:05:18.97,对白,,0,0,0,,But I'm feeling generous today,
+Dialogue: 0,0:05:19.44,0:05:21.16,对白,,0,0,0,,so I'll give you a chance to make amends.
+Dialogue: 0,0:05:21.42,0:05:23.40,对白,,0,0,0,,I've taken a liking to this girl named Hong.
+Dialogue: 0,0:05:23.67,0:05:25.92,对白,,0,0,0,,Hand her over, and you can live.
+Dialogue: 0,0:05:26.44,0:05:28.02,对白,,0,0,0,,Hong is our child.
+Dialogue: 0,0:05:28.40,0:05:29.29,对白,,0,0,0,,She can't go with you.
+Dialogue: 0,0:05:29.46,0:05:31.65,对白,,0,0,0,,Besides, she's not even of age.
+Dialogue: 0,0:05:31.83,0:05:32.48,对白,,0,0,0,,That's fine.
+Dialogue: 0,0:05:32.87,0:05:33.52,对白,,0,0,0,,I can wait.
+Dialogue: 0,0:05:34.16,0:05:35.54,对白,,0,0,0,,On the day she comes of age,
+Dialogue: 0,0:05:35.87,0:05:37.28,对白,,0,0,0,,I'll marry her as my queen.
+Dialogue: 0,0:05:37.28,0:05:38.29,对白,,0,0,0,,You tyrant!
+Dialogue: 0,0:05:38.37,0:05:40.25,对白,,0,0,0,,Don't you dare go near my daughter!
+Dialogue: 0,0:05:45.60,0:05:46.41,对白,,0,0,0,,You there.
+Dialogue: 0,0:05:46.75,0:05:47.87,对白,,0,0,0,,Go easy on him.
+Dialogue: 0,0:05:48.16,0:05:49.90,对白,,0,0,0,,I don't want my future queen to lose her father.
+Dialogue: 0,0:05:49.90,0:05:51.41,对白,,0,0,0,,Tyrant! Butcher!
+Dialogue: 0,0:05:51.66,0:05:53.07,对白,,0,0,0,,Even if I die, I won't let my daughter
+Dialogue: 0,0:05:53.07,0:05:55.56,对白,,0,0,0,,be trapped beside a useless ruler like you!
+Dialogue: 0,0:05:55.75,0:05:57.00,对白,,0,0,0,,Then die.
+Dialogue: 0,0:05:57.36,0:05:58.25,对白,,0,0,0,,Father-in-law!
+Dialogue: 0,0:05:58.54,0:05:59.37,对白,,0,0,0,,You brat,
+Dialogue: 0,0:05:59.50,0:06:01.32,对白,,0,0,0,,if you can't even protect Hong,
+Dialogue: 0,0:06:01.38,0:06:02.82,对白,,0,0,0,,then you have no right to call me...
+Dialogue: 0,0:06:06.46,0:06:07.04,对白,,0,0,0,,There.
+Dialogue: 0,0:06:07.41,0:06:08.62,对白,,0,0,0,,Her father finally agreed.
+Dialogue: 0,0:06:09.39,0:06:10.94,对白,,0,0,0,,Now, does anyone else object?
+Dialogue: 0,0:06:11.28,0:06:13.30,对白,,0,0,0,,I've watched her grow up in this restaurant.
+Dialogue: 0,0:06:13.62,0:06:15.37,对白,,0,0,0,,She is like my own daughter.
+Dialogue: 0,0:06:15.50,0:06:16.50,对白,,0,0,0,,If you're taking her away,
+Dialogue: 0,0:06:16.87,0:06:18.75,对白,,0,0,0,,then take my life too!
+Dialogue: 0,0:06:19.00,0:06:20.00,对白,,0,0,0,,I'll go with you.
+Dialogue: 0,0:06:20.87,0:06:21.50,对白,,0,0,0,,Hong,
+Dialogue: 0,0:06:21.91,0:06:22.62,对白,,0,0,0,,what are you doing?
+Dialogue: 0,0:06:23.41,0:06:24.59,对白,,0,0,0,,I'll go with you,
+Dialogue: 0,0:06:25.00,0:06:26.54,对白,,0,0,0,,but you have to promise to spare their lives.
+Dialogue: 0,0:06:27.00,0:06:27.81,对白,,0,0,0,,No!
+Dialogue: 0,0:06:30.17,0:06:32.66,对白,,0,0,0,,Good. You really are the kind of girl I like.
+Dialogue: 0,0:06:32.87,0:06:33.75,对白,,0,0,0,,You understand the situation.
+Dialogue: 0,0:06:33.87,0:06:34.62,对白,,0,0,0,,Hong!
+Dialogue: 0,0:06:38.62,0:06:39.04,对白,,0,0,0,,My...
+Dialogue: 0,0:06:39.91,0:06:40.62,对白,,0,0,0,,Hong...
+Dialogue: 0,0:06:44.75,0:06:45.62,对白,,0,0,0,,She can't go with him!
+Dialogue: 0,0:06:47.00,0:06:48.25,对白,,0,0,0,,Hong can't go with that monster!
+Dialogue: 0,0:06:48.50,0:06:49.00,对白,,0,0,0,,Where is she?
+Dialogue: 0,0:06:49.12,0:06:50.00,对白,,0,0,0,,Where is she now?
+Dialogue: 0,0:06:51.12,0:06:51.72,对白,,0,0,0,,Keep your voice down.
+Dialogue: 0,0:06:51.91,0:06:53.96,对白,,0,0,0,,Hong is in danger. I have to save her!
+Dialogue: 0,0:06:54.25,0:06:55.32,对白,,0,0,0,,Calm down.
+Dialogue: 0,0:06:55.50,0:06:56.37,对白,,0,0,0,,Don't wake your mom.
+Dialogue: 0,0:06:56.66,0:06:57.11,对白,,0,0,0,,Mom?
+Dialogue: 0,0:06:57.96,0:06:59.00,对白,,0,0,0,,How is she now?
+Dialogue: 0,0:07:00.37,0:07:01.87,对白,,0,0,0,,I gave her medicine. She just fell asleep.
+Dialogue: 0,0:07:02.16,0:07:03.62,对白,,0,0,0,,What happened hit her hard
+Dialogue: 0,0:07:03.87,0:07:04.62,对白,,0,0,0,,and brought on a high fever.
+Dialogue: 0,0:07:04.75,0:07:06.16,对白,,0,0,0,,She's still barely conscious.
+Dialogue: 0,0:07:07.87,0:07:08.37,对白,,0,0,0,,All right.
+Dialogue: 0,0:07:08.62,0:07:10.59,对白,,0,0,0,,Let her rest and recover.
+Dialogue: 0,0:07:10.92,0:07:12.40,对白,,0,0,0,,As for the guests slaughtered in the restaurant,
+Dialogue: 0,0:07:12.40,0:07:13.41,对白,,0,0,0,,I've taken care of them.
+Dialogue: 0,0:07:13.86,0:07:14.91,对白,,0,0,0,,Those who could be buried were buried.
+Dialogue: 0,0:07:15.22,0:07:17.08,对白,,0,0,0,,Those in pieces were cremated and scattered.
+Dialogue: 0,0:07:17.29,0:07:19.37,对白,,0,0,0,,How could King Lie be such a foolish, shameless monster?
+Dialogue: 0,0:07:19.75,0:07:21.03,对白,,0,0,0,,Were all those heroic deeds of his
+Dialogue: 0,0:07:21.48,0:07:22.51,对白,,0,0,0,,nothing but lies?
+Dialogue: 0,0:07:22.51,0:07:23.75,对白,,0,0,0,,There's an old urn here.
+Dialogue: 0,0:07:23.87,0:07:25.81,对白,,0,0,0,,Open it, and you'll understand what happened.
+Dialogue: 0,0:07:26.87,0:07:28.60,对白,,0,0,0,,What is this? The phlegm you stored away?
+Dialogue: 0,0:07:29.04,0:07:29.80,对白,,0,0,0,,Gross.
+Dialogue: 0,0:07:35.91,0:07:37.62,对白,,0,0,0,,Why does your phlegm have a face?
+Dialogue: 0,0:07:37.91,0:07:40.08,对白,,0,0,0,,Granny Witch, is this some kind of magic?
+Dialogue: 0,0:07:40.54,0:07:42.75,对白,,0,0,0,,The one in this old urn is the real King Lie.
+Dialogue: 0,0:07:42.79,0:07:43.99,对白,,0,0,0,,The one you saw today
+Dialogue: 0,0:07:43.99,0:07:46.40,对白,,0,0,0,,is the man who murdered King Lie and took over his body.
+Dialogue: 0,0:07:46.54,0:07:47.35,对白,,0,0,0,,What?
+Dialogue: 0,0:07:47.91,0:07:49.37,对白,,0,0,0,,So what's inside is...
+Dialogue: 0,0:07:49.37,0:07:51.20,对白,,0,0,0,,That's right. It's King Lie's soul.
+Dialogue: 0,0:07:51.36,0:07:52.80,对白,,0,0,0,,A few days ago, while I was gathering
+Dialogue: 0,0:07:52.80,0:07:54.24,对白,,0,0,0,,medicinal herbs in the forest,
+Dialogue: 0,0:07:54.37,0:07:56.00,对白,,0,0,0,,I found his soul wandering outside.
+Dialogue: 0,0:07:56.15,0:07:57.28,对白,,0,0,0,,Judging by its condition,
+Dialogue: 0,0:07:57.41,0:07:59.16,对白,,0,0,0,,it couldn't have been separated from his body for long.
+Dialogue: 0,0:08:02.00,0:08:03.37,对白,,0,0,0,,No wonder that false King Lie
+Dialogue: 0,0:08:03.41,0:08:04.79,对白,,0,0,0,,said he had private business here.
+Dialogue: 0,0:08:05.04,0:08:06.62,对白,,0,0,0,,He was trying to find and destroy it.
+Dialogue: 0,0:08:07.50,0:08:08.83,对白,,0,0,0,,King Lie must have kept his soul
+Dialogue: 0,0:08:08.96,0:08:10.36,对白,,0,0,0,,thanks to someone's spell.
+Dialogue: 0,0:08:10.62,0:08:13.12,对白,,0,0,0,,But a soul can only remain for 100 days at most.
+Dialogue: 0,0:08:13.12,0:08:14.83,对白,,0,0,0,,So before then, we have to...
+Dialogue: 0,0:08:19.41,0:08:20.41,对白,,0,0,0,,Granny Witch...
+Dialogue: 0,0:08:20.41,0:08:22.14,对白,,0,0,0,,We searched everywhere
+Dialogue: 0,0:08:22.25,0:08:23.92,对白,,0,0,0,,and found it right under our noses.
+Dialogue: 0,0:08:24.08,0:08:25.92,对白,,0,0,0,,When I saw her at the restaurant, I knew
+Dialogue: 0,0:08:25.92,0:08:27.03,对白,,0,0,0,,there was something off about her.
+Dialogue: 0,0:08:27.16,0:08:29.12,对白,,0,0,0,,So she really was hiding what King Lie lost.
+Dialogue: 0,0:08:31.54,0:08:32.32,对白,,0,0,0,,You shameless lackey.
+Dialogue: 0,0:08:32.54,0:08:33.93,对白,,0,0,0,,Why didn't you follow your master home?
+Dialogue: 0,0:08:33.98,0:08:35.62,对白,,0,0,0,,I would love to enter the Royal City too.
+Dialogue: 0,0:08:35.62,0:08:36.46,对白,,0,0,0,,But right now,
+Dialogue: 0,0:08:36.56,0:08:38.54,对白,,0,0,0,,I haven't even earned the chance to be King Lie's lackey.
+Dialogue: 0,0:08:39.14,0:08:40.57,对白,,0,0,0,,Thanks to you,
+Dialogue: 0,0:08:40.77,0:08:42.37,对白,,0,0,0,,I finally have a chance to prove myself.
+Dialogue: 0,0:08:43.25,0:08:44.04,对白,,0,0,0,,Swallow me!
+Dialogue: 0,0:08:44.37,0:08:45.75,对白,,0,0,0,,Let me live inside your body!
+Dialogue: 0,0:08:46.16,0:08:47.87,对白,,0,0,0,,Wouldn't that mean you'd take me over?
+Dialogue: 0,0:08:48.00,0:08:49.52,对白,,0,0,0,,Stop talking. Hurry!
+Dialogue: 0,0:08:49.91,0:08:50.91,对白,,0,0,0,,If she kills you,
+Dialogue: 0,0:08:51.00,0:08:52.75,对白,,0,0,0,,then both this country and I are finished!
+Dialogue: 0,0:08:53.41,0:08:55.00,对白,,0,0,0,,Hand over that thing in your hand,
+Dialogue: 0,0:08:55.33,0:08:56.40,对白,,0,0,0,,and I'll spare your life.
+Dialogue: 0,0:08:57.50,0:08:59.46,对白,,0,0,0,,Don't listen to her. Hurry!
+Dialogue: 0,0:09:00.59,0:09:01.46,对白,,0,0,0,,I'm dead either way.
+Dialogue: 0,0:09:01.63,0:09:02.74,对白,,0,0,0,,I'll fight you to the end!
+Dialogue: 0,0:09:03.62,0:09:04.17,对白,,0,0,0,,Don't!
+Dialogue: 0,0:09:11.79,0:09:14.62,对白,,0,0,0,,I never knew a soul could be this filling.
+Dialogue: 0,0:09:15.02,0:09:17.01,对白,,0,0,0,,Then I'll get some exercise after my meal
+Dialogue: 0,0:09:17.17,0:09:18.50,对白,,0,0,0,,to help digest it.
+Dialogue: 0,0:10:06.45,0:10:08.13,对白,,0,0,0,,Didn't you step on my father-in-law's head
+Dialogue: 0,0:10:08.13,0:10:09.48,对白,,0,0,0,,like this too?
+Dialogue: 0,0:10:09.48,0:10:10.40,对白,,0,0,0,,I'm sorry.
+Dialogue: 0,0:10:10.56,0:10:11.37,对白,,0,0,0,,Please spare me!
+Dialogue: 0,0:10:11.54,0:10:12.96,对白,,0,0,0,,I was only assigned by my superior
+Dialogue: 0,0:10:12.96,0:10:15.00,对白,,0,0,0,,to be King Lie's guide on his outing.
+Dialogue: 0,0:10:15.16,0:10:17.37,对白,,0,0,0,,I was just following his orders...
+Dialogue: 0,0:10:29.21,0:10:30.72,对白,,0,0,0,,I never expected someone so young
+Dialogue: 0,0:10:31.03,0:10:32.57,对白,,0,0,0,,to be so decisive in killing.
+Dialogue: 0,0:10:33.16,0:10:33.74,对白,,0,0,0,,Father-in-law,
+Dialogue: 0,0:10:34.62,0:10:36.29,对白,,0,0,0,,I've avenged you.
+Dialogue: 0,0:10:37.25,0:10:38.62,对白,,0,0,0,,I'm not your father-in-law!
+Dialogue: 0,0:10:40.88,0:10:42.75,对白,,0,0,0,,What does the number on your blackboard mean?
+Dialogue: 0,0:10:43.66,0:10:45.16,对白,,0,0,0,,It's the countdown to Hong's coming of age.
+Dialogue: 0,0:10:46.04,0:10:46.66,对白,,0,0,0,,Hong?
+Dialogue: 0,0:10:46.75,0:10:48.12,对白,,0,0,0,,I've loved her since we were kids.
+Dialogue: 0,0:10:48.25,0:10:48.87,对白,,0,0,0,,I promised
+Dialogue: 0,0:10:49.19,0:10:50.68,对白,,0,0,0,,I'd marry her on the day she came of age.
+Dialogue: 0,0:10:55.69,0:10:57.54,对白,,0,0,0,,There are only 100 days to go.
+Dialogue: 0,0:10:57.66,0:11:00.25,对白,,0,0,0,,I have to save her from that vile monster.
+Dialogue: 0,0:11:00.50,0:11:01.54,对白,,0,0,0,,In 100 days,
+Dialogue: 0,0:11:01.71,0:11:03.29,对白,,0,0,0,,my soul will vanish completely too.
+Dialogue: 0,0:11:03.91,0:11:04.87,对白,,0,0,0,,Before that,
+Dialogue: 0,0:11:05.25,0:11:06.50,对白,,0,0,0,,I must reclaim my throne.
+Dialogue: 0,0:11:07.21,0:11:09.28,对白,,0,0,0,,You help me get back the woman I love in 100 days.
+Dialogue: 0,0:11:09.66,0:11:12.00,对白,,0,0,0,,And you help me win back my kingdom in 100 days.
+Dialogue: 0,0:11:12.40,0:11:14.72,对白,,0,0,0,,Pinky promise.
+Dialogue: 0,0:11:14.72,0:11:15.80,对白,,0,0,0,,No backing out for 100 days!

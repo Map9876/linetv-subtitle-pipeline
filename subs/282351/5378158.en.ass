@@ -1,0 +1,484 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:13.11,0:02:17.61,4-normal,,0,0,0,,{\pos(114,895)\fs70\b1\bord3\shad3\c&HFFFFFF&\3c&H146E96&\4c&H185263&\fad(479,479)}Episode 2: Getting Along with the Party, Mixing All Ingredients for a Rice Dish
+Dialogue: 0,0:06:32.07,0:06:35.49,4-normal,,0,0,0,,{\fs75\bord3\b1\3c&HF4FFFF&\c&H52595E&\move(2220,468,-1050,468,30,3408)}Soy Sauce
+Dialogue: 0,0:09:32.13,0:09:37.64,4-normal,,0,0,0,,{\fs70\bord3\b1\3c&HB79AAD&\c&HF6F6F6&\pos(139.333,88)}Special Skill: Camper Van, {\c&HF6F6F6&\3c&H9B757B&\fs80}Vehicle Settings
+Dialogue: 0,0:09:32.13,0:09:32.96,5-normal,,0,0,0,,{\fs80\bord3\b1\3c&HA18678&\c&HF6F4F6&\move(421.2,674.4,326,674.4,25,817)}Permission
+Dialogue: 0,0:09:32.96,0:09:35.25,5-normal,,0,0,0,,{\fs80\bord3\b1\3c&H5529A5&\c&HF6F4F6&\move(326,674.4,50,674.4,29,2281)}Permission
+Dialogue: 0,0:09:32.13,0:09:33.71,5-normal,,0,0,0,,{\fs80\bord3\b1\3c&HA18678&\c&HF6F4F6&\move(1098.667,697.333,912,697.333,25,1568)}Permission
+Dialogue: 0,0:09:33.71,0:09:37.65,5-normal,,0,0,0,,{\fs80\bord3\b1\3c&H5529A5&\c&HF6F4F6&\move(907,697.333,437,697.333,30,3909)}Permission
+Dialogue: 0,0:09:33.63,0:09:37.64,5-normal,,0,0,0,,{\fs80\bord3\b1\3c&H7A40A2&\c&HF6F4F6&\move(2085.4,732.533,1595.4,732.533,26,3989)}Permission
+Dialogue: 0,0:16:50.73,0:16:58.41,5-normal,,0,0,0,,{\fs65\bord3\b1\c&HF4EAE1&\3c&H995337&\move(1150,108,1185.6,23.2,2574,7662)}Status
+Dialogue: 0,0:16:50.73,0:16:58.41,5-normal,,0,0,0,,{\fs65\bord3\b1\c&HF4EAE1&\3c&HA26851&\move(1350,103,1430.6,18.2,2574,7662)}Equipment
+Dialogue: 0,0:16:50.73,0:16:58.41,5-normal,,0,0,0,,{\fs65\bord3\b1\c&HF4EAE1&\3c&HA26851&\move(1553,108,1676.6,23.2,2574,7662)}Items
+Dialogue: 0,0:16:50.73,0:16:58.41,4-normal,,0,0,0,,{\fs70\bord3\b1\c&HF5F6FA&\3c&H5E606F&\move(1376.857,244,1463.524,180,2574,7662)}Job: Foreigner,\NTraveler
+Dialogue: 0,0:16:50.73,0:16:58.41,6-normal,,0,0,0,,{\fs70\bord3\b1\c&HF5F6FA&\3c&H6E7D96&\move(902.667,800.666,892.667,850.666,2574,7662)}Skill: Survival Strategy\NSpecial Skill: Camper Van
+Dialogue: 0,0:18:55.40,0:18:56.86,5-normal,,0,0,0,,{\fs80\bord3\fad(150,360)\b1\c&H151622&\3c&HDCE3F2&\pos(771.333,314.667)}Growl
+Dialogue: 0,0:19:34.31,0:19:36.15,5-normal,,0,0,0,,{\fs70\fad(300,0)\bord3\b1\c&HFFFFFF&\3c&H6344DF&\pos(682,778)}Menu
+Dialogue: 0,0:19:34.31,0:19:36.15,5-normal,,0,0,0,,{\fs70\fad(300,0)\bord3\b1\c&HFFFFFF&\3c&H6344DF&\pos(962,922.8)}Cook / Start
+Dialogue: 0,0:19:34.31,0:19:36.15,5-normal,,0,0,0,,{\fs65\fad(300,0)\bord3\b1\c&HFFFFFF&\3c&H6344DF&\pos(1242,776)}HR / MIN
+Dialogue: 0,0:19:34.31,0:19:36.15,5-normal,,0,0,0,,{\fs65\fad(300,0)\bord3\b1\c&HFFFFFF&\3c&H6344DF&\pos(1207.6,919.2)}Timer
+Dialogue: 0,0:19:34.31,0:19:36.15,5-normal,,0,0,0,,{\fs65\fad(300,0)\bord3\b1\c&HFFFFFF&\3c&H6344DF&\pos(602,896)}Keep Warm / Cancel
+Dialogue: 0,0:19:49.20,0:19:51.33,5-normal,,0,0,0,,{\fs70\bord3\b1\c&H68757E&\3c&HDCF3F9&\frz319.9\pos(1701.333,757.333)}Soy Sauce
+Dialogue: 0,0:19:49.83,0:19:51.33,5-normal,,0,0,0,,{\fs75\bord3\b1\c&H233B41&\3c&HF2FFFF&\frz337.7\pos(1612.667,280)}Cooking Sake
+Dialogue: 0,0:19:50.46,0:19:51.33,5-normal,,0,0,0,,{\fs65\bord3\b1\c&H5E59BB&\3c&HEFF7FA&\frz21.74\pos(300.333,600.111)}Mirin
+Dialogue: 0,0:23:35.01,0:23:40.02,5-normal,,0,0,0,,{\pos(960,425)\fs65\b1\bord3\c&H748CEE&\3c&HFFFFFF&}Episode 3
+Dialogue: 0,0:23:35.01,0:23:40.02,5-normal,,0,0,0,,{\pos(960,630)\fs70\b1\bord3\c&H748CEE&\3c&HFFFFFF&}Battle at the Seaside! Seafood BBQ
+Dialogue: 0,0:00:09.83,0:00:11.34,dialogue,,0,0,0,,Oh, Ville.
+Dialogue: 0,0:00:11.34,0:00:14.27,dialogue,,0,0,0,,Why did you come back days early?
+Dialogue: 0,0:00:14.27,0:00:16.56,dialogue,,0,0,0,,You're already back?
+Dialogue: 0,0:00:16.56,0:00:18.54,dialogue,,0,0,0,,I was just thinking of kicking Senon out,
+Dialogue: 0,0:00:18.55,0:00:21.38,dialogue,,0,0,0,,so I could have\Nsome quality time with Aria.
+Dialogue: 0,0:00:21.38,0:00:24.32,dialogue,,0,0,0,,You must have come back\Nbecause you were hungry.
+Dialogue: 0,0:00:24.32,0:00:25.59,dialogue,,0,0,0,,That's something you would do, Ville.
+Dialogue: 0,0:00:25.90,0:00:29.71,dialogue,,0,0,0,,Anyway, let's finish this one first.
+Dialogue: 0,0:00:29.71,0:00:31.97,dialogue,,0,0,0,,Glutton's Table, move out!
+Dialogue: 0,0:00:35.25,0:00:36.57,dialogue,,0,0,0,,So this is another world.
+Dialogue: 0,0:00:36.57,0:00:38.43,dialogue,,0,0,0,,So this is a team battle.
+Dialogue: 0,0:00:40.14,0:00:42.44,dialogue,,0,0,0,,Go, Mr. Ville!
+Dialogue: 0,0:02:16.27,0:02:17.70,dialogue,,0,0,0,,{\an8}It's not gonna work.
+Dialogue: 0,0:02:21.73,0:02:23.64,dialogue,,0,0,0,,You're challenging me to a magic duel?
+Dialogue: 0,0:02:23.64,0:02:27.33,dialogue,,0,0,0,,You'd have better luck\Nbanging flints together.
+Dialogue: 0,0:02:28.75,0:02:30.07,dialogue,,0,0,0,,Thread Bind.
+Dialogue: 0,0:02:31.77,0:02:33.36,dialogue,,0,0,0,,Aria.
+Dialogue: 0,0:02:33.36,0:02:35.48,dialogue,,0,0,0,,Ed, you let your guard down.
+Dialogue: 0,0:02:35.48,0:02:37.29,dialogue,,0,0,0,,My wife is amazing!
+Dialogue: 0,0:02:37.29,0:02:40.55,dialogue,,0,0,0,,How many times are you going to make me\Nfall in love with you all over again?
+Dialogue: 0,0:02:40.55,0:02:44.00,dialogue,,0,0,0,,Did you deliberately\Nlet Aria come to your rescue?
+Dialogue: 0,0:02:44.26,0:02:45.05,dialogue,,0,0,0,,But,
+Dialogue: 0,0:02:45.05,0:02:46.98,dialogue,,0,0,0,,against an opponent of this level,\NI guess I can slack off a little.
+Dialogue: 0,0:02:47.51,0:02:49.50,dialogue,,0,0,0,,Ville, I'll leave the finishing to you.
+Dialogue: 0,0:02:49.50,0:02:50.50,dialogue,,0,0,0,,Got it.
+Dialogue: 0,0:02:58.82,0:03:00.95,dialogue,,0,0,0,,That wasn't challenging at all.
+Dialogue: 0,0:03:00.95,0:03:02.36,dialogue,,0,0,0,,Indeed.
+Dialogue: 0,0:03:02.36,0:03:05.84,dialogue,,0,0,0,,It couldn't even scratch Ed's ice wall.
+Dialogue: 0,0:03:05.84,0:03:09.04,dialogue,,0,0,0,,Even my support isn't needed.
+Dialogue: 0,0:03:09.05,0:03:10.49,dialogue,,0,0,0,,Senon!
+Dialogue: 0,0:03:10.49,0:03:13.72,dialogue,,0,0,0,,Look, Aria's beautiful skin\Nhas been wounded.
+Dialogue: 0,0:03:13.72,0:03:16.07,dialogue,,0,0,0,,Heal her, don't let it leave a scar.
+Dialogue: 0,0:03:16.07,0:03:17.05,dialogue,,0,0,0,,Please.
+Dialogue: 0,0:03:17.05,0:03:18.91,dialogue,,0,0,0,,It's just a scratch I got
+Dialogue: 0,0:03:18.91,0:03:20.65,dialogue,,0,0,0,,while running in the forest.
+Dialogue: 0,0:03:20.65,0:03:22.22,dialogue,,0,0,0,,Ed, you're being way too dramatic.
+Dialogue: 0,0:03:22.22,0:03:24.90,dialogue,,0,0,0,,What if it leaves a scar?
+Dialogue: 0,0:03:24.90,0:03:27.50,dialogue,,0,0,0,,No, whether it leaves a scar or not,
+Dialogue: 0,0:03:27.50,0:03:30.02,dialogue,,0,0,0,,my love for you will never change.
+Dialogue: 0,0:03:31.45,0:03:32.69,dialogue,,0,0,0,,Cure-Up.
+Dialogue: 0,0:03:36.95,0:03:39.83,dialogue,,0,0,0,,This is great, Aria.
+Dialogue: 0,0:03:39.83,0:03:42.93,dialogue,,0,0,0,,So, why are you guys here?
+Dialogue: 0,0:03:42.94,0:03:45.95,dialogue,,0,0,0,,Isn't this a hunting ground\Nfor rookie adventurers?
+Dialogue: 0,0:03:45.96,0:03:48.56,dialogue,,0,0,0,,We had some free time,
+Dialogue: 0,0:03:48.56,0:03:49.74,dialogue,,0,0,0,,so we decided to take a walk,
+Dialogue: 0,0:03:49.74,0:03:52.04,dialogue,,0,0,0,,and gather some simple materials\Nwhile we were at it.
+Dialogue: 0,0:03:52.56,0:03:57.76,dialogue,,0,0,0,,Then we ran into a party\Nthat was attacked by that Fire Bear.
+Dialogue: 0,0:03:58.16,0:04:00.15,dialogue,,0,0,0,,They all looked like novices,
+Dialogue: 0,0:04:00.15,0:04:02.93,dialogue,,0,0,0,,so we stepped in to help\Nand let them leave first.
+Dialogue: 0,0:04:02.93,0:04:04.88,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:04:04.88,0:04:07.24,dialogue,,0,0,0,,But this is a serious problem.
+Dialogue: 0,0:04:07.24,0:04:09.62,dialogue,,0,0,0,,Although it was a weaker one,
+Dialogue: 0,0:04:09.63,0:04:13.18,dialogue,,0,0,0,,a Fire Bear showing up in an area\Nfor novice adventurers is concerning.
+Dialogue: 0,0:04:13.18,0:04:16.21,dialogue,,0,0,0,,We should report this to the guild.
+Dialogue: 0,0:04:16.21,0:04:19.23,dialogue,,0,0,0,,By the way, why are you here too, Ville?
+Dialogue: 0,0:04:19.23,0:04:22.04,dialogue,,0,0,0,,Weren't you on an expedition to Lake Real?
+Dialogue: 0,0:04:22.05,0:04:25.58,dialogue,,0,0,0,,Right… I have something to report.
+Dialogue: 0,0:04:26.29,0:04:27.87,dialogue,,0,0,0,,Hey, Rin.
+Dialogue: 0,0:04:28.65,0:04:31.07,dialogue,,0,0,0,,It's safe now. You can come out.
+Dialogue: 0,0:04:31.07,0:04:32.17,dialogue,,0,0,0,,Okay.
+Dialogue: 0,0:04:34.23,0:04:36.59,dialogue,,0,0,0,,That was amazing, Mr. Ville.
+Dialogue: 0,0:04:36.60,0:04:39.94,dialogue,,0,0,0,,That was the first time\NI've ever seen a real battle.
+Dialogue: 0,0:04:39.94,0:04:41.92,dialogue,,0,0,0,,When that Fire Bear used magic,
+Dialogue: 0,0:04:41.92,0:04:43.23,dialogue,,0,0,0,,I was really shocked.
+Dialogue: 0,0:04:43.23,0:04:46.16,dialogue,,0,0,0,,But you defeated it in a single blow.
+Dialogue: 0,0:04:46.16,0:04:47.72,dialogue,,0,0,0,,It was so exciting to watch.
+Dialogue: 0,0:04:47.72,0:04:50.13,dialogue,,0,0,0,,Of course, Mr. Ed,\Nyou and others were also amazing.
+Dialogue: 0,0:04:50.13,0:04:51.14,dialogue,,0,0,0,,And also,
+Dialogue: 0,0:04:51.14,0:04:53.52,dialogue,,0,0,0,,you're even more dazzling up close.
+Dialogue: 0,0:04:53.52,0:04:54.95,dialogue,,0,0,0,,Whether male, female, human, or elf,
+Dialogue: 0,0:04:54.95,0:04:56.59,dialogue,,0,0,0,,you all look ridiculously great.
+Dialogue: 0,0:04:56.59,0:04:57.59,dialogue,,0,0,0,,Is this really another world?
+Dialogue: 0,0:04:57.60,0:04:59.49,dialogue,,0,0,0,,It really is!
+Dialogue: 0,0:05:00.30,0:05:03.30,dialogue,,0,0,0,,Hey, Ville, is this girl\Nan acquaintance of yours?
+Dialogue: 0,0:05:03.30,0:05:06.03,dialogue,,0,0,0,,Where did she pop out from?
+Dialogue: 0,0:05:07.09,0:05:08.63,dialogue,,0,0,0,,Her name is Rin.
+Dialogue: 0,0:05:08.63,0:05:10.52,dialogue,,0,0,0,,She's the one you've all been wanting…
+Dialogue: 0,0:05:10.52,0:05:12.50,dialogue,,0,0,0,,A porter who's good at cooking.
+Dialogue: 0,0:05:15.06,0:05:17.67,dialogue,,0,0,0,,Can you really cook?
+Dialogue: 0,0:05:17.67,0:05:18.93,dialogue,,0,0,0,,Y… yes.
+Dialogue: 0,0:05:18.93,0:05:20.80,dialogue,,0,0,0,,I'd say I'm passable at it.
+Dialogue: 0,0:05:22.00,0:05:24.30,dialogue,,0,0,0,,This beautiful lady has such soft hands.
+Dialogue: 0,0:05:24.30,0:05:26.69,dialogue,,0,0,0,,Her eyes and face are super pretty.
+Dialogue: 0,0:05:26.69,0:05:29.18,dialogue,,0,0,0,,I've always been waiting for you.
+Dialogue: 0,0:05:29.56,0:05:32.52,dialogue,,0,0,0,,Hey… can you grill meat? And fish too?
+Dialogue: 0,0:05:32.52,0:05:35.03,dialogue,,0,0,0,,I… I can do both.
+Dialogue: 0,0:05:35.03,0:05:38.48,dialogue,,0,0,0,,Besides grilling, I also know a bit\Nabout other cooking methods.
+Dialogue: 0,0:05:38.48,0:05:40.94,dialogue,,0,0,0,,This is a miracle, God.
+Dialogue: 0,0:05:42.05,0:05:43.46,dialogue,,0,0,0,,Uh, sorry.
+Dialogue: 0,0:05:43.47,0:05:45.50,dialogue,,0,0,0,,But now you understand\Nwhat I meant, right?
+Dialogue: 0,0:05:45.50,0:05:48.19,dialogue,,0,0,0,,I wasn't joking.
+Dialogue: 0,0:05:48.19,0:05:50.91,dialogue,,0,0,0,,Yes, now I truly understand.
+Dialogue: 0,0:05:51.39,0:05:55.14,dialogue,,0,0,0,,Um, how about I make something then?
+Dialogue: 0,0:05:55.14,0:05:59.71,dialogue,,0,0,0,,You should evaluate\Nmy cooking level first.
+Dialogue: 0,0:05:59.71,0:06:01.26,dialogue,,0,0,0,,What should I make?
+Dialogue: 0,0:06:02.18,0:06:04.95,dialogue,,0,0,0,,Oh, right, there's some meat\NMr. Ville gave me.
+Dialogue: 0,0:06:04.95,0:06:06.55,dialogue,,0,0,0,,- Meat.\N- Meat.
+Dialogue: 0,0:06:08.51,0:06:10.47,dialogue,,0,0,0,,Wait, why are you excited too, Mr. Ville?
+Dialogue: 0,0:06:12.66,0:06:14.35,dialogue,,0,0,0,,Ta-da!
+Dialogue: 0,0:06:15.48,0:06:18.15,dialogue,,0,0,0,,Fresh Phantom Bird meat.
+Dialogue: 0,0:06:18.81,0:06:22.95,dialogue,,0,0,0,,I was panicked\Nand didn't notice back then.
+Dialogue: 0,0:06:23.42,0:06:25.05,dialogue,,0,0,0,,But now that I look closely,
+Dialogue: 0,0:06:25.05,0:06:27.18,dialogue,,0,0,0,,it is just as Survival Strategy states.
+Dialogue: 0,0:06:27.18,0:06:29.68,dialogue,,0,0,0,,It looks delicious.
+Dialogue: 0,0:06:29.69,0:06:32.57,dialogue,,0,0,0,,I can simply make some skewers.
+Dialogue: 0,0:06:32.57,0:06:33.90,dialogue,,0,0,0,,Season it with soy sauce
+Dialogue: 0,0:06:33.90,0:06:36.08,dialogue,,0,0,0,,sugar, cumin, and coriander seeds,
+Dialogue: 0,0:06:36.55,0:06:39.50,dialogue,,0,0,0,,and make it into\Na sweet and salty teriyaki flavor.
+Dialogue: 0,0:06:42.06,0:06:43.63,dialogue,,0,0,0,,First, cut it into small pieces.
+Dialogue: 0,0:06:43.63,0:06:46.92,dialogue,,0,0,0,,Then, skewer\Nthe marinated Phantom Bird meat
+Dialogue: 0,0:06:46.92,0:06:50.77,dialogue,,0,0,0,,piece by piece.
+Dialogue: 0,0:06:50.77,0:06:53.39,dialogue,,0,0,0,,It'll be ready in no time.\NJust wait a bit.
+Dialogue: 0,0:06:55.29,0:06:58.80,dialogue,,0,0,0,,You've been going back to the van\Nto prepare the food, right?
+Dialogue: 0,0:06:58.80,0:07:00.03,dialogue,,0,0,0,,In their eyes,
+Dialogue: 0,0:07:00.03,0:07:03.71,dialogue,,0,0,0,,you vanished into thin air,
+Dialogue: 0,0:07:03.71,0:07:06.44,dialogue,,0,0,0,,and then reappeared with a bunch of stuff,
+Dialogue: 0,0:07:06.44,0:07:08.71,dialogue,,0,0,0,,only to vanish again shortly after.
+Dialogue: 0,0:07:08.71,0:07:10.83,dialogue,,0,0,0,,That's why they reacted that way.
+Dialogue: 0,0:07:12.04,0:07:13.87,dialogue,,0,0,0,,I forgot about that.
+Dialogue: 0,0:07:13.87,0:07:19.28,dialogue,,0,0,0,,Should I add Mr. Ed and others\Nto the vehicle settings too?
+Dialogue: 0,0:07:19.28,0:07:22.45,dialogue,,0,0,0,,No, let's leave it like this for now.
+Dialogue: 0,0:07:22.45,0:07:24.63,dialogue,,0,0,0,,It seems more fun this way.
+Dialogue: 0,0:07:25.88,0:07:28.39,dialogue,,0,0,0,,Mr. Ville is surprisingly mischievous.
+Dialogue: 0,0:07:29.21,0:07:31.64,dialogue,,0,0,0,,Alright, I'm going to grill them now.
+Dialogue: 0,0:07:40.16,0:07:42.25,dialogue,,0,0,0,,This aroma of seared soy sauce.
+Dialogue: 0,0:07:42.25,0:07:44.83,dialogue,,0,0,0,,A Japanese would find this irresistible.
+Dialogue: 0,0:07:44.83,0:07:48.76,dialogue,,0,0,0,,I hope people in another world\Nwill like it as well.
+Dialogue: 0,0:07:48.76,0:07:51.67,dialogue,,0,0,0,,Wow, it smells so good.
+Dialogue: 0,0:07:51.67,0:07:55.36,dialogue,,0,0,0,,Cooking… this is real cooking.
+Dialogue: 0,0:07:55.36,0:07:58.71,dialogue,,0,0,0,,These seamless skills are just amazing.
+Dialogue: 0,0:07:58.71,0:08:00.92,dialogue,,0,0,0,,I want to eat the meat…
+Dialogue: 0,0:08:01.42,0:08:04.19,dialogue,,0,0,0,,I… I just grilled it simply.
+Dialogue: 0,0:08:04.19,0:08:06.95,dialogue,,0,0,0,,Um, try some, if you don't mind.
+Dialogue: 0,0:08:06.96,0:08:08.46,dialogue,,0,0,0,,- Thanks for the food.\N- Thanks for the food.
+Dialogue: 0,0:08:11.29,0:08:14.96,dialogue,,0,0,0,,It's so good. This is super delicious.
+Dialogue: 0,0:08:14.96,0:08:18.23,dialogue,,0,0,0,,You made something so delicious\Nin just a few minutes?
+Dialogue: 0,0:08:18.23,0:08:20.32,dialogue,,0,0,0,,It's dripping with juice.
+Dialogue: 0,0:08:20.32,0:08:22.86,dialogue,,0,0,0,,Usually, we overcook it\Nand it gets all dried out.
+Dialogue: 0,0:08:22.87,0:08:26.53,dialogue,,0,0,0,,This sweet and salty flavor is so novel.
+Dialogue: 0,0:08:28.09,0:08:30.27,dialogue,,0,0,0,,I didn't expect them to love it so much.
+Dialogue: 0,0:08:30.27,0:08:33.20,dialogue,,0,0,0,,So that elf loves to eat meat.
+Dialogue: 0,0:08:33.59,0:08:37.32,dialogue,,0,0,0,,I'll keep grilling,\Nso eat as much as you want.
+Dialogue: 0,0:08:37.88,0:08:39.41,dialogue,,0,0,0,,- Okay.\N- Alright!
+Dialogue: 0,0:08:40.63,0:08:43.84,dialogue,,0,0,0,,Um, is everyone satisfied with the meal?
+Dialogue: 0,0:08:46.64,0:08:47.80,dialogue,,0,0,0,,I like you.
+Dialogue: 0,0:08:49.39,0:08:51.35,dialogue,,0,0,0,,A hug from the beautiful lady.
+Dialogue: 0,0:08:51.35,0:08:52.07,dialogue,,0,0,0,,She smells so nice.
+Dialogue: 0,0:08:52.07,0:08:54.19,dialogue,,0,0,0,,Her chest is ridiculously large,\Nand she's so soft all over.
+Dialogue: 0,0:08:54.19,0:08:56.26,dialogue,,0,0,0,,I can't take it anymore.
+Dialogue: 0,0:08:57.47,0:08:59.71,dialogue,,0,0,0,,It was really tasty.
+Dialogue: 0,0:08:59.71,0:09:01.87,dialogue,,0,0,0,,I'm so looking forward\Nto every meal from now on.
+Dialogue: 0,0:09:01.87,0:09:03.15,dialogue,,0,0,0,,I can't live without you anymore.
+Dialogue: 0,0:09:03.15,0:09:04.61,dialogue,,0,0,0,,Th… thank you.
+Dialogue: 0,0:09:06.08,0:09:08.27,dialogue,,0,0,0,,My Aria actually…
+Dialogue: 0,0:09:08.27,0:09:10.52,dialogue,,0,0,0,,But, as frustrating as it is,\Nyour cooking is truly delicious.
+Dialogue: 0,0:09:10.53,0:09:12.61,dialogue,,0,0,0,,We'll be counting on you from now on, Rin.
+Dialogue: 0,0:09:12.62,0:09:16.33,dialogue,,0,0,0,,That grilled meat just now\Nwas simply divine.
+Dialogue: 0,0:09:16.79,0:09:18.89,dialogue,,0,0,0,,Please continue to surprise me, Rin.
+Dialogue: 0,0:09:18.89,0:09:20.10,dialogue,,0,0,0,,O… okay.
+Dialogue: 0,0:09:20.10,0:09:22.45,dialogue,,0,0,0,,I'll definitely try my best.
+Dialogue: 0,0:09:22.45,0:09:24.52,dialogue,,0,0,0,,I look forward to working with all of you.
+Dialogue: 0,0:09:24.53,0:09:26.71,dialogue,,0,0,0,,Now that we've filled our stomachs,
+Dialogue: 0,0:09:26.71,0:09:28.91,dialogue,,0,0,0,,let's go back to Elrage.
+Dialogue: 0,0:09:28.91,0:09:30.38,dialogue,,0,0,0,,Rin, if you please.
+Dialogue: 0,0:09:30.38,0:09:32.05,dialogue,,0,0,0,,Okay, Mr. Ville.
+Dialogue: 0,0:09:32.48,0:09:35.25,dialogue,,0,0,0,,Mr. Ed, Mr. Senon, Ms. Aria.
+Dialogue: 0,0:09:35.25,0:09:37.56,dialogue,,0,0,0,,Allowed to board Mo, confirmed.
+Dialogue: 0,0:09:41.60,0:09:44.10,dialogue,,0,0,0,,Yes, that's the expression\NI wanted to see.
+Dialogue: 0,0:09:44.60,0:09:45.70,dialogue,,0,0,0,,Anyway,
+Dialogue: 0,0:09:45.70,0:09:47.88,dialogue,,0,0,0,,whether it's cooking or carrying luggage,
+Dialogue: 0,0:09:47.88,0:09:50.23,dialogue,,0,0,0,,I'll do my best to excel at it.
+Dialogue: 0,0:09:50.23,0:09:52.74,dialogue,,0,0,0,,Once again, I look forward\Nto working with everyone.
+Dialogue: 0,0:09:59.37,0:10:00.60,dialogue,,0,0,0,,It's so fast.
+Dialogue: 0,0:10:00.60,0:10:03.19,dialogue,,0,0,0,,She said it moves using mana?
+Dialogue: 0,0:10:03.19,0:10:04.96,dialogue,,0,0,0,,Wind and earth?
+Dialogue: 0,0:10:04.96,0:10:06.63,dialogue,,0,0,0,,No, not just those.
+Dialogue: 0,0:10:07.24,0:10:08.24,dialogue,,0,0,0,,Four,
+Dialogue: 0,0:10:08.25,0:10:10.91,dialogue,,0,0,0,,no, more than five types of magic…
+Dialogue: 0,0:10:10.92,0:10:13.28,dialogue,,0,0,0,,I've lived for quite a long time,
+Dialogue: 0,0:10:13.28,0:10:15.97,dialogue,,0,0,0,,but I've never seen a skill like this.
+Dialogue: 0,0:10:16.82,0:10:22.97,dialogue,,0,0,0,,I guess I really shouldn't tell strangers\Nabout my skills, right?
+Dialogue: 0,0:10:22.97,0:10:26.55,dialogue,,0,0,0,,Right, it's just way beyond common sense.
+Dialogue: 0,0:10:26.55,0:10:28.57,dialogue,,0,0,0,,However, regarding the Saintess Summoning,
+Dialogue: 0,0:10:28.57,0:10:31.62,dialogue,,0,0,0,,I've already reported it\Nto the higher-ups.
+Dialogue: 0,0:10:31.62,0:10:34.76,dialogue,,0,0,0,,Because it might affect the entire nation.
+Dialogue: 0,0:10:34.76,0:10:36.95,dialogue,,0,0,0,,Okay, that's the right choice.
+Dialogue: 0,0:10:37.40,0:10:38.40,dialogue,,0,0,0,,Wait, the nation?
+Dialogue: 0,0:10:38.40,0:10:40.52,dialogue,,0,0,0,,I haven't told you yet, have I?
+Dialogue: 0,0:10:40.52,0:10:42.59,dialogue,,0,0,0,,This place is called Risfield.
+Dialogue: 0,0:10:42.59,0:10:44.29,dialogue,,0,0,0,,It's an island nation
+Dialogue: 0,0:10:44.29,0:10:46.21,dialogue,,0,0,0,,surrounded by the sea,\Na bit larger than a typical island.
+Dialogue: 0,0:10:46.71,0:10:50.51,dialogue,,0,0,0,,This nation is very peaceful,\Nand has no need to summon a saintess.
+Dialogue: 0,0:10:50.52,0:10:54.88,dialogue,,0,0,0,,Also, it was originally founded\Nby a group of people who hated war.
+Dialogue: 0,0:10:55.39,0:10:56.39,dialogue,,0,0,0,,A long time ago,
+Dialogue: 0,0:10:56.39,0:11:00.14,dialogue,,0,0,0,,people from other nations\Ndiscriminated heavily against non-human races.
+Dialogue: 0,0:11:00.83,0:11:06.08,dialogue,,0,0,0,,Then, a group of people with goodwill\Ntowards elves, dwarves, and orcs crossed the sea,
+Dialogue: 0,0:11:06.08,0:11:08.47,dialogue,,0,0,0,,and eventually arrived at this island.
+Dialogue: 0,0:11:08.82,0:11:10.87,dialogue,,0,0,0,,Indigenous peoples like us,\Nthe Dragoul tribe,
+Dialogue: 0,0:11:10.87,0:11:14.91,dialogue,,0,0,0,,who had evolved in isolation\Ndue to being on an island,
+Dialogue: 0,0:11:14.91,0:11:16.56,dialogue,,0,0,0,,chose to accept them.
+Dialogue: 0,0:11:16.57,0:11:18.85,dialogue,,0,0,0,,Over time, this place became a nation
+Dialogue: 0,0:11:18.85,0:11:21.91,dialogue,,0,0,0,,where various races\Nrespect each other and live together.
+Dialogue: 0,0:11:22.43,0:11:24.97,dialogue,,0,0,0,,As a result, a unique ecosystem evolved.
+Dialogue: 0,0:11:24.97,0:11:28.12,dialogue,,0,0,0,,Scholars went crazy over it\Nand rushed here to study it.
+Dialogue: 0,0:11:28.54,0:11:30.14,dialogue,,0,0,0,,Not just from the other side of the sea,
+Dialogue: 0,0:11:30.14,0:11:33.01,dialogue,,0,0,0,,but even people from another world\Nare readily accepted.
+Dialogue: 0,0:11:33.01,0:11:34.88,dialogue,,0,0,0,,Is it because of their unique culture?
+Dialogue: 0,0:11:36.25,0:11:38.20,dialogue,,0,0,0,,As time passed,
+Dialogue: 0,0:11:38.20,0:11:44.25,dialogue,,0,0,0,,we now also interact and trade with nations\Nthat no longer hold prejudices against other races.
+Dialogue: 0,0:11:44.25,0:11:47.74,dialogue,,0,0,0,,But we still keep our distance from nations\Nthat adhere to human supremacy.
+Dialogue: 0,0:11:47.74,0:11:50.27,dialogue,,0,0,0,,Risfield is peaceful nationwide,
+Dialogue: 0,0:11:50.27,0:11:52.52,dialogue,,0,0,0,,but we can't let our guard down\Nagainst other nations.
+Dialogue: 0,0:11:53.33,0:11:58.78,dialogue,,0,0,0,,Top-tier adventurers must be well-versed\Nin international affairs and political issues too.
+Dialogue: 0,0:11:58.78,0:12:03.05,dialogue,,0,0,0,,So, I've already notified\Nthe Adventurer's Guild in Elrage in advance.
+Dialogue: 0,0:12:03.06,0:12:04.77,dialogue,,0,0,0,,This town with a port
+Dialogue: 0,0:12:04.77,0:12:07.41,dialogue,,0,0,0,,is the only officially open gateway\Nto our nation.
+Dialogue: 0,0:12:07.42,0:12:10.16,dialogue,,0,0,0,,Perhaps based on the information\Nfrom other countries,
+Dialogue: 0,0:12:10.16,0:12:13.46,dialogue,,0,0,0,,we can obtain some clues\Nabout the Saintess Summoning.
+Dialogue: 0,0:12:14.05,0:12:16.48,dialogue,,0,0,0,,Since there's a port here,
+Dialogue: 0,0:12:16.49,0:12:19.38,dialogue,,0,0,0,,there should be plenty of fresh fish too.
+Dialogue: 0,0:12:21.93,0:12:22.93,dialogue,,0,0,0,,Sure.
+Dialogue: 0,0:12:22.93,0:12:25.49,dialogue,,0,0,0,,Elrage is a city\Nsecond only to the royal capital in scale.
+Dialogue: 0,0:12:25.49,0:12:27.28,dialogue,,0,0,0,,You can look forward to it.
+Dialogue: 0,0:12:27.28,0:12:29.90,dialogue,,0,0,0,,And now we've arrived.
+Dialogue: 0,0:12:29.90,0:12:32.44,dialogue,,0,0,0,,Your skill is really amazing.
+Dialogue: 0,0:12:33.62,0:12:35.48,dialogue,,0,0,0,,What a tall wall.
+Dialogue: 0,0:12:36.05,0:12:39.61,dialogue,,0,0,0,,Alright, I'll deactivate the skill here.
+Dialogue: 0,0:12:39.61,0:12:41.28,dialogue,,0,0,0,,Okay, let's do that.
+Dialogue: 0,0:12:49.10,0:12:51.17,dialogue,,0,0,0,,Wow, this is a world of fantasy.
+Dialogue: 0,0:12:52.04,0:12:56.76,dialogue,,0,0,0,,I'll go to the Adventurer's Guild\Nto file Rin's party registration.
+Dialogue: 0,0:12:56.76,0:13:00.51,dialogue,,0,0,0,,Then we'll go back first\Nand prepare a room for Rin.
+Dialogue: 0,0:13:00.90,0:13:01.86,dialogue,,0,0,0,,Ville.
+Dialogue: 0,0:13:01.86,0:13:03.91,dialogue,,0,0,0,,Before Rin officially joins us,
+Dialogue: 0,0:13:03.91,0:13:05.86,dialogue,,0,0,0,,do not let her run away, okay?
+Dialogue: 0,0:13:05.86,0:13:06.64,dialogue,,0,0,0,,Rin.
+Dialogue: 0,0:13:07.39,0:13:09.14,dialogue,,0,0,0,,You must come back, okay?
+Dialogue: 0,0:13:09.14,0:13:10.94,dialogue,,0,0,0,,Don't go anywhere else.
+Dialogue: 0,0:13:13.00,0:13:15.11,dialogue,,0,0,0,,Just bear with it for now.
+Dialogue: 0,0:13:18.02,0:13:20.32,dialogue,,0,0,0,,So this is the Adventurer's Guild.
+Dialogue: 0,0:13:22.27,0:13:25.10,dialogue,,0,0,0,,Welcome to the Adventurer's Guild.
+Dialogue: 0,0:13:25.36,0:13:26.87,dialogue,,0,0,0,,So cute.
+Dialogue: 0,0:13:26.87,0:13:30.18,dialogue,,0,0,0,,Mr. Ville, what can I do for you today?
+Dialogue: 0,0:13:30.18,0:13:32.07,dialogue,,0,0,0,,I've come to report on a rescue mission,
+Dialogue: 0,0:13:32.07,0:13:35.08,dialogue,,0,0,0,,and to file a party registration\Nfor a new member.
+Dialogue: 0,0:13:35.08,0:13:35.90,dialogue,,0,0,0,,Okay.
+Dialogue: 0,0:13:35.90,0:13:40.98,dialogue,,0,0,0,,The members of Lucky Clover,\Nwho returned safely, also came to report.
+Dialogue: 0,0:13:40.98,0:13:43.14,dialogue,,0,0,0,,Thankfully, no one was injured.
+Dialogue: 0,0:13:43.14,0:13:45.54,dialogue,,0,0,0,,So, as for the party registration,
+Dialogue: 0,0:13:45.54,0:13:48.35,dialogue,,0,0,0,,please fill out\Nthis application form here.
+Dialogue: 0,0:13:49.90,0:13:51.19,dialogue,,0,0,0,,M… Mr. Ville.
+Dialogue: 0,0:13:51.19,0:13:54.40,dialogue,,0,0,0,,This cute and fluffy doggy lady…
+Dialogue: 0,0:13:55.83,0:13:57.94,dialogue,,0,0,0,,It's your first time seeing a Kobold?
+Dialogue: 0,0:13:58.17,0:14:01.19,dialogue,,0,0,0,,I'm the receptionist, Shira.
+Dialogue: 0,0:14:02.19,0:14:04.97,dialogue,,0,0,0,,Calling me cute makes me\Nquite self-conscious.
+Dialogue: 0,0:14:04.97,0:14:06.26,dialogue,,0,0,0,,That's right, Rin.
+Dialogue: 0,0:14:06.26,0:14:09.32,dialogue,,0,0,0,,Shira's a veteran\Nwho's been working here for twenty years.
+Dialogue: 0,0:14:09.32,0:14:10.87,dialogue,,0,0,0,,Twenty years?
+Dialogue: 0,0:14:10.87,0:14:12.62,dialogue,,0,0,0,,Geez, Mr. Ville,
+Dialogue: 0,0:14:12.62,0:14:16.00,dialogue,,0,0,0,,you can't just casually\Nreveal a lady's age.
+Dialogue: 0,0:14:19.12,0:14:20.48,dialogue,,0,0,0,,It's confirmed.
+Dialogue: 0,0:14:20.48,0:14:24.53,dialogue,,0,0,0,,Ms. Rin has been registered\Nas a porter for Glutton's Table.
+Dialogue: 0,0:14:25.14,0:14:27.74,dialogue,,0,0,0,,Okay, thank you.
+Dialogue: 0,0:14:27.75,0:14:30.49,dialogue,,0,0,0,,I wrote in Japanese, but it can be automatically\Nconverted to the local script.
+Dialogue: 0,0:14:30.49,0:14:32.87,dialogue,,0,0,0,,And I can read the local script\Ndirectly as Japanese.
+Dialogue: 0,0:14:32.88,0:14:35.42,dialogue,,0,0,0,,I need to get used to this.
+Dialogue: 0,0:14:35.42,0:14:37.62,dialogue,,0,0,0,,It might be a bit tough at first,
+Dialogue: 0,0:14:37.62,0:14:40.55,dialogue,,0,0,0,,but the members of Mr. Ville's party\Nare all good people.
+Dialogue: 0,0:14:40.55,0:14:43.03,dialogue,,0,0,0,,Just do your best.
+Dialogue: 0,0:14:43.03,0:14:44.03,dialogue,,0,0,0,,Okay.
+Dialogue: 0,0:14:46.00,0:14:49.08,dialogue,,0,0,0,,Now, I have something to discuss\Nwith the guild master.
+Dialogue: 0,0:14:49.08,0:14:52.16,dialogue,,0,0,0,,Okay. You can head directly\Nto the guild master's office.
+Dialogue: 0,0:14:54.04,0:14:55.46,dialogue,,0,0,0,,My name is Rin.
+Dialogue: 0,0:14:56.03,0:14:57.45,dialogue,,0,0,0,,I'm still inexperienced,
+Dialogue: 0,0:14:57.45,0:15:01.68,dialogue,,0,0,0,,so I hope you'll guide me from now on.
+Dialogue: 0,0:15:01.68,0:15:03.13,dialogue,,0,0,0,,No way?
+Dialogue: 0,0:15:03.13,0:15:05.15,dialogue,,0,0,0,,You actually met someone\Nso sensible and serious?
+Dialogue: 0,0:15:05.15,0:15:06.68,dialogue,,0,0,0,,Where did you reel her in from?
+Dialogue: 0,0:15:06.68,0:15:07.99,dialogue,,0,0,0,,What are you talking about?
+Dialogue: 0,0:15:07.99,0:15:08.99,dialogue,,0,0,0,,Just as I said in my report,
+Dialogue: 0,0:15:08.99,0:15:11.31,dialogue,,0,0,0,,I just protected her\Nand invited her to join us.
+Dialogue: 0,0:15:11.75,0:15:13.68,dialogue,,0,0,0,,Ah, sorry, young lady.
+Dialogue: 0,0:15:13.69,0:15:16.52,dialogue,,0,0,0,,I'm Tori, the guild master here.
+Dialogue: 0,0:15:17.22,0:15:20.69,dialogue,,0,0,0,,But Ville, don't scare me like that.
+Dialogue: 0,0:15:21.08,0:15:23.84,dialogue,,0,0,0,,I was wondering why you suddenly\Nsent an emergency carrier pigeon,
+Dialogue: 0,0:15:23.84,0:15:26.93,dialogue,,0,0,0,,and then you brought up the Saintess Summoning,\Nwhich only appears in folk tales,
+Dialogue: 0,0:15:26.93,0:15:30.03,dialogue,,0,0,0,,and said you'd recruited\Nthat saintess into your party.
+Dialogue: 0,0:15:30.39,0:15:32.75,dialogue,,0,0,0,,I know he reported it to the higher-ups,
+Dialogue: 0,0:15:32.75,0:15:34.49,dialogue,,0,0,0,,but when exactly did he do it?
+Dialogue: 0,0:15:34.49,0:15:36.41,dialogue,,0,0,0,,So, what exactly happened?
+Dialogue: 0,0:15:37.43,0:15:38.72,dialogue,,0,0,0,,I don't know the details either.
+Dialogue: 0,0:15:38.73,0:15:40.63,dialogue,,0,0,0,,Basically, they considered me useless,
+Dialogue: 0,0:15:40.63,0:15:42.52,dialogue,,0,0,0,,and immediately dumped me\Nin the middle of nowhere.
+Dialogue: 0,0:15:42.52,0:15:44.78,dialogue,,0,0,0,,But there was a girl summoned\Nat the same time as me,
+Dialogue: 0,0:15:44.79,0:15:47.22,dialogue,,0,0,0,,and they called her the Saintess.
+Dialogue: 0,0:15:47.91,0:15:49.67,dialogue,,0,0,0,,I don't mean to doubt you,
+Dialogue: 0,0:15:49.67,0:15:51.85,dialogue,,0,0,0,,but could we have this young lady\Nundergo an appraisal?
+Dialogue: 0,0:15:52.91,0:15:54.77,dialogue,,0,0,0,,Don't glare at me like that.
+Dialogue: 0,0:15:54.77,0:15:57.79,dialogue,,0,0,0,,I just want to confirm\Nher job class and skills.
+Dialogue: 0,0:15:57.79,0:15:59.13,dialogue,,0,0,0,,Sure, I don't mind.
+Dialogue: 0,0:15:59.13,0:16:01.39,dialogue,,0,0,0,,As long as it doesn't hurt\Nor feel unpleasant,
+Dialogue: 0,0:16:01.40,0:16:05.40,dialogue,,0,0,0,,and doesn't reveal my weight\Nor bank balance.
+Dialogue: 0,0:16:05.73,0:16:08.61,dialogue,,0,0,0,,Rin, your status
+Dialogue: 0,0:16:08.62,0:16:11.57,dialogue,,0,0,0,,should basically only be shown\Nto people you know well.
+Dialogue: 0,0:16:11.58,0:16:14.18,dialogue,,0,0,0,,You seem to trust Mr. Tori a lot,\NMr. Ville,
+Dialogue: 0,0:16:14.18,0:16:15.66,dialogue,,0,0,0,,so I figured it should be okay.
+Dialogue: 0,0:16:15.97,0:16:19.92,dialogue,,0,0,0,,No one can see such detailed information.
+Dialogue: 0,0:16:20.26,0:16:21.26,dialogue,,0,0,0,,I see.
+Dialogue: 0,0:16:21.26,0:16:25.46,dialogue,,0,0,0,,So their appraisal ability\Nisn't as powerful as Survival Strategy?
+Dialogue: 0,0:16:26.69,0:16:29.58,dialogue,,0,0,0,,Missy, you have a job called Foreigner?
+Dialogue: 0,0:16:29.58,0:16:33.68,dialogue,,0,0,0,,It's said to be a job\Nexclusive to people from another world.
+Dialogue: 0,0:16:34.28,0:16:36.66,dialogue,,0,0,0,,It seems you can randomly\Ngain a powerful skill,
+Dialogue: 0,0:16:36.66,0:16:39.61,dialogue,,0,0,0,,and also get an extra job.
+Dialogue: 0,0:16:39.61,0:16:43.07,dialogue,,0,0,0,,So you truly might be from another world.
+Dialogue: 0,0:16:43.07,0:16:45.43,dialogue,,0,0,0,,You don't sound certain at all.
+Dialogue: 0,0:16:45.43,0:16:46.57,dialogue,,0,0,0,,That's very unreliable.
+Dialogue: 0,0:16:46.57,0:16:49.73,dialogue,,0,0,0,,These are folk tales\Nfrom hundreds of years ago.
+Dialogue: 0,0:16:49.73,0:16:50.77,dialogue,,0,0,0,,How could there possibly be\Naccurate records?
+Dialogue: 0,0:16:50.78,0:16:53.19,dialogue,,0,0,0,,How could there possibly be accurate records?
+Dialogue: 0,0:16:53.19,0:16:56.11,dialogue,,0,0,0,,Traveler must be my other job.
+Dialogue: 0,0:16:56.11,0:16:58.37,dialogue,,0,0,0,,And Mo is a special skill.
+Dialogue: 0,0:16:58.64,0:17:01.79,dialogue,,0,0,0,,Being able to get a special skill\Nis certainly appealing,
+Dialogue: 0,0:17:01.79,0:17:04.66,dialogue,,0,0,0,,but the Saintess Summoning\Nis basically a huge gamble.
+Dialogue: 0,0:17:04.66,0:17:08.30,dialogue,,0,0,0,,Has the situation on the other side become so dire\Nthat they have to resort to such measures?
+Dialogue: 0,0:17:08.65,0:17:11.21,dialogue,,0,0,0,,I haven't received any reports\Nof a war breaking out,
+Dialogue: 0,0:17:11.21,0:17:15.50,dialogue,,0,0,0,,or a massive outbreak of monsters.
+Dialogue: 0,0:17:15.50,0:17:16.72,dialogue,,0,0,0,,Then why did they do this?
+Dialogue: 0,0:17:17.53,0:17:19.49,dialogue,,0,0,0,,If I have to say,
+Dialogue: 0,0:17:19.49,0:17:21.02,dialogue,,0,0,0,,though on a smaller scale,
+Dialogue: 0,0:17:21.02,0:17:23.14,dialogue,,0,0,0,,this Fire Bear incident
+Dialogue: 0,0:17:23.14,0:17:24.65,dialogue,,0,0,0,,might be related to this matter.
+Dialogue: 0,0:17:25.36,0:17:26.83,dialogue,,0,0,0,,Normally, a novice hunting ground
+Dialogue: 0,0:17:26.84,0:17:30.32,dialogue,,0,0,0,,wouldn't have such a vicious monster.
+Dialogue: 0,0:17:31.14,0:17:32.95,dialogue,,0,0,0,,But at the moment,\Nthis is an isolated case,
+Dialogue: 0,0:17:32.95,0:17:36.21,dialogue,,0,0,0,,so we can't yet conclude\Nthat it's related to the Saintess Summoning.
+Dialogue: 0,0:17:36.21,0:17:37.58,dialogue,,0,0,0,,However, according to the report,
+Dialogue: 0,0:17:37.58,0:17:40.29,dialogue,,0,0,0,,that Fire Bear seemed weaker\Nthan a normal one?
+Dialogue: 0,0:17:40.64,0:17:43.25,dialogue,,0,0,0,,This inconsistency is\Nwhat I find the strangest.
+Dialogue: 0,0:17:43.80,0:17:46.60,dialogue,,0,0,0,,Therefore, on behalf of the guild,\NI'm formally issuing a request to you.
+Dialogue: 0,0:17:46.61,0:17:47.89,dialogue,,0,0,0,,I'd like the members of Glutton's Table
+Dialogue: 0,0:17:47.89,0:17:51.26,dialogue,,0,0,0,,to help strengthen patrols\Naround Elrage for a while.
+Dialogue: 0,0:17:51.93,0:17:53.54,dialogue,,0,0,0,,As long as you don't stray too far,
+Dialogue: 0,0:17:53.54,0:17:55.89,dialogue,,0,0,0,,it's fine to take on\Nother requests as well.
+Dialogue: 0,0:17:56.40,0:17:57.59,dialogue,,0,0,0,,Indeed.
+Dialogue: 0,0:17:57.59,0:17:59.18,dialogue,,0,0,0,,Even if that Fire Bear
+Dialogue: 0,0:17:59.18,0:18:01.43,dialogue,,0,0,0,,is not as tough as a normal one,
+Dialogue: 0,0:18:01.43,0:18:03.94,dialogue,,0,0,0,,an ordinary party might still\Nstruggle to handle it.
+Dialogue: 0,0:18:03.94,0:18:05.94,dialogue,,0,0,0,,Alright, we'll accept this request.
+Dialogue: 0,0:18:05.94,0:18:08.69,dialogue,,0,0,0,,Thanks. With your help,\NI'm much more relieved.
+Dialogue: 0,0:18:09.40,0:18:11.96,dialogue,,0,0,0,,Receiving a request\Ndirectly from the guild master,
+Dialogue: 0,0:18:11.96,0:18:14.63,dialogue,,0,0,0,,Mr. Ville and his party\Nare really amazing.
+Dialogue: 0,0:18:14.63,0:18:15.98,dialogue,,0,0,0,,Setting aside the saintess issue,
+Dialogue: 0,0:18:15.99,0:18:18.13,dialogue,,0,0,0,,since I've joined this party,
+Dialogue: 0,0:18:18.13,0:18:20.20,dialogue,,0,0,0,,I have to work hard.
+Dialogue: 0,0:18:25.15,0:18:27.36,dialogue,,0,0,0,,What a beautiful house.
+Dialogue: 0,0:18:27.37,0:18:28.89,dialogue,,0,0,0,,This house is nice, isn't it?
+Dialogue: 0,0:18:28.89,0:18:31.97,dialogue,,0,0,0,,It was some rich person's villa,
+Dialogue: 0,0:18:31.97,0:18:33.51,dialogue,,0,0,0,,but he died here\Nunder mysterious circumstances,
+Dialogue: 0,0:18:33.51,0:18:34.92,dialogue,,0,0,0,,so it was rented to us cheaply.
+Dialogue: 0,0:18:35.68,0:18:38.14,dialogue,,0,0,0,,So it was a haunted house?
+Dialogue: 0,0:18:38.14,0:18:40.14,dialogue,,0,0,0,,After all, I'm still a priest.
+Dialogue: 0,0:18:40.14,0:18:43.61,dialogue,,0,0,0,,I can handle a ghost or two.
+Dialogue: 0,0:18:43.61,0:18:46.93,dialogue,,0,0,0,,There's also a backyard\Nwhere you can fully utilize your skills.
+Dialogue: 0,0:18:46.93,0:18:48.70,dialogue,,0,0,0,,That sounds nice.
+Dialogue: 0,0:18:48.70,0:18:51.89,dialogue,,0,0,0,,I'll show you around.
+Dialogue: 0,0:18:51.90,0:18:53.82,dialogue,,0,0,0,,I worked very hard to clean it.
+Dialogue: 0,0:18:58.71,0:19:02.70,dialogue,,0,0,0,,It's about time. Let's have dinner first.
+Dialogue: 0,0:19:03.67,0:19:06.42,dialogue,,0,0,0,,Tonight's dinner is
+Dialogue: 0,0:19:06.43,0:19:08.71,dialogue,,0,0,0,,a delicious rice dish.
+Dialogue: 0,0:19:08.93,0:19:13.18,dialogue,,0,0,0,,The ingredients are the Almiraj meat\NMr. Ville gave me yesterday,
+Dialogue: 0,0:19:13.19,0:19:16.45,dialogue,,0,0,0,,and the Tiratake\NMr. Ed and the others gathered today.
+Dialogue: 0,0:19:16.46,0:19:19.69,dialogue,,0,0,0,,I'll prepare two more dishes.
+Dialogue: 0,0:19:19.69,0:19:22.72,dialogue,,0,0,0,,Alright, let's get this done quickly.
+Dialogue: 0,0:19:23.04,0:19:25.59,dialogue,,0,0,0,,First, tear the Tiratake by hand\Nand stir-fry them in a pot.
+Dialogue: 0,0:19:25.59,0:19:27.28,dialogue,,0,0,0,,Next, cut the Almiraj meat into pieces
+Dialogue: 0,0:19:27.28,0:19:32.29,dialogue,,0,0,0,,that have been marinated\Nin a sauce of soy sauce, sake, and sugar,
+Dialogue: 0,0:19:32.29,0:19:33.90,dialogue,,0,0,0,,and pour it in along with the sauce.
+Dialogue: 0,0:19:33.90,0:19:34.62,dialogue,,0,0,0,,Then,
+Dialogue: 0,0:19:34.62,0:19:36.07,dialogue,,0,0,0,,{\an8}put it into the rice cooker.
+Dialogue: 0,0:19:36.66,0:19:38.43,dialogue,,0,0,0,,Add chopped wild parsley
+Dialogue: 0,0:19:38.43,0:19:41.08,dialogue,,0,0,0,,into Phantom Bird eggs\Nto enhance the flavor,
+Dialogue: 0,0:19:41.38,0:19:42.95,dialogue,,0,0,0,,and then pour it into a frying pan.
+Dialogue: 0,0:19:43.55,0:19:47.50,dialogue,,0,0,0,,Cut Almiraj meat into thick pieces\Nand dust them with flour.
+Dialogue: 0,0:19:47.50,0:19:49.18,dialogue,,0,0,0,,Then, mix grated ginger, soy sauce, sake,
+Dialogue: 0,0:19:49.18,0:19:51.27,dialogue,,0,0,0,,and mirin to make a sauce.
+Dialogue: 0,0:19:51.51,0:19:54.63,dialogue,,0,0,0,,Pour it over the pan-fried meat and onions,\Nand let the sauce simmer and reduce.
+Dialogue: 0,0:19:54.63,0:19:57.38,dialogue,,0,0,0,,Once all the ingredients\Nhave absorbed the flavors,
+Dialogue: 0,0:19:57.39,0:19:59.64,dialogue,,0,0,0,,it's done.
+Dialogue: 0,0:20:00.14,0:20:01.14,dialogue,,0,0,0,,Tonight's dinner is
+Dialogue: 0,0:20:01.14,0:20:03.55,dialogue,,0,0,0,,Tiratake and Almiraj Rice Dish,
+Dialogue: 0,0:20:04.03,0:20:06.05,dialogue,,0,0,0,,with Phantom Bird Tamagoyaki,
+Dialogue: 0,0:20:06.06,0:20:08.85,dialogue,,0,0,0,,and Ginger-Grilled Almiraj.
+Dialogue: 0,0:20:08.86,0:20:14.10,dialogue,,0,0,0,,The eggs were taken from the nest of\Nthe Phantom Bird Mr. Ville defeated this morning.
+Dialogue: 0,0:20:14.10,0:20:19.16,dialogue,,0,0,0,,The ginger and onions were bought at the market\Non the way back from the guild.
+Dialogue: 0,0:20:19.16,0:20:22.78,dialogue,,0,0,0,,Uh, why isn't anyone saying anything?
+Dialogue: 0,0:20:22.79,0:20:24.06,dialogue,,0,0,0,,Because
+Dialogue: 0,0:20:24.06,0:20:25.60,dialogue,,0,0,0,,we never thought there would be a day
+Dialogue: 0,0:20:25.61,0:20:28.46,dialogue,,0,0,0,,when a decent meal would be on our table.
+Dialogue: 0,0:20:28.46,0:20:31.58,dialogue,,0,0,0,,The food we ate before\Nwas like divine punishment.
+Dialogue: 0,0:20:31.59,0:20:35.55,dialogue,,0,0,0,,Sorry, it seems\NI didn't know you well enough.
+Dialogue: 0,0:20:35.56,0:20:38.47,dialogue,,0,0,0,,Can we start eating now?
+Dialogue: 0,0:20:38.47,0:20:39.92,dialogue,,0,0,0,,Of course.
+Dialogue: 0,0:20:39.92,0:20:41.75,dialogue,,0,0,0,,These are the dishes I made.
+Dialogue: 0,0:20:41.75,0:20:43.68,dialogue,,0,0,0,,Please confirm them for yourselves.
+Dialogue: 0,0:20:46.45,0:20:49.27,dialogue,,0,0,0,,It's good. This is super delicious.
+Dialogue: 0,0:20:49.27,0:20:53.23,dialogue,,0,0,0,,The mushrooms and meat\Nsoaked in the sauce are so delicious.
+Dialogue: 0,0:20:53.24,0:20:55.02,dialogue,,0,0,0,,It makes my heart feel warm.
+Dialogue: 0,0:20:55.03,0:20:58.28,dialogue,,0,0,0,,This satisfying feeling of my stomach\Nbeing filled is so addictive.
+Dialogue: 0,0:20:59.25,0:21:00.58,dialogue,,0,0,0,,It's so delicious.
+Dialogue: 0,0:21:00.58,0:21:04.24,dialogue,,0,0,0,,How exactly do you cook it\Nto get this fluffy and smooth texture?
+Dialogue: 0,0:21:04.24,0:21:07.52,dialogue,,0,0,0,,And if it were just eggs,\Nthe flavor would inevitably be too rich.
+Dialogue: 0,0:21:07.52,0:21:09.15,dialogue,,0,0,0,,But with the wild parsley added,
+Dialogue: 0,0:21:09.15,0:21:12.00,dialogue,,0,0,0,,both the aroma and texture\Nbecome refreshing.
+Dialogue: 0,0:21:12.46,0:21:14.69,dialogue,,0,0,0,,The rice and eggs are indeed delicious,
+Dialogue: 0,0:21:14.70,0:21:17.46,dialogue,,0,0,0,,but the main focus of the dish\Nis still the meat.
+Dialogue: 0,0:21:19.30,0:21:22.77,dialogue,,0,0,0,,The Almiraj meat,\Nwhich we always grill until it's tough,
+Dialogue: 0,0:21:22.78,0:21:24.60,dialogue,,0,0,0,,can actually be cooked tender?
+Dialogue: 0,0:21:24.60,0:21:27.65,dialogue,,0,0,0,,The rich, sweet, and salty sauce\Nclings tightly to the meat,
+Dialogue: 0,0:21:27.66,0:21:31.69,dialogue,,0,0,0,,and the aroma of ginger and the texture\Nof the onion really whet the appetite.
+Dialogue: 0,0:21:32.65,0:21:35.44,dialogue,,0,0,0,,This would definitely\Nbe amazing with rice.
+Dialogue: 0,0:21:35.44,0:21:36.93,dialogue,,0,0,0,,Someone give me a bowl of rice!
+Dialogue: 0,0:21:36.93,0:21:38.15,dialogue,,0,0,0,,I want rice!
+Dialogue: 0,0:21:38.15,0:21:40.34,dialogue,,0,0,0,,Ed, guard the rice.
+Dialogue: 0,0:21:40.34,0:21:42.46,dialogue,,0,0,0,,I'm going to snatch the meat.
+Dialogue: 0,0:21:42.46,0:21:43.93,dialogue,,0,0,0,,Leave it to me, Aria.
+Dialogue: 0,0:21:43.93,0:21:46.07,dialogue,,0,0,0,,And grab a few pieces for me too.
+Dialogue: 0,0:21:46.07,0:21:47.51,dialogue,,0,0,0,,When it comes to meat,
+Dialogue: 0,0:21:47.51,0:21:49.53,dialogue,,0,0,0,,I cannot just stand by and watch.
+Dialogue: 0,0:21:49.53,0:21:50.68,dialogue,,0,0,0,,I'll lend you a hand as well.
+Dialogue: 0,0:21:50.68,0:21:52.83,dialogue,,0,0,0,,Wait, everyone.
+Dialogue: 0,0:21:54.27,0:21:57.43,dialogue,,0,0,0,,Hey, there's still plenty of food.
+Dialogue: 0,0:21:57.43,0:22:00.09,dialogue,,0,0,0,,Please sit down and savor it properly.
+Dialogue: 0,0:22:00.09,0:22:01.47,dialogue,,0,0,0,,- Yes.\N- Yes.

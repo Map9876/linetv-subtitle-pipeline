@@ -1,0 +1,501 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,0,0,65,1
+Style: Default Above,Noto Sans,100,&H00FFFFFF,&H000000FF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,8,0,0,65,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:33.46,0:02:37.97,6-normal,,0,0,0,,{\fad(723,0)\bord3\fs65\c&H010101&\b1\pos(1811,913)\3c&HFFFFFF&}Kisah XXX Setelah Mengunjungi BAR
+Dialogue: 0,0:02:55.48,0:02:59.49,5-normal,,0,0,0,,{\bord3\fs65\c&H79E8A2&\b1\3c&H0B8733&\pos(1059.6,289.8)}Bersemangat
+Dialogue: 0,0:02:55.48,0:02:59.49,5-normal,,0,0,0,,{\bord3\fs65\c&H79E8A2&\b1\3c&H0B8733&\frz\pos(153.6,308.8)}Bersemangat
+Dialogue: 0,0:03:08.16,0:03:08.75,5-normal,,0,0,0,,{\shad4\fad(103,103)\bord3\fs70\c&HE6A09D&\b1\move(899.56,128.89,922.56,101.89,28,570)\3c&HCB5D5D&\4c&HB1B186&}Mengulurkan
+Dialogue: 0,0:03:17.42,0:03:23.64,5-normal,,0,0,0,,{\fad(300,500)\fs65\bord0\c&H261D45&\b1\frz349.6\pos(1113.4,91.467)}Janggal
+Dialogue: 0,0:03:49.45,0:03:54.96,5-normal,,0,0,0,,{\fs80\bord3\c&H107DFC&\3c&H0A3DC2&\pos(1120,313)\b1}Bersemangat
+Dialogue: 0,0:03:49.45,0:03:54.96,5-normal,,0,0,0,,{\fs75\bord3\c&H107DFC&\3c&H0A3DC2&\pos(188,124)\b1}Bersemangat
+Dialogue: 0,0:04:32.41,0:04:35.12,4-normal,,0,0,0,,{\fs65\fad(300,0)\bord2\c&HE3D977&\3c&HDD945A&\b0\pos(1550.666,368)}Memaksa
+Dialogue: 0,0:07:05.90,0:07:08.15,5-normal,,0,0,0,,{\shad4\fax0.2\bord3\fs70\c&H499094&\b1\3c&H9EA7AB&\move(1054.34,1322,1058.34,418,25,2236)\4c&H423A29&\frx0\fry0\frz347.2}\h\h\hDistrik Pertokoan\h\h\h
+Dialogue: 0,0:08:52.51,0:08:53.76,4-normal,,0,0,0,,{\fs80\fad(300,0)\bord2\c&H87D4F5&\3c&H354183&\b1\frz303.7\pos(515.429,162.857)}Dia Manis Sekali
+Dialogue: 0,0:08:59.26,0:09:10.27,5-normal,,0,0,0,,{\fs75\bord3\c&HB3996E&\3c&H896633&\move(1472,344,1526,582,29,10998)\b1\frz18.47}Bingung
+Dialogue: 0,0:10:39.49,0:10:41.49,5-normal,,0,0,0,,{\fs70\fax-0.3\bord0\c&HE6BDB7&\b1\frz7.661\pos(712.8,322.8)}\h\h\hBAR Bertema Pakaian Pria\h\h\h
+Dialogue: 0,0:10:51.92,0:10:54.30,5-normal,,0,0,0,,{\fs70\fax-0.3\bord0\c&HE6BDB7&\b1\frz7.661\pos(712.8,322.8)}\h\h\hBAR Bertema Pakaian Pria\h\h\h
+Dialogue: 0,0:14:19.37,0:14:24.38,4-normal,,0,0,0,,{\fs75\bord0\c&HD3AA8A&\pos(1168,342)\b0}Teriak
+Dialogue: 0,0:14:36.14,0:14:38.64,5-normal,,0,0,0,,{\fad(684,0)\bord0\fs70\c&H2738B3&\b1\pos(1205.33,238.66)\frz345.7\3c&H0F379C&}Imut
+Dialogue: 0,0:17:27.31,0:17:43.58,5-normal,,0,0,0,,{\fs65\bord0\c&HCABA93&\3c&H0D1E45&\b1\pos(1308,292)}Berbisik
+Dialogue: 0,0:17:38.95,0:17:43.58,5-normal,,0,0,0,,{\fs70\bord2\c&H58D2EE&\3c&H23499B&\b1\pos(824,46)}Bersemangat
+Dialogue: 0,0:17:47.50,0:17:49.08,5-normal,,0,0,0,,{\fs85\fad(450,0)\bord3\c&H72196B&\3c&HC29BA7&\pos(1168,158)\b1}Gemetar
+Dialogue: 0,0:19:17.42,0:19:26.93,5-normal,,0,0,0,,{\fs70\bord3\frz8.66\c&H272322&\3c&HFFFFFF&\pos(1690,746)\b1}Tipe Pemain
+Dialogue: 0,0:19:21.43,0:19:26.93,5-normal,,0,0,0,,{\fs70\bord3\c&H272322&\3c&HFFFFFF&\pos(1282,40)\b1}Tipe Kakak yang Peduli
+Dialogue: 0,0:19:24.93,0:19:26.93,5-normal,,0,0,0,,{\fs75\bord0\c&H171717&\3c&HFFFFFF&\pos(326,221)\b1}Pangeran
+Dialogue: 0,0:19:27.68,0:19:29.43,5-normal,,0,0,0,,{\fs70\bord3\c&H171717&\3c&HFFFFFF&\b1\move(924.857,870.571,770,780.571,28,1738)}Tipe Pemalas
+Dialogue: 0,0:19:29.43,0:19:33.19,5-normal,,0,0,0,,{\fad(646,0)\bord3\fs70\c&HB03A3E&\b1\frz13.04\3c&HF2F2F4&\pos(820,997.32)}Abang Mesum
+Dialogue: 0,0:19:29.43,0:19:33.19,5-normal,,0,0,0,,{\fad(646,0)\bord3\fs70\c&H0F1F56&\b1\3c&HF2F2F4&\frz22.86\pos(1176.67,878.66)}Sindrom Kelas 8
+Dialogue: 0,0:19:29.43,0:19:33.19,5-normal,,0,0,0,,{\fad(646,0)\bord3\fs70\c&H1713CC&\b1\3c&HF2F2F4&\pos(1527.33,695.33)\frz36.65}Yandere
+Comment: 0,0:21:36.02,0:21:40.70,5-normal,,0,0,0,,{\fad(650,1)\bord3\fs50\c&HE14A54&\b1\frz9.332\pos(592.76,586.29)\3c&HF2F2F4&}Abang Mesum
+Dialogue: 0,0:21:44.95,0:21:49.95,4-normal,,0,0,0,,{\fs65\bord3\c&H413C40&\3c&HFFFFFF&\frz353.7\pos(1158,374)\b0}Bisa ketemuan hari ini?
+Comment: 0,0:21:44.95,0:21:49.96,5-normal,,0,0,0,,{\bord3\fax-0.08\fs40\c&HE0D5D2&\b1\frz352.1\3c&H493027&\move(703,252,1145.67,462.33,20,4984)}Kohaku
+Dialogue: 0,0:23:36.97,0:23:39.98,5-normal,,0,0,0,,{\shad4\bord0\fs100\c&H211E5F&\b1\pos(960,300)\4c&HDCD3FF&}Kisah {\c&H9379FF&}XXX {\c&H211E5F&}Mengunjungi {\c&HE0CC51&}Pub
+Dialogue: 0,0:00:00.48,0:00:03.03,Default,,0,0,0,,Suatu hari, tiga pria muda tiba
+Dialogue: 0,0:00:03.03,0:00:06.82,Default,,0,0,0,,di tempat kencan buta\Ndengan harapan dan impian.
+Dialogue: 0,0:00:06.82,0:00:07.68,Default,,0,0,0,,Tapi
+Dialogue: 0,0:00:07.68,0:00:09.45,Default,,0,0,0,,yang mereka temui di sana
+Dialogue: 0,0:00:09.45,0:00:11.49,Default,,0,0,0,,ternyata tiga wanita tampan berpakaian pria.
+Dialogue: 0,0:00:12.20,0:00:15.08,Default,,0,0,0,,Untungnya, mereka berenam bisa akrab
+Dialogue: 0,0:00:15.08,0:00:17.37,Default,,0,0,0,,dan bersenang-senang.
+Dialogue: 0,0:00:17.37,0:00:18.29,Default,,0,0,0,,Keesokan harinya,
+Dialogue: 0,0:00:18.29,0:00:20.00,Default,,0,0,0,,salah satu pemuda bertemu
+Dialogue: 0,0:00:20.00,0:00:22.13,Default,,0,0,0,,wanita berpakaian pria itu lagi di kampus
+Dialogue: 0,0:00:22.13,0:00:24.92,Default,,0,0,0,,dan terkejut saat mengetahui\Nbahwa dia Pangeran.
+Dialogue: 0,0:00:25.42,0:00:27.42,Default,,0,0,0,,Fuji mengajakmu kencan?
+Dialogue: 0,0:00:28.01,0:00:32.43,Default,,0,0,0,,Iya, dia ingin aku menjadi modelnya.
+Dialogue: 0,0:00:32.43,0:00:33.76,Default,,0,0,0,,Kamu yakin?
+Dialogue: 0,0:00:33.76,0:00:36.89,Default,,0,0,0,,Bagaimana kalau kamu dijebak atau ditipu?
+Dialogue: 0,0:00:36.89,0:00:38.69,Default,,0,0,0,,Mendengarnya membuatku cemas.
+Dialogue: 0,0:00:40.44,0:00:41.23,Default,,0,0,0,,Oh, iya,
+Dialogue: 0,0:00:41.73,0:00:45.36,Default,,0,0,0,,Fuji bilang hari ini\Naku bisa keluar sebentar saat istirahat.
+Dialogue: 0,0:00:45.36,0:00:46.80,Default,,0,0,0,,Suo.
+Dialogue: 0,0:00:47.69,0:00:50.24,Default,,0,0,0,,Dia mungkin datang untuk menemui Asagi.
+Dialogue: 0,0:00:50.24,0:00:51.95,Default,,0,0,0,,Berarti...
+Dialogue: 0,0:00:55.74,0:00:57.20,Default,,0,0,0,,Maaf menunggu.
+Dialogue: 0,0:00:57.20,0:00:58.58,Default,,0,0,0,,Halo.
+Dialogue: 0,0:00:59.26,0:01:01.99,Default,,0,0,0,,Sudah kuduga akan begini.
+Dialogue: 0,0:02:38.39,0:02:40.10,Default,,0,0,0,,Maaf tiba-tiba memanggilmu.
+Dialogue: 0,0:02:40.10,0:02:42.85,Default,,0,0,0,,Oh, tidak apa-apa.
+Dialogue: 0,0:02:42.85,0:02:45.48,Default,,0,0,0,,Menguntitnya seperti ini bukan masalah?
+Dialogue: 0,0:02:45.48,0:02:47.56,Default,,0,0,0,,Yang kita awasi kan Asagi!
+Dialogue: 0,0:02:47.56,0:02:50.11,Default,,0,0,0,,Dia tipe orang yang mudah ditipu kapan saja.
+Dialogue: 0,0:02:50.11,0:02:51.82,Default,,0,0,0,,Kita harus mengawasinya.
+Dialogue: 0,0:02:51.82,0:02:55.49,Default,,0,0,0,,Tapi, kalau dari sini,\Nkita tak bisa dengar obrolan mereka.
+Dialogue: 0,0:02:55.49,0:02:57.45,Default,,0,0,0,,Hari ini kita rekaman apa?
+Dialogue: 0,0:02:57.45,0:02:58.96,Default,,0,0,0,,Tinggal bilang saja.
+Dialogue: 0,0:03:00.66,0:03:02.46,Default,,0,0,0,,Kalau begitu, Asagi.
+Dialogue: 0,0:03:02.46,0:03:03.50,Default,,0,0,0,,Ulurkan tanganmu.
+Dialogue: 0,0:03:12.11,0:03:13.42,Default,,0,0,0,,Kenapa kamu memotret tanganku?
+Dialogue: 0,0:03:13.92,0:03:17.43,Default,,0,0,0,,Awalnya, aku memotret tanganku sendiri\Nsebagai referensi,
+Dialogue: 0,0:03:17.43,0:03:19.60,Default,,0,0,0,,tapi terasa janggal.
+Dialogue: 0,0:03:19.60,0:03:22.95,Default,,0,0,0,,Rasanya seperti melihat tangan wanita\Ndi tubuh pria.
+Dialogue: 0,0:03:24.85,0:03:28.46,Default,,0,0,0,,Oh, iya, memfoto ini untuk apa?
+Dialogue: 0,0:03:28.46,0:03:29.27,Default,,0,0,0,,Eh?
+Dialogue: 0,0:03:29.27,0:03:30.81,Default,,0,0,0,,Untuk menggambar manga.
+Dialogue: 0,0:03:30.81,0:03:32.00,Default,,0,0,0,,Menggambar manga?
+Dialogue: 0,0:03:32.00,0:03:33.22,Default,,0,0,0,,Jadi kamu mangaka, ya!
+Dialogue: 0,0:03:33.22,0:03:34.51,Default,,0,0,0,,Tidak, itu hanya hobiku.
+Dialogue: 0,0:03:34.51,0:03:35.95,Default,,0,0,0,,Kamu menggambar manga apa?
+Dialogue: 0,0:03:37.03,0:03:40.12,Default,,0,0,0,,Manga kisah pertempuran romantis.
+Dialogue: 0,0:03:40.12,0:03:41.36,Default,,0,0,0,,Singkatnya, doujinshi.
+Dialogue: 0,0:03:41.36,0:03:43.45,Default,,0,0,0,,Wah, hebat!
+Dialogue: 0,0:03:43.99,0:03:46.46,Default,,0,0,0,,Foto-foto ini akan jadi bahan referensiku.
+Dialogue: 0,0:03:47.09,0:03:50.20,Default,,0,0,0,,Berarti tanganku akan ada di mangamu?
+Dialogue: 0,0:03:50.20,0:03:51.04,Default,,0,0,0,,Eh.
+Dialogue: 0,0:03:51.04,0:03:52.67,Default,,0,0,0,,Kalau genrenya pertarungan,
+Dialogue: 0,0:03:52.67,0:03:54.96,Default,,0,0,0,,bukankah kamu butuh pose\Nyang terlihat kuat?
+Dialogue: 0,0:03:54.96,0:03:56.57,Default,,0,0,0,,Pose seperti sedang bertarung!
+Dialogue: 0,0:04:00.39,0:04:01.72,Default,,0,0,0,,Benar.
+Dialogue: 0,0:04:01.72,0:04:04.30,Default,,0,0,0,,Bagaimana kalau memegang sesuatu seperti ini?
+Dialogue: 0,0:04:07.06,0:04:08.76,Default,,0,0,0,,Bagaimana kalau coba ikat tanganmu?
+Dialogue: 0,0:04:08.76,0:04:11.11,Default,,0,0,0,,Oh, boleh juga.
+Dialogue: 0,0:04:11.11,0:04:12.65,Default,,0,0,0,,Buat pose pura-pura kesakitan.
+Dialogue: 0,0:04:12.65,0:04:14.22,Default,,0,0,0,,Pura-pura kesakitan?
+Dialogue: 0,0:04:15.88,0:04:17.59,Default,,0,0,0,,Mereka sedang apa?
+Dialogue: 0,0:04:17.59,0:04:18.61,Default,,0,0,0,,Entahlah.
+Dialogue: 0,0:04:19.11,0:04:21.64,Default,,0,0,0,,Selanjutnya pose apa lagi?
+Dialogue: 0,0:04:24.08,0:04:25.12,Default,,0,0,0,,E-Eh…
+Dialogue: 0,0:04:27.16,0:04:29.12,Default,,0,0,0,,Fuji, bisa lepaskan ikatan ini?
+Dialogue: 0,0:04:29.12,0:04:30.48,Default,,0,0,0,,Eh?
+Dialogue: 0,0:04:32.13,0:04:35.13,Default,,0,0,0,,Eh?
+Dialogue: 0,0:04:36.26,0:04:37.76,Default,,0,0,0,,Fuji?
+Dialogue: 0,0:04:39.84,0:04:41.14,Default,,0,0,0,,Judulnya adalah...
+Dialogue: 0,0:04:41.60,0:04:43.09,Default,,0,0,0,,Gulingkan.
+Dialogue: 0,0:04:43.89,0:04:45.39,Default,,0,0,0,,Keren!
+Dialogue: 0,0:04:45.39,0:04:46.81,Default,,0,0,0,,Hei.
+Dialogue: 0,0:04:48.39,0:04:50.01,Default,,0,0,0,,Oh, Kohaku.
+Dialogue: 0,0:04:50.01,0:04:51.08,Default,,0,0,0,,Kenapa kamu ada di sini?
+Dialogue: 0,0:04:51.08,0:04:52.69,Default,,0,0,0,,Kami sedang di bagian yang bagus.
+Dialogue: 0,0:04:52.69,0:04:55.90,Default,,0,0,0,,Kalian tidak sadar ini tempat umum?
+Dialogue: 0,0:04:56.75,0:04:58.53,Default,,0,0,0,,Fuji belum kembali,
+Dialogue: 0,0:04:58.53,0:05:01.08,Default,,0,0,0,,aku bertanya pada Suo\Ndan dia bilang kamu di sini.
+Dialogue: 0,0:05:01.08,0:05:02.41,Default,,0,0,0,,Lalu
+Dialogue: 0,0:05:02.41,0:05:05.00,Default,,0,0,0,,kalian berempat sedang apa di sini?
+Dialogue: 0,0:05:05.58,0:05:06.81,Default,,0,0,0,,Kalian berdua.
+Dialogue: 0,0:05:06.81,0:05:08.85,Default,,0,0,0,,Kukira Asagi dalam bahaya.
+Dialogue: 0,0:05:08.85,0:05:10.29,Default,,0,0,0,,Membuatku kaget saja.
+Dialogue: 0,0:05:11.75,0:05:12.84,Default,,0,0,0,,Begini,
+Dialogue: 0,0:05:12.84,0:05:15.00,Default,,0,0,0,,kalau kamu tak suka\Nadegan syur seperti ini,
+Dialogue: 0,0:05:15.00,0:05:16.49,Default,,0,0,0,,kamu bisa menolaknya.
+Dialogue: 0,0:05:16.49,0:05:17.56,Default,,0,0,0,,Eh, iya.
+Dialogue: 0,0:05:17.56,0:05:19.30,Default,,0,0,0,,Aku memang kaget saat dia mendekatiku.
+Dialogue: 0,0:05:19.76,0:05:21.69,Default,,0,0,0,,Tapi dia sangat wangi.
+Dialogue: 0,0:05:21.69,0:05:23.30,Default,,0,0,0,,Begitu.
+Dialogue: 0,0:05:23.30,0:05:24.43,Default,,0,0,0,,Pokoknya,
+Dialogue: 0,0:05:24.43,0:05:26.17,Default,,0,0,0,,kamu harus pulang, Fuji.
+Dialogue: 0,0:05:26.17,0:05:27.21,Default,,0,0,0,,Eh?
+Dialogue: 0,0:05:27.21,0:05:28.60,Default,,0,0,0,,Ah, Fuji.
+Dialogue: 0,0:05:28.60,0:05:29.81,Default,,0,0,0,,Fuji.
+Dialogue: 0,0:05:30.85,0:05:33.84,Default,,0,0,0,,Kalau butuh model lagi,\Ntinggal panggil aku, ya.
+Dialogue: 0,0:05:34.77,0:05:36.40,Default,,0,0,0,,Aku harus membalas budi.
+Dialogue: 0,0:05:36.40,0:05:37.82,Default,,0,0,0,,Kamu mau apa?
+Dialogue: 0,0:05:38.44,0:05:40.72,Default,,0,0,0,,Aku sebenarnya tidak butuh.
+Dialogue: 0,0:05:41.45,0:05:44.07,Default,,0,0,0,,Ke depannya, aku ingin melihat mangamu.
+Dialogue: 0,0:05:45.95,0:05:48.10,Default,,0,0,0,,Tentu, tapi ratingnya R18.
+Dialogue: 0,0:05:48.10,0:05:49.54,Default,,0,0,0,,Tidak boleh!
+Dialogue: 0,0:05:51.83,0:05:55.97,Default,,0,0,0,,Pada akhirnya,\Naku tak sempat membaca manganya Fuji.
+Dialogue: 0,0:05:55.97,0:05:57.78,Default,,0,0,0,,Padahal aku modelnya.
+Dialogue: 0,0:05:57.78,0:06:00.59,Default,,0,0,0,,Sudah kuduga, kamu ditipu, ya.
+Dialogue: 0,0:06:01.05,0:06:02.59,Default,,0,0,0,,Bukankah itu aneh?
+Dialogue: 0,0:06:03.61,0:06:04.59,Default,,0,0,0,,Apanya yang aneh?
+Dialogue: 0,0:06:04.59,0:06:08.38,Default,,0,0,0,,Kalian mulai bermesraan dengan wanita\Nsetelah kencan buta.
+Dialogue: 0,0:06:08.38,0:06:10.22,Default,,0,0,0,,Tapi kenapa tak terjadi apa pun padaku?
+Dialogue: 0,0:06:10.22,0:06:12.15,Default,,0,0,0,,Aku tidak merasa bermesraan dengannya.
+Dialogue: 0,0:06:12.15,0:06:13.77,Default,,0,0,0,,Aku masih belum bisa melupakan
+Dialogue: 0,0:06:13.77,0:06:16.11,Default,,0,0,0,,kamu bergandengan dengan Suo,\Ndasar pengkhianat.
+Dialogue: 0,0:06:16.11,0:06:19.39,Default,,0,0,0,,Kalau alurnya begini,\NKohaku dan aku yang berikutnya.
+Dialogue: 0,0:06:19.39,0:06:20.86,Default,,0,0,0,,Tapi belum terjadi apa pun!
+Dialogue: 0,0:06:20.86,0:06:22.36,Default,,0,0,0,,Kenapa?
+Dialogue: 0,0:06:22.93,0:06:24.20,Default,,0,0,0,,Jelaskan, Asagi!
+Dialogue: 0,0:06:24.20,0:06:25.53,Default,,0,0,0,,Eh?
+Dialogue: 0,0:06:28.45,0:06:30.12,Default,,0,0,0,,Mungkin dia membencimu?
+Dialogue: 0,0:06:32.12,0:06:33.39,Default,,0,0,0,,Kamu!
+Dialogue: 0,0:06:33.39,0:06:34.82,Default,,0,0,0,,Kenapa bilang begitu?
+Dialogue: 0,0:06:34.82,0:06:36.00,Default,,0,0,0,,Eh, apa aku salah bicara?
+Dialogue: 0,0:06:36.00,0:06:38.13,Default,,0,0,0,,Maaf, Hagi.
+Dialogue: 0,0:06:38.90,0:06:40.02,Default,,0,0,0,,Benar juga,
+Dialogue: 0,0:06:40.57,0:06:43.77,Default,,0,0,0,,jangankan mengobrol,\Nsaat itu kami tak saling menatap.
+Dialogue: 0,0:06:43.77,0:06:46.59,Default,,0,0,0,,Jangan-jangan dia tidak tertarik padaku?
+Dialogue: 0,0:06:48.89,0:06:50.89,Default,,0,0,0,,Aku…
+Dialogue: 0,0:06:52.60,0:06:54.48,Default,,0,0,0,,Aku lebih suka wanita mungil dan manis
+Dialogue: 0,0:06:54.48,0:06:57.68,Default,,0,0,0,,daripada wanita kece dan tampan!
+Dialogue: 0,0:07:00.07,0:07:01.64,Default,,0,0,0,,Wah…
+Dialogue: 0,0:07:02.65,0:07:04.68,Default,,0,0,0,,Terima kasih banyak.
+Dialogue: 0,0:07:11.37,0:07:12.41,Default,,0,0,0,,Halo.
+Dialogue: 0,0:07:13.03,0:07:16.49,Default,,0,0,0,,Kenapa kami selalu bertemu kalian\Nhanya saat berpakaian pria, ya?
+Dialogue: 0,0:07:16.49,0:07:17.62,Default,,0,0,0,,Hah?
+Dialogue: 0,0:07:17.62,0:07:20.93,Default,,0,0,0,,Aku mengantarkan barang belanjaan pelanggan\Nyang ketinggalan.
+Dialogue: 0,0:07:20.93,0:07:22.27,Default,,0,0,0,,Oh, begitu.
+Dialogue: 0,0:07:22.27,0:07:24.36,Default,,0,0,0,,Aku harus kembali ke bar.
+Dialogue: 0,0:07:25.07,0:07:26.30,Default,,0,0,0,,Permisi.
+Dialogue: 0,0:07:26.30,0:07:27.68,Default,,0,0,0,,Eh, tunggu!
+Dialogue: 0,0:07:30.25,0:07:32.89,Default,,0,0,0,,- Kenapa tiba-tiba hujan?\N- Kohaku, ke sini.
+Dialogue: 0,0:07:32.89,0:07:33.93,Default,,0,0,0,,Nanti bisa basah.
+Dialogue: 0,0:07:45.95,0:07:47.74,Default,,0,0,0,,Mungkin hanya hujan lewat.
+Dialogue: 0,0:07:47.74,0:07:50.20,Default,,0,0,0,,Ta-Tak ada momen romantisnya.
+Dialogue: 0,0:07:50.20,0:07:53.54,Default,,0,0,0,,Berteduh bersama seharusnya\Nadegan paling romantis,
+Dialogue: 0,0:07:53.54,0:07:56.21,Default,,0,0,0,,tapi di sampingku adalah wanita tampan.
+Dialogue: 0,0:07:57.00,0:08:00.21,Default,,0,0,0,,Para wanita yang lewat\Njelas hanya tertarik pada Kohaku.
+Dialogue: 0,0:08:00.88,0:08:04.12,Default,,0,0,0,,Andai Kohaku berpakaian\Nsebagai wanita sekarang.
+Dialogue: 0,0:08:04.12,0:08:06.37,Default,,0,0,0,,Di foto itu dia sangat imut.
+Dialogue: 0,0:08:06.37,0:08:08.68,Default,,0,0,0,,Kalau kami berteman,\Napa dia akan berdandan?
+Dialogue: 0,0:08:11.73,0:08:14.37,Default,,0,0,0,,Kohaku, kamu basah kuyup.
+Dialogue: 0,0:08:14.37,0:08:15.73,Default,,0,0,0,,Badanmu basah.
+Dialogue: 0,0:08:15.73,0:08:16.73,Default,,0,0,0,,Eh?
+Dialogue: 0,0:08:17.98,0:08:19.23,Default,,0,0,0,,- Tangkap ini!\N- Apa?
+Dialogue: 0,0:08:19.23,0:08:21.48,Default,,0,0,0,,A-Aku sama sekali tidak terangsang!
+Dialogue: 0,0:08:21.48,0:08:23.40,Default,,0,0,0,,Aku hanya merasa kurang pantas saja!
+Dialogue: 0,0:08:23.40,0:08:25.18,Default,,0,0,0,,Pakai jaket itu untuk menutupinya!
+Dialogue: 0,0:08:25.18,0:08:28.15,Default,,0,0,0,,Tapi nanti pakaianmu basah.
+Dialogue: 0,0:08:28.15,0:08:31.74,Default,,0,0,0,,Itu tidak penting,\Nbisa gawat kalau kamu terkena demam.
+Dialogue: 0,0:08:31.74,0:08:34.52,Default,,0,0,0,,Kalau begitu, aku akan memakainya.
+Dialogue: 0,0:08:34.52,0:08:36.50,Default,,0,0,0,,Silakan dipakai.
+Dialogue: 0,0:08:38.08,0:08:42.53,Default,,0,0,0,,Kohaku memakai pakaian pria,\Ntapi kenapa aku malah malu?
+Dialogue: 0,0:08:42.53,0:08:44.84,Default,,0,0,0,,Aku tak perlu malu\Nkarena dia terlihat seperti pria.
+Dialogue: 0,0:08:53.18,0:08:54.85,Default,,0,0,0,,Hah? Dia manis sekali.
+Dialogue: 0,0:08:54.85,0:08:58.41,Default,,0,0,0,,Tidak, aneh rasanya\Nmenyebut wanita tampan manis!
+Dialogue: 0,0:08:59.27,0:09:00.31,Default,,0,0,0,,Aku ini pria.
+Dialogue: 0,0:09:00.31,0:09:02.44,Default,,0,0,0,,Mau bagaimanapun,\NKohaku tetaplah seorang wanita.
+Dialogue: 0,0:09:02.44,0:09:03.23,Default,,0,0,0,,Benar!
+Dialogue: 0,0:09:03.23,0:09:06.15,Default,,0,0,0,,Jantungku berdebar\Nkarena dia memang wanita imut!
+Dialogue: 0,0:09:06.15,0:09:08.49,Default,,0,0,0,,Bukan karena aku tertarik\Npada wanita tampan.
+Dialogue: 0,0:09:09.28,0:09:10.28,Default,,0,0,0,,Hagi?
+Dialogue: 0,0:09:11.66,0:09:13.41,Default,,0,0,0,,Kalian berdua.
+Dialogue: 0,0:09:14.01,0:09:16.41,Default,,0,0,0,,Kalau tak keberatan,\Nsilakan pakai payung ini.
+Dialogue: 0,0:09:16.41,0:09:18.74,Default,,0,0,0,,Maaf payungnya hanya satu.
+Dialogue: 0,0:09:19.71,0:09:21.19,Default,,0,0,0,,Maaf.
+Dialogue: 0,0:09:21.19,0:09:22.92,Default,,0,0,0,,Terima kasih banyak.
+Dialogue: 0,0:09:24.92,0:09:27.39,Default,,0,0,0,,Hagi, kamu mau ke stasiun?
+Dialogue: 0,0:09:27.39,0:09:28.72,Default,,0,0,0,,Aku akan mengantarmu.
+Dialogue: 0,0:09:28.72,0:09:30.30,Default,,0,0,0,,Tidak, aku yang akan mengantarmu!
+Dialogue: 0,0:09:30.30,0:09:32.43,Default,,0,0,0,,- Tapi…\N- Tidak apa-apa.
+Dialogue: 0,0:09:36.18,0:09:39.43,Default,,0,0,0,,Jadi ini adegan sepayung berdua, ya.
+Dialogue: 0,0:09:40.25,0:09:42.27,Default,,0,0,0,,Sial, aku menyenggol bahunya!
+Dialogue: 0,0:09:42.27,0:09:43.44,Default,,0,0,0,,Dia sangat kurus!
+Dialogue: 0,0:09:43.44,0:09:45.41,Default,,0,0,0,,Dia wanita tampan.
+Dialogue: 0,0:09:45.41,0:09:47.44,Default,,0,0,0,,Aku tak boleh cenat-cenut!
+Dialogue: 0,0:09:47.44,0:09:49.07,Default,,0,0,0,,Ini bar kami.
+Dialogue: 0,0:09:49.07,0:09:50.02,Default,,0,0,0,,Dekat sekali!
+Dialogue: 0,0:09:52.49,0:09:54.52,Default,,0,0,0,,Terima kasih sudah mengantarku.
+Dialogue: 0,0:09:54.52,0:09:56.41,Default,,0,0,0,,Oh, ini tidak seberapa.
+Dialogue: 0,0:09:56.41,0:09:58.05,Default,,0,0,0,,Mau masuk ke dalam?
+Dialogue: 0,0:09:58.05,0:10:00.33,Default,,0,0,0,,Ah, tidak, itu terlalu menantang!
+Dialogue: 0,0:10:00.33,0:10:01.37,Default,,0,0,0,,Lain kali saja.
+Dialogue: 0,0:10:01.37,0:10:03.29,Default,,0,0,0,,- Sampai nanti!\N- Iya.
+Dialogue: 0,0:10:04.75,0:10:06.17,Default,,0,0,0,,Anu!
+Dialogue: 0,0:10:06.17,0:10:08.46,Default,,0,0,0,,Kapan aku harus mengembalikan jaketmu?
+Dialogue: 0,0:10:28.73,0:10:29.98,Default,,0,0,0,,Tokiwa!
+Dialogue: 0,0:10:29.98,0:10:31.74,Default,,0,0,0,,Wah, ada apa?
+Dialogue: 0,0:10:31.74,0:10:35.67,Default,,0,0,0,,Jantungku nyaris lepas!
+Dialogue: 0,0:10:35.67,0:10:37.54,Default,,0,0,0,,Aku tak sengaja meninggalkan jaketku!
+Dialogue: 0,0:10:37.54,0:10:39.49,Default,,0,0,0,,Apa maksudmu?
+Dialogue: 0,0:10:41.50,0:10:43.40,Default,,0,0,0,,Sudah jelas ini milik pria.
+Dialogue: 0,0:10:43.40,0:10:44.26,Default,,0,0,0,,Milik siapa?
+Dialogue: 0,0:10:44.26,0:10:46.00,Default,,0,0,0,,Eh, milik siapa?
+Dialogue: 0,0:10:46.00,0:10:48.20,Default,,0,0,0,,Kembalilah bekerja.
+Dialogue: 0,0:10:54.30,0:10:56.48,Default,,0,0,0,,Ayo, Tokiwa.
+Dialogue: 0,0:10:56.48,0:10:58.30,Default,,0,0,0,,Pegang dengan benar.
+Dialogue: 0,0:10:59.68,0:11:01.72,Default,,0,0,0,,Kalau bergetar begitu akan jatuh.
+Dialogue: 0,0:11:02.62,0:11:05.33,Default,,0,0,0,,Aku akan memandumu dengan baik.
+Dialogue: 0,0:11:05.33,0:11:08.85,Default,,0,0,0,,Kenapa bisa berakhir seperti ini?
+Dialogue: 0,0:11:11.78,0:11:13.69,Default,,0,0,0,,Kamu ingin kami datang ke barmu?
+Dialogue: 0,0:11:14.49,0:11:17.07,Default,,0,0,0,,Kami juga menyambut pelanggan pria.
+Dialogue: 0,0:11:17.07,0:11:19.58,Default,,0,0,0,,Kenapa tiba-tiba begini?
+Dialogue: 0,0:11:20.87,0:11:25.30,Default,,0,0,0,,Padahal kuharap kamu berinisiatif datang,
+Dialogue: 0,0:11:25.30,0:11:27.57,Default,,0,0,0,,tapi sepertinya kamu tidak ada niatnya.
+Dialogue: 0,0:11:28.08,0:11:30.10,Default,,0,0,0,,Tokiwa, aku mau ke sana!
+Dialogue: 0,0:11:30.10,0:11:31.00,Default,,0,0,0,,Ayo kita ke sana!
+Dialogue: 0,0:11:31.00,0:11:34.23,Default,,0,0,0,,Yah, kalau hanya sekali boleh saja.
+Dialogue: 0,0:11:34.23,0:11:35.66,Default,,0,0,0,,Baiklah, sudah diputuskan.
+Dialogue: 0,0:11:36.09,0:11:37.89,Default,,0,0,0,,Meski begitu,
+Dialogue: 0,0:11:37.89,0:11:39.88,Default,,0,0,0,,aku masih tak berani masuk.
+Dialogue: 0,0:11:41.10,0:11:43.00,Default,,0,0,0,,Barnya berkilauan.
+Dialogue: 0,0:11:43.00,0:11:46.35,Default,,0,0,0,,Kita betulan boleh masuk?
+Dialogue: 0,0:11:46.35,0:11:47.35,Default,,0,0,0,,Boleh.
+Dialogue: 0,0:11:48.10,0:11:49.95,Default,,0,0,0,,Suo.
+Dialogue: 0,0:11:49.95,0:11:52.96,Default,,0,0,0,,Aku pikir kalian sedang apa\Nkarena belum masuk ke dalam.
+Dialogue: 0,0:11:52.96,0:11:53.94,Default,,0,0,0,,Di mana Hagi?
+Dialogue: 0,0:11:53.94,0:11:55.49,Default,,0,0,0,,Dia...
+Dialogue: 0,0:11:55.49,0:11:58.03,Default,,0,0,0,,Kalau bertemu Kohaku sekarang,
+Dialogue: 0,0:11:58.03,0:12:00.53,Default,,0,0,0,,aku yakin pasti akan gawat.
+Dialogue: 0,0:12:00.53,0:12:02.91,Default,,0,0,0,,Bisa saja kita masuk ke pintu yang aneh.
+Dialogue: 0,0:12:02.91,0:12:05.00,Default,,0,0,0,,Jadi aku tak yakin akan ikut.
+Dialogue: 0,0:12:05.51,0:12:06.36,Default,,0,0,0,,Dia bilang begitu.
+Dialogue: 0,0:12:07.66,0:12:09.30,Default,,0,0,0,,Ya sudah, ayo masuk.
+Dialogue: 0,0:12:11.45,0:12:14.00,Default,,0,0,0,,Selamat datang di Rose,\Nbar bertema pakaian pria.
+Dialogue: 0,0:12:14.93,0:12:16.72,Default,,0,0,0,,- Selamat datang.\N- Selamat datang.
+Dialogue: 0,0:12:18.22,0:12:19.21,Default,,0,0,0,,Tunggu sebentar.
+Dialogue: 0,0:12:19.21,0:12:21.51,Default,,0,0,0,,Tidak ada waktu untuk menunggu.
+Dialogue: 0,0:12:21.51,0:12:23.28,Default,,0,0,0,,- Ruangan ini penuh wanita tampan.\N- Halo!
+Dialogue: 0,0:12:23.28,0:12:24.95,Default,,0,0,0,,Tempat apa ini?
+Dialogue: 0,0:12:24.95,0:12:27.02,Default,,0,0,0,,Jangan takut.
+Dialogue: 0,0:12:27.52,0:12:28.95,Default,,0,0,0,,Silakan diminum.
+Dialogue: 0,0:12:28.95,0:12:30.21,Default,,0,0,0,,Ini menu kami.
+Dialogue: 0,0:12:30.21,0:12:31.44,Default,,0,0,0,,Mau minum apa?
+Dialogue: 0,0:12:31.44,0:12:34.04,Default,,0,0,0,,Aku merekomendasikan koktail spesial kami.
+Dialogue: 0,0:12:34.04,0:12:35.32,Default,,0,0,0,,Kalau begitu, aku mau itu.
+Dialogue: 0,0:12:35.32,0:12:36.15,Default,,0,0,0,,Oke.
+Dialogue: 0,0:12:37.20,0:12:38.24,Default,,0,0,0,,Fuji.
+Dialogue: 0,0:12:44.16,0:12:45.95,Default,,0,0,0,,Keren.
+Dialogue: 0,0:12:55.63,0:12:56.68,Default,,0,0,0,,Silakan.
+Dialogue: 0,0:12:57.55,0:12:59.50,Default,,0,0,0,,Indah sekali.
+Dialogue: 0,0:12:59.50,0:13:01.05,Default,,0,0,0,,Warna apa ini?
+Dialogue: 0,0:13:01.57,0:13:02.76,Default,,0,0,0,,Ini warna CP-ku.
+Dialogue: 0,0:13:02.76,0:13:04.30,Default,,0,0,0,,Warna CP-mu?
+Dialogue: 0,0:13:04.30,0:13:06.84,Default,,0,0,0,,Bagian atas adalah penyerang,\Nbagian bawah adalah penerima.
+Dialogue: 0,0:13:08.27,0:13:10.36,Default,,0,0,0,,Entah kenapa, saat mereka berinteraksi,
+Dialogue: 0,0:13:10.36,0:13:11.70,Default,,0,0,0,,aku merasa tenang.
+Dialogue: 0,0:13:11.70,0:13:13.81,Default,,0,0,0,,Komunikasi mereka berdua\Nsama seperti biasanya.
+Dialogue: 0,0:13:14.69,0:13:17.19,Default,,0,0,0,,Tapi bagaimana menjelaskannya, ya.
+Dialogue: 0,0:13:17.19,0:13:20.32,Default,,0,0,0,,Ini sangat berbeda dari kafe pelayan.
+Dialogue: 0,0:13:20.32,0:13:22.32,Default,,0,0,0,,Kafe pelayan?
+Dialogue: 0,0:13:22.32,0:13:23.62,Default,,0,0,0,,Eh?
+Dialogue: 0,0:13:23.62,0:13:25.30,Default,,0,0,0,,Kamu pernah ke sana?
+Dialogue: 0,0:13:25.30,0:13:27.09,Default,,0,0,0,,Hagi pernah mengajakku,
+Dialogue: 0,0:13:27.09,0:13:28.58,Default,,0,0,0,,tapi hanya sekali.
+Dialogue: 0,0:13:30.39,0:13:31.71,Default,,0,0,0,,Kami memesan telur dadar.
+Dialogue: 0,0:13:32.75,0:13:33.71,Default,,0,0,0,,Setelah itu,
+Dialogue: 0,0:13:33.71,0:13:35.67,Default,,0,0,0,,kami langsung pulang.
+Dialogue: 0,0:13:38.37,0:13:39.72,Default,,0,0,0,,Suo?
+Dialogue: 0,0:13:39.72,0:13:42.15,Default,,0,0,0,,Bagaimana kalau coba telur dadar\Nbuatan kami juga?
+Dialogue: 0,0:13:43.10,0:13:44.22,Default,,0,0,0,,Tolong bawakan satu.
+Dialogue: 0,0:13:44.22,0:13:45.42,Default,,0,0,0,,Baik, silakan.
+Dialogue: 0,0:13:45.42,0:13:46.60,Default,,0,0,0,,Cepat sekali.
+Dialogue: 0,0:13:46.60,0:13:48.69,Default,,0,0,0,,Nah, ambil saus tomatnya.
+Dialogue: 0,0:13:48.69,0:13:50.60,Default,,0,0,0,,Eh, untukku?
+Dialogue: 0,0:13:51.31,0:13:53.01,Default,,0,0,0,,Nah.
+Dialogue: 0,0:13:58.61,0:14:00.51,Default,,0,0,0,,Apa kamu tak terlalu dekat?
+Dialogue: 0,0:14:00.51,0:14:01.86,Default,,0,0,0,,Kami menggunakan saus tomat,
+Dialogue: 0,0:14:01.86,0:14:03.70,Default,,0,0,0,,menuangkannya bersama adalah gaya kami.
+Dialogue: 0,0:14:03.70,0:14:06.12,Default,,0,0,0,,Eh, tunggu dulu!
+Dialogue: 0,0:14:06.74,0:14:08.40,Default,,0,0,0,,Nah, Tokiwa.
+Dialogue: 0,0:14:08.40,0:14:10.13,Default,,0,0,0,,Pegang dengan benar.
+Dialogue: 0,0:14:10.13,0:14:12.01,Default,,0,0,0,,Kalau gemetar begitu, tak akan terbuka.
+Dialogue: 0,0:14:14.55,0:14:17.31,Default,,0,0,0,,Aku akan memandumu dengan baik.
+Dialogue: 0,0:14:24.93,0:14:25.99,Default,,0,0,0,,Kamu baik-baik saja?
+Dialogue: 0,0:14:25.99,0:14:28.89,Default,,0,0,0,,Aku tak ingat apa yang terjadi\Nsetelah membuka saus tomatnya.
+Dialogue: 0,0:14:28.89,0:14:31.40,Default,,0,0,0,,Suo, hari ini kamu sangat agresif.
+Dialogue: 0,0:14:31.40,0:14:32.54,Default,,0,0,0,,Benarkah?
+Dialogue: 0,0:14:32.54,0:14:34.52,Default,,0,0,0,,Tapi tulisanmu bagus.
+Dialogue: 0,0:14:34.52,0:14:35.67,Default,,0,0,0,,Lihat.
+Dialogue: 0,0:14:39.29,0:14:40.92,Default,,0,0,0,,Su-Suo.
+Dialogue: 0,0:14:40.92,0:14:42.05,Default,,0,0,0,,Apa ini?
+Dialogue: 0,0:14:45.53,0:14:47.91,Default,,0,0,0,,Moe moe kyun.
+Dialogue: 0,0:14:48.66,0:14:50.67,Default,,0,0,0,,Antara aku dan pelayan,
+Dialogue: 0,0:14:50.67,0:14:52.66,Default,,0,0,0,,siapa yang membuatmu berdebar?
+Dialogue: 0,0:14:54.26,0:14:57.67,Default,,0,0,0,,Su-Suo.
+Dialogue: 0,0:14:59.30,0:15:01.50,Default,,0,0,0,,Dia sangat ingin tahu jawabannya.
+Dialogue: 0,0:15:01.50,0:15:02.68,Default,,0,0,0,,Kenapa?
+Dialogue: 0,0:15:02.68,0:15:04.30,Default,,0,0,0,,Minumannya enak!
+Dialogue: 0,0:15:04.30,0:15:05.84,Default,,0,0,0,,Aku mau tambah!
+Dialogue: 0,0:15:05.84,0:15:07.32,Default,,0,0,0,,Segera.
+Dialogue: 0,0:15:08.18,0:15:09.68,Default,,0,0,0,,Selamat datang.
+Dialogue: 0,0:15:11.77,0:15:13.85,Default,,0,0,0,,Pengunjung yang datang makin banyak.
+Dialogue: 0,0:15:13.85,0:15:17.40,Default,,0,0,0,,Kami harus pulang sekarang.
+Dialogue: 0,0:15:17.40,0:15:20.04,Default,,0,0,0,,Jadi…
+Dialogue: 0,0:15:20.66,0:15:24.01,Default,,0,0,0,,Aku tidak bisa makan\Nkalau kamu terus menatapku begitu.
+Dialogue: 0,0:15:25.20,0:15:27.40,Default,,0,0,0,,Kamu belum menyentuh sendokmu.
+Dialogue: 0,0:15:27.40,0:15:28.70,Default,,0,0,0,,Mau aku suapi?
+Dialogue: 0,0:15:28.70,0:15:31.00,Default,,0,0,0,,Aku bisa makan sendiri.
+Dialogue: 0,0:15:31.00,0:15:32.83,Default,,0,0,0,,Aku mau disuapi.
+Dialogue: 0,0:15:33.55,0:15:35.33,Default,,0,0,0,,Kamu juga harus makan sendiri!
+Dialogue: 0,0:15:36.71,0:15:37.81,Default,,0,0,0,,Suo.
+Dialogue: 0,0:15:37.81,0:15:39.62,Default,,0,0,0,,Meja 2 memanggilmu.
+Dialogue: 0,0:15:40.67,0:15:42.31,Default,,0,0,0,,Tunggu sebentar, ya.
+Dialogue: 0,0:15:44.59,0:15:46.59,Default,,0,0,0,,Hai, maaf menunggu.
+Dialogue: 0,0:15:46.59,0:15:50.72,Default,,0,0,0,,Suo sangat populer.
+Dialogue: 0,0:15:50.72,0:15:53.54,Default,,0,0,0,,Dia mungkin tak punya waktu\Nuntuk orang sepertiku.
+Dialogue: 0,0:15:54.60,0:15:56.34,Default,,0,0,0,,Ah, hei.
+Dialogue: 0,0:15:56.34,0:15:58.73,Default,,0,0,0,,Kohaku, ikutlah mengobrol dengan kami.
+Dialogue: 0,0:16:00.98,0:16:02.11,Default,,0,0,0,,Apa?
+Dialogue: 0,0:16:02.11,0:16:03.43,Default,,0,0,0,,Eh?
+Dialogue: 0,0:16:03.43,0:16:05.74,Default,,0,0,0,,A-Anu, mari mengobrol.
+Dialogue: 0,0:16:07.07,0:16:08.73,Default,,0,0,0,,Mengobrol, ya.
+Dialogue: 0,0:16:08.73,0:16:09.74,Default,,0,0,0,,Boleh.
+Dialogue: 0,0:16:10.70,0:16:13.56,Default,,0,0,0,,Kalian harus hibur aku, ya.
+Dialogue: 0,0:16:14.86,0:16:16.36,Default,,0,0,0,,Kohaku.
+Dialogue: 0,0:16:17.50,0:16:20.24,Default,,0,0,0,,Oi, gelasmu kosong.
+Dialogue: 0,0:16:21.50,0:16:22.97,Default,,0,0,0,,Apa boleh buat.
+Dialogue: 0,0:16:22.97,0:16:24.47,Default,,0,0,0,,Pesan yang sama lagi saja, ya?
+Dialogue: 0,0:16:24.47,0:16:25.51,Default,,0,0,0,,I-Iya.
+Dialogue: 0,0:16:27.02,0:16:29.01,Default,,0,0,0,,Diam dan tunggu, ya.
+Dialogue: 0,0:16:29.01,0:16:31.51,Default,,0,0,0,,Eh?
+Dialogue: 0,0:16:32.25,0:16:33.32,Default,,0,0,0,,Fuji.
+Dialogue: 0,0:16:33.32,0:16:36.02,Default,,0,0,0,,Tolong buat dua koktail lagi.
+Dialogue: 0,0:16:36.02,0:16:37.27,Default,,0,0,0,,45 poin.
+Dialogue: 0,0:16:37.27,0:16:38.23,Default,,0,0,0,,Apa?
+Dialogue: 0,0:16:38.23,0:16:41.02,Default,,0,0,0,,Kenapa?\NAku sudah bersikap seperti bos arogan!
+Dialogue: 0,0:16:41.58,0:16:42.44,Default,,0,0,0,,Bos yang arogan
+Dialogue: 0,0:16:42.44,0:16:45.70,Default,,0,0,0,,tak akan menyentuh kepala pria\Nyang baru dia temui.
+Dialogue: 0,0:16:47.65,0:16:48.78,Default,,0,0,0,,Kalau begitu,
+Dialogue: 0,0:16:48.78,0:16:52.41,Default,,0,0,0,,kenapa hanya aku\Nyang dapat karakter bos arogan?
+Dialogue: 0,0:16:52.41,0:16:54.79,Default,,0,0,0,,Kami juga dapat.
+Dialogue: 0,0:16:54.79,0:16:59.39,Default,,0,0,0,,Suo adalah pangeran dan aku tipe pemalas.
+Dialogue: 0,0:16:59.39,0:17:02.44,Default,,0,0,0,,Itu memang sikap aslimu.
+Dialogue: 0,0:17:02.93,0:17:04.63,Default,,0,0,0,,Ada juga tipe yang ceria
+Dialogue: 0,0:17:04.63,0:17:06.30,Default,,0,0,0,,dan tipe kakak yang peduli.
+Dialogue: 0,0:17:06.84,0:17:10.30,Default,,0,0,0,,Tapi aku tidak familier\Ndengan karakter bos arogan.
+Dialogue: 0,0:17:10.98,0:17:14.30,Default,,0,0,0,,Bos arogan itu berwawasan luas.
+Dialogue: 0,0:17:14.87,0:17:16.89,Default,,0,0,0,,Saat pertama kali menatap,\Ndia sangat arogan
+Dialogue: 0,0:17:16.89,0:17:20.73,Default,,0,0,0,,tapi kadang ceroboh dan baik\Npada orang yang dekat dengannya.
+Dialogue: 0,0:17:21.31,0:17:23.67,Default,,0,0,0,,Dari situlah cara membuat orang lain\Nsuka padamu.
+Dialogue: 0,0:17:23.67,0:17:27.32,Default,,0,0,0,,Itu referensi dari manga favoritmu, kan?
+Dialogue: 0,0:17:27.32,0:17:29.75,Default,,0,0,0,,Kamu harus bersikap lebih sadis lagi.
+Dialogue: 0,0:17:29.75,0:17:31.24,Default,,0,0,0,,Jangan terlalu lembut pada mereka.
+Dialogue: 0,0:17:31.24,0:17:33.24,Default,,0,0,0,,Apa yang terjadi pada Kohaku?
+Dialogue: 0,0:17:33.24,0:17:34.83,Default,,0,0,0,,Apa dia selalu seperti ini?
+Dialogue: 0,0:17:34.83,0:17:38.66,Default,,0,0,0,,Dia berbeda dari biasanya\Ndan membuatku berdebar.
+Dialogue: 0,0:17:38.66,0:17:41.53,Default,,0,0,0,,Aku sempat mengira dia marah.
+Dialogue: 0,0:17:41.53,0:17:44.20,Default,,0,0,0,,Dia bahkan menepuk kepalaku.
+Dialogue: 0,0:17:44.20,0:17:45.71,Default,,0,0,0,,Sudah lama tidak ada yang menepukku.
+Dialogue: 0,0:17:45.71,0:17:47.28,Default,,0,0,0,,Aku jadi agak malu.
+Dialogue: 0,0:17:49.62,0:17:50.72,Default,,0,0,0,,Barusan itu apa?
+Dialogue: 0,0:17:50.72,0:17:52.20,Default,,0,0,0,,Ini.
+Dialogue: 0,0:17:53.09,0:17:54.77,Default,,0,0,0,,Oh, iya,
+Dialogue: 0,0:17:54.77,0:17:56.69,Default,,0,0,0,,kapan Hagi datang kemari?
+Dialogue: 0,0:17:57.84,0:18:00.60,Default,,0,0,0,,Hagi bilang tidak akan datang hari ini.
+Dialogue: 0,0:18:00.60,0:18:03.10,Default,,0,0,0,,Hah? Hagi tidak datang?
+Dialogue: 0,0:18:03.10,0:18:04.60,Default,,0,0,0,,- Berisik.\N- Aduh, sakit.
+Dialogue: 0,0:18:05.14,0:18:05.96,Default,,0,0,0,,Kalau begitu,
+Dialogue: 0,0:18:05.96,0:18:09.02,Default,,0,0,0,,kapan aku bisa mengembalikan jaket\Nyang dia pinjamkan tempo hari?
+Dialogue: 0,0:18:09.02,0:18:10.61,Default,,0,0,0,,Ko-Kohaku?
+Dialogue: 0,0:18:14.24,0:18:15.49,Default,,0,0,0,,Bos arogan.
+Dialogue: 0,0:18:16.62,0:18:17.79,Default,,0,0,0,,A-Apa dia marah?
+Dialogue: 0,0:18:17.79,0:18:20.12,Default,,0,0,0,,Dia marah, tapi kenapa?
+Dialogue: 0,0:18:20.12,0:18:24.62,Default,,0,0,0,,Di-Dia meminjamkanku barang lalu kabur, ya.
+Dialogue: 0,0:18:25.52,0:18:27.63,Default,,0,0,0,,Dia berani sekali.
+Dialogue: 0,0:18:27.63,0:18:28.76,Default,,0,0,0,,Eh?
+Dialogue: 0,0:18:29.93,0:18:31.63,Default,,0,0,0,,Beri tahu pada Hagi!
+Dialogue: 0,0:18:31.63,0:18:34.98,Default,,0,0,0,,Aku pasti akan membayar utangku padanya.
+Dialogue: 0,0:18:34.98,0:18:36.89,Default,,0,0,0,,Suruh dia mengingat itu.
+Dialogue: 0,0:18:48.44,0:18:52.53,Default,,0,0,0,,Apa yang Hagi lakukan pada Kohaku?
+Dialogue: 0,0:18:52.53,0:18:54.87,Default,,0,0,0,,Dia sangat marah.
+Dialogue: 0,0:18:55.66,0:18:57.82,Default,,0,0,0,,- Terima kasih banyak.\N- Terima kasih banyak.
+Dialogue: 0,0:19:00.80,0:19:04.29,Default,,0,0,0,,Sepertinya akting jadi bos arogan\Ntak cocok untukku.
+Dialogue: 0,0:19:06.66,0:19:07.89,Default,,0,0,0,,Benarkah?
+Dialogue: 0,0:19:07.89,0:19:11.17,Default,,0,0,0,,Tapi barusan para pelanggan\Ncukup menyukainya.
+Dialogue: 0,0:19:11.17,0:19:13.58,Default,,0,0,0,,I-Itu mungkin benar.
+Dialogue: 0,0:19:13.58,0:19:16.68,Default,,0,0,0,,Tapi aku tak tahu harus akting apa,\Njadi terasa masih sulit.
+Dialogue: 0,0:19:16.68,0:19:19.00,Default,,0,0,0,,Kalau begitu, mau coba peran lain?
+Dialogue: 0,0:19:19.00,0:19:20.86,Default,,0,0,0,,Eh, memangnya boleh?
+Dialogue: 0,0:19:20.86,0:19:22.31,Default,,0,0,0,,Kamu tipe yang berdedikasi,
+Dialogue: 0,0:19:22.31,0:19:24.31,Default,,0,0,0,,aku yakin kamu pasti bisa mengatasinya!
+Dialogue: 0,0:19:24.31,0:19:26.94,Default,,0,0,0,,Fuji, peran yang lainnya apa saja?
+Dialogue: 0,0:19:33.19,0:19:35.64,Default,,0,0,0,,Semuanya tipe karakter yang abnormal.
+Dialogue: 0,0:19:35.64,0:19:37.95,Default,,0,0,0,,Apa tidak ada tipe karakter lain lagi?
+Dialogue: 0,0:19:37.95,0:19:40.59,Default,,0,0,0,,Ada tipe normal yang membosankan,\Ntapi aku membuangnya.
+Dialogue: 0,0:19:40.59,0:19:41.95,Default,,0,0,0,,Kamu membuangnya?
+Dialogue: 0,0:19:45.75,0:19:46.88,Default,,0,0,0,,Bagaimana?
+Dialogue: 0,0:19:46.88,0:19:48.50,Default,,0,0,0,,Peran mesum tidak dihitung,
+Dialogue: 0,0:19:48.50,0:19:51.01,Default,,0,0,0,,bagaimana kalau aku ambil peran\Nsindrom kelas 8?
+Dialogue: 0,0:19:51.01,0:19:53.52,Default,,0,0,0,,Oh, sindrom kelas 8...
+Dialogue: 0,0:19:54.26,0:19:57.97,Default,,0,0,0,,Eh, Fuji, kamu baik-baik saja?
+Dialogue: 0,0:19:58.63,0:20:02.22,Default,,0,0,0,,Mata kananku sakit.
+Dialogue: 0,0:20:02.22,0:20:04.72,Default,,0,0,0,,Eh, matamu sakit?
+Dialogue: 0,0:20:04.72,0:20:05.98,Default,,0,0,0,,Oh, tidak cocok.
+Dialogue: 0,0:20:05.98,0:20:09.98,Default,,0,0,0,,Aku terluka karena kamu\Ntidak menyadari leluconku.
+Dialogue: 0,0:20:09.98,0:20:12.61,Default,,0,0,0,,- Ini terlalu sulit untukmu.\N- Jangan menangis.
+Dialogue: 0,0:20:12.61,0:20:14.94,Default,,0,0,0,,Eh?
+Dialogue: 0,0:20:15.82,0:20:18.57,Default,,0,0,0,,Kalau begitu,\Nyang tersisa tinggal yandere.
+Dialogue: 0,0:20:18.57,0:20:20.49,Default,,0,0,0,,Ah, kalau itu...
+Dialogue: 0,0:20:20.49,0:20:23.49,Default,,0,0,0,,Suo pernah mencobanya.
+Dialogue: 0,0:20:24.08,0:20:25.19,Default,,0,0,0,,Aku?
+Dialogue: 0,0:20:27.33,0:20:29.64,Default,,0,0,0,,Kamu barusan menatap orang lain.
+Dialogue: 0,0:20:29.64,0:20:32.88,Default,,0,0,0,,Padahal kamu sudah berjanji\Nhanya akan menatapku.
+Dialogue: 0,0:20:33.34,0:20:35.04,Default,,0,0,0,,Aku sedih sekali.
+Dialogue: 0,0:20:37.09,0:20:40.64,Default,,0,0,0,,Haruskah aku mengurungmu di rumah?
+Dialogue: 0,0:20:40.64,0:20:41.97,Default,,0,0,0,,Bagaimana?
+Dialogue: 0,0:20:43.64,0:20:45.56,Default,,0,0,0,,Tolong kurung aku!
+Dialogue: 0,0:20:45.56,0:20:47.56,Default,,0,0,0,,Aku juga!
+Dialogue: 0,0:20:47.56,0:20:48.89,Default,,0,0,0,,- Aku juga!\N- Eh?
+Dialogue: 0,0:20:48.89,0:20:52.61,Default,,0,0,0,,Banyak orang yang ingin dikurung,\Njadi peran itu dibuang.
+Dialogue: 0,0:20:52.61,0:20:53.98,Default,,0,0,0,,Pernah ada hal seperti itu, ya?
+Dialogue: 0,0:20:53.98,0:20:55.15,Default,,0,0,0,,Eh?
+Dialogue: 0,0:20:55.15,0:20:56.46,Default,,0,0,0,,Kohaku.
+Dialogue: 0,0:20:56.46,0:20:57.40,Default,,0,0,0,,Ya?
+Dialogue: 0,0:20:58.65,0:21:00.29,Default,,0,0,0,,Apa ini? Manga?
+Dialogue: 0,0:21:00.80,0:21:03.45,Default,,0,0,0,,Aku bawa semua manga\Nyang ada karakter bos arogannya.
+Dialogue: 0,0:21:03.45,0:21:05.66,Default,,0,0,0,,Kamu bisa pakai sebagai referensi.
+Dialogue: 0,0:21:05.66,0:21:07.20,Default,,0,0,0,,Kamu sampai repot-repot begini.
+Dialogue: 0,0:21:07.20,0:21:09.52,Default,,0,0,0,,Terima kasih sudah membawanya.
+Dialogue: 0,0:21:10.67,0:21:12.69,Default,,0,0,0,,Kalau kamu yang memerankannya,
+Dialogue: 0,0:21:12.69,0:21:15.56,Default,,0,0,0,,aku yakin kamu pasti akan menjadi\Nbos yang arogan.
+Dialogue: 0,0:21:15.56,0:21:17.04,Default,,0,0,0,,Fuji.
+Dialogue: 0,0:21:18.66,0:21:20.01,Default,,0,0,0,,Benar juga.
+Dialogue: 0,0:21:20.01,0:21:22.68,Default,,0,0,0,,Aku akan berusaha sedikit lebih keras.
+Dialogue: 0,0:21:22.68,0:21:24.80,Default,,0,0,0,,Aku yakin kamu akan menguasainya.
+Dialogue: 0,0:21:24.80,0:21:26.85,Default,,0,0,0,,Tak perlu memaksakan dan nikmati.
+Dialogue: 0,0:21:26.85,0:21:28.17,Default,,0,0,0,,Baik.
+Dialogue: 0,0:21:28.17,0:21:31.00,Default,,0,0,0,,Fuji, aku pinjam mangamu, ya.
+Dialogue: 0,0:21:31.52,0:21:32.69,Default,,0,0,0,,Tapi,
+Dialogue: 0,0:21:32.69,0:21:35.01,Default,,0,0,0,,kalau masih gagal,
+Dialogue: 0,0:21:36.22,0:21:38.39,Default,,0,0,0,,selanjutnya coba peran abang mesum.
+Dialogue: 0,0:21:38.39,0:21:40.70,Default,,0,0,0,,Aku akan berusaha keras.
+Dialogue: 0,0:21:49.96,0:21:51.11,Default,,0,0,0,,Eh?
+Dialogue: 0,0:23:25.26,0:23:26.60,Default,,0,0,0,,Oi, bagaimana ini?
+Dialogue: 0,0:23:26.60,0:23:28.60,Default,,0,0,0,,Pergi ke pub untuk berkencan itu berbahaya!
+Dialogue: 0,0:23:28.60,0:23:29.40,Default,,0,0,0,,Kenapa?
+Dialogue: 0,0:23:29.40,0:23:30.14,Default,,0,0,0,,Aku tidak tahu!
+Dialogue: 0,0:23:30.14,0:23:31.77,Default,,0,0,0,,Tapi di majalah ini bilang begitu!
+Dialogue: 0,0:23:31.77,0:23:33.88,Default,,0,0,0,,Kenapa? Main ke pub itu seru.
+Dialogue: 0,0:23:33.88,0:23:34.98,Default,,0,0,0,,Pasti akan seru!
+Dialogue: 0,0:23:34.98,0:23:35.88,Default,,0,0,0,,Episode selanjutnya,
+Dialogue: 0,0:23:35.88,0:23:38.77,Default,,0,0,0,,Kisah XXX Mengunjungi Pub.
+Dialogue: 0,0:19:30.07,0:19:31.96,Default Above,,0,0,0,,Hanya ini yang tersisa.
+Dialogue: 0,0:19:31.96,0:19:33.19,Default Above,,0,0,0,,Wah...

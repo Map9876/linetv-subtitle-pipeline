@@ -1,0 +1,439 @@
+﻿[Script Info]
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,100,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4,3,2,10,10,10,1
+Style: 4-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-normal,Noto Sans,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 6-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,6,10,10,10,1
+Style: 5-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: 4-exlight,Noto Sans ExtraLight,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,10,10,10,1
+Style: 4-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-black,Noto Sans Black,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: 4-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,4,10,10,10,1
+Style: 5-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,1
+Style: 6-light,Noto Sans Light,65,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,10,10,10,1
+Style: dialogue,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,5,1.5,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.02,0:00:02.89,5-normal,,0,0,0,,{\fs85\bord3\fad(450,0)\c&HCFCED1&\b1\3c&H1D1D1D&\pos(960,845)}Arcantez Castle
+Dialogue: 0,0:00:03.77,0:00:07.19,5-normal,,0,0,0,,{\fs80\bord3\fad(450,480)\c&HCECFD3&\b1\3c&H262927&\pos(519.429,871.429)}The Seitz Army's Objective
+Dialogue: 0,0:00:09.90,0:00:13.53,5-normal,,0,0,0,,{\pos(960,750)\fs70\b1\bord3\c&HCDCDCE&\3c&H27272C&\fad(450,480)}Duke of Seitz,\N{\fs80}Glenda Domartson
+Dialogue: 0,0:00:14.03,0:00:17.66,5-normal,,0,0,0,,{\pos(960,855)\fs80\b1\bord3\c&HCDCDCE&\3c&H27272C&\fad(450,480)}Basamark Salemakhia
+Dialogue: 0,0:00:53.86,0:00:58.07,5-normal,,0,0,0,,{\pos(960,855)\fs80\b1\bord3\c&HCDCDCE&\3c&H27272C&\fad(450,480)}Borots Hagando
+Dialogue: 0,0:04:49.26,0:04:55.02,5-normal,,0,0,0,,{\fs65\bord5\c&H222341&\3c&H2DCEEC&\b1\pos(1523.8,285)}As a Reincarnated Aristocrat,
+Dialogue: 0,0:04:49.26,0:04:55.02,5-normal,,0,0,0,,{\fs65\bord3\c&H222341&\3c&HE8F5F5&\b1\pos(1523.8,285)}As a Reincarnated Aristocrat,
+Dialogue: 0,0:04:49.26,0:04:55.02,4-normal,,0,0,0,,{\fs75\bord3\c&HFCFBF7&\3c&HDFB454&\b1\pos(1253.8,350)}I'll Use My Appraisal Skill
+Dialogue: 0,0:04:49.26,0:04:55.02,4-normal,,0,0,0,,{\fs70\bord3\c&HFCFBF7&\3c&HDFB454&\b1\pos(1253.8,415)}to Rise in the World {\c&H161A43&\3c&HFCFBF7&}S{\c&H12BEE7&}3
+Dialogue: 0,0:04:55.02,0:05:00.02,6-normal,,0,0,0,,{\fad(450,480)\fs70\shad\b1\bord2.5\c&HCDCCCF&\3c&H282828&\pos(1823,917)\4c&H595A58&}Episode 26: Crisis in Canarre
+Dialogue: 0,0:08:52.38,0:08:55.05,5-normal,,0,0,0,,{\fs80\bord3\fad(450,480)\c&HCFCED1&\b1\3c&H1D1D1D&\pos(960,840)}One Week Later
+Comment: 0,0:11:41.52,0:11:45.07,5-normal,,0,0,0,,{\fs80\bord2\c&H222341&\3c&HE8F5F5&\b1\pos(446,662.667)}As a Reincarnated Aristocrat,
+Comment: 0,0:11:41.52,0:11:45.07,5-normal,,0,0,0,,{\fs80\bord3\c&HF9FBF6&\3c&HABA668&\b1\pos(388,722.667)} I'll Use My Appraisal Skill
+Comment: 0,0:11:41.52,0:11:45.07,5-normal,,0,0,0,,{\fs80\bord3\c&HF9FBF6&\3c&H5D8F74&\b1\pos(354,788.667)}to Rise in the World S3
+Comment: 0,0:11:45.23,0:11:48.58,5-normal,,0,0,0,,{\fs80\bord2\c&H222341&\3c&HE8F5F5&\b1\pos(1540,652)}As a Reincarnated Aristocrat,
+Comment: 0,0:11:45.23,0:11:48.58,5-normal,,0,0,0,,{\fs80\bord3\c&HF9FBF6&\3c&HABA668&\b1\pos(1532,724)} I'll Use My Appraisal Skill
+Comment: 0,0:11:45.23,0:11:48.58,5-normal,,0,0,0,,{\fs80\bord3\c&HF9FBF6&\3c&H5D8F74&\b1\pos(1542,790)}to Rise in the World S3
+Dialogue: 0,0:13:20.73,0:13:24.15,5-normal,,0,0,0,,{\fs80\bord3\fad(450,480)\c&HCECFD3&\b1\3c&H1D1D1D&\pos(519.429,871.429)}The Night Before Battle
+Dialogue: 0,0:15:22.23,0:15:25.65,5-normal,,0,0,0,,{\fs80\bord3\fad(450,480)\c&HCECFD3&\b1\3c&H1D1D1D&\pos(519.429,871.429)}Scary
+Dialogue: 0,0:17:40.20,0:17:44.29,5-normal,,0,0,0,,{\fs80\bord3\fad(450,480)\c&HCFCED1&\b1\3c&H1D1D1D&\pos(960,840)}Coumeire River
+Dialogue: 0,0:17:46.33,0:17:49.00,5-normal,,0,0,0,,{\pos(960,750)\fs70\b1\bord3\c&HCDCDCE&\3c&H27272C&\fad(450,0)}Enemy Commander,\N{\fs80}Landrew Rode
+Dialogue: 0,0:18:58.45,0:19:01.87,5-normal,,0,0,0,,{\fs80\bord3\fad(450,480)\c&HCECFD3&\b1\3c&H1D1D1D&\pos(519.429,871.429)}Musha's Resolve
+Dialogue: 0,0:23:37.56,0:23:40.06,6-normal,,0,0,0,,{\fs75\b1\bord2.5\c&HD0CDD0&\3c&H1B1F19&\fad(450,0)\pos(1823,463.6)}Next episode: Zat and Braham
+Dialogue: 0,0:00:03.29,0:00:04.29,dialogue,,0,0,0,,So,
+Dialogue: 0,0:00:04.29,0:00:06.22,dialogue,,0,0,0,,{\pos(1362.667,1004.333)}to celebrate our alliance
+Dialogue: 0,0:00:06.22,0:00:07.00,dialogue,,0,0,0,,{\pos(1362.667,1004.333)}and the inauguration
+Dialogue: 0,0:00:07.00,0:00:09.66,dialogue,,0,0,0,,of the new Duke of Seitz.
+Dialogue: 0,0:00:10.26,0:00:13.33,dialogue,,0,0,0,,{\pos(960,1031)}I'm still not used to being called Duke.
+Dialogue: 0,0:00:14.03,0:00:16.30,dialogue,,0,0,0,,{\pos(960,1031)}Unlike the previous Duke,
+Dialogue: 0,0:00:16.30,0:00:17.49,dialogue,,0,0,0,,{\pos(976,1036.333)}thank you for allying with us.
+Dialogue: 0,0:00:17.49,0:00:19.42,dialogue,,0,0,0,,thank you for allying with us.
+Dialogue: 0,0:00:19.76,0:00:25.19,dialogue,,0,0,0,,We hope to maintain good relations\Nwith the next Duke of Missian.
+Dialogue: 0,0:00:25.19,0:00:27.98,dialogue,,0,0,0,,Our interests align.
+Dialogue: 0,0:00:27.98,0:00:30.36,dialogue,,0,0,0,,As for your proposal, Lord Basamark,
+Dialogue: 0,0:00:30.36,0:00:34.32,dialogue,,0,0,0,,all of Seitz will be behind you.
+Dialogue: 0,0:00:34.32,0:00:38.52,dialogue,,0,0,0,,We hope to cut off\Nthe main army from Canarre.
+Dialogue: 0,0:00:38.52,0:00:42.87,dialogue,,0,0,0,,For a county, Canarre's military strength\Nis far too great.
+Dialogue: 0,0:00:42.87,0:00:45.65,dialogue,,0,0,0,,We'd like you\Nto keep them in check for us.
+Dialogue: 0,0:00:52.31,0:00:53.93,dialogue,,0,0,0,,This is my right-hand man, Borots.
+Dialogue: 0,0:00:53.93,0:00:54.93,dialogue,,0,0,0,,{\pos(957.333,1031)}This is my right-hand man, Borots.
+Dialogue: 0,0:00:54.93,0:00:57.83,dialogue,,0,0,0,,{\pos(957.333,1031)}He was in command during the civil war.
+Dialogue: 0,0:00:57.83,0:01:00.26,dialogue,,0,0,0,,It's an honor to meet you.
+Dialogue: 0,0:01:00.62,0:01:03.98,dialogue,,0,0,0,,He will also command\Nthe attack on Canarre.
+Dialogue: 0,0:01:03.98,0:01:07.63,dialogue,,0,0,0,,We plan to commit 80,000 troops.
+Dialogue: 0,0:01:07.63,0:01:10.22,dialogue,,0,0,0,,You're certainly well-prepared.
+Dialogue: 0,0:01:10.22,0:01:12.43,dialogue,,0,0,0,,A force ten times the size of Canarre's.
+Dialogue: 0,0:01:13.07,0:01:17.12,dialogue,,0,0,0,,Because there's something\Nin Canarre I must have.
+Dialogue: 0,0:01:18.91,0:01:22.91,dialogue,,0,0,0,,The agreed payment\Nis provisions and resources,
+Dialogue: 0,0:01:22.91,0:01:27.12,dialogue,,0,0,0,,plus everything you gain\Nafter taking Canarre.
+Dialogue: 0,0:01:27.64,0:01:30.00,dialogue,,0,0,0,,I'm counting on you.
+Dialogue: 0,0:01:30.00,0:01:33.05,dialogue,,0,0,0,,Is it their military power you're after?
+Dialogue: 0,0:01:33.05,0:01:34.53,dialogue,,0,0,0,,Excuse me.
+Dialogue: 0,0:01:35.55,0:01:38.91,dialogue,,0,0,0,,I'd like to begin preparations\Nas soon as possible.
+Dialogue: 0,0:01:39.45,0:01:41.16,dialogue,,0,0,0,,May I ask you something?
+Dialogue: 0,0:01:41.78,0:01:46.02,dialogue,,0,0,0,,What do you intend to do\Nafter you become Duke of Missian?
+Dialogue: 0,0:01:46.02,0:01:47.59,dialogue,,0,0,0,,Independence?
+Dialogue: 0,0:01:48.72,0:01:53.03,dialogue,,0,0,0,,Curran is a pitiful man\Nwho can't trust anyone.
+Dialogue: 0,0:01:53.03,0:01:55.39,dialogue,,0,0,0,,Not even his own family.
+Dialogue: 0,0:01:56.34,0:02:00.28,dialogue,,0,0,0,,I want to protect the land and people\Nmy father protected.
+Dialogue: 0,0:02:00.28,0:02:01.60,dialogue,,0,0,0,,That's all.
+Dialogue: 0,0:02:02.95,0:02:05.79,dialogue,,0,0,0,,We'll take Canarre.
+Dialogue: 0,0:02:05.79,0:02:09.98,dialogue,,0,0,0,,You can focus on\Nsettling things with your brother.
+Dialogue: 0,0:02:16.57,0:02:20.87,dialogue,,0,0,0,,Borots, gather all forces\Nfrom across Seitz.
+Dialogue: 0,0:02:20.87,0:02:23.06,dialogue,,0,0,0,,Duke, if I may be blunt,
+Dialogue: 0,0:02:23.06,0:02:27.39,dialogue,,0,0,0,,this campaign offers us no benefit.
+Dialogue: 0,0:02:28.23,0:02:32.31,dialogue,,0,0,0,,We won't gain\Nmuch territory or provisions.
+Dialogue: 0,0:02:32.32,0:02:34.22,dialogue,,0,0,0,,Not to mention, the civil war just ended.
+Dialogue: 0,0:02:34.22,0:02:36.03,dialogue,,0,0,0,,We should be able\Nto negotiate better terms.
+Dialogue: 0,0:02:36.03,0:02:37.18,dialogue,,0,0,0,,Borots.
+Dialogue: 0,0:02:37.79,0:02:41.31,dialogue,,0,0,0,,Do you know of a man named Ars Louvent?
+Dialogue: 0,0:02:41.75,0:02:44.23,dialogue,,0,0,0,,The current county chief of Canarre?\NWhat about him?
+Dialogue: 0,0:02:44.23,0:02:46.62,dialogue,,0,0,0,,He's only 13 years old.
+Dialogue: 0,0:02:46.62,0:02:49.17,dialogue,,0,0,0,,Don't you find that strange?
+Dialogue: 0,0:02:49.17,0:02:54.34,dialogue,,0,0,0,,I've heard he has an ability\Nto see through people's talents.
+Dialogue: 0,0:02:54.34,0:02:56.71,dialogue,,0,0,0,,See through talents?
+Dialogue: 0,0:02:56.72,0:02:58.13,dialogue,,0,0,0,,After looking into it,
+Dialogue: 0,0:02:58.13,0:03:02.21,dialogue,,0,0,0,,I found that many of his vassals\Nare indeed outstanding.
+Dialogue: 0,0:03:02.21,0:03:04.73,dialogue,,0,0,0,,I want to occupy Canarre,
+Dialogue: 0,0:03:04.73,0:03:08.43,dialogue,,0,0,0,,and get Ars Louvent.
+Dialogue: 0,0:03:08.43,0:03:12.56,dialogue,,0,0,0,,You are also a vital right-hand man.
+Dialogue: 0,0:03:12.56,0:03:14.63,dialogue,,0,0,0,,I'm counting on you.
+Dialogue: 0,0:03:18.89,0:03:20.93,dialogue,,0,0,0,,Ars Louvent…
+Dialogue: 0,0:03:21.75,0:03:24.64,dialogue,,0,0,0,,What kind of person is he?
+Dialogue: 0,0:04:56.27,0:04:59.80,dialogue,,0,0,0,,{\an8}The letter from Mr. Krall reads as follows:
+Dialogue: 0,0:04:59.80,0:05:06.64,dialogue,,0,0,0,,Seitz is gathering about 80,000 troops\Nnear the Missian border.
+Dialogue: 0,0:05:06.64,0:05:09.16,dialogue,,0,0,0,,Please take action as soon as possible.
+Dialogue: 0,0:05:09.55,0:05:12.43,dialogue,,0,0,0,,80,000… Is that true?
+Dialogue: 0,0:05:12.43,0:05:14.50,dialogue,,0,0,0,,That's ten times\Nthe size of the Canarre Army.
+Dialogue: 0,0:05:15.15,0:05:17.07,dialogue,,0,0,0,,If it's true,
+Dialogue: 0,0:05:17.07,0:05:20.51,dialogue,,0,0,0,,there's no way Coumeire's forces\Ncan hold off the main army.
+Dialogue: 0,0:05:20.92,0:05:23.54,dialogue,,0,0,0,,But why is Seitz doing this again…
+Dialogue: 0,0:05:23.54,0:05:26.68,dialogue,,0,0,0,,They just had a civil war\Nnot long ago, right?
+Dialogue: 0,0:05:26.68,0:05:27.68,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:05:28.46,0:05:31.45,dialogue,,0,0,0,,We once had a secret peace treaty with Seitz
+Dialogue: 0,0:05:31.46,0:05:34.02,dialogue,,0,0,0,,during their civil war.
+Dialogue: 0,0:05:34.02,0:05:35.02,dialogue,,0,0,0,,But
+Dialogue: 0,0:05:35.39,0:05:36.75,dialogue,,0,0,0,,because of the civil war,
+Dialogue: 0,0:05:36.75,0:05:39.57,dialogue,,0,0,0,,the vassals drove out the former Duke.
+Dialogue: 0,0:05:39.57,0:05:41.85,dialogue,,0,0,0,,The subordinates overthrew their superior.
+Dialogue: 0,0:05:41.86,0:05:44.36,dialogue,,0,0,0,,So the treaty is likely void.
+Dialogue: 0,0:05:45.50,0:05:47.95,dialogue,,0,0,0,,But why now?
+Dialogue: 0,0:05:47.95,0:05:50.22,dialogue,,0,0,0,,Their Duchy has only just been pacified.
+Dialogue: 0,0:05:50.22,0:05:52.28,dialogue,,0,0,0,,It should still be in chaos.
+Dialogue: 0,0:05:52.28,0:05:54.50,dialogue,,0,0,0,,I have a bad feeling about this.
+Dialogue: 0,0:05:55.19,0:05:59.74,dialogue,,0,0,0,,Young Master, you were planning\Nto link up with Curran's army, right?
+Dialogue: 0,0:05:59.74,0:06:00.89,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:06:00.89,0:06:04.48,dialogue,,0,0,0,,Seitz's move doesn't seem impulsive.
+Dialogue: 0,0:06:04.48,0:06:06.59,dialogue,,0,0,0,,Someone must be orchestrating this.
+Dialogue: 0,0:06:07.89,0:06:09.77,dialogue,,0,0,0,,Sorry. I'm late.
+Dialogue: 0,0:06:09.77,0:06:10.92,dialogue,,0,0,0,,Mr. Famme.
+Dialogue: 0,0:06:10.92,0:06:13.10,dialogue,,0,0,0,,What's the situation with the Seitz army?
+Dialogue: 0,0:06:13.83,0:06:15.35,dialogue,,0,0,0,,To put it simply,
+Dialogue: 0,0:06:15.77,0:06:19.40,dialogue,,0,0,0,,it's bad. I've never seen\Nsuch a massive army.
+Dialogue: 0,0:06:19.40,0:06:21.24,dialogue,,0,0,0,,Their commander is also excellent.
+Dialogue: 0,0:06:21.24,0:06:23.78,dialogue,,0,0,0,,I heard that\Nduring the previous civil war,
+Dialogue: 0,0:06:23.78,0:06:26.66,dialogue,,0,0,0,,he defeated 100,000 enemy troops\Nwith only 50,000.
+Dialogue: 0,0:06:26.66,0:06:27.66,dialogue,,0,0,0,,Also…
+Dialogue: 0,0:06:28.61,0:06:29.61,dialogue,,0,0,0,,This is…
+Dialogue: 0,0:06:30.09,0:06:32.42,dialogue,,0,0,0,,A fire manastone?
+Dialogue: 0,0:06:32.42,0:06:33.54,dialogue,,0,0,0,,Could it be…
+Dialogue: 0,0:06:33.54,0:06:34.54,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:06:34.54,0:06:38.52,dialogue,,0,0,0,,Normally, fire manastones\Ncouldn't be mined in Seitz.
+Dialogue: 0,0:06:38.52,0:06:41.35,dialogue,,0,0,0,,I thought something was off, so I checked.
+Dialogue: 0,0:06:41.35,0:06:42.79,dialogue,,0,0,0,,It was just as I suspected.
+Dialogue: 0,0:06:42.79,0:06:45.43,dialogue,,0,0,0,,At the same time Seitz advanced,
+Dialogue: 0,0:06:45.43,0:06:48.70,dialogue,,0,0,0,,Basamark also sent troops toward Verzud.
+Dialogue: 0,0:06:48.70,0:06:50.09,dialogue,,0,0,0,,I figured.
+Dialogue: 0,0:06:50.09,0:06:54.77,dialogue,,0,0,0,,Basamark allied\Nwith the new Duke of Seitz.
+Dialogue: 0,0:06:55.24,0:06:57.12,dialogue,,0,0,0,,What's wrong? Is that bad?
+Dialogue: 0,0:06:57.12,0:07:00.86,dialogue,,0,0,0,,Then Lord Curran won't be able to\Nspare any troops to support us.
+Dialogue: 0,0:07:01.71,0:07:06.61,dialogue,,0,0,0,,We'll have to face the 80,000-strong Seitz army\Nwith our current forces.
+Dialogue: 0,0:07:07.51,0:07:10.59,dialogue,,0,0,0,,Is Canarre's defense up to it?
+Dialogue: 0,0:07:10.59,0:07:12.90,dialogue,,0,0,0,,Though defense has the advantage,
+Dialogue: 0,0:07:12.90,0:07:15.62,dialogue,,0,0,0,,Canarre's defensive works aren't robust.
+Dialogue: 0,0:07:16.79,0:07:19.38,dialogue,,0,0,0,,We'd hold out a year at most.
+Dialogue: 0,0:07:22.24,0:07:24.97,dialogue,,0,0,0,,At this rate, Canarre will fall.
+Dialogue: 0,0:07:24.97,0:07:26.34,dialogue,,0,0,0,,What should we do?
+Dialogue: 0,0:07:27.54,0:07:29.84,dialogue,,0,0,0,,There's always the option of betrayal.
+Dialogue: 0,0:07:32.83,0:07:33.83,dialogue,,0,0,0,,Of course,
+Dialogue: 0,0:07:33.83,0:07:36.78,dialogue,,0,0,0,,if we surrender, Canarre will be occupied.
+Dialogue: 0,0:07:36.78,0:07:40.19,dialogue,,0,0,0,,But your life might be spared.
+Dialogue: 0,0:07:40.91,0:07:43.99,dialogue,,0,0,0,,With that Appraisal ability,\Nyou can rise in the world.
+Dialogue: 0,0:07:43.99,0:07:46.32,dialogue,,0,0,0,,Your vassals might be spared too.
+Dialogue: 0,0:07:47.78,0:07:48.99,dialogue,,0,0,0,,Impossible.
+Dialogue: 0,0:07:49.66,0:07:52.27,dialogue,,0,0,0,,Canarre was entrusted to me by Lord Curran,
+Dialogue: 0,0:07:52.27,0:07:54.70,dialogue,,0,0,0,,a land I inherited from Lord Lumeire.
+Dialogue: 0,0:07:54.70,0:07:56.21,dialogue,,0,0,0,,Most importantly,
+Dialogue: 0,0:07:56.21,0:07:58.25,dialogue,,0,0,0,,this is the territory\Nmy father protected all his life.
+Dialogue: 0,0:07:58.92,0:08:03.30,dialogue,,0,0,0,,I became the lord to protect my homeland.
+Dialogue: 0,0:08:03.30,0:08:06.13,dialogue,,0,0,0,,Giving up the territory\Nwithout a fight is easy.
+Dialogue: 0,0:08:06.71,0:08:09.06,dialogue,,0,0,0,,But if it's plundered, left in ruin,
+Dialogue: 0,0:08:09.07,0:08:10.68,dialogue,,0,0,0,,and the people suffer, what then?
+Dialogue: 0,0:08:11.28,0:08:14.43,dialogue,,0,0,0,,That's exactly\Nwhat I've been working to prevent.
+Dialogue: 0,0:08:15.24,0:08:17.85,dialogue,,0,0,0,,That's the one choice I will never make.
+Dialogue: 0,0:08:17.85,0:08:19.08,dialogue,,0,0,0,,For me,
+Dialogue: 0,0:08:19.08,0:08:21.40,dialogue,,0,0,0,,and for all who have protected Canarre,
+Dialogue: 0,0:08:22.29,0:08:24.77,dialogue,,0,0,0,,we cannot lose this war.
+Dialogue: 0,0:08:27.21,0:08:29.07,dialogue,,0,0,0,,I knew you'd say that.
+Dialogue: 0,0:08:29.71,0:08:33.74,dialogue,,0,0,0,,From what I've seen, the enemy will likely\Nmake a move in a few weeks.
+Dialogue: 0,0:08:36.53,0:08:39.83,dialogue,,0,0,0,,Send a call to arms\Nto all lords across Canarre.
+Dialogue: 0,0:08:39.83,0:08:43.27,dialogue,,0,0,0,,In one week,\Nwe'll lead our forces to Coumeire.
+Dialogue: 0,0:08:43.27,0:08:44.39,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:08:45.22,0:08:48.68,dialogue,,0,0,0,,The new Louvent Family\Nis only a few months old.
+Dialogue: 0,0:08:48.68,0:08:51.05,dialogue,,0,0,0,,And already we face a trial by fire.
+Dialogue: 0,0:08:54.72,0:08:56.01,dialogue,,0,0,0,,Lord Ars!
+Dialogue: 0,0:08:56.33,0:08:58.11,dialogue,,0,0,0,,A letter from Lord Curran has arrived.
+Dialogue: 0,0:08:58.11,0:08:59.11,dialogue,,0,0,0,,Also…
+Dialogue: 0,0:09:01.39,0:09:02.94,dialogue,,0,0,0,,I understand the situation.
+Dialogue: 0,0:09:03.75,0:09:06.81,dialogue,,0,0,0,,The defense of Canarre\Nis vital to our survival.
+Dialogue: 0,0:09:06.81,0:09:10.16,dialogue,,0,0,0,,This will be the harshest battle yet.
+Dialogue: 0,0:09:10.16,0:09:12.74,dialogue,,0,0,0,,But I believe you will pull through.
+Dialogue: 0,0:09:13.87,0:09:15.29,dialogue,,0,0,0,,Though it may be unnecessary,
+Dialogue: 0,0:09:15.29,0:09:17.68,dialogue,,0,0,0,,I'm sending some of my forces to you.
+Dialogue: 0,0:09:17.68,0:09:19.04,dialogue,,0,0,0,,Deploy them as you see fit.
+Dialogue: 0,0:09:22.12,0:09:25.09,dialogue,,0,0,0,,It's 20,000 reinforcements from Lord Curran.
+Dialogue: 0,0:09:26.25,0:09:27.46,dialogue,,0,0,0,,That's great.
+Dialogue: 0,0:09:30.71,0:09:32.53,dialogue,,0,0,0,,Mr. Clamant.
+Dialogue: 0,0:09:32.53,0:09:34.29,dialogue,,0,0,0,,The Maitlaw Mercenary Group.
+Dialogue: 0,0:09:34.29,0:09:36.29,dialogue,,0,0,0,,That's very reassuring.
+Dialogue: 0,0:09:36.29,0:09:40.08,dialogue,,0,0,0,,Even though Lord Curran\Nhas to face Basamark, he…
+Dialogue: 0,0:09:40.09,0:09:41.57,dialogue,,0,0,0,,Lord Ars.
+Dialogue: 0,0:09:41.57,0:09:44.47,dialogue,,0,0,0,,I am Hammond Pleide, lord of Torbequista.
+Dialogue: 0,0:09:44.47,0:09:47.34,dialogue,,0,0,0,,I heard Canarre was in trouble,\Nso I've come to help.
+Dialogue: 0,0:09:47.34,0:09:49.10,dialogue,,0,0,0,,Mr. Hammond.
+Dialogue: 0,0:09:49.10,0:09:50.19,dialogue,,0,0,0,,And also…
+Dialogue: 0,0:09:52.75,0:09:55.08,dialogue,,0,0,0,,Young Master, I've brought them.
+Dialogue: 0,0:09:55.08,0:09:56.95,dialogue,,0,0,0,,Everyone's spirited.
+Dialogue: 0,0:09:56.95,0:09:58.79,dialogue,,0,0,0,,They're so loud.
+Dialogue: 0,0:10:00.58,0:10:03.93,dialogue,,0,0,0,,Mireille Grandione,\Nacting lord of Lamberg.
+Dialogue: 0,0:10:03.93,0:10:05.96,dialogue,,0,0,0,,I've come on orders from the lord.
+Dialogue: 0,0:10:06.48,0:10:10.88,dialogue,,0,0,0,,You're not the only one\Nwho believes we can't lose this war.
+Dialogue: 0,0:10:12.58,0:10:13.76,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:10:15.78,0:10:18.85,dialogue,,0,0,0,,Everyone, I'm counting on you.
+Dialogue: 0,0:10:29.90,0:10:31.78,dialogue,,0,0,0,,Rosell, let's hear it.
+Dialogue: 0,0:10:32.21,0:10:36.23,dialogue,,0,0,0,,How do we defeat 80,000\Nwith just 28,000 troops?
+Dialogue: 0,0:10:36.24,0:10:38.87,dialogue,,0,0,0,,There's no need to defeat them.
+Dialogue: 0,0:10:39.28,0:10:41.04,dialogue,,0,0,0,,What do you mean?
+Dialogue: 0,0:10:41.58,0:10:44.20,dialogue,,0,0,0,,The enemy has been fighting nonstop.
+Dialogue: 0,0:10:44.20,0:10:47.40,dialogue,,0,0,0,,Their soldiers can't be in top condition.
+Dialogue: 0,0:10:47.40,0:10:49.19,dialogue,,0,0,0,,Moreover, for them,
+Dialogue: 0,0:10:49.19,0:10:51.70,dialogue,,0,0,0,,this is a war of aggression.
+Dialogue: 0,0:10:51.70,0:10:55.55,dialogue,,0,0,0,,Unlike a civil war, it's not a fight they must win.
+Dialogue: 0,0:10:56.24,0:10:58.51,dialogue,,0,0,0,,In other words, their morale is low.
+Dialogue: 0,0:10:59.72,0:11:02.37,dialogue,,0,0,0,,Since they've allied with Lord Basamark,
+Dialogue: 0,0:11:02.37,0:11:04.31,dialogue,,0,0,0,,if they win this war,
+Dialogue: 0,0:11:04.31,0:11:07.25,dialogue,,0,0,0,,they should gain some benefit.
+Dialogue: 0,0:11:07.25,0:11:08.43,dialogue,,0,0,0,,In that case,
+Dialogue: 0,0:11:08.43,0:11:11.48,dialogue,,0,0,0,,we should make them feel that fighting this war\Nwill cost them more than they gain.
+Dialogue: 0,0:11:12.13,0:11:16.80,dialogue,,0,0,0,,Our task isn't to defeat\Nthe 80,000 enemy troops,
+Dialogue: 0,0:11:16.80,0:11:19.38,dialogue,,0,0,0,,but to use our 28,000 wisely
+Dialogue: 0,0:11:19.38,0:11:23.03,dialogue,,0,0,0,,and make the cost to Seitz\Noutweigh their expected gains.
+Dialogue: 0,0:11:23.03,0:11:24.95,dialogue,,0,0,0,,We'll force them to abandon this war.
+Dialogue: 0,0:11:24.95,0:11:26.38,dialogue,,0,0,0,,For better or worse,
+Dialogue: 0,0:11:26.38,0:11:29.31,dialogue,,0,0,0,,victory isn't determined by numbers alone.
+Dialogue: 0,0:11:29.31,0:11:31.80,dialogue,,0,0,0,,That's what makes war interesting.
+Dialogue: 0,0:11:32.41,0:11:35.93,dialogue,,0,0,0,,So we're not aiming to defeat the enemy,
+Dialogue: 0,0:11:35.93,0:11:38.68,dialogue,,0,0,0,,but to break their morale, right?
+Dialogue: 0,0:11:39.20,0:11:41.80,dialogue,,0,0,0,,For Lord Curran, \Nwho sent us reinforcements,
+Dialogue: 0,0:11:41.97,0:11:45.07,dialogue,,0,0,0,,let's give it our all.
+Dialogue: 0,0:11:45.77,0:11:47.53,dialogue,,0,0,0,,This is awesome.
+Dialogue: 0,0:11:47.53,0:11:48.58,dialogue,,0,0,0,,And it fits perfectly.
+Dialogue: 0,0:11:48.58,0:11:49.37,dialogue,,0,0,0,,And it fits perfectly.
+Dialogue: 0,0:11:49.37,0:11:50.37,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:11:52.30,0:11:56.39,dialogue,,0,0,0,,I won't be able to protect you personally\Nin this operation.
+Dialogue: 0,0:11:56.39,0:11:58.16,dialogue,,0,0,0,,But that armor
+Dialogue: 0,0:11:58.16,0:12:01.24,dialogue,,0,0,0,,should protect you in my stead.
+Dialogue: 0,0:12:02.05,0:12:03.24,dialogue,,0,0,0,,Thank you.
+Dialogue: 0,0:12:03.24,0:12:04.49,dialogue,,0,0,0,,Lord Ars.
+Dialogue: 0,0:12:05.66,0:12:07.75,dialogue,,0,0,0,,I have something for you too.
+Dialogue: 0,0:12:09.03,0:12:10.77,dialogue,,0,0,0,,Miss Licia, this is…
+Dialogue: 0,0:12:10.77,0:12:13.94,dialogue,,0,0,0,,It's made from the leaves and petals\Nof the lula plant.
+Dialogue: 0,0:12:13.94,0:12:16.80,dialogue,,0,0,0,,It's an ancient blessing from Torbequista.
+Dialogue: 0,0:12:18.45,0:12:20.62,dialogue,,0,0,0,,They say that\Nif you embrace them like this,
+Dialogue: 0,0:12:20.62,0:12:23.47,dialogue,,0,0,0,,the person is sure to return safely.
+Dialogue: 0,0:12:24.38,0:12:27.48,dialogue,,0,0,0,,Aren't Torbequista blessings\Nonly with water?
+Dialogue: 0,0:12:27.97,0:12:29.66,dialogue,,0,0,0,,Anyway,
+Dialogue: 0,0:12:29.66,0:12:31.42,dialogue,,0,0,0,,while you're away, Lord Ars,
+Dialogue: 0,0:12:31.42,0:12:33.69,dialogue,,0,0,0,,I'll protect Canarre.
+Dialogue: 0,0:12:35.10,0:12:36.36,dialogue,,0,0,0,,I'm off then.
+Dialogue: 0,0:12:39.66,0:12:41.30,dialogue,,0,0,0,,The battlefield
+Dialogue: 0,0:12:41.30,0:12:43.66,dialogue,,0,0,0,,is at Coumeire River
+Dialogue: 0,0:12:43.66,0:12:45.31,dialogue,,0,0,0,,on the border between Missian and Seitz.
+Dialogue: 0,0:12:45.31,0:12:47.03,dialogue,,0,0,0,,The bridges have all been destroyed.
+Dialogue: 0,0:12:47.03,0:12:49.62,dialogue,,0,0,0,,So the enemy will likely cross here
+Dialogue: 0,0:12:49.63,0:12:52.42,dialogue,,0,0,0,,where the river is narrower and shallower.
+Dialogue: 0,0:12:53.25,0:12:54.91,dialogue,,0,0,0,,It's the only place
+Dialogue: 0,0:12:54.91,0:12:56.02,dialogue,,0,0,0,,where an army of 80,000 can cross.
+Dialogue: 0,0:12:56.49,0:12:59.53,dialogue,,0,0,0,,We'll take our main force of 20,000
+Dialogue: 0,0:12:59.53,0:13:01.60,dialogue,,0,0,0,,and join up with the Coumeire Army\Nalready deployed here.
+Dialogue: 0,0:13:01.60,0:13:03.24,dialogue,,0,0,0,,We'll form a line along the riverbank
+Dialogue: 0,0:13:03.24,0:13:05.30,dialogue,,0,0,0,,and block the enemy's vanguard.
+Dialogue: 0,0:13:06.06,0:13:09.30,dialogue,,0,0,0,,The rest of our forces\Nwill occupy Fort Coumeire to the rear
+Dialogue: 0,0:13:09.30,0:13:11.77,dialogue,,0,0,0,,to deal with any enemy units\Nthat try to flank us
+Dialogue: 0,0:13:11.77,0:13:13.44,dialogue,,0,0,0,,and provide support from the side.
+Dialogue: 0,0:13:16.09,0:13:17.78,dialogue,,0,0,0,,Frontline command of the main force
+Dialogue: 0,0:13:17.78,0:13:19.78,dialogue,,0,0,0,,is entrusted to Mr. Rietz.
+Dialogue: 0,0:13:24.00,0:13:26.64,dialogue,,0,0,0,,Thank you for holding off the enemy this long.
+Dialogue: 0,0:13:27.75,0:13:30.49,dialogue,,0,0,0,,We're used to defensive battles.
+Dialogue: 0,0:13:30.49,0:13:32.73,dialogue,,0,0,0,,The real fight is just beginning.
+Dialogue: 0,0:13:32.73,0:13:34.93,dialogue,,0,0,0,,We have the terrain advantage,
+Dialogue: 0,0:13:34.93,0:13:37.92,dialogue,,0,0,0,,and your strategy is excellent.
+Dialogue: 0,0:13:41.20,0:13:43.79,dialogue,,0,0,0,,Tomorrow, we reach the Coumeire River.
+Dialogue: 0,0:13:43.79,0:13:46.43,dialogue,,0,0,0,,Get some rest and prepare for battle.
+Dialogue: 0,0:13:46.86,0:13:50.30,dialogue,,0,0,0,,How can we sleep before our first battle?
+Dialogue: 0,0:13:50.30,0:13:53.65,dialogue,,0,0,0,,Before battle,\Ncheck your weapons and gear.
+Dialogue: 0,0:13:54.75,0:13:55.86,dialogue,,0,0,0,,This is for you.
+Dialogue: 0,0:13:55.86,0:13:58.02,dialogue,,0,0,0,,Thanks.
+Dialogue: 0,0:14:01.74,0:14:04.26,dialogue,,0,0,0,,Why did you come here to serve, big bro?
+Dialogue: 0,0:14:04.26,0:14:06.45,dialogue,,0,0,0,,Why do you want to know?
+Dialogue: 0,0:14:06.45,0:14:08.31,dialogue,,0,0,0,,There's no special reason.
+Dialogue: 0,0:14:08.31,0:14:11.63,dialogue,,0,0,0,,But you've always been famous.
+Dialogue: 0,0:14:11.63,0:14:15.00,dialogue,,0,0,0,,The seasoned assault captain\Nof the Liben Mercenary Group.
+Dialogue: 0,0:14:15.00,0:14:17.31,dialogue,,0,0,0,,For a big shot like you to join us,
+Dialogue: 0,0:14:17.31,0:14:20.05,dialogue,,0,0,0,,you must have some huge ambition, right?
+Dialogue: 0,0:14:20.64,0:14:22.47,dialogue,,0,0,0,,It's for the money.
+Dialogue: 0,0:14:22.96,0:14:24.35,dialogue,,0,0,0,,Money?
+Dialogue: 0,0:14:24.35,0:14:26.32,dialogue,,0,0,0,,I just figured becoming a noble's vassal
+Dialogue: 0,0:14:26.32,0:14:29.18,dialogue,,0,0,0,,would bring in a lot of cash.
+Dialogue: 0,0:14:31.00,0:14:32.55,dialogue,,0,0,0,,Hey, you guys.
+Dialogue: 0,0:14:32.55,0:14:35.70,dialogue,,0,0,0,,Once the battle starts,\Nyou won't get much sleep.
+Dialogue: 0,0:14:35.70,0:14:39.06,dialogue,,0,0,0,,I'm going to sleep then.
+Dialogue: 0,0:14:39.06,0:14:43.39,dialogue,,0,0,0,,Miss Charlotte is amazing.\NShe's so composed.
+Dialogue: 0,0:14:43.39,0:14:46.47,dialogue,,0,0,0,,She's always been like that.
+Dialogue: 0,0:14:46.47,0:14:48.78,dialogue,,0,0,0,,We really are nothing like her.
+Dialogue: 0,0:14:51.72,0:14:52.99,dialogue,,0,0,0,,Musha.
+Dialogue: 0,0:14:52.99,0:14:55.25,dialogue,,0,0,0,,Mom's still worried.
+Dialogue: 0,0:14:55.81,0:14:59.33,dialogue,,0,0,0,,Your personality just\Nisn't suited for battle.
+Dialogue: 0,0:14:59.33,0:15:02.51,dialogue,,0,0,0,,Your clumsiness probably comes from me.
+Dialogue: 0,0:15:03.95,0:15:07.62,dialogue,,0,0,0,,With your beautiful hair and figure,
+Dialogue: 0,0:15:07.63,0:15:09.93,dialogue,,0,0,0,,you'll definitely find a good husband.
+Dialogue: 0,0:15:10.87,0:15:12.97,dialogue,,0,0,0,,Leave the fighting to the men.
+Dialogue: 0,0:15:13.64,0:15:15.35,dialogue,,0,0,0,,Please just come home.
+Dialogue: 0,0:15:20.06,0:15:21.48,dialogue,,0,0,0,,I need to get some sleep.
+Dialogue: 0,0:15:29.57,0:15:31.08,dialogue,,0,0,0,,Miss Charlotte.
+Dialogue: 0,0:15:32.18,0:15:34.46,dialogue,,0,0,0,,You startled me, Musha.
+Dialogue: 0,0:15:34.46,0:15:36.34,dialogue,,0,0,0,,You're not asleep yet?
+Dialogue: 0,0:15:36.34,0:15:39.13,dialogue,,0,0,0,,I'm maintaining my weapons for tomorrow.
+Dialogue: 0,0:15:39.13,0:15:41.80,dialogue,,0,0,0,,I always do this before a battle.
+Dialogue: 0,0:15:41.80,0:15:45.25,dialogue,,0,0,0,,Isn't it awful if you can't fight at your best\Nbecause your weapon fails?
+Dialogue: 0,0:15:45.25,0:15:46.99,dialogue,,0,0,0,,I'm going to bed soon.
+Dialogue: 0,0:15:46.99,0:15:48.76,dialogue,,0,0,0,,You should get some sleep too.
+Dialogue: 0,0:15:48.76,0:15:51.34,dialogue,,0,0,0,,Or you'll collapse in your first battle.
+Dialogue: 0,0:15:51.34,0:15:52.43,dialogue,,0,0,0,,Okay.
+Dialogue: 0,0:15:54.83,0:15:58.44,dialogue,,0,0,0,,Aren't you scared of fighting?
+Dialogue: 0,0:15:58.93,0:16:04.17,dialogue,,0,0,0,,I left my village\Nbecause I wanted to change my useless self.
+Dialogue: 0,0:16:04.17,0:16:06.78,dialogue,,0,0,0,,And I've trained as hard as I could.
+Dialogue: 0,0:16:06.78,0:16:09.03,dialogue,,0,0,0,,But I'm so scared.
+Dialogue: 0,0:16:09.77,0:16:12.28,dialogue,,0,0,0,,How can I stop feeling scared?
+Dialogue: 0,0:16:14.38,0:16:16.06,dialogue,,0,0,0,,I get scared too.
+Dialogue: 0,0:16:16.06,0:16:17.24,dialogue,,0,0,0,,But…
+Dialogue: 0,0:16:17.24,0:16:19.74,dialogue,,0,0,0,,I'm not afraid of dying, though.
+Dialogue: 0,0:16:19.74,0:16:21.21,dialogue,,0,0,0,,I don't plan on losing anyway.
+Dialogue: 0,0:16:22.68,0:16:26.30,dialogue,,0,0,0,,I've spent my life on the battlefield\Nand killed many.
+Dialogue: 0,0:16:26.95,0:16:30.10,dialogue,,0,0,0,,I've lived in a way\Nthat I won't have regrets if I die.
+Dialogue: 0,0:16:30.10,0:16:31.61,dialogue,,0,0,0,,But that's not what I'm talking about.
+Dialogue: 0,0:16:31.61,0:16:33.81,dialogue,,0,0,0,,What I'm afraid of
+Dialogue: 0,0:16:33.81,0:16:36.02,dialogue,,0,0,0,,is letting Ars down.
+Dialogue: 0,0:16:37.68,0:16:41.16,dialogue,,0,0,0,,I wanted to change. I wanted confidence.
+Dialogue: 0,0:16:41.16,0:16:44.51,dialogue,,0,0,0,,I always think about myself.
+Dialogue: 0,0:16:44.51,0:16:47.06,dialogue,,0,0,0,,But she's different.
+Dialogue: 0,0:16:47.06,0:16:48.70,dialogue,,0,0,0,,That's why she's so strong.
+Dialogue: 0,0:16:49.32,0:16:50.32,dialogue,,0,0,0,,Um…
+Dialogue: 0,0:16:51.09,0:16:52.99,dialogue,,0,0,0,,Can I maintain my weapons with you?
+Dialogue: 0,0:16:54.09,0:16:56.41,dialogue,,0,0,0,,Sure, I'll teach you.
+Dialogue: 0,0:16:57.23,0:16:58.58,dialogue,,0,0,0,,I hope someday
+Dialogue: 0,0:16:59.55,0:17:01.29,dialogue,,0,0,0,,I can become like her.
+Dialogue: 0,0:17:05.06,0:17:07.38,dialogue,,0,0,0,,The snoring is so loud.
+Dialogue: 0,0:17:07.38,0:17:10.18,dialogue,,0,0,0,,Mr. Zat, please do something about it.
+Dialogue: 0,0:17:10.19,0:17:12.47,dialogue,,0,0,0,,We can't sleep at all like this.
+Dialogue: 0,0:17:13.23,0:17:14.53,dialogue,,0,0,0,,Captain.
+Dialogue: 0,0:17:14.53,0:17:16.01,dialogue,,0,0,0,,Please keep it down.
+Dialogue: 0,0:17:17.92,0:17:19.10,dialogue,,0,0,0,,Brother.
+Dialogue: 0,0:17:20.12,0:17:21.27,dialogue,,0,0,0,,Pops.
+Dialogue: 0,0:17:23.80,0:17:26.59,dialogue,,0,0,0,,No way he can sleep well holding that.
+Dialogue: 0,0:17:26.59,0:17:28.54,dialogue,,0,0,0,,Let me put it away for him.
+Dialogue: 0,0:17:29.21,0:17:30.90,dialogue,,0,0,0,,Now we can't hear it.
+Dialogue: 0,0:17:31.47,0:17:33.53,dialogue,,0,0,0,,We can still hear it.
+Dialogue: 0,0:17:33.53,0:17:34.82,dialogue,,0,0,0,,Let's just go sleep.
+Dialogue: 0,0:17:34.83,0:17:37.01,dialogue,,0,0,0,,But we don't have a blanket anymore.
+Dialogue: 0,0:17:37.01,0:17:38.62,dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:17:46.37,0:17:49.09,dialogue,,0,0,0,,{\pos(960,1028.333)}For Lord Borots!
+Dialogue: 0,0:17:49.09,0:17:52.05,dialogue,,0,0,0,,Charge!
+Dialogue: 0,0:17:52.99,0:17:54.95,dialogue,,0,0,0,,Stop the enemy from crossing the river.
+Dialogue: 0,0:17:54.95,0:17:56.89,dialogue,,0,0,0,,That is our mission.
+Dialogue: 0,0:17:57.91,0:17:59.18,dialogue,,0,0,0,,Victory for Canarre!
+Dialogue: 0,0:17:59.18,0:18:02.37,dialogue,,0,0,0,,Victory for Lord Ars!
+Dialogue: 0,0:18:02.38,0:18:05.35,dialogue,,0,0,0,,Ranged units, ready!
+Dialogue: 0,0:18:05.36,0:18:07.02,dialogue,,0,0,0,,Fire!
+Dialogue: 0,0:18:07.84,0:18:10.07,dialogue,,0,0,0,,Catapult units, advance!
+Dialogue: 0,0:18:14.36,0:18:15.99,dialogue,,0,0,0,,Fire!
+Dialogue: 0,0:18:21.20,0:18:23.25,dialogue,,0,0,0,,Mage unit, deploy barriers!
+Dialogue: 0,0:18:30.44,0:18:33.34,dialogue,,0,0,0,,Vanguard, forward!
+Dialogue: 0,0:18:35.61,0:18:38.10,dialogue,,0,0,0,,Ranged units, target the Fighters!
+Dialogue: 0,0:18:44.32,0:18:46.58,dialogue,,0,0,0,,The attack is blocked by magic!
+Dialogue: 0,0:18:46.59,0:18:48.65,dialogue,,0,0,0,,Ignore it! Stay sharp!
+Dialogue: 0,0:18:49.58,0:18:53.36,dialogue,,0,0,0,,Charlotte, Musha, it's your turn.
+Dialogue: 0,0:18:54.06,0:18:56.95,dialogue,,0,0,0,,The mood's finally heating up.
+Dialogue: 0,0:18:57.72,0:18:59.16,dialogue,,0,0,0,,Commence operation.
+Dialogue: 0,0:18:59.16,0:19:01.00,dialogue,,0,0,0,,{\pos(1298.667,1007)}Sorry to put pressure on you,
+Dialogue: 0,0:19:01.00,0:19:01.73,dialogue,,0,0,0,,{\pos(1285.333,1009.667)}but the outcome relies on us.
+Dialogue: 0,0:19:01.73,0:19:03.68,dialogue,,0,0,0,,but the outcome relies on us.
+Dialogue: 0,0:19:03.68,0:19:04.96,dialogue,,0,0,0,,Are you ready?
+Dialogue: 0,0:19:04.96,0:19:06.21,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:19:06.21,0:19:07.37,dialogue,,0,0,0,,It'll be fine.
+Dialogue: 0,0:19:07.74,0:19:09.54,dialogue,,0,0,0,,A mission that concerns\Nour comrades' lives…
+Dialogue: 0,0:19:09.54,0:19:10.92,dialogue,,0,0,0,,It will be fine.
+Dialogue: 0,0:19:11.45,0:19:14.06,dialogue,,0,0,0,,I was just a country girl\Na few months ago…
+Dialogue: 0,0:19:14.06,0:19:15.30,dialogue,,0,0,0,,I can do this.
+Dialogue: 0,0:19:15.31,0:19:16.63,dialogue,,0,0,0,,I don't know what I'm capable of.
+Dialogue: 0,0:19:16.63,0:19:17.63,dialogue,,0,0,0,,But…
+Dialogue: 0,0:19:18.07,0:19:20.05,dialogue,,0,0,0,,I will…
+Dialogue: 0,0:19:20.98,0:19:22.18,dialogue,,0,0,0,,Horma.
+Dialogue: 0,0:19:29.75,0:19:30.82,dialogue,,0,0,0,,I can't.
+Dialogue: 0,0:19:31.82,0:19:34.14,dialogue,,0,0,0,,There must be some mistake.
+Dialogue: 0,0:19:34.14,0:19:38.74,dialogue,,0,0,0,,I couldn't do anything before,
+Dialogue: 0,0:19:38.74,0:19:39.70,dialogue,,0,0,0,,so…
+Dialogue: 0,0:19:40.51,0:19:41.70,dialogue,,0,0,0,,So…
+Dialogue: 0,0:19:44.72,0:19:46.91,dialogue,,0,0,0,,I believe in you.
+Dialogue: 0,0:19:47.54,0:19:49.63,dialogue,,0,0,0,,You have what it takes.
+Dialogue: 0,0:19:49.64,0:19:51.88,dialogue,,0,0,0,,If Ars said so, then it's true.
+Dialogue: 0,0:19:55.50,0:19:56.76,dialogue,,0,0,0,,Believe in yourself.
+Dialogue: 0,0:19:59.54,0:20:03.76,dialogue,,0,0,0,,I want to become like you.
+Dialogue: 0,0:20:06.63,0:20:08.94,dialogue,,0,0,0,,Um, please give me a dagger.
+Dialogue: 0,0:20:10.38,0:20:13.31,dialogue,,0,0,0,,I still can't believe in myself.
+Dialogue: 0,0:20:13.31,0:20:15.73,dialogue,,0,0,0,,But I hope I can someday.
+Dialogue: 0,0:20:15.73,0:20:18.73,dialogue,,0,0,0,,I hope to become strong enough\Nto believe in myself.
+Dialogue: 0,0:20:18.73,0:20:19.85,dialogue,,0,0,0,,So…
+Dialogue: 0,0:20:27.44,0:20:31.71,dialogue,,0,0,0,,For now, I'll believe in Miss Charlotte,\Nwho believes in me.
+Dialogue: 0,0:20:32.45,0:20:33.45,dialogue,,0,0,0,,Horma,
+Dialogue: 0,0:20:34.09,0:20:35.34,dialogue,,0,0,0,,Tira Agos,
+Dialogue: 0,0:20:36.00,0:20:37.30,dialogue,,0,0,0,,Magnus.
+Dialogue: 0,0:20:48.74,0:20:49.85,dialogue,,0,0,0,,What?
+Dialogue: 0,0:20:52.74,0:20:53.86,dialogue,,0,0,0,,The water is…
+Dialogue: 0,0:20:53.86,0:20:56.36,dialogue,,0,0,0,,Ranged units, loose arrows!
+Dialogue: 0,0:20:56.36,0:21:00.53,dialogue,,0,0,0,,Horma Igni Irapt!
+Dialogue: 0,0:21:00.53,0:21:04.03,dialogue,,0,0,0,,Don't waste this chance.\NAttack with full force!
+Dialogue: 0,0:21:11.50,0:21:13.76,dialogue,,0,0,0,,It's finally our turn.
+Dialogue: 0,0:21:13.76,0:21:16.09,dialogue,,0,0,0,,Zat, keep up and don't fall behind.
+Dialogue: 0,0:21:16.09,0:21:18.71,dialogue,,0,0,0,,Please don't charge too fast.
+Dialogue: 0,0:21:22.16,0:21:23.47,dialogue,,0,0,0,,Take this!
+Dialogue: 0,0:21:27.91,0:21:30.18,dialogue,,0,0,0,,What's going on?
+Dialogue: 0,0:21:33.37,0:21:36.82,dialogue,,0,0,0,,Re… Retreat!
+Dialogue: 0,0:21:46.79,0:21:47.87,dialogue,,0,0,0,,Not bad.
+Dialogue: 0,0:21:53.50,0:21:54.63,dialogue,,0,0,0,,Yes.
+Dialogue: 0,0:23:26.21,0:23:27.50,dialogue,,0,0,0,,Rietz, what do you think?
+Dialogue: 0,0:23:27.50,0:23:29.33,dialogue,,0,0,0,,Our Musha is pretty amazing, isn't she?
+Dialogue: 0,0:23:29.33,0:23:30.32,dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:23:30.32,0:23:32.10,dialogue,,0,0,0,,And unlike someone, she's well-behaved.
+Dialogue: 0,0:23:32.10,0:23:34.40,dialogue,,0,0,0,,What's that supposed to mean?\NI'm well-behaved too.
+Dialogue: 0,0:23:34.40,0:23:37.12,dialogue,,0,0,0,,Anyway, it's their turn next.
+Dialogue: 0,0:23:37.12,0:23:38.86,dialogue,,0,0,0,,Next episode: Zat and Braham
